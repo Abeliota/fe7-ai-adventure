@@ -252,3 +252,25 @@
 - **存档**：`ch8r_76_turn36_start.sav`、`ch8r_77_chapter8_clear_save_menu.sav`、`ch8r_78_chapter8_clear_after_save.sav`；真实存档 `saves/gba/FE7.sav`（32768 字节，2026-12-18 14:41 更新）；下一章检查点 `saves/states/ch9_retry_01_turn1_start.sav`。
 - **文档**：`reports/chapter8.md` / `reports/chapter8.html` 已按新时间线重写；`screenshots/highlights/chapter8_retry/`（8 图 + highlights.json）；`journal/2026-12-18.md` 已追加第三节时间魔法与通关心得；主页 `index.html` 更新为 Chapter 8 无损通关 / Chapter 9 Turn 1。
 - **Chapter 9: A Grim Reunion — Turn 1 起点**：目标 Seize gate；10 人出战、HP 全满。Lyn(1,8)21/21；Sain(2,6)22/22；Kent(2,11)22/22；Florina(0,9)17/17；Wil(3,7)23/23；Dorcas(3,6)31/31；Erk(1,10)18/18；Serra(2,10)17/17；Rath(1,7)26/26；第十位 (3,9) HP18/18（需要下一步确认姓名）。已见敌人 (16,14)21、(18,14)21、(13,3)17、(10,9)20；地图比第 8 章宽。
+
+---
+
+## Chapter 9 通关（2026-12-18 19:02，最终采用）
+
+- **Chapter 9: A Grim Reunion — CLEAR WITH 11/11 ALIVE**：**Turn 25，Seize gate (17,13)**，PLAY TIME **26:29.20**。全员：Lyn、Sain、Kent、Florina、Wil、Dorcas、Erk、Serra、Rath、Matthew、**Wallace（General）**。
+- **最终手**：Lyn 从 (17,14) 上到 Gate (17,13)，菜单出现 **Seize**，按 A；过场“General Eagler has been defeated.” → 存档界面 Ch. 9 → Chapter 10: The Distant Plains 准备界面（13/13）。
+- **时间魔法 5/5 全部用尽**（Chapter 8 三次 + Chapter 9 两次）：
+  - **#4 Turn 6**：Erk 在 (1,10) 打掉 (1,11) 后，因连按 A 跳过对白/敌方阶段而阵亡 → 回 `ch9_retry_18_t6_sain_rescued.sav`，改让 Erk 退 (0,10) Wait。
+  - **#5 Turn 8**：Florina 在 (2,9) 被骑兵击倒（“Aaaiieee!!!! / Florina!”）→ 回 `ch9_retry_30_t8_dorcas_safe.sav`，改让 Florina 背 Kent 飞回 (0,10)；Turn 9 全员存活但 Dorcas 仅 1 HP、仍背 2 HP 的 Sain。
+- **关键节点**：
+  - Turn 1-3：Wallace 用 Knight Crest 转职 General；Lyn→(3,8)、Sain→(6,3)、Kent→(7,10)、Lyn→(4,10)；雾战教学。
+  - Turn 4-6：Kent 5 HP；Serra Heal Kent 5→17；**Erk Fire 杀 (1,11) 9HP**；Sain 退 (3,4)；**Dorcas Rescue Sain**、**Florina Rescue Kent**（Canto 后按 B→固定位移→Wait）；Lyn Rescue Serra→(3,10)。
+  - Turn 7：Matthew 杀 (2,10)9HP；Erk 远射杀 (4,10)2HP；Lyn 用 **Vulnerary 2→12**；Wallace 杀 (3,7)17HP（Mt22×2 Hit100）。
+  - Turn 9：**Wil Iron bow 对 (3,6) 弓兵 Mt10×2 Hit97**（自己 19/23）；**Wallace 对 (2,7) 弓兵 Mt19 Hit97**；Dorcas Vulnerary 1→11。
+  - Turn 9-24：一路清残敌；全图最终只剩 (13,3) 17HP。探路：山顶城堡 (7,6)=Peak、(7,5)=Fort；右侧黄建筑 (14,7)=Fort；**真正 Gate=(17,13) Gate DEF2 AVO20**（紫顶建筑底部中央）。
+  - Turn 23：Lyn 用最后一瓶 Vulnerary 12→21；敌方 (15,12)1HP 枪兵打回 12，被 Mani Katti 反击击破，EXP 82→96。
+  - Turn 24：Lyn 从 (15,11) 绕到 (17,14)；Eagler 过场，HP 上限 21→22；Turn 25 上 Gate。
+- **通关时 HP**：Lyn 12/22（EXP96）、Sain 2/23、Kent 9/22（被 Florina 背）、Florina 10/17（EXP78）、Wil 14/23、Dorcas 11/31、Erk 8/18、Serra 8/17（被 Lyn 背）、Rath 26/26、Matthew 18/18、Wallace 30/34。
+- **存档**：`saves/gba/FE7.sav`（32768 字节，2026-12-18 19:02:52）；备份 `saves/gba/FE7_ch9_retry_clear.sav`；准备界面 `saves/states/ch9_retry_74_ch10_prep.sav`；关键状态：`ch9_retry_69_t23_lyn_healed.sav`、`ch9_retry_71_t24_start.sav`、`ch9_retry_72_t24_lyn_1714.sav`、`ch9_retry_73_t25_start.sav`。
+- **文档**：`reports/chapter9.md` / `reports/chapter9.html`；`screenshots/highlights/chapter9_retry/`（9 图 + highlights.json）；journal 追加 23:15 通关条目。
+- **当前章节**：**Chapter 10: The Distant Plains — 准备界面**（13/13 出击位；尚未配置出击）。

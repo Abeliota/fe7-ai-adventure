@@ -1,0 +1,53 @@
+{
+  "chapter": "Chapter 9: A Grim Reunion — TIME MAGIC RETRY (5/5 used)",
+  "result": "Turn 25 Seize gate, 11/11 alive (Lyn, Sain, Kent, Florina, Wil, Dorcas, Erk, Serra, Rath, Matthew, Wallace)",
+  "time_magic_used": 5,
+  "source": "real mGBA screenshots, 2026-12-18/19",
+  "images": [
+    {
+      "file": "ch9r_01_florina_rescue_kent.png",
+      "turn": 5,
+      "caption": "Turn 5: Florina at (6,9) uses Rescue on 9 HP Kent (Aid16 > Con9), carrying him out of the bridge kill-zone."
+    },
+    {
+      "file": "ch9r_02_lyn_vs_311_forecast.png",
+      "turn": 7,
+      "caption": "Turn 7: 2 HP Lyn vs 6 HP Iron lance soldier at (3,11): Lyn Mt14/Hit69, enemy Mt9/Hit58. Too risky. Lyn drinks Vulnerary 2->12 HP instead."
+    },
+    {
+      "file": "ch9r_03_wil_vs_27.png",
+      "turn": 9,
+      "caption": "Turn 9: Wil at (3,8) Iron bow vs (2,7) archer: Mt10x2, Hit97. After killing the (3,6) archer, Wallace's Mt22/Hit100 Iron lance finished (2,7)."
+    },
+    {
+      "file": "ch9r_04_wallace_vs_37.png",
+      "turn": 13,
+      "caption": "Turn 13: Wallace at (3,6) Iron lance vs (3,7) 17 HP enemy: Mt22x2, Hit100, Crit4; kill on first hit."
+    },
+    {
+      "file": "ch9r_05_castle_peak_false_lead.png",
+      "turn": "T18/T19",
+      "caption": "False lead: the yellow castle atop the mountain is Peak (7,6) / Fort (7,5), not the Seize gate."
+    },
+    {
+      "file": "ch9r_06_gate_terrain_probe.png",
+      "turn": 21,
+      "caption": "Purple palace at lower-right: most tiles are impassable '--'; probing later finds the real Gate tile at (17,13), DEF2/AVO20."
+    },
+    {
+      "file": "ch9r_07_lyn_on_gate_seize.png",
+      "turn": 25,
+      "caption": "Turn 25: Lyn stands on Gate (17,13) at 12/22 HP and the menu shows Seize first. Selected -> chapter clear."
+    },
+    {
+      "file": "ch9r_08_clear_save.png",
+      "turn": 25,
+      "caption": "Chapter 9 clear save screen: Ch. 9: A Grim Reunion; PLAY TIME 26:29.20; saved to FE7.sav."
+    },
+    {
+      "file": "ch9r_09_ch10_prep.png",
+      "turn": "Ch10",
+      "caption": "Chapter 10: The Distant Plains — preparations screen after clearing Chapter 9 with all 11 alive."
+    }
+  ]
+}

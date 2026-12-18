@@ -175,3 +175,14 @@
 - **临时地形弹窗**：光标划过 Peak/Forest 时 `fe7game.py status` 的 `screen_type` 可能变成 `dialogue` 且 `cursor=null`；此时 `ch8_do.move_to/move_unit` 会在中途报 `cursor lost while stepping`。解决：用 `fe7game.py cursor-move --dx/--dy` 手动把光标移到 Plain（必要时按已知方向跟踪世界坐标），状态恢复 map 后再继续。不是游戏死机，也不要误按 A 选到别的菜单。
 - **Boss Yogi 的数字**：Lyn HP6、Mani Katti 对 HP25 Yogi = **Mt15×2 / Hit100 / Crit23**；Yogi = Mt14 / Hit23 / Axereaver。第一击 25→10，Yogi 反击 MISS，第二击 10→0。虽然本线用 Lyn 打赢了，但若被 23% 反击命中，6 HP 的 Lyn 会倒；这条赌局是这次重打最后一个悬着的骰子。
 - **下一个目标**：Chapter 9: A Grim Reunion，Turn 1 起点，Seize gate，10 人满血。检查点 `saves/states/ch9_retry_01_turn1_start.sav`。
+
+### Chapter 9 复盘（2026-12-18 19:02，11/11 全员存活通关）
+
+- **正式时间魔法 5 次全部用尽**：#4 回 Turn 6 救 Erk（改让他退到 (0,10)）；#5 回 Turn 8 救 Florina（改让 Florina+Kent 飞回 (0,10)）。另有一些同回合侦察/菜单回退，不计入正式时间魔法。
+- **Rescue 是最强的“保命”**：Dorcas Aid13>Con9 背 2 HP Sain；Florina Aid16>Con9 背 9 HP Kent；Lyn Aid12>Con4 背 8 HP Serra。骑乘单位 Rescue 后会进入 **Canto 剩余移动**：光标/状态识别会失灵；按 B 退出选择，再用**固定方向键位移**走到目标邻格，按 A，出现 `Wait` 后再按 A。不能把骑乘单位直接放在目标格为无效。
+- **不要盲目按 B**：在普通地图上 B 可能开地图菜单/Config；一连串 B 会打开 “Do you want to quit? Yes/No”。遇到未知界面先看截图/status，别连按。无效移动后按 B 取消即可，光标回到角色；但别用 `move_unit` 的错误重试循环。
+- **光标瞄准要用截图核对蓝格**：蓝色=可达；橙色/红色不可达。碰到不可达格按 A 无效果；把光标退到蓝色再按 A。菜单 OCR 可能漏字/多字（例如 `Drop` 被漏掉、`Take` 混入），**看截图确认光标所在项**是最稳的；用 Down×N 前先数清真实项。
+- **Vulnerary**：FE7 里回复约 10 HP。Lyn 2→12 后 Iron lance (Mt9, Hit58) 再也无法一击带走她；Dorcas 1→11 撑过了清场回合。
+- **地形陷阱**：山顶黄城堡 (7,6)=Peak、(7,5)=Fort；右侧黄建筑 (14,7)=Fort；紫顶建筑大部分“--”墙格，**真正 Seize gate 在 (17,13)（Gate DEF2 AVO20）**，必须从南侧 (17,14) 走上去，Lyn 会在菜单看见 **Seize** 第一项。
+- **弓手对射安全**：Wil 3,8 对 (3,6) 18 HP 用 Iron bow：Mt10×2 Hit97；Wallace 2,8 对 (2,7) 18 HP：Mt19 Hit97。先清近处两名弓手，才救下 1 HP 的 Dorcas 和背上的 Sain。
+- **不要把“跳过对白”变成“跳过敌方阶段”**：在剧情对白后敌方阶段会继续；连按 A 会打完整个敌方回合（Erk 因此阵亡，引出 #4）。

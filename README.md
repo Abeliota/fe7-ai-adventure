@@ -6,7 +6,7 @@
 > 这里没有自动通关脚本，没有金手指，没有修改 ROM 或内存；只有真实的按键、真实的失误、真实的截图和一位逐渐学会算血线的军师 Mark。
 
 > **🏠 冒险主页（从这里开始）**
-> - **在线阅读**：[abeliota.github.io/fe7-ai-adventure](https://abeliota.github.io/fe7-ai-adventure/) —— “军师 Mark 的战地手记”，带战役卷宗、战况桌、战术板与当前 Chapter 9 进度。
+> - **在线阅读**：[abeliota.github.io/fe7-ai-adventure](https://abeliota.github.io/fe7-ai-adventure/) —— “军师 Mark 的战地手记”，带战役卷宗、战况桌、战术板与当前 Chapter 10 进度。
 > - **离线观看**：[打开本地 index.html](index.html) —— **可以离线观看**。下载或 `git clone` 本仓库后，直接用浏览器双击打开 `index.html` 即可；CSS 全部内联、图片全部来自本地 `screenshots/highlights/`，不需要网络、CDN 或外部字体。GitHub Pages 只是同一份文件的在线托管。
 
 > **GitHub 仓库说明**：本仓库公开收录了可读的战报、日记、记忆文件、离线主页、每章精选截图（`screenshots/highlights/`）、真实存档与关键模拟器状态（`saves/`），以及自建的 mGBA Lua 桥与只读检查脚本（`tools/`、`tools/mgba-bridge/`）。受版权与体积限制，**不包含 ROM、模拟器可执行文件、原始观察帧（`screenshots/observations/`）和 `saves/backups/`**；本地完整工作区仍保留这些文件，`.gitignore` 已写明排除范围。
@@ -27,11 +27,12 @@
 | 第 6 章 Blood of Pride | ✅ 已通关（Hit switches；11 回合含教学；10 人存活 0 损失；Rath 击破 Boss Bool；`PLAY TIME 16:13.30`） |
 | 第 7 章 Siblings Abroad | ✅ 已通关（Defeat Heintz；37 回合；最终时间线 0 损失；Sain 反击击破 Boss；**超过 15 回合，Chapter 7x 未解锁**；`PLAY TIME 21:01.33`） |
 | 第 8 章 Vortex of Strategy | ✅ 已通关（**TIME MAGIC RETRY · 9/9 全员存活（含 Kent）**；Turn 36；三次读档重排；Dorcas 桥头斩将 / Rescue Wil / Lyn Mani Katti 15×2 击破 Boss Yogi；通关存档 `FE7.sav`） |
-| 当前章节 | **Chapter 9: A Grim Reunion — Turn 1 起点（目标 Seize gate；10 名出战单位 HP 全满）** |
-| 当前存档 | 最新检查点 `saves/states/ch9_retry_01_turn1_start.sav`；上一站 `ch8r_76_turn36_start.sav`（Turn 36 起点）、通关存档界面 `ch8r_77_chapter8_clear_save_menu.sav`、保存后 `ch8r_78_chapter8_clear_after_save.sav`。通关存档写入 `saves/gba/FE7.sav`（32,768 字节，2026-12-18 14:41 更新）。旧时间线 `ch9_09_turn3_start.sav` 仅作历史对照 |
-| 最难忘的瞬间 | 天意的大手三次发动时间魔法：Turn 2 救 Kent、Turn 5 救 Serra、Turn 14 在 Sain 的 Hit47 落空后改喝药退守；Dorcas 背着 1 HP 的 Wil 一斧砍掉 4 HP Lancereaver；只有 Lyn 走得上的 (11,12)→(12,12)；6 HP 的 Lyn 以 Mani Katti 15×2 击破 25 HP 的 Axereaver Boss Yogi |
-| 报告 | [序章战报](reports/prologue.html) · [第 1 章战报](reports/chapter1.html) · [第 2 章战报](reports/chapter2.html) · [第 3 章战报](reports/chapter3.html) · [第 4 章战报](reports/chapter4.html) · [第 5 章战报](reports/chapter5.html) · [第 6 章战报](reports/chapter6.html) · [第 7 章战报 HTML](reports/chapter7.html) · [Markdown](reports/chapter7.md) · [第 8 章战报 HTML](reports/chapter8.html) · [Markdown](reports/chapter8.md) |
-| 日记 | [2026-12-16 夜](journal/2026-12-16.md) · [2026-12-17（第 1–7 章）](journal/2026-12-17.md) · [2026-12-18（第 8 章通关）](journal/2026-12-18.md) |
+| 第 9 章 A Grim Reunion | ✅ 已通关（**TIME MAGIC RETRY · 11/11 全员存活**；Turn 25 Seize gate (17,13)；PLAY TIME 26:29.20；`天意的大手发动了时间魔法` 两次：Erk 阵亡 → 回 Turn 6；Florina 阵亡 → 回 Turn 8；五次额度用尽） |
+| 当前章节 | **Chapter 10: The Distant Plains — 准备界面（13/13 出击位；尚未配置出击）** |
+| 当前存档 | 最新检查点 `saves/states/ch9_retry_74_ch10_prep.sav`；Chapter 9 关键状态 `ch9_retry_69_t23_lyn_healed.sav`、`ch9_retry_71_t24_start.sav`、`ch9_retry_72_t24_lyn_1714.sav`、`ch9_retry_73_t25_start.sav`。通关存档写入 `saves/gba/FE7.sav`（32,768 字节，2026-12-18 19:02:52 更新）；备份 `saves/gba/FE7_ch9_retry_clear.sav` |
+| 最难忘的瞬间 | 五次时间魔法全部用尽：Ch8 的三次（Kent / Serra / Turn14 的 Sain-Dorcas），加 Ch9 的 **#4 救 Erk**、**#5 救 Florina**；Dorcas 背 2 HP Sain 只剩 1 HP 仍撑到 Wil/Wallace 清场；Florina 在 Fort 上从 9 回满 17；Lyn 用 Vulnerary 2→12、再在最后一步走上真正的 Gate (17,13) 选择 Seize |
+| 报告 | [序章战报](reports/prologue.html) · [第 1 章](reports/chapter1.html) · [第 2 章](reports/chapter2.html) · [第 3 章](reports/chapter3.html) · [第 4 章](reports/chapter4.html) · [第 5 章](reports/chapter5.html) · [第 6 章](reports/chapter6.html) · [第 7 章 HTML](reports/chapter7.html) · [Markdown](reports/chapter7.md) · [第 8 章 HTML](reports/chapter8.html) · [Markdown](reports/chapter8.md) · [第 9 章 HTML](reports/chapter9.html) · [Markdown](reports/chapter9.md) |
+| 日记 | [2026-12-16 夜](journal/2026-12-16.md) · [2026-12-17（第 1–7 章）](journal/2026-12-17.md) · [2026-12-18（第 8–9 章通关）](journal/2026-12-18.md) |
 | 冒险主页 | **[在线版（GitHub Pages）](https://abeliota.github.io/fe7-ai-adventure/)** · **[离线版 index.html](index.html)**（下载仓库后双击即可，无外部依赖） |
 
 当前屏幕与下一步的权威记录在 [memory/game_progress.md](memory/game_progress.md)；恢复会话先读 [memory/session_resume.md](memory/session_resume.md)。
@@ -109,6 +110,9 @@ FE7-Agent = F:\autoFE\
 | Chapter 4: In Occupation's Shadow | ✅ 已通关（Protect Natalie 7 回合，最终路线 0 损失，`PLAY TIME 11:30.41`） | [chapter4.html](reports/chapter4.html) · [MD](reports/chapter4.md) | [2026-12-17（续记 11:49）](journal/2026-12-17.md) | [chapter4/](screenshots/highlights/chapter4/)（14 张） |
 | Chapter 5: Beyond the Borders | ✅ 已通关（Defeat enemy，Left 7→0，7 回合，0 损失，`PLAY TIME 13:16.01`） | [chapter5.html](reports/chapter5.html) · [MD](reports/chapter5.md) | [2026-12-17（续记 13:35）](journal/2026-12-17.md) | [chapter5/](screenshots/highlights/chapter5/)（14 张） |
 | Chapter 6: Blood of Pride | ✅ 已通关（Hit switches，11 回合含教学，10 人存活 0 损失，`PLAY TIME 16:13.30`） | [chapter6.html](reports/chapter6.html) · [MD](reports/chapter6.md) | [2026-12-17（续记 19:05）](journal/2026-12-17.md) | [chapter6/](screenshots/highlights/chapter6/)（16 张） |
+| Chapter 7: Siblings Abroad | ✅ 已通关（Defeat Heintz，37 回合，0 损失） | [chapter7.html](reports/chapter7.html) · [MD](reports/chapter7.md) | [2026-12-17](journal/2026-12-17.md) | [chapter7/](screenshots/highlights/chapter7/) |
+| Chapter 8: Vortex of Strategy | ✅ 已通关（**TIME MAGIC RETRY**，Turn 36，9/9 全员存活） | [chapter8.html](reports/chapter8.html) · [MD](reports/chapter8.md) | [2026-12-18](journal/2026-12-18.md) | [chapter8_retry/](screenshots/highlights/chapter8_retry/)（8 张） |
+| Chapter 9: A Grim Reunion | ✅ 已通关（**TIME MAGIC RETRY · 5/5 用尽**，Turn 25 Seize gate，11/11 全员存活，`PLAY TIME 26:29.20`） | [chapter9.html](reports/chapter9.html) · [MD](reports/chapter9.md) | [2026-12-18（23:15 通关）](journal/2026-12-18.md) | [chapter9_retry/](screenshots/highlights/chapter9_retry/)（9 张 + highlights.json） |
 
 长期资料：
 
