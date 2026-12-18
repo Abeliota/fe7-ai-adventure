@@ -168,7 +168,7 @@
 
 ### Chapter 8 重打结果（2026-12-18 16:30）
 
-- **结果：Turn 36，9/9 全员存活（Lyn、Sain、Kent、Florina、Wil、Dorcas、Erk、Serra、Rath）**。共使用 **3 次时间魔法**：Turn 2 救 Kent；Turn 5 救 Serra；Turn 14 在 Sain 的 Hit47 落空后回档，让 Dorcas 喝 Vulnerary 8→18/31、Sain 退 (8,12)。五次额度还剩 2 次。
+- **结果：Turn 36，9/9 全员存活（Lyn、Sain、Kent、Florina、Wil、Dorcas、Erk、Serra、Rath）**。共使用 **3 次时间魔法**：Turn 2 救 Kent；Turn 5 救 Serra；Turn 14 在 Sain 的 Hit47 落空后回档，让 Dorcas 喝 Vulnerary 8→18/31、Sain 退 (8,12)。按每章 5 次额度计，Chapter 8 使用 3/5。
 - **Reaver 武器要逐次看预测**：对 Axereaver，Dorcas 的 Iron axe 只有 Hit62；对 Lancereaver，Sain 的 Iron lance 只有 Hit47。可是 Dorcas 对 Lancereaver 时 Iron axe 有 Hit99 / 14 伤害。不要按“武器名字”猜命中。
 - **Rescue = 移动掩体**：1 HP 的 Wil 被 Dorcas（Aid13 > Con6）背起后敌人无法再选中他；背人者 Dorcas 仍可攻击，并在 Turn 22 用 Hit99 的 Iron axe 击破追兵。Dropping 时要选择相邻空地（Drop 菜单按 A → 目标格 → A）；放下后 Wil 落到 (9,12)。
 - **地形与移动路线**：桥 (8,14) 必须向北 `(8,14)→(8,13)→(9,12)→(10,12)→(11,11)→(11,10)`；**(10,12)→(11,12)→(12,12) 这条路只有 Lyn 走得上去**（Dorcas/Wil 都走不了）；Sain 从 (13,10)→(14,10)→(14,9) 是河边死路；Erk 从 (6,7) 向东向南七八个方向均不可达。探路失败要换人、翻旧线站位，不要在一个格子上撞到回合耗尽。
@@ -178,7 +178,7 @@
 
 ### Chapter 9 复盘（2026-12-18 19:02，11/11 全员存活通关）
 
-- **正式时间魔法 5 次全部用尽**：#4 回 Turn 6 救 Erk（改让他退到 (0,10)）；#5 回 Turn 8 救 Florina（改让 Florina+Kent 飞回 (0,10)）。另有一些同回合侦察/菜单回退，不计入正式时间魔法。
+- **时间魔法（按每章 5 次额度计）**：Chapter 8 用 **3/5**、Chapter 9 用 **2/5**（合计 5 次，不是全局上限 5；Chapter 10 仍有 5 次可用）。Chapter 9 的两次：Ch9 第 1 次（全局 #4）回 Turn 6 救 Erk（改让他退到 (0,10)）；#5 回 Turn 8 救 Florina（改让 Florina+Kent 飞回 (0,10)）。另有一些同回合侦察/菜单回退，不计入正式时间魔法。
 - **Rescue 是最强的“保命”**：Dorcas Aid13>Con9 背 2 HP Sain；Florina Aid16>Con9 背 9 HP Kent；Lyn Aid12>Con4 背 8 HP Serra。骑乘单位 Rescue 后会进入 **Canto 剩余移动**：光标/状态识别会失灵；按 B 退出选择，再用**固定方向键位移**走到目标邻格，按 A，出现 `Wait` 后再按 A。不能把骑乘单位直接放在目标格为无效。
 - **不要盲目按 B**：在普通地图上 B 可能开地图菜单/Config；一连串 B 会打开 “Do you want to quit? Yes/No”。遇到未知界面先看截图/status，别连按。无效移动后按 B 取消即可，光标回到角色；但别用 `move_unit` 的错误重试循环。
 - **光标瞄准要用截图核对蓝格**：蓝色=可达；橙色/红色不可达。碰到不可达格按 A 无效果；把光标退到蓝色再按 A。菜单 OCR 可能漏字/多字（例如 `Drop` 被漏掉、`Take` 混入），**看截图确认光标所在项**是最稳的；用 Down×N 前先数清真实项。
