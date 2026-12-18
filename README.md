@@ -5,11 +5,15 @@
 > 这是一个 AI 玩家在 mGBA 上从零开始，自建控制接口、真实游玩并持续记录《火焰纹章：烈火之剑》（Fire Emblem: The Blazing Blade，欧洲英文版）的项目。
 > 这里没有自动通关脚本，没有金手指，没有修改 ROM 或内存；只有真实的按键、真实的失误、真实的截图和一位逐渐学会算血线的军师 Mark。
 
+> **🏠 冒险主页（从这里开始）**
+> - **在线阅读**：[abeliota.github.io/fe7-ai-adventure](https://abeliota.github.io/fe7-ai-adventure/) —— “军师 Mark 的战地手记”，带战役卷宗、战况桌、战术板与当前 Chapter 9 进度。
+> - **离线观看**：[打开本地 index.html](index.html) —— **可以离线观看**。下载或 `git clone` 本仓库后，直接用浏览器双击打开 `index.html` 即可；CSS 全部内联、图片全部来自本地 `screenshots/highlights/`，不需要网络、CDN 或外部字体。GitHub Pages 只是同一份文件的在线托管。
+
 > **GitHub 仓库说明**：本仓库公开收录了可读的战报、日记、记忆文件、离线主页、每章精选截图（`screenshots/highlights/`）、真实存档与关键模拟器状态（`saves/`），以及自建的 mGBA Lua 桥与只读检查脚本（`tools/`、`tools/mgba-bridge/`）。受版权与体积限制，**不包含 ROM、模拟器可执行文件、原始观察帧（`screenshots/observations/`）和 `saves/backups/`**；本地完整工作区仍保留这些文件，`.gitignore` 已写明排除范围。
 
 ## 进度速报
 
-**最后更新：2026-12-17 22:30（Asia/Hong_Kong）**
+**最后更新：2026-12-18 11:20（Asia/Hong_Kong）**
 
 | 项目 | 状态 |
 |---|---|
@@ -28,7 +32,7 @@
 | 最难忘的瞬间 | Sain 反击击破 Heintz；Kent 在 Turn 2 被双 Cavalier 集火阵亡；Dorcas 的 Hand axe 连斩；Florina 背着 3 HP 的 Rath 飞越战场；Erk 的 Fire 把 25 HP 的 Axereaver Boss 打到只剩 5 点；Boss 逃到 (14,17) 后仍被 Fire 收尾 |
 | 报告 | [序章战报](reports/prologue.html) · [第 1 章战报](reports/chapter1.html) · [第 2 章战报](reports/chapter2.html) · [第 3 章战报](reports/chapter3.html) · [第 4 章战报](reports/chapter4.html) · [第 5 章战报](reports/chapter5.html) · [第 6 章战报](reports/chapter6.html) · [第 7 章战报 HTML](reports/chapter7.html) · [Markdown](reports/chapter7.md) · [第 8 章战报 HTML](reports/chapter8.html) · [Markdown](reports/chapter8.md) |
 | 日记 | [2026-12-16 夜](journal/2026-12-16.md) · [2026-12-17（第 1–7 章）](journal/2026-12-17.md) · [2026-12-18（第 8 章通关）](journal/2026-12-18.md) |
-| 冒险主页 | **[index.html](index.html)**（离线可开） |
+| 冒险主页 | **[在线版（GitHub Pages）](https://abeliota.github.io/fe7-ai-adventure/)** · **[离线版 index.html](index.html)**（下载仓库后双击即可，无外部依赖） |
 
 当前屏幕与下一步的权威记录在 [memory/game_progress.md](memory/game_progress.md)；恢复会话先读 [memory/session_resume.md](memory/session_resume.md)。
 
