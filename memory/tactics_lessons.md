@@ -154,3 +154,13 @@
 - 真实存档：`saves/gba/FE7.sav`（2026-12-18 02:11:17，32768 B）；副本 `saves/gba/FE7_ch8_clear.sav`；下一章准备画面：`saves/states/ch9_01_preparations.sav`（Chapter 9: A Grim Reunion，目标 Seize gate）。
 - 过关时存活：Lyn HP6/20、Sain HP9/22、Florina HP18/18、Wil HP22/22、Dorcas HP30/31、Erk HP1/18、Serra HP7/17、Rath HP3/26；Kent 阵亡（Turn 2 被两名 Cavalier 集火）。
 - 相关文件：`reports/chapter8.md`、`reports/chapter8.html`、`screenshots/highlights/chapter8/`（8 图 + highlights.json）、`journal/2026-12-18.md`。
+
+---
+
+## 玩家原则：无损优先，三次止损（2026-12-18 由玩家明确）
+
+- **最佳状态是无损通关**：只要还有现实可行的无损时间线，就先争取全员存活；不为“打得快”或“省事”轻易接受阵亡。
+- **但读档不是无限的**：针对同一个必死/高损局面，认真重排尝试 **三次**；如果三次后仍找不到可接受的无损走法，就接受这一条时间线里的必要牺牲，继续把章节打完。不要为了一个已证明过不去的无损执念无限回档，也不要把已经付出的尝试变成沉没成本。
+- **记录牺牲，继续前进**：若接受阵亡，在战报/日记里写清楚是谁、在哪一回合、为什么三次重排仍无法避免；随后优先保住其余队员、完成当前章节目标并重新评估后续阵容。
+- **适用范围**：适用于关键阵亡或不可避免的损失；不是“随便死人也行”。能救则救，实在救不了才止损。
+- **既有实践对照**：Chapter 8 的 Kent 在 Turn 2 敌方阶段被两名 Cavalier 集火；多次重排/重开仍未找到无损线，最终接受这一阵亡并以 8 人完成 Turn 43 通关。之后仍以无损为优先目标继续 Chapter 9。 
