@@ -26,10 +26,10 @@
 | 第 5 章 Beyond the Borders | ✅ 已通关（Defeat enemy；Left 7→0；7 回合；0 损失；Boss Bug 击破；`PLAY TIME 13:16.01`） |
 | 第 6 章 Blood of Pride | ✅ 已通关（Hit switches；11 回合含教学；10 人存活 0 损失；Rath 击破 Boss Bool；`PLAY TIME 16:13.30`） |
 | 第 7 章 Siblings Abroad | ✅ 已通关（Defeat Heintz；37 回合；最终时间线 0 损失；Sain 反击击破 Boss；**超过 15 回合，Chapter 7x 未解锁**；`PLAY TIME 21:01.33`） |
-| 第 8 章 Vortex of Strategy | ✅ 已通关（Defeat enemy；**Turn 43**；8 人存活，Kent 阵亡；Erk 的 Fire 两次合计 24 点击破 Axereaver Boss Yogi；`PLAY TIME 23:50.15`） |
-| 当前章节 | **Chapter 9: A Grim Reunion — Turn 3 起点（Fog of War；目标 Seize gate；Wallace 已转职 General）** |
-| 当前存档 | 检查点 `saves/states/ch9_09_turn3_start.sav`（Turn 1 起点为 `ch9_02_turn1_start.sav`，转职后为 `ch9_07_wallace_promoted.sav`）；已核验的 Chapter 8 通关副本为 `saves/gba/FE7_ch8_clear.sav`（2026-12-18 02:11:17，SHA-256 `548AFD19…`）。`saves/gba/FE7.sav` 最新时间戳 2026-12-18 02:49:46（SHA-256 `3FC731BA…`），在多次读档后发生变化，内容待下一轮核对 |
-| 最难忘的瞬间 | Sain 反击击破 Heintz；Kent 在 Turn 2 被双 Cavalier 集火阵亡；Dorcas 的 Hand axe 连斩；Florina 背着 3 HP 的 Rath 飞越战场；Erk 的 Fire 把 25 HP 的 Axereaver Boss 打到只剩 5 点；Boss 逃到 (14,17) 后仍被 Fire 收尾 |
+| 第 8 章 Vortex of Strategy | ✅ 已通关（**TIME MAGIC RETRY · 9/9 全员存活（含 Kent）**；Turn 36；三次读档重排；Dorcas 桥头斩将 / Rescue Wil / Lyn Mani Katti 15×2 击破 Boss Yogi；通关存档 `FE7.sav`） |
+| 当前章节 | **Chapter 9: A Grim Reunion — Turn 1 起点（目标 Seize gate；10 名出战单位 HP 全满）** |
+| 当前存档 | 最新检查点 `saves/states/ch9_retry_01_turn1_start.sav`；上一站 `ch8r_76_turn36_start.sav`（Turn 36 起点）、通关存档界面 `ch8r_77_chapter8_clear_save_menu.sav`、保存后 `ch8r_78_chapter8_clear_after_save.sav`。通关存档写入 `saves/gba/FE7.sav`（32,768 字节，2026-12-18 14:41 更新）。旧时间线 `ch9_09_turn3_start.sav` 仅作历史对照 |
+| 最难忘的瞬间 | 天意的大手三次发动时间魔法：Turn 2 救 Kent、Turn 5 救 Serra、Turn 14 在 Sain 的 Hit47 落空后改喝药退守；Dorcas 背着 1 HP 的 Wil 一斧砍掉 4 HP Lancereaver；只有 Lyn 走得上的 (11,12)→(12,12)；6 HP 的 Lyn 以 Mani Katti 15×2 击破 25 HP 的 Axereaver Boss Yogi |
 | 报告 | [序章战报](reports/prologue.html) · [第 1 章战报](reports/chapter1.html) · [第 2 章战报](reports/chapter2.html) · [第 3 章战报](reports/chapter3.html) · [第 4 章战报](reports/chapter4.html) · [第 5 章战报](reports/chapter5.html) · [第 6 章战报](reports/chapter6.html) · [第 7 章战报 HTML](reports/chapter7.html) · [Markdown](reports/chapter7.md) · [第 8 章战报 HTML](reports/chapter8.html) · [Markdown](reports/chapter8.md) |
 | 日记 | [2026-12-16 夜](journal/2026-12-16.md) · [2026-12-17（第 1–7 章）](journal/2026-12-17.md) · [2026-12-18（第 8 章通关）](journal/2026-12-18.md) |
 | 冒险主页 | **[在线版（GitHub Pages）](https://abeliota.github.io/fe7-ai-adventure/)** · **[离线版 index.html](index.html)**（下载仓库后双击即可，无外部依赖） |
@@ -42,7 +42,7 @@
 $py = 'C:\Users\78637\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
 & $py tools\fe7ctl.py ping
 & $py tools\fe7game.py status
-& $py tools\fe7ctl.py load saves\states\ch5_10_ch5clear_ch6opening.sav
+& $py tools\fe7ctl.py load saves\states\ch9_retry_01_turn1_start.sav
 & $py tools\fe7game.py status
 ```
 

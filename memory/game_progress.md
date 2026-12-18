@@ -1,13 +1,13 @@
 # 游戏进度快照
 
-最后更新：2026-12-17 22:55（Asia/Hong_Kong）
+最后更新：2026-12-18 16:30（Asia/Hong_Kong）
 
 ## 当前位置
 
 - **模式**：Lyn's Story（琳篇，普通难度，欧洲英文版）
-- **已完成**：Prologue（Seize）；Chapter 1（Rout，3:15.39）；Chapter 2（Seize throne，7:35.19）；Chapter 3（Defeat enemy，Left 9→0，13 回合）；Chapter 4（Protect Natalie，7 回合，PLAY TIME 11:30.41）；Chapter 5（Defeat enemy，Left 7→0，7 回合，PLAY TIME 13:16.01）；Chapter 6: Blood of Pride（Hit switches，11 回合含教学，10 人存活 0 损失，PLAY TIME 16:13.30）；**Chapter 7: Siblings Abroad（Defeat Heintz，37 回合，最终时间线 0 损失，PLAY TIME 21:01.33）**。
-- **当前章节**：**Chapter 8: Vortex of Strategy — 进行中，Turn 3 玩家回合起点**（目标 Defeat enemy / Rout，14+4 敌人；无回合限制）。已完整结束 Turn 1–2；Turn 3 已清到只剩玩家行动，当前采用的时间线 **Kent 在 Turn 2 敌方阶段阵亡（HP22→0）**，是第 8 章的第一位阵亡者；其余 8 人存活。
-- **最新模拟器状态**：`saves/states/ch8_18_turn3_player_stable.sav`（Turn 3 玩家回合起点，干净；Kent 已阵亡，其余人未行动）；`ch8_15_turn2_mid.sav`（Turn 2 中段）、`ch8_09_turn2_start.sav`、`ch8_03_turn1_start.sav`、`ch7_82_ch8_preparations.sav` 等保留。
+- **已完成**：Prologue（Seize）；Chapter 1（Rout，3:15.39）；Chapter 2（Seize throne，7:35.19）；Chapter 3（Defeat enemy，Left 9→0，13 回合）；Chapter 4（Protect Natalie，7 回合，PLAY TIME 11:30.41）；Chapter 5（Defeat enemy，Left 7→0，7 回合，PLAY TIME 13:16.01）；Chapter 6: Blood of Pride（Hit switches，11 回合含教学，10 人存活 0 损失，PLAY TIME 16:13.30）；Chapter 7: Siblings Abroad（Defeat Heintz，37 回合，0 损失，PLAY TIME 21:01.33）；**Chapter 8: Vortex of Strategy — TIME MAGIC RETRY，Turn 36 通关，9/9 全员存活（含 Kent）**。
+- **当前章节**：**Chapter 9: A Grim Reunion — Turn 1 起点（player phase；目标 Seize gate；10 名出战单位满血）**。Chapter 8 旧线 Turn 43 / 8 人存活（Kent 阵亡）已被时间魔法改写：从 `ch8_09_turn2_start.sav` 重打，三次读档（Turn 2 救 Kent；Turn 5 救 Serra；Turn 14 放弃 Sain 的 47% 赌局、改喝药退守），最终 **Turn 36 全员无损通关**。
+- **最新模拟器状态**：`saves/states/ch9_retry_01_turn1_start.sav`（Chapter 9 Turn 1 起点，稳定地图）；`ch8r_76_turn36_start.sav`（Lyn 6/20 在 (12,12)，Left 2）；`ch8r_77_chapter8_clear_save_menu.sav`（通关存档界面）；`ch8r_78_chapter8_clear_after_save.sav`；`ch9_retry_00_prep.sav`。新时间线全套 `ch8r_*` 存档保留；旧线 `ch8_*` 与 `ch9_09_turn3_start.sav` 仅作历史对照。
 - **Chapter 7 游戏内存档**：saves/gba/FE7.sav 于 **2026-12-17 22:18:08** 更新（32,768 字节）；副本 saves/gba/FE7_ch7_clear.sav；SHA-256 E1E92BF39415EEB589BDBB15348994F18052CD23EF03E4967AFF5BE3803FBDB0；存档画面 Ch. 7: Siblings Abroad，PLAY TIME 21:01.33。
 - **Chapter 7 通关结果**：37 回合，Boss **Heintz**（Black Fang Shaman Lv5，HP22/22，Flux，固定 (7,10)）在 **Turn 37 敌方阶段被 Sain 的反击击破**（Sain 在 (7,11)，Iron sword 12 点；Boss 两次 Flux 均 miss；第一击后 Heintz 22→10）。普通敌人全部清除。最终时间线 **0 人阵亡、0 损失**；中途有两条失败支线里 Erk 两次阵亡（ch7_26、ch7_35），均已读档撤销并保留为反面教材。
 - **Chapter 7 最终存活队伍**：Lyn Lv6 EXP54 HP20/20；Sain Lv6 HP13/21 EXP63（MVP：击破 Brigand(14,3)、Shaman(9,10)，并在敌方阶段反击击破 Heintz）；Kent Lv5 HP6/22；Florina Lv1 HP6/17；Wil Lv4 HP22/22；Dorcas Lv4 HP30/30；Erk Lv2 EXP65 HP9/17；Serra Lv1 HP17/17；Nils Lv1 HP14/14；Lucius Lv3 HP16/18。Rath、Matthew 未上场。
@@ -236,3 +236,19 @@
 - 真实存档：`saves/gba/FE7.sav`（2026-12-18 02:11:17，32768 B）；副本 `saves/gba/FE7_ch8_clear.sav`；下一章准备画面：`saves/states/ch9_01_preparations.sav`（Chapter 9: A Grim Reunion，目标 Seize gate）。
 - 过关时存活：Lyn HP6/20、Sain HP9/22、Florina HP18/18、Wil HP22/22、Dorcas HP30/31、Erk HP1/18、Serra HP7/17、Rath HP3/26；Kent 阵亡（Turn 2 被两名 Cavalier 集火）。
 - 相关文件：`reports/chapter8.md`、`reports/chapter8.html`、`screenshots/highlights/chapter8/`（8 图 + highlights.json）、`journal/2026-12-18.md`。
+
+---
+
+## Chapter 8 无损重打结果（2026-12-18 16:30，最终采用）
+
+- **Chapter 8: Vortex of Strategy — CLEAR WITH 9/9 ALIVE**：Turn 36，Left 2→1→0。九人：Lyn、Sain、Kent、Florina、Wil、Dorcas、Erk、Serra、Rath，全部存活（Kent 也在）。
+- **天意的大手发动了时间魔法：3 次读档重排**：
+  1. Turn 2 起点（`ch8_09_turn2_start.sav`）：旧线 Kent 被两名 Cavalier 集火阵亡 → 重排 Kent 退 (5,2) Forest、Serra 退 (2,2)，九人进入 Turn 3。
+  2. Turn 5 起点（`ch8r_09_turn5_start.sav`）：Serra 留在 (3,6) 治疗后阵亡 → 重排 Serra 退 (2,3)，Turn 6 起点 9/9 存活。
+  3. Turn 14 起点（`ch8r_33_turn14_start.sav`）：Sain 的 Iron lance 对 4 HP 敌人 Hit47 落空，被反到 4 HP，Dorcas 只剩 8 HP → 重排 Dorcas 喝 Vulnerary 8→18/31，Sain 退 (8,12)；敌方阶段无人倒下。
+- **最终手**：Turn 35→36 敌方阶段 Lyn 在 (12,12) 被最后 Knight 的 Swordreaver 砍到 6/20，但 Mani Katti 反击击破它，Left 2→1。Turn 36 Lyn→(12,14)，对 Boss Yogi（HP25，Mt14，Hit23，Axereaver）：Mani Katti **Mt15×2 / Hit100 / Crit23**；第一击 25→10，Yogi 反击 MISS，第二击 10→0。
+- **Turn 36 存活状态**：Lyn 6/21（EXP38，升级到 HP 上限 21）、Sain 10/22、Kent 22/22、Florina 17/17、Wil 1/23、Dorcas 11/31、Erk 13/18、Serra 7/17、Rath 11/26。
+- **关键节点**：Turn 8 Wil 升级（HP 上限 23）；Turn 11 Wil 击破 Iron bow 敌人（Left 5→4）；Turn 13 Dorcas 桥头斩 Axereaver，升到 HP 上限 31（Left 4→3）；Turn 21 Dorcas Rescue 1 HP Wil；Turn 22 背着 Wil 的 Dorcas 击破 4 HP Lancereaver（Left 3→2）；Turn 26–35 Lyn 从 (1,4) 走到 (12,12)（只有她走得上 (11,12)/(12,12)）。
+- **存档**：`ch8r_76_turn36_start.sav`、`ch8r_77_chapter8_clear_save_menu.sav`、`ch8r_78_chapter8_clear_after_save.sav`；真实存档 `saves/gba/FE7.sav`（32768 字节，2026-12-18 14:41 更新）；下一章检查点 `saves/states/ch9_retry_01_turn1_start.sav`。
+- **文档**：`reports/chapter8.md` / `reports/chapter8.html` 已按新时间线重写；`screenshots/highlights/chapter8_retry/`（8 图 + highlights.json）；`journal/2026-12-18.md` 已追加第三节时间魔法与通关心得；主页 `index.html` 更新为 Chapter 8 无损通关 / Chapter 9 Turn 1。
+- **Chapter 9: A Grim Reunion — Turn 1 起点**：目标 Seize gate；10 人出战、HP 全满。Lyn(1,8)21/21；Sain(2,6)22/22；Kent(2,11)22/22；Florina(0,9)17/17；Wil(3,7)23/23；Dorcas(3,6)31/31；Erk(1,10)18/18；Serra(2,10)17/17；Rath(1,7)26/26；第十位 (3,9) HP18/18（需要下一步确认姓名）。已见敌人 (16,14)21、(18,14)21、(13,3)17、(10,9)20；地图比第 8 章宽。

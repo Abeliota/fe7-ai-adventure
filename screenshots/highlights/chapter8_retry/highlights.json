@@ -1,0 +1,16 @@
+{
+  "chapter": "Chapter 8: Vortex of Strategy — TIME MAGIC RETRY",
+  "result": "Turn 36 clear, 9/9 alive (Lyn, Sain, Kent, Florina, Wil, Dorcas, Erk, Serra, Rath)",
+  "time_magic_used": 3,
+  "source": "real mGBA screenshots, 2026-12-18",
+  "images": [
+    {"file": "ch8r_01_sain_vs_28.png", "turn": 7, "caption": "Sain at (1,8) Iron sword vs Cavalier at (2,8): 18x2, Hit88; kill, Left 10->9."},
+    {"file": "ch8r_02_dorcas_vs_815.png", "turn": 13, "caption": "Dorcas at (8,14) Iron axe vs Axereaver at (8,15) 7 HP; kill and level-up to max HP31."},
+    {"file": "ch8r_03_wil_vs_610.png", "turn": 11, "caption": "Wil at (4,10) Iron bow vs Iron bow enemy at (6,10): Hit92, dmg9; kill, level-up, Left 5->4."},
+    {"file": "ch8r_04_rescue_wil.png", "turn": 21, "caption": "Dorcas uses Rescue on 1 HP Wil at (9,12): Aid13 > Con6."},
+    {"file": "ch8r_05_dorcas_vs_912.png", "turn": 22, "caption": "Dorcas (carrying Wil) Iron axe vs Lancereaver at (9,12) 4 HP: Hit99, dmg14; Left 3->2."},
+    {"file": "ch8r_06_lyn_vs_boss.png", "turn": 36, "caption": "Lyn HP6 Mani Katti vs Boss Yogi HP25 Axereaver: Mt15x2, Hit100, Crit23; Yogi Mt14 Hit23."},
+    {"file": "ch8r_07_clear_save.png", "turn": 36, "caption": "Chapter 8 clear save screen: Ch. 8: Vortex of Strategy; saved to FE7.sav."},
+    {"file": "ch8r_08_ch9_turn1.png", "turn": "Ch9 T1", "caption": "Chapter 9: A Grim Reunion, Turn 1 map: Seize gate; Lyn HP21/21; 10 units full HP."}
+  ]
+}
