@@ -1,0 +1,62 @@
+{
+  "chapter": "Prologue: A Girl from the Plains",
+  "report": "reports/prologue.html",
+  "journal": "journal/2026-12-16.md",
+  "note": "All images are native 240x160 PNG screenshots taken from the running mGBA 0.10.5 instance through emu:screenshot(). No generated or edited substitute images are used.",
+  "items": [
+    {
+      "file": "01_lyn_finds_mark.png",
+      "characters": ["Lyn", "Mark"],
+      "event": "琳在萨卡草原上唤醒失去记忆的军师，自我介绍：『I am Lyn, of the Lorca tribe. You're safe now.』",
+      "why": "整个冒险的第一句关键对白。一个独自流浪的少女先向陌生人保证安全，这很琳。"
+    },
+    {
+      "file": "02_mark_odd_name.png",
+      "characters": ["Lyn", "Mark"],
+      "event": "琳得知军师名为 Mark，忍不住说这个名字听起来很奇怪。",
+      "why": "严肃开场里的第一处轻松吐槽；也定下了两人从一开始就有点没大没小的相处方式。"
+    },
+    {
+      "file": "03_forecast_first_brigand.png",
+      "characters": ["Lyn", "Brigand"],
+      "event": "对第一名山贼的战斗预测：Lyn HP 16、攻击两次、命中 100、会心 3；山贼 HP 20、攻击力 10、命中 39、会心 0。",
+      "why": "第一次学着读战斗预测。数值看起来稳，但山贼的 10 点反击伤害正埋着风险。"
+    },
+    {
+      "file": "04_battle_vs_first_brigand.png",
+      "characters": ["Lyn", "Brigand"],
+      "event": "首次战斗动画开场：山贼已被第一剑打到 13 HP；Lyn 面板 DMG 7、HIT 100、CRT 3。",
+      "why": "这是琳作为剑士的第一战，也是后来那记 3% 会心的现场背景。"
+    },
+    {
+      "file": "05_first_victory.png",
+      "characters": ["Lyn"],
+      "event": "第一场战斗结束画面：『Victory!』，山贼从地图上消失。",
+      "why": "从数值看，第二剑若不暴击只会把山贼打到 6 HP；他却在画面外倒下了——这是一次真实的低概率会心，也是本序章最幸运的意外。"
+    },
+    {
+      "file": "06_lyn_injured_need_vulnerary.png",
+      "characters": ["Lyn"],
+      "event": "战后的琳承认自己受伤了：『But I've been injured. I have need of a vulnerary...』",
+      "why": "胜利不等于无伤。HP 只剩 6 的事实让刚才的冒险立刻有了代价，也把伤药系统自然带进故事。"
+    },
+    {
+      "file": "07_thank_you_mark.png",
+      "characters": ["Lyn", "Mark"],
+      "event": "在军师指导下使用伤药后，琳笑着说：『Thank you, Mark!』",
+      "why": "第一次感到“军师”这个位置不是摆设：我只负责指出该用药的时机，而信任是由这一句谢谢具体化的。"
+    },
+    {
+      "file": "08_batta_forecast.png",
+      "characters": ["Lyn", "Batta"],
+      "event": "面对山贼头目 Batta the Beast 的战斗预测：Batta HP 21、Mt 10、Hit 40；Lyn HP 16、攻击两次、Hit 93、Crit 1。",
+      "why": "序章 BOSS 战的预测画面。敌人血更厚、命中更低，但 10 点伤害仍足以把 16 HP 的琳打到濒死——这张图就是决断前的最后一秒。"
+    },
+    {
+      "file": "09_lyn_inventory.png",
+      "characters": ["Lyn"],
+      "event": "首战后的琳的物品栏：铁剑剩余 43 次耐久，两瓶伤药各 3 次；当前 Atk 9、Hit 106、Avoid 23。",
+      "why": "记录了首战后的家底：铁剑显示 43/46，两瓶伤药各 3 次是接下来面对 Batta 的底气；战前初始耐久未核对。"
+    }
+  ]
+}

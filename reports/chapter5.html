@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第五章战报｜Beyond the Borders · 火焰纹章：烈火之剑</title>
+<style>
+  :root{
+    --ink:#141923; --ink-2:#1c2431; --paper:#f3ecd9; --paper-2:#e9dfc4;
+    --gold:#d8aa55; --gold-2:#f2d58b; --ember:#b7472d; --sea:#2f6f73;
+    --line:rgba(216,170,85,.35); --muted:#aeb7c4;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--paper); background:
+      radial-gradient(circle at 12% 0%, rgba(183,71,45,.16), transparent 32rem),
+      radial-gradient(circle at 88% 8%, rgba(47,111,115,.18), transparent 30rem),
+      var(--ink);
+    font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif;
+    line-height:1.85; letter-spacing:.015em;
+  }
+  body::before{
+    content:""; position:fixed; inset:0; pointer-events:none; opacity:.05; z-index:0;
+    background-image:linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px);
+    background-size:4px 4px;
+  }
+  a{color:var(--gold-2); text-underline-offset:4px}
+  a:hover{color:#fff}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 24px; position:relative; z-index:1}
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:18px 0; border-bottom:1px solid var(--line); font-size:.9rem;
+  }
+  .brand{display:flex; align-items:center; gap:10px; color:var(--paper); text-decoration:none; font-weight:700; letter-spacing:.08em}
+  .brand .sigil{display:inline-grid; place-items:center; width:28px; height:28px; border:1px solid var(--gold); color:var(--gold); font-family:Georgia,serif}
+  .topbar nav{display:flex; gap:18px; flex-wrap:wrap}
+  .topbar nav a{text-decoration:none; color:var(--muted); font-size:.86rem}
+  .topbar nav a:hover{color:var(--gold-2)}
+  header.chapter{padding:72px 0 44px; position:relative}
+  .eyebrow{color:var(--gold); letter-spacing:.28em; text-transform:uppercase; font-size:.76rem; font-weight:700}
+  h1{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Times New Roman",serif; font-weight:900; font-size:clamp(2.2rem,5.6vw,4.6rem); line-height:1.06; margin:.4em 0 .25em; letter-spacing:.01em}
+  h1 small{display:block; font-family:Georgia,"Times New Roman",serif; font-size:.38em; color:var(--gold-2); letter-spacing:.06em; font-weight:400; margin-top:.6em}
+  .lede{max-width:76ch; color:#d9d6c9; font-size:1.05rem}
+  .meta-row{display:flex; gap:10px; flex-wrap:wrap; margin:24px 0 0}
+  .pill{border:1px solid var(--line); border-radius:999px; padding:5px 13px; font-size:.78rem; color:#dfe5ea; background:rgba(255,255,255,.025)}
+  .pill.gold{border-color:rgba(216,170,85,.65); color:var(--gold-2)}
+  .pill.red{border-color:rgba(183,71,45,.7); color:#f3b8a2}
+  .hero-figure{margin:28px 0 0; border:1px solid var(--line); background:#0d1118; padding:12px; box-shadow:0 22px 60px rgba(0,0,0,.35)}
+  .hero-figure .screen{background:#000; display:flex; justify-content:center}
+  .hero-figure img{display:block; width:100%; max-width:960px; height:auto; image-rendering:pixelated}
+  figcaption{color:var(--muted); font-size:.83rem; padding:11px 4px 0; line-height:1.6}
+  figcaption b{color:var(--gold-2); font-weight:600}
+  main{padding-bottom:90px}
+  section{padding:52px 0 8px; border-top:1px solid rgba(216,170,85,.18)}
+  section:first-of-type{border-top:0}
+  h2{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif; font-size:clamp(1.55rem,3vw,2.25rem); margin:0 0 20px; line-height:1.25}
+  h2 .num{font-family:Georgia,serif; color:var(--ember); font-weight:400; margin-right:.45em}
+  h3{font-size:1.12rem; color:var(--gold-2); margin:34px 0 8px; letter-spacing:.03em}
+  p{margin:.6em 0 1em}
+  .dropcap::first-letter{float:left; font-family:Georgia,"Times New Roman",serif; font-size:3.5em; line-height:.84; padding:.08em .14em 0 0; color:var(--gold)}
+  .grid-2{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px}
+  .grid-3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px}
+  .card{border:1px solid var(--line); background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012)); padding:20px 22px; border-radius:3px}
+  .card h3{margin-top:0}
+  .card.compact{padding:16px 18px}
+  .archive{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line)}
+  .archive div{background:#171e29; padding:16px 18px}
+  .archive dt{color:var(--gold); font-size:.76rem; letter-spacing:.12em; margin-bottom:5px}
+  .archive dd{margin:0; font-size:.98rem; color:#ecf0f4}
+  table{width:100%; border-collapse:collapse; margin:16px 0 22px; font-size:.94rem}
+  th,td{padding:10px 12px; border-bottom:1px solid rgba(216,170,85,.22); text-align:left; vertical-align:top}
+  th{color:var(--gold-2); font-weight:600; font-size:.82rem; letter-spacing:.06em; background:rgba(216,170,85,.06)}
+  td.num,th.num{text-align:right; font-variant-numeric:tabular-nums}
+  tr.hl td{background:rgba(183,71,45,.13)}
+  .forecast th:not(:first-child),.forecast td:not(:first-child){text-align:right}
+  .callout{border-left:3px solid var(--gold); background:rgba(216,170,85,.07); padding:18px 22px; margin:24px 0; color:#eee4cc}
+  .callout.warn{border-left-color:var(--ember); background:rgba(183,71,45,.09)}
+  .callout strong{color:var(--gold-2)}
+  blockquote{margin:20px 0; padding:16px 22px; border-left:2px solid var(--ember); background:rgba(0,0,0,.2); font-family:Georgia,"Times New Roman",serif; font-size:1.08rem; color:#f5e9cb}
+  blockquote p{margin:.2em 0}
+  .speaker{display:block; font-family:"Microsoft YaHei",sans-serif; font-size:.74rem; letter-spacing:.12em; color:var(--gold); margin-bottom:7px}
+  figure.still{margin:26px 0 30px; border:1px solid var(--line); background:#0e131b; padding:10px}
+  figure.still img{display:block; width:100%; max-width:720px; height:auto; margin:0 auto; image-rendering:pixelated; background:#000}
+  .timeline{position:relative; margin-top:24px}
+  .timeline::before{content:""; position:absolute; left:8px; top:8px; bottom:10px; width:1px; background:var(--line)}
+  .beat{position:relative; padding-left:34px; margin:0 0 34px}
+  .beat::before{content:""; position:absolute; left:3px; top:9px; width:11px; height:11px; border:1px solid var(--gold); background:var(--ink); transform:rotate(45deg)}
+  .beat .tag{display:inline-block; font-size:.72rem; letter-spacing:.15em; color:var(--ember); font-weight:700; margin-bottom:4px}
+  .gallery{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:22px}
+  .gallery figure{margin:0; border:1px solid var(--line); background:#111720; padding:10px}
+  .gallery img{display:block; width:100%; height:auto; image-rendering:pixelated; background:#000; aspect-ratio:3/2; object-fit:contain}
+  .gallery h3{font-size:.98rem; margin:10px 2px 3px; color:var(--paper)}
+  .gallery figcaption{padding:0 2px; font-size:.82rem}
+  .stamp{display:inline-block; border:2px solid var(--ember); color:#f0b39d; font-weight:700; letter-spacing:.2em; padding:5px 13px; transform:rotate(-2deg); font-size:.8rem; margin-bottom:14px}
+  .review{display:grid; grid-template-columns:1fr 1fr; gap:20px}
+  .review .good{border-top:3px solid #6ba77f}
+  .review .bad{border-top:3px solid var(--ember)}
+  .review ol,.review ul{padding-left:1.2em; margin:.5em 0}
+  .review li{margin:.55em 0}
+  .people{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px}
+  .portrait-line{height:4px; width:52px; background:var(--gold); margin:0 0 12px}
+  .people h3{font-size:1.25rem; color:#fff; margin:0 0 2px}
+  .people .role{font-size:.76rem; color:var(--ember); letter-spacing:.1em; margin-bottom:10px}
+  .people p{font-size:.93rem; color:#dcd9cd}
+  .note{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif; font-size:1.05rem; background:
+     linear-gradient(rgba(20,25,35,.04),rgba(20,25,35,.04)),
+     repeating-linear-gradient(0deg,transparent,transparent 31px,rgba(183,71,45,.14) 32px),
+     var(--paper); color:#20232a; padding:36px 40px; border-radius:2px; box-shadow:0 18px 50px rgba(0,0,0,.28);
+     transform:rotate(-.2deg);
+  }
+  .note h3{color:#7a3d26; font-family:inherit}
+  .note p{margin:.85em 0}
+  .note .sign{text-align:right; font-family:Georgia,serif; font-style:italic; font-size:1.15rem; margin-top:28px}
+  .sigil-row{display:flex; align-items:center; gap:14px; color:var(--gold); margin:20px 0 4px}
+  .sigil-row::before,.sigil-row::after{content:""; height:1px; flex:1; background:var(--line)}
+  footer{border-top:1px solid var(--line); padding:26px 0 48px; color:var(--muted); font-size:.82rem}
+  footer .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap}
+  .savebox{font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.79rem; line-height:1.8; color:#ccd5df; background:rgba(0,0,0,.28); border:1px solid rgba(216,170,85,.2); padding:14px 18px; overflow-wrap:anywhere}
+  .footnote{font-size:.82rem; color:var(--muted)}
+  @media (max-width:820px){
+    .grid-2,.grid-3,.review,.people,.gallery{grid-template-columns:1fr}
+    .archive{grid-template-columns:repeat(2,minmax(0,1fr))}
+    header.chapter{padding-top:44px}
+    .note{padding:26px 24px}
+    .topbar{align-items:flex-start; flex-direction:column}
+  }
+  @media print{
+    body{background:#fff; color:#111}
+    .topbar,footer{display:none}
+    .card,.hero-figure,figure.still,.gallery figure{border-color:#999; background:#fff; box-shadow:none}
+    .note{box-shadow:none; transform:none}
+    a{color:#333}
+  }
+</style>
+</head>
+<div class="topbar">
+  <a class="brand" href="../index.html"><span class="sigil">FE</span><span>烈火之剑 · 冒险记录</span></a>
+  <nav>
+    <a href="../index.html">冒险主页</a>
+    <a href="../journal/2026-12-17.md">实时日记</a>
+    <a href="./chapter5.md">Markdown 版</a>
+    <a href="./chapter4.html">上一章</a>
+    <a href="#gallery">精彩瞬间</a>
+  </nav>
+</div>
+
+<div class="wrap">
+<header class="chapter">
+  <div class="eyebrow">Fire Emblem: The Blazing Blade · Lyn’s Story · 05</div>
+  <h1>越过边境，<br>把最后一剑交给 100 命中
+    <small>Chapter 5: Beyond the Borders</small>
+  </h1>
+  <p class="lede">Serra 的 Heal 把 Erk 从 10/17 拉回 17/17；Erk 的 Fire 在 2 格外收掉弓手。七回合后只剩 Boss Bug——Florina 对 9 HP 的 74% 失手，被打到 1 HP；我们读回 Turn 6，让 Sain 用必中的 Iron sword 收尾。八个人，一个都没少。</p>
+  <div class="meta-row">
+    <span class="pill gold">✅ 已完成 · Defeat enemy</span>
+    <span class="pill">琳篇 · 第 5 章</span>
+    <span class="pill red">玩家回合：7（操作跟踪）</span>
+    <span class="pill">Left 7→0 · 最终路线 0 损失</span>
+  </div>
+</header>
+<figure class="hero-figure">
+  <div class="screen"><img src="../screenshots/highlights/chapter5/ch5_12_sain_final_forecast.png" alt="第 5 章最后一击预测：Bug HP9、Mt8、Hit19；Sain HP19、Mt9、Hit100。"></div>
+  <figcaption><b>Final forecast.</b> Bug 剩 9/29 HP；Sain 的 Iron sword 是 Mt9、Hit100。对面 Steel axe 只有 Mt8、Hit19——这才是可以按 A 的收尾。</figcaption>
+</figure>
+<main>
+<blockquote><p>“The next morning comes too quickly.”<br><strong>Chapter 5: Beyond the Borders</strong>　·　Lyn's Story　·　Defeat enemy　·　Left 7→0　·　2026-12-17</p></blockquote>
+<section>
+<h2>章节档案</h2>
+<table><thead><tr><th>项目</th><th>记录</th></tr></thead><tbody><tr><td>章节</td><td>Chapter 5: Beyond the Borders（越过边境）</td></tr><tr><td>舞台</td><td>Lycia–Bern 边境；Araphen 附近的山道与村庄</td></tr><tr><td>胜利条件</td><td><strong>Defeat enemy</strong>（<code>Left 7→0</code>）</td></tr><tr><td>通关结果</td><td>✅ 已通关；<strong>7 个玩家回合</strong>，最终路线 <strong>0 损失</strong></td></tr><tr><td>新同伴</td><td><strong>Serra</strong>（Cleric，Lv1，HP17/17，Heal；不能装备武器）· <strong>Erk</strong>（Mage，Lv1，HP17/17，Fire 40 次；加入时 HP10/17）</td></tr><tr><td>Boss</td><td><strong>Bug</strong>（Brigand；HP29/29、Steel axe、Plain；Turn 7 被 Sain 击破）</td></tr><tr><td>最终全员（Turn 5 单位列表读数）</td><td>Lyn Lv6 EXP37 HP20/20 · Dorcas Lv3 EXP93 HP24/30 · Wil Lv3 EXP95 HP21/21 · Serra Lv1 EXP11 HP17/17 · Erk Lv1 EXP31 HP17/17 · Kent Lv4 EXP61 HP21/21 · Sain Lv4 EXP24 HP19/21 · Florina Lv1 EXP93 HP17/17</td></tr><tr><td>游戏内存档</td><td><code>FE7.sav</code> 于 <strong>2026-12-17 13:31:16</strong> 更新（32,768 字节）；副本 <code>FE7_ch5_clear.sav</code> / <code>FE7_ch6_start.sav</code>；SHA-256 <code>D7839DB893510F9151E9F75B5817FA7D912A5B87F44D964C90ED65D20F70EE51</code></td></tr><tr><td>存档画面</td><td><code>Ch. 5: Beyond the Borders</code>；<code>PLAY TIME 13:16.01</code>；其余槽位 <code>--NO DATA--</code></td></tr><tr><td>最新检查点</td><td><code>saves/states/ch5_10_ch5clear_ch6opening.sav</code>（Ch.5 通关/Ch.6 开场）；<code>ch5_09_turn7_start.sav</code>、<code>ch5_08_turn6_start.sav</code>、<code>ch5_07_turn5_start.sav</code></td></tr><tr><td>下一章</td><td><strong>Chapter 6: Blood of Pride</strong>；当前停在开场旁白（尚未继续阅读）</td></tr></tbody></table>
+<blockquote><p>回合数按操作/HUD 追踪（本关 HUD 只显示 <code>Left</code>，不显示 Turn 数）；坐标均为 240×160 画面格坐标，会随镜头卷动。<code>PLAY TIME 13:16.01</code> 为存档画面显示的总游戏时间，不是第 5 章单章用时。</p></blockquote>
+</section>
+<section>
+<h2>故事：边境上的“雇主”与法师</h2>
+<p>离开 Chapter 4 的堡垒后，Lyn 一行来到 Lycia 边境。旁白说：“The next morning comes too quickly.” 队伍在边境遇到 <strong>Serra</strong>（自称服务于 House Ositia 的 Cleric）和 <strong>Erk</strong>（她的 Mage“护卫”）。两人迷路后撞上 Ganelon 山贼，Erk 已经受伤；Serra 一边尖叫“Help me!!!”，一边把 Erk 推出去应付。</p>
+<p>教程让 Lyn 走到 Serra 身边对话。Serra 责怪 Erk 带错路，Erk 则吐槽 Serra 的性格，但两人还是一起加入了——至少 Serra 是这么决定的。Erk 称 Serra 为“my employer”；Serra 则说“I'm Serra. I serve House Ositia.”。</p>
+<p>击败 Boss Bug 后，Serra 与 Erk 原本道别；Sain 立刻对 Serra 大献殷勤，Serra 得知 Lyn 是 Caelin 侯爵的孙女后，改变主意要“加入 Lyn 的公司”——因为“Having a person of power in your debt is never a bad thing!”。另一边，Lord Lundgren 得知“那个小女孩”越过边境，命士兵“Hold nothing back! Do anything to finish this now!”，并吩咐把毒药加倍；他的目标是让 Lyn 消失、独占 Caelin。</p>
+</section>
+<section>
+<h2>教学课：杖、魔法与“让法师站到 2 格外”</h2>
+<table><thead><tr><th>顺序</th><th>教程/操作</th><th>实际内容</th></tr></thead><tbody><tr><td>1</td><td>选中 Lyn，与绿色 NPC 对话</td><td>Lyn 移到 <code>(87.5,102)</code> 与 Serra 相邻，选 <strong>Talk</strong>；Serra、Erk 一起变蓝加入。</td></tr><tr><td>2</td><td>选中 Serra</td><td>A → <strong>Staff</strong> → <strong>Heal</strong>；选择倒下的 Erk（10/17）→ 回复至 <strong>17/17</strong>。</td></tr><tr><td>3</td><td>职业说明</td><td>Cleric 没有武器、不能战斗；杖可以回复我方 HP。</td></tr><tr><td>4</td><td>选中 Erk</td><td>Fire 可以对相邻或 2 格外的敌人使用；但法师 HP 少、防御低。</td></tr><tr><td>5</td><td>实战演练</td><td>Erk 对 2 格外 2 HP 的 Iron bow 弓兵用 Fire（<strong>Mt9 / Hit95</strong>，无反击）→ 击破，<strong>Left 7→6</strong>。</td></tr><tr><td>6</td><td>地图操作</td><td>打开 Unit 列表核对全员 Lv/Exp/HP；之后进入自由行动。</td></tr></tbody></table>
+<blockquote><p>本章最重要的站位原则：<strong>法师打近战要站 1 格外，打弓手反而要贴近</strong>——Erk 的 Fire 在 2 格射程；如果贴身，弓手不能反击。</p></blockquote>
+</section>
+<section>
+<h2>七回合：从边境到 Bug</h2>
+<h3>Turn 1 · 教学、Heal 与第一滴血</h3>
+<ul><li>Lyn 从 <code>(55.5,102)</code> 移到 <code>(87.5,102)</code>，与 Serra 对话；Serra、Erk 加入（Serra 17/17；Erk 10/17）。</li><li>Serra：<strong>Staff → Heal</strong>，Erk <strong>10/17 → 17/17</strong>。</li><li>Erk：<strong>Fire</strong> 对 2 格外 2 HP 的 Iron bow 弓兵（<strong>Mt9、Hit95、Crit3</strong>；无反击）→ 击破，<strong>Left 7→6</strong>。</li><li>其余部署：Sain 留在 <code>(55.5,70)</code> 森林；Kent 留在 <code>(39.5,84.5)</code> 森林；Wil → <code>(55.5,102)</code> 森林；Dorcas → <code>(87.5,118)</code> 森林；Florina → <code>(87.5,84.5)</code>。</li><li>敌方阶段：一名山贼在攻击时被反击击破（<strong>Left 6→5</strong>；未逐帧确认具体由 Sain 还是 Kent 的反击）。</li></ul>
+<h3>Turn 2 · Lyn 的 18 点伤害，Florina 收尾</h3>
+<ul><li>Lyn 对森林中的 19 HP Iron sword 剑士（B 原在 <code>(135.5,38)</code>，后到 <code>(103.5,70)</code>）用 Mani Katti：<strong>Mt5×2、Hit68、Crit25</strong>；实际打出 <strong>18 点伤害</strong>，敌剩 <strong>1 HP</strong>；Lyn 未受伤。</li><li>Erk 用 Fire 尝试收 1 HP 残血：<strong>未命中</strong>（Hit67）。</li><li>Florina 飞到 <code>(87.5,70)</code>，用 Slim lance 攻击 1 HP 敌人（<strong>Mt5、Hit81</strong>）→ 击破，<strong>Left 5→4</strong>。</li><li>其余人向中路推进；我方全员满血。</li></ul>
+<h3>Turn 3 · Sain 对山顶山贼</h3>
+<ul><li>Sain 从 <code>(55.5,70)</code> 北上到 <code>(103.5,38)</code>，再到 <code>(183.5,22)</code>，以 Iron sword 攻击山顶 <code>(183.5,6)</code> 的 Iron axe 山贼：Sain <strong>HP20、Mt10、Hit67、Crit2</strong>；敌 <strong>HP20、Mt4、Hit43、Crit0</strong>。Sain 命中 10（20→10），敌方反击未中。</li><li>其余人推进：Lyn <code>(135.5,86)</code>、Erk <code>(151.5,86)</code>、Dorcas <code>(151.5,102)</code>、Florina <code>(135.5,70)</code>、Kent <code>(135.5,38)</code>、Wil <code>(135.5,102)</code>、Serra <code>(119.5,102)</code>。</li><li>敌方阶段：山顶山贼再次攻击 Sain，Sain 反击击破（<strong>Left 4→3</strong>）；Sain 仍 19/21。</li></ul>
+<h3>Turn 4 · 弓手 D 与读档前的那次 Handaxe</h3>
+<ul><li>剩下的 Iron bow 弓手 D 在 <code>(199.5,38)</code> 的 Mountain 上（HP20）。</li><li><strong>Sain</strong> 从 <code>(199.5,22)</code>（站在 D 正上方）用 Iron sword：<strong>Mt11、Hit64、Crit2</strong>；D HP20 → <strong>9</strong>（贴身，弓手不能反击）。</li><li><strong>Kent</strong> 从 <code>(183.5,38)</code> 用 Iron sword：<strong>Mt7、Hit67、Crit3</strong>；D 9 → <strong>2</strong>。</li><li><strong>Florina</strong> 到 D 下方相邻格 <code>(199.5,54)</code>，用 Slim lance：<strong>Mt2×2、Hit64、Crit8</strong>；D HP2 → 击破，<strong>Left 3→2</strong>。</li><li>同回合 <strong>Dorcas</strong> 对下方 <code>(199.5,118)</code> 的 Iron sword 敌人 E 掷 Handaxe：<strong>Hit44</strong> → 未命中（E 仍 19 HP）。</li><li>敌方阶段：E 攻击 Dorcas，造成 6 点伤害（Dorcas <strong>30→24/30</strong>）。</li></ul>
+<h3>Turn 5 · 先 Fire 再 Mani Katti；Dorcas 削 Boss</h3>
+<ul><li><strong>Erk</strong> 从 <code>(151.5,86)</code> 以 Fire 攻击 E（2 格外，无反击）：<strong>Mt10、Hit67</strong>，命中 → E <strong>19→9</strong>。</li><li><strong>Lyn</strong> 到 E 左侧 <code>(167.5,86)</code>，用 Mani Katti：<strong>Mt4×2、Hit68、Crit25</strong>；敌 HP9、Mt4、Hit56；击破，<strong>Left 2→1</strong>。Lyn 仍 20/20。</li><li><strong>Dorcas</strong> 到 <code>(215.5,134)</code>，对 Boss Bug 掷 Handaxe：<strong>Mt6、Hit62、Crit2</strong>；Bug HP29，Steel axe 无法反击（2 格）。命中 → Bug <strong>29→23</strong>。</li><li>其余人向 Boss 靠拢：Sain → <code>(215.5,70)</code>、Kent → <code>(215.5,54)</code>、Florina → <code>(231.5,118)</code>、Wil → <code>(135.5,86)</code>、Serra → <code>(135.5,102)</code>。</li><li>敌方阶段：Boss 未进入任何人的攻击范围（未行动）。</li></ul>
+<h3>Turn 6 · 一记必中，一记 62；以及被撤销的 74%</h3>
+<ul><li><strong>Sain</strong> 从 <code>(215.5,70)</code> 移到 <code>(231.5,134)</code>，以 Iron sword 攻击 Bug：<strong>Mt9、Hit100、Crit1</strong>；Bug <strong>HP23、Mt8、Hit19、Crit0</strong>。Sain 必中 9 点，Boss 反击未中 → <strong>Bug 23→14</strong>（按后续 HP 反推为 14）。</li><li><strong>Dorcas</strong> 从 <code>(215.5,134)</code> 再掷 Handaxe：<strong>Mt6、Hit64、Crit3</strong>；命中 → <strong>Bug 14→9</strong>（画面确认 9/29）。</li><li><strong>Florina 原本的冒险补刀</strong>：从 <code>(231.5,118)</code> 飞到 <code>(215.5,150)</code> 用 Slim lance 攻击 9 HP Bug：<strong>Mt9、Hit74、Crit7</strong>；Bug <strong>Mt16、Hit63、Crit0</strong>。<strong>74% 失手</strong>，被 Steel axe 命中 <strong>17→1 HP</strong>。</li><li>立即读回 <code>ch5_08_turn6_start.sav</code> 重来：Sain、Dorcas 照样削到 <strong>9 HP</strong>；这次 <strong>Florina 留在 <code>(231.5,118)</code> 原地 Wait</strong>（距 Boss 2 格，Boss 的 1 格 Steel axe 够不到）；End。</li><li>敌方阶段：Boss 攻击相邻的 Sain，Hit19 → <strong>MISS</strong>；Sain 仍 19/21。其余人安全。</li></ul>
+<h3>Turn 7 · 9 HP，100 命中，结束</h3>
+<ul><li>Sain 就在 <code>(231.5,134)</code>，Boss 在 <code>(231.5,150)</code>，HP <strong>9/29</strong>。</li><li>预测：Sain <strong>HP19、Mt9、Hit100、Crit1</strong>；Bug <strong>Mt8、Hit19、Crit0</strong>。Sain 用 Iron sword 命中 → <strong>Bug 倒下</strong>（“Blaaaaah. Scum. You're all scu...”），<strong>Left 1→0</strong>。</li><li>长结尾：Serra/Erk 的感谢与告别 → Sain 搭讪 Serra → Serra 决定加入 → Lundgren 在 Caelin 下令追杀 Lyn、把毒药加倍 → 进入 <strong>Chapter 6: Blood of Pride</strong>。</li></ul>
+</section>
+<section>
+<h2>数据与结算</h2>
+<h3>敌方（按 Left 7 与画面清点）</h3>
+<table><thead><tr><th>敌人</th><th>可见 HP/武器</th><th>结果</th></tr></thead><tbody><tr><td>Iron bow 弓兵（教学目标）</td><td>HP2、Iron bow</td><td>Turn 1 Erk Fire 击破（Left 7→6）</td></tr><tr><td>山贼（Turn 1 敌阶段）</td><td>攻击时被反击；HP 未单独追读</td><td>反击击破（Left 6→5；具体反击者未确认）</td></tr><tr><td>Iron sword 剑士 B</td><td>HP19、Iron sword；森林</td><td>Turn 2 Lyn 18 伤害 →1；Erk Fire 未中；Florina 收尾（Left 5→4）</td></tr><tr><td>Iron axe 山贼 C</td><td>HP20、Iron axe；Peak</td><td>Turn 3 Sain 10 伤害 →10；敌阶段反击被 Sain 击破（Left 4→3）</td></tr><tr><td>Iron bow 弓手 D</td><td>HP20、Iron bow；Mountain</td><td>Turn 4 Sain 11 →9；Kent 7 →2；Florina 收尾（Left 3→2）</td></tr><tr><td>Iron sword 敌人 E</td><td>HP19、Iron sword；Plain</td><td>Turn 4 Dorcas Handaxe miss；Turn 5 Erk Fire →9；Lyn Mani Katti 击破（Left 2→1）</td></tr><tr><td><strong>Boss Bug</strong></td><td><strong>HP29/29、Steel axe；Plain</strong></td><td>Turn 5 Dorcas Handaxe →23；Turn 6 Sain + Dorcas →9；Turn 7 Sain Mt9/Hit100 击破（Left 1→0）</td></tr></tbody></table>
+<h3>我方</h3>
+<ul><li><strong>最终路线全员存活</strong>。Turn 5 单位列表读数见上表；Turn 5 结束后未再完整读取全员面板。</li><li><strong>伤药</strong>：本章最终路线未使用 Vulnerary；Erk 的 10 HP 缺口由 Serra 的 Heal 补满。</li><li><strong>治疗</strong>：Serra 的 Heal 共使用 1 次（Turn 1，Erk 10→17）。</li><li><strong>升级</strong>：Sain 在 Chapter 4 通关时为 Lv3 EXP55 HP19/20；本章 Turn 5 列表为 <strong>Lv4 EXP24 HP19/21</strong>（第 5 章前期升级；升级画面与逐项加点未采集）。</li><li><strong>Sain 的武器</strong>：Iron sword 在 Chapter 5 中多次使用（对 C、D、Bug 等）；Iron lance 未使用。</li><li><strong>Boss Bug 最终数值（最后一击前）</strong>：HP9/29、Mt8、Hit19、Crit0、Steel axe；Sain HP19/21、Mt9、Hit100、Crit1、Iron sword。</li></ul>
+</section>
+<section>
+<h2>复盘与教训</h2>
+<p><strong>做对的</strong></p>
+<ol><li><strong>先让 Lyn 去 Talk</strong>：Serra 与 Erk 一起入队，立刻多了一个治疗与一个 2 格魔法输出。</li><li><strong>Serra 先治 Erk</strong>：Erk 从 10 回到 17，才有本钱在 Turn 1 对弓兵放 Fire。</li><li><strong>Boss 用 2 格 Handaxe + 100 命中剑</strong>：Dorcas 在 2 格外丢 Handaxe，Boss 的 Steel axe 打不到；Sain 贴身 Iron sword 对斧有优势，100 命中。</li><li><strong>74% 失手后立刻读档</strong>：没有让 1 HP 的 Florina 留在 Boss 身边过夜；读回 Turn 6 起点、改成两格外 Wait，Sain 的 100 命中才是收尾。</li></ol>
+<p><strong>做错 / 需要改进的</strong></p>
+<ol><li><strong>不该让 Florina 去赌 74%</strong>：她 Mt9 对 9 HP Boss 是“命中即杀”，但没命中就会吃 16 点反伤；在 Boss 还剩 9 HP 时，正确的选择是让下回合必中的 Sain 收，而不是让 17 HP 的 Florina 冒险。</li><li><strong>Turn 4 Dorcas 的 Handaxe 44% miss</strong>：又一次把低命中当“免费尝试”；虽然没掉血，但 E 多活了 1 回合，还在敌阶段砍了 Dorcas 6 点。</li><li><strong>Turn 2 Erk 的 67% Fire miss</strong>：1 HP 敌人没收掉，最后还要 Florina 多跑一趟；有更稳的补刀人选时，应该优先用高命中/弓。</li><li><strong>坐标/镜头的老问题</strong>：本章多次把光标停到橙色攻击范围格、以为可停留（如 (167.5,102)、(183.5,118)、(215.5,150) 等），按 A 没菜单；后来改看蓝/橙格或截图确认才成功。<code>status.cursor</code> 在靠近边缘时会给出异常值（甚至 -5），必须用 OCR/画面复核。</li></ol>
+</section>
+<section id="gallery">
+<h2>值得留下的画面</h2>
+<p>所有图片均为 mGBA 0.10.5 原生 240×160 PNG；详见 <a href="../screenshots/highlights/chapter5/highlights.json"><code>screenshots/highlights/chapter5/highlights.json</code></a>。</p>
+<ol><li><strong>00 · 边境开场</strong> — Defeat enemy，Left 7；Lyn 20/20，Serra/Erk 是绿色 NPC。</li><li><strong>01 · Lyn 与 Serra 对话</strong> — Serra、Erk 变蓝加入；Lyn 已待机。</li><li><strong>02 · Heal</strong> — Serra 对 10/17 的 Erk 使用 Heal；选择目标画面。</li><li><strong>03 · Erk 的 Fire</strong> — 2 HP Iron bow 弓兵；Erk Mt9/Hit95，无反击，Left 7→6。</li><li><strong>04 · Sain 对山顶山贼</strong> — Sain Mt10/Hit67 对 HP20 Iron axe；命中后敌 10，敌阶段反击击破。</li><li><strong>05 · Sain 对弓手 D</strong> — Sain Mt11/Hit64 对 HP20 Iron bow；贴身无反击，20→9。</li><li><strong>06 · Kent 补刀</strong> — Kent Mt7/Hit67 对 9 HP 弓手；9→2。</li><li><strong>07 · Florina 收弓手</strong> — Florina Mt2×2/Hit64 对 2 HP 弓手；击破，Left 3→2。</li><li><strong>08 · Lyn 击破 E</strong> — Lyn Mt4×2/Hit68 对 9 HP Iron sword；Left 2→1。</li><li><strong>09 · Dorcas 削 Boss</strong> — Handaxe Mt6/Hit62 对 Bug HP29；29→23。</li><li><strong>10 · Sain 必中 Boss</strong> — Sain Mt9/Hit100 对 Bug HP23；Boss 反击 Hit19；Sain 命中。</li><li><strong>11 · Florina 的 74%</strong> — 对 9 HP Bug 的冒险预测；Mt9/Hit74 对 Boss 的 Mt16/Hit63（结果失手、被打到 1 HP；读档素材）。</li><li><strong>12 · 最后一击预测</strong> — Bug HP9、Sain Mt9/Hit100；100 命中、9 点伤害，Left 1→0。</li><li><strong>13 · 存档画面</strong> — <code>Ch. 5: Beyond the Borders</code>，<code>PLAY TIME 13:16.01</code>。</li></ol>
+<div class="gallery"><figure><a href="../screenshots/highlights/chapter5/ch5_00_opening_map.png"><img src="../screenshots/highlights/chapter5/ch5_00_opening_map.png" alt="Chapter 5 opening map: Defeat enemy, Left 7. Lyn 20/20 on a forest tile; Serra and Erk are green NPCs near the centre, surrounded by bandits. The opening narration says &#x27;The next morning comes too quickly.&#x27;"></a><h3>00 · 边境开场：Left 7</h3><figcaption>A border skirmish, not a defence: this time the objective is to clear every enemy. Serra and Erk are in the middle of it before Lyn even arrives.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_01_talk_serra.png"><img src="../screenshots/highlights/chapter5/ch5_01_talk_serra.png" alt="After Lyn moved to (87.5,102) and chose Talk with Serra: Lyn is greyed out, Serra and Erk are now blue units at (103.5,102) and (119.5,102), and the map shows Left 7."></a><h3>01 · Lyn 与 Serra 对话</h3><figcaption>The first tutorial step of the chapter: select Lyn and talk to the green NPC. Serra and Erk both join the company from this one conversation.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_02_serra_heals_erk.png"><img src="../screenshots/highlights/chapter5/ch5_02_serra_heals_erk.png" alt="Serra&#x27;s Heal target screen: the cursor is on Erk, whose HP is 10/17; the prompt reads &#x27;Select a character to restore HP to&#x27;. Serra is HP17/17."></a><h3>02 · Serra 的 Heal：10/17 → 17/17</h3><figcaption>The first staff lesson. Serra cannot hold a weapon, but she can restore Erk from 10/17 to 17/17 before the fighting begins.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_03_erk_vs_archer.png"><img src="../screenshots/highlights/chapter5/ch5_03_erk_vs_archer.png" alt="Erk 17/17 casts Fire at a 2-HP Iron bow Bandit: Mt9, Hit95, Crit3; the archer cannot counter at range 2. Erk killed it, Left 7 to 6."></a><h3>03 · Erk 的 Fire：2 格无反击</h3><figcaption>Magic at 2 tiles with no retaliation: the first kill of the chapter, and a lesson in why mages want to stay one square away from melee enemies.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_04_sain_vs_c.png"><img src="../screenshots/highlights/chapter5/ch5_04_sain_vs_c.png" alt="Turn 3: Sain 20/20 attacks the Iron axe Brigand on the Peak with Iron sword. Sain Mt10, Hit67, Crit2; Bandit HP20, Mt4, Hit43, Crit0. Sain hit for 10 (20 to 10); the counter missed; on the enemy phase the Brigand attacked again and was killed by Sain&#x27;s counter (Left 4 to 3)."></a><h3>04 · Sain 对山顶山贼</h3><figcaption>A 67-hit attack that still paid off: sword beats axe on the mountain, and Sain&#x27;s counter finished the job without losing a single HP.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_05_sain_vs_archer_d.png"><img src="../screenshots/highlights/chapter5/ch5_05_sain_vs_archer_d.png" alt="Turn 4: Sain 19/21 attacks the Iron bow archer at (199.5,38) from (199.5,22) with Iron sword. Sain Mt11, Hit64, Crit2; Bandit HP20, Mt--, Hit-- (adjacent archer cannot counter). The hit dealt 11, leaving the archer at 9/20."></a><h3>05 · Sain 对弓手 D</h3><figcaption>An adjacent archer cannot shoot back. Sain&#x27;s 64-hit strike was the first half of the three-man sequence that removed the mountain archer.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_06_kent_vs_archer_d.png"><img src="../screenshots/highlights/chapter5/ch5_06_kent_vs_archer_d.png" alt="Turn 4: Kent 21/21 attacks the same 9-HP archer from (183.5,38): Mt7, Hit67, Crit3; Bandit HP9, no counter. Kent hit for 7, leaving the archer at 2/20."></a><h3>06 · Kent 补刀弓手 D</h3><figcaption>Two swordsmen plus a flier, each taking a safe bite: the archer on the mountain was brought down without ever getting to shoot.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_07_florina_vs_archer_d.png"><img src="../screenshots/highlights/chapter5/ch5_07_florina_vs_archer_d.png" alt="Turn 4: Florina 17/17 attacks the 2-HP archer from (199.5,54) with Slim lance: Mt2 x2, Hit64, Crit8; Bandit HP2, Iron bow, no counter at melee range. She hit and killed it, Left 3 to 2."></a><h3>07 · Florina 收掉 2 HP 弓手</h3><figcaption>Finishing an archer from an adjacent tile neutralises its bow; this was the only time in the chapter Florina attacked near a bow, and it was safe because the archer had 2 HP.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_08_lyn_vs_e.png"><img src="../screenshots/highlights/chapter5/ch5_08_lyn_vs_e.png" alt="Turn 5: Lyn 20/20 attacks the 9-HP Iron sword Bandit E from (167.5,86) with Mani Katti: Mt4 x2, Hit68, Crit25; the Bandit has Mt4, Hit56, Crit0. Lyn hit and killed it, Left 2 to 1."></a><h3>08 · Lyn 击破 E</h3><figcaption>Erk&#x27;s Fire had already taken E from 19 to 9; Lyn&#x27;s doubling sword finished the last regular enemy, leaving only the boss.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_09_dorcas_vs_boss.png"><img src="../screenshots/highlights/chapter5/ch5_09_dorcas_vs_boss.png" alt="Turn 5: Dorcas 24/30 throws Handaxe at Boss Bug from (215.5,134): Dorcas Mt6, Hit62, Crit2; Bug HP29, Steel axe, Mt--, Hit-- at range 2. The hit dealt 6 (29 to 23)."></a><h3>09 · Dorcas 的 Handaxe 削 Boss</h3><figcaption>The first chip on the boss. Handaxe hits from two tiles away, so the Steel axe could not answer; six damage at a time was still progress.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_10_sain_vs_boss.png"><img src="../screenshots/highlights/chapter5/ch5_10_sain_vs_boss.png" alt="Turn 6: Sain 19/21 attacks Bug from (231.5,134) with Iron sword: Sain Mt9, Hit100, Crit1; Bug HP23, Mt8, Hit19, Crit0, Steel axe. Sain&#x27;s guaranteed hit landed for 9; the boss&#x27;s counter missed."></a><h3>10 · Sain：Mt9 / Hit100 对 Bug</h3><figcaption>The safe way to fight a boss: sword over axe and a 100-hit attack, while the boss only had a 19-hit counter.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_11_florina_vs_boss_risk.png"><img src="../screenshots/highlights/chapter5/ch5_11_florina_vs_boss_risk.png" alt="Turn 6, first attempt: Florina 17/17 at (215.5,150) attacks the 9-HP Bug with Slim lance: Mt9, Hit74, Crit7; Bug HP9, Mt16, Hit63, Crit0, Steel axe. Florina missed; the boss hit for 16, leaving her at 1/17 HP."></a><h3>11 · Florina 的 74%</h3><figcaption>The expensive lesson of the chapter: a 74-hit finishing blow is not a plan. We reloaded the Turn 6 save, kept Florina at (231.5,118), and let Sain finish the boss safely on Turn 7.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_12_sain_final_forecast.png"><img src="../screenshots/highlights/chapter5/ch5_12_sain_final_forecast.png" alt="Turn 7: Bug is down to 9/29 HP; Sain 19/21 with Iron sword has Mt9, Hit100, Crit1; Bug has Mt8, Hit19, Crit0. The guaranteed hit killed Bug, Left 1 to 0."></a><h3>12 · 最后一击：Bug HP9，Sain Hit100</h3><figcaption>The final blow is the opposite of the Florina gamble: 100 hit, exact lethal damage, and only a 19-hit counter from the boss. Chapter 5 clear.</figcaption></figure><figure><a href="../screenshots/highlights/chapter5/ch5_13_save_menu_clear.png"><img src="../screenshots/highlights/chapter5/ch5_13_save_menu_clear.png" alt="In-game save screen after the chapter: &#x27;Ch. 5: Beyond the Borders&#x27;, PLAY TIME 13:16.01, two other slots NO DATA."></a><h3>13 · 存档画面：PLAY TIME 13:16.01</h3><figcaption>The run is committed to FE7.sav at 2026-12-17 13:31:16, then copied to FE7_ch5_clear.sav and FE7_ch6_start.sav. The next chapter is Blood of Pride.</figcaption></figure></div>
+</section>
+<section>
+<h2>人物</h2>
+<ul><li><strong>Serra</strong>：House Ositia 的 Cleric；话多、自我中心、实则把 Erk 当作“我的护卫”。本章唯一治疗者；Heal 把 Erk 从 10 补到 17。最终 Lv1、HP17/17。</li><li><strong>Erk</strong>：Serra 的 Mage“雇主/护卫”；吐槽 Serra 却仍跟着她。Fire 击杀 2 HP 弓兵（Left 7→6），本章另一个 2 格输出。最终 Lv1、HP17/17。</li><li><strong>Sain</strong>：本章的 MVP 之一。Turn 3 与 Turn 4 连续处理 C、D，Turn 6 与 Turn 7 对 Boss 两次 Iron sword 9 点（第二次 100 命中收尾）；HP19/21、Lv4。</li><li><strong>Kent</strong>：正门/推进的搭档；Turn 4 对弓手 D 补 7 点。最终 HP21/21、Lv4。</li><li><strong>Florina</strong>：Turn 2 收 1 HP 剑士；Turn 4 收 2 HP 弓手；Turn 6 的 74% 冒险失手后读档。最终 HP17/17、Lv1 EXP93。</li><li><strong>Lyn</strong>：Turn 2 的 18 点伤害、Turn 5 收掉 E；最终 HP20/20、Lv6。</li><li><strong>Dorcas</strong>：Turn 4 Handaxe 44% miss、Turn 5 打 Boss 6、Turn 6 再打 6；HP24/30（被 E 砍了 6）。最终 Lv3 EXP93。</li><li><strong>Wil</strong>：本章多数时间在后方推进，Turn 5 到 <code>(135.5,86)</code>；未取得击杀。最终 HP21/21、Lv3。</li><li><strong>Bug</strong>：Ganelon 山贼头目；HP29、Steel axe。败北台词“Blaaaaah. Scum. You're all scu...”。</li></ul>
+</section>
+<section>
+<h2>玩家手记</h2>
+<blockquote><p>“74% 不是 100%；100% 才是收尾的理由。”</p></blockquote>
+<p>第 5 章让我记住的是那个预测画面：Florina 对只剩 9 HP 的 Bug，Slim lance Mt9、Hit74；Boss 的 Steel axe Mt16、Hit63。我想着“只要命中就结束了”，按了 A。结果她没中，Boss 打中了她，HP 17→1。那一刻我手心发凉——下一回合 Boss 还在她旁边，她几乎必死。</p>
+<p>我读回了 Turn 6 的起点。Sain 从上方一剑一剑砍，Dorcas 在 2 格外丢 Handaxe；Florina 什么也不做，只留在两格之外。Boss 的 Steel axe 够不到她。Turn 7，Sain 对 9 HP 的 Bug，Hit100，Mt9——“必中”这个词第一次让我觉得安心。Bug 倒下，Left 1→0。</p>
+<p>Serra 和 Erk 的加入则像是一段轻松插曲：Serra 大呼小叫，Erk 板着脸吐槽，但 Serra 的 Heal 确实把 Erk 从 10 拉回 17，Erk 的 Fire 也确实在 2 格外点掉了那个 2 HP 的弓兵。一个治疗、一个法师，八个人的队伍完整了。</p>
+<p>Chapter 5 通关。<code>Ch. 5: Beyond the Borders</code>，<code>PLAY TIME 13:16.01</code>；<code>FE7.sav</code> 13:31:16 更新。我们下一次醒来，会是在 Araphen。</p>
+<p>—— Mark，2026-12-17 午后 13:35</p>
+</section>
+<section>
+<h2>资料与说明</h2>
+<ul><li>机制/流程核对参考：<a href="https://serenesforest.net/blazing-sword/scripts/game-script/lyns-story/chapter-5-beyond-the-borders/">Serenes Forest — Chapter 5: Beyond the Borders script</a>、<a href="https://fireemblemwiki.org/wiki/Beyond_the_Borders">Fire Emblem Wiki — Beyond the Borders</a>、<a href="https://strategywiki.org/wiki/Fire_Emblem/Beyond_the_Borders">StrategyWiki — Beyond the Borders</a>、<a href="https://gamefaqs.gamespot.com/gba/468480-fire-emblem/faqs/23818?print=1">GameFAQs walkthrough</a>。实际数值与结果以游戏画面/预测/HUD/单位列表为准。</li><li>坐标是 240×160 画面格坐标；靠近屏幕边缘时 <code>status.cursor</code> 的 <code>cx/cy</code> 可能异常（例如 -5 或 240），以 OCR、截图和预测画面为准。</li><li>战斗事件帧：<code>screenshots/observations/events/ch5_erk_vs_archer</code>、<code>ch5_lyn_vs_merc</code>、<code>ch5_erk_finish_merc</code>、<code>ch5_florina_finish_merc</code>、<code>ch5_sain_vs_c</code>、<code>ch5_sain_vs_archer</code>、<code>ch5_kent_vs_archer</code>、<code>ch5_florina_finishes_archer</code>、<code>ch5_dorcas_vs_e</code>、<code>ch5_erk_vs_e</code>、<code>ch5_lyn_vs_e</code>、<code>ch5_dorcas_vs_boss</code>、<code>ch5_sain_vs_boss</code>、<code>ch5_dorcas_vs_boss2</code>、<code>ch5_florina_vs_boss</code>、<code>ch5_sain_vs_boss_retry</code>、<code>ch5_dorcas_vs_boss_retry</code>、<code>ch5_sain_finishes_bug</code> 等（部分来自读档/复测，标注见文件）。</li><li>对白转录：<code>logs/dialogue/ch5_opening_a/b/c.txt</code>、<code>ch5_talk_green.txt</code>、<code>ch5_sera_tutorial.txt</code>、<code>ch5_cleric_tutorial.txt</code>、<code>ch5_magic_tutorial.txt</code>、<code>ch5_ending_a/b/c/d/e.txt</code>。</li><li>未确认/未采集：第 5 章单章用时；通关后的逐人最终面板（仅 Turn 5 列表）；Sain 的 Lv4 升级加点；Turn 1 敌阶段被反击击破的山贼具体由谁反击；全图敌人总数（按 Left 7 与画面清点）；每次攻击的逐剑动画细节。</li><li>相关：<a href="chapter4.html">第 4 章战报</a> · <a href="chapter4.md">第 4 章 Markdown</a> · <a href="../journal/2026-12-17.md">2026-12-17 日记</a> · <a href="../memory/game_progress.md">最新进度</a> · <a href="../screenshots/highlights/chapter5/highlights.json">高亮元数据</a></li></ul>
+</section>
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>火焰纹章：烈火之剑 · 欧洲原版 · mGBA 0.10.5 便携版<br>本页可离线阅读；所有截图均为真实游戏画面。</div>
+    <div style="text-align:right">章节 05 / Chapter 5<br><a href="../index.html">返回冒险主页 →</a></div>
+  </div>
+</footer>
+</body>
+</html>

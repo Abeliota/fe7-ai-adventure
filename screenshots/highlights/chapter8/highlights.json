@@ -1,0 +1,56 @@
+{
+  "chapter": "Chapter 8: Vortex of Strategy",
+  "report": "reports/chapter8.html",
+  "journal": "journal/2026-12-18.md",
+  "note": "All images are native 240x160 PNG screenshots from the running mGBA 0.10.5 instance. Final Chapter 8 timeline: cleared on Turn 43 with 8 survivors; Kent died on Turn 2 enemy phase (two Cavaliers), and Erk's final Fire (10x2) finished Boss Yogi after an earlier Fire had already taken 20 HP. Multiple intermediate timelines (Rath dead, Wil dead, Florina dead) were rewound by loading save states; only the final successful timeline counts. Play time at save: 23:50.15.",
+  "items": [
+    {
+      "file": "ch8_01_dorcas_range.png",
+      "characters": ["Dorcas"],
+      "event": "Turn 35: Dorcas selected at (10,12). Blue/cyan tiles are move range, orange tiles are attack range. This screen helped map the narrow routes around the ridge, river and bridge.",
+      "why": "The chapter's real difficulty was terrain and route-finding: the direct east path was blocked, and the bridge at (8,14) only leads north via (8,13)->(9,12). Dorcas became the front-line fighter (EXP89) and finished the mounted/armored Knight with a Hand axe."
+    },
+    {
+      "file": "ch8_02_axereaver_forecast.png",
+      "characters": ["Florina", "Axereaver Knight"],
+      "event": "Turn 26: Florina at (10,14) checks the attack on the Axereaver Knight at (11,14). Forecast: enemy HP20, Mt8, Hit54, Crit0; Florina HP18, Mt2x2, Hit77, Crit7. Attack was cancelled.",
+      "why": "Revealed the right-side defenders as armored Axereaver Knights. Florina's lance only did 2x2; the correct answers were magic (Erk's Fire), bows (Wil/Rath), or the Mani Katti's armor effectiveness."
+    },
+    {
+      "file": "ch8_03_erk_vs_boss.png",
+      "characters": ["Erk", "Boss Yogi"],
+      "event": "Turn 41: Erk at (11,14) with 1 HP attacks Boss Yogi at (12,15) with Fire. Forecast: Yogi HP25, no counter, Mt--/Hit--/Crit--; Erk HP1, Mt10x2, Hit98, Crit1. Result: 20 damage, Boss HP25->5.",
+      "why": "The breakthrough of the boss fight. Axereaver punishes swords, but Fire ignored the weapon triangle and hit the Knight's low Resistance; being at range 2 meant no counterattack."
+    },
+    {
+      "file": "ch8_04_lyn_vs_boss.png",
+      "characters": ["Lyn", "Boss Yogi"],
+      "event": "Turn 39 snapshot: Lyn at (12,14) checks Mani Katti on Boss Yogi. Forecast: Yogi HP25, Mt14, Hit23, Crit0; Lyn HP6, Mt1x2, Hit100, Crit23. Attack was cancelled.",
+      "why": "Shows why the obvious 'Mani Katti beats armor' plan was a trap: Axereaver reversed the triangle and cut Lyn to 1x2; at 6 HP she could not afford the 14-damage counter. This led to the plan of softening Yogi with Erk first."
+    },
+    {
+      "file": "ch8_05_turn43_left1.png",
+      "characters": ["Lyn", "Florina", "Boss Yogi"],
+      "event": "Turn 43 start: Lyn at (13,15) HP6/20, Left 1. Boss Yogi (HP5) has fled to (14,17) in the bottom-right corner. Florina at (13,12) prepares to chase; Erk at (11,14) moves later to (13,16).",
+      "why": "After the first Fire, Yogi moved from (12,15) to (14,17) during the enemy phase. Chasing him down cost two turns; Erk finally got into Fire range from (13,16)."
+    },
+    {
+      "file": "ch8_06_florina_vs_boss.png",
+      "characters": ["Florina", "Boss Yogi"],
+      "event": "Turn 43: Florina at (13,17) checks Slim lance on Boss Yogi at (14,17) HP5. Forecast: Yogi HP5, Mt14, Hit69, Crit0; Florina HP18, Mt0, Hit89, Crit5. Attack was cancelled.",
+      "why": "Another lesson: even at full HP, Florina dealt 0 because of the Axereaver triangle reversal plus Yogi's high Defense. It was Erk's Fire, not a physical hit, that finished the boss."
+    },
+    {
+      "file": "ch8_07_clear_save.png",
+      "characters": ["Lyn"],
+      "event": "Chapter clear save screen: 'Ch. 8: Vortex of Strategy', PLAY TIME 23:50.15. The first slot was selected and saved; saves/gba/FE7.sav was updated at 2026-12-18 02:11:17 and copied as saves/gba/FE7_ch8_clear.sav.",
+      "why": "Proof of the real in-game Chapter 8 clear save. Play time 23:50.15; Turn 43; 8 survivors (Kent dead); Left 1 -> 0."
+    },
+    {
+      "file": "ch8_08_ch9_preparations.png",
+      "characters": ["Lyn"],
+      "event": "Chapter 9: A Grim Reunion, Preparations screen: 'Pick 0 more units 10/10', objective 'Seize gate', START:Fight!. Menu lists Lyn, Sain, Florina, Dorcas, Rath, Serra, Matthew, Nils, Lucius.",
+      "why": "Story continues to Chapter 9: A Grim Reunion. Save state ch9_01_preparations.sav preserves the first preparation screen of the new chapter."
+    }
+  ]
+}

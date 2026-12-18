@@ -1,0 +1,7 @@
+{
+  "chapter": "Chapter 9: A Grim Reunion - IN PROGRESS",
+  "turn": "Turn 3 start (player phase; Fog of War begins; Serra HP7/17 after Turn 2 enemy phase; 16 enemies)",
+  "phase": "player phase, Turn 3 start; Fog of War active",
+  "last_public_state": "Chapter 9 Turn 3 start (saved saves/states/ch9_09_turn3_start.sav). Turn 2 ended without moving (cursor moved to empty (0,7) opening map menu, then Down x4+A End). Enemy phase: no battle log captured but Serra HP17->7 (attacked); all others full HP. Then fog event dialogue: 'Mark... The fog's rolling in. We can't hit an enemy we can't see. Keep your eyes open, everyone!' -> Turn 3 map (Fog of War). Enemy list now 16: (16,14)21,(18,14)21,(13,3)17,(10,9)19; (1,11)20,(3,3)20,(9,10)20,(15,2)18,(4,5)20,(8,8)20,(1,13)20,(5,0)21,(9,12)21,(18,4)18,(6,5)20,(12,7)20. Player array: Lyn(1,8)20/20; Sain(2,6)22/22; Florina(2,11)18/18; Wil(0,9)22/22; Dorcas(3,7)31/31; Erk(3,6)19/19; Serra(1,10)7/17; Rath(2,10)26/26; Matthew(1,7)18/18; Nils(3,9)14/14; Wallace General(2,8)30/34 exp0; inactive slots10/11. Cursor at Turn3 start shows screen_tile (13,4) yet OCR says Lyn HP20/20 — camera/offset after fog appears unusual; don't assume world=screen+constant without checking OCR. No unit actions yet in T3. Latest save ch9_09_turn3_start.sav; prior ch9_08_turn2_start.sav; ch9_07_wallace_promoted.sav.",
+  "updated_at": "2026-12-18 04:30:00"
+}

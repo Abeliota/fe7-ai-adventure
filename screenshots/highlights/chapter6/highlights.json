@@ -1,0 +1,104 @@
+{
+  "chapter": "Chapter 6: Blood of Pride",
+  "report": "reports/chapter6.html",
+  "journal": "journal/2026-12-17.md",
+  "note": "All images are native 240x160 PNG screenshots from the running mGBA 0.10.5 instance, captured through the local bridge. No generated or edited substitutes. Forecast/menu/map images are direct emulator screenshot frames. The successful route cleared all three switches in 11 player turns with 0 losses: Rath activated switch 1 (Turn 1) and switch 3 (Turn 11), Florina activated switch 2 (Turn 8); Rath killed Boss Bool with Short bow (Turn 10). One wrong first visit (central village) and one wrong destination on Turn 8 were undone by movement/cancel or reload; no unit died.",
+  "items": [
+    {
+      "file": "ch6_00_opening_map.png",
+      "characters": ["Lyn", "Sain", "Kent", "Florina", "Wil", "Dorcas", "Erk", "Serra", "Rath", "Matthew"],
+      "event": "Chapter 6 opening map: objective 'Hit switches'. The opening cutscene has just ended: Araphen's castle is burning, Rath has saved Lyn, and the tutorial asks the player to have Lyn visit a house. Lyn 20/20 stands at the top-left village; eight original units are deployed at the bottom-left.",
+      "why": "A new kind of chapter: no 'Defeat enemy' counter, only three blue trigger tiles hidden behind locked doors. The opening map is small, but the tutorial and the camera-scroll coordinates make it feel much larger."
+    },
+    {
+      "file": "ch6_01_matthew_joined.png",
+      "characters": ["Matthew", "Lyn", "Rath"],
+      "event": "Lyn visited the northern village at world col4,row2 (the blue door under the red-roofed house). The thief Matthew joins: Thief Lv2, HP18/18, Iron sword + Lockpick. HUD shows Matthew HP18/18 and the blue movement range of the selected thief.",
+      "why": "The key recruit of the chapter. Without Matthew's Lockpick (or a Door Key), the barrack doors stay shut. The first wrong attempt visited the central village instead and only got 'Wasn't I supposed to visit somewhere?'."
+    },
+    {
+      "file": "ch6_02_door_opened.png",
+      "characters": ["Matthew", "Rath", "Lyn"],
+      "event": "After the tutorial: Matthew moved to the nearest door at world col13,row3 from below and chose Door. The door opened, revealing the first blue trigger tile in the room beyond. Matthew HP18/18 with his movement range visible.",
+      "why": "The first real door of the chapter. The tutorial immediately shows why a thief matters: standing in front of the door is not enough; the unit must be adjacent and choose the Door command."
+    },
+    {
+      "file": "ch6_03_first_switch.png",
+      "characters": ["Rath", "Lyn"],
+      "event": "Rath (Nomad Lv7, HP25/25, Short bow + Vulnerary) moved onto the first blue trigger tile at world col8,row1 and chose Wait. Lyn says 'That takes care of the first one.' The path to a chest and a Soldier is revealed.",
+      "why": "Trigger 1 of 3. A unit must stand on the blue tile and Wait; simply stepping on it is not enough. Rath's 7 movement lets him reach it in one turn."
+    },
+    {
+      "file": "ch6_04_turn2_start.png",
+      "characters": ["Lyn", "Matthew", "Rath", "Serra", "Erk", "Wil"],
+      "event": "Start of Turn 2: Matthew notices the chest ('Hey! Unless my eyes deceive me, that's a chest!'). The first chest room is open; the first Angelic Robe chest sits in the middle-right room. Erk is at 11/17 HP after the enemy phase.",
+      "why": "The tutorial is not done yet: the game teaches that thieves can open chests. The Angelic Robe inside is a permanent +7 max HP item for one unit."
+    },
+    {
+      "file": "ch6_05_erk_fire.png",
+      "characters": ["Erk", "Bandit"],
+      "event": "Turn 2: Erk 11/17 casts Fire at an 18-HP Iron sword Bandit: Mt10, Hit87, Crit3; the Bandit has no counter at range 2. The hit dealt 10, leaving it at 8/18. Wil's Iron bow (Hit84) then missed; Sain's Iron sword finished it with Mt12, Hit85.",
+      "why": "The first of two Bandit mercenaries falls to a three-man chain. Erk's Fire is the safe opener; the miss by Wil is a reminder to have a second finisher ready."
+    },
+    {
+      "file": "ch6_06_door_key.png",
+      "characters": ["Kent", "Lyn", "Sain"],
+      "event": "Kent, mounted, visited the central Village (world col9,row4; the red-roofed house in the middle of the map) and received a Door Key. The blue canto range is still visible after the visit; Kent's HP is 21/21.",
+      "why": "Door Key #1. A mounted unit can Visit and then use Canto to keep moving. The village explains the locked doors: 'I bet a thief with a set of picks could open any door you needed.'"
+    },
+    {
+      "file": "ch6_07_kent_vs_south_guard.png",
+      "characters": ["Kent", "Bandit"],
+      "event": "Turn 7: Kent 21/21 attacks the Soldier guarding the south door (world col16,row10) with Iron lance: Mt10 x2, Hit90, Crit3; the Soldier has HP20, Mt5, Hit78, Crit0. Kent doubled; the first hit dealt 10 and the second finished it. Kent took 5 from the counter, ending at 16/21.",
+      "why": "The south door is guarded. Kent's doubling lance made this the cleanest way to clear the entrance; the cost was 5 HP, healed later by the chapter's end-of-chapter recovery."
+    },
+    {
+      "file": "ch6_08_south_door_open.png",
+      "characters": ["Kent", "Florina", "Sain", "Matthew"],
+      "event": "Turn 8: Kent used his Door Key on the real south door at world col16,row9 (from col16,row10). The room beyond is open: the second blue trigger tile at col16,7 is visible, with a red Soldier standing on it. Florina is HP17/17 with her flying movement range shown.",
+      "why": "The key geometry of the chapter: the locked room is in the south, not the top-right room. Opening the door reveals the second trigger, but the tile is occupied by a Soldier; he must be removed before anyone can Wait on it."
+    },
+    {
+      "file": "ch6_09_sain_vs_gem_guard.png",
+      "characters": ["Sain", "Bandit"],
+      "event": "Turn 8: Sain 21/21 (moved through Kent at the door) attacks the Soldier on the second trigger from below with Iron sword: Mt15 x2, Hit87, Crit2; Soldier HP20, Mt3, Hit74, Crit0. Sain killed it; the counter dealt 3, leaving Sain at 18/21.",
+      "why": "The guard on the trigger tile is down. Sain's 15x2 Iron sword was enough to one-round the Soldier; now the blue tile is free for a flier."
+    },
+    {
+      "file": "ch6_10_second_trigger.png",
+      "characters": ["Florina", "Rath", "Bool"],
+      "event": "Turn 8: Florina flew from (15,11) over the wall onto the second trigger at world col16,row7 and chose Wait. 'This must be the second trigger... Everyone! There's one more trigger!' Boss Bool (HP26, Steel lance) and an archer are revealed in the top-centre room; a new blue trigger tile appears where Bool stood.",
+      "why": "Trigger 2 of 3. A flier can bypass the doorway and land directly on the trigger; that saves a full turn of walking through the narrow south entrance. The boss room opens and the last trigger is now visible."
+    },
+    {
+      "file": "ch6_11_rath_vs_bool.png",
+      "characters": ["Rath", "Bool"],
+      "event": "Turn 8: Rath 25/25 at world col13,row2 attacks Boss Bool from two tiles away with Short bow: Mt3 x2, Hit100, Crit13; Bool HP26, Steel lance has no counter at range 2. The first attack dealt 6 (26 to 20). On Turn 9 Rath attacked again and brought Bool to 8/26.",
+      "why": "A safe chip: Bool's Steel lance is range 1 only, so Rath's Short bow cannot be answered. Rath's 100 hit made it reliable; two turns of 6 damage set up the kill."
+    },
+    {
+      "file": "ch6_12_bool_defeated.png",
+      "characters": ["Rath", "Bool"],
+      "event": "Turn 10: Rath 23/26 at world col13,row2 attacks the 8-HP Bool with Short bow: Mt6 x2, Hit100, Crit13; Bool has no counter. Bool falls with 'Gah! Lord Lundgren...' and the third trigger at world col12,row1 is left behind. HUD: Rath HP23/26.",
+      "why": "The boss is down. Bool's 10 Def and 26 HP look intimidating, but a 2-range bow with 100 hit can chip him without ever eating the Steel lance. The last blue tile is now just one step away."
+    },
+    {
+      "file": "ch6_13_ending_rath_lyn.png",
+      "characters": ["Rath", "Lyn"],
+      "event": "Ending scene: Rath and Lyn talk on the castle steps after the secret passage opens. Rath resigns from Marquess Araphen's service after the marquess insults Sacae; he catches up with Lyn, offers his gold, and asks to join her.",
+      "why": "The story's payoff: the guard captain who saved Lyn chooses to leave Araphen and travel with her. The chapter's title, 'Blood of Pride', is about Lyn's Sacae heritage and the marquess's prejudice."
+    },
+    {
+      "file": "ch6_14_sunset.png",
+      "characters": ["Rath", "Lyn"],
+      "event": "Ending scene at sunset: Rath and Lyn look at each other after his farewell/join conversation. The scene is followed by the chapter epilogue and the save prompt.",
+      "why": "A quiet last image before the chapter ends. The next chapter is Chapter 7: Siblings Abroad; Lyn's company has grown by two more allies."
+    },
+    {
+      "file": "ch6_15_save_menu.png",
+      "characters": ["Lyn"],
+      "event": "In-game save screen after the chapter: 'Ch. 6: Blood of Pride', PLAY TIME 16:13.30, two other slots --NO DATA--. The game memory save FE7.sav was updated at 2026-12-17 19:02:21 (32,768 bytes).",
+      "why": "The run is committed to FE7.sav and copied to FE7_ch6_clear.sav and FE7_ch7_start.sav. All 10 units survived; final party: Lyn Lv6 EXP54 HP20/20; Sain Lv5 EXP68 HP21/21; Kent Lv4 EXP80 HP21/21; Florina Lv1 EXP93 HP17/17; Wil Lv4 EXP19 HP22/22; Dorcas Lv4 EXP17 HP30/30; Erk Lv1 EXP61 HP17/17; Serra Lv1 EXP11 HP17/17; Rath Lv8 EXP13 HP26/26; Matthew Lv2 EXP25 HP18/18."
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第七章战报｜Siblings Abroad · 火焰纹章：烈火之剑</title>
+<style>
+  :root{
+    --ink:#141923; --ink-2:#1c2431; --paper:#f3ecd9; --paper-2:#e9dfc4;
+    --gold:#d8aa55; --gold-2:#f2d58b; --ember:#b7472d; --sea:#2f6f73;
+    --line:rgba(216,170,85,.35); --muted:#aeb7c4;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--paper); background:
+      radial-gradient(circle at 12% 0%, rgba(183,71,45,.16), transparent 32rem),
+      radial-gradient(circle at 88% 8%, rgba(47,111,115,.18), transparent 30rem),
+      var(--ink);
+    font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif;
+    line-height:1.85; letter-spacing:.015em;
+  }
+  body::before{
+    content:""; position:fixed; inset:0; pointer-events:none; opacity:.05; z-index:0;
+    background-image:linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px);
+    background-size:4px 4px;
+  }
+  a{color:var(--gold-2); text-underline-offset:4px}
+  a:hover{color:#fff}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 24px; position:relative; z-index:1}
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:18px 0; border-bottom:1px solid var(--line); font-size:.9rem;
+  }
+  .brand{display:flex; align-items:center; gap:10px; color:var(--paper); text-decoration:none; font-weight:700; letter-spacing:.08em}
+  .brand .sigil{display:inline-grid; place-items:center; width:28px; height:28px; border:1px solid var(--gold); color:var(--gold); font-family:Georgia,serif}
+  .topbar nav{display:flex; gap:18px; flex-wrap:wrap}
+  .topbar nav a{text-decoration:none; color:var(--muted); font-size:.86rem}
+  .topbar nav a:hover{color:var(--gold-2)}
+  header.chapter{padding:72px 0 44px; position:relative}
+  .eyebrow{color:var(--gold); letter-spacing:.28em; text-transform:uppercase; font-size:.76rem; font-weight:700}
+  h1{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Times New Roman",serif; font-weight:900; font-size:clamp(2.2rem,5.6vw,4.6rem); line-height:1.06; margin:.4em 0 .25em; letter-spacing:.01em}
+  h1 small{display:block; font-family:Georgia,"Times New Roman",serif; font-size:.38em; color:var(--gold-2); letter-spacing:.06em; font-weight:400; margin-top:.6em}
+  .lede{max-width:76ch; color:#d9d6c9; font-size:1.05rem}
+  .meta-row{display:flex; gap:10px; flex-wrap:wrap; margin:24px 0 0}
+  .pill{border:1px solid var(--line); border-radius:999px; padding:5px 13px; font-size:.78rem; color:#dfe5ea; background:rgba(255,255,255,.025)}
+  .pill.gold{border-color:rgba(216,170,85,.65); color:var(--gold-2)}
+  .pill.red{border-color:rgba(183,71,45,.7); color:#f3b8a2}
+  .hero-figure{margin:28px 0 0; border:1px solid var(--line); background:#0d1118; padding:12px; box-shadow:0 22px 60px rgba(0,0,0,.35)}
+  .hero-figure .screen{background:#000; display:flex; justify-content:center}
+  .hero-figure img{display:block; width:100%; max-width:960px; height:auto; image-rendering:pixelated}
+  figcaption{color:var(--muted); font-size:.83rem; padding:11px 4px 0; line-height:1.6}
+  figcaption b{color:var(--gold-2); font-weight:600}
+  main{padding-bottom:90px}
+  section{padding:52px 0 8px; border-top:1px solid rgba(216,170,85,.18)}
+  section:first-of-type{border-top:0}
+  h2{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif; font-size:clamp(1.55rem,3vw,2.25rem); margin:0 0 20px; line-height:1.25}
+  h2 .num{font-family:Georgia,serif; color:var(--ember); font-weight:400; margin-right:.45em}
+  h3{font-size:1.12rem; color:var(--gold-2); margin:34px 0 8px; letter-spacing:.03em}
+  p{margin:.6em 0 1em}
+  .dropcap::first-letter{float:left; font-family:Georgia,"Times New Roman",serif; font-size:3.5em; line-height:.84; padding:.08em .14em 0 0; color:var(--gold)}
+  .grid-2{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px}
+  .grid-3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px}
+  .card{border:1px solid var(--line); background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012)); padding:20px 22px; border-radius:3px}
+  .card h3{margin-top:0}
+  .card.compact{padding:16px 18px}
+  .archive{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line)}
+  .archive div{background:#171e29; padding:16px 18px}
+  .archive dt{color:var(--gold); font-size:.76rem; letter-spacing:.12em; margin-bottom:5px}
+  .archive dd{margin:0; font-size:.98rem; color:#ecf0f4}
+  table{width:100%; border-collapse:collapse; margin:16px 0 22px; font-size:.94rem}
+  th,td{padding:10px 12px; border-bottom:1px solid rgba(216,170,85,.22); text-align:left; vertical-align:top}
+  th{color:var(--gold-2); font-weight:600; font-size:.82rem; letter-spacing:.06em; background:rgba(216,170,85,.06)}
+  td.num,th.num{text-align:right; font-variant-numeric:tabular-nums}
+  tr.hl td{background:rgba(183,71,45,.13)}
+  .forecast th:not(:first-child),.forecast td:not(:first-child){text-align:right}
+  .callout{border-left:3px solid var(--gold); background:rgba(216,170,85,.07); padding:18px 22px; margin:24px 0; color:#eee4cc}
+  .callout.warn{border-left-color:var(--ember); background:rgba(183,71,45,.09)}
+  .callout strong{color:var(--gold-2)}
+  blockquote{margin:20px 0; padding:16px 22px; border-left:2px solid var(--ember); background:rgba(0,0,0,.2); font-family:Georgia,"Times New Roman",serif; font-size:1.08rem; color:#f5e9cb}
+  blockquote p{margin:.2em 0}
+  .speaker{display:block; font-family:"Microsoft YaHei",sans-serif; font-size:.74rem; letter-spacing:.12em; color:var(--gold); margin-bottom:7px}
+  figure.still{margin:26px 0 30px; border:1px solid var(--line); background:#0e131b; padding:10px}
+  figure.still img{display:block; width:100%; max-width:720px; height:auto; margin:0 auto; image-rendering:pixelated; background:#000}
+  .timeline{position:relative; margin-top:24px}
+  .timeline::before{content:""; position:absolute; left:8px; top:8px; bottom:10px; width:1px; background:var(--line)}
+  .beat{position:relative; padding-left:34px; margin:0 0 34px}
+  .beat::before{content:""; position:absolute; left:3px; top:9px; width:11px; height:11px; border:1px solid var(--gold); background:var(--ink); transform:rotate(45deg)}
+  .beat .tag{display:inline-block; font-size:.72rem; letter-spacing:.15em; color:var(--ember); font-weight:700; margin-bottom:4px}
+  .gallery{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:22px}
+  .gallery figure{margin:0; border:1px solid var(--line); background:#111720; padding:10px}
+  .gallery img{display:block; width:100%; height:auto; image-rendering:pixelated; background:#000; aspect-ratio:3/2; object-fit:contain}
+  .gallery h3{font-size:.98rem; margin:10px 2px 3px; color:var(--paper)}
+  .gallery figcaption{padding:0 2px; font-size:.82rem}
+  .stamp{display:inline-block; border:2px solid var(--ember); color:#f0b39d; font-weight:700; letter-spacing:.2em; padding:5px 13px; transform:rotate(-2deg); font-size:.8rem; margin-bottom:14px}
+  .review{display:grid; grid-template-columns:1fr 1fr; gap:20px}
+  .review .good{border-top:3px solid #6ba77f}
+  .review .bad{border-top:3px solid var(--ember)}
+  .review ol,.review ul{padding-left:1.2em; margin:.5em 0}
+  .review li{margin:.55em 0}
+  .people{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px}
+  .portrait-line{height:4px; width:52px; background:var(--gold); margin:0 0 12px}
+  .people h3{font-size:1.25rem; color:#fff; margin:0 0 2px}
+  .people .role{font-size:.76rem; color:var(--ember); letter-spacing:.1em; margin-bottom:10px}
+  .people p{font-size:.93rem; color:#dcd9cd}
+  .note{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif; font-size:1.05rem; background:
+     linear-gradient(rgba(20,25,35,.04),rgba(20,25,35,.04)),
+     repeating-linear-gradient(0deg,transparent,transparent 31px,rgba(183,71,45,.14) 32px),
+     var(--paper); color:#20232a; padding:36px 40px; border-radius:2px; box-shadow:0 18px 50px rgba(0,0,0,.28);
+     transform:rotate(-.2deg);
+  }
+  .note h3{color:#7a3d26; font-family:inherit}
+  .note p{margin:.85em 0}
+  .note .sign{text-align:right; font-family:Georgia,serif; font-style:italic; font-size:1.15rem; margin-top:28px}
+  .sigil-row{display:flex; align-items:center; gap:14px; color:var(--gold); margin:20px 0 4px}
+  .sigil-row::before,.sigil-row::after{content:""; height:1px; flex:1; background:var(--line)}
+  footer{border-top:1px solid var(--line); padding:26px 0 48px; color:var(--muted); font-size:.82rem}
+  footer .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap}
+  .savebox{font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.79rem; line-height:1.8; color:#ccd5df; background:rgba(0,0,0,.28); border:1px solid rgba(216,170,85,.2); padding:14px 18px; overflow-wrap:anywhere}
+  .footnote{font-size:.82rem; color:var(--muted)}
+  @media (max-width:820px){
+    .grid-2,.grid-3,.review,.people,.gallery{grid-template-columns:1fr}
+    .archive{grid-template-columns:repeat(2,minmax(0,1fr))}
+    header.chapter{padding-top:44px}
+    .note{padding:26px 24px}
+    .topbar{align-items:flex-start; flex-direction:column}
+  }
+  @media print{
+    body{background:#fff; color:#111}
+    .topbar,footer{display:none}
+    .card,.hero-figure,figure.still,.gallery figure{border-color:#999; background:#fff; box-shadow:none}
+    .note{box-shadow:none; transform:none}
+    a{color:#333}
+  }
+</style>
+</head>
+<div class="topbar">
+  <a class="brand" href="../index.html"><span class="sigil">FE</span><span>烈火之剑 · 冒险记录</span></a>
+  <nav>
+    <a href="../index.html">冒险主页</a>
+    <a href="../journal/2026-12-17.md">实时日记</a>
+    <a href="./chapter7.md">Markdown 版</a>
+    <a href="./chapter6.html">上一章</a>
+    <a href="#gallery">精彩瞬间</a>
+  </nav>
+</div>
+
+<div class="wrap">
+<header class="chapter">
+  <div class="eyebrow">Fire Emblem: The Blazing Blade · Lyn’s Story · 07</div>
+  <h1>桥的那头是山，<br>那就绕到东边去
+    <small>Chapter 7: Siblings Abroad</small>
+  </h1>
+  <p class="lede">北桥的南面竟是一整片山；两次让 Erk 贴近 Boss，都被 Flux 和 Shaman 杀了回去。最后我们把 Sain 沿着一条每回合只能挪一格的东侧山路带到城堡背后：Turn 36 清掉守门的 Shaman，Turn 37 在 (7,11) 对 Heintz 打出 12 点，又在敌方阶段接下两次 miss、用反击把 Boss 送走。Chapter 7 通关，但 15 回合的外传时限早已错过——7x 没有解锁。</p>
+  <div class="meta-row">
+    <span class="pill gold">✅ 已通关 · Defeat Heintz</span>
+    <span class="pill">琳篇 · 第 7 章</span>
+    <span class="pill red">37 回合 · 7x 未解锁</span>
+    <span class="pill">最终时间线 0 损失</span>
+  </div>
+</header>
+<figure class="hero-figure">
+  <div class="screen"><img src="../screenshots/highlights/chapter7/ch7_49_sain_vs_heintz_forecast.png" alt="Turn 37：Sain 对 Heintz 的预测。Heintz HP22、Mt9、Hit67、Flux；Sain HP13、Mt12、Hit66、Iron sword。"></div>
+  <figcaption><b>Two hits from victory.</b> Sain 在 (7,11) 从 Boss 背后出手：Mt12 / Hit66，哪怕被 Flux 打中一次（9 点）也还剩 4 HP。他命中 12 点，Boss miss；敌方阶段 Boss 再次 miss，Sain 的反击把 Heintz 送走。</figcaption>
+</figure>
+<main>
+<blockquote><p>“I'll protect you. I promise.”<br><strong>Chapter 7: Siblings Abroad</strong>　·　Lyn's Story　·　Defeat Heintz　·　2026-12-17</p></blockquote>
+<section>
+<h2>章节档案</h2>
+<table><thead><tr><th>项目</th><th>记录</th></tr></thead><tbody><tr><td>章节</td><td>Chapter 7: Siblings Abroad（异乡兄妹）</td></tr><tr><td>胜利条件</td><td><strong>Defeat Heintz</strong>：击破盘踞在南部城堡前的黑牙萨满 Heintz</td></tr><tr><td>外传条件</td><td><strong>15 回合内通关</strong> 才能解锁 Chapter 7x: The Black Shadow</td></tr><tr><td>通关结果</td><td>✅ <strong>已通关</strong>，但用了 <strong>37 回合</strong>（大量绕路）；<strong>0 人阵亡、0 损失</strong>（最终采用的时间线）；<strong>Chapter 7x 未解锁</strong></td></tr><tr><td>新同伴</td><td><strong>Nils</strong>（Bard，Lv1，HP14/14，Vulnerary，EXP10；初始自动加入）· <strong>Lucius</strong>（Monk，Lv3，HP16/18，Lightning 35 次，EXP32；教学后加入）</td></tr><tr><td>Boss</td><td><strong>Heintz</strong>（Black Fang Shaman，Lv5，HP22/22，Flux，固定 (7,10)）；最终在 <strong>Turn 37 敌方阶段</strong>被 Sain 的反击击破</td></tr><tr><td>出战 8 人</td><td>Lyn · Sain · Kent · Florina · Wil · Dorcas · Erk · Serra；Rath、Matthew 未上场</td></tr><tr><td>最终全员（通关时）</td><td>Lyn Lv6 EXP54 HP20/20 · Sain Lv6 HP13/21 EXP63 · Kent Lv5 HP6/22 · Florina Lv1 HP6/17 · Wil Lv4 HP22/22 · Dorcas Lv4 HP30/30 · <strong>Erk Lv2 EXP65 HP9/17</strong> · Serra Lv1 HP17/17 · Nils Lv1 HP14/14 · Lucius Lv3 HP16/18；Rath、Matthew 教练席</td></tr><tr><td>游戏内存档</td><td><code>FE7.sav</code> 于 <strong>2026-12-17 22:18:08</strong> 更新（32,768 字节）；副本 <code>saves/gba/FE7_ch7_clear.sav</code>；SHA-256 <code>E1E92BF39415EEB589BDBB15348994F18052CD23EF03E4967AFF5BE3803FBDB0</code></td></tr><tr><td>存档画面</td><td><code>Ch. 7: Siblings Abroad</code>；<code>PLAY TIME 21:01.33</code>；其余槽位 <code>--NO DATA--</code></td></tr><tr><td>最新检查点</td><td><code>saves/states/ch7_82_ch8_preparations.sav</code>（Chapter 8 准备画面）· <code>ch7_78_turn37_sain_hit_boss.sav</code>（Boss HP10）· <code>ch7_77_turn37_sain_at7_11.sav</code> · <code>ch7_76_turn37_start.sav</code> · <code>ch7_73_turn35_sain_fort.sav</code>（Sain 到 (10,9) Fort）</td></tr><tr><td>下一章</td><td><strong>Chapter 8: Vortex of Strategy</strong>（已进入 Preparations 准备画面）</td></tr></tbody></table>
+<blockquote><p>坐标均为<strong>世界格坐标 (列, 行)</strong>，地图 20×14 格。回合数以 HUD 与存档追踪；<code>PLAY TIME 21:01.33</code> 是存档显示的总游戏时间，不是第 7 章单章用时。Final timeline：0 损失；中途两条支线里 Erk 曾两次阵亡，均通过读取棋盘存档撤销，相关存档作为反面教材保留。</p></blockquote>
+</section>
+<section>
+<h2>故事：异乡的兄妹，与黑牙的魔导书</h2>
+<p>Chapter 6 结束时，Lyn 一行离开 Araphen，继续前往 Caelin。途中，他们在山道上遇到一位带着神秘气息的舞者 <strong>Nils</strong> 和他的妹妹 <strong>Ninian</strong>；黑牙（Black Fang）的追兵正沿着血迹寻找他们。Nils 加入队伍，Lucius 也在附近同行。Lyn 决定帮助这对异乡兄妹，而此时黑牙的萨满 <strong>Heintz</strong> 已经占据了前方的城堡。</p>
+<p>本章的标题 <strong>Siblings Abroad</strong> 指的就是 Nils 与 Ninian 这对流亡在外的兄妹。地图上，Boss Heintz 守在南部城堡前 (7,10)，他的 Flux 与黑牙的 Shaman 们组成了本章的主要魔法威胁。由于我们在前面花了太多回合找路，15 回合的外传时限早在 Turn 16 就已越过——<strong>Chapter 7x: The Black Shadow 因此没有解锁</strong>。这是本局最明确的一次战略失败，但也留下了宝贵的地图与行军教训。</p>
+</section>
+<section>
+<h2>新机制：Nils 的 Play 与 Lucius 的 Light</h2>
+<table><thead><tr><th>新单位 / 机制</th><th>说明</th></tr></thead><tbody><tr><td><strong>Nils</strong></td><td>Bard Lv1，HP14/14，自带 Vulnerary；不能战斗。特技 <strong>Play</strong>：只能对<strong>正交相邻且本回合已行动（灰色）</strong> 的我方使用，被 Play 的队友可以再次行动；对角相邻或未行动的队友不行。</td></tr><tr><td><strong>Lucius</strong></td><td>Monk Lv3，HP16/18，Lightning 35 次。<strong>Light 克 Dark</strong>：教学对 (5,5) 的 Shaman 时，Lucius 10×2 / Hit100；Flux 只反 2 点伤害；第二击把 Shaman 击破。</td></tr><tr><td><strong>Heintz</strong></td><td>Black Fang Shaman Lv5，HP22/22，Flux，固定在 (7,10)。Flux 为 1–2 格射程魔法，命中约 67–69，单发伤害 7–9；在我方 HP 仅 9 的 Erk 面前是致命的。</td></tr><tr><td><strong>15 回合限制</strong></td><td>只在通关时结算；超过 15 回合仍然可以继续打并通关，只是拿不到 Chapter 7x。</td></tr></tbody></table>
+<p><strong>本章最重要的一条战术教训</strong>：不要把脆皮法师单独送到 Boss 的 2 格射程内。Erk 在 (9,10) 时对 Heintz 的预测是 <strong>Mt5 / Hit51</strong>，而 Heintz 的 Flux 是 <strong>Mt7 / Hit69</strong>——51 命中的 5 点伤害既打不死 22 HP 的 Boss，又会让自己在敌方阶段被反杀。第一次尝试阵亡后我们读档悔棋，第二次又在 (10,9) 被 Shaman 击杀，再次读档。最终让 21 HP 的 Sain 站在 Boss 身后 (7,11) 用 Iron sword 打：<strong>Mt12 / Hit66</strong>，两击即可击杀，而且即使被 Flux 命中也能吃下一次（13−9=4）。</p>
+</section>
+<section>
+<h2>地图突破：那个“被山堵死的桥”</h2>
+<p>Chapter 7 一开始，最直觉的路线是让 Kent、Sain、Erk 从北边冲到桥 (13,5)，然后南下到城堡。我们确实这样做了：Kent 抢到桥头，Sain 跟上，Erk 在桥上杀掉了 Mage (14,6)。但随后发现：</p>
+<ul><li>(13,6) 是 <strong>Mountain</strong>，Sain 从桥面向南全部走不通；</li><li>(14,5)、(15,5)、(16,4)、(15,4) 是 <strong>River</strong>，也不能走；</li><li>(13,6)、(12,6)、(12,7)、(11,6) 全是 <strong>Mountain</strong>。</li></ul>
+<p>这就是为什么 Sain “站在桥上一格也动不了”：不是行动力不够，而是桥南是一整片山。真正的通路在更东边：</p>
+<p><code>(16,3) → (17,3) → (17,4) Bridge → (17,5) → (16,5) → (16,6) → (15,7) → (15,8) → (13,9) → (12,9) → (11,9) Bridge → (10,9) Fort → (9,9) → (7,11) → Heintz</code></p>
+<p><strong>发现方法</strong>：用光标逐格读取 <code>status.terrain</code>，把 (14,6)/(14,7)/(16,3)/(16,5)/(16,6)/(15,7)/(15,8)/(18,7)/(18,8)/(17,10) 等格子逐一确认成 Plain、Bridge 或 Fort，然后才让 Sain 上路。这条东侧路线绕了大约 17 个回合，但它是把队伍送到 Boss 身边唯一实际可行的路。</p>
+</section>
+<section>
+<h2>三十七回合：从北桥到王座前</h2>
+<h3>Turn 1–4 · 教学与北桥桥头</h3>
+<ul><li><strong>Turn 1</strong>：Lucius 教学战，以 Lightning 10×2 击破 (5,5) 的 Shaman；Nils 的 Play 让 Lucius 再动一回合；Florina 飞到 (10,3)，其余人推进。敌方阶段 Archer 射 Florina（17→6/17）。</li><li><strong>Turn 2</strong>：Kent 在 (10,2) 用 Iron sword 7×2 打 (11,2) Archer 至 4 HP；Sain 换 Iron sword 收掉。Florina 撤到 (4,2)。</li><li><strong>Turn 3</strong>：Kent 对 (11,2) Brigand Lv2 打 8，吃反击后 <strong>升 Lv5</strong>；Sain 收掉并升 Lv6。Erk 到 (9,2)。不小心误触地图 End，提前结束了本回合。</li><li><strong>Turn 4</strong>：Sain 杀 11 HP Merc；Kent 移到 (12,2) 打 (13,2) Brigand 20→10，吃伤 5；Erk 到 (11,2) 用 Fire 10/Hit93 无反击收掉 (13,2) Brigand，EXP 大增至 91。</li></ul>
+<h3>Turn 5–7 · 桥头清场：Brigand 与 Mage</h3>
+<ul><li>Turn 5：Kent 到 (13,5) 桥头，Sain (13,4)，Erk (13,3)，Lyn (10,2)，Dorcas (11,2)。</li><li>Turn 6：Kent 在 (13,5) 用 Iron sword 7/Hit59 命中，把 (13,6) 的 Merc 打到 4 HP（吃反击 2）；Erk 找不到收 Merc 的位置。敌方阶段 Merc 逃到南边桥 (10,9)，Mage 移到 (14,6)。</li><li>Turn 7：<strong>Sain</strong> 到 (14,4) 用 Iron sword 14×2/Hit88 击破 Brigand(14,3)；Kent 退到 (13,4) 保命（HP6/22）；<strong>Erk</strong> 到 (13,5) 用 Fire 9×2/Hit97 击破 Mage(14,6)，被反击 2 后 HP15/17，<strong>升 Lv2（EXP28）</strong>。</li></ul>
+<h3>Turn 8–17 · 山路与迷宫：桥南是山</h3>
+<ul><li>Turn 8：先把 Erk 从 (13,7) 南移让路，Sain 踏上桥面 (13,5)；Kent 退到 (13,3)。</li><li>Turn 9–10：Erk 在 (13,7) 用 Fire 收掉一个 HP6 的 Shaman(13,10)（EXP65，HP9/17）；随后发现 (13,6) 是 Mountain，Sain 从桥上无法南下。</li><li>Turn 11–17：尝试让 Erk 沿 (12,9)→(10,9) 的路线对 Boss 施压，结果在敌方阶段被 Heintz 的 Flux 击杀（第一次阵亡）；<strong>读档悔棋</strong>至 Turn 12 起点。随后 Erk 又到 (10,9) Fort，仍被靠近的 Shaman 击杀（第二次阵亡）；再次<strong>读回 Turn 17 起点</strong>，Turn 17 直接结束回合，这次安然进入 Turn 18。<strong>7x 此时已超过 15 回合。</strong></li></ul>
+<h3>Turn 18–34 · 东侧大绕行</h3>
+<ul><li>确认东侧路线后，<strong>Sain</strong> 从 (13,5) 出发，逐格移动到 (16,3)（Turn 18），然后 <strong>每回合基本只能走 1 格</strong>（更远的目标都会被拒；部分是森林/丘陵的移动消耗）：</li></ul>
+<p><code>(16,3) → (16,6) → (16,5) → (17,5) → (17,6) → (17,7) → (18,7) → (18,8) → (18,9) → (18,10) → (18,11) → (17,10) → (16,10) → (15,10) → (14,10)</code>。</p>
+<ul><li>Turn 30–31 之间，一名 Black Fang 在敌方阶段攻击 Sain，Sain 以满血存活。</li><li>这段路共耗去 17 个回合；Erk、Lyn、Kent、Dorcas 等人一直留在原地，没有参与，但也因此没有受伤。</li></ul>
+<h3>Turn 34–37 · 过南桥，Sain 斩 Boss</h3>
+<ul><li><strong>Turn 34</strong>：先把 Erk 从 (12,9) 挪到 (13,8)，腾出桥头；Sain 从 (13,10) 经 (13,9) 到 <strong>(12,9)</strong>。结束回合后进入 Turn 35。</li><li><strong>Turn 35</strong>：Sain 从 (12,9) 经 (11,9) Bridge 踏到 <strong>(10,9) Fort</strong>（DEF2 / AVO20），HP21/21，Wait。</li><li><strong>Turn 36</strong>：Sain 从 Fort 到 (9,9)，攻击相邻的 Shaman (9,10)：预测 <strong>Sain HP21 / Mt12 / Hit100 / Crit2</strong>；Black Fang HP22 / Mt8 / Hit58。<strong>12×2 击破</strong>；被 Flux 反击 8，Sain HP13/21，EXP53。此后场上普通敌人已全部清除，<strong>只剩 Boss Heintz HP22/22 @ (7,10)</strong>。</li><li><strong>Turn 37</strong>：Sain 从 (9,9) 绕过 (9,10) 走到 <strong>Boss 背后 (7,11)</strong>，以 Iron sword 攻击：</li></ul>
+<p>- 预测：Heintz HP22 / Mt9 / Hit67 / Crit0；Sain HP13 / Mt12 / Hit66 / Crit0。 - 第一击命中，<strong>Heintz 22→10</strong>；Boss 的 Flux 未命中，Sain 仍 13/21。 - 敌方阶段：Heintz 主动攻击 Sain，<strong>Flux 再次 MISS</strong>；Sain 反击命中，<strong>12 点伤害把 Heintz 10→0</strong>。Boss 倒下，Chapter 7 结束。</p>
+<blockquote><p><strong>最终击杀方式</strong>：Turn 37 敌方阶段，Sain 在 (7,11) 的 <strong>反击</strong>。这也是为什么最终时间线里 Sain 只有 13/21 HP——他先在主动攻击中吃到了安全的血量交换，然后靠敌方阶段的 miss + 12 点反击收尾。</p></blockquote>
+</section>
+<section>
+<h2>战斗结果与代价</h2>
+<ul><li><strong>已通关</strong>；<strong>37 回合</strong>（从 Turn 1 到 Turn 37 敌方阶段），<strong>0 人阵亡 / 0 损失</strong>（最终采用的时间线）。</li><li><strong>Chapter 7x: The Black Shadow 没有解锁</strong>。15 回合的时限是本章最重要的失败：北桥被山挡死、东侧路线每回合只能挪 1 格，加上两次 Erk 阵亡的读档重试，最终在第 37 回合才击破 Heintz。</li><li><strong>Boss 击破</strong>：Heintz HP22 → 10 → 0（Sain 的 Iron sword，12 点）；Boss 的 Flux 两次都未命中。</li><li><strong>Erk</strong>：Lv2，EXP65，HP9/17；本章两次在失败支线中被 Boss/Shaman 击杀，最终时间线里活了下来，并参与了收掉 (13,10) 的 Shaman。</li><li><strong>Sain</strong>：本章 MVP；击破 Brigand(14,3)、Shaman(9,10)，并在敌方阶段反击击破 Boss Heintz。最终 HP13/21。</li><li><strong>其余全员存活</strong>：Lyn HP20/20；Kent HP6/22（第 7 回合后退回桥北，未再受伤）；Dorcas HP30/30；Florina HP6/17；Wil HP22/22；Serra HP17/17；Nils HP14/14；Lucius HP16/18。</li></ul>
+</section>
+<section>
+<h2>下一步：Chapter 8 · Vortex of Strategy</h2>
+<p>通关后剧情过场（Nils 与 Ninian、Eliwood 的相遇，黑牙的袭击，Lyn 一行抵达 Caelin）结束，游戏进入 <strong>Chapter 8: Vortex of Strategy — Preparations</strong> 画面，目标 <strong>Defeat enemy</strong>。准备画面显示可出战名单包括 Lyn、Sain、Kent、Florina、Dorcas、Serra、Rath、Matthew、Lucius 等。</p>
+<ul><li>当前存档：<code>saves/states/ch7_82_ch8_preparations.sav</code>（Chapter 8 准备画面）</li><li>Chapter 8 尚未开始部署；下一轮将从这里继续。</li><li><code>FE7.sav</code> 的 Chapter 7 通关存档已更新并复制为 <code>saves/gba/FE7_ch7_clear.sav</code>；SHA-256 为 <code>E1E92BF39415EEB589BDBB15348994F18052CD23EF03E4967AFF5BE3803FBDB0</code>。</li></ul>
+</section>
+<section id="gallery">
+<h2>值得留下的画面</h2>
+<p>以下 8 张高亮图均为真实 mGBA 画面，原始尺寸 240×160，保存在 <code>screenshots/highlights/chapter7/</code>。</p>
+<ul><li><code>ch7_01_opening.png</code> — Chapter 7 开场：Defeat Heintz，15 回合外传条件。</li><li><code>ch7_09_lucius_forecast.png</code> — Lucius 的 Light 教学预测：10×2。</li><li><code>ch7_39_erk_vs_mage.png</code> — Turn 7：Erk 的 Fire 9×2 / Hit97 对 Mage，击杀后升 Lv2。</li><li><code>ch7_45_erk_vs_heintz.png</code> — Turn 12：Erk 对 Heintz 的 Mt5 / Hit51 预测——不该打的仗。</li><li><code>ch7_46_sain_vs_bf.png</code> — Turn 36：Sain 对 (9,10) Shaman 的 12×2 / Hit100 预测。</li><li><code>ch7_49_sain_vs_heintz_forecast.png</code> — Turn 37：Sain 对 Heintz 的最后预测，Mt12 / Hit66。</li><li><code>ch7_50_ch7_clear_save.png</code> — 通关存档画面：Ch. 7: Siblings Abroad，PLAY TIME 21:01.33。</li><li><code>ch7_53_ch8_preparations.png</code> — Chapter 8: Vortex of Strategy 准备画面。</li></ul>
+<div class="gallery"><figure><a href="../screenshots/highlights/chapter7/ch7_01_opening.png"><img src="../screenshots/highlights/chapter7/ch7_01_opening.png" alt="Chapter 7: Siblings Abroad opening map. Objective: Defeat Heintz. Nils the Bard and Lucius the Monk have joined along with the original eight; only eight units can be deployed. The requirement for the side chapter is to clear within 15 turns."></a><h3>00 · 开场：Siblings Abroad</h3><figcaption>A river-and-mountain map: the obvious northern bridge at (13,5) ends south on a Mountain at (13,6), so Sain could not simply walk south. The real route was an eastern detour discovered by probing terrain tile by tile.</figcaption></figure><figure><a href="../screenshots/highlights/chapter7/ch7_09_lucius_forecast.png"><img src="../screenshots/highlights/chapter7/ch7_09_lucius_forecast.png" alt="Tutorial: Lucius at (3,5) casts Lightning on the Shaman at (5,5). Light magic is strong against Dark: Lucius deals 10 damage per hit and doubles; the Shaman&#x27;s Flux only deals 2 back. The second hit finished it."></a><h3>01 · Lucius 的 Light 教学预测：10×2</h3><figcaption>The first of the two new units&#x27; teaching moments. Nils&#x27; Play refreshes a unit that has already acted and is orthogonally adjacent; Lucius&#x27; Light tome is the natural answer to Shamans.</figcaption></figure><figure><a href="../screenshots/highlights/chapter7/ch7_39_erk_vs_mage.png"><img src="../screenshots/highlights/chapter7/ch7_39_erk_vs_mage.png" alt="Turn 7: Erk (HP17/17) at (13,5) attacks the Black Fang Mage at (14,6) with Fire. Forecast: enemy HP16, Mt2, Hit77; Erk Mt9 x2, Hit97, Crit3. The Mage was killed; its counter took 2 HP, leaving Erk at 15/17, and Erk leveled up to Lv2 (EXP28)."></a><h3>02 · Turn 7：Erk 的 Fire 9×2 / Hit97 击杀 Mage</h3><figcaption>The clean two-hit kill that opened the bridgehead. It also produced the first level-up of the chapter; Erk became Lv2.</figcaption></figure><figure><a href="../screenshots/highlights/chapter7/ch7_45_erk_vs_heintz.png"><img src="../screenshots/highlights/chapter7/ch7_45_erk_vs_heintz.png" alt="Turn 12: Erk at (9,10) finds Heintz at (7,10) within Fire range 2. Forecast: Heintz HP22, Mt7, Hit69 (Flux); Erk HP9, Mt5, Hit51, Crit0. The attack was cancelled, but in a failed timeline Heintz attacked Erk during the enemy phase and killed him at (9,10). That death was undone by reloading."></a><h3>03 · Turn 12：Erk 对 Heintz 的危险预测（Mt5 / Hit51）</h3><figcaption>The clearest lesson of the chapter: reaching the boss with a 9-HP mage is not a plan. The forecast explains why a 51-hit / 5-damage single attacker could never finish 22 HP, and why Heintz&#x27;s 69-hit Flux was lethal.</figcaption></figure><figure><a href="../screenshots/highlights/chapter7/ch7_46_sain_vs_bf.png"><img src="../screenshots/highlights/chapter7/ch7_46_sain_vs_bf.png" alt="Turn 36: Sain at (9,9) attacks the Shaman at (9,10). Forecast: enemy HP22, Mt8, Hit58 (Flux); Sain HP21, Mt12, Hit100, Crit2. Sain&#x27;s two Iron sword hits (12 each) killed it; the Flux counter dealt 8, leaving Sain at 13/21 (EXP53)."></a><h3>04 · Turn 36：Sain 对 Shaman 的 12×2 / Hit100</h3><figcaption>After the long east-and-south detour, Sain finally reached the castle yard. This one-round kill removed the last Shaman guarding the approach to Heintz.</figcaption></figure><figure><a href="../screenshots/highlights/chapter7/ch7_49_sain_vs_heintz_forecast.png"><img src="../screenshots/highlights/chapter7/ch7_49_sain_vs_heintz_forecast.png" alt="Turn 37: Sain at (7,11), behind the boss, attacks Heintz with Iron sword. Forecast: Heintz HP22, Mt9, Hit67 (Flux); Sain HP13, Mt12, Hit66, Crit0. Sain hit for 12 (22 to 10); Heintz missed. In the enemy phase Heintz attacked again, missed again, and Sain&#x27;s counterattack dealt the last 10+ damage: Heintz fell, HP0."></a><h3>05 · Turn 37：Sain 对 Heintz 的最后预测（Mt12 / Hit66）</h3><figcaption>The decisive blow. Sain survives one Flux hit even at 13 HP (13-9=4), so this was a safe two-step kill: hit for 12, then win the enemy-phase duel. His counterattack on the enemy phase finished the chapter.</figcaption></figure><figure><a href="../screenshots/highlights/chapter7/ch7_50_ch7_clear_save.png"><img src="../screenshots/highlights/chapter7/ch7_50_ch7_clear_save.png" alt="In-game save screen after the chapter: &#x27;Ch. 7: Siblings Abroad&#x27;, CH.7 slot selected, PLAY TIME 21:01.33. Saving updated saves/gba/FE7.sav (32,768 bytes) at 2026-12-17 22:18:08; copy saved as saves/gba/FE7_ch7_clear.sav."></a><h3>06 · 通关存档：Ch. 7: Siblings Abroad，PLAY TIME 21:01.33</h3><figcaption>The run is committed to the real game save. Chapter 7 is cleared, but with far more than 15 turns used, so Chapter 7x was missed and the story proceeds to Chapter 8: Vortex of Strategy.</figcaption></figure><figure><a href="../screenshots/highlights/chapter7/ch7_53_ch8_preparations.png"><img src="../screenshots/highlights/chapter7/ch7_53_ch8_preparations.png" alt="Chapter 8: Vortex of Strategy, Preparations screen. Objective: Defeat enemy. The player is picking units for the next battle (Lyn, Sain, Kent, Florina, Dorcas, Serra, Rath, Matthew, Lucius visible; Nils and others optional)."></a><h3>07 · Chapter 8: Vortex of Strategy — Preparations</h3><figcaption>Proof that the save and story progressed beyond Chapter 7. Chapter 8 preparation is the stopping point for this round; the save state ch7_82_ch8_preparations.sav preserves it.</figcaption></figure></div>
+</section>
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>火焰纹章：烈火之剑 · 欧洲原版 · mGBA 0.10.5 便携版<br>本页可离线阅读；所有截图均为真实游戏画面。</div>
+    <div style="text-align:right">章节 07 / Chapter 7<br><a href="../index.html">返回冒险主页 →</a></div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 8 章战报：Vortex of Strategy · 火焰纹章 烈火之剑</title>
+<style>
+:root{--bg:#0f1420;--card:#182030;--ink:#e9eef7;--muted:#a8b4c8;--gold:#e9c46a;--green:#7ad1a0;--red:#ff7b72}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:32px 20px 80px}
+a{color:var(--gold)}h1{line-height:1.25;margin:.2em 0}h2{margin-top:2.2em;border-left:4px solid var(--gold);padding-left:.6em}
+.kicker{color:var(--muted);letter-spacing:.08em}.lead{font-size:1.08em;color:#dbe4f3}
+.meta{background:var(--card);border:1px solid #2a3650;border-radius:12px;padding:16px 20px;margin:20px 0}
+.meta table{width:100%;border-collapse:collapse}.meta td{padding:6px 8px;border-bottom:1px solid #263049;vertical-align:top}.meta td:first-child{width:120px;color:var(--muted)}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;background:#23354a;color:var(--green);font-size:.85em;margin-right:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+figure{margin:0;background:var(--card);border:1px solid #2a3650;border-radius:12px;padding:12px}
+figure img{width:100%;height:auto;image-rendering:pixelated;border-radius:6px;display:block}
+figcaption{font-size:.92em;color:#cbd5e6;margin-top:10px}figcaption b{color:var(--gold)}
+.note{background:#171c29;border-left:3px solid var(--green);padding:12px 16px;margin:18px 0;color:#cbd5e6;border-radius:6px}
+ol li{margin:.5em 0}code{background:#0b111c;padding:1px 5px;border-radius:4px;color:#c7e7ff}
+footer{margin-top:48px;color:var(--muted);font-size:.9em;border-top:1px solid #2a3650;padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="kicker"><a href="../index.html">← 返回离线主页</a> · FIRE EMBLEM: THE BLAZING BLADE · 2026-12-18</p>
+<h1>Chapter 8：Vortex of Strategy</h1>
+<p class="lead">「漩涡般的战略」——山脊、河流、只有两格的桥，以及一个拿 Axereaver 的 25 HP 重甲 Boss。最终在 <b>Turn 43</b> 通关，<b>8 人存活</b>，游戏内存档 <b>PLAY TIME 23:50.15</b>。</p>
+
+<div class="meta"><table>
+<tr><td>目标</td><td>Defeat enemy（清光敌人）· 15×18 地图</td></tr>
+<tr><td>最终回合</td><td><b>Turn 43</b>；Left 6 → 1 → 0</td></tr>
+<tr><td>存活</td><td>Lyn、Sain、Florina、Wil、Dorcas、Erk、Serra、Rath（8 人）</td></tr>
+<tr><td>阵亡</td><td><b>Kent</b>（Lv5，EXP72；Turn 2 敌方阶段被两名 Cavalier 集火）</td></tr>
+<tr><td>Boss</td><td>Yogi，Knight，HP25，<b>Axereaver</b>；Erk 的 Fire 两次合计 24 点伤害收尾</td></tr>
+<tr><td>通关存档</td><td><code>saves/gba/FE7.sav</code>（2026-12-18 02:11:17，32,768 字节）；副本 <code>FE7_ch8_clear.sav</code></td></tr>
+<tr><td>下一检查点</td><td><code>saves/states/ch9_01_preparations.sav</code>（Chapter 9: A Grim Reunion 准备画面）</td></tr>
+</table></div>
+
+<h2>为什么这一章打得这么久</h2>
+<p>地图中央的山脊把北上和南下路线切断，南边的河又只有一条两格的桥。更要命的是：<b>桥 (8,14) 往东是走不通的，正确路线是先向北</b>：<code>(8,14)→(8,13)→(9,12)→(10,12)</code>。Lyn 也无法从 (1,4) 直接去 (3,5)/(4,5)，(1,5) 是 Cliff；Serra 最终是绕 <code>(3,3)→(2,5)→(2,8)</code> 才找到南下通道。</p>
+<p>右路的三名守卫是 <b>Axereaver 重甲骑士</b>，Boss Yogi 同样拿 Axereaver。武器三角被反转后，Lyn 的 Mani Katti 对 Boss 只有 <b>1×2</b>，Florina 的 Slim lance 更是 <b>0 伤害</b>。真正的解法是让 <b>Erk 的 Fire（射程2）</b> 打低魔抗的重甲——这也是最终击破 Boss 的方式。</p>
+
+<h2>关键节点</h2>
+<ol>
+<li><b>Turn 2 敌方阶段：</b>两名 Cavalier 集火，Kent HP22→0，阵亡。最终时间线接受这一损失，此后全程 8 人作战。</li>
+<li><b>Turn 3–4：</b>Sain 击破 (2,8) Cavalier；Erk 打残 (1,7) Cavalier，Dorcas 在 (1,8) 用斧收掉；Erk 再 Fire 收 (3,7) Soldier，Wil 在 (3,8) 用 Iron bow 收 (2,9) 残血 Archer。</li>
+<li><b>Turn 6–8：</b>Dorcas 在 (1,8) 用 Hand axe 击破 (2,9)，并在反击中收获大量 EXP（47→89）；Erk 到 (2,8) Fire 击杀 (2,10)；Rath 在 (7,7) 用 Short bow 击破 (7,5)。</li>
+<li><b>Turn 9–10：</b>Rath 在 (5,6) 用 Short bow 击破 (6,7) Mage，但自己被打到 3 HP；<b>Florina</b> 飞到 (5,5)，用 <b>Rescue</b> 把 Rath 背起来（Aid16 ≥ Con8）。</li>
+<li><b>Turn 12–21：</b>Florina 带着 Rath 反复飞出去磨 ballista（HP18→13→8→3→0），被打到 6–7 HP 时就飞回 (3,3) 让 Serra 用 Heal 回满。Turn 21 终于击破 ballista，Left 5→4。</li>
+<li><b>Turn 26–29：</b>确认右路是 Axereaver 骑士后改为步兵绕南线；Dorcas、Sain、Erk、Wil、Serra、Lyn 沿南路推进。Turn 29 Dorcas 在 (7,13) 用 Hand axe 击破 (7,15) 的残血 Knight，<b>Left 3→2</b>。</li>
+<li><b>Turn 30–38：</b>步兵过桥北绕：Dorcas (8,14)→(8,13)→(9,12)→(10,12)→(11,11)→(11,10)；Lyn 经 (3,3)→(2,5)→(7,13)→(10,12)→(11,12)→<b>(12,12)</b>。Turn 38 敌方阶段最后的 Knight 用 Swordreaver 打 Lyn：Lyn 20→6 HP，但 <b>Mani Katti 反击击破它</b> → <b>Left 2→1</b>。</li>
+<li><b>Turn 39–43（Boss 战）：</b>Lyn 对 Yogi 的 Mani Katti 预测只有 1×2（Boss Mt14 / Hit23），太危险，取消；Turn 41 让 <b>Erk 在 (11,14) 用 Fire</b>（Mt10×2 / Hit98，Boss 无法反击）打掉 <b>20 点</b>，Yogi HP25→5。Boss 随后逃到 (14,17)。Turn 43 Erk 从 (13,16) 再 Fire 收尾，<b>Yogi 击破</b>！</li>
+</ol>
+
+<h2>Boss Yogi 的三张预测——为什么不是 Lyn 收尾</h2>
+<div class="grid">
+<figure><img src="../screenshots/highlights/chapter8/ch8_04_lyn_vs_boss.png" alt="Lyn 对 Boss Yogi 预测：Yogi HP25 Mt14 Hit23；Lyn HP6 Mt1x2 Hit100"><figcaption><b>Lyn：Mani Katti 只有 1×2</b><br>Yogi HP25，Mt14，Hit23，Crit0；Lyn HP6，Mt1×2，Hit100，Crit23。6 HP 赌不起 23% 的 14 点反击。</figcaption></figure>
+<figure><img src="../screenshots/highlights/chapter8/ch8_03_erk_vs_boss.png" alt="Erk 对 Boss Yogi 预测：Yogi HP25 无反击；Erk HP1 Mt10x2 Hit98"><figcaption><b>Erk：Fire 10×2，无反击</b><br>Yogi HP25，Mt--/Hit--；Erk HP1，Mt10×2，Hit98，Crit1。第一次就打了 20 点。</figcaption></figure>
+<figure><img src="../screenshots/highlights/chapter8/ch8_06_florina_vs_boss.png" alt="Florina 对 5 HP Yogi 预测：Florina Mt0 Hit89"><figcaption><b>Florina：Slim lance 是 0 伤害</b><br>对 5 HP 的 Yogi，Florina HP18，Mt0，Hit89。Axereaver 的反转 + 高防御让物理枪完全打不动。</figcaption></figure>
+</div>
+
+<h2 id="gallery">图库：Chapter 8 的八个瞬间</h2>
+<div class="grid">
+<figure><img src="../screenshots/highlights/chapter8/ch8_01_dorcas_range.png" alt="Dorcas 在 Turn 35 的范围"><figcaption><b>01 · 探路</b>Dorcas 在 (10,12) 的范围：青色可达、橙色可攻击。靠这张图才发现桥只能往北绕。</figcaption></figure>
+<figure><img src="../screenshots/highlights/chapter8/ch8_02_axereaver_forecast.png" alt="Florina 对 Axereaver Knight 的预测"><figcaption><b>02 · Axereaver 骑士</b>Florina 对 (11,14) 的预测：敌方 HP20、Mt8、Hit54；Florina Mt2×2、Hit77。太亏，取消；改走魔法/绕路。</figcaption></figure>
+<figure><img src="../screenshots/highlights/chapter8/ch8_03_erk_vs_boss.png" alt="Erk 对 Boss 的预测"><figcaption><b>03 · Fire 破局</b>Turn 41，Erk 在 (11,14) 对 Yogi 用 Fire：10×2 / Hit98、Boss 无反击，20 伤害把 25 HP 打到 5。</figcaption></figure>
+<figure><img src="../screenshots/highlights/chapter8/ch8_04_lyn_vs_boss.png" alt="Lyn 对 Boss 的预测"><figcaption><b>04 · Mani Katti 的陷阱</b>Lyn 对 Yogi 只有 1×2；Boss 反击 Mt14 / Hit23。6 HP 的 Lyn 不能硬拼。</figcaption></figure>
+<figure><img src="../screenshots/highlights/chapter8/ch8_05_turn43_left1.png" alt="Turn 43 开始，Left 1，Yogi 在右下角"><figcaption><b>05 · 只剩 1</b>Yogi 逃到 (14,17)；Left 1。Lyn 在 (13,15)，Florina 在 (13,12)，Erk 在 (11,14)。</figcaption></figure>
+<figure><img src="../screenshots/highlights/chapter8/ch8_06_florina_vs_boss.png" alt="Florina 对 5 HP Boss 预测 Mt0"><figcaption><b>06 · 物理枪打不动</b>Florina 对 5 HP Yogi：Mt0。最后只能让 Erk 从 (13,16) 用 Fire 远程收尾。</figcaption></figure>
+<figure><img src="../screenshots/highlights/chapter8/ch8_07_clear_save.png" alt="Chapter 8 通关存档画面"><figcaption><b>07 · 通关存档</b>“Ch. 8: Vortex of Strategy”，PLAY TIME 23:50.15；已写入真实存档 FE7.sav。</figcaption></figure>
+<figure><img src="../screenshots/highlights/chapter8/ch8_08_ch9_preparations.png" alt="Chapter 9 准备画面"><figcaption><b>08 · 下一章</b>Chapter 9: A Grim Reunion — Preparations，目标 Seize gate。</figcaption></figure>
+</div>
+
+<h2>最终队伍</h2>
+<p><span class="tag">Lyn HP6/20 EXP68</span><span class="tag">Sain HP9/22</span><span class="tag">Florina HP18/18</span><span class="tag">Wil HP22/22</span><span class="tag">Dorcas HP30/31 EXP9</span><span class="tag">Erk HP1/18 EXP42</span><span class="tag">Serra HP7/17 EXP45</span><span class="tag">Rath HP3/26 EXP47</span></p>
+<p>阵亡：<b>Kent</b>（Turn 2 敌方阶段，两名 Cavalier 集火，HP22→0，Lv5 EXP72）。</p>
+
+<div class="note"><b>教训：</b>① Axereaver 反转武器三角，Mani Katti 也只有 1×2；魔法（Erk Fire）和高命中弓更可靠。② Fire 的 2 格射程是 1 HP Erk 的安全阀。③ 地形必须用范围截图实测，不要凭感觉走。④ Rescue 能保住 3 HP 的 Rath。⑤ 及时读档止损：Rath、Wil、Florina、Lyn 都曾在失败时间线中阵亡，最终时间线只留下 Kent 的阵亡。</div>
+
+<footer>战报来源：本地 mGBA 0.10.5 运行日志、真实游戏内存档 <code>saves/gba/FE7.sav</code>、游戏内截图与存档状态（2026-12-18）。<br>
+<a href="../index.html">离线主页</a> · <a href="../screenshots/highlights/chapter8/highlights.json">高亮截图元数据</a> · <a href="chapter8.md">Markdown 版</a></footer>
+</div>
+</body>
+</html>

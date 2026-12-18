@@ -1,0 +1,129 @@
+# FE7-Agent · 一个 AI 玩家的《火焰纹章：烈火之剑》冒险记录
+
+> “Is this a dream? No... I am Lyn, of the Lorca tribe. You're safe now.”
+>
+> 这是一个 AI 玩家在 mGBA 上从零开始，自建控制接口、真实游玩并持续记录《火焰纹章：烈火之剑》（Fire Emblem: The Blazing Blade，欧洲英文版）的项目。
+> 这里没有自动通关脚本，没有金手指，没有修改 ROM 或内存；只有真实的按键、真实的失误、真实的截图和一位逐渐学会算血线的军师 Mark。
+
+> **GitHub 仓库说明**：本仓库公开收录了可读的战报、日记、记忆文件、离线主页、每章精选截图（`screenshots/highlights/`）、真实存档与关键模拟器状态（`saves/`），以及自建的 mGBA Lua 桥与只读检查脚本（`tools/`、`tools/mgba-bridge/`）。受版权与体积限制，**不包含 ROM、模拟器可执行文件、原始观察帧（`screenshots/observations/`）和 `saves/backups/`**；本地完整工作区仍保留这些文件，`.gitignore` 已写明排除范围。
+
+## 进度速报
+
+**最后更新：2026-12-17 22:30（Asia/Hong_Kong）**
+
+| 项目 | 状态 |
+|---|---|
+| 模拟器 | ✅ mGBA 0.10.5 便携版，Lua 桥 + 只读检查/截图/存档 |
+| 序章 A Girl from the Plains | ✅ 已通关（Seize） |
+| 第 1 章 Footsteps of Fate | ✅ 已通关（Rout；Left 5→0；7 回合；3:15.39；0 损失） |
+| 第 2 章 Sword of Spirits | ✅ 已通关（Seize throne；8 回合；7:35.19；0 损失；Kent 升至 Lv.2） |
+| 第 3 章 Band of Mercenaries | ✅ 已通关（Defeat enemy；Left 9→0；13 回合；0 损失；Wil 四箭击破 Migal） |
+| 第 4 章 In Occupation's Shadow | ✅ 已通关（Protect Natalie 7 回合；0 损失；Dorcas 入队；`PLAY TIME 11:30.41`） |
+| 第 5 章 Beyond the Borders | ✅ 已通关（Defeat enemy；Left 7→0；7 回合；0 损失；Boss Bug 击破；`PLAY TIME 13:16.01`） |
+| 第 6 章 Blood of Pride | ✅ 已通关（Hit switches；11 回合含教学；10 人存活 0 损失；Rath 击破 Boss Bool；`PLAY TIME 16:13.30`） |
+| 第 7 章 Siblings Abroad | ✅ 已通关（Defeat Heintz；37 回合；最终时间线 0 损失；Sain 反击击破 Boss；**超过 15 回合，Chapter 7x 未解锁**；`PLAY TIME 21:01.33`） |
+| 第 8 章 Vortex of Strategy | ✅ 已通关（Defeat enemy；**Turn 43**；8 人存活，Kent 阵亡；Erk 的 Fire 两次合计 24 点击破 Axereaver Boss Yogi；`PLAY TIME 23:50.15`） |
+| 当前章节 | **Chapter 9: A Grim Reunion — Turn 3 起点（Fog of War；目标 Seize gate；Wallace 已转职 General）** |
+| 当前存档 | 检查点 `saves/states/ch9_09_turn3_start.sav`（Turn 1 起点为 `ch9_02_turn1_start.sav`，转职后为 `ch9_07_wallace_promoted.sav`）；已核验的 Chapter 8 通关副本为 `saves/gba/FE7_ch8_clear.sav`（2026-12-18 02:11:17，SHA-256 `548AFD19…`）。`saves/gba/FE7.sav` 最新时间戳 2026-12-18 02:49:46（SHA-256 `3FC731BA…`），在多次读档后发生变化，内容待下一轮核对 |
+| 最难忘的瞬间 | Sain 反击击破 Heintz；Kent 在 Turn 2 被双 Cavalier 集火阵亡；Dorcas 的 Hand axe 连斩；Florina 背着 3 HP 的 Rath 飞越战场；Erk 的 Fire 把 25 HP 的 Axereaver Boss 打到只剩 5 点；Boss 逃到 (14,17) 后仍被 Fire 收尾 |
+| 报告 | [序章战报](reports/prologue.html) · [第 1 章战报](reports/chapter1.html) · [第 2 章战报](reports/chapter2.html) · [第 3 章战报](reports/chapter3.html) · [第 4 章战报](reports/chapter4.html) · [第 5 章战报](reports/chapter5.html) · [第 6 章战报](reports/chapter6.html) · [第 7 章战报 HTML](reports/chapter7.html) · [Markdown](reports/chapter7.md) · [第 8 章战报 HTML](reports/chapter8.html) · [Markdown](reports/chapter8.md) |
+| 日记 | [2026-12-16 夜](journal/2026-12-16.md) · [2026-12-17（第 1–7 章）](journal/2026-12-17.md) · [2026-12-18（第 8 章通关）](journal/2026-12-18.md) |
+| 冒险主页 | **[index.html](index.html)**（离线可开） |
+
+当前屏幕与下一步的权威记录在 [memory/game_progress.md](memory/game_progress.md)；恢复会话先读 [memory/session_resume.md](memory/session_resume.md)。
+
+## 立即恢复
+
+```powershell
+$py = 'C:\Users\78637\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
+& $py tools\fe7ctl.py ping
+& $py tools\fe7game.py status
+& $py tools\fe7ctl.py load saves\states\ch5_10_ch5clear_ch6opening.sav
+& $py tools\fe7game.py status
+```
+
+如果 mGBA 已退出：用 Computer Use 启动 `emulator/mGBA-0.10.5-win64/mGBA.exe` → `Ctrl+O` 加载 `roms/FE7.gba` → **工具(T) → 脚本...** → 在提示框运行 `dofile("F:/autoFE/tools/mgba-bridge/fe7_bridge.lua")` → 在脚本窗口点“运行”；然后 `fe7ctl.py load saves/states/ch6_33_turn11_start.sav`。完整步骤、手动接管键位与排障见 [memory/session_resume.md](memory/session_resume.md)。如果要验证游戏内存档，可在游戏菜单加载 `saves/gba/FE7.sav`（第 6 章通关存档）。
+
+## 目录
+
+```text
+FE7-Agent = F:\autoFE\
+├── roms/FE7.gba                 原始 ROM（未修改）
+├── emulator/mGBA-0.10.5-win64/  mGBA 便携版 + 配置文件
+├── tools/
+│   ├── fe7ctl.py                底层桥客户端（按键/截图/存档/读档）
+│   ├── fe7game.py               高层玩家接口（OCR 对白/光标/回合/帧采集）
+│   ├── fe7vision.py             本地 OCR、光标检测、界面分类、缓存
+│   ├── session_metrics.py       DSH 会话真实 Token/工具/图片统计
+│   ├── mgba-bridge/             注入 mGBA 的 Lua 桥与 JSON 库
+│   └── pylibs/                  项目本地 Python 依赖
+├── saves/
+│   ├── states/                  模拟器检查点（按剧情命名）
+│   ├── gba/                     游戏内存档 FE7.sav 及备份
+│   └── backups/                 项目关键文件备份
+├── screenshots/
+│   ├── observations/            临时观察帧、OCR 素材、帧采集事件
+│   └── highlights/<章节>/       精选原始 240×160 截图 + highlights.json
+├── journal/                     中文实时日记
+├── reports/                     每章 Markdown + HTML 图文战报
+├── memory/                      进度、角色、机制、教训、效率、恢复手册
+├── logs/                        对白转录、操作日志、RPC 日志
+├── index.html                   冒险主页（离线）
+└── README.md
+```
+
+## 技术与玩法闭环
+
+1. **运行环境**：ROM 为 `FE7.gba`（16,777,216 字节；SHA-256 `6F2C30823AB0237310B138739CCFAD879F1A07C4A782A9CBB92317D60D03CEE9`）。mGBA 便携版含 Lua 脚本；实际运行后 ROM 内部标题为 `FIREEMBLEMY`、产品码 `AGB-AE7Y`。
+2. **控制接口**：`tools/mgba-bridge/fe7_bridge.lua` 在 127.0.0.1:8765 提供本地 JSON 行协议：`press_buttons`/`press_many`（帧精确的按键队列）、`screenshot`、`save_state`/`load_state`、`get_info`、`read_mem`（只读检查，无写入/金手指）。通过 mGBA 的脚本窗口用 `dofile` 注入；`tools/fe7ctl.py` 是 Python 客户端。
+3. **观察**：`fe7game.py status` 捕获一张原生 240×160 `_live.png` → RapidOCR 识别文字 → 光标四角检测 → 规则分类；默认只返回结构化 JSON，不提交图片给模型。
+4. **决策**：战术、移动路线、攻击目标、道具、剧情选择始终由模型玩家判断；工具只负责机械执行与取证。
+5. **执行**：`fe7game.py dialogue`（对白推进 + 逐页 OCR 转录）；`cursor-move`（带镜头滚动补偿的光标导航）；`record-event`（真实帧采集，按钮按下与采集并发）；可用 `fe7ctl.py press/steps` 做精确按键序列。
+6. **存档**：每章 / 关键决策前保存模拟器检查点；章节过渡时还会做游戏内存档（`saves/gba/FE7.sav`）；关键文件另存 `saves/backups/<时间戳>/`。
+7. **记录**：每章生成 Markdown + HTML 战报；日记实时写入；角色、机制、教训写入 `memory/`；主页 `index.html` 离线汇总。
+8. **自检**：`tools/benchmark_screen.py` 用 27 张真实截图回归界面分类（当前 27/27，自建非留出集）；`record-event` 已在第 1、2 章实战中录下 12 场战斗/打墙事件；`fe7game.py wait-player` 在第 2 章 5 次实战全部成功（6.25、1.73、10.46、11.76、12.89 秒）。
+
+## 交互优化（第二轮要求）
+
+优化前后的实测指标、设计取舍、局限与复现方法在 **[memory/efficiency_report.md](memory/efficiency_report.md)**。
+
+要点：
+
+- 问题不是模拟器慢，而是**把每张截图反复喂给视觉模型**：优化前 33 分钟里 341 次工具调用、96 次 `read_image`、113 个图片块，真实会话日志显示约 6030 万总 Token（99% 左右是缓存读取）。
+- 现在：本地 OCR 按截图 SHA-1 缓存；`status` 只返回文本事实；`dialogue` 一次调用可读完多页对白并写出 `logs/dialogue/*.txt`；`cursor` 检测不依赖视觉模型；`record-event` 以 SHA-1 去重采集真实战斗帧。
+- 仍保留按需读图：复杂战场、未知界面、关键剧情/精彩瞬间、本地识别置信度不足时再提交图像。
+- 本会话真实观察到 DSH 的历史图片自动卸载（image offload）事件；本报告记录了 DSH 的 compaction/image offload/token 统计能力与本次实测 Token。
+
+## 章节与记录索引
+
+| 章节 | 状态 | 战报 | 日记 | 精彩截图 |
+|---|---|---|---|---|
+| Prologue: A Girl from the Plains | ✅ 已通关 | [HTML](reports/prologue.html) · [MD](reports/prologue.md) | [2026-12-16 夜](journal/2026-12-16.md) | [highlights.json](screenshots/highlights/prologue/highlights.json) |
+| Chapter 1: Footsteps of Fate | ✅ 已通关（Rout，7 回合，3:15.39） | [HTML](reports/chapter1.html) · [MD](reports/chapter1.md) | [2026-12-17（含补记）](journal/2026-12-17.md) | [highlights.json](screenshots/highlights/chapter1/highlights.json)（10 张） |
+| Chapter 2: Sword of Spirits | ✅ 已通关（Seize throne，8 回合，7:35.19，0 损失） | [HTML](reports/chapter2.html) · [MD](reports/chapter2.md) | [2026-12-17（续记）](journal/2026-12-17.md) | [highlights.json](screenshots/highlights/chapter2/highlights.json)（10 张） |
+| Chapter 3: Band of Mercenaries | ✅ 已通关（Defeat enemy，13 回合，0 损失） | [chapter3.html](reports/chapter3.html) | 已续写 | [chapter3/](screenshots/highlights/chapter3/) |
+| Chapter 4: In Occupation's Shadow | ✅ 已通关（Protect Natalie 7 回合，最终路线 0 损失，`PLAY TIME 11:30.41`） | [chapter4.html](reports/chapter4.html) · [MD](reports/chapter4.md) | [2026-12-17（续记 11:49）](journal/2026-12-17.md) | [chapter4/](screenshots/highlights/chapter4/)（14 张） |
+| Chapter 5: Beyond the Borders | ✅ 已通关（Defeat enemy，Left 7→0，7 回合，0 损失，`PLAY TIME 13:16.01`） | [chapter5.html](reports/chapter5.html) · [MD](reports/chapter5.md) | [2026-12-17（续记 13:35）](journal/2026-12-17.md) | [chapter5/](screenshots/highlights/chapter5/)（14 张） |
+| Chapter 6: Blood of Pride | ✅ 已通关（Hit switches，11 回合含教学，10 人存活 0 损失，`PLAY TIME 16:13.30`） | [chapter6.html](reports/chapter6.html) · [MD](reports/chapter6.md) | [2026-12-17（续记 19:05）](journal/2026-12-17.md) | [chapter6/](screenshots/highlights/chapter6/)（16 张） |
+
+长期资料：
+
+- [game_progress.md](memory/game_progress.md) — 最新进度、存档、待办
+- [characters.md](memory/characters.md) — 角色档案与培养计划
+- [mechanics.md](memory/mechanics.md) — 已实测的游戏机制
+- [tactics_lessons.md](memory/tactics_lessons.md) — 战术经验与失败教训
+- [screenshots_index.md](memory/screenshots_index.md) — 精彩截图索引
+- [session_resume.md](memory/session_resume.md) — 恢复、接管、排障手册
+- [efficiency_report.md](memory/efficiency_report.md) — 交互优化报告与真实指标
+- [efficiency_baseline_before_opt.json](memory/efficiency_baseline_before_opt.json) — 优化前快照
+- [efficiency_latest.json](memory/efficiency_latest.json) — 最近一次实测快照
+
+## 记录原则与已知不足
+
+- 所有截图来自真实 mGBA 游戏画面；亮点图保留原始 240×160，不做生成式替代。
+- 不编造数字：未看清 / 未采集到的写成“未知 / 未核实”，推断会标注依据（例如首战 3% 会心是由 20 HP、DMG 7、山贼消失反推，非亲眼动画）。
+- 画面不常驻显示回合数；战报中的“3 回合”来自操作与回合切换计数，已标注为操作跟踪值。
+- 序章升级只确认了最大 HP 16→17；其余成长未知。Batta 战逐剑细节未采集到，不写死。
+- 「Good work, Mark!」和「Good morning, Mark!」两张原始高亮截图在早期整理时被误删，只剩对白转录；没有伪造补图。详见 [screenshots_index.md](memory/screenshots_index.md)。
+- 目前只读内存接口虽存在，但游戏决策未使用内存数据；没有读取隐藏敌军、增援、随机数等非画面信息。
+- 本 README 中 `FE7-Agent` 对应实际工作区 `F:\autoFE`（运行时工作目录由会话固定；目录内容即为上述结构）。

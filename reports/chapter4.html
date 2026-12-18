@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第四章战报｜In Occupation's Shadow · 火焰纹章：烈火之剑</title>
+<style>
+  :root{
+    --ink:#141923; --ink-2:#1c2431; --paper:#f3ecd9; --paper-2:#e9dfc4;
+    --gold:#d8aa55; --gold-2:#f2d58b; --ember:#b7472d; --sea:#2f6f73;
+    --line:rgba(216,170,85,.35); --muted:#aeb7c4;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--paper); background:
+      radial-gradient(circle at 12% 0%, rgba(183,71,45,.16), transparent 32rem),
+      radial-gradient(circle at 88% 8%, rgba(47,111,115,.18), transparent 30rem),
+      var(--ink);
+    font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif;
+    line-height:1.85; letter-spacing:.015em;
+  }
+  body::before{
+    content:""; position:fixed; inset:0; pointer-events:none; opacity:.05; z-index:0;
+    background-image:linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px);
+    background-size:4px 4px;
+  }
+  a{color:var(--gold-2); text-underline-offset:4px}
+  a:hover{color:#fff}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 24px; position:relative; z-index:1}
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:18px 0; border-bottom:1px solid var(--line); font-size:.9rem;
+  }
+  .brand{display:flex; align-items:center; gap:10px; color:var(--paper); text-decoration:none; font-weight:700; letter-spacing:.08em}
+  .brand .sigil{display:inline-grid; place-items:center; width:28px; height:28px; border:1px solid var(--gold); color:var(--gold); font-family:Georgia,serif}
+  .topbar nav{display:flex; gap:18px; flex-wrap:wrap}
+  .topbar nav a{text-decoration:none; color:var(--muted); font-size:.86rem}
+  .topbar nav a:hover{color:var(--gold-2)}
+  header.chapter{padding:72px 0 44px; position:relative}
+  .eyebrow{color:var(--gold); letter-spacing:.28em; text-transform:uppercase; font-size:.76rem; font-weight:700}
+  h1{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Times New Roman",serif; font-weight:900; font-size:clamp(2.2rem,5.6vw,4.6rem); line-height:1.06; margin:.4em 0 .25em; letter-spacing:.01em}
+  h1 small{display:block; font-family:Georgia,"Times New Roman",serif; font-size:.38em; color:var(--gold-2); letter-spacing:.06em; font-weight:400; margin-top:.6em}
+  .lede{max-width:76ch; color:#d9d6c9; font-size:1.05rem}
+  .meta-row{display:flex; gap:10px; flex-wrap:wrap; margin:24px 0 0}
+  .pill{border:1px solid var(--line); border-radius:999px; padding:5px 13px; font-size:.78rem; color:#dfe5ea; background:rgba(255,255,255,.025)}
+  .pill.gold{border-color:rgba(216,170,85,.65); color:var(--gold-2)}
+  .pill.red{border-color:rgba(183,71,45,.7); color:#f3b8a2}
+  .hero-figure{margin:28px 0 0; border:1px solid var(--line); background:#0d1118; padding:12px; box-shadow:0 22px 60px rgba(0,0,0,.35)}
+  .hero-figure .screen{background:#000; display:flex; justify-content:center}
+  .hero-figure img{display:block; width:100%; max-width:960px; height:auto; image-rendering:pixelated}
+  figcaption{color:var(--muted); font-size:.83rem; padding:11px 4px 0; line-height:1.6}
+  figcaption b{color:var(--gold-2); font-weight:600}
+  main{padding-bottom:90px}
+  section{padding:52px 0 8px; border-top:1px solid rgba(216,170,85,.18)}
+  section:first-of-type{border-top:0}
+  h2{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif; font-size:clamp(1.55rem,3vw,2.25rem); margin:0 0 20px; line-height:1.25}
+  h2 .num{font-family:Georgia,serif; color:var(--ember); font-weight:400; margin-right:.45em}
+  h3{font-size:1.12rem; color:var(--gold-2); margin:34px 0 8px; letter-spacing:.03em}
+  p{margin:.6em 0 1em}
+  .dropcap::first-letter{float:left; font-family:Georgia,"Times New Roman",serif; font-size:3.5em; line-height:.84; padding:.08em .14em 0 0; color:var(--gold)}
+  .grid-2{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px}
+  .grid-3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px}
+  .card{border:1px solid var(--line); background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012)); padding:20px 22px; border-radius:3px}
+  .card h3{margin-top:0}
+  .card.compact{padding:16px 18px}
+  .archive{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line)}
+  .archive div{background:#171e29; padding:16px 18px}
+  .archive dt{color:var(--gold); font-size:.76rem; letter-spacing:.12em; margin-bottom:5px}
+  .archive dd{margin:0; font-size:.98rem; color:#ecf0f4}
+  table{width:100%; border-collapse:collapse; margin:16px 0 22px; font-size:.94rem}
+  th,td{padding:10px 12px; border-bottom:1px solid rgba(216,170,85,.22); text-align:left; vertical-align:top}
+  th{color:var(--gold-2); font-weight:600; font-size:.82rem; letter-spacing:.06em; background:rgba(216,170,85,.06)}
+  td.num,th.num{text-align:right; font-variant-numeric:tabular-nums}
+  tr.hl td{background:rgba(183,71,45,.13)}
+  .forecast th:not(:first-child),.forecast td:not(:first-child){text-align:right}
+  .callout{border-left:3px solid var(--gold); background:rgba(216,170,85,.07); padding:18px 22px; margin:24px 0; color:#eee4cc}
+  .callout.warn{border-left-color:var(--ember); background:rgba(183,71,45,.09)}
+  .callout strong{color:var(--gold-2)}
+  blockquote{margin:20px 0; padding:16px 22px; border-left:2px solid var(--ember); background:rgba(0,0,0,.2); font-family:Georgia,"Times New Roman",serif; font-size:1.08rem; color:#f5e9cb}
+  blockquote p{margin:.2em 0}
+  .speaker{display:block; font-family:"Microsoft YaHei",sans-serif; font-size:.74rem; letter-spacing:.12em; color:var(--gold); margin-bottom:7px}
+  figure.still{margin:26px 0 30px; border:1px solid var(--line); background:#0e131b; padding:10px}
+  figure.still img{display:block; width:100%; max-width:720px; height:auto; margin:0 auto; image-rendering:pixelated; background:#000}
+  .timeline{position:relative; margin-top:24px}
+  .timeline::before{content:""; position:absolute; left:8px; top:8px; bottom:10px; width:1px; background:var(--line)}
+  .beat{position:relative; padding-left:34px; margin:0 0 34px}
+  .beat::before{content:""; position:absolute; left:3px; top:9px; width:11px; height:11px; border:1px solid var(--gold); background:var(--ink); transform:rotate(45deg)}
+  .beat .tag{display:inline-block; font-size:.72rem; letter-spacing:.15em; color:var(--ember); font-weight:700; margin-bottom:4px}
+  .gallery{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:22px}
+  .gallery figure{margin:0; border:1px solid var(--line); background:#111720; padding:10px}
+  .gallery img{display:block; width:100%; height:auto; image-rendering:pixelated; background:#000; aspect-ratio:3/2; object-fit:contain}
+  .gallery h3{font-size:.98rem; margin:10px 2px 3px; color:var(--paper)}
+  .gallery figcaption{padding:0 2px; font-size:.82rem}
+  .stamp{display:inline-block; border:2px solid var(--ember); color:#f0b39d; font-weight:700; letter-spacing:.2em; padding:5px 13px; transform:rotate(-2deg); font-size:.8rem; margin-bottom:14px}
+  .review{display:grid; grid-template-columns:1fr 1fr; gap:20px}
+  .review .good{border-top:3px solid #6ba77f}
+  .review .bad{border-top:3px solid var(--ember)}
+  .review ol,.review ul{padding-left:1.2em; margin:.5em 0}
+  .review li{margin:.55em 0}
+  .people{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px}
+  .portrait-line{height:4px; width:52px; background:var(--gold); margin:0 0 12px}
+  .people h3{font-size:1.25rem; color:#fff; margin:0 0 2px}
+  .people .role{font-size:.76rem; color:var(--ember); letter-spacing:.1em; margin-bottom:10px}
+  .people p{font-size:.93rem; color:#dcd9cd}
+  .note{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif; font-size:1.05rem; background:
+     linear-gradient(rgba(20,25,35,.04),rgba(20,25,35,.04)),
+     repeating-linear-gradient(0deg,transparent,transparent 31px,rgba(183,71,45,.14) 32px),
+     var(--paper); color:#20232a; padding:36px 40px; border-radius:2px; box-shadow:0 18px 50px rgba(0,0,0,.28);
+     transform:rotate(-.2deg);
+  }
+  .note h3{color:#7a3d26; font-family:inherit}
+  .note p{margin:.85em 0}
+  .note .sign{text-align:right; font-family:Georgia,serif; font-style:italic; font-size:1.15rem; margin-top:28px}
+  .sigil-row{display:flex; align-items:center; gap:14px; color:var(--gold); margin:20px 0 4px}
+  .sigil-row::before,.sigil-row::after{content:""; height:1px; flex:1; background:var(--line)}
+  footer{border-top:1px solid var(--line); padding:26px 0 48px; color:var(--muted); font-size:.82rem}
+  footer .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap}
+  .savebox{font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.79rem; line-height:1.8; color:#ccd5df; background:rgba(0,0,0,.28); border:1px solid rgba(216,170,85,.2); padding:14px 18px; overflow-wrap:anywhere}
+  .footnote{font-size:.82rem; color:var(--muted)}
+  @media (max-width:820px){
+    .grid-2,.grid-3,.review,.people,.gallery{grid-template-columns:1fr}
+    .archive{grid-template-columns:repeat(2,minmax(0,1fr))}
+    header.chapter{padding-top:44px}
+    .note{padding:26px 24px}
+    .topbar{align-items:flex-start; flex-direction:column}
+  }
+  @media print{
+    body{background:#fff; color:#111}
+    .topbar,footer{display:none}
+    .card,.hero-figure,figure.still,.gallery figure{border-color:#999; background:#fff; box-shadow:none}
+    .note{box-shadow:none; transform:none}
+    a{color:#333}
+  }
+</style>
+</head>
+<div class="topbar">
+  <a class="brand" href="../index.html"><span class="sigil">FE</span><span>烈火之剑 · 冒险记录</span></a>
+  <nav>
+    <a href="../index.html">冒险主页</a>
+    <a href="../journal/2026-12-17.md">实时日记</a>
+    <a href="./chapter4.md">Markdown 版</a>
+    <a href="./chapter3.html">上一章</a>
+    <a href="#gallery">精彩瞬间</a>
+  </nav>
+</div>
+
+<div class="wrap">
+<header class="chapter">
+  <div class="eyebrow">Fire Emblem: The Blazing Blade · Lyn’s Story · 04</div>
+  <h1>守住两格正门，<br>等到最后一回合
+    <small>Chapter 4: In Occupation’s Shadow</small>
+  </h1>
+  <p class="lede">第 4 章教我“数门有几格”：正门是两格宽，只堵一格，山贼就会灌进堡垒。最终我们用 Kent 和 Sain 并排封住两格正门，Wil 在墙内补箭，Florina 留在中央；最后一回合，她飞到 Natalie 的房门口——守住那一格，就守住了第七回合。</p>
+  <div class="meta-row">
+    <span class="pill gold">✅ 已完成 · Protect Natalie（7 回合）</span>
+    <span class="pill">琳篇 · 第 4 章</span>
+    <span class="pill red">玩家回合：7（HUD 追踪）</span>
+    <span class="pill">最终路线 0 损失</span>
+  </div>
+</header>
+<figure class="hero-figure">
+  <div class="screen"><img src="../screenshots/highlights/chapter4/ch4_10_last_turn.png" alt="Turn 7，HUD 显示 Protect — Last Turn；Lyn HP14/20，Florina 17/17 在中央。"></div>
+  <figcaption><b>Last Turn.</b> 第 7 回合开始：Lyn 14/20，Florina 17/17。最后一回合的决定性动作不是再杀一个山贼，而是让 Florina 飞到 (119.5,38)，堵住 Natalie 的房门。</figcaption>
+</figure>
+<main>
+<blockquote><p>“The entrance to the east… I need to guard it and protect our rear!” —— Lyn，Chapter 4 开场教学<br><strong>Chapter 4: In Occupation's Shadow</strong>　·　Lyn's Story　·　Protect Natalie for 7 turns　·　2026-12-17</p></blockquote>
+<section>
+<h2>章节档案</h2>
+<table><thead><tr><th>项目</th><th>记录</th></tr></thead><tbody><tr><td>章节</td><td>Chapter 4: In Occupation's Shadow（占领的阴影 / 生业之影）</td></tr><tr><td>地点</td><td>边境的废弃堡垒（故事中 Natalie 与 Dorcas 的藏身处）</td></tr><tr><td>胜利条件</td><td><strong>Protect Natalie for 7 turns</strong>（HUD 写作 <code>Protect</code>；第 7 回合显示 <code>Last Turn</code>）</td></tr><tr><td>通关结果</td><td>✅ 已通关；坚持过 <strong>7 个回合</strong>的敌方阶段，山贼撤退。本关<strong>不是</strong>击破 Boss 或清光敌人</td></tr><tr><td>人员损失</td><td><strong>0</strong>（最终成功路线；此前多次读档重试见下文）</td></tr><tr><td>新同伴</td><td><strong>Dorcas</strong>（Fighter；入队时 HP 30/30，Handaxe / Iron axe / Vulnerary）</td></tr><tr><td>通关前全员</td><td>Lyn Lv6 EXP15 HP20/20 · Dorcas Lv3 EXP91 HP30/30 · Wil Lv3 EXP95 HP15/21 · Kent Lv4 EXP11 HP7/21 · Sain Lv3 EXP55 HP19/20 · Florina Lv1 EXP30 HP17/17（最终回合敌方阶段前读取，见 <code>ch4_13_final_party_list.png</code>）</td></tr><tr><td>游戏内存档</td><td><code>FE7.sav</code> 于 <strong>2026-12-17 11:43:19</strong> 更新（32,768 字节）；副本 <code>FE7_ch4_clear.sav</code>、<code>FE7_ch5_start.sav</code>，SHA-256 <code>74E9F7633A26181ABB9759F00B89866F53CDD76639117D5A44E90849F110A47E</code></td></tr><tr><td>存档画面</td><td><code>Ch. 4: In Occupation's Shadow</code>；<code>PLAY TIME 11:30.41</code>；其余两个槽位为 <code>--NO DATA--</code></td></tr><tr><td>最新检查点</td><td><code>saves/states/ch4_37_ch4clear_ch5opening.sav</code>（第 4 章通关/第 5 章开场对话）；最终回合前 <code>ch4_34_lastturn_florina_guard.sav</code>、<code>ch4_32_last_turn_start.sav</code></td></tr><tr><td>下章</td><td>Chapter 5 开场对白（OCR：<code>The next morning comes too quickly.</code>），尚未继续阅读</td></tr></tbody></table>
+<blockquote><p>回合数按 HUD 的 <code>Turn 1/7</code> … <code>Last Turn</code> 追踪。<code>PLAY TIME 11:30.41</code> 是存档画面的总游戏时间，不是第 4 章单章用时；单章用时未单独读取。坐标均为 240×160 画面格坐标；镜头上下卷动时同一“世界格”会落在不同的屏幕坐标上，因此文中的位置只在对应回合/截图内可比。</p></blockquote>
+</section>
+<section>
+<h2>故事：一座旧堡垒，一个等待丈夫的女人</h2>
+<p>第 3 章的 Taliver 废墟之后，Lyn 一行在边境的废弃堡垒歇脚。堡垒里有一位受伤的绿衣女子 <strong>Natalie</strong>——她在寻找丈夫 <strong>Dorcas</strong>。她说丈夫为了筹钱给她治腿外出，却担心他卷进了危险的事。随后 Ganelon 山贼包围堡垒，并派了 Dorcas 从东面进攻。</p>
+<p>第 1 回合敌方阶段，Dorcas 用 Handaxe 攻击守东门的 Lyn，但没有命中（Lyn 仍是 19/19）。第 2 回合，教程让 Lyn 走到 Dorcas 相邻处并选择 <strong>Talk</strong>：Lyn 问“You! Tell me, are you Dorcas?”， Dorcas 回答“How do you know my name?”，Lyn 说“Natalie told me.”。对话中 Dorcas 承认“I need money…”，Lyn 反问“Would your actions please your wife?”。最后 Dorcas 放下武器，加入队伍——他的妻子就在堡垒里。</p>
+<p>七回合的防守结束后，山贼大喊“Curses! They're not human!”并撤退（“Listen up, rogues! Retreat! Pull back!”）。Dorcas 向 Natalie 道歉（“I'm so sorry, Natalie.”）；随后他向 Lyn 表示愿意同行：“I'd like to fight for you. You helped my wife… I owe you.” Natalie 也对 Lyn 说：“Watch over my husband.” 第二天早晨，队伍再次启程。</p>
+</section>
+<section>
+<h2>教学课：被指定的东门、被指定的对话</h2>
+<p>第 4 章是琳篇的“防守”教学，但这次教学不是在菜单里讲规则，而是直接拿走了我们的操作权。</p>
+<table><thead><tr><th>顺序</th><th>教程/操作</th><th>实际内容</th></tr></thead><tbody><tr><td>1</td><td>开场教学</td><td>外敌人数远多于我方，应该固守堡垒。两个入口：东门由 Lyn 守，正门由其他人守。</td></tr><tr><td>2</td><td>强制 Lyn 移动</td><td>光标一开始在 Lyn 身上；选中后她会说“The entrance to the east… I need to guard it and protect our rear!”。必须把她走到<strong>东门 (167.5, 38)</strong> 并 Wait，才能继续。</td></tr><tr><td>3</td><td>第 1 回合结束</td><td>Dorcas 攻击 Lyn 未中；山贼同时冲击正门。</td></tr><tr><td>4</td><td><strong>Select Lyn now.</strong></td><td>第 2 回合教程让 Lyn 走到 Dorcas 旁边并选 <strong>Talk</strong>；不能攻击他。</td></tr><tr><td>5</td><td>招募 Dorcas</td><td>对话结束后 Dorcas 从红色变蓝色，HP30/30，成为我方第 6 名单位。</td></tr><tr><td>6</td><td><strong>Select Dorcas now.</strong></td><td>教程介绍 <strong>Handaxe</strong>：可近战也可 2 格投掷；接着让 Dorcas 用 Handaxe 进行 indirect combat。</td></tr><tr><td>7</td><td>地图菜单 End</td><td>教程解释：不必逐个 Wait；在空格上按 A 打开地图菜单，选 <strong>End</strong> 结束回合。</td></tr></tbody></table>
+<blockquote><p>教学里最贵的一课不是“Handaxe 可以打两格”，而是<strong>两个正门格</strong>。我们曾只堵住 (103.5,102)，以为另一个 (87.5,102) 是墙；山贼便从空着的那一格涌进堡垒。最终成功路线是让 <strong>Kent 站 (87.5,102)、Sain 站 (103.5,102)</strong>，把正门两格同时堵死。</p></blockquote>
+</section>
+<section>
+<h2>布防：把六个人放在六个位置上</h2>
+<p>最终通关的布防（第 1 回合，屏幕坐标）：</p>
+<table><thead><tr><th>单位</th><th>位置</th><th>任务</th></tr></thead><tbody><tr><td>Lyn</td><td>东门 (167.5, 38)</td><td>强制教程；独自堵东门，后来 Dorcas 加入后两人同守</td></tr><tr><td>Dorcas</td><td>东门内侧 (199.5, 38) 附近</td><td>第 2 回合由 Lyn 对话加入；Handaxe 可越过门口打城外</td></tr><tr><td>Kent</td><td>正门左格 (87.5, 102)</td><td>与 Sain 并排封住两格正门；Iron sword 对斧兵有武器优势</td></tr><tr><td>Sain</td><td>正门右格 (103.5, 102)</td><td>同上；两人都留在门格上，反击从正门进来的山贼</td></tr><tr><td>Wil</td><td>左侧内墙 (71.5, 54)</td><td>在左墙边射墙外的山贼；后来移动到 (103.5, 86) 从上向下射门外的残血敌人</td></tr><tr><td>Florina</td><td>中央 (135.5, 54)</td><td>先留在安全处；最后一回合飞到 Natalie 房门口 (119.5, 38) 堵路</td></tr></tbody></table>
+<p>这个阵型的关键是：<strong>正门两格都不能空</strong>。Kent 与 Sain 站在两格上时，山贼每次只能有一个人从正面攻击；Kent 和 Sain 用 Iron sword 反击，斧兵每回合都被削血或击破。Wil 的弓从侧后方补刀，Florina 则留作最后保险。</p>
+</section>
+<section>
+<h2>七回合：从“守住两格”到“守住一扇门”</h2>
+<h3>Turn 1 · 教学移动 + 两格正门</h3>
+<ul><li>强制教程：Lyn 选中后读完两页台词，移动到 <strong>(167.5, 38)</strong> 东门并 Wait；HUD 变为 <code>Protect — Turn 1/7</code>，Lyn 变灰。</li><li>其余四人布置：<strong>Kent → (87.5, 102)</strong>、<strong>Sain → (103.5, 102)</strong>、<strong>Wil → (71.5, 54)</strong>、<strong>Florina → (135.5, 54)</strong>，全部 Wait。</li><li>敌方阶段：Dorcas 的手斧对 Lyn 未命中；数名山贼冲向正门，Kent、Sain 各自承受攻击并反击。</li><li>Turn 2 开始 HP：<strong>Lyn 19/19、Wil 18/21、Kent 15/20、Sain 17/20、Florina 17/17</strong>（Sain 从 20→17、Kent 从 20→15、Wil 从 21→18）。</li></ul>
+<h3>Turn 2 · Dorcas 入队；Handaxe 教学</h3>
+<ul><li>教程对白结束后，Lyn 从 (167.5, 70) 移动到 <strong>(183.5, 70)</strong>，对 Dorcas 选 <strong>Talk</strong>。</li><li>对话结束，<strong>Dorcas 加入</strong>（Fighter，HP30/30；Handaxe、Iron axe、Vulnerary）。Lyn 仍 19/19。</li><li><strong>Dorcas vs 城外上方山贼（Iron axe）</strong>：Handaxe 预测为 Dorcas HP30、<strong>Mt 11、Hit 63、Crit 3</strong>；山贼 HP21，Mt --、Hit --（2 格距离不能反击）。这记手斧的具体命中结果没有在后续截图中单独追读；教学随后转入地图菜单说明。</li><li>按教程打开地图菜单并选 <strong>End</strong> 结束回合。敌方阶段后进入 Turn 3；故事对白：“What are you waiting for? She's just a child! A girl!” / “Grrr! Get more men!”。</li><li>Turn 3 开始 HP：<strong>Lyn 19/19、Dorcas 30/30、Wil 15/21、Kent 15/20、Sain 11/20、Florina 17/17</strong>。</li></ul>
+<h3>Turn 3 · Sain 先喝药；Kent、Wil 各收一名山贼</h3>
+<ul><li><strong>Sain 使用 Vulnerary</strong>：11→<strong>20/20</strong>，再选 Wait。</li><li><strong>Kent vs 正门下方山贼</strong>（Iron sword）：Kent HP15、Mt9、Hit100、Crit3；Bandit HP12、Mt5、Hit44、Crit0、Iron axe。Kent 命中 9，山贼剩 <strong>3 HP</strong>；山贼的反击未命中，Kent 仍 15/20。</li><li><strong>Wil 从 (71.5,54) 移到 (103.5,86)</strong>，隔着正门上方射 (103.5,118) 的 9 HP 山贼：Wil HP15、Mt9、Hit90、Crit3；Bandit HP9、Mt--、Hit--、Crit--、Iron axe。<strong>9 伤害无反击，击破</strong>。</li><li>之后 Florina、Lyn、Dorcas 待机；用地图菜单 <strong>End</strong> 结束回合。</li><li>Turn 4 开始 HP：<strong>Lyn 19/19、Dorcas 30/30、Wil 15/21、Kent 15/20、Sain 19/20、Florina 17/17</strong>。</li></ul>
+<h3>Turn 4 · 剑士出现在东北；Sain 收掉 7 HP 山贼</h3>
+<ul><li><strong>Dorcas 对东北剑士（Bandit，Iron sword，HP9）掷 Handaxe</strong>：Dorcas HP30、Mt18、Hit44、Crit3；对方无反击。<strong>44% 未命中</strong>，剑士留在场上。</li><li><strong>Kent vs 正门下方山贼</strong>：Bandit HP12、Mt5、Hit44、Crit0、Iron axe；Kent HP15、Mt9、Hit100、Crit3、Iron sword。命中 9，山贼剩 3 HP；Kent 仍 15/20。</li><li><strong>Sain vs 正门下方山贼</strong>：Bandit HP7、Mt0、Hit87、Crit0、Iron sword；Sain HP19、Mt10、Hit92、Crit2、Iron sword。命中 10，<strong>击破</strong>。</li><li>End。敌方阶段：东北剑士用 Iron sword 砍中 Dorcas（Dorcas 30→25）；其余山贼继续撞门。</li><li>Turn 5 开始 HP：<strong>Lyn 19/19、Dorcas 25/30、Wil 15/21、Kent 15/20、Sain 19/20、Florina 17/17</strong>。</li></ul>
+<h3>Turn 5 · 两记 100 命中的收尾</h3>
+<ul><li><strong>Dorcas 再次对东北剑士掷 Handaxe</strong>：同样的 Dorcas HP25、Mt18、Hit44、Crit3 对 Bandit HP9；<strong>再次未命中</strong>。Dorcas 仍 25/30。</li><li><strong>Kent vs 左门下方 2 HP 山贼</strong>：Bandit HP2、Mt5、Hit46、Crit0、Iron axe；Kent HP15、Mt9、Hit100、Crit3、Iron sword。<strong>命中 9，击破</strong>。</li><li><strong>Sain vs 右门下方 8 HP 山贼</strong>：Bandit HP8、Mt2、Hit41、Crit0、Iron axe；Sain HP19、Mt12、Hit100、Crit2、Iron sword。<strong>命中 12，击破</strong>。</li><li>End。敌方阶段：Kent 被砍到 <strong>9/20</strong>；Dorcas 被剑士砍到 <strong>20/30</strong>；其余人保持。</li><li>Turn 6 开始 HP：<strong>Lyn 19/19、Dorcas 20/30、Wil 15/21、Kent 9/20、Sain 19/20、Florina 17/17</strong>。</li></ul>
+<h3>Turn 6 · 两瓶伤药，一剑斩剑士</h3>
+<ul><li><strong>Kent 使用 Vulnerary</strong>：9→<strong>19/20</strong>，再 Wait。</li><li><strong>Dorcas 使用 Vulnerary</strong>：20→<strong>30/30</strong>，再 Wait。</li><li><strong>Lyn vs 东北剑士</strong>：Lyn 从 (183.5, 38) 移到 (215.5, 38)，用 <strong>Mani Katti</strong> 攻击上方的 9 HP 剑士（Bandit，Iron sword）。<strong>Lyn 击破剑士</strong>，仍 19/19（这一击的预测画面未完整保存，故不列具体预测数字）。</li><li>End。敌方阶段后进入 <strong>Last Turn</strong>：HUD 显示 <code>Protect — Last Turn</code>，Lyn HP <strong>14/20</strong>。Lyn 已升级到 <strong>Lv6、EXP15、最大 HP20</strong>（升级画面/逐项加点未采集）。Kent 也在这一阶段升到 <strong>Lv4、EXP11、最大 HP21</strong>；敌方阶段结束时 HP 为 <strong>7/21</strong>。</li><li>Turn 7 开始（从 <code>ch4_32_last_turn_start.sav</code> 读取）：<strong>Lyn 14/20、Dorcas 30/30、Wil 15/21、Kent 7/21、Sain 19/20、Florina 17/17</strong>。</li></ul>
+<h3>Turn 7 · Last Turn：不是再杀一个，而是堵住 Natalie 的房门</h3>
+<ul><li>本回合先让 <strong>Lyn 使用 Vulnerary</strong>：14→<strong>20/20</strong>（她物品栏里的两瓶伤药因此用掉 1 瓶）。</li><li><strong>Florina</strong> 从 (135.5, 70) 飞到 <strong>(119.5, 38)</strong>，即 Natalie 房间下方的入口，选 Wait。</li><li>其余人不动，用地图菜单 <strong>End</strong> 进入最后一次敌方阶段。</li><li>敌方阶段：山贼继续攻击 Lyn、Kent 等人；由于 Florina 堵住了 Natalie 房门口，绿衣 NPC <strong>Natalie 存活</strong>。</li><li>敌方阶段结束后出现撤退对话：<strong>“Curses! They're not human!”</strong> → “Listen up, rogues! Retreat! Pull back!” → “The enemy's fled…”；随后是 Dorcas 与 Natalie、Lyn 的告别对话。</li><li>章节结算/存档画面：<code>Ch. 4: In Occupation's Shadow</code>，<code>PLAY TIME 11:30.41</code>。我们选择 <strong>Save</strong>，<code>FE7.sav</code> 更新为 11:43:19。</li></ul>
+</section>
+<section>
+<h2>战斗数据与结算</h2>
+<h3>最终通关路线（第 7 回合敌方阶段前）</h3>
+<table><thead><tr><th>单位</th><th>职业</th><th>Lv</th><th>EXP</th><th>HP</th><th>备注</th></tr></thead><tbody><tr><td>Dorcas</td><td>Fighter</td><td>3</td><td>91</td><td>30/30</td><td>入队 HP30/30；Handaxe / Iron axe / Vulnerary</td></tr><tr><td>Wil</td><td>Archer</td><td>3</td><td>95</td><td>15/21</td><td>Iron bow；Turn 3 击破 9 HP 山贼</td></tr><tr><td>Kent</td><td>Cavalier</td><td>4</td><td>11</td><td>7/21</td><td>Turn 6 用伤药 9→19；最终回合前仅 7 HP</td></tr><tr><td>Sain</td><td>Cavalier</td><td>3</td><td>55</td><td>19/20</td><td>Turn 3 用伤药 11→20</td></tr><tr><td>Lyn</td><td>Lord</td><td>6</td><td>15</td><td>20/20</td><td>Turn 7 用伤药 14→20；Mani Katti 击破东北剑士</td></tr><tr><td>Florina</td><td>Peg Knight</td><td>1</td><td>30</td><td>17/17</td><td>全程满血；最后一回合守 Natalie 房门口</td></tr></tbody></table>
+<blockquote><p>以上为 <code>ch4_13_final_party_list.png</code> 的逐项读取。胜利后的逐人 HP 没有再次打开状态列表读取；只确认全员存活、Natalie 存活，且没有出现任何我方阵亡台词。</p></blockquote>
+<h3>伤药与升级</h3>
+<ul><li>最终路线共使用 <strong>4 次 Vulnerary</strong>：Sain（Turn 3，11→20）、Kent（Turn 6，9→19）、Dorcas（Turn 6，20→30）、Lyn（Turn 7，14→20）。</li><li>最终面板：<strong>Lyn Lv6 EXP15 HP20/20</strong>（Turn 6 开始为 Lv5 EXP81 HP19/19；升级画面与逐项加点未采集，只确认最大 HP +1）；<strong>Kent Lv4 EXP11 HP7/21</strong>（Turn 6 开始为 Lv3 EXP75 HP9/20；升级画面与逐项加点未采集）。</li><li>其余人最终面板：Dorcas Lv3 EXP91；Wil Lv3 EXP95；Sain Lv3 EXP55；Florina Lv1 EXP30。</li></ul>
+<h3>敌方与战斗特征</h3>
+<ul><li>本关不是 Rout：没有可用的 <code>Left n</code> 计数，也没有击破 Boss 的结算。通关来自撑过第 7 回合敌方阶段后敌人撤退。</li><li>山贼的武器以 <strong>Iron axe</strong> 为主；也有持 <strong>Iron sword</strong> 的剑士与持 <strong>Iron bow</strong> 的弓兵（游戏预测界面有时统一显示为 <code>Bandit</code>，需看武器图标/文字区分）。东北的剑士在 Turn 4 与 Turn 5 两次躲过 Dorcas 的 44% Handaxe，最终由 Lyn 用 Mani Katti 击破。</li><li>正门为<strong>两格宽</strong>：<code>(87.5,102)</code> 与 <code>(103.5,102)</code>。两格都被 Kent/Sain 占据时，山贼无法穿过；只堵一格时敌人会从另一格灌入，后方的 Natalie 就会暴露。</li><li><strong>最终回合的决定性动作</strong>：Florina 飞到 <code>(119.5,38)</code> 的 Natalie 房门口。由于该入口只有一格，山贼无法越过她；她 17 HP 足以承受最后一回合的攻击。</li></ul>
+</section>
+<section>
+<h2>失败与重试（不计入战绩）</h2>
+<p>这一章是本次冒险里读档次数最多的一章，必须如实记录：</p>
+<ol><li><strong>第一次尝试</strong>：Turn 1 只移动了 Lyn，其余人原地 Wait；没有封住正门。山贼进入堡垒，Turn 2 结束后 Natalie 被杀，出现 Game Over 台词（“I wasn't strong enough… I couldn't protect Natalie.”）。</li><li><strong>第二次尝试</strong>：把 Sain 放在 <code>(103.5,102)</code>、Kent 放在 <code>(103.5,86)</code>（只堵住右侧正门格）；另一格 <code>(87.5,102)</code> 空着。敌人从左侧进入，最终再次 Game Over。</li><li><strong>中途的 Florina 阵亡</strong>：在另一版布防中，Florina 被放在左墙 <code>(71.5,38)</code> 附近，Turn 1 就被弓兵/山贼打成 7 HP；Turn 2 没有及时撤走，敌方阶段后出现她的阵亡台词（“Florina! … I can't go on…”）。我们读档重来。</li><li><strong>最终成功路线</strong>：回到 <code>ch4_08_turn1_lyn_east.sav</code>，用 <strong>Kent (87.5,102) + Sain (103.5,102)</strong> 同时封住两格正门；Wil 留左侧内墙；Florina 留中央；在最后一回合用 Florina 堵 Natalie 的房门。全程无阵亡。</li></ol>
+<blockquote><p>这些失败和读档是真实过程的一部分；最终战绩只按成功路线计。失败尝试中的台词与画面没有当作成功通关数据。</p></blockquote>
+</section>
+<section>
+<h2>复盘与教训</h2>
+<p><strong>做对的</strong></p>
+<ol><li><strong>先确认“门有几格”</strong>：正门不是一格而是两格。发现 <code>(87.5,102)</code> 与 <code>(103.5,102)</code> 都要站人后，防守立刻稳定下来。</li><li><strong>让高防单位守正门</strong>：Kent/Sain 用 Iron sword 对 Iron axe 有武器优势，且站在门格上只面对一格宽的接触面；每回合的反击把山贼削到 2–12 HP，再由他们自己或 Wil 收尾。</li><li><strong>Wil 的 2 格射击</strong>：Turn 3 从 <code>(103.5,86)</code> 对 <code>(103.5,118)</code> 的 9 HP 山贼射击，Hit 90、无反击，安全清掉一名门外的敌人。</li><li><strong>最后回合不贪杀</strong>：Turn 7 的胜负点是 Natalie 的房门，不是最后一个山贼。Florina 飞过去堵门，比让 Lyn/Dorcas 继续掷 44% 的 Handaxe 更稳。</li><li><strong>HP 见底就用药</strong>：Sain 11→20、Kent 9→19、Dorcas 20→30、Lyn 14→20；四次伤药都直接延长了能撑的回合数。</li></ol>
+<p><strong>做错 / 需要改进的</strong></p>
+<ol><li><strong>把“正门”想成一格</strong>：第一次布防只放了 Sain，Kent 被放到 <code>(103.5,86)</code>，结果 <code>(87.5,102)</code> 空着，山贼直接灌进堡垒。以后看到“入口/门”先看完整宽度。</li><li><strong>Florina 的位置太靠左墙</strong>：把她放在 <code>(71.5,38)</code> 时，她在 Turn 1 就被打成 7 HP；虽然她能在敌方回合前移动，但最后仍阵亡。最终让她留在中央，最后一回合才去堵 Natalie 房门。</li><li><strong>Dorcas 的 Handaxe 连空两次</strong>：44% 命中不是“应该会中”；Turn 4、Turn 5 两次未命中，让东北剑士多活了两个回合，也把 Dorcas 从 30 砍到 25、再到 20。Lyn 的 Mani Katti 才是稳定收尾。</li><li><strong>镜头卷动 + 屏幕坐标的坑</strong>：多次把 <code>status.cursor.cx/cy</code> 当成固定世界坐标，光标移动到另一个单位/空格；也多次把墙壁格当作可停留格。之后改为<strong>每次用 status 的 OCR 名字确认当前光标是谁</strong>，并用截图确认蓝色可走格。</li><li><strong>最后阶段 HP 未逐项重读</strong>：胜利后没有打开状态列表；只保留了最后回合敌方阶段前的完整列表。最终 HP 不编造。</li></ol>
+</section>
+<section id="gallery">
+<h2>值得留下的画面</h2>
+<p>所有图片均为 mGBA 0.10.5 原生 240×160 PNG；详见 <a href="../screenshots/highlights/chapter4/highlights.json"><code>screenshots/highlights/chapter4/highlights.json</code></a>。</p>
+<ol><li><strong>00 · 堡垒开场</strong> — 第 4 章地图：<code>Protect Natalie</code>；Lyn 在堡垒中央，Natalie 在顶部，五名队员在城内。</li><li><strong>01 · Lyn 守东门</strong> — 强制教程完成后的地图；HUD <code>Protect — Turn 1/7</code>，Lyn 19/19 已待机。</li><li><strong>02 · Dorcas 入队</strong> — Turn 2，Lyn 与 Dorcas 对话后 Dorcas 变蓝；HP30/30。</li><li><strong>03 · Kent 对 12 HP 山贼</strong> — Turn 3，Iron sword：Kent HP15、Mt9、Hit100；Bandit HP12、Mt5、Hit44。</li><li><strong>04 · Wil 的 9 伤害无反击</strong> — Turn 3，Wil HP15、Mt9、Hit90；Bandit HP9、Iron axe、无反击。</li><li><strong>05 · Dorcas 的 44%</strong> — Turn 4，Handaxe：Dorcas HP30、Mt18、Hit44；Bandit HP9、Iron sword、无反击。结果未命中。</li><li><strong>06 · Sain 对 7 HP 山贼</strong> — Turn 4，Iron sword：Sain HP19、Mt10、Hit92；Bandit HP7、Mt0、Hit87。</li><li><strong>07 · Kent 收掉 2 HP 山贼</strong> — Turn 5，Iron sword：Kent HP15、Mt9、Hit100；Bandit HP2、Iron axe。</li><li><strong>08 · Sain 收掉 8 HP 山贼</strong> — Turn 5，Iron sword：Sain HP19、Mt12、Hit100；Bandit HP8、Iron axe。</li><li><strong>09 · Lyn 击破东北剑士</strong> — Turn 6，Mani Katti；随后 HUD Lyn 19/19，东北方向清空。</li><li><strong>10 · Last Turn</strong> — Turn 7 开始，HUD <code>Protect — Last Turn</code>；Lyn HP14/20，Florina 仍满血。</li><li><strong>11 · “Curses! They're not human!”</strong> — 第 7 回合敌方阶段后，山贼撤退；Natalie 存活。</li><li><strong>12 · 存档画面</strong> — <code>Ch. 4: In Occupation's Shadow</code>，<code>PLAY TIME 11:30.41</code>。</li><li><strong>13 · 最终全员列表</strong> — Dorcas Lv3 EXP91 HP30/30；Wil Lv3 EXP95 HP15/21；Kent Lv4 EXP11 HP7/21；Sain Lv3 EXP55 HP19/20；Lyn Lv6 EXP15 HP20/20；Florina Lv1 EXP30 HP17/17。</li></ol>
+<div class="gallery"><figure><a href="../screenshots/highlights/chapter4/ch4_00_opening_map.png"><img src="../screenshots/highlights/chapter4/ch4_00_opening_map.png" alt="Chapter 4 opening map: the abandoned fortress, with Lyn at the centre of the fort, Natalie (green NPC) at the top, and five player units inside. Objective: Protect Natalie for 7 turns."></a><h3>00 · 堡垒开场</h3><figcaption>A defence map instead of a rout: the question is no longer &#x27;how many enemies can we kill&#x27;, but &#x27;which two tiles must never be left open&#x27;.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_01_lyn_east_door.png"><img src="../screenshots/highlights/chapter4/ch4_01_lyn_east_door.png" alt="After the forced tutorial move: Lyn has waited at the eastern door and is greyed out; the HUD shows HP19/19, Protect, Turn 1/7."></a><h3>01 · Lyn 守东门</h3><figcaption>The tutorial&#x27;s first command: &#x27;Select Lyn, move her to the space indicated by the cursor, and have her wait.&#x27; The east door is now guarded.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_02_dorcas_joined.png"><img src="../screenshots/highlights/chapter4/ch4_02_dorcas_joined.png" alt="Turn 2: after Lyn moved next to Dorcas and chose Talk, Dorcas changes from red to blue and joins the party (Fighter, HP30/30)."></a><h3>02 · Dorcas 入队</h3><figcaption>The enemy who attacked Lyn on Turn 1 becomes the newest ally: Natalie&#x27;s husband, recruited by conversation rather than by defeating him.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_03_kent_turn3_forecast.png"><img src="../screenshots/highlights/chapter4/ch4_03_kent_turn3_forecast.png" alt="Turn 3: Kent at the left door attacks the bandit below him with Iron sword. Forecast: Kent HP15, Mt9, Hit100, Crit3; Bandit HP12, Mt5, Hit44, Crit0, Iron axe."></a><h3>03 · Kent 对 12 HP 山贼</h3><figcaption>The door-holding formation in action: sword vs axe at a one-tile choke point, with a guaranteed hit and only a 44% counter chance.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_04_wil_turn3_forecast.png"><img src="../screenshots/highlights/chapter4/ch4_04_wil_turn3_forecast.png" alt="Turn 3: Wil moves inside to (103.5,86) and shoots the bandit below Sain with Iron bow. Forecast: Wil HP15, Mt9, Hit90, Crit3; Bandit HP9, Mt--, Hit--, Crit--, Iron axe (no counter at range 2)."></a><h3>04 · Wil 的 9 伤害无反击</h3><figcaption>The safest kill of the turn: a 9-HP bandit removed from two tiles away with no retaliation, thinning the queue at the right-hand door.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_05_dorcas_turn4_forecast.png"><img src="../screenshots/highlights/chapter4/ch4_05_dorcas_turn4_forecast.png" alt="Turn 4: Dorcas throws Handaxe at the swordsman above the eastern door. Forecast: Dorcas HP30, Mt18, Hit44, Crit3; Bandit HP9, Mt--, Hit--, Crit--, Iron sword (no counter). The attack missed; the 9-HP swordsman survived."></a><h3>05 · Dorcas 的 44%</h3><figcaption>A reminder that handaxes are inaccurate: even with no counter, 44% hit is a coin flip. The swordsman remained a threat to Dorcas for another turn.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_06_sain_turn4_forecast.png"><img src="../screenshots/highlights/chapter4/ch4_06_sain_turn4_forecast.png" alt="Turn 4: Sain attacks the bandit below the right door with Iron sword. Forecast: Sain HP19, Mt10, Hit92, Crit2; Bandit HP7, Mt0, Hit87, Crit0, Iron sword."></a><h3>06 · Sain 对 7 HP 山贼</h3><figcaption>The enemy had 7 HP and could do zero damage: a clean 92% finishing blow without any real risk to Sain.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_07_kent_turn5_forecast.png"><img src="../screenshots/highlights/chapter4/ch4_07_kent_turn5_forecast.png" alt="Turn 5: Kent attacks the bandit below the left door. Forecast: Kent HP15, Mt9, Hit100, Crit3; Bandit HP2, Mt5, Hit46, Crit0, Iron axe. Kent killed it."></a><h3>07 · Kent 收掉 2 HP 山贼</h3><figcaption>Two turns of sword-and-counter damage finally reduced the bandit to 2 HP; this time the 100-hit strike ends it before it can swing.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_08_sain_turn5_forecast.png"><img src="../screenshots/highlights/chapter4/ch4_08_sain_turn5_forecast.png" alt="Turn 5: Sain attacks the bandit below the right door. Forecast: Sain HP19, Mt12, Hit100, Crit2; Bandit HP8, Mt2, Hit41, Crit0, Iron axe. Sain killed it."></a><h3>08 · Sain 收掉 8 HP 山贼</h3><figcaption>Another clean finish at the second entrance tile; the two-door line is now holding with minimal damage.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_09_lyn_kills_swordsman.png"><img src="../screenshots/highlights/chapter4/ch4_09_lyn_kills_swordsman.png" alt="Turn 6: Lyn moved to the tile above the eastern door and used Mani Katti on the 9-HP swordsman. The map after the battle shows HUD Lyn 19/19 and no enemy at the top-right."></a><h3>09 · Lyn 击破东北剑士</h3><figcaption>The handaxe had missed twice; Lyn&#x27;s accurate sword finally removed the swordsman that kept hurting Dorcas.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_10_last_turn.png"><img src="../screenshots/highlights/chapter4/ch4_10_last_turn.png" alt="Turn 7, HUD &#x27;Protect — Last Turn&#x27;. Lyn is at 14/20 at this instant; the central floor is still open and the last enemy near Natalie is the bandit at the left of the fort."></a><h3>10 · Last Turn</h3><figcaption>The final turn before victory. The answer was not another kill: Florina flies to (119.5,38), the single entrance of Natalie&#x27;s room, and blocks it.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_11_victory.png"><img src="../screenshots/highlights/chapter4/ch4_11_victory.png" alt="After the seventh enemy phase the bandits break: &#x27;Curses! They&#x27;re not human!&#x27; / &#x27;Listen up, rogues! Retreat! Pull back!&#x27; The enemy&#x27;s fled; Natalie is alive."></a><h3>11 · “Curses! They&#x27;re not human!”</h3><figcaption>Victory by endurance: Protect Natalie for 7 turns, not by defeating a boss. The bandits walk away from the fortress.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_12_save_menu_clear.png"><img src="../screenshots/highlights/chapter4/ch4_12_save_menu_clear.png" alt="In-game save screen after the chapter: &#x27;Ch. 4: In Occupation&#x27;s Shadow&#x27;, PLAY TIME 11:30.41, two other slots NO DATA."></a><h3>12 · 存档画面</h3><figcaption>The run is committed to FE7.sav at 2026-12-17 11:43:19. This is the first in-game save that shows the Chapter 4 clear state.</figcaption></figure><figure><a href="../screenshots/highlights/chapter4/ch4_13_final_party_list.png"><img src="../screenshots/highlights/chapter4/ch4_13_final_party_list.png" alt="Final party list read from the saved last-turn state, immediately before the last enemy phase: Dorcas Lv3 EXP91 HP30/30; Wil Lv3 EXP95 HP15/21; Kent Lv4 EXP11 HP7/21; Sain Lv3 EXP55 HP19/20; Lyn Lv6 EXP15 HP20/20; Florina Lv1 EXP30 HP17/17."></a><h3>13 · 最终全员列表</h3><figcaption>A snapshot of the whole roster before the final gamble: Kent at 7 HP, Wil at 15, and everyone still alive.</figcaption></figure></div>
+</section>
+<section>
+<h2>人物</h2>
+<ul><li><strong>Lyn</strong>：从被教程指定的东门，到最后一回合自己喝药回到 20/20；她用 Mani Katti 收掉了两记 Handaxe 都没打中的东北剑士。最终 Lv6、HP20/20。</li><li><strong>Dorcas</strong>：被 Natalie 的名字叫停的山贼；Turn 2 入队后成为东门的第二个守卫。Handaxe 两度 44% 落空，但他在 Turn 6 把自己从 20 拉回 30，并一直站在东门。</li><li><strong>Natalie</strong>：绿色 NPC，不能移动/下命令；她的房门 <code>(119.5,38)</code> 是整章最后的防线。只要她活着，七回合就胜利。</li><li><strong>Kent</strong>：正门左格的守门人；Turn 3 把 12 HP 山贼砍到 3，Turn 5 收掉 2 HP 山贼；Turn 6 用伤药 9→19，最终只剩 7/21，却一直站在门口。</li><li><strong>Sain</strong>：正门右格；Turn 3 用伤药 11→20，Turn 4 收掉 7 HP 山贼，Turn 5 收掉 8 HP 山贼；最终 19/20。</li><li><strong>Wil</strong>：左侧的弓；Turn 3 从 <code>(103.5,86)</code> 对 <code>(103.5,118)</code> 的 9 HP 山贼造成 9 点无反击伤害并击破。最终 15/21。</li><li><strong>Florina</strong>：中央的机动预备；最后回合飞到 Natalie 房门口 <code>(119.5,38)</code> 堵住入口，17/17 满血完成守卫。</li></ul>
+</section>
+<section>
+<h2>玩家手记</h2>
+<blockquote><p>“这一章不是打赢山贼，而是学会数门有几格。”</p></blockquote>
+<p>第 4 章开头，教程把 Lyn 推到东门，我以为剩下的只是“守到第七回合”。结果第一次尝试，我让所有人原地 Wait，山贼从正门灌进来，Natalie 死在我面前。第二次，我以为把 Sain 放在 <code>(103.5,102)</code> 就堵住了门——可 <code>(87.5,102)</code> 还空着。直到我让 Kent 和 Sain 并排站在两个门格上，门外的斧头才第一次被挡在堡垒外面。</p>
+<p>这一章我读了很多次档，也失去了 Florina 一次。她是我最怕弓的人，我却在左墙外把 17 HP 的她放进了弓手的射程；那次阵亡对话响起时，我只能读档。最后一次，我把她留在中央，直到最后一回合才让她飞向 Natalie 的房门。那一格 <code>(119.5,38)</code> 比任何一次 Handaxe 都重要——它让第七回合的山贼无路可进。</p>
+<p>存档画面写着 <code>PLAY TIME 11:30.41</code>，<code>Ch. 4: In Occupation's Shadow</code>。那一刻我想到的不是“全清”，而是：Natalie 还在，Dorcas 也还在，六个名字都亮着。我们下一章继续。</p>
+<p>—— Mark，2026-12-17</p>
+</section>
+<section>
+<h2>资料与说明</h2>
+<ul><li>机制/流程核对参考：<a href="https://serenesforest.net/blazing-sword/scripts/game-script/lyns-story/chapter-4-in-occupations-shadow/">Serenes Forest — Chapter 4: In Occupation's Shadow script</a>、<a href="https://fireemblemwiki.org/wiki/In_Occupation%27s_Shadow">Fire Emblem Wiki — In Occupation's Shadow</a>、<a href="https://strategywiki.org/wiki/Fire_Emblem/In_Occupation%27s_Shadow">StrategyWiki — In Occupation's Shadow</a>、<a href="https://gamefaqs.gamespot.com/gba/468480-fire-emblem/faqs/23818?print=1">GameFAQs turn-by-turn walkthrough</a>。教程顺序、两个入口与“保护 Natalie 7 回合”来自这些资料；<strong>游戏内实际数值以每张预测截图、HUD 与单位列表为准</strong>。</li><li>坐标是 240×160 画面格坐标；镜头会上下卷动，同一屏幕坐标在不同回合可能对应不同单位，务必用 <code>status</code> 的 OCR 名称或截图确认。</li><li>战斗事件帧：<code>screenshots/observations/events/ch4_dorcas_vs_bandit_bothdoors</code>、<code>ch4_turn3_kent_kills_bandit</code>、<code>ch4_turn3_wil_vs_bandit</code>、<code>ch4_turn4_kent_vs_bandit</code>、<code>ch4_turn4_sain_vs_bandit</code>、<code>ch4_turn5_kent_kills_bandit</code>、<code>ch4_turn5_sain_kills_bandit</code>、<code>ch4_turn6_lyn_vs_swordsman</code> 等（部分早期事件帧来自失败尝试，只作为教学/流程记录，不作为最终战绩）。</li><li>未确认/未采集：第 4 章单章用时；最终敌方阶段后的逐人 HP；Lyn 与 Kent 的升级逐项加点；Boss Carjiga 的完整面板与是否被击破；全图敌人总数；早期失败尝试的完整逐回合记录。<code>PLAY TIME 11:30.41</code> 是存档画面显示的总游戏时间。</li><li>相关：<a href="chapter3.html">第 3 章战报</a> · <a href="chapter3.md">第 3 章 Markdown</a> · <a href="../journal/2026-12-17.md">2026-12-17 日记</a> · <a href="../memory/game_progress.md">最新进度</a> · <a href="../screenshots/highlights/chapter4/highlights.json">高亮元数据</a></li></ul>
+</section>
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>火焰纹章：烈火之剑 · 欧洲原版 · mGBA 0.10.5 便携版<br>本页可离线阅读；所有截图均为真实游戏画面。</div>
+    <div style="text-align:right">章节 04 / Chapter 4<br><a href="../index.html">返回冒险主页 →</a></div>
+  </div>
+</footer>
+</body>
+</html>

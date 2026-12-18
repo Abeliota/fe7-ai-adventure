@@ -1,0 +1,56 @@
+{
+  "chapter": "Chapter 7: Siblings Abroad",
+  "report": "reports/chapter7.html",
+  "journal": "journal/2026-12-17.md",
+  "note": "All images are native 240x160 PNG screenshots from the running mGBA 0.10.5 instance, captured through the local bridge. The successful final timeline cleared Chapter 7 on Turn 37 enemy phase with 0 losses: Sain defeated Heintz by counterattack after the boss missed. Two intermediate timelines in which Erk died were rewound by loading a save state; they are kept as negative-lesson checkpoints (ch7_26, ch7_35). Because the clear took far more than 15 turns, Chapter 7x: The Black Shadow was not unlocked.",
+  "items": [
+    {
+      "file": "ch7_01_opening.png",
+      "characters": ["Lyn", "Sain", "Kent", "Florina", "Wil", "Dorcas", "Erk", "Serra", "Nils", "Lucius"],
+      "event": "Chapter 7: Siblings Abroad opening map. Objective: Defeat Heintz. Nils the Bard and Lucius the Monk have joined along with the original eight; only eight units can be deployed. The requirement for the side chapter is to clear within 15 turns.",
+      "why": "A river-and-mountain map: the obvious northern bridge at (13,5) ends south on a Mountain at (13,6), so Sain could not simply walk south. The real route was an eastern detour discovered by probing terrain tile by tile."
+    },
+    {
+      "file": "ch7_09_lucius_forecast.png",
+      "characters": ["Lucius", "Shaman"],
+      "event": "Tutorial: Lucius at (3,5) casts Lightning on the Shaman at (5,5). Light magic is strong against Dark: Lucius deals 10 damage per hit and doubles; the Shaman's Flux only deals 2 back. The second hit finished it.",
+      "why": "The first of the two new units' teaching moments. Nils' Play refreshes a unit that has already acted and is orthogonally adjacent; Lucius' Light tome is the natural answer to Shamans."
+    },
+    {
+      "file": "ch7_39_erk_vs_mage.png",
+      "characters": ["Erk", "Mage"],
+      "event": "Turn 7: Erk (HP17/17) at (13,5) attacks the Black Fang Mage at (14,6) with Fire. Forecast: enemy HP16, Mt2, Hit77; Erk Mt9 x2, Hit97, Crit3. The Mage was killed; its counter took 2 HP, leaving Erk at 15/17, and Erk leveled up to Lv2 (EXP28).",
+      "why": "The clean two-hit kill that opened the bridgehead. It also produced the first level-up of the chapter; Erk became Lv2."
+    },
+    {
+      "file": "ch7_45_erk_vs_heintz.png",
+      "characters": ["Erk", "Heintz"],
+      "event": "Turn 12: Erk at (9,10) finds Heintz at (7,10) within Fire range 2. Forecast: Heintz HP22, Mt7, Hit69 (Flux); Erk HP9, Mt5, Hit51, Crit0. The attack was cancelled, but in a failed timeline Heintz attacked Erk during the enemy phase and killed him at (9,10). That death was undone by reloading.",
+      "why": "The clearest lesson of the chapter: reaching the boss with a 9-HP mage is not a plan. The forecast explains why a 51-hit / 5-damage single attacker could never finish 22 HP, and why Heintz's 69-hit Flux was lethal."
+    },
+    {
+      "file": "ch7_46_sain_vs_bf.png",
+      "characters": ["Sain", "Black Fang Shaman"],
+      "event": "Turn 36: Sain at (9,9) attacks the Shaman at (9,10). Forecast: enemy HP22, Mt8, Hit58 (Flux); Sain HP21, Mt12, Hit100, Crit2. Sain's two Iron sword hits (12 each) killed it; the Flux counter dealt 8, leaving Sain at 13/21 (EXP53).",
+      "why": "After the long east-and-south detour, Sain finally reached the castle yard. This one-round kill removed the last Shaman guarding the approach to Heintz."
+    },
+    {
+      "file": "ch7_49_sain_vs_heintz_forecast.png",
+      "characters": ["Sain", "Heintz"],
+      "event": "Turn 37: Sain at (7,11), behind the boss, attacks Heintz with Iron sword. Forecast: Heintz HP22, Mt9, Hit67 (Flux); Sain HP13, Mt12, Hit66, Crit0. Sain hit for 12 (22 to 10); Heintz missed. In the enemy phase Heintz attacked again, missed again, and Sain's counterattack dealt the last 10+ damage: Heintz fell, HP0.",
+      "why": "The decisive blow. Sain survives one Flux hit even at 13 HP (13-9=4), so this was a safe two-step kill: hit for 12, then win the enemy-phase duel. His counterattack on the enemy phase finished the chapter."
+    },
+    {
+      "file": "ch7_50_ch7_clear_save.png",
+      "characters": ["Lyn"],
+      "event": "In-game save screen after the chapter: 'Ch. 7: Siblings Abroad', CH.7 slot selected, PLAY TIME 21:01.33. Saving updated saves/gba/FE7.sav (32,768 bytes) at 2026-12-17 22:18:08; copy saved as saves/gba/FE7_ch7_clear.sav.",
+      "why": "The run is committed to the real game save. Chapter 7 is cleared, but with far more than 15 turns used, so Chapter 7x was missed and the story proceeds to Chapter 8: Vortex of Strategy."
+    },
+    {
+      "file": "ch7_53_ch8_preparations.png",
+      "characters": ["Lyn"],
+      "event": "Chapter 8: Vortex of Strategy, Preparations screen. Objective: Defeat enemy. The player is picking units for the next battle (Lyn, Sain, Kent, Florina, Dorcas, Serra, Rath, Matthew, Lucius visible; Nils and others optional).",
+      "why": "Proof that the save and story progressed beyond Chapter 7. Chapter 8 preparation is the stopping point for this round; the save state ch7_82_ch8_preparations.sav preserves it."
+    }
+  ]
+}

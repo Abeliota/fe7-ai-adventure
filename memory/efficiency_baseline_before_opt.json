@@ -1,0 +1,45 @@
+{
+  "log": "C:\\Users\\78637\\.dsh\\sessions\\--F-autoFE--\\session-de356cb6-7e38-4c1c-9dad-f09ea5057ef1\\session.v4.jsonl.zstd",
+  "log_bytes_on_disk": 4414331,
+  "measured_at_unix": 1797437065.1935077,
+  "assistant_messages": 333,
+  "tool_calls_total": 341,
+  "tool_calls_by_name": {
+    "pwsh": 178,
+    "read_image": 96,
+    "cua_run_code": 28,
+    "read": 15,
+    "apply_patch": 14,
+    "skill": 3,
+    "web_fetch": 2,
+    "create_goal": 1,
+    "todo_write": 1,
+    "load_workspace_dependencies": 1,
+    "cordis_inspect": 1,
+    "glob": 1
+  },
+  "tool_result_blocks": {
+    "text": 366,
+    "image": 113
+  },
+  "tool_result_image_blocks": 113,
+  "tool_results_with_image": 113,
+  "image_offload_events": 7,
+  "image_offload_targets": 70,
+  "assistant_finish_reasons": {
+    "error": 7
+  },
+  "token_usage_provider_verbatim": {
+    "inputTokens": 712390,
+    "outputTokens": 124494,
+    "totalTokens": 60295060,
+    "cacheReadTokens": 59458176
+  },
+  "elapsed_first_to_last_assistant_min": 32.58,
+  "notes": [
+    "inputTokens is the provider's non-cached input field; totalTokens also includes cacheReadTokens and outputTokens.",
+    "tool_calls_by_name counts canonical tool invocations; cua_run_code is one tool call regardless of work done inside it.",
+    "Images submitted via read_image or cua appear as image blocks inside tool/result; text-only shell output is not counted as an image.",
+    "DSH automatic image offload was observed: the provider rejected an over-budget request and the runtime durably offloaded older image occurrences."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "chapter": "Chapter 2: Sword of Spirits",
+  "report": "reports/chapter2.html",
+  "journal": "journal/2026-12-17.md",
+  "note": "All images are native 240x160 PNG screenshots from the running mGBA 0.10.5 instance, captured through the local bridge. No generated or edited substitutes. Forecast/menu/map images are direct emulator screenshot frames; the battle event sets live separately under screenshots/observations/events/.",
+  "items": [
+    {
+      "file": "ch2_00_map_start.png",
+      "characters": ["Lyn", "Sain", "Kent", "Glass"],
+      "event": "Chapter 2 map start: objective Seize throne; Lyn 18/18, Sain 19/19, Kent 20/20; 3 blue vs 6 enemies including Glass on the throne.",
+      "why": "A new map, a new objective, and a priest in danger. The three southern homes wait below us; the temple and its cracked west wall wait to the east."
+    },
+    {
+      "file": "ch2_01_bandit_threat_range.png",
+      "characters": ["Bandit", "Sain", "Kent"],
+      "event": "Pressing A on the approaching bandit shows his blue movement area and orange attack area. The purple/blue squares are where he can stand; orange squares are where he can attack.",
+      "why": "The user's tip made visible: there is no always-on threat display in vanilla FE7, but pressing A on an enemy shows his reach. We used it to choose safe tiles and bait attacks."
+    },
+    {
+      "file": "ch2_02_lyn_vs_bandit_forecast.png",
+      "characters": ["Lyn", "Bandit"],
+      "event": "Lyn vs the weakened bandit: Bandit HP 11/20, Mt 7, Hit 13, Crit 0; Lyn HP 18/18, Mt 9x2, Hit 100, Crit 4, Iron sword.",
+      "why": "The first player-phase attack of the chapter: a 100-hit double that killed cleanly. Lyn remained 18/18."
+    },
+    {
+      "file": "ch2_03_kent_levelup.png",
+      "characters": ["Kent", "Bandit"],
+      "event": "After Kent's finishing blow on the 3 HP forest bandit, the Level Up screen appears: Cavalier Lv 1, EXP 20 afterwards; personal data later recorded Str 6, Skill 7, Spd 7, Luck 2, Def 5, Res 1, HP 20/20. The level-up panel was caught mid-transition, so individual growth increments are not fully recoverable.",
+      "why": "Our first level-up in Chapter 2. We record what is readable and leave the rest unknown rather than inventing stats."
+    },
+    {
+      "file": "ch2_04_cracked_wall_forecast.png",
+      "characters": ["Sain"],
+      "event": "Sain's Iron lance battle forecast against the cracked wall at (135.5,50): Wall HP 30, Mt --, Hit --, Crit --; Sain HP 15/19, Mt 15, Hit 100.",
+      "why": "The village hint becomes a tactic: hit the cracked west wall with lances. First hit takes the wall from 30 to 15; a second hit breaks it."
+    },
+    {
+      "file": "ch2_05_wall_broken.png",
+      "characters": ["Sain", "Lyn", "Kent"],
+      "event": "After Sain's second Iron lance hit, the cracked wall tile is gone and becomes Floor. A breach now opens the west side of the shrine.",
+      "why": "Two rounds of lance work created a new entrance for the mounted knights, exactly as the villager said."
+    },
+    {
+      "file": "ch2_06_sain_vs_glass_forecast.png",
+      "characters": ["Sain", "Glass"],
+      "event": "Sain vs Glass: Glass HP 20/20, Mt 3, Hit 67, Crit 0, Iron sword; Sain HP 15/19, Mt 11, Hit 75, Crit 2, Iron lance.",
+      "why": "The weapon triangle in action: the lance user gets 75 hit and 11 damage against the sword-bearing boss. Sain hit for 11, took a 3-damage counter (15 to 12), and left Glass at 9 HP."
+    },
+    {
+      "file": "ch2_07_lyn_vs_glass_forecast.png",
+      "characters": ["Lyn", "Glass"],
+      "event": "Lyn vs Glass after Sain's attack: Glass HP 9/20, Mt 8, Hit 69, Crit 0; Lyn HP 18/18, Mt 6x2, Hit 79, Crit 4, Iron sword.",
+      "why": "Lyn needed at least one of two hits to finish; two hits landed and Glass fell. A Glass counter took Lyn from 18 to 10 HP, but the Mani Katti was safe."
+    },
+    {
+      "file": "ch2_08_seize_throne_menu.png",
+      "characters": ["Lyn"],
+      "event": "Lyn stands on the throne and opens the action menu. The screen clearly shows Seize / Item / Trade / Wait, with the hand pointing at Seize.",
+      "why": "A screenshot-saving catch: the OCR menu parser missed the top 'Seize' entry and reported only Item/Trade/Wait. The picture proved Seize was there. Never trust a single OCR result when a screenshot can be checked."
+    },
+    {
+      "file": "ch2_09_save_clear.png",
+      "characters": ["Lyn", "Sain", "Kent"],
+      "event": "Save screen after Chapter 2: Ch.2: Sword of Spirits; slot 1 selected; PLAYTIME 7:35.19; two empty slots.",
+      "why": "Chapter 2 clear. Saved into FE7.sav at 03:25:30 and copied to FE7_ch2_clear.sav. This is the time shown by the in-game save screen, not wall-clock play time."
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第三章战报｜Band of Mercenaries · 火焰纹章：烈火之剑</title>
+<style>
+  :root{
+    --ink:#141923; --ink-2:#1c2431; --paper:#f3ecd9; --paper-2:#e9dfc4;
+    --gold:#d8aa55; --gold-2:#f2d58b; --ember:#b7472d; --sea:#2f6f73;
+    --line:rgba(216,170,85,.35); --muted:#aeb7c4;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--paper); background:
+      radial-gradient(circle at 12% 0%, rgba(183,71,45,.16), transparent 32rem),
+      radial-gradient(circle at 88% 8%, rgba(47,111,115,.18), transparent 30rem),
+      var(--ink);
+    font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif;
+    line-height:1.85; letter-spacing:.015em;
+  }
+  body::before{
+    content:""; position:fixed; inset:0; pointer-events:none; opacity:.05; z-index:0;
+    background-image:linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px);
+    background-size:4px 4px;
+  }
+  a{color:var(--gold-2); text-underline-offset:4px}
+  a:hover{color:#fff}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 24px; position:relative; z-index:1}
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:18px 0; border-bottom:1px solid var(--line); font-size:.9rem;
+  }
+  .brand{display:flex; align-items:center; gap:10px; color:var(--paper); text-decoration:none; font-weight:700; letter-spacing:.08em}
+  .brand .sigil{display:inline-grid; place-items:center; width:28px; height:28px; border:1px solid var(--gold); color:var(--gold); font-family:Georgia,serif}
+  .topbar nav{display:flex; gap:18px; flex-wrap:wrap}
+  .topbar nav a{text-decoration:none; color:var(--muted); font-size:.86rem}
+  .topbar nav a:hover{color:var(--gold-2)}
+  header.chapter{padding:72px 0 44px; position:relative}
+  .eyebrow{color:var(--gold); letter-spacing:.28em; text-transform:uppercase; font-size:.76rem; font-weight:700}
+  h1{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Times New Roman",serif; font-weight:900; font-size:clamp(2.2rem,5.6vw,4.6rem); line-height:1.06; margin:.4em 0 .25em; letter-spacing:.01em}
+  h1 small{display:block; font-family:Georgia,"Times New Roman",serif; font-size:.38em; color:var(--gold-2); letter-spacing:.06em; font-weight:400; margin-top:.6em}
+  .lede{max-width:76ch; color:#d9d6c9; font-size:1.05rem}
+  .meta-row{display:flex; gap:10px; flex-wrap:wrap; margin:24px 0 0}
+  .pill{border:1px solid var(--line); border-radius:999px; padding:5px 13px; font-size:.78rem; color:#dfe5ea; background:rgba(255,255,255,.025)}
+  .pill.gold{border-color:rgba(216,170,85,.65); color:var(--gold-2)}
+  .pill.red{border-color:rgba(183,71,45,.7); color:#f3b8a2}
+  .hero-figure{margin:28px 0 0; border:1px solid var(--line); background:#0d1118; padding:12px; box-shadow:0 22px 60px rgba(0,0,0,.35)}
+  .hero-figure .screen{background:#000; display:flex; justify-content:center}
+  .hero-figure img{display:block; width:100%; max-width:960px; height:auto; image-rendering:pixelated}
+  figcaption{color:var(--muted); font-size:.83rem; padding:11px 4px 0; line-height:1.6}
+  figcaption b{color:var(--gold-2); font-weight:600}
+  main{padding-bottom:90px}
+  section{padding:52px 0 8px; border-top:1px solid rgba(216,170,85,.18)}
+  section:first-of-type{border-top:0}
+  h2{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif; font-size:clamp(1.55rem,3vw,2.25rem); margin:0 0 20px; line-height:1.25}
+  h2 .num{font-family:Georgia,serif; color:var(--ember); font-weight:400; margin-right:.45em}
+  h3{font-size:1.12rem; color:var(--gold-2); margin:34px 0 8px; letter-spacing:.03em}
+  p{margin:.6em 0 1em}
+  .dropcap::first-letter{float:left; font-family:Georgia,"Times New Roman",serif; font-size:3.5em; line-height:.84; padding:.08em .14em 0 0; color:var(--gold)}
+  .grid-2{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px}
+  .grid-3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px}
+  .card{border:1px solid var(--line); background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012)); padding:20px 22px; border-radius:3px}
+  .card h3{margin-top:0}
+  .card.compact{padding:16px 18px}
+  .archive{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line)}
+  .archive div{background:#171e29; padding:16px 18px}
+  .archive dt{color:var(--gold); font-size:.76rem; letter-spacing:.12em; margin-bottom:5px}
+  .archive dd{margin:0; font-size:.98rem; color:#ecf0f4}
+  table{width:100%; border-collapse:collapse; margin:16px 0 22px; font-size:.94rem}
+  th,td{padding:10px 12px; border-bottom:1px solid rgba(216,170,85,.22); text-align:left; vertical-align:top}
+  th{color:var(--gold-2); font-weight:600; font-size:.82rem; letter-spacing:.06em; background:rgba(216,170,85,.06)}
+  td.num,th.num{text-align:right; font-variant-numeric:tabular-nums}
+  tr.hl td{background:rgba(183,71,45,.13)}
+  .forecast th:not(:first-child),.forecast td:not(:first-child){text-align:right}
+  .callout{border-left:3px solid var(--gold); background:rgba(216,170,85,.07); padding:18px 22px; margin:24px 0; color:#eee4cc}
+  .callout.warn{border-left-color:var(--ember); background:rgba(183,71,45,.09)}
+  .callout strong{color:var(--gold-2)}
+  blockquote{margin:20px 0; padding:16px 22px; border-left:2px solid var(--ember); background:rgba(0,0,0,.2); font-family:Georgia,"Times New Roman",serif; font-size:1.08rem; color:#f5e9cb}
+  blockquote p{margin:.2em 0}
+  .speaker{display:block; font-family:"Microsoft YaHei",sans-serif; font-size:.74rem; letter-spacing:.12em; color:var(--gold); margin-bottom:7px}
+  figure.still{margin:26px 0 30px; border:1px solid var(--line); background:#0e131b; padding:10px}
+  figure.still img{display:block; width:100%; max-width:720px; height:auto; margin:0 auto; image-rendering:pixelated; background:#000}
+  .timeline{position:relative; margin-top:24px}
+  .timeline::before{content:""; position:absolute; left:8px; top:8px; bottom:10px; width:1px; background:var(--line)}
+  .beat{position:relative; padding-left:34px; margin:0 0 34px}
+  .beat::before{content:""; position:absolute; left:3px; top:9px; width:11px; height:11px; border:1px solid var(--gold); background:var(--ink); transform:rotate(45deg)}
+  .beat .tag{display:inline-block; font-size:.72rem; letter-spacing:.15em; color:var(--ember); font-weight:700; margin-bottom:4px}
+  .gallery{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:22px}
+  .gallery figure{margin:0; border:1px solid var(--line); background:#111720; padding:10px}
+  .gallery img{display:block; width:100%; height:auto; image-rendering:pixelated; background:#000; aspect-ratio:3/2; object-fit:contain}
+  .gallery h3{font-size:.98rem; margin:10px 2px 3px; color:var(--paper)}
+  .gallery figcaption{padding:0 2px; font-size:.82rem}
+  .stamp{display:inline-block; border:2px solid var(--ember); color:#f0b39d; font-weight:700; letter-spacing:.2em; padding:5px 13px; transform:rotate(-2deg); font-size:.8rem; margin-bottom:14px}
+  .review{display:grid; grid-template-columns:1fr 1fr; gap:20px}
+  .review .good{border-top:3px solid #6ba77f}
+  .review .bad{border-top:3px solid var(--ember)}
+  .review ol,.review ul{padding-left:1.2em; margin:.5em 0}
+  .review li{margin:.55em 0}
+  .people{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px}
+  .portrait-line{height:4px; width:52px; background:var(--gold); margin:0 0 12px}
+  .people h3{font-size:1.25rem; color:#fff; margin:0 0 2px}
+  .people .role{font-size:.76rem; color:var(--ember); letter-spacing:.1em; margin-bottom:10px}
+  .people p{font-size:.93rem; color:#dcd9cd}
+  .note{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif; font-size:1.05rem; background:
+     linear-gradient(rgba(20,25,35,.04),rgba(20,25,35,.04)),
+     repeating-linear-gradient(0deg,transparent,transparent 31px,rgba(183,71,45,.14) 32px),
+     var(--paper); color:#20232a; padding:36px 40px; border-radius:2px; box-shadow:0 18px 50px rgba(0,0,0,.28);
+     transform:rotate(-.2deg);
+  }
+  .note h3{color:#7a3d26; font-family:inherit}
+  .note p{margin:.85em 0}
+  .note .sign{text-align:right; font-family:Georgia,serif; font-style:italic; font-size:1.15rem; margin-top:28px}
+  .sigil-row{display:flex; align-items:center; gap:14px; color:var(--gold); margin:20px 0 4px}
+  .sigil-row::before,.sigil-row::after{content:""; height:1px; flex:1; background:var(--line)}
+  footer{border-top:1px solid var(--line); padding:26px 0 48px; color:var(--muted); font-size:.82rem}
+  footer .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap}
+  .savebox{font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.79rem; line-height:1.8; color:#ccd5df; background:rgba(0,0,0,.28); border:1px solid rgba(216,170,85,.2); padding:14px 18px; overflow-wrap:anywhere}
+  .footnote{font-size:.82rem; color:var(--muted)}
+  @media (max-width:820px){
+    .grid-2,.grid-3,.review,.people,.gallery{grid-template-columns:1fr}
+    .archive{grid-template-columns:repeat(2,minmax(0,1fr))}
+    header.chapter{padding-top:44px}
+    .note{padding:26px 24px}
+    .topbar{align-items:flex-start; flex-direction:column}
+  }
+  @media print{
+    body{background:#fff; color:#111}
+    .topbar,footer{display:none}
+    .card,.hero-figure,figure.still,.gallery figure{border-color:#999; background:#fff; box-shadow:none}
+    .note{box-shadow:none; transform:none}
+    a{color:#333}
+  }
+</style>
+</head><div class="topbar">
+  <a class="brand" href="../index.html"><span class="sigil">FE</span><span>烈火之剑 · 冒险记录</span></a>
+  <nav>
+    <a href="../index.html">冒险主页</a>
+    <a href="../journal/2026-12-17.md">实时日记</a>
+    <a href="./chapter3.md">Markdown 版</a>
+    <a href="./chapter2.html">上一章</a>
+    <a href="#gallery">精彩瞬间</a>
+  </nav>
+</div>
+
+<div class="wrap">
+<header class="chapter">
+  <div class="eyebrow">Fire Emblem: The Blazing Blade · Lyn’s Story · 04</div>
+  <h1>一座旧墙，两处村庄，<br>四箭定音
+    <small>Chapter 3: Band of Mercenaries</small>
+  </h1>
+  <p class="lede">
+    第 3 章教我“什么时候不该出手”：Florina 对斧兵的预测停在屏幕上，我取消了攻击；后来 Wil 站在废墟上，用四次 7 点伤害、四次无反击的箭，送走了 HP 25 的 Migal。
+    九名敌人，零损失；一个新弓手，一个新天马；还有一座被四箭打开的路。
+  </p>
+  <div class="meta-row">
+    <span class="pill gold">✅ 已完成 · Defeat enemy</span>
+    <span class="pill">琳篇 · 第 3 章</span>
+    <span class="pill red">玩家回合：13（操作跟踪）</span>
+    <span class="pill">损失：0</span>
+    <span class="pill">存档更新：06:58:21</span>
+    <span class="pill">2026-12-17 清晨</span>
+  </div>
+  <figure class="hero-figure">
+    <div class="screen"><img src="../screenshots/highlights/chapter3/ch3_08_wil_vs_migal_forecast.png" alt="Wil 在 Ruins 上对 Migal 的战斗预测：Migal HP25、Steel axe、Mt/Hit 均为 --；Wil HP18、Mt7、Hit92、Crit0。"></div>
+    <figcaption><b>“Four arrows.”</b>　Migal 的 HP 25 被四箭写成 18 → 11 → 4 → 0。画面里 Migal 的 Mt/Hit 都是“--”：Steel axe 够不到 2 格外的 Wil。</figcaption>
+  </figure>
+</header>
+
+<main>
+
+<section id="archive">
+  <h2><span class="num">01</span>章节档案</h2>
+  <dl class="archive">
+    <div><dt>章节</dt><dd>Chapter 3: Band of Mercenaries<br><span class="footnote">小小佣兵团 / 山贼团</span></dd></div>
+    <div><dt>完成状态</dt><dd><span class="stamp">DEFEAT ENEMY · CLEAR</span><br>13 个玩家回合 · 9 名敌人全灭 · 无人阵亡</dd></div>
+    <div><dt>主要目标</dt><dd>保护两处红顶村庄；让 Lyn 访问下村（Wil 入队）与北村（2000G）；击破 Boss Migal</dd></div>
+    <div><dt>关键人物</dt><dd>Lyn（Mani Katti）· Wil（Iron bow 四箭破 Boss）<br>Florina（飞行 + 村庄）· Sain、Kent<br>Migal（Boss，HP25，Steel axe）</dd></div>
+  </dl>
+  <p class="footnote" style="margin-top:14px">战报依据：真实 mGBA 画面、OCR 对白转录、战斗预测、HUD 与本地操作日志。无法从画面确认的数值明确标“未知 / 未核对”；不编造逐剑动画、成长加点、章节总用时或掉落物。</p>
+</section>
+
+<section id="story">
+  <h2><span class="num">02</span>Taliver 的废墟，与抱着天马哭泣的少女</h2>
+  <p class="dropcap">Chapter 3 的开场从 Taliver 山附近的一片废墟开始。Lyn 回到家乡一带，却只看到被山贼烧毁的村庄：<strong>Taliver 山贼</strong>夜袭，幸存者不到十人。她说自己不会逃：“I will avenge my people.” Sain 与 Kent 都表示会陪她走下去。</p>
+  <p>随后遇到 <strong>Florina</strong>——来自 Ilia 的见习天马骑士，也是 Lyn 的朋友。她为了找 Lyn 来到村子，天马却“不小心踩了”流氓；对方是 Migal 一伙，威胁要抓她、夺走她的天马。Lyn 一行当然不能坐视，于是这一章的目标写在地图右上角：<strong>Defeat enemy / Left 9</strong>。</p>
+  <p>两处红顶村庄是这一章的支线，也是主线：下村的居民让 <strong>Wil</strong> 加入；北村给 <strong>2000G</strong>，并提示东南有 Armory、教了武器耐久。西北的旧墙、中央的矮墙与右上角的 Ruins，则是我们后来绕路、也可远程越过的障碍。</p>
+  <blockquote>
+    <span class="speaker">FLORINA · CHAPTER 3 结尾</span>
+    <p>“I would be so… so happy!”</p>
+  </blockquote>
+  <p>Migal 死前说，Ganelon 山贼不会善罢甘休。Chapter 3 结尾是一段很长的对话：Ganelon 残党策划复仇，画面随后转入第 4 章开场教学——一个堡垒地图。开场画面里，Florina 对 Lyn 说出了上面那句话。她终于不再怕弓，也终于有了可以留下的地方。</p>
+  <div class="grid-3">
+    <div class="card compact">
+      <h3>下村 · Wil</h3>
+      <div class="role">LYN 访问 (55.5, 102)</div>
+      <p>弓兵 Wil 加入（HP 20/20，Iron bow）。他带来了本章的核心解法：在 2 格外无反击地射击。</p>
+    </div>
+    <div class="card compact">
+      <h3>北村 · 2000G + 耐久</h3>
+      <div class="role">FLORINA 飞越旧墙访问 (39.5, 38)</div>
+      <p>居民给 2000G，提示东南 Armory；并讲解武器耐久：归零即损坏，R 与物品栏可查。</p>
+    </div>
+    <div class="card compact">
+      <h3>弓 / 天马 / 旧墙</h3>
+      <div class="role">TUTORIAL</div>
+      <p>弓射程 2、不能打相邻格、可越障碍；天马可飞越地形但<strong>极怕弓</strong>。Wil 隔墙射山贼，Florina 飞过去收尾——第 1 回合就全部用上。</p>
+    </div>
+  </div>
+</section>
+
+<section id="turns">
+  <h2><span class="num">03</span>十三回合：从两座村庄到 Migal 的最后四箭</h2>
+  <p class="footnote">回合数按操作顺序追踪。坐标为当回合 240×160 画面中的格坐标；第 3 章镜头多次卷动，画面坐标会随镜头变化，跨回合地图以检查点截图为准。未逐帧记录的战斗细节不补写。</p>
+
+  <div class="timeline">
+    <div class="beat">
+      <span class="tag">TURN 1 · 教程：Wil 入队，Florina 的第一杀</span>
+      <h3>隔着墙的一箭，与飞过墙的一枪</h3>
+      <p>Lyn 访问下村 (55.5, 102)，<strong>Wil 加入</strong> (55.5, 118)，HP 20/20。教程随后让 Wil 出手：在 (87.5, 102) 对 (87.5, 70) 的持剑山贼——敌方 HP 16、Mt --、Hit --、Iron sword；Wil HP 20、Mt 9、Hit 88、Crit 2、Iron bow。命中 9，敌 HP 16→7，无反击。</p>
+      <p>教程接着让 <strong>Florina</strong> 飞越墙到 (71.5, 70)，用 Slim lance 收尾：7 HP 山贼，Mt 4、Hit 64；Florina HP 17、Mt 7×2、Hit 100、Crit 8。100 命中二连击破，<strong>Left 9→8</strong>。Sain、Kent 随后向北推进/待机，Turn 1 结束。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 2 · 弓兵来袭：Wil 对射，Lyn 用 Mani Katti 收尾</span>
+      <p>一名持弓敌人摸到 <strong>(87.5, 134)</strong>，射伤 Kent：Kent 20→18/20（随后还出现“Lyn! What should I do? There's an archer!!”的弓/飞行教学小段）。<strong>Wil vs 弓兵</strong>：Wil HP 20、Mt 9、Hit 92、Crit 2；弓兵 HP 18、Mt 2、Hit 75、Crit 0。双方各中一箭：Wil 20→18/20，弓兵 18→9。</p>
+      <p><strong>Lyn</strong> 移到 (87.5, 118)，在相邻格用 <strong>Mani Katti</strong> 对 9 HP 弓兵：敌 HP 9、Mt --、Hit --（弓不能近战）；Lyn HP 18、Mt 11×2、Hit 93、Crit 24。击破，<strong>Left 8→7</strong>。战后 HUD 显示 <strong>Lyn 18/19</strong>；R 键 Personal data：<strong>Lv.5、EXP 7</strong>，Str 6 / Skill 9 / Spd 12 / Luck 7 / Def 2 / Res 0。最大 HP 升到 19；升级面板/逐项加点未拍到。</p>
+      <p><strong>Florina 访问北村 (39.5, 38)</strong>，得 2000G 与耐久教学；Sain → (103.5, 102)；Kent 在 (71.5, 118) 待机。Turn 2 结束。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 3 · Lyn 的第一名斧兵；Sain / Kent 向前</span>
+      <p>一名斧兵在 (135.5, 134) 附近，另一名在 (135.5, 70)。Lyn 从 (135.5, 134) 打上方 (135.5, 118) 的 Brigand：敌 HP 20、Mt 8、Hit 31、Crit 0、Iron axe；Lyn HP 18、Mt 12×2、Hit 100、Crit 24。100 命中二连击破；Lyn 仍 18/19；<strong>Left 7→6</strong>。余下单位调整，Turn 3 结束。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 4 · 第二名斧兵；Lyn 被敌方回合打到 6/19</span>
+      <p>敌方推进：斧兵到 (151.5, 102)，持剑山贼到 (183.5, 102) 附近，弓兵在 (167.5, 102)（Forest），另一名持剑山贼在 (231.5, 86)。Lyn 从 (135.5, 134) 到 (151.5, 118)，攻击上方 (151.5, 102) 的斧兵：敌 HP 20、Mt 8、Hit 33、Crit 0；Lyn HP 18、Mt 12×2、Hit 100、Crit 24。击破，<strong>Left 6→5</strong>。</p>
+      <p>随后 Sain (183.5, 102)、Kent (167.5, 102)、Wil (151.5, 102) 依次前推，Florina 从北村飞到 (135.5, 54) 暂避。敌方回合结束后：<strong>Lyn 6/19</strong>，并且 <strong>Left 5→4</strong>。我们没有逐帧留下那一回合全部反击；从之后只剩一名持剑山贼 (231.5, 86) 来看，倒下的应是另一名持剑山贼。这是本章最危险的一刻。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 5 · 6 HP 的 Lyn 先喝药；Sain 削弓兵</span>
+      <p>Turn 5 开始：Left 4，Lyn 6/19。第一动作是让 Lyn 用 <strong>Vulnerary</strong>：6→<strong>16/19</strong>；一摞 3→2（另一摞仍有 3，共余 5 次使用）。</p>
+      <p>南侧弓兵（HP 18、Forest）在 (167.5, 102)。Sain 从 (103.5, 102) 移到 <strong>(151.5, 102)</strong> 与弓兵相邻。Iron lance 预测 Mt 11 / Hit 64；Iron sword 预测 Mt 9 / Hit 74；为命中率改用 <strong>Iron sword</strong>。命中 9（弓兵 18→9），弓兵不能近战反击；Sain 19/19。Turn 5 结束。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 6 · Sain 收掉弓兵并升级；Boss 只剩一人</span>
+      <p><strong>Sain vs 9 HP 弓兵</strong>（(151.5, 102) 对 (167.5, 102)）：Iron sword 9 伤害，命中击破；<strong>Left 4→3</strong>。屏幕出现 <strong>Level Up!</strong>：Sain 升到 <strong>Lv.2、EXP 3</strong>；随后 R 面板：HP <strong>19/20</strong>，Str 9 / Skill 4 / Spd 6 / Luck 4 / Def 7 / Res 0 / Move 7 / Con 9 / Aid 16。逐项加点未采集。</p>
+      <p>随后队伍向中央与右侧调整。我们看了 Florina 对斧兵的预测：Slim lance Mt 5×2、Hit 77；敌方 HP 21、Mt 9、Hit 67。她只有 17 HP，攻击后无法后撤，<strong>取消攻击</strong>，没有让她冒险。Turn 6 结束。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 7–9 · 清掉最后的斧兵与剑士；把 Wil 送上废墟</span>
+      <p>Turn 7 敌方回合：中央斧兵靠近并攻击 Sain，Sain 仍 <strong>19/20</strong>；斧兵随后只剩 <strong>9/21</strong>，站在 (183.5, 86)。Turn 8，<strong>Sain</strong> 用 Iron sword 从 (183.5, 102) 打上方 9 HP 斧兵：敌 HP 9、Mt 4、Hit 46、Crit 0；Sain HP 19、Mt 12、Hit 100、Crit 2。击破，<strong>Left 3→2</strong>。</p>
+      <p>同回合，<strong>Lyn</strong> 在 (215.5, 86) 的 Forest 用 Mani Katti 攻击 (231.5, 86) 的持剑山贼：敌 HP 16、Mt 6、Hit 53、Crit 0；Lyn HP 16、Mt 11×2、Hit 91、Crit 24。二连击破，<strong>Left 2→1</strong>；Lyn 仍 16/19。战场上只剩 Migal。</p>
+      <p>Turn 9：Wil 从 (183.5, 70) 北移到 <strong>(215.5, 38)</strong> 的 Ruins——离 Migal (215.5, 6) 正好两格。阵型：Wil (215.5, 38)；Lyn (215.5, 86) Forest；Sain (183.5, 102)；Kent (167.5, 102)；Florina (135.5, 54)。敌方回合里 Migal 没有离开。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 10–13 · 四箭：25 → 18 → 11 → 4 → 0</span>
+      <h3>Wil 在 Ruins 上，Migal 够不到他</h3>
+      <table class="forecast">
+        <thead><tr><th>Wil vs Migal</th><th class="num">Migal（红）</th><th class="num">Wil（蓝）</th></tr></thead>
+        <tbody>
+          <tr><td>HP</td><td class="num">25 / 25 → 18 → 11 → 4 → 0</td><td class="num">18 / 20</td></tr>
+          <tr><td>Mt / Atk</td><td class="num">--（Steel axe 无远程）</td><td class="num">7</td></tr>
+          <tr><td>Hit</td><td class="num">--</td><td class="num">92</td></tr>
+          <tr><td>Crit</td><td class="num">--</td><td class="num">0</td></tr>
+          <tr><td>武器</td><td class="num">Steel axe</td><td class="num">Iron bow</td></tr>
+        </tbody>
+      </table>
+      <figure class="still">
+        <img src="../screenshots/highlights/chapter3/ch3_08_wil_vs_migal_forecast.png" alt="Wil 对 Migal 的预测：Migal HP25、Steel axe、Mt/Hit 都是 --；Wil HP18、Mt7、Hit92。">
+        <figcaption>预测面板的 Migal 一栏是“-- / -- / --”：Steel axe 只有 1 格射程，2 格外的 Wil 不会挨反击。于是一场 Boss 战被拆成四次安全的 7 点。</figcaption>
+      </figure>
+      <p>Turn 10 第一箭 25→<strong>18/25</strong>，随后插入两句对话：“Draw your swords!” / “We're not listening to any of your stinking apologies!”。Turn 11 第二箭 18→<strong>11/25</strong>；Turn 12 第三箭 11→<strong>4/25</strong>；Turn 13 第四箭，Migal 4→0，出现“Ugh”，Chapter 3 战斗结束。</p>
+      <p>第 3 章结束后游戏的过场很长：Ganelon 残党策划复仇，随后画面转入第 4 章开场教学（堡垒地图）。<strong>FE7.sav 于 06:58:21 更新</strong>；副本 <code>FE7_ch3_clear.sav</code> / <code>FE7_ch4_start.sav</code>。我们在第 4 章开场教学处停下，未在下一章行动。</p>
+    </div>
+  </div>
+</section>
+
+<section id="data">
+  <h2><span class="num">04</span>战斗数据与结算</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>我方（通关时）</h3>
+      <ul>
+        <li><strong>Lyn 16/19</strong>（Lv.5；末次面板 Str6 / Skill9 / Spd12 / Luck7 / Def2 / Res0）。Turn 2 杀弓兵后 18/19，Turn 4 敌回合后被砍到 6/19，Turn 5 用伤药回到 16/19，此后保持。Mani Katti 连斩 9 HP 弓兵、20 HP 斧兵×2、16 HP 剑士。</li>
+        <li><strong>Wil 18/20</strong>。Turn 2 与弓兵对射掉 2 HP；Iron bow 初始 45 次，本章共用 6 次（Turn 1 一次、Turn 2 一次、对 Migal 四次）；最后一箭前画面显示 40，射完后未再读（按消耗应为 39）。Mt 7、Hit 92 的四箭是全章最安全的输出。</li>
+        <li><strong>Sain 19/20</strong>（Lv.2 EXP 3；Str9 / Skill4 / Spd6 / Luck4 / Def7 / Res0）。Turn 5–6 以 Iron sword 两次 9 伤害杀弓兵并升级；Turn 8 以 100 命中、12 伤害杀 9 HP 斧兵。</li>
+        <li><strong>Kent 18/20</strong>。Turn 2 被弓兵射伤 20→18；之后保持。未取得击杀，主要负责占位与向前。</li>
+        <li><strong>Florina 17/17</strong>。Turn 1 以 Slim lance 7×2 杀 7 HP 山贼；两村访问；对斧兵预测后取消攻击，全程未受伤。Slim lance 由 30→29。</li>
+        <li><strong>损失：0</strong>。五人通关时全部存活。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>敌方与结算</h3>
+      <ul>
+        <li>初始 <strong>9 名</strong>：3 名持斧山贼、3 名持剑山贼（游戏预测里显示 Bandit / Iron sword）、2 名弓兵（Iron bow）、Boss <strong>Migal</strong>（HP 25、Steel axe；未在游戏内读到其完整属性面板）。</li>
+        <li>击破顺序：持剑山贼 (87.5,70) → 弓兵 (87.5,134) → 斧兵 (135.5,118 画面) → 斧兵 (151.5,102 画面) → 一名持剑山贼（Turn 4 敌方回合，Left 5→4）→ 弓兵 (167.5,102) → 斧兵 (183.5,86) → 持剑山贼 (231.5,86) → <strong>Migal</strong>（四箭）。</li>
+        <li><strong>结算</strong>：Defeat enemy，Left 9→0；没有 Seize，也没有增援。没有截到游戏内的章节总用时/完整结算画面；存档文件时间为 06:58:21（文件系统记录，不是游戏计时）。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="review">
+  <h2><span class="num">05</span>复盘：什么时候不该出手</h2>
+  <div class="grid-2">
+    <div class="card good">
+      <h3>做对的</h3>
+      <ol>
+        <li><strong>先走村庄。</strong>Wil 的 2 格弓与北村的 2000G/耐久教学都不是支线；它们直接变成对斧兵与 Boss 的解法。</li>
+        <li><strong>让弓手做最安全的事。</strong>Migal 的 1 格 Steel axe 够不到 Wil；四箭虽慢，却零风险。</li>
+        <li><strong>算到会死就取消。</strong>Florina 对 21 HP 斧兵的预测是 Mt 5×2 / Hit 77，对方 Mt 9 / Hit 67；她只有 17 HP。取消这次攻击是本章最正确的“不行动”。</li>
+        <li><strong>6 HP 时先喝药。</strong>Lyn 被打到 6/19 后先 Vulnerary 回 16；没有让她带着 6 HP 去抢回合。</li>
+        <li><strong>以预测与 HUD 为证据。</strong>每次击杀都有预测或战后 HUD 作证；`wait-player` 与状态检查点帮助穿过回合。</li>
+      </ol>
+    </div>
+    <div class="card bad">
+      <h3>做错 / 需要改进的</h3>
+      <ol>
+        <li><strong>把屏幕坐标当绝对坐标。</strong>镜头卷动后，Kent、Sain、Wil 多次向 (119.5,70)、(199.5,70)、(215.5,22) 等按 A，只得到空菜单。后来每次重截图、确认蓝色格才走对。</li>
+        <li><strong>Turn 4 让 Lyn 暴露在敌方回合里。</strong>她从 18/19 被打到 6/19，差点出事；下一章要把“回合结束时谁在敌方攻击范围内”作为硬检查。</li>
+        <li><strong>只读游戏里的“Bandit”会误判兵种。</strong>游戏预测把弓兵/剑士/斧兵都显示成 Bandit；必须看武器图标/名称（Iron bow/sword/axe）与 HP 来区分。</li>
+        <li><strong>升级逐项加点没拍到。</strong>Sain 的 Level Up 只保留“Level Up!”画面；数值只记当前 Personal data，不反推。</li>
+        <li><strong>结尾过场过长。</strong>Chapter 3 结尾与第 4 章开场非常长；后半段用快速 A 连按，未写出完整 `ch3_ending` 转录。只保留真实画面与片段，不编造。</li>
+      </ol>
+    </div>
+  </div>
+  <div class="callout"><strong>下一章的第一条规则：</strong>行动前先看“回合结束后的敌方攻击范围”；出手前确认菜单、预测与地形；不确定时相信截图，不信屏幕坐标。</div>
+</section>
+
+<section id="gallery">
+  <h2><span class="num">06</span>值得留下的十帧</h2>
+  <div class="gallery">
+    <figure><a href="../screenshots/highlights/chapter3/ch3_00_map_start.png"><img src="../screenshots/highlights/chapter3/ch3_00_map_start.png" alt="第 3 章地图起点：Defeat enemy，Left 9，Lyn 18/18，两座红顶村庄与旧墙。"></a><h3>00 · Left 9，新地图</h3><figcaption>Chapter 3 地图起点：Defeat enemy、Left 9；Lyn 18/18，Sain 19/19，Kent 20/20，Florina 已在北边。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter3/ch3_01_wil_joined_map.png"><img src="../screenshots/highlights/chapter3/ch3_01_wil_joined_map.png" alt="Lyn 访问下村后 Wil 加入，站在村口的蓝方弓手 Wil。"></a><h3>01 · Wil 入队</h3><figcaption>下村访问后 Wil 加入 (55.5, 118)；HP 20/20，Iron bow。游戏仍在教弓的射程与限制。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter3/ch3_02_wil_vs_swordsman_forecast.png"><img src="../screenshots/highlights/chapter3/ch3_02_wil_vs_swordsman_forecast.png" alt="Wil 对持剑山贼的预测：敌方 HP16、Mt--、Hit--；Wil HP20、Mt9、Hit88、Crit2。"></a><h3>02 · 隔墙的第一箭</h3><figcaption>持剑山贼 HP 16、Mt --、Hit --、Iron sword；Wil HP 20、Mt 9、Hit 88、Crit 2。命中 9，敌剩 7，无反击。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter3/ch3_03_florina_vs_swordsman_forecast.png"><img src="../screenshots/highlights/chapter3/ch3_03_florina_vs_swordsman_forecast.png" alt="Florina 对 7 HP 山贼的预测：Bandit HP7、Mt4、Hit64；Florina HP17、Mt7×2、Hit100、Crit8。"></a><h3>03 · 天马收尾</h3><figcaption>7 HP 山贼，Mt 4 / Hit 64；Florina HP 17、Mt 7×2、Hit 100、Crit 8。二连击破，Left 9→8。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter3/ch3_04_wil_vs_archer_forecast.png"><img src="../screenshots/highlights/chapter3/ch3_04_wil_vs_archer_forecast.png" alt="Wil 对逼近的弓兵：Bandit HP18、Mt2、Hit75；Wil HP20、Mt9、Hit92、Crit2。"></a><h3>04 · 弓对弓</h3><figcaption>弓兵 HP 18、Mt 2、Hit 75、Iron bow；Wil HP 20、Mt 9、Hit 92、Crit 2。Wil 中一箭后 18/20，弓兵剩 9。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter3/ch3_05_lyn_vs_archer_forecast.png"><img src="../screenshots/highlights/chapter3/ch3_05_lyn_vs_archer_forecast.png" alt="Lyn 对 9 HP 弓兵的预测：Bandit HP9、Mt--、Hit--；Lyn HP18、Mt11×2、Hit93、Crit24。"></a><h3>05 · Mani Katti 收弓兵</h3><figcaption>9 HP 弓兵无法近战反击；Lyn HP 18、Mt 11×2、Hit 93、Crit 24。击破后 Left 8→7，Lyn 18/19、Lv.5 EXP 7。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter3/ch3_06_lyn_vs_axeman_forecast.png"><img src="../screenshots/highlights/chapter3/ch3_06_lyn_vs_axeman_forecast.png" alt="Lyn 对斧兵：Bandit HP20、Mt8、Hit31、Iron axe；Lyn HP18、Mt12×2、Hit100、Crit24。"></a><h3>06 · 斧兵的 31 命中</h3><figcaption>斧兵 HP 20、Mt 8、Hit 31、Crit 0、Iron axe；Lyn HP 18、Mt 12×2、Hit 100、Crit 24。Mani Katti 二连击破，Left 7→6。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter3/ch3_07_sain_levelup.png"><img src="../screenshots/highlights/chapter3/ch3_07_sain_levelup.png" alt="Sain 的 Level Up! 画面。"></a><h3>07 · Sain 的 Level Up!</h3><figcaption>收掉 9 HP 弓兵后升级。随后面板：Lv.2 EXP 3、HP 19/20、Str9 / Skill4 / Spd6 / Luck4 / Def7 / Res0。逐项加点未采集。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter3/ch3_08_wil_vs_migal_forecast.png"><img src="../screenshots/highlights/chapter3/ch3_08_wil_vs_migal_forecast.png" alt="Wil 对 Migal 的预测：Migal HP25、Steel axe、Mt/Hit/Crit 都是 --；Wil HP18、Mt7、Hit92、Crit0。"></a><h3>08 · 四箭破 Migal</h3><figcaption>Migal HP 25、Steel axe、无反击；Wil HP 18、Mt 7、Hit 92、Crit 0。四回合：25→18→11→4→0。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter3/ch3_09_ending_lyn_florina.png"><img src="../screenshots/highlights/chapter3/ch3_09_ending_lyn_florina.png" alt="Chapter 3 结尾：Lyn 与 Florina 在村中，Florina 说 I would be so...so happy!"></a><h3>09 · “I would be so… so happy!”</h3><figcaption>结尾，Lyn 与 Florina 在村中对话。随后故事转入 Ganelon 山贼的复仇与第 4 章开场；我们在下一章教学处停下。</figcaption></figure>
+  </div>
+  <p class="footnote">全部为 mGBA 原生 240×160 PNG；事件帧由 <code>record-event</code> 独立线程采集并按 SHA-1 去重。人物、事件、收藏理由见 <a href="../screenshots/highlights/chapter3/highlights.json">highlights.json</a>。</p>
+</section>
+
+<section id="people">
+  <h2><span class="num">07</span>本章人物</h2>
+  <div class="people">
+    <article class="card compact">
+      <div class="portrait-line"></div>
+      <h3>Lyn <span style="font-weight:400;color:var(--muted);font-size:.8rem">琳</span></h3>
+      <div class="role">LORCA 族最后的少女 · 剑士 · Mani Katti 的持有者</div>
+      <p>为 Taliver 的暴行立誓；从 6 HP 的悬崖边喝药回到 16，最后以 Lv.5 的 Mani Katti 连斩弓兵、斧兵与剑士。她在战场上开始像一个真正的领袖。</p>
+    </article>
+    <article class="card compact">
+      <div class="portrait-line"></div>
+      <h3>Wil <span style="font-weight:400;color:var(--muted);font-size:.8rem">威尔</span></h3>
+      <div class="role">旅行弓手 · Archer · Iron bow</div>
+      <p>为了村庄加入的旅行弓手；对弓兵对射、对 Boss 四箭，是本章最有耐心也最安全的一把弓。加入时说“You're a sight for sore eyes, little lady!”；临走前还不忘调侃。</p>
+    </article>
+    <article class="card compact">
+      <div class="portrait-line"></div>
+      <h3>Florina <span style="font-weight:400;color:var(--muted);font-size:.8rem">芙萝莉娜</span></h3>
+      <div class="role">Ilia 的见习天马骑士 · Pegasus Knight · Slim lance</div>
+      <p>胆小、怕男人、尤其怕弓；但她飞过墙，给了第一个 7 HP 山贼最后一击，还访问了北村。结尾对 Lyn 说：“I would be so… so happy!”</p>
+    </article>
+  </div>
+  <div class="grid-2" style="margin-top:20px">
+    <div class="card compact">
+      <h3>Sain <span style="font-weight:400;color:var(--muted);font-size:.8rem">塞因</span> · Kent <span style="font-weight:400;color:var(--muted);font-size:.8rem">肯特</span></h3>
+      <div class="role">Caelin 骑士 · Cavalier</div>
+      <p><strong>Sain</strong>：本章前期没有受伤；Turn 5–6 用 Iron sword 两次 9 伤害杀弓兵并升 Lv.2（EXP 3、HP 19/20；Str9 / Skill4 / Spd6 / Luck4 / Def7 / Res0），Turn 8 又以 100 命中、12 伤害杀斧兵。<strong>Kent</strong>：Turn 2 被弓兵射到 18/20，之后可靠地站到前方；未取得击杀。</p>
+    </div>
+    <div class="card compact">
+      <h3>Migal <span style="font-weight:400;color:var(--muted);font-size:.8rem">Boss · Steel axe</span></h3>
+      <div class="role">Ganelon 山贼头目 · HP 25 / 25 · 右上 Ruins 上方</div>
+      <p>HP25、Steel axe；站在右上角废墟上方，1 格射程。四箭之后倒下：“Ugh”。临死前说 Ganelon 山贼不会放过 Lyn 一行，后续剧情转入第 4 章。</p>
+    </div>
+  </div>
+</section>
+
+<section id="note">
+  <h2><span class="num">08</span>玩家手记</h2>
+  <div class="note">
+    <h3>“第 3 章不是打赢一场仗，而是学会了什么时候不该打。”</h3>
+    <p>Florina 对斧兵的预测停在屏幕上的时候，我看见她 Mt 5×2、Hit 77，而对面 Mt 9、Hit 67、HP 21。她只有 17 HP。如果我按 A，两箭过去对方还剩 11，然后她至少要吃一记反伤；敌方回合再来一下，她就可能死。那一刻我把菜单退掉，让她回到村庄。攻略可能会说“冲就完了”，但这是我们的真实进度——没有重来的机会，也不该拿她的命换一个回合。</p>
+    <p>后来 Wil 站在 Ruins 上，一次只打 7。25 HP 的 Migal 要挨四箭；听起来很慢，但每一箭都安全。Migal 的 Steel axe 够不到 2 格外的人。我想起第 1 章第一次知道“按 A 可以看敌人攻击范围”的那天；现在我终于会用它来选一个<strong>不必挨打</strong>的答案。</p>
+    <p>还有一次惊险：Turn 4 结束时 Lyn 只剩 6 HP。我上一回合让她站在被多名敌人够得到的格子上；我以为 Mani Katti 够强，能反击掉一切。结果她真的差点被反击掉。下一回合第一件事是打开物品栏，用只有 3 次的伤药，把她从 6 拉回 16。伤药不便宜；可 Lyn 死不起。</p>
+    <p>Chapter 3 通关了。九名敌人、两个新同伴、两处村庄、一次升级、四次药。存档写入了 <code>FE7.sav</code>（06:58:21），我们在第 4 章开场教学停下。Lyn 16/19，Wil 18/20，Sain 19/20，Kent 18/20，Florina 17/17——一个都没少。</p>
+    <div class="sign">—— Mark，2026-12-17 清晨</div>
+  </div>
+  <div class="sigil-row">✦　✦　✦</div>
+  <p class="footnote">配套阅读：<a href="../journal/2026-12-17.md">2026-12-17 日记</a> · <a href="./chapter3.md">本战报 Markdown 版</a> · <a href="./chapter2.html">第 2 章战报</a> · <a href="../screenshots/highlights/chapter3/highlights.json">截图元数据</a> · <a href="../memory/game_progress.md">最新进度</a></p>
+  <p class="footnote">资料说明：机制/流程核对参考 Serenes Forest 的 Chapter 3 脚本、Fire Emblem Wiki 的 Band of Mercenaries 条目与 StrategyWiki 页；教程顺序、Migal 不移动与初始敌数来自资料，实际数值以游戏画面、OCR 与本地日志为准。未确认：游戏内章节总用时/完整结算画面、Sain 逐项加点、Migal 完整面板、Chapter 3 结尾全文、Armory 价格与资金总数。</p>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>火焰纹章：烈火之剑 · 欧洲原版 · mGBA 0.10.5 便携版<br>本页可离线阅读；所有截图均为真实游戏画面。</div>
+    <div style="text-align:right">章节 04 / Chapter 3<br><a href="../index.html">返回冒险主页 →</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

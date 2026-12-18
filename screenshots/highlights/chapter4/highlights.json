@@ -1,0 +1,92 @@
+{
+  "chapter": "Chapter 4: In Occupation's Shadow",
+  "report": "reports/chapter4.html",
+  "journal": "journal/2026-12-17.md",
+  "note": "All images are native 240x160 PNG screenshots from the running mGBA 0.10.5 instance, captured through the local bridge. No generated or edited substitutes. Forecast/menu/map images are direct emulator screenshot frames; the battle event sets live separately under screenshots/observations/events/. Screenshots are from the successful final route unless noted; earlier failed attempts were reloaded and are not counted in the result.",
+  "items": [
+    {
+      "file": "ch4_00_opening_map.png",
+      "characters": ["Lyn", "Sain", "Kent", "Wil", "Florina", "Natalie"],
+      "event": "Chapter 4 opening map: the abandoned fortress, with Lyn at the centre of the fort, Natalie (green NPC) at the top, and five player units inside. Objective: Protect Natalie for 7 turns.",
+      "why": "A defence map instead of a rout: the question is no longer 'how many enemies can we kill', but 'which two tiles must never be left open'."
+    },
+    {
+      "file": "ch4_01_lyn_east_door.png",
+      "characters": ["Lyn", "Natalie", "Sain", "Kent", "Wil", "Florina"],
+      "event": "After the forced tutorial move: Lyn has waited at the eastern door and is greyed out; the HUD shows HP19/19, Protect, Turn 1/7.",
+      "why": "The tutorial's first command: 'Select Lyn, move her to the space indicated by the cursor, and have her wait.' The east door is now guarded."
+    },
+    {
+      "file": "ch4_02_dorcas_joined.png",
+      "characters": ["Lyn", "Dorcas", "Natalie"],
+      "event": "Turn 2: after Lyn moved next to Dorcas and chose Talk, Dorcas changes from red to blue and joins the party (Fighter, HP30/30).",
+      "why": "The enemy who attacked Lyn on Turn 1 becomes the newest ally: Natalie's husband, recruited by conversation rather than by defeating him."
+    },
+    {
+      "file": "ch4_03_kent_turn3_forecast.png",
+      "characters": ["Kent", "Bandit"],
+      "event": "Turn 3: Kent at the left door attacks the bandit below him with Iron sword. Forecast: Kent HP15, Mt9, Hit100, Crit3; Bandit HP12, Mt5, Hit44, Crit0, Iron axe.",
+      "why": "The door-holding formation in action: sword vs axe at a one-tile choke point, with a guaranteed hit and only a 44% counter chance."
+    },
+    {
+      "file": "ch4_04_wil_turn3_forecast.png",
+      "characters": ["Wil", "Bandit"],
+      "event": "Turn 3: Wil moves inside to (103.5,86) and shoots the bandit below Sain with Iron bow. Forecast: Wil HP15, Mt9, Hit90, Crit3; Bandit HP9, Mt--, Hit--, Crit--, Iron axe (no counter at range 2).",
+      "why": "The safest kill of the turn: a 9-HP bandit removed from two tiles away with no retaliation, thinning the queue at the right-hand door."
+    },
+    {
+      "file": "ch4_05_dorcas_turn4_forecast.png",
+      "characters": ["Dorcas", "Bandit"],
+      "event": "Turn 4: Dorcas throws Handaxe at the swordsman above the eastern door. Forecast: Dorcas HP30, Mt18, Hit44, Crit3; Bandit HP9, Mt--, Hit--, Crit--, Iron sword (no counter). The attack missed; the 9-HP swordsman survived.",
+      "why": "A reminder that handaxes are inaccurate: even with no counter, 44% hit is a coin flip. The swordsman remained a threat to Dorcas for another turn."
+    },
+    {
+      "file": "ch4_06_sain_turn4_forecast.png",
+      "characters": ["Sain", "Bandit"],
+      "event": "Turn 4: Sain attacks the bandit below the right door with Iron sword. Forecast: Sain HP19, Mt10, Hit92, Crit2; Bandit HP7, Mt0, Hit87, Crit0, Iron sword.",
+      "why": "The enemy had 7 HP and could do zero damage: a clean 92% finishing blow without any real risk to Sain."
+    },
+    {
+      "file": "ch4_07_kent_turn5_forecast.png",
+      "characters": ["Kent", "Bandit"],
+      "event": "Turn 5: Kent attacks the bandit below the left door. Forecast: Kent HP15, Mt9, Hit100, Crit3; Bandit HP2, Mt5, Hit46, Crit0, Iron axe. Kent killed it.",
+      "why": "Two turns of sword-and-counter damage finally reduced the bandit to 2 HP; this time the 100-hit strike ends it before it can swing."
+    },
+    {
+      "file": "ch4_08_sain_turn5_forecast.png",
+      "characters": ["Sain", "Bandit"],
+      "event": "Turn 5: Sain attacks the bandit below the right door. Forecast: Sain HP19, Mt12, Hit100, Crit2; Bandit HP8, Mt2, Hit41, Crit0, Iron axe. Sain killed it.",
+      "why": "Another clean finish at the second entrance tile; the two-door line is now holding with minimal damage."
+    },
+    {
+      "file": "ch4_09_lyn_kills_swordsman.png",
+      "characters": ["Lyn", "Dorcas", "Natalie"],
+      "event": "Turn 6: Lyn moved to the tile above the eastern door and used Mani Katti on the 9-HP swordsman. The map after the battle shows HUD Lyn 19/19 and no enemy at the top-right.",
+      "why": "The handaxe had missed twice; Lyn's accurate sword finally removed the swordsman that kept hurting Dorcas."
+    },
+    {
+      "file": "ch4_10_last_turn.png",
+      "characters": ["Lyn", "Florina", "Dorcas", "Natalie"],
+      "event": "Turn 7, HUD 'Protect — Last Turn'. Lyn is at 14/20 at this instant; the central floor is still open and the last enemy near Natalie is the bandit at the left of the fort.",
+      "why": "The final turn before victory. The answer was not another kill: Florina flies to (119.5,38), the single entrance of Natalie's room, and blocks it."
+    },
+    {
+      "file": "ch4_11_victory.png",
+      "characters": ["Bandit", "Lyn", "Dorcas", "Natalie"],
+      "event": "After the seventh enemy phase the bandits break: 'Curses! They're not human!' / 'Listen up, rogues! Retreat! Pull back!' The enemy's fled; Natalie is alive.",
+      "why": "Victory by endurance: Protect Natalie for 7 turns, not by defeating a boss. The bandits walk away from the fortress."
+    },
+    {
+      "file": "ch4_12_save_menu_clear.png",
+      "characters": ["Lyn", "Dorcas", "Natalie"],
+      "event": "In-game save screen after the chapter: 'Ch. 4: In Occupation's Shadow', PLAY TIME 11:30.41, two other slots NO DATA.",
+      "why": "The run is committed to FE7.sav at 2026-12-17 11:43:19. This is the first in-game save that shows the Chapter 4 clear state."
+    },
+    {
+      "file": "ch4_13_final_party_list.png",
+      "characters": ["Dorcas", "Wil", "Kent", "Sain", "Lyn", "Florina"],
+      "event": "Final party list read from the saved last-turn state, immediately before the last enemy phase: Dorcas Lv3 EXP91 HP30/30; Wil Lv3 EXP95 HP15/21; Kent Lv4 EXP11 HP7/21; Sain Lv3 EXP55 HP19/20; Lyn Lv6 EXP15 HP20/20; Florina Lv1 EXP30 HP17/17.",
+      "why": "A snapshot of the whole roster before the final gamble: Kent at 7 HP, Wil at 15, and everyone still alive."
+    }
+  ]
+}

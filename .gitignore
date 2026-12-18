@@ -1,0 +1,26 @@
+# --- Local-only / large runtime assets (not part of the published archive) ---
+/emulator/
+/roms/
+/logs/
+/saves/backups/
+
+# Raw observation frames (10k+ files); curated highlights live in screenshots/highlights/
+/screenshots/observations/
+
+# Tool binaries, caches, references and scratch space
+/tools/pylibs/
+/tools/wheels/
+/tools/cache/
+/tools/reference/
+/tools/tmp/
+/tools/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Transient files
+.ptc-*
+*.tmp
+*.log
+Thumbs.db
+.DS_Store

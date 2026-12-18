@@ -1,0 +1,68 @@
+{
+  "chapter": "Chapter 3: Band of Mercenaries",
+  "report": "reports/chapter3.html",
+  "journal": "journal/2026-12-17.md",
+  "note": "All images are native 240x160 PNG screenshots from the running mGBA 0.10.5 instance, captured through the local bridge. No generated or edited substitutes. Forecast/menu/map images are direct emulator screenshot frames; the battle event sets live separately under screenshots/observations/events/.",
+  "items": [
+    {
+      "file": "ch3_00_map_start.png",
+      "characters": ["Lyn", "Sain", "Kent", "Florina", "Migal"],
+      "event": "Chapter 3 map start before the tutorials: Defeat enemy, Left 9; Lyn 18/18, Sain 19/19, Kent 20/20; Florina already on the map by the northern village.",
+      "why": "A new map and a new objective: Defeat enemy, with two red-roof villages to protect on the way."
+    },
+    {
+      "file": "ch3_01_wil_joined_map.png",
+      "characters": ["Lyn", "Wil", "Florina", "Sain", "Kent"],
+      "event": "After Lyn visited the lower village at (55.5,102), the archer Wil joins at (55.5,118) with HP 20/20 and Iron bow. The map still shows the bow tutorial.",
+      "why": "The village detour paid off: a second bow and the first 'free' recruit of the chapter. Wil's range-2 shots later decide the boss fight."
+    },
+    {
+      "file": "ch3_02_wil_vs_swordsman_forecast.png",
+      "characters": ["Wil", "Mercenary"],
+      "event": "Wil at (87.5,102) vs the swordsman at (87.5,70): enemy HP 16, Mt --, Hit --, Crit --, Iron sword; Wil HP 20, Mt 9, Hit 88, Crit 2, Iron bow. Hit for 9, no counter; Florina then finished the 7 HP enemy.",
+      "why": "The bow lesson made concrete: shoot over the wall, take no counter, and let a flying ally finish."
+    },
+    {
+      "file": "ch3_03_florina_vs_swordsman_forecast.png",
+      "characters": ["Florina", "Mercenary"],
+      "event": "Florina at (71.5,70) vs the same 7 HP swordsman: Bandit HP 7, Mt 4, Hit 64, Crit 0, Iron sword; Florina HP 17, Mt 7x2, Hit 100, Crit 8, Slim lance. Her first kill; Left 9 to 8.",
+      "why": "The pegasus flies over the wall to finish the enemy Wil softened. Two units, one tile, one clean opening lesson."
+    },
+    {
+      "file": "ch3_04_wil_vs_archer_forecast.png",
+      "characters": ["Wil", "Archer"],
+      "event": "Wil at (87.5,102) vs the archer who approached to (87.5,134): enemy HP 18, Mt 2, Hit 75, Crit 0, Iron bow; Wil HP 20, Mt 9, Hit 92, Crit 2. Wil took one arrow (20 to 18/20); the archer dropped to 9 HP.",
+      "why": "Bows can counter bows. The duel hurt Wil by 2 and made the archer killable by Lyn's Mani Katti on the next move."
+    },
+    {
+      "file": "ch3_05_lyn_vs_archer_forecast.png",
+      "characters": ["Lyn", "Archer"],
+      "event": "Lyn at (87.5,118) vs the 9 HP archer: Bandit HP 9, Mt --, Hit --, Crit --, Iron bow; Lyn HP 18, Mt 11x2, Hit 93, Crit 24, Mani Katti. She killed it; Left 8 to 7; HUD afterwards 18/19, R shows Lv.5 EXP 7.",
+      "why": "A bowman cannot counter at range 1. Mani Katti's double ended the archer and showed how far Lyn had grown: Lv.5, Skill 9, Spd 12."
+    },
+    {
+      "file": "ch3_06_lyn_vs_axeman_forecast.png",
+      "characters": ["Lyn", "Brigand"],
+      "event": "Lyn at (135.5,134) vs the bandit at (135.5,118): Bandit HP 20, Mt 8, Hit 31, Crit 0, Iron axe; Lyn HP 18, Mt 12x2, Hit 100, Crit 24, Mani Katti. Left 7 to 6.",
+      "why": "The safest possible axe matchup: 100 hit, double, 24 crit, and only 31 hit coming back. Lyn's Mani Katti made the north wall's brigand a non-threat."
+    },
+    {
+      "file": "ch3_07_sain_levelup.png",
+      "characters": ["Sain", "Archer"],
+      "event": "After Sain's Iron sword finished the 9 HP forest archer, Level Up! appears. Afterwards Sain is Lv.2 EXP 3, HP 19/20; Personal data: Str 9, Skill 4, Spd 6, Luck 4, Def 7, Res 0. The individual growth increments were not captured.",
+      "why": "Sain's first level-up of the run. We record the current sheet and leave the hidden stat rolls unknown."
+    },
+    {
+      "file": "ch3_08_wil_vs_migal_forecast.png",
+      "characters": ["Wil", "Migal"],
+      "event": "Wil at (215.5,38) on the Ruins vs Boss Migal at the top-right: Migal HP 25, Steel axe, Mt --, Hit --, Crit -- (no counter at range 1); Wil HP 18, Mt 7, Hit 92, Crit 0. Four bow hits over four turns: 25 to 18 to 11 to 4 to 0.",
+      "why": "The boss puzzle: Migal stands above impassable ruins; ground swords could not reach him, but Wil can shoot over the ruins from range 2 with no retaliation. Safe, if slow."
+    },
+    {
+      "file": "ch3_09_ending_lyn_florina.png",
+      "characters": ["Lyn", "Florina"],
+      "event": "Chapter 3 ending scene at the village: Florina tells Lyn she would be 'so... so happy!' if she could stay with her. The long ending sequence then ran through the Ganelon bandits' revenge and into the Chapter 4 opening.",
+      "why": "After nine kills and a long ending, the chapter closes on the friendship that started the whole detour: Florina, no longer scared of the bow, choosing to stay."
+    }
+  ]
+}

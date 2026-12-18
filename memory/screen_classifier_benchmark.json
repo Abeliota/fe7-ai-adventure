@@ -1,0 +1,170 @@
+{
+  "total": 27,
+  "correct": 27,
+  "accuracy": 1.0,
+  "rows": [
+    {
+      "case": "prologue_03",
+      "expected": "dialogue",
+      "got": "dialogue",
+      "ok": true
+    },
+    {
+      "case": "prologue_04b",
+      "expected": "dialogue",
+      "got": "dialogue",
+      "ok": true
+    },
+    {
+      "case": "prologue_05b",
+      "expected": "dialogue",
+      "got": "dialogue",
+      "ok": true
+    },
+    {
+      "case": "prologue_map_start",
+      "expected": "map",
+      "got": "map",
+      "ok": true
+    },
+    {
+      "case": "prologue_after_select",
+      "expected": "map",
+      "got": "map",
+      "ok": true
+    },
+    {
+      "case": "prologue_select_lyn",
+      "expected": "dialogue",
+      "got": "dialogue",
+      "ok": true
+    },
+    {
+      "case": "prologue_turn2_range",
+      "expected": "dialogue",
+      "got": "dialogue",
+      "ok": true
+    },
+    {
+      "case": "prologue_attack_menu",
+      "expected": "dialogue",
+      "got": "dialogue",
+      "ok": true
+    },
+    {
+      "case": "prologue_attack_target",
+      "expected": "inventory",
+      "got": "inventory",
+      "ok": true
+    },
+    {
+      "case": "prologue_battle_forecast",
+      "expected": "battle_forecast",
+      "got": "battle_forecast",
+      "ok": true
+    },
+    {
+      "case": "prologue_battle_start",
+      "expected": "battle_animation",
+      "got": "battle_animation",
+      "ok": true
+    },
+    {
+      "case": "prologue_battle_resolve",
+      "expected": "dialogue",
+      "got": "dialogue",
+      "ok": true
+    },
+    {
+      "case": "prologue_after_victory",
+      "expected": "dialogue",
+      "got": "dialogue",
+      "ok": true
+    },
+    {
+      "case": "prologue_inventory",
+      "expected": "inventory",
+      "got": "inventory",
+      "ok": true
+    },
+    {
+      "case": "prologue_vuln_selected",
+      "expected": "inventory",
+      "got": "inventory",
+      "ok": true
+    },
+    {
+      "case": "prologue_vuln_used",
+      "expected": "inventory",
+      "got": "inventory",
+      "ok": true
+    },
+    {
+      "case": "prologue_item_instruction",
+      "expected": "dialogue",
+      "got": "dialogue",
+      "ok": true
+    },
+    {
+      "case": "prologue_item_menu",
+      "expected": "dialogue",
+      "got": "dialogue",
+      "ok": true
+    },
+    {
+      "case": "prologue_before_second_bandit",
+      "expected": "map",
+      "got": "map",
+      "ok": true
+    },
+    {
+      "case": "prologue_forecast_second_enemy",
+      "expected": "battle_forecast",
+      "got": "battle_forecast",
+      "ok": true
+    },
+    {
+      "case": "prologue_healed",
+      "expected": "phase_banner",
+      "got": "phase_banner",
+      "ok": true
+    },
+    {
+      "case": "prologue_target_highlight",
+      "expected": "menu",
+      "got": "menu",
+      "ok": true
+    },
+    {
+      "case": "prologue_wait_choice",
+      "expected": "menu",
+      "got": "menu",
+      "ok": true
+    },
+    {
+      "case": "story_begins2",
+      "expected": "chapter_title",
+      "got": "chapter_title",
+      "ok": true
+    },
+    {
+      "case": "main_menu",
+      "expected": "main_menu",
+      "got": "main_menu",
+      "ok": true
+    },
+    {
+      "case": "name_keyboard",
+      "expected": "character_setup",
+      "got": "character_setup",
+      "ok": true
+    },
+    {
+      "case": "confirm_tactician",
+      "expected": "character_setup",
+      "got": "character_setup",
+      "ok": true
+    }
+  ],
+  "note": "In-sample regression set of real screenshots; labels are based on visible screen type at capture."
+}

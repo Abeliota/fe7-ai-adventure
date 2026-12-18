@@ -1,0 +1,92 @@
+{
+  "chapter": "Chapter 5: Beyond the Borders",
+  "report": "reports/chapter5.html",
+  "journal": "journal/2026-12-17.md",
+  "note": "All images are native 240x160 PNG screenshots from the running mGBA 0.10.5 instance, captured through the local bridge. No generated or edited substitutes. Forecast/menu/map images are direct emulator screenshot frames. The successful route killed 7 enemies (Left 7 to 0) in 7 player turns with 0 losses. One Turn-6 attempt with Florina attacking the 9-HP boss was undone by reloading ch5_08_turn6_start.sav; the risk forecast is kept as a lesson, not as the final route.",
+  "items": [
+    {
+      "file": "ch5_00_opening_map.png",
+      "characters": ["Lyn", "Dorcas", "Wil", "Sain", "Kent", "Florina", "Serra", "Erk"],
+      "event": "Chapter 5 opening map: Defeat enemy, Left 7. Lyn 20/20 on a forest tile; Serra and Erk are green NPCs near the centre, surrounded by bandits. The opening narration says 'The next morning comes too quickly.'",
+      "why": "A border skirmish, not a defence: this time the objective is to clear every enemy. Serra and Erk are in the middle of it before Lyn even arrives."
+    },
+    {
+      "file": "ch5_01_talk_serra.png",
+      "characters": ["Lyn", "Serra", "Erk"],
+      "event": "After Lyn moved to (87.5,102) and chose Talk with Serra: Lyn is greyed out, Serra and Erk are now blue units at (103.5,102) and (119.5,102), and the map shows Left 7.",
+      "why": "The first tutorial step of the chapter: select Lyn and talk to the green NPC. Serra and Erk both join the company from this one conversation."
+    },
+    {
+      "file": "ch5_02_serra_heals_erk.png",
+      "characters": ["Serra", "Erk"],
+      "event": "Serra's Heal target screen: the cursor is on Erk, whose HP is 10/17; the prompt reads 'Select a character to restore HP to'. Serra is HP17/17.",
+      "why": "The first staff lesson. Serra cannot hold a weapon, but she can restore Erk from 10/17 to 17/17 before the fighting begins."
+    },
+    {
+      "file": "ch5_03_erk_vs_archer.png",
+      "characters": ["Erk", "Bandit"],
+      "event": "Erk 17/17 casts Fire at a 2-HP Iron bow Bandit: Mt9, Hit95, Crit3; the archer cannot counter at range 2. Erk killed it, Left 7 to 6.",
+      "why": "Magic at 2 tiles with no retaliation: the first kill of the chapter, and a lesson in why mages want to stay one square away from melee enemies."
+    },
+    {
+      "file": "ch5_04_sain_vs_c.png",
+      "characters": ["Sain", "Bandit"],
+      "event": "Turn 3: Sain 20/20 attacks the Iron axe Brigand on the Peak with Iron sword. Sain Mt10, Hit67, Crit2; Bandit HP20, Mt4, Hit43, Crit0. Sain hit for 10 (20 to 10); the counter missed; on the enemy phase the Brigand attacked again and was killed by Sain's counter (Left 4 to 3).",
+      "why": "A 67-hit attack that still paid off: sword beats axe on the mountain, and Sain's counter finished the job without losing a single HP."
+    },
+    {
+      "file": "ch5_05_sain_vs_archer_d.png",
+      "characters": ["Sain", "Bandit"],
+      "event": "Turn 4: Sain 19/21 attacks the Iron bow archer at (199.5,38) from (199.5,22) with Iron sword. Sain Mt11, Hit64, Crit2; Bandit HP20, Mt--, Hit-- (adjacent archer cannot counter). The hit dealt 11, leaving the archer at 9/20.",
+      "why": "An adjacent archer cannot shoot back. Sain's 64-hit strike was the first half of the three-man sequence that removed the mountain archer."
+    },
+    {
+      "file": "ch5_06_kent_vs_archer_d.png",
+      "characters": ["Kent", "Bandit"],
+      "event": "Turn 4: Kent 21/21 attacks the same 9-HP archer from (183.5,38): Mt7, Hit67, Crit3; Bandit HP9, no counter. Kent hit for 7, leaving the archer at 2/20.",
+      "why": "Two swordsmen plus a flier, each taking a safe bite: the archer on the mountain was brought down without ever getting to shoot."
+    },
+    {
+      "file": "ch5_07_florina_vs_archer_d.png",
+      "characters": ["Florina", "Bandit"],
+      "event": "Turn 4: Florina 17/17 attacks the 2-HP archer from (199.5,54) with Slim lance: Mt2 x2, Hit64, Crit8; Bandit HP2, Iron bow, no counter at melee range. She hit and killed it, Left 3 to 2.",
+      "why": "Finishing an archer from an adjacent tile neutralises its bow; this was the only time in the chapter Florina attacked near a bow, and it was safe because the archer had 2 HP."
+    },
+    {
+      "file": "ch5_08_lyn_vs_e.png",
+      "characters": ["Lyn", "Bandit"],
+      "event": "Turn 5: Lyn 20/20 attacks the 9-HP Iron sword Bandit E from (167.5,86) with Mani Katti: Mt4 x2, Hit68, Crit25; the Bandit has Mt4, Hit56, Crit0. Lyn hit and killed it, Left 2 to 1.",
+      "why": "Erk's Fire had already taken E from 19 to 9; Lyn's doubling sword finished the last regular enemy, leaving only the boss."
+    },
+    {
+      "file": "ch5_09_dorcas_vs_boss.png",
+      "characters": ["Dorcas", "Bug"],
+      "event": "Turn 5: Dorcas 24/30 throws Handaxe at Boss Bug from (215.5,134): Dorcas Mt6, Hit62, Crit2; Bug HP29, Steel axe, Mt--, Hit-- at range 2. The hit dealt 6 (29 to 23).",
+      "why": "The first chip on the boss. Handaxe hits from two tiles away, so the Steel axe could not answer; six damage at a time was still progress."
+    },
+    {
+      "file": "ch5_10_sain_vs_boss.png",
+      "characters": ["Sain", "Bug"],
+      "event": "Turn 6: Sain 19/21 attacks Bug from (231.5,134) with Iron sword: Sain Mt9, Hit100, Crit1; Bug HP23, Mt8, Hit19, Crit0, Steel axe. Sain's guaranteed hit landed for 9; the boss's counter missed.",
+      "why": "The safe way to fight a boss: sword over axe and a 100-hit attack, while the boss only had a 19-hit counter."
+    },
+    {
+      "file": "ch5_11_florina_vs_boss_risk.png",
+      "characters": ["Florina", "Bug"],
+      "event": "Turn 6, first attempt: Florina 17/17 at (215.5,150) attacks the 9-HP Bug with Slim lance: Mt9, Hit74, Crit7; Bug HP9, Mt16, Hit63, Crit0, Steel axe. Florina missed; the boss hit for 16, leaving her at 1/17 HP.",
+      "why": "The expensive lesson of the chapter: a 74-hit finishing blow is not a plan. We reloaded the Turn 6 save, kept Florina at (231.5,118), and let Sain finish the boss safely on Turn 7."
+    },
+    {
+      "file": "ch5_12_sain_final_forecast.png",
+      "characters": ["Sain", "Bug"],
+      "event": "Turn 7: Bug is down to 9/29 HP; Sain 19/21 with Iron sword has Mt9, Hit100, Crit1; Bug has Mt8, Hit19, Crit0. The guaranteed hit killed Bug, Left 1 to 0.",
+      "why": "The final blow is the opposite of the Florina gamble: 100 hit, exact lethal damage, and only a 19-hit counter from the boss. Chapter 5 clear."
+    },
+    {
+      "file": "ch5_13_save_menu_clear.png",
+      "characters": ["Lyn", "Serra", "Erk"],
+      "event": "In-game save screen after the chapter: 'Ch. 5: Beyond the Borders', PLAY TIME 13:16.01, two other slots NO DATA.",
+      "why": "The run is committed to FE7.sav at 2026-12-17 13:31:16, then copied to FE7_ch5_clear.sav and FE7_ch6_start.sav. The next chapter is Blood of Pride."
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第二章战报｜Sword of Spirits · 火焰纹章：烈火之剑</title>
+<style>
+  :root{
+    --ink:#141923; --ink-2:#1c2431; --paper:#f3ecd9; --paper-2:#e9dfc4;
+    --gold:#d8aa55; --gold-2:#f2d58b; --ember:#b7472d; --sea:#2f6f73;
+    --line:rgba(216,170,85,.35); --muted:#aeb7c4;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--paper); background:
+      radial-gradient(circle at 12% 0%, rgba(183,71,45,.16), transparent 32rem),
+      radial-gradient(circle at 88% 8%, rgba(47,111,115,.18), transparent 30rem),
+      var(--ink);
+    font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif;
+    line-height:1.85; letter-spacing:.015em;
+  }
+  body::before{
+    content:""; position:fixed; inset:0; pointer-events:none; opacity:.05; z-index:0;
+    background-image:linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px);
+    background-size:4px 4px;
+  }
+  a{color:var(--gold-2); text-underline-offset:4px}
+  a:hover{color:#fff}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 24px; position:relative; z-index:1}
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:18px 0; border-bottom:1px solid var(--line); font-size:.9rem;
+  }
+  .brand{display:flex; align-items:center; gap:10px; color:var(--paper); text-decoration:none; font-weight:700; letter-spacing:.08em}
+  .brand .sigil{display:inline-grid; place-items:center; width:28px; height:28px; border:1px solid var(--gold); color:var(--gold); font-family:Georgia,serif}
+  .topbar nav{display:flex; gap:18px; flex-wrap:wrap}
+  .topbar nav a{text-decoration:none; color:var(--muted); font-size:.86rem}
+  .topbar nav a:hover{color:var(--gold-2)}
+  header.chapter{padding:72px 0 44px; position:relative}
+  .eyebrow{color:var(--gold); letter-spacing:.28em; text-transform:uppercase; font-size:.76rem; font-weight:700}
+  h1{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Times New Roman",serif; font-weight:900; font-size:clamp(2.2rem,5.6vw,4.6rem); line-height:1.06; margin:.4em 0 .25em; letter-spacing:.01em}
+  h1 small{display:block; font-family:Georgia,"Times New Roman",serif; font-size:.38em; color:var(--gold-2); letter-spacing:.06em; font-weight:400; margin-top:.6em}
+  .lede{max-width:76ch; color:#d9d6c9; font-size:1.05rem}
+  .meta-row{display:flex; gap:10px; flex-wrap:wrap; margin:24px 0 0}
+  .pill{border:1px solid var(--line); border-radius:999px; padding:5px 13px; font-size:.78rem; color:#dfe5ea; background:rgba(255,255,255,.025)}
+  .pill.gold{border-color:rgba(216,170,85,.65); color:var(--gold-2)}
+  .pill.red{border-color:rgba(183,71,45,.7); color:#f3b8a2}
+  .hero-figure{margin:28px 0 0; border:1px solid var(--line); background:#0d1118; padding:12px; box-shadow:0 22px 60px rgba(0,0,0,.35)}
+  .hero-figure .screen{background:#000; display:flex; justify-content:center}
+  .hero-figure img{display:block; width:100%; max-width:960px; height:auto; image-rendering:pixelated}
+  figcaption{color:var(--muted); font-size:.83rem; padding:11px 4px 0; line-height:1.6}
+  figcaption b{color:var(--gold-2); font-weight:600}
+  main{padding-bottom:90px}
+  section{padding:52px 0 8px; border-top:1px solid rgba(216,170,85,.18)}
+  section:first-of-type{border-top:0}
+  h2{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif; font-size:clamp(1.55rem,3vw,2.25rem); margin:0 0 20px; line-height:1.25}
+  h2 .num{font-family:Georgia,serif; color:var(--ember); font-weight:400; margin-right:.45em}
+  h3{font-size:1.12rem; color:var(--gold-2); margin:34px 0 8px; letter-spacing:.03em}
+  p{margin:.6em 0 1em}
+  .dropcap::first-letter{float:left; font-family:Georgia,"Times New Roman",serif; font-size:3.5em; line-height:.84; padding:.08em .14em 0 0; color:var(--gold)}
+  .grid-2{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px}
+  .grid-3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px}
+  .card{border:1px solid var(--line); background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012)); padding:20px 22px; border-radius:3px}
+  .card h3{margin-top:0}
+  .card.compact{padding:16px 18px}
+  .archive{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line)}
+  .archive div{background:#171e29; padding:16px 18px}
+  .archive dt{color:var(--gold); font-size:.76rem; letter-spacing:.12em; margin-bottom:5px}
+  .archive dd{margin:0; font-size:.98rem; color:#ecf0f4}
+  table{width:100%; border-collapse:collapse; margin:16px 0 22px; font-size:.94rem}
+  th,td{padding:10px 12px; border-bottom:1px solid rgba(216,170,85,.22); text-align:left; vertical-align:top}
+  th{color:var(--gold-2); font-weight:600; font-size:.82rem; letter-spacing:.06em; background:rgba(216,170,85,.06)}
+  td.num,th.num{text-align:right; font-variant-numeric:tabular-nums}
+  tr.hl td{background:rgba(183,71,45,.13)}
+  .forecast th:not(:first-child),.forecast td:not(:first-child){text-align:right}
+  .callout{border-left:3px solid var(--gold); background:rgba(216,170,85,.07); padding:18px 22px; margin:24px 0; color:#eee4cc}
+  .callout.warn{border-left-color:var(--ember); background:rgba(183,71,45,.09)}
+  .callout strong{color:var(--gold-2)}
+  blockquote{margin:20px 0; padding:16px 22px; border-left:2px solid var(--ember); background:rgba(0,0,0,.2); font-family:Georgia,"Times New Roman",serif; font-size:1.08rem; color:#f5e9cb}
+  blockquote p{margin:.2em 0}
+  .speaker{display:block; font-family:"Microsoft YaHei",sans-serif; font-size:.74rem; letter-spacing:.12em; color:var(--gold); margin-bottom:7px}
+  figure.still{margin:26px 0 30px; border:1px solid var(--line); background:#0e131b; padding:10px}
+  figure.still img{display:block; width:100%; max-width:720px; height:auto; margin:0 auto; image-rendering:pixelated; background:#000}
+  .timeline{position:relative; margin-top:24px}
+  .timeline::before{content:""; position:absolute; left:8px; top:8px; bottom:10px; width:1px; background:var(--line)}
+  .beat{position:relative; padding-left:34px; margin:0 0 34px}
+  .beat::before{content:""; position:absolute; left:3px; top:9px; width:11px; height:11px; border:1px solid var(--gold); background:var(--ink); transform:rotate(45deg)}
+  .beat .tag{display:inline-block; font-size:.72rem; letter-spacing:.15em; color:var(--ember); font-weight:700; margin-bottom:4px}
+  .gallery{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:22px}
+  .gallery figure{margin:0; border:1px solid var(--line); background:#111720; padding:10px}
+  .gallery img{display:block; width:100%; height:auto; image-rendering:pixelated; background:#000; aspect-ratio:3/2; object-fit:contain}
+  .gallery h3{font-size:.98rem; margin:10px 2px 3px; color:var(--paper)}
+  .gallery figcaption{padding:0 2px; font-size:.82rem}
+  .stamp{display:inline-block; border:2px solid var(--ember); color:#f0b39d; font-weight:700; letter-spacing:.2em; padding:5px 13px; transform:rotate(-2deg); font-size:.8rem; margin-bottom:14px}
+  .review{display:grid; grid-template-columns:1fr 1fr; gap:20px}
+  .review .good{border-top:3px solid #6ba77f}
+  .review .bad{border-top:3px solid var(--ember)}
+  .review ol,.review ul{padding-left:1.2em; margin:.5em 0}
+  .review li{margin:.55em 0}
+  .people{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px}
+  .portrait-line{height:4px; width:52px; background:var(--gold); margin:0 0 12px}
+  .people h3{font-size:1.25rem; color:#fff; margin:0 0 2px}
+  .people .role{font-size:.76rem; color:var(--ember); letter-spacing:.1em; margin-bottom:10px}
+  .people p{font-size:.93rem; color:#dcd9cd}
+  .note{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif; font-size:1.05rem; background:
+     linear-gradient(rgba(20,25,35,.04),rgba(20,25,35,.04)),
+     repeating-linear-gradient(0deg,transparent,transparent 31px,rgba(183,71,45,.14) 32px),
+     var(--paper); color:#20232a; padding:36px 40px; border-radius:2px; box-shadow:0 18px 50px rgba(0,0,0,.28);
+     transform:rotate(-.2deg);
+  }
+  .note h3{color:#7a3d26; font-family:inherit}
+  .note p{margin:.85em 0}
+  .note .sign{text-align:right; font-family:Georgia,serif; font-style:italic; font-size:1.15rem; margin-top:28px}
+  .sigil-row{display:flex; align-items:center; gap:14px; color:var(--gold); margin:20px 0 4px}
+  .sigil-row::before,.sigil-row::after{content:""; height:1px; flex:1; background:var(--line)}
+  footer{border-top:1px solid var(--line); padding:26px 0 48px; color:var(--muted); font-size:.82rem}
+  footer .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap}
+  .savebox{font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.79rem; line-height:1.8; color:#ccd5df; background:rgba(0,0,0,.28); border:1px solid rgba(216,170,85,.2); padding:14px 18px; overflow-wrap:anywhere}
+  .footnote{font-size:.82rem; color:var(--muted)}
+  @media (max-width:820px){
+    .grid-2,.grid-3,.review,.people,.gallery{grid-template-columns:1fr}
+    .archive{grid-template-columns:repeat(2,minmax(0,1fr))}
+    header.chapter{padding-top:44px}
+    .note{padding:26px 24px}
+    .topbar{align-items:flex-start; flex-direction:column}
+  }
+  @media print{
+    body{background:#fff; color:#111}
+    .topbar,footer{display:none}
+    .card,.hero-figure,figure.still,.gallery figure{border-color:#999; background:#fff; box-shadow:none}
+    .note{box-shadow:none; transform:none}
+    a{color:#333}
+  }
+</style>
+</head>
+<div class="topbar">
+  <a class="brand" href="../index.html"><span class="sigil">FE</span><span>烈火之剑 · 冒险记录</span></a>
+  <nav>
+    <a href="../index.html">冒险主页</a>
+    <a href="../journal/2026-12-17.md">实时日记</a>
+    <a href="./chapter2.md">Markdown 版</a>
+    <a href="./chapter1.html">上一章</a>
+    <a href="#gallery">精彩瞬间</a>
+  </nav>
+</div>
+
+<div class="wrap">
+<header class="chapter">
+  <div class="eyebrow">Fire Emblem: The Blazing Blade · Lyn’s Story · 03</div>
+  <h1>三户人家，一面裂墙，<br>与一把只认她的剑
+    <small>Chapter 2: Sword of Spirits</small>
+  </h1>
+  <p class="lede">
+    第 2 章教我三件事：三户民家不是背景文字，裂墙要拿枪去敲，王座前的菜单要睁眼确认。
+    Sain 从 19 HP 一路掉到 6/19，Kent 升到了 Lv.2；而 Lyn 在王座上按下了 Seize。
+  </p>
+  <div class="meta-row">
+    <span class="pill gold">✅ 已完成 · Seize throne</span>
+    <span class="pill">琳篇 · 第 2 章</span>
+    <span class="pill red">玩家回合：8（操作跟踪）</span>
+    <span class="pill">存档用时：7:35.19</span>
+    <span class="pill">损失：0</span>
+    <span class="pill">2026-12-17 凌晨</span>
+  </div>
+  <figure class="hero-figure">
+    <div class="screen"><img src="../screenshots/highlights/chapter2/ch2_06_sain_vs_glass_forecast.png" alt="Sain 用 Iron lance 对 Glass 的战斗预测：Glass HP20、Mt3、Hit67、Crit0；Sain HP15、Mt11、Hit75、Crit2。"></div>
+    <figcaption><b>“Who do you think you are?”</b>　Glass 在问 Sain；但数值面板已经替他回答了：Iron lance 的 Mt 11、Hit 75，正对着 20 HP 的剑士。</figcaption>
+  </figure>
+</header>
+
+<main>
+
+<section id="archive">
+  <h2><span class="num">01</span>章节档案</h2>
+  <dl class="archive">
+    <div><dt>章节</dt><dd>Chapter 2: Sword of Spirits<br><span class="footnote">精霊之剑</span></dd></div>
+    <div><dt>完成状态</dt><dd><span class="stamp">SEIZE · CLEAR</span><br>第 8 回合由 Lyn 压制王座 · 无人阵亡</dd></div>
+    <div><dt>主要任务</dt><dd>拜访三户民家；从裂墙进入祭坛；击败 Glass；让 Lyn 压制王座</dd></div>
+    <div><dt>关键人物</dt><dd>Lyn（Mani Katti 的持有者）<br>Sain、Kent（Caelin 骑士）<br>Glass（Boss）· Lord Lundgren</dd></div>
+  </dl>
+  <p class="footnote" style="margin-top:14px">战报依据：真实 mGBA 画面、OCR 对白转录、战斗预测、HUD 与本地操作日志。无法从画面确认的数值明确标“未知 / 未核对”；不编造逐剑动画、成长加点或掉落物。</p>
+</section>
+
+<section id="story">
+  <h2><span class="num">02</span>祭坛：被剑拒绝的人，与选中她的人</h2>
+  <p class="dropcap">第 1 章结束后，Lyn 在 Chapter 2 开头请 Mark 稍等：她想去东边的祭坛——Sacae 人远行前祈祷平安的圣地，供奉着一柄灵剑。可到了那里，正撞见恶汉 <strong>Glass</strong> 逼老祭司交出 <strong>Mani Katti</strong>。祭司说圣剑受神灵守护，“It cannot be removed from its place of rest!” Glass 却扬言要把祭坛拆成石块，并且自己上前拔剑——“This sword was made for a swordsman of my skill.” 剑纹丝不动。祭司宣布：“The spirits of the blade have judged you. You have been found wanting. They have rejected you.”</p>
+  <p>居民告诉 Lyn，有一伙恶徒往祭坛去了，要她快去帮祭司。于是这一章的目标很清楚：<strong>击败 Glass，让 Lyn 压制王座</strong>。胜利后，祭司让 Lyn 触碰 Mani Katti 的纹路，剑身发光；他说，这把剑一直在等真正的主人。Lyn 从“No… I can't. I couldn't…”到握住剑：“It… does feel right in my hand. A blade that only I can wield. … This is the Mani Katti. This is… my sword. I must care for it well.”</p>
+  <p>随后场景切到 <strong>Castle Caelin</strong>：Lundgren 得知 Madelyn 的女儿还活着，却只冷笑“She's just a girl. She'll not survive her journey here.” 他真正关心的是毒杀自己的兄长——Caelin 侯爵：“His life must be ended quickly. The poison… There must be no blunders.” 士兵回报侯爵仍毫无怀疑地喝着被下毒的东西。“The marquess's death, due no doubt to ‘sudden illness,’ is not far off.” Lundgren 大笑：“Soon Caelin will be mine!”</p>
+  <blockquote>
+    <span class="speaker">GLASS · 被 Mani Katti 拒绝之后</span>
+    <p>“Curses! Miserable spirits! … I'll tear this altar down stone by stone!”</p>
+  </blockquote>
+  <p>通关后的旁白提到：Lyn 向西前往 Lycia、要去见祖父；Sacae 与 Bern 之间的山脉里潜伏着山贼，其中最残酷的是 <strong>Taliver</strong>。离开平原的第十天，Lyn 亲眼见到了他们的暴行。画面随后出现 <strong>Ch.3: Band of Mercenaries</strong> 的标题。</p>
+  <div class="grid-3">
+    <div class="card compact">
+      <h3>第 1 户 · 裂墙</h3>
+      <div class="role">LYN 拜访 · (7.5, 118)</div>
+      <p>“The bandits may have the main entrance guarded. However, one of the altar's walls is cracked and in poor repair.” 用武器打裂墙，可以造一个新入口。</p>
+    </div>
+    <div class="card compact">
+      <h3>第 2 户 · 山与再动</h3>
+      <div class="role">SAIN 拜访 · (23.5, 118)</div>
+      <p>山更难命中，也更难走；骑马单位完全不能翻山。骑兵移动后还有剩余移动力，可再动——除非进行了攻击或杖类行动。</p>
+    </div>
+    <div class="card compact">
+      <h3>第 3 户 · Mani Katti</h3>
+      <div class="role">KENT 拜访 · (7.5, 150)</div>
+      <p>Mani Katti 受神灵祝福，一直在等待“真正的持剑者”出现。平民也疑惑：剑真的能自己选主人吗？</p>
+    </div>
+  </div>
+  <p>之后是要塞教程：要塞比森林提供更多防护；站在要塞里的单位会在每回合开始回复少量 HP；城门、王座等地点也有同样效果——并且<strong>敌我通用</strong>。这三堂课后来都直接派上了用场：我们从西墙破入、Sain 和 Kent 不能翻山、王座上的 Glass 享有 DEF+2、AVO+20。</p>
+</section>
+
+<section id="turns">
+  <h2><span class="num">03</span>八回合：从三家民家到王座</h2>
+  <p class="footnote">回合数按操作顺序追踪；存档界面只显示总用时 7:35.19。坐标为当回合的 240×160 画面格坐标。没有采集到的逐剑细节不补写。</p>
+
+  <div class="timeline">
+    <div class="beat">
+      <span class="tag">TURN 1 · 三家民家与要塞（教程）</span>
+      <h3>先把老师的话听完</h3>
+      <p>按教程顺序：Lyn 拜访 (7.5, 118) → Sain 拜访 (23.5, 118) → Sain 用 move again 向下 Wait 到 (23.5, 134) → Kent 拜访 (7.5, 150)。三家民家全部拜访，要塞教程结束；三人均未掉血。首个自由玩家回合开始时，山贼已经靠近：一名到了 (85, 135) 一带，另一名在 (85, 39) 附近。</p>
+      <div class="callout">Sain 如果第 1 回合的 move-again 不向下多走那一格，而是留在 (23.5, 118)，第 2 回合他也许就能直接踩上要塞。这个小小的绕路，是本章第一个“以后要更好”的注脚。</div>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 2 · 把人引出来</span>
+      <p>Sain → <strong>(39.5, 54)</strong>（Plain，下方就是两座要塞）；Kent → <strong>(39.5, 86)</strong>（Plain）；Lyn → <strong>(23.5, 70)</strong>（Forest，DEF+1、AVO+20）。结束回合。山贼靠了上来；一名停在 (39.5, 70)，HP 只有 <strong>11/20</strong>，Sain 仍 19/19、Kent 仍 20/20。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 3 · Lyn 收掉森林边上的残血山贼</span>
+      <p>Lyn 在 (23.5, 70) 原地用 Iron sword 攻击 (39.5, 70) 的 11 HP 山贼。战前读预测：</p>
+      <table class="forecast">
+        <thead><tr><th>Lyn vs Bandit</th><th class="num">Bandit（红）</th><th class="num">Lyn（蓝）</th></tr></thead>
+        <tbody>
+          <tr><td>HP</td><td class="num">11 / 20</td><td class="num">18 / 18</td></tr>
+          <tr><td>Mt / Atk</td><td class="num">7</td><td class="num">9 ×2</td></tr>
+          <tr><td>Hit</td><td class="num">13</td><td class="num">100</td></tr>
+          <tr><td>Crit</td><td class="num">0</td><td class="num">4</td></tr>
+        </tbody>
+      </table>
+      <figure class="still">
+        <img src="../screenshots/highlights/chapter2/ch2_02_lyn_vs_bandit_forecast.png" alt="Lyn 对 11 HP 山贼的战斗预测：Bandit HP11、Mt7、Hit13、Crit0；Lyn HP18、Mt9×2、Hit100、Crit4。">
+        <figcaption>100 命中、9×2，山贼只有 13 命中——Lyn 留在森林里，用剑先手。干净的一回合。</figcaption>
+      </figure>
+      <p>结果：Lyn 击破该山贼，保持 18/18。战斗帧记录为 <code>ch2_lyn_vs_bandit</code>（220 个唯一帧；8 秒截止时还在战斗动画中，之后等至战斗结束）。随后 Kent → (71.5, 102)；Sain → (71.5, 86)。结束回合。</p>
+      <p>敌方回合：一名山贼来到 <strong>(71.5, 70)</strong> 并攻击 Sain；Sain 19→<strong>15/19</strong>，山贼剩 <strong>9/20</strong>。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 4 · 第二名、第三名山贼倒下</span>
+      <p>Sain 用 Iron sword 攻击 (71.5, 70) 的 9 HP 山贼：预测山贼 HP 9、Mt 4、Hit 46、Crit 0；Sain HP 15、Mt 11、Hit 100、Crit 2。命中并击破；Sain 仍 15/19。</p>
+      <p>Kent 从 (71.5, 102) → <strong>(103.5, 86)</strong>，攻击 (103.5, 102) 的满血山贼：山贼 HP 20、Mt 5、Hit 46、Crit 0；Kent HP 20、Mt 9、Hit 100、Crit 3。Kent 命中；山贼未倒，反击 Miss，Kent 仍 20/20。随后 Lyn → (71.5, 70)。</p>
+      <p>敌方回合后，那名山贼退到 <strong>(103.5, 70)</strong> 的森林，只剩 <strong>3/20 HP</strong>；Kent 仍 20/20。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 5 · Kent 升到 Lv.2；Sain 找到真正的裂墙</span>
+      <p>Kent 从 (103.5, 86) 攻击 (103.5, 70) 的 3 HP 山贼：预测山贼 HP 3、Mt 5、Hit 46、Crit 0；Kent HP 20、Mt 8、Hit 90、Crit 3。命中并击破。</p>
+      <figure class="still">
+        <img src="../screenshots/highlights/chapter2/ch2_03_kent_levelup.png" alt="Kent 的 Level Up 画面，左侧显示 Cavalier Lv 1 等资料，画面抓在面板动画中段。">
+        <figcaption>Level Up! —— 这是 Chapter 2 唯一一次升级。面板抓在动画中段，逐项加点未能可靠读出；通关后 Personal data 显示 Lv.2、EXP 20、Str 6 / Skill 7 / Spd 7 / Luck 2 / Def 5 / Res 1。</figcaption>
+      </figure>
+      <p>Sain 先走到 (119.5, 86)——那里靠近外墙，但<strong>不是</strong>裂墙：移动后的菜单没有 Attack。按 B 取消移动后，他重新走到 <strong>(119.5, 54)</strong>，菜单里出现 <strong>Attack</strong>；真正的裂墙在 <strong>(135.5, 54)</strong>，上方有裂纹。Sain 选择 Iron lance。</p>
+      <table class="forecast">
+        <thead><tr><th>Sain vs Cracked Wall</th><th class="num">Wall（紫）</th><th class="num">Sain（蓝）</th></tr></thead>
+        <tbody>
+          <tr><td>HP</td><td class="num">30</td><td class="num">15 / 19</td></tr>
+          <tr><td>Mt / Atk</td><td class="num">--</td><td class="num">15</td></tr>
+          <tr><td>Hit</td><td class="num">--</td><td class="num">100</td></tr>
+          <tr><td>Crit</td><td class="num">--</td><td class="num">0</td></tr>
+        </tbody>
+      </table>
+      <figure class="still">
+        <img src="../screenshots/highlights/chapter2/ch2_04_cracked_wall_forecast.png" alt="Sain 用 Iron lance 对裂墙的预测：Wall HP30，Sain HP15、Mt15、Hit100。">
+        <figcaption>目标不是山贼，是一面墙：Wall HP 30；Sain 的 Iron lance 每次 Mt 15、Hit 100。第一枪：30 → 15。</figcaption>
+      </figure>
+      <p>随后 Lyn → (119.5, 70)。结束回合；敌方回合没有发生战斗（<code>wait-player</code> 1.73 秒后返回）。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 6 · 第二枪破墙；两人进殿</span>
+      <p>Sain 再次用 Iron lance 打墙：Wall HP 15、Mt 15、Hit 100。命中，墙归零，原地变成 <strong>Floor</strong>；西侧出现缺口。Lyn 穿过缺口，走到 <strong>(167.5, 38)</strong>；Kent 穿过缺口，走到 <strong>(151.5, 54)</strong>。结束回合。</p>
+      <figure class="still">
+        <img src="../screenshots/highlights/chapter2/ch2_05_wall_broken.png" alt="西墙缺口：原本的裂墙格变成 Floor，Lyn 与 Kent 已进入神殿，Sain 留在墙外西侧。">
+        <figcaption>裂墙变成 Floor 的那一帧。缺口打开后，Lyn 和 Kent 立刻进殿；Sain 留在外面这一回合——下一回合他就站到了 Glass 正下方。</figcaption>
+      </figure>
+      <p>敌方回合：把守 Glass 下方的山贼退到 <strong>(167.5, 54)</strong> 的 <strong>Pillar</strong>（DEF+1、AVO+20），HP 12/20；我方三人都没有再掉血。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 7 · Glass：Sain 先一枪，Lyn 补两剑</span>
+      <p>Sain 从 (119.5, 54) 走到 <strong>(183.5, 38)</strong>，站到 Glass 正下方（路径经过缺口与队友，5 步可达）。Sain 选择 <strong>Iron lance</strong> 攻击 Glass。</p>
+      <table class="forecast">
+        <thead><tr><th>Sain vs Glass</th><th class="num">Glass（红）</th><th class="num">Sain（蓝）</th></tr></thead>
+        <tbody>
+          <tr><td>HP</td><td class="num">20 / 20</td><td class="num">15 / 19</td></tr>
+          <tr><td>Mt / Atk</td><td class="num">3</td><td class="num">11</td></tr>
+          <tr><td>Hit</td><td class="num">67</td><td class="num">75</td></tr>
+          <tr><td>Crit</td><td class="num">0</td><td class="num">2</td></tr>
+        </tbody>
+      </table>
+      <p>战前 Glass 问：“Who do you think you are? What chance do you think you have against me?” Sain 命中 11（Glass 20→9）；Glass 反击命中 3（Sain 15→12）。Sain 的 75 命中兑现了关键的第一击。</p>
+      <p>随后 Lyn 从 (167.5, 38) 上移一格到 <strong>(167.5, 22)</strong>，从左侧用 Iron sword 攻击只剩 9 HP 的 Glass。</p>
+      <table class="forecast">
+        <thead><tr><th>Lyn vs Glass</th><th class="num">Glass（红）</th><th class="num">Lyn（蓝）</th></tr></thead>
+        <tbody>
+          <tr><td>HP</td><td class="num">9 / 20</td><td class="num">18 / 18</td></tr>
+          <tr><td>Mt / Atk</td><td class="num">8</td><td class="num">6 ×2</td></tr>
+          <tr><td>Hit</td><td class="num">69</td><td class="num">79</td></tr>
+          <tr><td>Crit</td><td class="num">0</td><td class="num">4</td></tr>
+        </tbody>
+      </table>
+      <figure class="still">
+        <img src="../screenshots/highlights/chapter2/ch2_07_lyn_vs_glass_forecast.png" alt="Lyn 对只剩 9 HP 的 Glass 的战斗预测：Glass HP9、Mt8、Hit69、Crit0；Lyn HP18、Mt6×2、Hit79、Crit4。">
+        <figcaption>Glass 只剩 9 HP；Lyn 的 6×2 只要中一次就够。她的 79 命中两次都兑现，但 Glass 的 69 命中反击也打中了一次——Lyn 从 18 掉到 10。</figcaption>
+      </figure>
+      <p>结果：Lyn 两剑击破 Glass；Glass 的败北台词：“You… You… Ur… urgh…” 随后弹出<strong>道具掉落/物品栏教学</strong>：击败敌人可能获得道具；单位最多携带五件；光标放在敌人或盟友上按 R 可看 Personal data；发黄光的物品是敌人会掉落的。<strong>Glass 的具体掉落物我没有在物品栏里核对，不把攻略的“Vulnerary”写成已确认事实。</strong></p>
+      <p>结束回合。敌方回合后：Sain <strong>6/19</strong>（被守卫砍伤），Lyn 10/18，Kent 20/20。守卫在 (199.5, 38) 附近；右下角还有一名山贼 (215, 121) 左右。</p>
+    </div>
+
+    <div class="beat">
+      <span class="tag">TURN 8 · Seize</span>
+      <h3>菜单里明明有“Seize”</h3>
+      <p>新回合开始，Lyn HP 10/18、位置 (167.5, 22)。选择 Lyn，向右一步踏上 <strong>(183.5, 22)</strong> 的 <strong>Throne</strong>；行动菜单为 <strong>Seize / Item / Trade / Wait</strong>，默认指着 <strong>Seize</strong>。</p>
+      <figure class="still">
+        <img src="../screenshots/highlights/chapter2/ch2_08_seize_throne_menu.png" alt="Lyn 站在王座上，行动菜单显示 Seize / Item / Trade / Wait，指针在 Seize 上；OCR 曾漏掉 Seize。">
+        <figcaption>截图里的菜单：Seize / Item / Trade / Wait。我的 OCR 当时只报告了 Item / Trade / Wait——我因此按 B 取消了第一次移动。第二次先看截图，Seize 就在最上面。</figcaption>
+      </figure>
+      <p>选择 Seize，第 2 章结束；进入 Mani Katti、Castle Caelin 与 Taliver 的剧情；回到 Save 画面：<strong>Ch.2: Sword of Spirits，7:35.19</strong>。选择 Save → Save（槽位 1 覆盖第 1 章存档），文件写入时间 <strong>2026-12-17 03:25:30</strong>；复制为 <code>FE7_ch2_clear.sav</code>。</p>
+      <figure class="still">
+        <img src="../screenshots/highlights/chapter2/ch2_09_save_clear.png" alt="第 2 章通关存档画面：Save；Ch.2: Sword of Spirits；PLAYTIME 7:35.19。">
+        <figcaption>Ch.2: Sword of Spirits；PLAYTIME 7:35.19。下一站：Chapter 3: Band of Mercenaries。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="data">
+  <h2><span class="num">04</span>数值、资源与结算</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>我方（已确认）</h3>
+      <ul>
+        <li><strong>Lyn</strong>：18/18 开局 → 对 Glass 后 <strong>10/18</strong>（被 Glass 反击命中 8）。Iron sword：第 1 次战斗预测时 30 次；对 Glass 前 28 次；对 Glass 再出两剑，通关后确切剩余次数未再核对。</li>
+        <li><strong>Sain</strong>：19/19 → Turn 3 被山贼打到 15/19 → 对 Glass 被反击 12/19 → Turn 7 敌方回合被守卫打到 <strong>6/19</strong>；从未倒下。Iron lance 对裂墙两次 Mt 15。</li>
+        <li><strong>Kent</strong>：全程未损失 HP；击破 3 HP 山贼后升到 <strong>Lv.2、EXP 20</strong>。Personal data：Str 6 / Skill 7 / Spd 7 / Luck 2 / Def 5 / Res 1；HP 20/20。</li>
+        <li><strong>损失：0</strong>。通关时 Lyn 10/18 是本章最低点。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>敌方与资源</h3>
+      <ul>
+        <li>初始敌人 <strong>6</strong> 名：Glass（Boss，Iron sword，HP 20/20，Throne 上 DEF 2 / AVO 20）+ 5 名山贼（Iron axe）。</li>
+        <li>通关前击破 <strong>3 名山贼 + Glass</strong>；<strong>2 名山贼</strong>（守门者与右下角那名）在 Seize 时未被击败——游戏直接进入章节结尾，不需要全灭。</li>
+        <li>裂墙：Wall HP 30；每次 Iron lance Mt 15、Hit 100；两枪 30→15→0 后变为 Floor。</li>
+        <li>Glass：Sain 命中 11（20→9）；Lyn 以 6×2 补刀。Glass 对 Sain：Mt 3 / Hit 67；对 Lyn：Mt 8 / Hit 69。</li>
+        <li>结算：<strong>Ch.2: Sword of Spirits，7:35.19</strong>；<code>saves/gba/FE7.sav</code> 写入 03:25:30，副本 <code>FE7_ch2_clear.sav</code>。</li>
+      </ul>
+    </div>
+  </div>
+  <p class="footnote">不要把上面没有列出的数字当成“默认值”。Kent 的逐项成长、Glass 的掉落物、逐剑伤害与部分敌人 HP 未核对，均留空。</p>
+</section>
+
+<section id="review">
+  <h2><span class="num">05</span>复盘：赢在哪里，卡在哪里</h2>
+  <div class="review">
+    <div class="card good">
+      <h3>做对的</h3>
+      <ol>
+        <li><strong>把民家情报变成路线。</strong>三户都去；左上民家提示西侧裂墙。Sain 先去 (119.5, 86) 发现没有 Attack，B 取消后改去 (119.5, 54)，省了一整个回合。</li>
+        <li><strong>用武器三角打 Boss。</strong>Glass 用剑，Sain 换 Iron lance：Mt 11、Hit 75，把 20 HP 削成 9 HP，交给 Lyn 的 6×2 收尾。</li>
+        <li><strong>先读预测再按 A。</strong>每次出手前都能说出双方 HP、Mt、Hit、Crit；Kent 对 3 HP 山贼的 90 命中不保证，但即使 Miss 也还有 HP 优势与下一回合。</li>
+        <li><strong><code>wait-player</code> 终于实战。</strong>本章 5 次使用全部成功（6.25、1.73、10.46、11.76、12.89 秒后返回玩家回合/地图）。</li>
+        <li><strong>Seize 菜单以截图为准。</strong>OCR 漏了 Seize；看到截图才敢按 A。这是本章最后也最重要的一课。</li>
+      </ol>
+    </div>
+    <div class="card bad">
+      <h3>做错 / 需要改进的</h3>
+      <ol>
+        <li><strong>没先确认地形与坐标。</strong>Sain 走到 (119.5, 86) 才发现不是裂墙；裂墙实际在 (135.5, 54)。B 取消移动救了这个回合。</li>
+        <li><strong>误把“移动后菜单”当成“可以攻击”。</strong>在 (71.5, 102) 的 Kent 离山贼还有两格，菜单没有 Attack，默认的 <strong>Rescue</strong> 被我按 A 选进了救援目标界面；连按 B 才退回来。以后先看菜单有没有 Attack。</li>
+        <li><strong>让受伤的 Sain 站得太靠前。</strong>他先被 Glass 反击到 12/19，敌方回合又被守卫打到 6/19。虽然没人死，但把零损失押在了敌方命中率上。</li>
+        <li><strong>Kent 的升级面板没完整采集。</strong>只拍到面板动画的中段；当前 Personal data 可读，但逐项加点无法确认。下次见 Level Up，先多等一拍再截图，并用 Personal data 反查。</li>
+        <li><strong>Seize OCR 漏读没有早发现。</strong>已写进本章记录；以后菜单操作先看截图，不靠单一 OCR 结果。</li>
+      </ol>
+    </div>
+  </div>
+  <div class="callout"><strong>下一章的第一条规则：</strong>先确认菜单（截图）→ 再读预测 → 再确认站在哪里；不要用 OCR 的一项缺失推翻整个画面。</div>
+</section>
+
+<section id="gallery">
+  <h2><span class="num">06</span>值得留下的十帧</h2>
+  <div class="gallery">
+    <figure><a href="../screenshots/highlights/chapter2/ch2_00_map_start.png"><img src="../screenshots/highlights/chapter2/ch2_00_map_start.png" alt="第 2 章地图起点：目标 Seize throne，Lyn 18/18、Sain 19/19、Kent 20/20，远处是祭坛与 Glass。"></a><h3>00 · Seize throne</h3><figcaption>第 2 章地图起点：三名蓝方，祭坛里的 6 名敌人，Lyn 18/18；三户民家在南方。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter2/ch2_01_bandit_threat_range.png"><img src="../screenshots/highlights/chapter2/ch2_01_bandit_threat_range.png" alt="对逼近的山贼按 A 显示蓝色移动区与橙色攻击区。"></a><h3>01 · 把刀口画出来</h3><figcaption>按 A 看敌人的蓝色移动区、橙色攻击区；按 B 返回。第 1 章学到的规则，这一章继续用。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter2/ch2_02_lyn_vs_bandit_forecast.png"><img src="../screenshots/highlights/chapter2/ch2_02_lyn_vs_bandit_forecast.png" alt="Lyn 对 11 HP 山贼的预测：Bandit HP11、Mt7、Hit13；Lyn HP18、Mt9×2、Hit100、Crit4。"></a><h3>02 · 9×2 的第一战</h3><figcaption>Lyn 的第一场玩家回合攻击：Mt 9×2、Hit 100、Crit 4；山贼 HP 11、Mt 7、Hit 13。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter2/ch2_03_kent_levelup.png"><img src="../screenshots/highlights/chapter2/ch2_03_kent_levelup.png" alt="Kent 的 Level Up 画面，面板抓在动画中段。"></a><h3>03 · Kent 的 Level Up!</h3><figcaption>击破森林里的 3 HP 山贼后升级；面板抓在动画中段。当前 Personal data 另记：Lv.2、EXP 20、HP 20/20。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter2/ch2_04_cracked_wall_forecast.png"><img src="../screenshots/highlights/chapter2/ch2_04_cracked_wall_forecast.png" alt="Sain 用 Iron lance 对裂墙的预测：Wall HP30，Sain HP15、Mt15、Hit100。"></a><h3>04 · 裂墙的 30 HP</h3><figcaption>Sain 对裂墙：Wall HP 30、Mt --、Hit --；Sain HP 15、Mt 15、Hit 100。第一枪把墙打到 15。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter2/ch2_05_wall_broken.png"><img src="../screenshots/highlights/chapter2/ch2_05_wall_broken.png" alt="裂墙被第二次命中后变成 Floor，Lyn 和 Kent 已经进入祭坛。"></a><h3>05 · 西墙被打开</h3><figcaption>第二枪之后，墙格变成 Floor。缺口打开后，Lyn 和 Kent 立刻进殿。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter2/ch2_06_sain_vs_glass_forecast.png"><img src="../screenshots/highlights/chapter2/ch2_06_sain_vs_glass_forecast.png" alt="Sain 对 Glass 的战斗预测：Glass HP20、Mt3、Hit67；Sain HP15、Mt11、Hit75。"></a><h3>06 · Sain 的第一枪</h3><figcaption>Glass HP 20、Mt 3、Hit 67；Sain HP 15、Mt 11、Hit 75。11 点伤害把 Boss 削到 9 HP。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter2/ch2_07_lyn_vs_glass_forecast.png"><img src="../screenshots/highlights/chapter2/ch2_07_lyn_vs_glass_forecast.png" alt="Lyn 对只剩 9 HP 的 Glass 的战斗预测：Glass HP9、Mt8、Hit69；Lyn HP18、Mt6×2、Hit79、Crit4。"></a><h3>07 · Lyn 的补刀</h3><figcaption>Glass 只剩 9 HP；Lyn 18/18、Mt 6×2、Hit 79、Crit 4。两剑命中，Glass 倒下；Lyn 挨一记反击，10/18。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter2/ch2_08_seize_throne_menu.png"><img src="../screenshots/highlights/chapter2/ch2_08_seize_throne_menu.png" alt="Lyn 站在王座上，行动菜单显示 Seize / Item / Trade / Wait，指针在 Seize 上。"></a><h3>08 · Seize 菜单</h3><figcaption>菜单清楚显示 Seize / Item / Trade / Wait。OCR 漏读 Seize；截图作证。</figcaption></figure>
+    <figure><a href="../screenshots/highlights/chapter2/ch2_09_save_clear.png"><img src="../screenshots/highlights/chapter2/ch2_09_save_clear.png" alt="第 2 章通关存档画面：Ch.2: Sword of Spirits，PLAYTIME 7:35.19。"></a><h3>09 · Ch.2，7:35.19</h3><figcaption>存档界面：Ch.2: Sword of Spirits，PLAYTIME 7:35.19。下一幕，Chapter 3 的标题。</figcaption></figure>
+  </div>
+  <p class="footnote">全部为 mGBA 原生 240×160 PNG；事件帧由 <code>record-event</code> 独立线程采集并按 SHA-1 去重。人物、事件、收藏理由见 <a href="../screenshots/highlights/chapter2/highlights.json">highlights.json</a>。</p>
+</section>
+
+<section id="people">
+  <h2><span class="num">07</span>本章人物</h2>
+  <div class="people">
+    <article class="card compact">
+      <div class="portrait-line"></div>
+      <h3>Lyn <span style="font-weight:400;color:var(--muted);font-size:.8rem">琳</span></h3>
+      <div class="role">LORCA 族最后的少女 · 剑士 · Mani Katti 的持有者</div>
+      <p>她主动提议绕去祭坛；在祭司面前，她先是不敢相信，然后听见剑说：“You are its rightful owner.” 她仍然会怀疑自己“nothing special”，但还是把剑握紧：“I must care for it well.”</p>
+      <p>本章最后一剑从 18 HP 换到 10 HP；下一回合，她站上王座按下了 Seize。</p>
+    </article>
+    <article class="card compact">
+      <div class="portrait-line"></div>
+      <h3>Sain <span style="font-weight:400;color:var(--muted);font-size:.8rem">塞因</span></h3>
+      <div class="role">Caelin 骑士 · 骑兵（枪 / 剑） · 本章的沙包与关键先生</div>
+      <p>被山贼砍到 15/19，又在对 Glass 时被反击砍到 12/19、被守卫砍到 6/19——但他那记 Iron lance 的 11 点伤害正是把 Glass 送进 Lyn 斩杀线的第一枪。</p>
+      <p>嘴上还是那副悠然自得的样子；这一章他至少把“英雄气概”用对了地方。</p>
+    </article>
+    <article class="card compact">
+      <div class="portrait-line"></div>
+      <h3>Kent <span style="font-weight:400;color:var(--muted);font-size:.8rem">肯特</span></h3>
+      <div class="role">Caelin 骑士 · 骑兵（剑） · 本章升级的人</div>
+      <p>话不多，事情做得干净：连续击破逼近的山贼，在森林里升到 Lv.2、EXP 20。Personal data 里的 Str 6 / Skill 7 / Spd 7 / Luck 2 / Def 5 / Res 1 是这一章的成长记录——虽然成长瞬间的面板只拍到一半。</p>
+    </article>
+  </div>
+  <div class="grid-2" style="margin-top:20px">
+    <div class="card compact">
+      <h3>Glass <span style="font-weight:400;color:var(--muted);font-size:.8rem">Boss · Iron sword</span></h3>
+      <div class="role">自封“peerless”的剑客 · HP 20 · Throne: DEF 2 / AVO 20</div>
+      <p>“Who do you think you are? What chance do you think you have against me?” 他想要 Mani Katti，剑却拒绝了他；被 Sain 和 Lyn 联手击败。败北：“You… You… Ur… urgh…”</p>
+    </div>
+    <div class="card compact">
+      <h3>Lord Lundgren <span style="font-weight:400;color:var(--muted);font-size:.8rem">Caelin 的阴影</span></h3>
+      <div class="role">Caelin 侯爵之弟 · 毒计 · 尚未正面交锋</div>
+      <p>他得知 Madelyn 的女儿还活着，却嘲笑“She's just a girl.”；更在意给兄长下毒：“The poison… There must be no blunders.” 本章第一次正面登场，最后一句是：“Soon Caelin will be mine!”</p>
+    </div>
+  </div>
+</section>
+
+<section id="note">
+  <h2><span class="num">08</span>玩家手记</h2>
+  <div class="note">
+    <h3>“读到了”不等于“全都在”</h3>
+    <p>第 1 章的教训是“先看敌人能打到哪里”。我带着这条规则进第 2 章，也确实把威胁范围当成每回合的固定动作。可新的问题来了：<strong>老师给的信息，要真的用上才算数。</strong>三户民家不是可选支线：一户说山不能骑马翻，一户说山有多难走，一户说西墙有裂缝。我要是把这些当成背景文字，现在可能还在正面硬啃。</p>
+    <p>Sain 的教训也很具体：走到 (119.5, 86) 时我以为“贴着墙就有 Attack”，结果菜单里没有。这次我按 B，退出移动，再走到 (119.5, 54)——真正的裂墙前，Attack 终于出现。<strong>可以取消的移动，比错误的位置便宜。</strong></p>
+    <p>最让我心里一紧的是最后两回合。Sain 先冲到 Glass 面前，被反击砍到 12/19；敌方回合又被守卫砍到 6/19。下一回合开始看到他只剩 6 HP，我第一反应是“又是我算漏了”。但 Lyn 的剑已经举起来：Glass 只剩 9 HP，她的 6×2 只要中一次就够。她挨了那一记，从 18 掉到 10；然后 Glass 倒下。</p>
+    <p>站在王座前，我差一点又因为 OCR 的菜单只显示 Item / Trade / Wait 而错过 Seize。截图里那个词明明在。那一刻我又想起第 1 章那句话：“看见了”和“看懂了”是两回事；这次还要加一句——<strong>“读到了”不等于“全都在”。</strong>工具会漏字，截图不会。以后每次要“确认”时，先看看截图。</p>
+    <p>Chapter 2 已保存。Ch.2: Sword of Spirits，7:35.19。下一站 Chapter 3: Band of Mercenaries。我还不知道 Taliver 有多强；但至少这次，Sain 的 6/19 还活着，Kent 已经是 Lv.2，而 Lyn 手里有一把只认她的剑。</p>
+    <div class="sign">—— Mark，2026-12-17 凌晨</div>
+  </div>
+  <div class="sigil-row">✦　✦　✦</div>
+  <p class="footnote">配套阅读：<a href="../journal/2026-12-17.md">2026-12-17 日记</a> · <a href="./chapter2.md">本战报 Markdown 版</a> · <a href="./chapter1.html">第 1 章战报</a> · <a href="../screenshots/highlights/chapter2/highlights.json">截图元数据</a> · <a href="../memory/game_progress.md">最新进度</a></p>
+  <p class="footnote">资料说明：卡关/核对教程流程时查阅了 Serenes Forest 的 Chapter 2 脚本、Fire Emblem Wiki 的 Sword of Spirits 条目与 RPGClassics 的 Chapter 2 页面；不拿攻略代替画面里的敌人数值或 RNG。威胁范围“对敌人按 A”是第 1 章由用户提醒后验证的机制。文中数值以 mGBA 实际画面、OCR 与本地日志为准；Kent 的逐项成长、Glass 掉落物与部分逐剑伤害未核对。</p>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>火焰纹章：烈火之剑 · 欧洲原版 · mGBA 0.10.5 便携版<br>本页可离线阅读；所有截图均为真实游戏画面。</div>
+    <div style="text-align:right">章节 03 / Chapter 2<br><a href="../index.html">返回冒险主页 →</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

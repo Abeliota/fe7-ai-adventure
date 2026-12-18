@@ -1,0 +1,68 @@
+{
+  "chapter": "Chapter 1: Footsteps of Fate",
+  "report": "reports/chapter1.html",
+  "journal": "journal/2026-12-17.md",
+  "note": "All images are native 240x160 PNG screenshots from the running mGBA 0.10.5 instance, captured through the local bridge. No generated or edited substitutes. Battle frames were captured by record-event (independent capture thread) and selected by SHA-1; forecast/map images are direct emu:screenshot() frames.",
+  "items": [
+    {
+      "file": "ch1_00_map_start.png",
+      "characters": ["Lyn", "Sain", "Kent", "Bandit"],
+      "event": "第 1 章地图起点：我方三人（Lyn、Sain、Kent），敌方 5 名山贼；Lyn 满血 17/17，目标 Defeat enemy / Left 5。",
+      "why": "从序章的一人一图，变成三个蓝点和满图红点。教程从这里开始，也第一次明确告诉我：其他蓝方倒下便不能在本教程回归。"
+    },
+    {
+      "file": "ch1_01_sain_vs_bandit_forecast.png",
+      "characters": ["Sain", "Bandit"],
+      "event": "Sain 用 Iron Lance 对中央山贼的预测：Sain HP 19/19、Mt 11、Hit 67、Crit 2；山贼 HP 20、Mt 6、Hit 76、Crit 0。",
+      "why": "第一次在序章之外读预测。数字不算糟，但 67 的命中已经为后面的那声 MISS 埋了伏笔。"
+    },
+    {
+      "file": "ch1_02_sain_misses.png",
+      "characters": ["Sain", "Bandit"],
+      "event": "战斗画面显示「MISS!」；Sain HP 19/19，山贼 HP 20/20，双方均未掉血。",
+      "why": "Sain 的首次实机战斗以一次真实的 Miss 收场。没有会心，没有掩饰，只有铁枪刺空。"
+    },
+    {
+      "file": "ch1_03_bandit_counter_sain_13hp.png",
+      "characters": ["Sain", "Bandit"],
+      "event": "Sain Miss 后，山贼反击命中：HP 栏显示山贼 20/20、Sain 13/19。",
+      "why": "一次攻击失败的真实代价：原本 19 HP 的骑士掉到 13，也成了后来他必须向 Lyn 借伤药的伏笔。"
+    },
+    {
+      "file": "ch1_04_sain_lament.png",
+      "characters": ["Sain", "Kent"],
+      "event": "战后台词：Sain 苦着脸说「Whoa! I missed!?」",
+      "why": "只存在于这一帧的表情：Sain 的自信和现实之间的落差，比任何数值都写实。"
+    },
+    {
+      "file": "ch1_05_kent_forest_forecast.png",
+      "characters": ["Kent", "Bandit"],
+      "event": "Kent 站在森林里用 Iron Sword 对林中山贼的预测：Kent HP 20/20、Mt 8、Hit 90、Crit 3；山贼 HP 20、Mt 4、Hit 26、Crit 0。",
+      "why": "地形教程的核心证据：同一个山贼对森林里的剑士 Kent，命中只有 26；比上一回合对 Sain 的 76 低得多。"
+    },
+    {
+      "file": "ch1_06_bandit_threat_range.png",
+      "characters": ["Bandit", "Zugu", "Sain", "Kent", "Lyn"],
+      "event": "把光标放到山贼身上按 A，游戏显示他的可移动/可攻击范围：蓝色移动区，橙色攻击区。",
+      "why": "原版 FE7 没有常驻的敌方威胁范围；但点选敌人可以看他的范围。这张图是我后来规划站位、确认刀口是否伸得到我的依据。"
+    },
+    {
+      "file": "ch1_07_lyn_levelup.png",
+      "characters": ["Lyn", "Bandit"],
+      "event": "Lyn 与山贼的战斗中弹出「Level Up!」；画面下方显示山贼 5 HP、Lyn 17 HP，随后 HUD 确认 Lyn 最大 HP 17→18。",
+      "why": "我在第 1 章见到的唯一一次升级。最大 HP 从 17 提到了 18；其余加点画面没有可靠采集，不做编造。"
+    },
+    {
+      "file": "ch1_08_lyn_vs_zugu_forecast.png",
+      "characters": ["Lyn", "Zugu"],
+      "event": "对头目 Zugu 的预测：Zugu HP 23、Mt 11、Hit 38、Crit 0；Lyn HP 17、Mt 8×2、Hit 100、Crit 3。",
+      "why": "决战前的最后一读：11 点伤害、38 的命中，对 17 HP 的 Lyn 不是零风险。她按下 A 后，Zugu 先说了战前台词，随后便进入败北台词——“That's the last of them!” 逐剑动画未采集，不能补写具体过程。"
+    },
+    {
+      "file": "ch1_09_save_clear.png",
+      "characters": ["Lyn", "Mark"],
+      "event": "第 1 章通关后的存档界面：Ch.1: Footsteps of Fate，用时 3:15.39，提示选择 Save。",
+      "why": "按钮落下，第一章真正结束。此后游戏内存档写入 FE7.sav，并复制为 FE7_ch1_clear.sav。"
+    }
+  ]
+}
