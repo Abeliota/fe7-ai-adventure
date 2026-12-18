@@ -201,3 +201,14 @@
 - **每次攻击前看预测**：确认己方伤害、命中与敌方反击伤害后再按 A；低伤害或高反击风险就按 B 取消。
 - **时间魔法只计阵亡回档**：Ch8 2/5（Kent、Serra）、Ch9 2/5（Erk、Florina）、Ch10 1/5（Lucius 阵亡后读回 Turn 13 中段）。悔棋（预防性回退、菜单误触读回、探路）不计；Ch10 还剩 4 次。
 - **不把阶段汇报当停止点**：没有真正阻塞就继续操作；每次长操作后保存检查点，但不因此中断通关。
+
+
+### Chapter 10 雨战与 Boss 要点（来自 wiki 攻略核对）
+
+- 本章从 Turn 31 起进入持续降雨：**平原地形成本变为 2**，Pegasus 所有地形成本2，Cavalier 平原成本3；只有房屋与桥格不增加成本。这解释了 Turn 37–43 许多“走一格/走两格”的移动失败——不是格不可达，而是雨中移动力被砍半。
+- 攻略指出：想快速通关可让 Florina/Kent/Sain 等把单位 Rescue drop 到山南，再让 Florina 接 Lyn 到 Boss 附近；但会错过村庄的 Energy Ring。
+- **Boss Lundgren**：General Lv5，HP35，Def14，Res7，Mov5，不移动，站在 (2,16) 的 Seize gate 上；带 Silver lance + Javelin。
+- **Wallace 用 Iron axe 对 Lundgren 约 9 伤害/回合，Lundgren Silver lance 对 Wallace 约 8 伤害**；Wallace 是目前最可靠的主攻手（需要 Serra 或 Vulnerary 维持血量）。
+- 魔法：Lucius（Light，可双击）或 Erk（Fire）可对 Boss 做远程 chip；但注意 Javelin 反击与必杀。
+- 让 Lyn 击杀 Boss 在剧情上有意义但难度高：她通常被 Silver lance 秒杀；更稳的是 Wallace 击杀 Boss，再由 Lyn 站上 (2,16) Seize。
+- 我方实际位置 Turn43：Wallace(15,8)22/34、Lyn(16,6)19/23、Serra(16,4)17/18；Boss 在左下 (2,16)，Flux 法师在 (15,12)，(9,10)18，(2,17)19。
