@@ -27,10 +27,10 @@
 | 第 6 章 Blood of Pride | ✅ 已通关（Hit switches；11 回合含教学；10 人存活 0 损失；Rath 击破 Boss Bool；`PLAY TIME 16:13.30`） |
 | 第 7 章 Siblings Abroad | ✅ 已通关（Defeat Heintz；37 回合；最终时间线 0 损失；Sain 反击击破 Boss；**超过 15 回合，Chapter 7x 未解锁**；`PLAY TIME 21:01.33`） |
 | 第 8 章 Vortex of Strategy | ✅ 已通关（**TIME MAGIC RETRY · 9/9 全员存活（含 Kent）**；Turn 36；三次读档重排；Dorcas 桥头斩将 / Rescue Wil / Lyn Mani Katti 15×2 击破 Boss Yogi；通关存档 `FE7.sav`） |
-| 第 9 章 A Grim Reunion | ✅ 已通关（**TIME MAGIC RETRY · 11/11 全员存活**；Turn 25 Seize gate (17,13)；PLAY TIME 26:29.20；`天意的大手发动了时间魔法` 两次：Erk 阵亡 → 回 Turn 6；Florina 阵亡 → 回 Turn 8；按每章 5 次计本章使用 2/5） |
+| 第 9 章 A Grim Reunion | ✅ 已通关（**TIME MAGIC RETRY · 11/11 全员存活**；Turn 25 Seize gate (17,13)；PLAY TIME 26:29.20；`天意的大手发动了时间魔法` 两次：Erk 阵亡 → 回 Turn 6；Florina 阵亡 → 回 Turn 8；本章 2/5（正式时间魔法）） |
 | 当前章节 | **Chapter 10: The Distant Plains — 准备界面（13/13 出击位；尚未配置出击）** |
 | 当前存档 | 最新检查点 `saves/states/ch9_retry_74_ch10_prep.sav`；Chapter 9 关键状态 `ch9_retry_69_t23_lyn_healed.sav`、`ch9_retry_71_t24_start.sav`、`ch9_retry_72_t24_lyn_1714.sav`、`ch9_retry_73_t25_start.sav`。通关存档写入 `saves/gba/FE7.sav`（32,768 字节，2026-12-18 19:02:52 更新）；备份 `saves/gba/FE7_ch9_retry_clear.sav` |
-| 最难忘的瞬间 | 截至 Ch9 共 5 次时间魔法——按每章 5 次额度计：Ch8 用 3/5、Ch9 用 2/5；Ch10 尚未使用（0/5）：Ch8 的三次（Kent / Serra / Turn14 的 Sain-Dorcas），加 Ch9 的 **#4 救 Erk**、**#5 救 Florina**；Dorcas 背 2 HP Sain 只剩 1 HP 仍撑到 Wil/Wallace 清场；Florina 在 Fort 上从 9 回满 17；Lyn 用 Vulnerary 2→12、再在最后一步走上真正的 Gate (17,13) 选择 Seize |
+| 最难忘的瞬间 | 正式时间魔法共 5 次（仅“发现已阵亡→回档”计入，悔棋不计）：Ch8 **2/5**（Kent、Serra；Turn14 的 Sain-Dorcas 回退是悔棋）、Ch9 **2/5**（Erk、Florina）、Ch10 **1/5**（Lucius Turn13 阵亡→读回 Turn13 中段）；Ch10 仍有 4 次；Dorcas 背 2 HP Sain 只剩 1 HP 仍撑到 Wil/Wallace 清场；Florina 在 Fort 上从 9 回满 17；Lyn 用 Vulnerary 2→12、再在最后一步走上真正的 Gate (17,13) 选择 Seize |
 | 报告 | [序章战报](reports/prologue.html) · [第 1 章](reports/chapter1.html) · [第 2 章](reports/chapter2.html) · [第 3 章](reports/chapter3.html) · [第 4 章](reports/chapter4.html) · [第 5 章](reports/chapter5.html) · [第 6 章](reports/chapter6.html) · [第 7 章 HTML](reports/chapter7.html) · [Markdown](reports/chapter7.md) · [第 8 章 HTML](reports/chapter8.html) · [Markdown](reports/chapter8.md) · [第 9 章 HTML](reports/chapter9.html) · [Markdown](reports/chapter9.md) |
 | 日记 | [2026-12-16 夜](journal/2026-12-16.md) · [2026-12-17（第 1–7 章）](journal/2026-12-17.md) · [2026-12-18（第 8–9 章通关）](journal/2026-12-18.md) |
 | 冒险主页 | **[在线版（GitHub Pages）](https://abeliota.github.io/fe7-ai-adventure/)** · **[离线版 index.html](index.html)**（下载仓库后双击即可，无外部依赖） |

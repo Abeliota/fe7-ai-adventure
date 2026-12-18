@@ -3,7 +3,7 @@
 > **结果：Turn 25，Lyn 在 (17,13) 的 Gate 上选择 Seize，Chapter 9 通关。**
 > **11 / 11 全部存活：Lyn、Sain、Kent、Florina、Wil、Dorcas、Erk、Serra、Rath、Matthew、Wallace。**
 > PLAY TIME 26:29.20；通关存档写入 `saves/gba/FE7.sav`，备份 `saves/gba/FE7_ch9_retry_clear.sav`。
-> 时间魔法：**每章 5 次读档额度**。Chapter 8 使用 3/5；Chapter 9 使用 2/5；Chapter 10 仍有全新 5 次可用。两章合计 5 次，但不是全局上限。
+> 时间魔法：**每章 5 次读档额度**。Chapter 8 使用 **2/5**（Kent、Serra；Turn14 的 Sain-Dorcas 回退是悔棋，不计）；Chapter 9 使用 **2/5**（Erk、Florina）；Chapter 10 另有 5 次（后于 Turn13 因 Lucius 阵亡用掉 1 次）。仅“发现已阵亡→回档”计入时间魔法。
 
 ## 一、雾起时，十一人站在桥前
 
@@ -40,7 +40,7 @@ Turn 6 中段，Sain 只剩 2 HP，Dorcas 在 (3,5) 用 Rescue 把他背起；�
 
 > **Erk HP 0/18，阵亡。**
 
-雾里安静得能听见自己的心跳。**第 4 次，天意的大手拨动了时间。**
+雾里安静得能听见自己的心跳。**第 3 次正式时间魔法，天意的大手拨动了时间。**
 
 我们回到 `ch9_retry_18_t6_sain_rescued.sav`。这一次不让 Erk 留在原地攻击，而是从 (1,10) **退到 (0,10)** Wait。那场原本会从雾里补上来的攻击，没有再追上他。然后 Florina+Kent 先飞到 (2,9)，Lyn+Serra 退到 (3,10)，再用地图菜单的 End 结束回合。Erk 的火焰少了一次输出，但我们买回了一条命。
 
@@ -56,7 +56,7 @@ Turn 8 开始后，Dorcas 背着 Sain 退到 (1,6)；但第二天清晨，雾里
 > “Florina!”
 > “Lyn, I'm sorry. I can't go on. Take care of her! Get her to safety.”
 
-**Florina 在 (2,9) 倒下了，Kent 被摔落在原地。** 时间魔法次数此时只剩最后一次。我们读回 `ch9_retry_30_t8_dorcas_safe.sav`，这一次先让 **Florina 背着 Kent 飞回 (0,10)**，远离从雾里扑到 (2,9) 的骑兵，再结束回合。**第 5 次，也是最后一次，天意的大手发动了时间魔法。**
+**Florina 在 (2,9) 倒下了，Kent 被摔落在原地。** 我们读回 `ch9_retry_30_t8_dorcas_safe.sav`，这一次先让 **Florina 背着 Kent 飞回 (0,10)**，远离从雾里扑到 (2,9) 的骑兵，再结束回合。**第 4 次正式时间魔法，天意的大手发动了时间魔法。**
 
 Turn 9 的地图亮起时，11 个人都在，但 Dorcas 只剩 **1 / 31 HP**，仍背着 **2 HP 的 Sain**，而 (2,7) 的 18 HP 弓兵就在他右边，另一个 (3,6) 的 18 HP 弓兵也在附近。Chapter 9 的两次时间魔法至此用完（按每章 5 次额度计，本章还剩 3 次）；但已付出的代价太重，我们不再轻易回档。
 
@@ -114,17 +114,17 @@ Turn 24，Lyn 从 (15,11) 绕到了 (17,14)；(16,11) 的墙与 (16,12)、(17,12
 | Florina | (14,11) | 10/17 | 78 | 存活；曾回满 17/17 |
 | Wil | (3,8) | 14/23 | 32 | 存活 |
 | Dorcas | (1,6) | 11/31 | 50 | 存活；最低 1 HP |
-| Erk | (2,10) | 8/18 | 24 | 存活；第 4 次时间魔法救回 |
+| Erk | (2,10) | 8/18 | 24 | 存活；第 3 次正式时间魔法救回 |
 | Serra | (15,11) | 8/17 | 80 | 存活；被 Lyn 背着 |
 | Rath | (1,7) | 26/26 | 33 | 存活 |
 | Matthew | (8,8) | 18/18 | 11 | 存活；击杀 (2,10)/(7,10) |
 | Wallace | (3,6) | 30/34 | 7 | 存活；General，Mt22×2 Hit100 击杀 (3,7) |
 
 - **最终时间线：11 / 11 存活，0 阵亡。**
-- **时间魔法：每章 5 次额度。Chapter 8 使用 3/5；Chapter 9 使用 2/5（两章合计 5 次，不是全局额度）。Chapter 10 仍有 5 次可用。**
+- **正式时间魔法：仅“发现已阵亡→回档”计入，悔棋不计；每章 5 次额度。Chapter 8 使用 2/5（Kent、Serra；Turn14 的 Sain-Dorcas 回退是悔棋，不计）；Chapter 9 使用 2/5（Erk、Florina）。**
   - Chapter 8：三次（Kent / Serra / Sain-Dorcas 的 Turn 14）；
-  - Chapter 9 第 1 次（全局第 4 次）：Turn 6，Erk 被敌方阶段击倒 → 回到 `ch9_retry_18_t6_sain_rescued.sav`，改让 Erk 退到 (0,10)；
-  - Chapter 9 第 2 次（全局第 5 次）：Turn 8，Florina 被骑兵击倒 → 回到 `ch9_retry_30_t8_dorcas_safe.sav`，改让 Florina+Kent 飞回 (0,10)。
+  - Chapter 9 第 1 次（全局第 3 次）：Turn 6，Erk 被敌方阶段击倒 → 回到 `ch9_retry_18_t6_sain_rescued.sav`，改让 Erk 退到 (0,10)；
+  - Chapter 9 第 2 次（全局第 4 次）：Turn 8，Florina 被骑兵击倒 → 回到 `ch9_retry_30_t8_dorcas_safe.sav`，改让 Florina+Kent 飞回 (0,10)。
 - 此外，为了侦察地形与纠正菜单误触，我们也数次在同一回合内回退（如 Vor 5→7-6/7-5 的堡垒确认、菜单 Trade 误触后读回中段）。这些**不是挽回阵亡的时间魔法**，但同样是这条时间线里真实发生过的“拨回指针”。
 
 ## 九、这一次学会的事

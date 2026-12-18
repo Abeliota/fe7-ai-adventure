@@ -259,7 +259,7 @@
 
 - **Chapter 9: A Grim Reunion — CLEAR WITH 11/11 ALIVE**：**Turn 25，Seize gate (17,13)**，PLAY TIME **26:29.20**。全员：Lyn、Sain、Kent、Florina、Wil、Dorcas、Erk、Serra、Rath、Matthew、**Wallace（General）**。
 - **最终手**：Lyn 从 (17,14) 上到 Gate (17,13)，菜单出现 **Seize**，按 A；过场“General Eagler has been defeated.” → 存档界面 Ch. 9 → Chapter 10: The Distant Plains 准备界面（13/13）。
-- **时间魔法（每章 5 次额度）**：Chapter 8 使用 **3/5**，Chapter 9 使用 **2/5**；两章合计 5 次，但 Ch10 仍有全新 **5 次** 可用：
+- **正式时间魔法（仅阵亡回档计入；悔棋不计，每章 5 次）**：Chapter 8 **2/5**（Kent、Serra）、Chapter 9 **2/5**（Erk、Florina）、Chapter 10 **1/5**（Lucius 于 Turn13 敌方阶段阵亡 → 回 `ch10_retry_30_t13_lyn102.sav`，先让 Serra 治疗他）；Chapter 10 仍有 4 次：
   - **#4 Turn 6**：Erk 在 (1,10) 打掉 (1,11) 后，因连按 A 跳过对白/敌方阶段而阵亡 → 回 `ch9_retry_18_t6_sain_rescued.sav`，改让 Erk 退 (0,10) Wait。
   - **#5 Turn 8**：Florina 在 (2,9) 被骑兵击倒（“Aaaiieee!!!! / Florina!”）→ 回 `ch9_retry_30_t8_dorcas_safe.sav`，改让 Florina 背 Kent 飞回 (0,10)；Turn 9 全员存活但 Dorcas 仅 1 HP、仍背 2 HP 的 Sain。
 - **关键节点**：
