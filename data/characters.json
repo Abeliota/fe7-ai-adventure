@@ -514,7 +514,7 @@
       ],
       "biography_zh": "费雷的豪爽战士；斧系高伤，Lv3，血厚。",
       "current_status": "active",
-      "status_note_zh": "Turn12 起点：Lv3 HP6/30 EXP51，位于(21,7)；被(20,7)HP8与(21,6)HP21海盗夹住，极危，必须先撤离/清敌。",
+      "status_note_zh": "Turn12 中途：Lv3 HP6/30 EXP51，仍在(21,7)未撤离、本回合尚未行动；就近(21,6)HP4与(20,7)HP8海盗。",
       "ai_evaluation_zh": "Ch12 因站位过深阵亡回档，被罗文 Rescue 救回；斧系输出在 Ch14 的骑兵/枪兵面前有相克价值。",
       "development_zh": "Lv3 HP6/30 EXP51；Turn11敌方阶段被两海盗重创（HP24→6）。虽然EXP增到51，但必须避免继续在前线单独承伤。",
       "snapshots": [
@@ -970,10 +970,30 @@
       ],
       "biography_zh": "琳篇早期加入的战士；忠厚可靠，斧系输出。",
       "current_status": "active",
-      "status_note_zh": "Turn7 起点：Lv7 HP24/32 EXP11；Turn4 在(22,7)击杀(21,7)骑兵并升级。",
+      "status_note_zh": "Turn12 中途：Lv7 HP14/32 EXP20，位于(22,6)已行动；Steel axe 命中(21,6)海盗至HP4，自身受10伤。",
       "ai_evaluation_zh": "Lv6，高 HP；Ch12 收掉最后的铁弓敌人，Ch13 多次清杂；是队伍稳定前排。",
       "development_zh": "Lv7 HP24/32 EXP11；已从Lv6升到Lv7（HP上限+1到32），是东侧近战主力。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 12,
+          "label_zh": "第14章 Turn12 中途（HP14/32，攻击(21,6)后）",
+          "hp": 14,
+          "max_hp": 32,
+          "level": 7,
+          "exp": 20,
+          "pos": [
+            22,
+            6
+          ],
+          "equipment": [
+            "Steel axe",
+            "Iron axe"
+          ],
+          "source": "mGBA实时游玩：Turn12中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T05:08:47+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 7,
