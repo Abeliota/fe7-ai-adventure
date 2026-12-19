@@ -271,7 +271,7 @@
       "trigger_event_id": "tm-ch14-03",
       "rollback_turn": 13,
       "rollback_checkpoint": "saves/states/ch14_28_t13_start.sav",
-      "summary_zh": "第四次实际线：Turn20马库斯击破Boss艾利克（晋升Lv4 HP15/33 EXP20），敌2→1（HUD Left1）；剩余(9,14)HP18；Turn20敌方阶段无伤，全员11存活进入Turn21；Lowen南移尝试未成功。",
+      "summary_zh": "第四次实际线：Boss艾利克已击破；Turn21 Lowen带蕾贝卡南下到(11,10)，敌方阶段无伤，全员11存活进入Turn22，仅余(9,14)HP18（HUD Left1）。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }

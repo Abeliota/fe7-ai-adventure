@@ -397,10 +397,30 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "Turn17 起点：Lv8 HP22/29 EXP69，位于(12,4)，未行动，仍背蕾贝卡；Turn16向西推进到12,4。",
+      "status_note_zh": "Turn22 起点：Lv8 HP22/29 EXP69，位于(11,10)，未行动，仍背蕾贝卡；Turn21南下7格接近最后敌人(9,14)。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 22,
+          "label_zh": "第14章 Turn22 起点（HP22/29，EXP69，位于11,10）",
+          "hp": 22,
+          "max_hp": 29,
+          "level": 8,
+          "exp": 69,
+          "pos": [
+            11,
+            10
+          ],
+          "equipment": [
+            "Iron sword",
+            "Javelin"
+          ],
+          "source": "mGBA实时游玩：Turn22起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T07:15:02+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 17,
