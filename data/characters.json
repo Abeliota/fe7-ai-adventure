@@ -126,10 +126,30 @@
       ],
       "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
       "current_status": "active",
-      "status_note_zh": "Turn14 起点：Lv3 HP20/32 EXP29，位于(14,2)，未行动；Turn13重排Steel sword(Hit100)击杀(14,3)HP1海盗。",
+      "status_note_zh": "Turn15 起点：Lv3 HP32/32满血 EXP29，位于(14,2)，未行动；Turn14由塞拉Heal从20补满。",
       "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
       "development_zh": "Lv3 HP27/32 EXP10；高等级圣骑士继续承担清场与护卫；Turn3 击杀弓箭手。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 15,
+          "label_zh": "第14章 Turn15 起点（HP32/32满血，EXP29）",
+          "hp": 32,
+          "max_hp": 32,
+          "level": 3,
+          "exp": 29,
+          "pos": [
+            14,
+            2
+          ],
+          "equipment": [
+            "Steel sword",
+            "Steel lance"
+          ],
+          "source": "mGBA实时游玩：Turn15起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T06:27:24+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 14,
@@ -317,10 +337,30 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "Turn14 起点：Lv8 HP22/29 EXP44，位于(16,4)，仍背蕾贝卡；Turn13 Iron sword命中弓手HP20→8。",
+      "status_note_zh": "Turn15 起点：Lv8 HP22/29 EXP69，位于(15,4)，未行动，仍背蕾贝卡；Turn14 Iron sword击破(15,5)HP8弓手。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 15,
+          "label_zh": "第14章 Turn15 起点（HP22/29，EXP69，位于15,4）",
+          "hp": 22,
+          "max_hp": 29,
+          "level": 8,
+          "exp": 69,
+          "pos": [
+            15,
+            4
+          ],
+          "equipment": [
+            "Iron sword",
+            "Javelin"
+          ],
+          "source": "mGBA实时游玩：Turn15起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T06:27:24+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 13,
@@ -920,10 +960,30 @@
       ],
       "biography_zh": "琳篇加入的修女，性格活泼；治疗是队伍的命脉。",
       "current_status": "active",
-      "status_note_zh": "Turn14 起点：Lv1 HP8/17 EXP71，位于(15,3)，未行动；Turn13重排用Vulnerary自疗到17，扛住弓手一击后剩8；需优先保护/治疗。",
+      "status_note_zh": "Turn15 起点：Lv1 HP8/17 EXP82，位于(14,3)，未行动；Turn14 Heal马库斯后EXP82。",
       "ai_evaluation_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
       "development_zh": "Lv1 HP8/17 EXP71；Turn13旧线HP8阵亡→正式回档；重排使用Vulnerary自疗HP8→17，扛弓手一击后HP8进入Turn14。已三次/四次治疗队友（累计EXP）。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 15,
+          "label_zh": "第14章 Turn15 起点（HP8/17，EXP82，位于14,3）",
+          "hp": 8,
+          "max_hp": 17,
+          "level": 1,
+          "exp": 82,
+          "pos": [
+            14,
+            3
+          ],
+          "equipment": [
+            "Heal",
+            "Vulnerary"
+          ],
+          "source": "mGBA实时游玩：Turn15起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T06:27:24+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 14,

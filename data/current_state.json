@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T062153-ch14t14start",
-  "updated_at": "2026-12-20T06:21:53+08:00",
-  "observed_at": "2026-12-20T06:21:53+08:00",
+  "id": "state-2026-12-20T062724-ch14t15start",
+  "updated_at": "2026-12-20T06:27:24+08:00",
+  "observed_at": "2026-12-20T06:27:24+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · Turn14 起点（全员11存活；敌6，HUD Left6；塞拉HP8、巴特尔HP6、多尔克斯HP14），等待继续",
+  "status_label": "暂停游玩 · Turn15 起点（全员11存活；敌5，HUD Left5；塞拉HP8、巴特尔HP6、多尔克斯HP14），等待继续",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch14_34_t14_start.sav",
+  "source": "mGBA live observation + saves/states/ch14_36_t15_start.sav",
   "chapter_id": "ch14",
   "chapter_title_zh": "第14章 蠢动者们",
   "story": "艾利乌德篇",
-  "turn": 14,
+  "turn": 15,
   "phase": "player_phase_start",
   "objective_zh": "敌全灭（击败所有敌方单位）",
-  "progress_zh": "Turn13结束时（此前已推进到艾利乌德前移(18,1)、赫克托尔(20,1)、罗文(16,4)HP22 EXP44、马库斯HP16、塞拉HP8）结束回合，敌方阶段塞拉HP8/17被击杀（Pirate对Serra），同时Lahus铁弓射Eliwood HP18→12；发现塞拉阵亡后，按规则正式回档到 Turn13 起点 ch14_28_t13_start.sav（第14章正式时间魔法2→3/5，全局12→13），新时间线 ch14-retry-03。重排线：① 塞拉使用 Vulnerary 自疗 HP8→17/17，位置(15,3)，Vulnerary 3→2，EXP70，已行动；② 马库斯改用 Steel sword 攻击(14,3)HP1 Pirate，Hit100必中击杀，EXP27→29、HP20/32，已行动；HUD 7→6；③ 罗文带蕾贝卡从(18,1)机动到(16,4)，Iron sword 命中(15,4)弓手HP20→8，HP22/29、EXP36→44，已行动；④ 结束Turn13。Turn13敌方阶段：弓手(15,4)攻击塞拉，塞拉HP17→8/17、EXP70→71，存活；弓手移到(15,5)HP8；其他敌未近身。进入Turn14，全员11存活，敌6（HUD Left6）：Boss(3,7)HP28、(3,4)HP18、(4,6)HP22、(15,5)HP8弓手、(4,8)HP21、(9,14)HP18。Turn14全员可行动；塞拉HP8、巴特尔HP6、多尔克斯HP14、马库斯HP20/32、罗文HP22/29仍背蕾贝卡。第14章尚未通关。",
-  "recovery_point": "saves/states/ch14_34_t14_start.sav",
-  "recovery_point_description": "Turn14 起点保存的 mGBA 检查点（2026-12-20 06:20:58；全员11存活，敌6，HUD Left6；塞拉HP8/17 EXP71位于(15,3)；马库斯HP20/32 EXP29在(14,2)；罗文HP22/29 EXP44带蕾贝卡在(16,4)；弓手HP8在(15,5)）。",
-  "previous_stable_checkpoint": "saves/states/ch14_33_t13_preend.sav",
+  "progress_zh": "Turn14：① 罗文带蕾贝卡从(16,4)左移到(15,4)，以Iron sword攻击(15,5)HP8弓手：预测Hit92、伤害12；实际命中击杀，敌HP8→0，罗文HP22/29、EXP44→69（+25），已行动；HUD 6→5。② 塞拉HP8从(15,3)左移到(14,3)，对马库斯施放Heal：马库斯HP20→32/32满血，塞拉EXP71→82，已行动（HP8/17未自疗，仍在安全位置）。③ 结束Turn14；敌方阶段剩余5敌均未接近/未造成伤害。进入Turn15，全员11存活，敌5（HUD Left5）：Boss(3,7)HP28、(3,4)HP18、(4,6)HP22、(4,8)HP21、(9,14)HP18。Turn15全员可行动；塞拉HP8、巴特尔HP6、多尔克斯HP14、马库斯HP32/32、罗文HP22/29 EXP69仍背蕾贝卡在(15,4)。正式时间魔法仍3/5（全局13）。",
+  "recovery_point": "saves/states/ch14_36_t15_start.sav",
+  "recovery_point_description": "Turn15 起点保存的 mGBA 检查点（2026-12-20 06:26:58；全员11存活，敌5，HUD Left5；马库斯HP32/32满血EXP29在(14,2)；罗文HP22/29 EXP69带蕾贝卡在(15,4)；塞拉HP8/17 EXP82在(14,3)；无近身敌人）。",
+  "previous_stable_checkpoint": "saves/states/ch14_35_t14_mid.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -40,7 +40,7 @@
         14,
         2
       ],
-      "hp": 20,
+      "hp": 32,
       "max_hp": 32,
       "level": 3,
       "exp": 29,
@@ -50,20 +50,20 @@
       "character_id": "lowen",
       "name_zh": "罗文",
       "pos": [
-        16,
+        15,
         4
       ],
       "hp": 22,
       "max_hp": 29,
       "level": 8,
-      "exp": 44,
+      "exp": 69,
       "acted": false
     },
     {
       "character_id": "rebecca",
       "name_zh": "蕾贝卡",
       "pos": [
-        16,
+        15,
         4
       ],
       "hp": 17,
@@ -115,13 +115,13 @@
       "character_id": "serra",
       "name_zh": "塞拉",
       "pos": [
-        15,
+        14,
         3
       ],
       "hp": 8,
       "max_hp": 17,
       "level": 1,
-      "exp": 71,
+      "exp": 82,
       "acted": false
     },
     {
@@ -164,7 +164,7 @@
       "acted": false
     }
   ],
-  "enemies_remaining": 6,
+  "enemies_remaining": 5,
   "enemy_boss": {
     "character_id": "erik",
     "name_zh": "艾利库",
@@ -191,11 +191,6 @@
       22
     ],
     [
-      15,
-      5,
-      8
-    ],
-    [
       4,
       8,
       21
@@ -207,34 +202,32 @@
     ]
   ],
   "next_actions_zh": [
-    "从 recovery_point 恢复（Turn14起点；全员可行动；敌6；塞拉HP8、巴特尔HP6、多尔克斯HP14）",
-    "优先处理(15,5)HP8弓手：罗文/马库斯/塞拉等在位；塞拉HP8要紧，可先治疗她或让她后撤到安全格。",
-    "给塞拉/巴特尔/多尔克斯治疗；马库斯HP20/32；罗文满血带蕾贝卡在16,4。",
-    "之后向西推进Boss(3,7)HP28及其余残敌，目标敌全灭。"
+    "从 recovery_point 恢复（Turn15起点；全员可行动；敌5，HUD Left5；无近身敌人）",
+    "优先治疗/保护：塞拉HP8、巴特尔HP6、多尔克斯HP14；可让塞拉先自疗或后撤，再给巴特尔/多尔克斯治疗。",
+    "向西推进：Boss(3,7)HP28、(3,4)HP18、(4,6)HP22、(4,8)HP21，以及南侧(9,14)HP18；目标敌全灭。",
+    "罗文/蕾贝卡、马库斯/赫克托尔/艾利乌德/奥斯温/疾/马修均可行动；不要冒进到弓手/远程射程。"
   ],
   "uncertainties": [
-    "正式时间魔法：Turn13敌方阶段塞拉HP8被击杀后回档到Turn13起点（tm-ch14-03，第14章3/5，全局13）；旧线ch14-retry-02保留为abandoned；当前线ch14-retry-03。",
-    "Turn13敌方阶段：弓手攻击塞拉，HP17→8/17、EXP70→71，存活；弓手从(15,4)移到(15,5)HP8；Eliwood在旧线受伤但重排线未受伤，当前HP18/18。",
-    "Turn14起点全员可行动；塞拉HP8在(15,3)紧邻(15,5)弓手（横距2?），巴特尔HP6(21,7)、多尔克斯HP14(22,6)、马库斯HP20/32(14,2)、罗文HP22/29(16,4)背蕾贝卡。",
-    "马库斯三回合前用Steel lance对(14,3)未命中，重排后改Steel sword(Hit100)击杀；此为RNG/行动顺序改变后的实际结果。",
-    "第14章尚未通关；未来增援/奖励未知。"
+    "Turn14：罗文在(15,4)击杀(15,5)HP8弓手（EXP44→69，HUD6→5）；塞拉在(14,3)Heal马库斯HP20→32（EXP71→82）。",
+    "Turn14敌方阶段剩余5敌均未接近，无伤害；Turn15起点全员11存活、全员可行动。",
+    "塞拉HP8/17 EXP82在(14,3)，巴特尔HP6/30 EXP86在(21,7)，多尔克斯HP14/32 EXP20在(22,6)；仍需治疗/保护。",
+    "马库斯HP32/32满血EXP29在(14,2)；罗文HP22/29 EXP69带蕾贝卡在(15,4)；赫克托尔HP20(23,1)、艾利乌德HP18(20,2)、奥森HP28(18,3)、疾HP16(21,5)、马修HP18(21,2)。",
+    "第14章尚未通关；正式时间魔法第14章3/5、全局13，无新增。"
   ],
   "evidence": [
-    "saves/states/ch14_34_t14_start.sav",
-    "screenshots/observations/ch14_t13_death_dialogue.png",
-    "saves/states/ch14_33_t13_preend.sav",
-    "saves/states/ch14_28_t13_start.sav",
-    "screenshots/observations/ch14_t13_marcus_sword_forecast.png"
+    "saves/states/ch14_36_t15_start.sav",
+    "saves/states/ch14_35_t14_mid.sav",
+    "screenshots/observations/ch14_t14_lowen_forecast2.png"
   ],
   "notes": [
-    "2026-12-20 凌晨：Turn13敌方阶段塞拉阵亡→正式回档至Turn13起点（ch14 3/5，全局13）；重排线塞拉用Vulnerary回到HP17，马库斯Steel sword杀(14,3)HP1海盗，罗文Iron sword命中弓手HP20→8；敌方阶段弓手把塞拉射到HP8，全员11存活进入Turn14；敌6；新恢复点ch14_34_t14_start.sav。",
-    "第14章尚未通关；未改ROM、未用金手指；重排线动作均来自mGBA实时输入+只读内存。"
+    "2026-12-20 凌晨继续：Turn14罗文击杀(15,5)HP8弓手（EXP69，敌6→5），塞拉Heal马库斯HP20→32（EXP82）；敌方阶段无伤，全员11存活进入Turn15，敌5；新恢复点ch14_36_t15_start.sav；正式时间魔法仍3/5（全局13）。",
+    "第14章尚未通关；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "94a22b70ac200a10b4400a1510badaf4a5cc1a38ee4c9db44f71293555034d17",
-  "enemy_scanned_count": 6,
-  "enemy_inferred_remaining": 6,
-  "enemy_hud_left_ocr": 6,
-  "enemy_count_note_zh": "HUD Left6与只读单位槽红方6一致；含Boss艾利克(3,7)HP28、弓手HP8在(15,5)。此前(14,3)HP1海盗已在Turn13重排被马库斯击杀；绿色NPC艾尔克已HP0、槽75异常值不计。",
+  "recovery_point_sha256": "2a86f170496d95854ce4fc8201687c3c24edfc5e989a854719e3f29d8de972ac",
+  "enemy_scanned_count": 5,
+  "enemy_inferred_remaining": 5,
+  "enemy_hud_left_ocr": 5,
+  "enemy_count_note_zh": "HUD Left5与只读单位槽红方5一致；含Boss艾利克(3,7)HP28；原(15,5)HP8弓手已由罗文在Turn14击破。绿色NPC艾尔克已HP0、槽75异常值不计。",
   "recovery_timeline_id": "ch14-retry-03",
   "timeline_id": "ch14-retry-03"
 }
