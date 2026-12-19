@@ -17,7 +17,7 @@
       ],
       "biography_zh": "费雷侯爵艾尔巴特之子，为寻找失踪的父亲踏上旅程；队伍的核心与压制点。",
       "current_status": "active",
-      "status_note_zh": "第14章通关：Lv1 HP18/18 EXP0；第15章开场位于(3,0)，可行动。",
+      "status_note_zh": "第15章 Turn1 起点：Lv1 HP18/18 EXP0，位于(3,3)，未行动；目标Seize gate。",
       "ai_evaluation_zh": "低等级但必须保命；用细剑对骑兵/重甲特效创造补刀机会。",
       "development_zh": "还在成长期；与马库斯、罗文等老骑士的等级差明显，后续要让他多拿安全 EXP，不能只当移动的压制点。",
       "snapshots": [
@@ -126,7 +126,7 @@
       ],
       "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
       "current_status": "active",
-      "status_note_zh": "第14章通关：Lv4 HP33/33 EXP20（HP全满）；第15章开场位于(0,0)，可行动。",
+      "status_note_zh": "第15章 Turn1 起点：Lv4 HP33/33 EXP20，位于(0,5)，未行动。",
       "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
       "development_zh": "Turn18–20连续前出承伤：击败(3,4)/(4,6)、(5,7)Lahus，并在Turn20以Steel lance击破Boss艾利克；Lv3→Lv4，HP上限32→33，当前HP15/33 EXP20。",
       "snapshots": [
@@ -397,7 +397,7 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "第14章通关：Lv9 HP30/30 EXP7（Lv8→Lv9），最后用Iron sword击杀Lahus HP2；第15章开场位置255/flags0x09未上场。",
+      "status_note_zh": "第15章 Turn1 起点：Lv9 HP30/30 EXP7，位于(1,4)，未行动；不再背Rebecca（Rebecca在1,1）。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
