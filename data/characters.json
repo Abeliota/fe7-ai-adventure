@@ -257,7 +257,7 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "Turn12 中途：Lv8 HP29/29 EXP11，位于(18,1)仍背蕾贝卡，已满血；本回合尚未行动。",
+      "status_note_zh": "Turn12 中途：Lv8 HP22/29 EXP36，位于(18,1)，已行动；Iron sword 击破(17,1)HP6敌人后仍背蕾贝卡。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
@@ -534,10 +534,30 @@
       ],
       "biography_zh": "费雷的豪爽战士；斧系高伤，Lv3，血厚。",
       "current_status": "active",
-      "status_note_zh": "Turn12 中途：Lv3 HP6/30 EXP51，已从(21,7)撤到(22,7)并Wait；已行动，暂离两海盗直接邻格，但仍需接应。",
+      "status_note_zh": "Turn12 中途：Lv3 HP6/30 EXP86，位于(21,7)，已行动；Iron axe 击破(20,7)HP8海盗后，近身威胁清除，暂安全。",
       "ai_evaluation_zh": "Ch12 因站位过深阵亡回档，被罗文 Rescue 救回；斧系输出在 Ch14 的骑兵/枪兵面前有相克价值。",
       "development_zh": "Lv3 HP6/30 EXP51；Turn11敌方阶段被两海盗重创（HP24→6）。虽然EXP增到51，但必须避免继续在前线单独承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 12,
+          "label_zh": "第14章 Turn12 中途（Iron axe击破(20,7)后，EXP86，HP6）",
+          "hp": 6,
+          "max_hp": 30,
+          "level": 3,
+          "exp": 86,
+          "pos": [
+            21,
+            7
+          ],
+          "equipment": [
+            "Iron axe",
+            "Handaxe"
+          ],
+          "source": "mGBA实时游玩：Turn12中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T05:34:04+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 12,
@@ -916,7 +936,7 @@
       ],
       "biography_zh": "被马修说得（Talk）后加入的剑士；持必杀之剑，Lv3。",
       "current_status": "active",
-      "status_note_zh": "Turn12 中途：Lv4 HP16/22 EXP45，位于(21,5)，已行动；Killing Edge 击破(21,6)HP4海盗（EXP12→45）。",
+      "status_note_zh": "Turn12 中途：Lv4 HP16/22 EXP45，位于(21,5)，已行动；Killing Edge 击破(21,6)HP4海盗，近身威胁清除。",
       "ai_evaluation_zh": "Ch13 T17 加入；对博伊斯必杀之剑 Mt0，说明高防重甲不是他的猎场；对一般敌人则可用必杀与速度。",
       "development_zh": "Lv4 HP16/22 EXP12；必杀之剑高爆发但 HP22 上限偏脆；Turn2 曾 HP13→6，Turn3 用伤药后回到16；先与口袋阵/治疗配合。",
       "snapshots": [
@@ -1048,7 +1068,7 @@
       ],
       "biography_zh": "琳篇早期加入的战士；忠厚可靠，斧系输出。",
       "current_status": "active",
-      "status_note_zh": "Turn12 中途：Lv7 HP14/32 EXP20，位于(22,6)已行动；Steel axe 命中(21,6)海盗至HP4，自身受10伤。",
+      "status_note_zh": "Turn12 中途：Lv7 HP14/32 EXP20，位于(22,6)，已行动；Steel axe 命中(21,6)海盗到HP4并受10伤。",
       "ai_evaluation_zh": "Lv6，高 HP；Ch12 收掉最后的铁弓敌人，Ch13 多次清杂；是队伍稳定前排。",
       "development_zh": "Lv7 HP24/32 EXP11；已从Lv6升到Lv7（HP上限+1到32），是东侧近战主力。",
       "snapshots": [

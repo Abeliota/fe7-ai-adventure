@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T052519-ch14t12lowenfull",
-  "updated_at": "2026-12-20T05:25:19+08:00",
-  "observed_at": "2026-12-20T05:25:19+08:00",
+  "id": "state-2026-12-20T053404-ch14t12cleared",
+  "updated_at": "2026-12-20T05:34:04+08:00",
+  "observed_at": "2026-12-20T05:34:04+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · Turn12 中途（塞拉将罗文治疗至29/29，EXP69），等待继续",
+  "status_label": "暂停游玩 · Turn12 中途（近身海盗全部清除，敌7，HUD Left7），等待继续",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch14_25_t12_lowen_full.sav",
+  "source": "mGBA live observation + saves/states/ch14_26_t12_cleared.sav",
   "chapter_id": "ch14",
   "chapter_title_zh": "第14章 蠢动者们",
   "story": "艾利乌德篇",
   "turn": 12,
   "phase": "player_phase_mid_turn",
   "objective_zh": "敌全灭（击败所有敌方单位）",
-  "progress_zh": "第12回合中途：塞拉在(19,1)对相邻的罗文施放 Heal，罗文 HP22/29→29/29（满血），塞拉 EXP58→69，已行动。此前：疾 Killing Edge 击破(21,6)HP4海盗（敌10→9，EXP12→45）；多尔克斯(22,6)HP14已行动；巴特尔已从(21,7)撤到(22,7)HP6并行动。当前敌9（HUD Left9）：近旁(20,7)海盗HP8尚存；另有(17,1)HP6、Boss(3,7)HP28等。未行动：艾利乌德、马库斯、罗文、赫克托尔、奥森、马修（6人）；已行动：巴特尔、多尔克斯、疾、塞拉。罗文HP29/29仍背蕾贝卡在(18,1)。马库斯HP12/32在(14,2)。注意：不得在未保护巴特尔的情况下直接结束回合，(20,7)HP8可能移到(21,7)攻击HP6的巴特尔。正式时间魔法仍2/5。",
-  "recovery_point": "saves/states/ch14_25_t12_lowen_full.sav",
-  "recovery_point_description": "Turn12 中途保存的 mGBA 检查点（2026-12-20 05:32 左右；罗文已治疗至HP29/29；塞拉已行动EXP69；敌9；巴特尔HP6已撤(22,7)）。",
-  "previous_stable_checkpoint": "saves/states/ch14_24_t12_guy_kill.sav",
+  "progress_zh": "第12回合重排成功，清掉全部近身海盗，HUD Left10→7。实际动作：① 巴特尔在(21,7)以 Iron axe 攻击(20,7) HP8 Pirate（预测Hit75/Kill）；命中击杀，敌HP8→0，EXP51→86，HP6/30无损，已行动。② 多尔克斯上到(22,6)，以 Steel axe 攻击(21,6) HP21 Pirate：命中，敌HP21→4；敌反击10，Dorcas HP24→14，EXP11→20，已行动。③ 疾在(21,5)以 Killing Edge 击杀(21,6) HP4海盗：敌HP4→0，Guy HP16/22，EXP12→45，已行动。④ 罗文在(18,1)以 Iron sword 攻击(17,1) HP6 Lahus Iron lance：命中击杀，敌HP6→0，罗文HP22/29，EXP11→36，已行动。当前敌7（HUD Left7）：Boss艾利克(3,7)HP28、(3,4)HP18、(4,6)HP22、(12,6)HP21、(14,4)HP20、(4,8)HP21、(9,14)HP18；全部远离。全员11存活；未行动：艾利乌德、马库斯、赫克托尔、奥森、塞拉、马修（6人）；已行动：巴特尔、多尔克斯、疾、罗文。巴特尔HP6暂安全；多尔克斯HP14、马库斯HP12/32需治疗/保护。本次通过回载Turn12起点工作检查点重排一次（无阵亡，不计正式时间魔法）；正式时间魔法仍2/5。",
+  "recovery_point": "saves/states/ch14_26_t12_cleared.sav",
+  "recovery_point_description": "Turn12 中途保存的 mGBA 检查点（2026-12-20 05:33:40；近身海盗全清，敌7，HUD Left7；全员11存活，巴特尔HP6、多尔克斯HP14；巴特尔/多尔克斯/疾/罗文已行动）。",
+  "previous_stable_checkpoint": "saves/states/ch14_21_t12_start.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -53,11 +53,11 @@
         18,
         1
       ],
-      "hp": 29,
+      "hp": 22,
       "max_hp": 29,
       "level": 8,
-      "exp": 11,
-      "acted": false
+      "exp": 36,
+      "acted": true
     },
     {
       "character_id": "rebecca",
@@ -76,13 +76,13 @@
       "character_id": "bartre",
       "name_zh": "巴特尔",
       "pos": [
-        22,
+        21,
         7
       ],
       "hp": 6,
       "max_hp": 30,
       "level": 3,
-      "exp": 51,
+      "exp": 86,
       "acted": true
     },
     {
@@ -121,8 +121,8 @@
       "hp": 17,
       "max_hp": 17,
       "level": 1,
-      "exp": 69,
-      "acted": true
+      "exp": 58,
+      "acted": false
     },
     {
       "character_id": "guy",
@@ -164,7 +164,7 @@
       "acted": false
     }
   ],
-  "enemies_remaining": 9,
+  "enemies_remaining": 7,
   "enemy_boss": {
     "character_id": "erik",
     "name_zh": "艾利库",
@@ -201,19 +201,9 @@
       20
     ],
     [
-      17,
-      1,
-      6
-    ],
-    [
       4,
       8,
       21
-    ],
-    [
-      20,
-      7,
-      8
     ],
     [
       9,
@@ -222,30 +212,33 @@
     ]
   ],
   "next_actions_zh": [
-    "从 recovery_point 恢复（Turn12中途；巴特尔/多尔克斯/疾/塞拉已行动；6人未行动含HP29罗文）",
-    "必须处理(20,7)HP8：可尝试让罗文(18,1)机动/或让赫克托尔/奥森等绕行；或给巴特尔找安全格/阻挡21,7。",
-    "不要直接结束回合让HP6巴特尔暴露于(20,7)海盗。",
-    "马库斯HP12/32需后撤或等待塞拉下回合治疗；之后处理(17,1)HP6与西侧Boss等9敌。"
+    "从 recovery_point 恢复（Turn12中途；敌7，巴特尔/多尔克斯/疾/罗文已行动；6人未行动）",
+    "剩余6人可治疗/布防：塞拉在(19,1)可治疗罗文/靠近他人；赫克托尔、奥森、艾利乌德、马修可向南/西推进。",
+    "马库斯HP12/32需后撤或让塞拉下回合治疗；不要让其独自面对(12,6)/(14,4)等敌。",
+    "之后向西推进：西侧Boss(3,7)HP28与6名残敌；南侧(9,14)HP18；继续敌全灭目标。"
   ],
   "uncertainties": [
-    "近旁(20,7)HP8海盗尚未处理；若结束回合，它可能移动到21,7攻击HP6的巴特尔；此前尝试让艾利乌德下到20,6未成功，未找到本回合可补刀它的安全路线。",
-    "已行动：巴特尔HP6/30在(22,7)、多尔克斯HP14/32在(22,6)、疾HP16/22 EXP45在(21,5)、塞拉HP17/17 EXP69在(19,1)。未行动：艾利乌德、马库斯、罗文(HP29/29，背蕾贝卡在18,1)、赫克托尔、奥森、马修。",
-    "马库斯HP12/32在(14,2)仍偏危。第14章尚未通关。"
+    "敌7全部远离；巴特尔HP6/30在(21,7)暂安全（最近敌约(12,6)/(14,4)等，距离远）。",
+    "马库斯HP12/32在(14,2)靠近(12,6)HP21/(14,4)HP20；若结束回合可能受攻，需谨慎。多尔克斯HP14/32在(22,6)。",
+    "已行动：巴特尔HP6/30(21,7)、多尔克斯HP14/32(22,6)、疾HP16/22 EXP45(21,5)、罗文HP22/29 EXP36(18,1，仍背蕾贝卡)。",
+    "未行动：艾利乌德、马库斯、赫克托尔、奥森、塞拉、马修（6人）。",
+    "此次通过回载Turn12起点工作检查点重排一次，无阵亡，不计正式时间魔法。第14章尚未通关。"
   ],
   "evidence": [
-    "saves/states/ch14_25_t12_lowen_full.sav",
-    "saves/states/ch14_24_t12_guy_kill.sav",
-    "screenshots/observations/ch14_t12_guy_forecast2.png"
+    "saves/states/ch14_26_t12_cleared.sav",
+    "saves/states/ch14_21_t12_start.sav",
+    "screenshots/observations/ch14_t12_bartre_forecast_20_7b.png",
+    "screenshots/observations/ch14_t12_lowen_forecast_17_1c.png"
   ],
   "notes": [
-    "2026-12-20 凌晨继续：Turn12中途塞拉Heal罗文HP22→29（EXP58→69）；敌9；巴特尔HP6撤至22,7，多尔克斯HP14，疾HP16 EXP45；正式时间魔法仍2/5（全局12）。",
-    "ch14_25_t12_lowen_full.sav为中途检查点，不是通关；未改ROM/金手指。"
+    "2026-12-20 凌晨继续：Turn12重排清掉近身海盗：巴特尔杀(20,7)、多尔克斯/疾杀(21,6)、罗文杀(17,1)，红方10→7，HUD Left7；全员11存活；巴特尔HP6、多尔克斯HP14、马库斯HP12。回载一次无阵亡不计正式；正式时间魔法仍2/5（全局12）。",
+    "ch14_26_t12_cleared.sav中途检查点，不是通关；未改ROM/金手指。"
   ],
-  "recovery_point_sha256": "1a752023d334a92733aedd1285d926ead82e83a5ecdbeeb2e3c99f4aa99400a3",
-  "enemy_scanned_count": 9,
-  "enemy_inferred_remaining": 9,
-  "enemy_hud_left_ocr": 9,
-  "enemy_count_note_zh": "HUD Left9与只读单位槽红方9一致；含Boss艾利克(3,7)HP28、近旁唯一残敌(20,7)HP8、(17,1)HP6。绿色NPC艾尔克已HP0、槽75异常值不计。",
+  "recovery_point_sha256": "b662cc90e38daab3fbc7799484080059377cffdf6a2a90161ab2a75d94eb3fcd",
+  "enemy_scanned_count": 7,
+  "enemy_inferred_remaining": 7,
+  "enemy_hud_left_ocr": 7,
+  "enemy_count_note_zh": "HUD Left7与只读单位槽红方7一致；含Boss艾利克(3,7)HP28；原先近身(20,7)、(21,6)、(17,1)三敌均已击破（红方10→7）。绿色NPC艾尔克已HP0、槽75异常值不计。",
   "recovery_timeline_id": "ch14-retry-02",
   "timeline_id": "ch14-retry-02"
 }
