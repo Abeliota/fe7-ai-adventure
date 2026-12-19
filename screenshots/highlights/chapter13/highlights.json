@@ -1,0 +1,33 @@
+{
+  "chapter": "Chapter 13: In Search of Truth — CLEAR (Seize gate)",
+  "result": "Turn 50 Eliwood Seize (2,10); all 12 enemies defeated; 11/11 alive; PLAY TIME 46:14.22; formal time magic Ch13 1/5 (Rebecca T8 death -> reload, rescued by Marcus later)",
+  "time_magic_used": 1,
+  "source": "real mGBA screenshots, 2026-12-19",
+  "images": [
+    {
+      "file": "ch13_01_guy_zero_damage.png",
+      "turn": 30,
+      "caption": "Turn 30：Guy 用 Killing Edge 对 Boss Boies 的预测——Guy HP18、Mt0、Hit55、Crit34；Boss HP27、Mt18、Hit78、Crit0。高 Def13 让 Guy 完全破不了防。"
+    },
+    {
+      "file": "ch13_02_marcus_steel_sword_forecast.png",
+      "turn": 34,
+      "caption": "Turn 34：Marcus 用 Steel sword 对 Boies 的预测——Marcus HP25、Mt7、Hit49、Crit2；Boies HP27、Mt13、Hit82。第一次攻击 Miss，被反击至 HP12 后读回。"
+    },
+    {
+      "file": "ch13_03_hector_wolf_beil_forecast.png",
+      "turn": 36,
+      "caption": "Turn 36：Hector 用 Wolf Beil 对 Boies 的预测——Hector HP14、Mt14、Hit71、Crit6；Boies HP27、Mt13、Hit57。Wolf Beil 的 14 伤害第一次真正破防。"
+    },
+    {
+      "file": "ch13_04_lowen_drop_hector.png",
+      "turn": 34,
+      "caption": "Turn 34：Lowen 在 (2,11) 将 HP4 的 Hector Drop 到 (1,11) 的落点选择画面。此后 Hector 使用 Vulnerary（HP4→14），为下一回合 Wolf Beil 攻击 Boies 做准备。"
+    },
+    {
+      "file": "ch13_05_clear_save_screen.png",
+      "turn": 50,
+      "caption": "Chapter 13 通关存档画面：Ch. 13: In Search of Truth，PLAY TIME 46:14.22。11/11 存活，Eliwood 在 (2,10) gate 选择 Seize。"
+    }
+  ]
+}

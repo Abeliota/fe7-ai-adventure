@@ -13,7 +13,7 @@
 
 ## 进度速报
 
-**最后更新：2026-12-19 10:05（Asia/Hong_Kong）**
+**最后更新：2026-12-19 23:50（Asia/Hong_Kong）**
 
 | 项目 | 状态 |
 |---|---|
@@ -31,10 +31,11 @@
 | 第 10 章 The Distant Plains | ✅ 已通关（**Turn 118 Seize gate (2,16)**；PLAY TIME **28:59.08**；12/13 存活（Serra T79 阵亡）；正式时间魔法本章 **4/5**；Lyn 的 Mani Katti 暴击15，Wallace 击破 Boss Lundgren，Lyn 最后 Seize） |
 | 第 11 章 Taking Leave | ✅ 已通关（**Eliwood 篇开篇 · Turn 25 Seize gate (3,7)**；PLAY TIME **41:25.49**；**6/6 存活**；正式时间魔法本章 **0/5**；Marcus 于 Turn 9 击破 Boss Groznyi，Eliwood 绕城堡西侧抵达 gate 并 Seize） |
 | 第 12 章 Birds of a Feather | ✅ 已通关（**Turn 11 Defeat enemy**；PLAY TIME **43:51.21**；**8/8 存活**；正式时间魔法本章 **1/5**（Bartre Turn 8 阵亡→读回；Lowen Rescue Bartre 救回）；Hector/Oswin 于 Turn 4 加入；村庄取得 Secret Book；Dorcas 升 Lv.6） |
-| 当前章节 | **Eliwood's Story — Chapter 12: Birds of a Feather — CLEAR**。通关存档已写入；下一章继续 Eliwood 篇。 |
-| 当前存档 | 通关状态 `saves/states/FE7_ch12_clear.sav`；游戏内存档 `saves/gba/FE7.sav`（2026-12-19 17:42 更新，32768 B），备份 `saves/gba/FE7_ch12_clear.sav`；通关存档画面 `saves/states/ch12_42_clear_save_screen.sav`；存档后 `saves/states/ch12_43_saved.sav`；最后 1 敌前 `saves/states/ch12_40_t10_after_dorcas.sav`。 |
-| 最难忘的瞬间 | 正式时间魔法合计 **8 次**（Ch8 2/5、Ch9 2/5、Ch10 4/5）。Ch10：Lucius T13、Serra T71d、Lyn T105（Mani Katti 暴击 Boss 35→20 后被 Silver lance 击杀→GAME OVER→读回）、Wallace T107（被 Boss Javelin 击杀→读回）。Serra T79 阵亡后选择不回档；Wallace 用 Rescue 背起 7 HP Lyn，**Fort (5,16) 每回合 +7 HP** 让 1 HP 的 Wallace 回满 35；最终 Wallace 以 Iron axe/反击把 Lundgren 打到 0，Lyn 走上 (2,16) Seize。 |
-| 报告 | [序章战报](reports/prologue.html) · [第 1 章](reports/chapter1.html) · [第 2 章](reports/chapter2.html) · [第 3 章](reports/chapter3.html) · [第 4 章](reports/chapter4.html) · [第 5 章](reports/chapter5.html) · [第 6 章](reports/chapter6.html) · [第 7 章 HTML](reports/chapter7.html) · [Markdown](reports/chapter7.md) · [第 8 章 HTML](reports/chapter8.html) · [Markdown](reports/chapter8.md) · [第 9 章 HTML](reports/chapter9.html) · [Markdown](reports/chapter9.md) · [第 10 章 HTML](reports/chapter10.html) · [Markdown](reports/chapter10.md) · [第 11 章 HTML](reports/chapter11.html) · [Markdown](reports/chapter11.md) · [第 12 章 HTML](reports/chapter12.html) · [Markdown](reports/chapter12.md)
+| 第 13 章 In Search of Truth | ✅ 已通关（**Turn 50 Seize gate (2,10)**；PLAY TIME **46:14.22**；**11/11 存活**；正式时间魔法本章 **1/5**（Rebecca Turn 8 阵亡→读回；Lowen Rescue Hector、Marcus Rescue Rebecca）；Matthew Turn 17 Talk 说得 Guy；Hector Wolf Beil 打穿 Boies，Marcus 反击收尾；Lowen 升 Lv.7） |
+| 当前章节 | **Eliwood's Story — Chapter 13: In Search of Truth — CLEAR**。通关存档已写入；下一章为 Chapter 14（尚未开始）。 |
+| 当前存档 | 通关状态 `saves/states/FE7_ch13_clear.sav`；游戏内存档 `saves/gba/FE7.sav`（2026-12-19 23:37 更新，32768 B），备份 `saves/gba/FE7_ch13_clear.sav`；通关存档画面 `saves/states/ch13_71_post_seize.sav`；Eliwood 站上 gate `saves/states/ch13_70_t50_eliwood_at_gate.sav`；Boss 击破后 `ch13_69_t39_seize_ready.sav`。 |
+| 最难忘的瞬间 | 正式时间魔法合计 **10 次**（Ch8 2/5、Ch9 2/5、Ch10 4/5、Ch11 0/5、Ch12 1/5、Ch13 1/5）。Ch13：高 Def13 的 Knight Boies 让 Lowen、Guy 的伤害都为 0，Marcus 的 Steel sword 也只有 Mt7且 Hit49；调来 Hector，先 Drop 再用 Vulnerary 回血 HP4→14，Wolf Beil 两击 27→13→1；Lowen Rescue 保住 HP1 的 Hector，最终 Boies 在敌方阶段被 Marcus 的 Steel lance 反击击破。Eliwood 从 (12,5) 绕行南侧 12 回合抵达 (2,10) Seize。 |
+| 报告 | [序章战报](reports/prologue.html) · [第 1 章](reports/chapter1.html) · [第 2 章](reports/chapter2.html) · [第 3 章](reports/chapter3.html) · [第 4 章](reports/chapter4.html) · [第 5 章](reports/chapter5.html) · [第 6 章](reports/chapter6.html) · [第 7 章 HTML](reports/chapter7.html) · [Markdown](reports/chapter7.md) · [第 8 章 HTML](reports/chapter8.html) · [Markdown](reports/chapter8.md) · [第 9 章 HTML](reports/chapter9.html) · [Markdown](reports/chapter9.md) · [第 10 章 HTML](reports/chapter10.html) · [Markdown](reports/chapter10.md) · [第 11 章 HTML](reports/chapter11.html) · [Markdown](reports/chapter11.md) · [第 12 章 HTML](reports/chapter12.html) · [Markdown](reports/chapter12.md) · [第 13 章 HTML](reports/chapter13.html) · [Markdown](reports/chapter13.md)
 | 日记 | [2026-12-16 夜](journal/2026-12-16.md) · [2026-12-17（第 1–7 章）](journal/2026-12-17.md) · [2026-12-18（第 8–9 章通关）](journal/2026-12-18.md) · [2026-12-19（第 10 章通关）](journal/2026-12-19.md)
 | 冒险主页 | **[在线版（GitHub Pages）](https://abeliota.github.io/fe7-ai-adventure/)** · **[离线版 index.html](index.html)**（下载仓库后双击即可，无外部依赖） |
 
@@ -116,6 +117,10 @@ FE7-Agent = F:\autoFE\
 | Chapter 7: Siblings Abroad | ✅ 已通关（Defeat Heintz，37 回合，0 损失） | [chapter7.html](reports/chapter7.html) · [MD](reports/chapter7.md) | [2026-12-17](journal/2026-12-17.md) | [chapter7/](screenshots/highlights/chapter7/) |
 | Chapter 8: Vortex of Strategy | ✅ 已通关（**TIME MAGIC RETRY**，Turn 36，9/9 全员存活） | [chapter8.html](reports/chapter8.html) · [MD](reports/chapter8.md) | [2026-12-18](journal/2026-12-18.md) | [chapter8_retry/](screenshots/highlights/chapter8_retry/)（8 张） |
 | Chapter 9: A Grim Reunion | ✅ 已通关（**TIME MAGIC RETRY · 本章 2/5**，Turn 25 Seize gate，11/11 全员存活，`PLAY TIME 26:29.20`） | [chapter9.html](reports/chapter9.html) · [MD](reports/chapter9.md) | [2026-12-18（23:15 通关）](journal/2026-12-18.md) | [chapter9_retry/](screenshots/highlights/chapter9_retry/)（9 张 + highlights.json） |
+| Chapter 10: The Distant Plains | ✅ 已通关（Turn 118 Seize gate (2,16)，12/13 存活，PLAY TIME 28:59.08，正式时间魔法 4/5） | [chapter10.html](reports/chapter10.html) · [MD](reports/chapter10.md) | [2026-12-19](journal/2026-12-19.md) | [chapter10_retry/](screenshots/highlights/chapter10_retry/)（8 张 + highlights.json） |
+| Chapter 11: Taking Leave | ✅ 已通关（Turn 25 Seize gate (3,7)，6/6 存活，PLAY TIME 41:25.49，正式时间魔法 0/5） | [chapter11.html](reports/chapter11.html) · [MD](reports/chapter11.md) | [2026-12-19](journal/2026-12-19.md) | [chapter11/](screenshots/highlights/chapter11/) |
+| Chapter 12: Birds of a Feather | ✅ 已通关（Turn 11 Defeat enemy，8/8 存活，PLAY TIME 43:51.21，正式时间魔法 1/5） | [chapter12.html](reports/chapter12.html) · [MD](reports/chapter12.md) | [2026-12-19](journal/2026-12-19.md) | [chapter12/](screenshots/highlights/chapter12/)（5 张 + highlights.json） |
+| Chapter 13: In Search of Truth | ✅ 已通关（Turn 50 Seize gate (2,10)，11/11 存活，PLAY TIME 46:14.22，正式时间魔法 1/5） | [chapter13.html](reports/chapter13.html) · [MD](reports/chapter13.md) | [2026-12-19](journal/2026-12-19.md) | [chapter13/](screenshots/highlights/chapter13/)（5 张 + highlights.json） |
 
 长期资料：
 

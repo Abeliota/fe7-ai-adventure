@@ -310,3 +310,17 @@
 - Hector、Oswin 于 Turn 4 加入；村庄 (1,8) 取得 Secret Book；Hector 升 Lv.2、Lowen Lv.3→Lv.4、Bartre Lv.2→Lv.3、Dorcas Lv.5→Lv.6。
 - 已生成 `reports/chapter12.md` / `.html`、`screenshots/highlights/chapter12/`、`saves/gba/FE7_ch12_clear.sav`、`saves/states/FE7_ch12_clear.sav`；README/index/journal/runtime_state 已更新。
 - 下一步：Chapter 13（Eliwood 篇）。
+
+
+## Chapter 13: In Search of Truth 通关（2026-12-19）
+
+- **Chapter 13: In Search of Truth — CLEAR（Turn 50，Seize gate (2,10)）**；PLAY TIME **46:14.22**；通关存档画面 `Ch. 13: In Search of Truth`。
+- **11/11 全员存活**：Eliwood 18/18 EXP0；Marcus 1/32 Lv2 EXP86（背 Rebecca HP3）；Lowen 7/28 **Lv7** EXP1（背 Hector HP1）；Rebecca 3/17 EXP21；Bartre 30/30 EXP38；Hector 1/20 Lv2 **EXP89**；Oswin 28/28 EXP27；Serra 8/17 EXP36；Dorcas 31/31 EXP80；Matthew 18/18 EXP40；Guy 18/21 Lv3 EXP45。
+- **正式时间魔法 Chapter 13 = 1/5**：Turn 8 Rebecca 被 Guy 追击阵亡 → 读回 `ch13_27_t13_start.sav`；之后 Lowen Rescue Hector、Marcus Rescue Rebecca、Serra 治疗。累计正式时间魔法 **10 次**（Ch8 2、Ch9 2、Ch10 4、Ch11 0、Ch12 1、Ch13 1）。
+- **说得 Guy**：Turn 17 Matthew (16,6) Talk Guy (16,7)，Guy 加入；敌方 7→6，我方 11 人。
+- **普通敌人清空**：Turn 19 Guy 击杀 (17,9) Iron bow Bandit（EXP10→45）；Turn 26 Lowen (5,11) Iron sword 两击杀 (5,10) Bandit，升 Lv5→6；Turn 27 击杀 (3,6) Bandit 并反击击杀最后普通敌人，升 Lv6→7。Turn 27 结束只剩 Boss Boies (2,10) HP27。
+- **Boies 高防**：Lowen Mt0；Guy Killing Edge Mt0 / Hit55 / Crit34；Marcus Steel sword Mt7 / Hit49（Miss→读回）。最终方案：Turn 34 Lowen 在 (2,11) Drop Hector 到 (1,11)；Turn 35 Hector Vulnerary HP4→14；Turn 36–37 Hector Wolf Beil（Mt14 / Hit71）两击 27→13→1，Boss 反击后 Hector HP1；Lowen Rescue Hector 保命；Turn 38 Marcus 在 (2,11) 用 Steel lance 攻击 Miss 两次（悔棋不计；Boss 结算 HP3），结束回合后 **Boies 攻击 Marcus，被 Steel lance 反击击破**。敌方全灭。
+- **Seize**：Eliwood 从 (12,5) 经 (17,5)→(17,8)→(17,12)→(15,13)→(11,12)→(11,13)→(10,15)→(7,15)→(6,14)→(7,13)→(5,11)→(2,10)，Turn 50 在 gate 选 Seize；Helman 临终告知去 Laus 找 Darin，提防 Black Fang。
+- **存档**：`saves/gba/FE7.sav`（2026-12-19 23:37:03，32768 B）→ 备份 `FE7_ch13_clear.sav`；RAM `saves/states/FE7_ch13_clear.sav`；通关存档画面 `saves/states/ch13_71_post_seize.sav`；Eliwood 站上 gate `saves/states/ch13_70_t50_eliwood_at_gate.sav`；Boss 击破后 `saves/states/ch13_69_t39_seize_ready.sav`。
+- **文档**：`reports/chapter13.md` / `reports/chapter13.html`；高亮 `screenshots/highlights/chapter13/`（5 张 + highlights.json）；README/index/journal/runtime_state 已更新。
+- **下一步**：Chapter 14（Eliwood 篇，尚未开始；请先载入存档画面状态 `ch13_71_post_seize.sav` 继续）。
