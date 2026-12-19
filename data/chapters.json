@@ -423,7 +423,7 @@
     "title_en": "False Friends",
     "status": "in_progress",
     "objective_zh": "Defeat enemy（敌全灭）",
-    "turns": 19,
+    "turns": 20,
     "turns_source": "hud",
     "play_time": null,
     "survivors": null,
@@ -437,11 +437,11 @@
     "highlights": null,
     "mvp": null,
     "mvp_basis": null,
-    "best_decision": "Turn18让满血马库斯从(11,2)前出到(6,2)承伤；敌方阶段反击击杀(3,4)Lahus与(4,6)两敌（HP32→29、EXP29→35，敌5→3），仅以3HP代价打开西侧局面。",
+    "best_decision": "Turn19马库斯前出到(6,7)承伤；敌方阶段Boss Erik(HP28→15)与Lahus HP21先后攻击，马库斯HP29→15、EXP35→45，反击击杀Lahus，敌3→2（HUD Left2），为收尾Boss创造机会。",
     "biggest_mistake": "Turn1 马修孤悬阵亡→回档；第一次重排疾孤悬阵亡→回档；Turn3未救下绿色NPC艾尔克；Turn5–6罗文前线HP4；Turn11巴特尔HP24被打到HP6；Turn13旧线（ch14-retry-02）让HP8的塞拉站在(18,2)未自疗、未先清(14,3)HP1海盗，结束回合后被海盗击杀→正式回档（第14章第3次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20 继续至第14章 Turn19 起点并保存 ch14_41_t19_start.sav。Turn18：马库斯(11,2)→(6,2)并Wait，Lowen受地形阻挡未动；敌方阶段马库斯反击击杀(3,4)Lahus、(4,6)两敌，HP32→29、EXP29→35，红方5→3（HUD Left3）。进入Turn19全员11存活，敌3：Boss(3,7)HP28、(4,8)HP21、(9,14)HP18。Turn19全员可行动；马库斯HP29/32 EXP35在6,2；Lowen HP22/29 EXP69带蕾贝卡12,4、Hector19,1、SerraHP17在14,3、BartreHP6(21,7)、DorcasHP14(22,6)未治疗。正式时间魔法仍3/5（全局13）。未提前写入未来剧情。",
+    "notes": "2026-12-20 继续至第14章 Turn20 起点并保存 ch14_42_t20_start.sav。Turn19：马库斯(6,2)→(6,7)并Wait；敌方阶段Boss Erik移到(6,8)以Silver lance攻击，马库斯HP29→16、EXP35→42，Boss HP28→15；随后Lahus(5,7)HP21 Iron sword攻击，马库斯HP16→15、EXP42→45，反击击杀Lahus；红方3→2（HUD Left2）。进入Turn20全员11存活，敌2：Boss(6,8)HP15、(9,14)HP18。Turn20全员可行动；马库斯HP15/32 EXP45在(6,7)紧邻Boss；Lowen HP22/29 EXP69带蕾贝卡12,4；Hector19,1；SerraHP17在14,3；BartreHP6(21,7)、DorcasHP14(22,6)未治疗。正式时间魔法仍3/5（全局13）。未提前写入未来剧情。",
     "number": "14"
   }
 ]

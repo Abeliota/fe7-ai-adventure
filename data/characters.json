@@ -126,10 +126,30 @@
       ],
       "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
       "current_status": "active",
-      "status_note_zh": "Turn19 起点：Lv3 HP29/32 EXP35，位于(6,2)，未行动；Turn18前出承伤并反击击杀(3,4)Lahus与(4,6)两敌。",
+      "status_note_zh": "Turn20 起点：Lv3 HP15/32 EXP45，位于(6,7)，未行动；Turn19承伤并反击击杀Lahus，Boss HP28→15；紧邻Boss(6,8)HP15。",
       "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
       "development_zh": "Lv3 HP27/32 EXP10；高等级圣骑士继续承担清场与护卫；Turn3 击杀弓箭手。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 20,
+          "label_zh": "第14章 Turn20 起点（HP15/32，EXP45，Boss HP15）",
+          "hp": 15,
+          "max_hp": 32,
+          "level": 3,
+          "exp": 45,
+          "pos": [
+            6,
+            7
+          ],
+          "equipment": [
+            "Steel sword",
+            "Steel lance"
+          ],
+          "source": "mGBA实时游玩：Turn20起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T06:54:14+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 19,
