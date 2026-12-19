@@ -166,6 +166,11 @@ def event_anchor(x):
     return f'time-magic.html#tl-{e(x.get("timeline_id"))}'
 
 
+def quote_text(q):
+    """Prefer the Chinese translation; strip outer quote marks to avoid double quotes in UI."""
+    return (q.get("translation_zh") or q.get("text_zh") or "").strip().strip('“”"')
+
+
 def hero_quote():
     latest_id = LATEST["id"] if LATEST else None
     quotes = sorted(LORE.get("quotes", []), key=lambda q: 0 if q.get("chapter_id") == latest_id else 1)
@@ -174,7 +179,8 @@ def hero_quote():
     q = quotes[0]
     speaker = CHAR_BY.get(q.get("speaker"), {}).get("name_zh", q.get("speaker", ""))
     ch = CH_BY.get(q.get("chapter_id"), {})
-    return f'<blockquote class="quote">“{e(q["text_zh"])}”<small>{e(speaker)} · {e(ch.get("title_zh", ""))} · 中文译文</small></blockquote>'
+    txt = quote_text(q)
+    return f'<blockquote class="quote">“{e(txt)}”<small>{e(speaker)} · {e(ch.get("title_zh", ""))} · 中文译文（英文原句见剧情百科）</small></blockquote>'
 
 
 def latest_highlight():
@@ -895,7 +901,7 @@ def build_saves():
 def build_lore():
     pl = ''.join(f'<div class="card"><div class="label">{e(p["id"])} · 首次已知 {e(CH_BY[p["first_known_chapter"]]["title_zh"])}</div><h3>{e(p["name_zh"])}</h3><p>{e(p["summary_zh"])}</p></div>' for p in LORE["places"])
     terms = ''.join(f'<div class="card"><div class="label">{e(t["id"])}</div><h3>{e(t["name_zh"])}</h3><p>{e(t["definition_zh"])}</p>{("<p class=small>"+e(t["note_zh"])+"</p>") if t.get("note_zh") else ""}</div>' for t in LORE["terms"])
-    quotes = ''.join(f'<blockquote>{e(q["text_zh"])}<br><span class="small">— {e(CHAR_BY.get(q["speaker"],{}).get("name_zh", q["speaker"]))} · {e(CH_BY[q["chapter_id"]]["title_zh"])}<br>{e(q["context_zh"])}</span></blockquote>' for q in LORE["quotes"])
+    quotes = ''.join(f'<blockquote>“{e(quote_text(q))}”<br><span class="small">— {e(CHAR_BY.get(q["speaker"],{}).get("name_zh", q["speaker"]))} · {e(CH_BY[q["chapter_id"]]["title_zh"])}<br>{e(q["context_zh"])}<br><span class="mono">原句：{e(q["text_zh"])}</span></span></blockquote>' for q in LORE["quotes"])
     rels = ''.join(f'<li><a href="characters.html#{e(r["from"])}">{e(CHAR_BY.get(r["from"],{}).get("name_zh",r["from"]))}</a> ↔ <a href="characters.html#{e(r["to"])}">{e(CHAR_BY.get(r["to"],{}).get("name_zh",r["to"]))}</a> · {e(r["type_zh"])} · {e(r["note_zh"])}</li>' for r in LORE["relationships"])
     body = f'''
 <header class="hero" style="padding-bottom:12px"><div><div class="kicker">09 / LORE SO FAR</div><h1>剧情百科</h1><p class="lede">只收录本局已经遇到、读到或确认的内容。<b>不提前引入未来剧情、未发现的人物与机制</b>；未确认的信息不写成事实。</p></div></header>

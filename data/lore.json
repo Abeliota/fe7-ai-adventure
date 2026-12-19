@@ -174,7 +174,8 @@
       "speaker": "琳",
       "chapter_id": "prologue",
       "context_zh": "琳在草原上唤醒失忆的军师 Mark。",
-      "source": "reports/prologue.html"
+      "source": "reports/prologue.html",
+      "translation_zh": "“我是琳，洛尔卡部族的人。你现在安全了。”"
     },
     {
       "id": "q-ch10-lyn-end",
@@ -182,7 +183,8 @@
       "speaker": "旁白",
       "chapter_id": "ch10",
       "context_zh": "琳篇终章结束语。",
-      "source": "reports/chapter10.html"
+      "source": "reports/chapter10.html",
+      "translation_zh": "“琳的故事，到这里就结束了。”"
     },
     {
       "id": "q-ch13-helman",
@@ -190,7 +192,8 @@
       "speaker": "海尔曼",
       "chapter_id": "ch13",
       "context_zh": "临终前告诉艾利乌德去拉乌斯找达兰，并提防黑之牙。",
-      "source": "reports/chapter13.html"
+      "source": "reports/chapter13.html",
+      "translation_zh": "“去拉乌斯吧。达兰……拉乌斯侯爵知道一切。”"
     },
     {
       "id": "q-ch13-boies",
@@ -198,7 +201,8 @@
       "speaker": "博伊斯",
       "chapter_id": "ch13",
       "context_zh": "被马库斯反击击破后的败北台词。",
-      "source": "reports/chapter13.html"
+      "source": "reports/chapter13.html",
+      "translation_zh": "“你打败了我……但已经太迟了，救不了他。”"
     }
   ],
   "relationships": [
