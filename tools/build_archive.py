@@ -611,19 +611,27 @@ def build_character_pages():
         if latest and latest.get("hp") is not None and latest.get("max_hp"):
             pct = max(0, min(100, round(100 * latest["hp"] / latest["max_hp"])))
             hpbar = f'<div class="hpbar"><span style="width:{pct}%"></span></div><div class="small">HP {latest["hp"]}/{latest["max_hp"]} · {pct}%</div>'
-        stats = (latest or {}).get("stats") or {}
-        stats_html = '<div class="statgrid">' + ''.join(f'<div><span class="k">{e(k)}</span><b>{e(v)}</b></div>' for k, v in stats.items()) + '</div>' if stats else '<div class="alert">基础属性（Str/Skill/Spd/Luck/Def/Res 等）尚未采集；未记录显示未知，不根据等级补造。从第14章起通过游戏内状态界面记录。</div>'
-        equip = (latest or {}).get("equipment") or []
-        items = (latest or {}).get("items") or []
-        ranks = (latest or {}).get("weapon_ranks") or {}
+        # Base stats/equipment are shown from the newest snapshot that actually
+        # recorded them (the newest HP snapshot may be a battle-map snapshot
+        # without a status-screen read). Label the source instead of pretending
+        # the newest snapshot has every field.
+        stats_snap = next((s for s in snaps if s.get("stats")), None)
+        equip_snap = next((s for s in snaps if s.get("equipment")), None)
+        items_snap = next((s for s in snaps if s.get("items")), None)
+        ranks_snap = next((s for s in snaps if s.get("weapon_ranks")), None)
+        stats = (stats_snap or {}).get("stats") or {}
+        stats_html = ('<div class="statgrid">' + ''.join(f'<div><span class="k">{e(k)}</span><b>{e(v)}</b></div>' for k, v in stats.items()) + f'</div><p class="small">属性来源：{e(stats_snap.get("label_zh") or stats_snap.get("chapter_id"))}（{e(stats_snap.get("source") or "真实画面")}）；仅展示已观察值，其余字段未知。</p>') if stats else '<div class="alert">基础属性（Str/Skill/Spd/Luck/Def/Res 等）尚未采集；未记录显示未知，不根据等级补造。从第14章起通过游戏内状态界面记录。</div>'
+        equip = (equip_snap or {}).get("equipment") or []
+        items = (items_snap or {}).get("items") or []
+        ranks = (ranks_snap or {}).get("weapon_ranks") or {}
         equip_html = ''
         if equip:
-            equip_html += '<p><b>装备：</b>' + e("、".join(equip)) + '</p>'
+            equip_html += '<p><b>装备：</b>' + e("、".join(equip)) + f' <span class="small">（来源：{e(equip_snap.get("label_zh") or equip_snap.get("chapter_id"))}；耐久未记录的保持未知）</span></p>'
         if items:
-            equip_html += '<p><b>道具：</b>' + e("、".join(f"{i.get('name_zh')}（耐久 {i.get('uses')}/{i.get('max_uses')}）" if isinstance(i, dict) else str(i) for i in items)) + '</p>'
+            equip_html += '<p><b>道具：</b>' + e("、".join(f"{i.get('name_zh')}（耐久 {i.get('uses')}/{i.get('max_uses')}）" if isinstance(i, dict) else str(i) for i in items)) + f' <span class="small">（来源：{e(items_snap.get("label_zh") or items_snap.get("chapter_id"))}）</span></p>'
         if not equip and not items:
             equip_html = '<p class="small">装备/道具未记录。</p>'
-        ranks_html = ('<p><b>武器熟练度：</b>' + e(" / ".join(f"{k}:{v}" for k, v in ranks.items())) + '</p>') if ranks else '<p class="small">武器熟练度：未记录。</p>'
+        ranks_html = ('<p><b>武器熟练度：</b>' + e(" / ".join(f"{k}:{v}" for k, v in ranks.items())) + f' <span class="small">（来源：{e(ranks_snap.get("label_zh") or ranks_snap.get("chapter_id"))}）</span></p>') if ranks else '<p class="small">武器熟练度：未记录。</p>'
         # contributions
         con_html = ''.join(f'<li><a href="../chapters/{e(x["chapter_id"])}.html">{e(chapter_display(CH_BY[x["chapter_id"]]))} · 第{x.get("turn","?")}回合</a> · {e(event_type_label(x["type"]))}：{e(x["title_zh"])} <span class="small">— {e(x["summary_zh"][:120])}</span></li>' for x in cons[-8:][::-1]) or '<li>暂无已记录的关键事件贡献。</li>'
         rescue_html = ''.join(f'<li><a href="../chapters/{e(x["chapter_id"])}.html">{e(chapter_display(CH_BY[x["chapter_id"]]))} · 第{x.get("turn","?")}回合</a>：{e(x["title_zh"])} — {e(x["summary_zh"])}</li>' for x in rescues) or '<li>暂无救援记录。</li>'

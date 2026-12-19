@@ -14,7 +14,7 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-20T01:10:52+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `暂停游玩 · 等待恢复`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-20T01:12:59+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `暂停游玩 · 等待恢复`。
 
 - **当前**：蠢动者们 · 第 1 回合 · `player_phase_mid_turn`；恢复点 `saves/states/ch14_08_t1_mid_stopped.sav`。
 - **已通关**：14 章（含序章）；进行中 1 章；最终线永久损失 **1**（塞拉（遥远的平原 · 第79回合））；正式时间魔法累计 **10** 次（每章上限 5）。
