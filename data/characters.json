@@ -654,10 +654,30 @@
       ],
       "biography_zh": "费雷的豪爽战士；斧系高伤，Lv3，血厚。",
       "current_status": "active",
-      "status_note_zh": "Turn13 中途：Lv3 HP6/30 EXP86，位于(21,7)，未行动；Turn12已亲手击破(20,7)HP8海盗，目前近身无敌。",
+      "status_note_zh": "Turn16 起点：Lv3 HP6/30 EXP86，位于(21,7)，未行动；无伤药，Turn15仅Wait。",
       "ai_evaluation_zh": "Ch12 因站位过深阵亡回档，被罗文 Rescue 救回；斧系输出在 Ch14 的骑兵/枪兵面前有相克价值。",
       "development_zh": "Lv3 HP6/30 EXP51；Turn11敌方阶段被两海盗重创（HP24→6）。虽然EXP增到51，但必须避免继续在前线单独承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 16,
+          "label_zh": "第14章 Turn16 起点（HP6/30，EXP86）",
+          "hp": 6,
+          "max_hp": 30,
+          "level": 3,
+          "exp": 86,
+          "pos": [
+            21,
+            7
+          ],
+          "equipment": [
+            "Iron axe",
+            "Handaxe"
+          ],
+          "source": "mGBA实时游玩：Turn16起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T06:32:20+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 12,
@@ -960,10 +980,30 @@
       ],
       "biography_zh": "琳篇加入的修女，性格活泼；治疗是队伍的命脉。",
       "current_status": "active",
-      "status_note_zh": "Turn15 起点：Lv1 HP8/17 EXP82，位于(14,3)，未行动；Turn14 Heal马库斯后EXP82。",
+      "status_note_zh": "Turn16 起点：Lv1 HP17/17满血 EXP82，位于(14,3)，未行动；Turn15第二瓶Vulnerary自疗后满血。",
       "ai_evaluation_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
       "development_zh": "Lv1 HP8/17 EXP71；Turn13旧线HP8阵亡→正式回档；重排使用Vulnerary自疗HP8→17，扛弓手一击后HP8进入Turn14。已三次/四次治疗队友（累计EXP）。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 16,
+          "label_zh": "第14章 Turn16 起点（HP17/17满血，EXP82）",
+          "hp": 17,
+          "max_hp": 17,
+          "level": 1,
+          "exp": 82,
+          "pos": [
+            14,
+            3
+          ],
+          "equipment": [
+            "Heal",
+            "Vulnerary"
+          ],
+          "source": "mGBA实时游玩：Turn16起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T06:32:20+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 15,

@@ -271,7 +271,7 @@
       "trigger_event_id": "tm-ch14-03",
       "rollback_turn": 13,
       "rollback_checkpoint": "saves/states/ch14_28_t13_start.sav",
-      "summary_zh": "第四次实际线：Turn14罗文带蕾贝卡(15,4) Iron sword击破(15,5)HP8弓手（EXP69，敌6→5），塞拉Heal马库斯HP20→32（EXP82）；敌方阶段无伤，全员11存活进入Turn15，敌5（HUD Left5）。",
+      "summary_zh": "第四次实际线：Turn14清掉(15,5)弓手、马库斯补满；Turn15塞拉用第二瓶Vulnerary自疗HP8→17（剩1），巴特尔无伤药Wait；敌方阶段无伤，全员11存活进入Turn16，敌5（HUD Left5）。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }

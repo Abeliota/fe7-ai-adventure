@@ -423,7 +423,7 @@
     "title_en": "False Friends",
     "status": "in_progress",
     "objective_zh": "Defeat enemy（敌全灭）",
-    "turns": 15,
+    "turns": 16,
     "turns_source": "hud",
     "play_time": null,
     "survivors": null,
@@ -441,7 +441,7 @@
     "biggest_mistake": "Turn1 马修孤悬阵亡→回档；第一次重排疾孤悬阵亡→回档；Turn3未救下绿色NPC艾尔克；Turn5–6罗文前线HP4；Turn11巴特尔HP24被打到HP6；Turn13旧线（ch14-retry-02）让HP8的塞拉站在(18,2)未自疗、未先清(14,3)HP1海盗，结束回合后被海盗击杀→正式回档（第14章第3次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20 继续至第14章 Turn15 起点并保存 ch14_36_t15_start.sav。Turn14：罗文带蕾贝卡(16,4)→(15,4) Iron sword击破(15,5)HP8弓手（EXP44→69，HUD6→5）；塞拉(15,3)→(14,3) Heal马库斯HP20→32（塞拉EXP71→82）；End Turn后无敌接近，全员11存活进入Turn15，敌5（HUD Left5）：Boss(3,7)HP28、(3,4)HP18、(4,6)HP22、(4,8)HP21、(9,14)HP18。Turn15全员可行动；塞拉HP8、巴特尔HP6、多尔克斯HP14、马库斯32/32、罗文22/29 EXP69背蕾贝卡在15,4。正式时间魔法仍3/5（全局13）。未提前写入未来剧情。",
+    "notes": "2026-12-20 继续至第14章 Turn16 起点并保存 ch14_37_t16_start.sav。Turn15：塞拉用第二瓶Vulnerary自疗HP8→17（剩1、EXP82），巴特尔无伤药选Wait（HP6），多尔克斯HP14未治疗；End Turn后无敌接近，全员11存活进入Turn16，敌5（HUD Left5）：Boss(3,7)HP28、(3,4)HP18、(4,6)HP22、(4,8)HP21、(9,14)HP18。Turn16全员可行动；塞拉HP17、巴特尔HP6、多尔克斯HP14、马库斯32/32、罗文22/29 EXP69背蕾贝卡在15,4。正式时间魔法仍3/5（全局13）。未提前写入未来剧情。",
     "number": "14"
   }
 ]
