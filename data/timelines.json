@@ -258,7 +258,7 @@
       "trigger_event_id": "tm-ch14-02",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
-      "summary_zh": "第三次实际线：口袋阵与反击使全员11存活（两次正式时间魔法后）并推进至Turn4起点；中途保存于 ch14_11_t4_start.sav。绿色NPC艾尔克未加入即HP0，已如实记录。",
+      "summary_zh": "第三次实际线：两次正式时间魔法后全员11存活推进至Turn7起点；Turn4–6以反击/补刀清敌并经历增援；罗文HP4/28；中途保存于 ch14_14_t7_start.sav。绿色NPC艾尔克未加入即HP0，已如实记录。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }

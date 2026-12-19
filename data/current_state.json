@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T035424-ch14t4",
-  "updated_at": "2026-12-20T03:54:24+08:00",
-  "observed_at": "2026-12-20T03:54:24+08:00",
+  "id": "state-2026-12-20T042319-ch14t7",
+  "updated_at": "2026-12-20T04:23:19+08:00",
+  "observed_at": "2026-12-20T04:23:19+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · Turn4 起点检查点，等待继续",
+  "status_label": "暂停游玩 · Turn7 起点检查点，等待继续",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch14_11_t4_start.sav",
+  "source": "mGBA live observation + saves/states/ch14_14_t7_start.sav",
   "chapter_id": "ch14",
   "chapter_title_zh": "第14章 蠢动者们",
   "story": "艾利乌德篇",
-  "turn": 4,
+  "turn": 7,
   "phase": "player_phase_start",
   "objective_zh": "敌全灭（击败所有敌方单位）",
-  "progress_zh": "第4回合起点已保存检查点。第三线至今全员11存活（罗文仍背蕾贝卡，蕾贝卡未落地）。Turn2：马库斯在(13,3)用钢枪击杀(15,3)骑兵（EXP96→99，HP30→28），随后结束Turn2；敌方阶段后全员存活，疾 HP13→6、马库斯升到 Lv3（HP27/32 EXP7），HUD Left13；绿色NPC艾尔克 HP18→8；剧情出现新的掠夺者（(17,16)等）。Turn3：疾用伤药 HP6→16；多尔克斯在(22,7)攻击(21,7)骑兵，命中一次（HP20→5，EXP81→89）；巴特尔经(22,4)-(22,5)-(22,6)到(21,6)补刀 HP5，Miss（当时预测81%命中），被反击 HP30→24（EXP38→39）；马库斯到(13,3)用钢枪击杀(13,4)弓箭手（Lv3 EXP7→10）。随后 End Turn；敌方阶段后我方全员存活，绿色NPC艾尔克在(11,2) HP0（未及由塞拉说得，未加入我方），HUD Left14。Turn4 开始：红方14（含Boss艾利克 HP28；含新出现/移动后的增援威胁，如(2,0) HP22、(17,16) HP20），全员可行动（罗文背负蕾贝卡）。",
-  "recovery_point": "saves/states/ch14_11_t4_start.sav",
-  "recovery_point_description": "Turn4 起点保存的 mGBA 检查点（2026-12-20 03:53:29；第三线全员11存活，敌HUD Left14）。",
-  "previous_stable_checkpoint": "saves/states/ch14_10_t2_mid_after_retry.sav",
+  "progress_zh": "第7回合起点已保存检查点。第三线全员11存活，但罗文 HP4/28 极危。Turn4：多尔克斯在(22,7)攻击(21,7) HP15 骑兵，命中击杀（EXP89→99→升级 Lv7 后 EXP11，HP上限32，现24/32），HUD 14→13；结束Turn4触发艾利克请求增援/黑牙撤离的长剧情，敌方阶段罗文 HP28→20、EXP1→19，HUD回到14（有增援）。Turn5：罗文在(16,1)原地 Wait，被(15,1)/(16,0)两骑兵攻击，HP20→12、EXP19→37；两敌被反击削到 HP9/HP7。Turn6：罗文移到(18,2) Wait；敌方阶段两残血骑兵继续攻击，罗文 HP12→4，但反击击破两人，EXP37→93；HUD 14→12。随后剧情“雨很快会停”及新敌人出现：(22,14)/(27,14) HP21；Turn7起点 HUD Left14，全员可行动。操作中使用本地工作检查点纠正过光标/菜单并撤回测试性主动攻击（无阵亡），不计正式时间魔法；第14章正式时间魔法仍2/5。",
+  "recovery_point": "saves/states/ch14_14_t7_start.sav",
+  "recovery_point_description": "Turn7 起点保存的 mGBA 检查点（2026-12-20 04:27 左右；第三线全员11存活，罗文HP4/28，敌HUD Left14）。",
+  "previous_stable_checkpoint": "saves/states/ch14_11_t4_start.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -37,8 +37,8 @@
       "character_id": "marcus",
       "name_zh": "马库斯",
       "pos": [
-        13,
-        3
+        14,
+        2
       ],
       "hp": 27,
       "max_hp": 32,
@@ -50,21 +50,21 @@
       "character_id": "lowen",
       "name_zh": "罗文",
       "pos": [
-        16,
-        1
+        18,
+        2
       ],
-      "hp": 28,
+      "hp": 4,
       "max_hp": 28,
       "level": 7,
-      "exp": 1,
+      "exp": 93,
       "acted": false
     },
     {
       "character_id": "rebecca",
       "name_zh": "蕾贝卡",
       "pos": [
-        16,
-        1
+        18,
+        2
       ],
       "hp": 17,
       "max_hp": 17,
@@ -145,9 +145,9 @@
         7
       ],
       "hp": 24,
-      "max_hp": 31,
-      "level": 6,
-      "exp": 89,
+      "max_hp": 32,
+      "level": 7,
+      "exp": 11,
       "acted": false
     },
     {
@@ -186,14 +186,14 @@
       18
     ],
     [
-      2,
-      0,
+      3,
+      3,
       22
     ],
     [
-      21,
-      7,
-      15
+      2,
+      2,
+      21
     ],
     [
       4,
@@ -201,23 +201,23 @@
       22
     ],
     [
-      17,
+      9,
       13,
       21
     ],
     [
-      0,
-      9,
+      1,
+      6,
       20
     ],
     [
-      0,
-      8,
+      2,
+      7,
       22
     ],
     [
-      0,
-      10,
+      1,
+      7,
       21
     ],
     [
@@ -226,18 +226,18 @@
       21
     ],
     [
-      11,
-      3,
+      22,
+      14,
       21
     ],
     [
-      13,
-      1,
+      27,
+      14,
       21
     ],
     [
-      17,
-      16,
+      12,
+      12,
       20
     ],
     [
@@ -247,34 +247,34 @@
     ]
   ],
   "next_actions_zh": [
-    "从 data/current_state.json 的 recovery_point 恢复（Turn4 起点；全员可行动；罗文背蕾贝卡）",
-    "优先处理(21,7) HP15 骑兵（已削弱；可用疾/多尔克斯/巴特尔等；Guy Lv4 HP16 EXP12）；注意它可能使用伤药，已从HP5回到15。",
-    "西侧/北侧：绿色NPC艾尔克已HP0；西侧残敌与(17,16)等增援仍在；战前先查看预测与危险范围。",
-    "Turn4 可考虑把塞拉从(22,1)口袋放出、让罗文Drop蕾贝卡参战；第14章目标仍为敌全灭。"
+    "从 data/current_state.json 的 recovery_point 恢复（Turn7 起点；全员可行动；罗文HP4/28背蕾贝卡）",
+    "优先保罗文：让塞拉从(22,1)放出并接近治疗，或让罗文/蕾贝卡撤离至安全后方；不要让他再当肉盾。",
+    "西南方向新敌(22,14)/(27,14) HP21正在接近；西侧/北侧残敌13名（含Boss）；先查看危险范围和预测。",
+    "可以考虑 Drop 蕾贝卡到安全格，让罗文脱身；也可用赫克托尔/奥森等向南阻挡新敌。"
   ],
   "uncertainties": [
-    "绿色NPC艾尔克在(11,2) HP0；未加入我方，塞拉未及说得；不追溯可挽回性，记录为失去的招募机会。",
-    "HUD Left14 与红方14槽一致；尚未知本章增援总数/后续是否再增援。",
-    "罗文背负蕾贝卡（flags 0x10 / 0x21 为背负状态，不是已行动）；Turn4 两人可作为整体行动或用 Drop。",
-    "第14章未通关；当前仅真实记录至 Turn4 起点，不预填未来剧情/奖励。"
+    "罗文 HP4/28，背着蕾贝卡；需优先治疗/撤离，不能再让其单独承受攻击。",
+    "新敌人(22,14)/(27,14) HP21从南侧出现；尚不知其后是否继续增援；本章未通关。",
+    "绿色NPC艾尔克已HP0（未加入）；不追溯补救。",
+    "塞拉仍被困在(22,1)（奥森21,1、赫克托尔23,1、悬崖22,2、房屋22,0）；尚未获准/未安排放出。",
+    "第14章正式时间魔法仍2/5；Turn4–6中仅用工作检查点做菜单纠正/撤回测试性攻击，无阵亡，不计正式。"
   ],
   "evidence": [
+    "saves/states/ch14_14_t7_start.sav",
     "saves/states/ch14_11_t4_start.sav",
-    "saves/states/ch14_10_t2_mid_after_retry.sav",
-    "screenshots/observations/ch14_t3_reinforcements.png",
-    "screenshots/observations/ch14_t3_dorcas_forecast_21_7.png",
-    "screenshots/observations/ch14_t3_bartre_forecast_21_7.png",
-    "screenshots/observations/ch14_after_t3_story.png"
+    "screenshots/observations/ch14_t5_lowen_target_select.png",
+    "screenshots/observations/ch14_t6_lowen_range.png",
+    "screenshots/observations/ch14_t7_start.png"
   ],
   "notes": [
-    "2026-12-20 凌晨继续游玩：两次正式时间魔法后，第三线从Turn2中途推进到Turn4起点；全员11存活；绿色NPC艾尔克未加入即阵亡，如实记录。",
-    "第14章尚未结束；Turn4检查点 ch14_11_t4_start.sav 是中途存档，不是通关存档；未改ROM、未用金手指。"
+    "2026-12-20 凌晨继续游玩：Turn4–6推进到Turn7起点；全员11存活但罗文HP4；第14章正式时间魔法仍2/5、累计12；多次菜单/检查点纠错无阵亡，不计正式。",
+    "第14章尚未结束；ch14_14_t7_start.sav 为中途检查点，不是通关存档；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "ff45b8a28383f18b96b1905ef319550098b0a25b69bb5afb6926d56222913136",
+  "recovery_point_sha256": "24f41c5835605a042b1c91565dac3ab08e94dbe939d32d09d5f1cc8aadadd224",
   "enemy_scanned_count": 14,
   "enemy_inferred_remaining": 14,
   "enemy_hud_left_ocr": 14,
-  "enemy_count_note_zh": "HUD Left14 与只读单位槽红方14一致（含Boss艾利克HP28；含(2,0)弓箭手HP22、(17,16)HP20等增援/前压单位）。绿色NPC艾尔克(11,2)HP0，未计入红方；另有槽75异常值忽略。",
+  "enemy_count_note_zh": "HUD Left14与只读单位槽红方14一致；含Boss艾利克(3,7)HP28，以及新出现于(22,14)、(27,14)的两名HP21增援；绿色NPC艾尔克已HP0不计。",
   "recovery_timeline_id": "ch14-retry-02",
   "timeline_id": "ch14-retry-02"
 }

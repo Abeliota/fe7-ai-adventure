@@ -369,6 +369,16 @@
               "reports/chapter13.html"
             ],
             "confidence": "high"
+          },
+          {
+            "chapter_id": "ch14",
+            "turn": null,
+            "description_zh": "Turn4–6 期间多次从本地工作检查点重载，用于纠正光标/菜单误触，并撤回一次测试性的罗文主动攻击（未发生阵亡）；不计正式时间魔法。",
+            "evidence": [
+              "data/events.jsonl",
+              "saves/states/ch14_14_t7_start.sav"
+            ],
+            "confidence": "high"
           }
         ]
       },

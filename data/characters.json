@@ -200,10 +200,30 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "status_note_zh": "Turn7 起点：Lv7 HP4/28 EXP93；在(18,2)背着蕾贝卡，HP极危，必须优先治疗/撤离。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
-      "development_zh": "从 Lv5→Lv7；若后续能保持安全前排，是最值得继续投入 EXP 的艾利乌德篇角色之一。",
+      "development_zh": "Lv7 HP4/28 EXP93；Turn5–6 以原地Wait/后撤接战，反击击破两名骑兵，但HP从28降到4；高机动但不能再独自承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 7,
+          "label_zh": "第14章 Turn7 起点（反击击破两名骑兵后；HP极危）",
+          "hp": 4,
+          "max_hp": 28,
+          "level": 7,
+          "exp": 93,
+          "pos": [
+            18,
+            2
+          ],
+          "equipment": [
+            "Iron sword",
+            "Javelin"
+          ],
+          "source": "mGBA 实时游玩：Turn7 起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T04:23:19+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 1,
@@ -735,10 +755,29 @@
       ],
       "biography_zh": "琳篇早期加入的战士；忠厚可靠，斧系输出。",
       "current_status": "active",
-      "status_note_zh": "当前在队；(23,5)，第14章第1回合行动状态未确认。",
+      "status_note_zh": "Turn7 起点：Lv7 HP24/32 EXP11；Turn4 在(22,7)击杀(21,7)骑兵并升级。",
       "ai_evaluation_zh": "Lv6，高 HP；Ch12 收掉最后的铁弓敌人，Ch13 多次清杂；是队伍稳定前排。",
-      "development_zh": "斧系对 Ch14 枪兵/骑兵有相克潜力；但先确认他是否已行动。",
+      "development_zh": "Lv7 HP24/32 EXP11；已从Lv6升到Lv7（HP上限+1到32），是东侧近战主力。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 7,
+          "label_zh": "第14章 Turn7 起点（Lv7；击杀(21,7)骑兵后）",
+          "hp": 24,
+          "max_hp": 32,
+          "level": 7,
+          "exp": 11,
+          "pos": [
+            22,
+            7
+          ],
+          "equipment": [
+            "Iron axe"
+          ],
+          "source": "mGBA 实时游玩：Turn7 起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T04:23:19+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 1,
