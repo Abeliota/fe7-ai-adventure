@@ -4,7 +4,7 @@
   "rule_zh": "正式时间魔法只计算“发现角色已阵亡后回档”；每章上限 5 次。预防性回退、菜单纠正、攻击落空后读回、侦察读档、模拟器崩溃恢复等均记为普通悔棋，不计正式。",
   "legacy_rule_note_zh": "序章–第7章属于旧规则时期，没有完整的正式时间魔法账本；相关读档只作历史记载，不强行折算为正式次数。",
   "limit_per_chapter": 5,
-  "formal_total": 10,
+  "formal_total": 12,
   "chapters_summary": [
     {
       "chapter_id": "ch08",
@@ -50,9 +50,9 @@
     },
     {
       "chapter_id": "ch14",
-      "used": 0,
+      "used": 2,
       "limit": 5,
-      "remaining": 5,
+      "remaining": 3,
       "closed": false
     }
   ],
@@ -257,6 +257,48 @@
       "confidence": "medium",
       "note_zh": "报告写 T8 阵亡、读回点却标为 Turn13 起点；二者可能是存档标签/回合计数差异，待核实，不擅自改写。",
       "timeline_id": "ch13-final"
+    },
+    {
+      "id": "tm-ch14-01",
+      "chapter_id": "ch14",
+      "turn": 1,
+      "phase": "enemy_phase",
+      "character_id": "matthew",
+      "fate": "reloaded",
+      "cause_zh": "马修在(22,6)被(25,6)铁枪骑兵与(26,4)标枪骑兵夹击阵亡（HP18→8→0）。",
+      "checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
+      "replan_zh": "读回 Turn1 中途；罗文救出蕾贝卡；马修退入(21,2)，由奥森/巴特尔/赫克托尔与悬崖封住近战入口。",
+      "outcome_zh": "重排线马修存活；该重排线后因疾阵亡再次回档。",
+      "counted_formal": true,
+      "evidence": [
+        "saves/states/ch14_08_t1_mid_stopped.sav",
+        "screenshots/observations/ch14_t2_after_status_exit.png"
+      ],
+      "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
+      "confidence": "high",
+      "note_zh": "角色阵亡后回档，计入正式时间魔法。",
+      "timeline_id": "ch14-retry-01"
+    },
+    {
+      "id": "tm-ch14-02",
+      "chapter_id": "ch14",
+      "turn": 1,
+      "phase": "enemy_phase",
+      "character_id": "guy",
+      "fate": "reloaded",
+      "cause_zh": "疾在(25,4)攻击(26,4)后 HP14；敌方阶段被两名骑兵转而集火阵亡（HP14→0，EXP55）。",
+      "checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
+      "replan_zh": "再次读回 Turn1 中途；第三线让疾留在(21,5)待机、不孤军深入；其余沿用口袋阵与护卫。",
+      "outcome_zh": "第三线全员11存活进入Turn2；Turn2 疾在(21,5)击破(21,6)残血骑兵并升至Lv4。",
+      "counted_formal": true,
+      "evidence": [
+        "saves/states/ch14_08_t1_mid_stopped.sav",
+        "screenshots/observations/ch14_retry3_t2_start.png"
+      ],
+      "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
+      "confidence": "high",
+      "note_zh": "角色阵亡后回档，计入正式时间魔法。",
+      "timeline_id": "ch14-retry-02"
     }
   ],
   "permanent_losses": [
@@ -437,6 +479,30 @@
       ],
       "confidence": "medium",
       "timeline_id": "ch13-final"
+    },
+    {
+      "id": "tl-ch14-retry-01",
+      "chapter_id": "ch14",
+      "label_zh": "第14章 第1次回档线（马修存活、疾阵亡）",
+      "status": "abandoned",
+      "summary_zh": "马修阵亡后读回；口袋阵让马修/塞拉存活，但疾在(25,4) HP14 被集火阵亡，再读回。",
+      "evidence": [
+        "saves/states/ch14_08_t1_mid_stopped.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch14-retry-01"
+    },
+    {
+      "id": "tl-ch14-retry-02",
+      "chapter_id": "ch14",
+      "label_zh": "第14章 当前线（全员存活至Turn2）",
+      "status": "active",
+      "summary_zh": "第二次读回后疾按兵不动；Turn1 全员存活进入Turn2，Turn2 中途保存。",
+      "evidence": [
+        "saves/states/ch14_10_t2_mid_after_retry.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch14-retry-02"
     }
   ]
 }

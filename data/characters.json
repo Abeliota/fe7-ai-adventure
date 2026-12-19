@@ -602,10 +602,30 @@
       ],
       "biography_zh": "被马修说得（Talk）后加入的剑士；持必杀之剑，Lv3。",
       "current_status": "active",
-      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "status_note_zh": "第14章 Turn2 中途：Lv4 HP13/22 EXP11；在第三线击破(21,6)残血骑兵后升级，当前待机恢复。",
       "ai_evaluation_zh": "Ch13 T17 加入；对博伊斯必杀之剑 Mt0，说明高防重甲不是他的猎场；对一般敌人则可用必杀与速度。",
-      "development_zh": "Lv3 EXP45；需要安全练级与补刀，而不是硬碰重甲。",
+      "development_zh": "Lv4 HP13/22 EXP11；必杀之剑爆发高但 HP13 偏低，应先与塞拉/口袋阵保护再补刀。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 2,
+          "label_zh": "第14章 Turn2 中途（第三线；击破(21,6)骑兵后升级）",
+          "hp": 13,
+          "max_hp": 22,
+          "level": 4,
+          "exp": 11,
+          "pos": [
+            21,
+            5
+          ],
+          "equipment": [
+            "必杀之剑",
+            "伤药"
+          ],
+          "source": "mGBA 实时游玩：Turn2 只读单位槽 + 战斗预测",
+          "confidence": "high",
+          "observed_at": "2026-12-20T03:37:04+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 1,

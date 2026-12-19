@@ -194,13 +194,13 @@
     {
       "id": "ch14-live",
       "chapter_id": "ch14",
-      "label_zh": "第14章 当前进行线",
-      "status": "active",
+      "label_zh": "第14章 原线（Turn1 马修阵亡→读回）",
+      "status": "abandoned",
       "parent_id": null,
       "trigger_event_id": null,
       "rollback_turn": null,
       "rollback_checkpoint": null,
-      "summary_zh": "当前进行中的第14章线；尚未发生正式回档。",
+      "summary_zh": "Turn1 原线：马修留在(22,6)，敌方阶段被(25,6)/(26,4)两名骑兵夹击阵亡；读回 ch14_08_t1_mid_stopped.sav（tm-ch14-01）。旧线保留。",
       "source": "历史整理：战报/时间魔法账本/事件记录",
       "confidence": "high"
     },
@@ -234,6 +234,32 @@
       ],
       "summary_zh": "旧线以8人收场；后来改为重打。旧线存档与旧高亮保留。",
       "source": "历史整理：战报/存档名/高亮目录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch14-retry-01",
+      "chapter_id": "ch14",
+      "label_zh": "第14章 第1次回档线（疾阵亡→再读回）",
+      "status": "abandoned",
+      "parent_id": "ch14-live",
+      "trigger_event_id": "tm-ch14-01",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
+      "summary_zh": "第一次重排：口袋阵保护马修/塞拉；但疾在(25,4)攻击后 HP14，敌方阶段被两名骑兵夹击阵亡，遂再读回 T1 中途（tm-ch14-02）。",
+      "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
+      "confidence": "high"
+    },
+    {
+      "id": "ch14-retry-02",
+      "chapter_id": "ch14",
+      "label_zh": "第14章 当前线（全员存活至Turn2）",
+      "status": "active",
+      "parent_id": "ch14-retry-01",
+      "trigger_event_id": "tm-ch14-02",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
+      "summary_zh": "第三次实际线：疾留在(21,5)不孤军深入；口袋阵与反击使全员存活进入Turn2，中途保存于 ch14_10_t2_mid_after_retry.sav。",
+      "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }
   ]

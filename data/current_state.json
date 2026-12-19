@@ -1,23 +1,23 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T003603-ch14t1",
-  "updated_at": "2026-12-20T00:36:03+08:00",
-  "observed_at": "2026-12-20T00:36:03+08:00",
+  "id": "state-2026-12-20T033704-ch14t2",
+  "updated_at": "2026-12-20T03:37:04+08:00",
+  "observed_at": "2026-12-20T03:37:04+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · 等待恢复",
+  "status_label": "暂停游玩 · Turn2 中途检查点，等待继续",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch14_08_t1_mid_stopped.sav",
+  "source": "mGBA live observation + saves/states/ch14_10_t2_mid_after_retry.sav",
   "chapter_id": "ch14",
   "chapter_title_zh": "第14章 蠢动者们",
   "story": "艾利乌德篇",
-  "turn": 1,
+  "turn": 2,
   "phase": "player_phase_mid_turn",
   "objective_zh": "敌全灭（击败所有敌方单位）",
-  "progress_zh": "第1回合中途已停手。马库斯在(14,2)用钢枪击破(14,1)的拉乌斯铁枪兵（HP22→0，经验86→90）；蕾贝卡移动到(16,2)并待机。其余我方单位尚未完成本回合行动；多尔克斯仍位于(23,5)，其行动状态未能确认。",
-  "recovery_point": "saves/states/ch14_08_t1_mid_stopped.sav",
-  "recovery_point_description": "停手时保存的 mGBA 检查点（2026-12-20 00:36:03）；恢复时优先加载它。",
-  "previous_stable_checkpoint": "saves/states/ch14_07_turn1_start.sav",
-  "paused_by_user": true,
+  "progress_zh": "第2回合中途已保存检查点。真实经过：Turn1 原线马修在(22,6)被两名骑兵夹击阵亡→正式回档读回 T1 中途；第一次重排线疾在(25,4)攻击后 HP14，被两名骑兵夹击阵亡→再次正式回档；第三线让疾留在(21,5)待机，罗文在(16,1)救出蕾贝卡，马修退入(21,2)、塞拉在(22,1)，由巴特尔、奥森、赫克托尔封住近战入口。Turn1 敌方阶段靠反击击破 3 名拉乌斯骑兵（红方 20→17，全员存活）；Turn2 开始后疾在(21,5)击破(21,6) HP12 骑兵，升到 Lv4（HP13/22，EXP11）；巴特尔移至(21,4)待机；多尔克斯移至(22,5)以手斧/斧攻击(22,6)骑兵 Miss（显示92%命中），被反击受7伤（HP31→24）；敌仍16名（HUD Left16；另有绿色NPC艾尔克1名未计）。已行动：巴特尔、疾、多尔克斯；待行动：艾利乌德、马库斯、罗文（背蕾贝卡）、赫克托尔、奥森、塞拉、马修。",
+  "recovery_point": "saves/states/ch14_10_t2_mid_after_retry.sav",
+  "recovery_point_description": "Turn2 中途保存的 mGBA 检查点（2026-12-20 03:36:03；重排第三线，全员11存活）。",
+  "previous_stable_checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
+  "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
     {
@@ -40,17 +40,17 @@
         14,
         2
       ],
-      "hp": 32,
+      "hp": 30,
       "max_hp": 32,
       "level": 2,
-      "exp": 90,
-      "acted": true
+      "exp": 96,
+      "acted": false
     },
     {
       "character_id": "lowen",
       "name_zh": "罗文",
       "pos": [
-        20,
+        16,
         1
       ],
       "hp": 28,
@@ -64,33 +64,33 @@
       "name_zh": "蕾贝卡",
       "pos": [
         16,
-        2
+        1
       ],
       "hp": 17,
       "max_hp": 17,
       "level": 1,
       "exp": 21,
-      "acted": true
+      "acted": false
     },
     {
       "character_id": "bartre",
       "name_zh": "巴特尔",
       "pos": [
-        18,
-        3
+        21,
+        4
       ],
       "hp": 30,
       "max_hp": 30,
       "level": 3,
       "exp": 38,
-      "acted": false
+      "acted": true
     },
     {
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "pos": [
-        20,
-        3
+        23,
+        1
       ],
       "hp": 20,
       "max_hp": 20,
@@ -103,7 +103,7 @@
       "name_zh": "奥森",
       "pos": [
         21,
-        4
+        1
       ],
       "hp": 28,
       "max_hp": 28,
@@ -116,7 +116,7 @@
       "name_zh": "塞拉",
       "pos": [
         22,
-        4
+        1
       ],
       "hp": 17,
       "max_hp": 17,
@@ -131,32 +131,31 @@
         21,
         5
       ],
-      "hp": 21,
-      "max_hp": 21,
-      "level": 3,
-      "exp": 45,
-      "acted": false
+      "hp": 13,
+      "max_hp": 22,
+      "level": 4,
+      "exp": 11,
+      "acted": true
     },
     {
       "character_id": "dorcas",
       "name_zh": "多尔克斯",
       "pos": [
-        23,
+        22,
         5
       ],
-      "hp": 31,
+      "hp": 24,
       "max_hp": 31,
       "level": 6,
-      "exp": 80,
-      "acted": null,
-      "acted_note": "未知：停手时处于选择状态，尚未确认是否已恢复原位置或已行动"
+      "exp": 81,
+      "acted": true
     },
     {
       "character_id": "matthew",
       "name_zh": "马修",
       "pos": [
-        22,
-        6
+        21,
+        2
       ],
       "hp": 18,
       "max_hp": 18,
@@ -187,13 +186,13 @@
       18
     ],
     [
-      12,
-      8,
+      13,
+      4,
       19
     ],
     [
-      26,
-      4,
+      22,
+      6,
       20
     ],
     [
@@ -202,8 +201,8 @@
       22
     ],
     [
-      5,
-      5,
+      8,
+      3,
       21
     ],
     [
@@ -227,23 +226,23 @@
       21
     ],
     [
+      4,
       3,
-      9,
       21
     ],
     [
       3,
-      10,
+      3,
       21
     ],
     [
-      9,
-      6,
+      13,
+      5,
       21
     ],
     [
-      9,
-      7,
+      12,
+      5,
       21
     ],
     [
@@ -252,33 +251,38 @@
       18
     ],
     [
-      17,
-      8,
+      15,
+      3,
       20
     ]
   ],
   "next_actions_zh": [
-    "从 data/current_state.json 的 recovery_point 恢复（不要用 Turn 1 起点重复马库斯的击杀）",
-    "先只读确认多尔克斯是否已行动/是否仍在选择状态，再继续第1回合剩余行动",
-    "继续前先看全新预测；本页不会自动实时更新"
+    "从 data/current_state.json 的 recovery_point 恢复（Turn2 中途，已行动：巴特尔/疾/多尔克斯；其余待行动）",
+    "Turn2 剩余可行动：艾利乌德、马库斯、罗文（背蕾贝卡）、赫克托尔、奥森、塞拉、马修",
+    "(22,6) 的 HP20 骑兵威胁马修/多尔克斯；Turn2 可让赫克托尔从(23,1)绕到(23,6)或让马修/下回合疾清理；注意 (23,6) 对赫克托尔移动范围不可达（已实测）。",
+    "南侧 (15,3) HP20 骑兵可由马库斯/罗文夹击；罗文仍背着蕾贝卡，必要时 Drop。"
   ],
   "uncertainties": [
-    "多尔克斯的行动状态未知",
-    "第14章战前剧情中埃尔克（绿色NPC）与汉娜的加入状态尚未确认；他们不在本回合11名出击名单中",
-    "敌方扫描16个活跃槽（初始17、已击破1）；HUD OCR 曾读 Left21，尚未核实，故 enemy_hud_left_ocr=21 仅为未核实观察，不作为剩余数"
+    "绿色NPC艾尔克(11,2, HP18)为友方/可说得对象，尚未派塞拉说得；不计入敌数。",
+    "本线尚未见到汉娜/增援；第14章全图敌方总数与后续增援未知，只记录当前 HUD/内存一致的16。",
+    "疾在两次阵亡回档后的当前线为 Lv4 HP13/22 EXP11；旧两线的阵亡不回填为永久损失（已回档）。"
   ],
   "evidence": [
+    "saves/states/ch14_10_t2_mid_after_retry.sav",
     "saves/states/ch14_08_t1_mid_stopped.sav",
-    "tools/tmp/ch14_live_after_stop.bin（本地只读内存快照，未入库）"
+    "screenshots/observations/ch14_retry3_t2_start.png",
+    "screenshots/observations/ch14_r3_t2_guy_forecast_21_6.png",
+    "screenshots/observations/ch14_r3_t2_dorcas_forecast.png"
   ],
   "notes": [
-    "第13章通关存档在 saves/gba/FE7_ch13_clear.sav；进行中的第14章尚未做游戏内存档。"
+    "2026-12-20 凌晨继续游玩：两次因阵亡使用正式时间魔法（马修→读回；第一次重排线疾→再读回），当前为第三条实际线，全员11存活进入Turn2。",
+    "第14章尚未结束；本检查点为 Turn2 中途，不是通关存档。未改写ROM/未使用金手指。"
   ],
-  "recovery_point_sha256": "f06a8df520a13514eb570d6fc880c4b2720144e61321c28335491f1624d09cd8",
+  "recovery_point_sha256": "1aa6af52dc380e6d7cb3416f47b403663c6d639a02f2044cd099c67945e01e82",
   "enemy_scanned_count": 16,
   "enemy_inferred_remaining": 16,
-  "enemy_hud_left_ocr": 21,
-  "enemy_count_note_zh": "内存扫描活跃敌方槽16（停手时，初始17、已击破1）；enemy_inferred_remaining=16 同为本快照推断；HUD OCR 曾读 Left21，未能核实，单列不混用。",
-  "recovery_timeline_id": "ch14-live",
-  "timeline_id": "ch14-live"
+  "enemy_hud_left_ocr": 16,
+  "enemy_count_note_zh": "HUD Left16 与只读单位槽红方16名一致（含Boss艾利克 HP28）；绿色NPC艾尔克在(11,2) HP18，不计入敌数。",
+  "recovery_timeline_id": "ch14-retry-02",
+  "timeline_id": "ch14-retry-02"
 }
