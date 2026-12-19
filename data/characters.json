@@ -1,0 +1,1100 @@
+{
+  "schema_version": "2.0.0",
+  "updated_at": "2026-12-20T00:36:03+08:00",
+  "characters": [
+    {
+      "id": "eliwood",
+      "name_zh": "艾利乌德",
+      "name_en": "Eliwood",
+      "aliases": [],
+      "role": "lord",
+      "class_zh": "领主",
+      "class_en": null,
+      "first_met_chapter": "ch11",
+      "join_chapter": "ch11",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "费雷侯爵艾尔巴特之子，为寻找失踪的父亲踏上旅程；队伍的核心与压制点。",
+      "current_status": "active",
+      "status_note_zh": "当前在队，第14章第1回合尚未行动。",
+      "ai_evaluation_zh": "低等级但必须保命；用细剑对骑兵/重甲特效创造补刀机会。",
+      "development_zh": "还在成长期；与马库斯、罗文等老骑士的等级差明显，后续要让他多拿安全 EXP，不能只当移动的压制点。",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 18,
+          "max_hp": 18,
+          "level": 1,
+          "exp": 0,
+          "pos": [
+            20,
+            2
+          ],
+          "equipment": [
+            "细剑",
+            "伤药"
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "high"
+        },
+        {
+          "chapter_id": "ch13",
+          "turn": 50,
+          "label_zh": "第13章通关时",
+          "hp": 18,
+          "max_hp": 18,
+          "level": 1,
+          "exp": 0,
+          "pos": [
+            2,
+            10
+          ],
+          "source": "reports/chapter13.html",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "marcus",
+      "name_zh": "马库斯",
+      "name_en": "Marcus",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "圣骑士",
+      "class_en": null,
+      "first_met_chapter": "ch11",
+      "join_chapter": "ch11",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
+      "current_status": "active",
+      "status_note_zh": "当前在队；第14章第1回合已击杀(14,1)枪兵并结束行动。",
+      "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
+      "development_zh": "从 Ch13 的 1 HP 生还到 Ch14 主动击破枪兵；继续扮演低等级角色的盾牌。",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 32,
+          "max_hp": 32,
+          "level": 2,
+          "exp": 90,
+          "pos": [
+            14,
+            2
+          ],
+          "equipment": [
+            "钢枪",
+            "钢剑"
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "high",
+          "note_zh": "钢枪耐久约29；经验从86升到90。"
+        },
+        {
+          "chapter_id": "ch13",
+          "turn": 50,
+          "label_zh": "第13章通关时",
+          "hp": 1,
+          "max_hp": 32,
+          "level": 2,
+          "exp": 86,
+          "source": "reports/chapter13.html",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "lowen",
+      "name_zh": "罗文",
+      "name_en": "Lowen",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "骑士",
+      "class_en": null,
+      "first_met_chapter": "ch11",
+      "join_chapter": "ch11",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
+      "current_status": "active",
+      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
+      "development_zh": "从 Lv5→Lv7；若后续能保持安全前排，是最值得继续投入 EXP 的艾利乌德篇角色之一。",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 28,
+          "max_hp": 28,
+          "level": 7,
+          "exp": 1,
+          "pos": [
+            20,
+            1
+          ],
+          "equipment": [
+            "铁剑",
+            "钢枪",
+            "标枪"
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "high"
+        },
+        {
+          "chapter_id": "ch13",
+          "turn": 50,
+          "label_zh": "第13章通关时",
+          "hp": 7,
+          "max_hp": 28,
+          "level": 7,
+          "exp": 1,
+          "source": "reports/chapter13.html",
+          "confidence": "high"
+        },
+        {
+          "chapter_id": "ch13",
+          "turn": 27,
+          "label_zh": "第13章 Turn27 结束时",
+          "hp": 20,
+          "max_hp": 28,
+          "level": 7,
+          "exp": 0,
+          "source": "reports/chapter13.html",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "rebecca",
+      "name_zh": "蕾贝卡",
+      "name_en": "Rebecca",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "弓箭手",
+      "class_en": null,
+      "first_met_chapter": "ch11",
+      "join_chapter": "ch11",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "费雷的年轻弓手；擅长两格安全输出，成长好但血薄。",
+      "current_status": "active",
+      "status_note_zh": "当前在队；第14章已从(19,2)移到(16,2)并待机。",
+      "ai_evaluation_zh": "低等级、需保护；Ch13 被疾追击阵亡后回档救回，靠 Rescue 才能活到通关。对高防 Boies 无输出，适合清弓/法/补刀。",
+      "development_zh": "Lv1 EXP21；第14章要争取安全的两格攻击与补刀经验，不能再让她暴露在骑兵追击范围。",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 17,
+          "max_hp": 17,
+          "level": 1,
+          "exp": 21,
+          "pos": [
+            16,
+            2
+          ],
+          "equipment": [
+            "铁弓"
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "high"
+        },
+        {
+          "chapter_id": "ch13",
+          "turn": 50,
+          "label_zh": "第13章通关时",
+          "hp": 3,
+          "max_hp": 17,
+          "level": 1,
+          "exp": 21,
+          "source": "reports/chapter13.html",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "bartre",
+      "name_zh": "巴特尔",
+      "name_en": "Bartre",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "战士",
+      "class_en": null,
+      "first_met_chapter": "ch11",
+      "join_chapter": "ch11",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "费雷的豪爽战士；斧系高伤，Lv3，血厚。",
+      "current_status": "active",
+      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "ai_evaluation_zh": "Ch12 因站位过深阵亡回档，被罗文 Rescue 救回；斧系输出在 Ch14 的骑兵/枪兵面前有相克价值。",
+      "development_zh": "仍 Lv3；需要让他多参与实际击杀，而不是全程站桩。",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 30,
+          "max_hp": 30,
+          "level": 3,
+          "exp": 38,
+          "pos": [
+            18,
+            3
+          ],
+          "equipment": [
+            "铁斧",
+            "钢斧",
+            "手斧"
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "high"
+        },
+        {
+          "chapter_id": "ch13",
+          "turn": 50,
+          "label_zh": "第13章通关时",
+          "hp": 30,
+          "max_hp": 30,
+          "level": 3,
+          "exp": 38,
+          "source": "reports/chapter13.html",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "hector",
+      "name_zh": "赫克托尔",
+      "name_en": "Hector",
+      "aliases": [],
+      "role": "lord",
+      "class_zh": "领主",
+      "class_en": null,
+      "first_met_chapter": "ch12",
+      "join_chapter": "ch12",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "奥斯迪亚侯爵之弟，艾利乌德的挚友；持专用斧沃夫拜尔（对重甲/骑兵特效）。",
+      "current_status": "active",
+      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "ai_evaluation_zh": "Ch13 的破局 MVP：在(2,11)用沃夫拜尔两次命中，把 HP27/Def13 的博伊斯打到 1；之后靠罗文 Rescue 活下来。",
+      "development_zh": "低等级但关键；Lv2→3 近在眼前。需要养成先回血再上前、保留伤药的习惯。",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 20,
+          "max_hp": 20,
+          "level": 2,
+          "exp": 89,
+          "pos": [
+            20,
+            3
+          ],
+          "equipment": [
+            "沃夫拜尔",
+            "伤药×2"
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "high",
+          "note_zh": "伤药在第13章用掉1瓶；原为3瓶。"
+        },
+        {
+          "chapter_id": "ch13",
+          "turn": 50,
+          "label_zh": "第13章通关时",
+          "hp": 1,
+          "max_hp": 20,
+          "level": 2,
+          "exp": 89,
+          "source": "reports/chapter13.html",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "oswin",
+      "name_zh": "奥森",
+      "name_en": "Oswin",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "重甲骑士",
+      "class_en": null,
+      "first_met_chapter": "ch12",
+      "join_chapter": "ch12",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "奥斯迪亚的重甲骑士；本局 Lv9，高防御的前排。",
+      "current_status": "active",
+      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "ai_evaluation_zh": "高等级重甲，适合卡位与吸收伤害；因 EXP 价值低，优先让低等级角色收头。",
+      "development_zh": "Lv9；对骑兵的枪兵有威胁，注意不要堵住低等级角色输出路径。",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 28,
+          "max_hp": 28,
+          "level": 9,
+          "exp": 27,
+          "pos": [
+            21,
+            4
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "serra",
+      "name_zh": "塞拉",
+      "name_en": "Serra",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "修女",
+      "class_en": null,
+      "first_met_chapter": "ch05",
+      "join_chapter": "ch05",
+      "stories": [
+        "琳篇",
+        "艾利乌德篇"
+      ],
+      "biography_zh": "琳篇加入的修女，性格活泼；治疗是队伍的命脉。",
+      "current_status": "active",
+      "status_note_zh": "当前在艾利乌德篇队伍中，第14章第1回合尚未行动。琳篇最终线 Turn79 曾永久阵亡；艾利乌德篇以 Lv1/HP17 重新可操作，按篇章分开记录。",
+      "ai_evaluation_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
+      "development_zh": "琳篇的塞拉在最终线 Turn79 永久阵亡；艾利乌德篇的塞拉以 Lv1/17 HP 重新可操作，按篇章分开记录。",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 17,
+          "max_hp": 17,
+          "level": 1,
+          "exp": 36,
+          "pos": [
+            22,
+            4
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "guy",
+      "name_zh": "疾",
+      "name_en": "Guy",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "剑士",
+      "class_en": null,
+      "first_met_chapter": "ch13",
+      "join_chapter": "ch13",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "被马修说得（Talk）后加入的剑士；持必杀之剑，Lv3。",
+      "current_status": "active",
+      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "ai_evaluation_zh": "Ch13 T17 加入；对博伊斯必杀之剑 Mt0，说明高防重甲不是他的猎场；对一般敌人则可用必杀与速度。",
+      "development_zh": "Lv3 EXP45；需要安全练级与补刀，而不是硬碰重甲。",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 21,
+          "max_hp": 21,
+          "level": 3,
+          "exp": 45,
+          "pos": [
+            21,
+            5
+          ],
+          "equipment": [
+            "必杀之剑"
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "high"
+        },
+        {
+          "chapter_id": "ch13",
+          "turn": 50,
+          "label_zh": "第13章通关时",
+          "hp": 18,
+          "max_hp": 21,
+          "level": 3,
+          "exp": 45,
+          "source": "reports/chapter13.html",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "dorcas",
+      "name_zh": "多尔克斯",
+      "name_en": "Dorcas",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "战士",
+      "class_en": null,
+      "first_met_chapter": "ch04",
+      "join_chapter": "ch04",
+      "stories": [
+        "琳篇",
+        "艾利乌德篇"
+      ],
+      "biography_zh": "琳篇早期加入的战士；忠厚可靠，斧系输出。",
+      "current_status": "active",
+      "status_note_zh": "当前在队；(23,5)，第14章第1回合行动状态未确认。",
+      "ai_evaluation_zh": "Lv6，高 HP；Ch12 收掉最后的铁弓敌人，Ch13 多次清杂；是队伍稳定前排。",
+      "development_zh": "斧系对 Ch14 枪兵/骑兵有相克潜力；但先确认他是否已行动。",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 31,
+          "max_hp": 31,
+          "level": 6,
+          "exp": 80,
+          "pos": [
+            23,
+            5
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "high",
+          "note_zh": "acted：未知（停手时可能处于选择状态）"
+        }
+      ]
+    },
+    {
+      "id": "matthew",
+      "name_zh": "马修",
+      "name_en": "Matthew",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "盗贼",
+      "class_en": null,
+      "first_met_chapter": "ch06",
+      "join_chapter": "ch06",
+      "stories": [
+        "琳篇",
+        "艾利乌德篇"
+      ],
+      "biography_zh": "盗贼，琳篇加入；艾利乌德篇中由他负责侦察、开锁与说得。",
+      "current_status": "active",
+      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "ai_evaluation_zh": "Ch13 T17 在(16,6) Talk 说得疾，是本章关键外交手；Lv3 但适合收尾与探索。",
+      "development_zh": "保留给说得/开锁；不要让他顶骑兵。",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 18,
+          "max_hp": 18,
+          "level": 3,
+          "exp": 40,
+          "pos": [
+            22,
+            6
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "lyn",
+      "name_zh": "琳",
+      "name_en": "Lyn",
+      "aliases": [],
+      "role": "lord",
+      "class_zh": "领主",
+      "class_en": null,
+      "first_met_chapter": "prologue",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "洛卡族最后的少女，琳篇主角；后与艾利乌德合流。",
+      "current_status": "standby",
+      "status_note_zh": "琳篇最终线存活；艾利乌德篇当前11人出击名单中未出现。",
+      "ai_evaluation_zh": "琳篇的成长核心；Mani Katti 是关键输出。",
+      "development_zh": "当前未在艾利乌德篇队伍中，不记为阵亡。",
+      "snapshots": [
+        {
+          "chapter_id": "ch10",
+          "turn": 118,
+          "label_zh": "琳篇终章后",
+          "hp": "7/23",
+          "source": "memory/game_progress.md",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "id": "sain",
+      "name_zh": "赛因",
+      "name_en": "Sain",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "骑士",
+      "class_en": null,
+      "first_met_chapter": "ch01",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "凯林的骑士，肯特的搭档；轻浮但可靠的前排。",
+      "current_status": "standby",
+      "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
+      "ai_evaluation_zh": "琳篇多次关键击破，尤其 Ch7 反击击破 Heintz。",
+      "development_zh": "当前未在艾利乌德篇队伍中，不记为阵亡。",
+      "snapshots": [
+        {
+          "chapter_id": "ch10",
+          "turn": 118,
+          "label_zh": "琳篇终章后",
+          "hp": "2/23",
+          "source": "memory/game_progress.md",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "id": "kent",
+      "name_zh": "肯特",
+      "name_en": "Kent",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "骑士",
+      "class_en": null,
+      "first_met_chapter": "ch01",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "凯林的骑士，严谨守礼；赛因的搭档。",
+      "current_status": "standby",
+      "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中（不是阵亡）。旧时间线曾在 Ch8 Turn2 阵亡，已因正式时间魔法被改写，不计入最终线。",
+      "ai_evaluation_zh": "最终线活着；旧线阵亡仅作为废弃时间线历史保留。",
+      "development_zh": "曾因 Turn2 阵亡成为 Ch8 第1次正式时间魔法；重排后存活至终章。",
+      "snapshots": []
+    },
+    {
+      "id": "florina",
+      "name_zh": "弗罗莉娜",
+      "name_en": "Florina",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "天马骑士",
+      "class_en": null,
+      "first_met_chapter": "ch03",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "伊利耶的见习天马骑士；怕生但飞行机动无可替代。",
+      "current_status": "standby",
+      "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
+      "ai_evaluation_zh": "Ch9 背着肯特飞回安全区；多次在 Fort 回血。",
+      "development_zh": "以前是“脆皮”，但学会用机动与地形保护她。",
+      "snapshots": []
+    },
+    {
+      "id": "wil",
+      "name_zh": "威尔",
+      "name_en": "Wil",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "弓箭手",
+      "class_en": null,
+      "first_met_chapter": "ch03",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "旅途中加入的弓手；谨慎的远程输出。",
+      "current_status": "standby",
+      "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
+      "ai_evaluation_zh": "Ch3 在遗迹上四箭击破 Migal。",
+      "development_zh": "未在艾利乌德篇当前队。",
+      "snapshots": []
+    },
+    {
+      "id": "erk",
+      "name_zh": "艾尔克",
+      "name_en": "Erk",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "魔法师",
+      "class_en": null,
+      "first_met_chapter": "ch05",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "边境加入的魔法师；艾尔克在琳篇可以远程输出。",
+      "current_status": "unknown",
+      "status_note_zh": "琳篇最终线存活；第14章战前以绿色NPC形式出现，是否可说得很尚未确认。",
+      "ai_evaluation_zh": "Ch9 T6 阵亡→回档后改退(0,10)；在 Ch14 开场再次出现。",
+      "development_zh": "当前状态需在游戏中确认；不因暂时不在队记作阵亡。",
+      "snapshots": []
+    },
+    {
+      "id": "rath",
+      "name_zh": "拉斯",
+      "name_en": "Rath",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "游牧民",
+      "class_en": null,
+      "first_met_chapter": "ch06",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "萨卡出身的游牧民；守护队长，擅长短弓。",
+      "current_status": "standby",
+      "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
+      "ai_evaluation_zh": "Ch6 的 MVP：三回合短弓无伤击破 Boss Bool。",
+      "development_zh": "未在艾利乌德篇当前队。",
+      "snapshots": []
+    },
+    {
+      "id": "nils",
+      "name_zh": "尼尔斯",
+      "name_en": "Nils",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "吟游诗人",
+      "class_en": null,
+      "first_met_chapter": "ch06",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "能吹奏再动之曲的吟游诗人；不能战斗但能用 Play 让队友再动。",
+      "current_status": "standby",
+      "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
+      "ai_evaluation_zh": "Ch7 起与琳同行；用 Play 创造再动。",
+      "development_zh": "未在艾利乌德篇当前队。",
+      "snapshots": []
+    },
+    {
+      "id": "lucius",
+      "name_zh": "卢修斯",
+      "name_en": "Lucius",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "修士",
+      "class_en": null,
+      "first_met_chapter": "ch07",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "温柔的修士，光魔法使用者；琳篇同伴。",
+      "current_status": "standby",
+      "status_note_zh": "琳篇最终线存活；Ch10 T13 曾阵亡并回档救回。",
+      "ai_evaluation_zh": "Ch10 T13 阵亡→读回治疗；最终线存活。",
+      "development_zh": "未在艾利乌德篇当前队。",
+      "snapshots": []
+    },
+    {
+      "id": "wallace",
+      "name_zh": "华莱士",
+      "name_en": "Wallace",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "重甲将军",
+      "class_en": null,
+      "first_met_chapter": "ch09",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "豪爽的重甲将军；琳篇强力前排。",
+      "current_status": "standby",
+      "status_note_zh": "琳篇最终线存活；Ch10 T107 阵亡后回档救回。",
+      "ai_evaluation_zh": "Ch10 用 Fort(5,16) 回血并反击击破 Boss Lundgren。",
+      "development_zh": "未在艾利乌德篇当前队。",
+      "snapshots": []
+    },
+    {
+      "id": "hannah",
+      "name_zh": "汉娜",
+      "name_en": "Hannah",
+      "aliases": [],
+      "role": "npc",
+      "class_zh": "占卜师",
+      "class_en": null,
+      "first_met_chapter": "ch14",
+      "join_chapter": null,
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "在拉乌斯城郊出现的占卜师；会提供占卜提示。",
+      "current_status": "unconfirmed",
+      "status_note_zh": "第14章战前剧情中出现；当前11名出击名单不含她，是否入队/能否操作尚未确认。",
+      "ai_evaluation_zh": "已知会给出战前提示；未知是否为可操作单位。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "erik",
+      "name_zh": "艾利库",
+      "name_en": "Erik",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "骑士",
+      "class_en": null,
+      "first_met_chapter": "ch14",
+      "join_chapter": null,
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "拉乌斯侯爵之子，第14章敌方 Boss；第14章目标为敌全灭。",
+      "current_status": "enemy",
+      "status_note_zh": "第14章目前仍在战斗中；初步观察位于(3,7) HP28（来自停手时内存扫描），尚未击破。",
+      "ai_evaluation_zh": "当前仅为已观察信息，未提前引入后续剧情。",
+      "development_zh": "",
+      "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 1,
+          "label_zh": "第14章 Turn1 停手时",
+          "hp": 28,
+          "pos": [
+            3,
+            7
+          ],
+          "source": "ch14_08_t1_mid_stopped.sav",
+          "confidence": "medium",
+          "note_zh": "敌方槽0x1170；未读取等级/职业名称。"
+        }
+      ]
+    },
+    {
+      "id": "boies",
+      "name_zh": "博伊斯",
+      "name_en": "Boies",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "重甲骑士",
+      "class_en": null,
+      "first_met_chapter": "ch13",
+      "join_chapter": null,
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "第13章镇守gate的骑士Boss；HP27、Def13、钢枪、不移动。",
+      "current_status": "defeated",
+      "status_note_zh": "第13章被马库斯的钢枪反击击破。",
+      "ai_evaluation_zh": "低Str剑系对他伤害为0；赫克托尔的沃夫拜尔14伤害破防。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "zagan",
+      "name_zh": "扎甘",
+      "name_en": "Zagan",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "战士",
+      "class_en": null,
+      "first_met_chapter": "ch12",
+      "join_chapter": null,
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "第12章Boss；被罗文击杀。",
+      "current_status": "defeated",
+      "status_note_zh": "第12章通关时击破。",
+      "ai_evaluation_zh": "曾把巴特尔打至危险线；最终由罗文收掉。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "groznyi",
+      "name_zh": "格罗兹尼",
+      "name_en": "Groznyi",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "山贼头目",
+      "class_en": null,
+      "first_met_chapter": "ch11",
+      "join_chapter": null,
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "第11章Boss；被马库斯两击杀。",
+      "current_status": "defeated",
+      "status_note_zh": "第11章击败。",
+      "ai_evaluation_zh": "马库斯的关键首功。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "migal",
+      "name_zh": "米加尔",
+      "name_en": "Migal",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "山贼头目",
+      "class_en": null,
+      "first_met_chapter": "ch03",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "第3章Boss；被威尔四箭击破。",
+      "current_status": "defeated",
+      "status_note_zh": "第3章击败。",
+      "ai_evaluation_zh": "弓手安全输出示范。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "glass",
+      "name_zh": "格拉斯",
+      "name_en": "Glass",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "剑士",
+      "class_en": null,
+      "first_met_chapter": "ch02",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "第2章王座Boss；被琳 6×2 收掉。",
+      "current_status": "defeated",
+      "status_note_zh": "第2章击败。",
+      "ai_evaluation_zh": "王座 DEF+2 / AVO+20；先手时需计算反击。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "bug",
+      "name_zh": "巴格",
+      "name_en": "Bug",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "山贼头目",
+      "class_en": null,
+      "first_met_chapter": "ch05",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "第5章Boss；被赛因收尾。",
+      "current_status": "defeated",
+      "status_note_zh": "第5章击败。",
+      "ai_evaluation_zh": "低命中赌局的反面教材。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "heintz",
+      "name_zh": "海因茨",
+      "name_en": "Heintz",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "黑之牙术士",
+      "class_en": null,
+      "first_met_chapter": "ch07",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "第7章Boss；被赛因反击击破。",
+      "current_status": "defeated",
+      "status_note_zh": "第7章 Turn37 敌方阶段被反击击破。",
+      "ai_evaluation_zh": "北桥绕路17回合的代价；反击收尾。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "yogi",
+      "name_zh": "约吉",
+      "name_en": "Yogi",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "骑士",
+      "class_en": null,
+      "first_met_chapter": "ch08",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "第8章Boss；被琳的 Mani Katti 15×2 击破。",
+      "current_status": "defeated",
+      "status_note_zh": "第8章击败。",
+      "ai_evaluation_zh": "6 HP 的琳以 100% 命中完成收尾。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "lundgren",
+      "name_zh": "伦德格伦",
+      "name_en": "Lundgren",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "将军",
+      "class_en": null,
+      "first_met_chapter": "ch10",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "第10章 Lyn 篇终章 Boss；最终被华莱士反击击破。",
+      "current_status": "defeated",
+      "status_note_zh": "第10章击败。",
+      "ai_evaluation_zh": "Gate 回血 +7 机制；华莱士靠 Fort 回血。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "batta",
+      "name_zh": "巴塔",
+      "name_en": "Batta",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "山贼头目",
+      "class_en": null,
+      "first_met_chapter": "prologue",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "序章Boss；被琳击破。",
+      "current_status": "defeated",
+      "status_note_zh": "序章击败。",
+      "ai_evaluation_zh": "首个Boss，教学战。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "zugu",
+      "name_zh": "祖古",
+      "name_en": "Zugu",
+      "aliases": [],
+      "role": "boss",
+      "class_zh": "山贼头目",
+      "class_en": null,
+      "first_met_chapter": "ch01",
+      "join_chapter": null,
+      "stories": [
+        "琳篇"
+      ],
+      "biography_zh": "第1章Boss；被琳击破。",
+      "current_status": "defeated",
+      "status_note_zh": "第1章击败。",
+      "ai_evaluation_zh": "森林诱敌的范例。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "darin",
+      "name_zh": "达兰",
+      "name_en": "Darin",
+      "aliases": [],
+      "role": "npc",
+      "class_zh": "拉乌斯侯爵",
+      "class_en": null,
+      "first_met_chapter": "ch14",
+      "join_chapter": null,
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "拉乌斯侯爵；海尔曼口中“知道一切”的人。",
+      "current_status": "unknown",
+      "status_note_zh": "第14章战前剧情提及；尚未直接在本章接触。",
+      "ai_evaluation_zh": "当前信息来自剧情对白；不提前写入未来。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "helman",
+      "name_zh": "海尔曼",
+      "name_en": "Helman",
+      "aliases": [],
+      "role": "npc",
+      "class_zh": "桑塔鲁斯侯爵",
+      "class_en": null,
+      "first_met_chapter": "ch13",
+      "join_chapter": null,
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "艾尔巴特的好友；临终告知去Laus找达兰并提防黑之牙。",
+      "current_status": "deceased_story",
+      "status_note_zh": "第13章通关剧情中病逝/伤重离世；属于剧情事件，不是战败阵亡。",
+      "ai_evaluation_zh": "临终托付推动主线。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "elbert",
+      "name_zh": "艾尔巴特",
+      "name_en": "Elbert",
+      "aliases": [],
+      "role": "npc",
+      "class_zh": "费雷侯爵",
+      "class_en": null,
+      "first_met_chapter": "ch11",
+      "join_chapter": null,
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "艾利乌德之父；失踪，是旅程的起因。",
+      "current_status": "missing",
+      "status_note_zh": "剧情中失踪；是否生还未知。",
+      "ai_evaluation_zh": "不把未知写成阵亡。",
+      "development_zh": "",
+      "snapshots": []
+    },
+    {
+      "id": "ephidel",
+      "name_zh": "艾菲迪尔",
+      "name_en": "Ephidel",
+      "aliases": [],
+      "role": "npc",
+      "class_zh": "神秘魔道士",
+      "class_en": null,
+      "first_met_chapter": "ch14",
+      "join_chapter": null,
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "海尔曼生前与拉乌斯方面的神秘魔道士；第14章背景中提及。",
+      "current_status": "unknown",
+      "status_note_zh": "剧情提及；尚未正面遭遇/确认身份。",
+      "ai_evaluation_zh": "黑之牙相关线索；按当前剧情记录。",
+      "development_zh": "",
+      "snapshots": []
+    }
+  ]
+}

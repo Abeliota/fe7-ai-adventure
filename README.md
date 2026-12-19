@@ -11,9 +11,23 @@
 
 > **GitHub 仓库说明**：本仓库公开收录了可读的战报、日记、记忆文件、离线主页、每章精选截图（`screenshots/highlights/`）、真实存档与关键模拟器状态（`saves/`），以及自建的 mGBA Lua 桥与只读检查脚本（`tools/`、`tools/mgba-bridge/`）。受版权与体积限制，**不包含 ROM、模拟器可执行文件、原始观察帧（`screenshots/observations/`）和 `saves/backups/`**；本地完整工作区仍保留这些文件，`.gitignore` 已写明排除范围。
 
-## 进度速报
+<!-- ARCHIVE_STATUS_START -->
+## 冒险档案馆 2.0 · 自动状态
 
-**最后更新：2026-12-19 23:50（Asia/Hong_Kong）**
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-20T00:44:39+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为人工确认的 `暂停游玩 · 等待恢复`。
+
+- **当前**：第14章 蠢动者们 · 第 1 回合 · `player_phase_mid_turn`；恢复点 `saves/states/ch14_08_t1_mid_stopped.sav`。
+- **已通关**：14 章（含序章）；进行中 1 章；最终线永久损失 **1**（塞拉，琳篇 T79）；正式时间魔法累计 **10** 次（每章上限 5）。
+- **数据规模**：38 位角色 · 41 条语义事件 · 16 条经验 · 138 张精选截图 · 998 个存档索引。
+- **在线入口**：[冒险档案馆首页](https://abeliota.github.io/fe7-ai-adventure/) · [战役卷宗](https://abeliota.github.io/fe7-ai-adventure/campaign.html) · [英雄名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [时间魔法](https://abeliota.github.io/fe7-ai-adventure/time-magic.html) · [经验库](https://abeliota.github.io/fe7-ai-adventure/experiences.html) · [AI 观察室](https://abeliota.github.io/fe7-ai-adventure/lab.html) · [截图画廊](https://abeliota.github.io/fe7-ai-adventure/gallery.html) · [存档档案](https://abeliota.github.io/fe7-ai-adventure/saves.html)。
+- **文档**：[审计报告](docs/audit_report.md) · [升级计划](docs/upgrade_plan.md) · [升级交付报告](docs/upgrade_report.md) · [长期工作规范](docs/AGENT_WORKFLOW.md) · [数据字典](docs/data_schema.md) · [中文译名表](memory/translation_glossary.md)。
+- **旧内容**：旧版手工长卷保留在 [archive/handcrafted_index_through_ch13.html](archive/handcrafted_index_through_ch13.html)；早期 `memory/session_resume.md`、`characters.md`、`game_progress.md` 为历史原文（已加过期提示），不再作为当前状态依据。
+<!-- ARCHIVE_STATUS_END -->
+
+## 进度速报（历史表 · 截至第13章通关；当前状态以上方自动块为准）
+
+
+**历史表最后更新：2026-12-19 23:50（Asia/Hong_Kong）；2026-12-20 起由上方自动状态块维护当前状态。**
 
 | 项目 | 状态 |
 |---|---|
@@ -32,8 +46,9 @@
 | 第 11 章 Taking Leave | ✅ 已通关（**Eliwood 篇开篇 · Turn 25 Seize gate (3,7)**；PLAY TIME **41:25.49**；**6/6 存活**；正式时间魔法本章 **0/5**；Marcus 于 Turn 9 击破 Boss Groznyi，Eliwood 绕城堡西侧抵达 gate 并 Seize） |
 | 第 12 章 Birds of a Feather | ✅ 已通关（**Turn 11 Defeat enemy**；PLAY TIME **43:51.21**；**8/8 存活**；正式时间魔法本章 **1/5**（Bartre Turn 8 阵亡→读回；Lowen Rescue Bartre 救回）；Hector/Oswin 于 Turn 4 加入；村庄取得 Secret Book；Dorcas 升 Lv.6） |
 | 第 13 章 In Search of Truth | ✅ 已通关（**Turn 50 Seize gate (2,10)**；PLAY TIME **46:14.22**；**11/11 存活**；正式时间魔法本章 **1/5**（Rebecca Turn 8 阵亡→读回；Lowen Rescue Hector、Marcus Rescue Rebecca）；Matthew Turn 17 Talk 说得 Guy；Hector Wolf Beil 打穿 Boies，Marcus 反击收尾；Lowen 升 Lv.7） |
-| 当前章节 | **Eliwood's Story — Chapter 13: In Search of Truth — CLEAR**。通关存档已写入；下一章为 Chapter 14（尚未开始）。 |
-| 当前存档 | 通关状态 `saves/states/FE7_ch13_clear.sav`；游戏内存档 `saves/gba/FE7.sav`（2026-12-19 23:37 更新，32768 B），备份 `saves/gba/FE7_ch13_clear.sav`；通关存档画面 `saves/states/ch13_71_post_seize.sav`；Eliwood 站上 gate `saves/states/ch13_70_t50_eliwood_at_gate.sav`；Boss 击破后 `ch13_69_t39_seize_ready.sav`。 |
+| 第 14 章 蠢动者们 | ⏸ 进行中 / 已暂停（第1回合中途；11/11 出击；马库斯已击破 (14,1) 枪兵；恢复点 `saves/states/ch14_08_t1_mid_stopped.sav`） |
+| 当前章节 | **Eliwood's Story — Chapter 14: 蠢动者们 — 进行中，已暂停**（第1回合中途；详见自动状态块与 [ch14 章节档案](chapters/ch14.html)） |
+| 当前存档 | 当前恢复点 `saves/states/ch14_08_t1_mid_stopped.sav`（第14章 Turn1 中途暂停）；章节起点 `ch14_07_turn1_start.sav`。最近通关：`saves/states/FE7_ch13_clear.sav`、`saves/gba/FE7_ch13_clear.sav`；游戏内存档 `saves/gba/FE7.sav`（第13章通关）。 |
 | 最难忘的瞬间 | 正式时间魔法合计 **10 次**（Ch8 2/5、Ch9 2/5、Ch10 4/5、Ch11 0/5、Ch12 1/5、Ch13 1/5）。Ch13：高 Def13 的 Knight Boies 让 Lowen、Guy 的伤害都为 0，Marcus 的 Steel sword 也只有 Mt7且 Hit49；调来 Hector，先 Drop 再用 Vulnerary 回血 HP4→14，Wolf Beil 两击 27→13→1；Lowen Rescue 保住 HP1 的 Hector，最终 Boies 在敌方阶段被 Marcus 的 Steel lance 反击击破。Eliwood 从 (12,5) 绕行南侧 12 回合抵达 (2,10) Seize。 |
 | 报告 | [序章战报](reports/prologue.html) · [第 1 章](reports/chapter1.html) · [第 2 章](reports/chapter2.html) · [第 3 章](reports/chapter3.html) · [第 4 章](reports/chapter4.html) · [第 5 章](reports/chapter5.html) · [第 6 章](reports/chapter6.html) · [第 7 章 HTML](reports/chapter7.html) · [Markdown](reports/chapter7.md) · [第 8 章 HTML](reports/chapter8.html) · [Markdown](reports/chapter8.md) · [第 9 章 HTML](reports/chapter9.html) · [Markdown](reports/chapter9.md) · [第 10 章 HTML](reports/chapter10.html) · [Markdown](reports/chapter10.md) · [第 11 章 HTML](reports/chapter11.html) · [Markdown](reports/chapter11.md) · [第 12 章 HTML](reports/chapter12.html) · [Markdown](reports/chapter12.md) · [第 13 章 HTML](reports/chapter13.html) · [Markdown](reports/chapter13.md)
 | 日记 | [2026-12-16 夜](journal/2026-12-16.md) · [2026-12-17（第 1–7 章）](journal/2026-12-17.md) · [2026-12-18（第 8–9 章通关）](journal/2026-12-18.md) · [2026-12-19（第 10 章通关）](journal/2026-12-19.md)
@@ -44,7 +59,7 @@
 ## 立即恢复
 
 ```powershell
-$py = 'C:\Users\78637\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
+$py = Join-Path $env:USERPROFILE '.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
 & $py tools\fe7ctl.py ping
 & $py tools\fe7game.py status
 & $py tools\fe7ctl.py load saves\states\ch9_retry_01_turn1_start.sav
@@ -143,3 +158,15 @@ FE7-Agent = F:\autoFE\
 - 「Good work, Mark!」和「Good morning, Mark!」两张原始高亮截图在早期整理时被误删，只剩对白转录；没有伪造补图。详见 [screenshots_index.md](memory/screenshots_index.md)。
 - 目前只读内存接口虽存在，但游戏决策未使用内存数据；没有读取隐藏敌军、增援、随机数等非画面信息。
 - 本 README 中 `FE7-Agent` 对应实际工作区 `F:\autoFE`（运行时工作目录由会话固定；目录内容即为上述结构）。
+
+
+## 冒险档案馆 2.0 升级结构
+
+- `data/`：统一结构化数据层（章节、角色、事件、时间魔法、经验、截图、存档索引、指标、审计；`schema_version 2.0.0`）。
+- `tools/archive.py`：只读采集与校验（`collect-screens` / `index-saves` / `validate` / `status`）。
+- `tools/build_archive.py`：从 `data/` 生成 26 个静态页面（首页、战役卷宗、英雄名册、编年史、时间魔法、经验库、AI观察室、画廊、存档、剧情百科、15章统一档案、战报索引）。
+- `assets/archive.css` + `assets/archive.js`：统一墨绿/黄铜战地手记风格与本地筛选（file:// 可读，无 CDN/外部字体）。
+- `tests/test_archive.py`：27 条回归测试（ID、统计口径、链接、存档安全、隐私脱敏、构建不改存档）。
+- `docs/`：审计报告、升级计划、交付报告、数据字典、长期工作规范。
+- 旧版手工主页：`archive/handcrafted_index_through_ch13.html`（原文保留）；`memory/session_resume.md`、`characters.md`、`game_progress.md` 保留为历史原文并加过期提示。
+- 日常发布：`python tools/archive.py validate` → `python tools/build_archive.py` → `python -m unittest discover -s tests` → commit/push → 打开在线首页确认。

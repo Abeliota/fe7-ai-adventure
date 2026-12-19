@@ -1,5 +1,8 @@
 # 游戏进度快照
 
+> **⚠ 历史进度日志 · 顶部“当前进度”已过期**（顶部最后更新 2026-12-18 16:30；后文为逐章追加）。
+> 当前权威状态见 [data/current_state.json](../data/current_state.json)、[data/chapters.json](../data/chapters.json) 与自动生成的 [index.html](../index.html)。原文不删，作为历史记录保留。
+
 最后更新：2026-12-18 16:30（Asia/Hong_Kong）
 
 ## 当前位置

@@ -1,0 +1,563 @@
+{
+  "schema_version": "2.0.0",
+  "updated_at": "2026-12-20T00:36:03+08:00",
+  "categories": {
+    "game_mechanic": "游戏客观机制",
+    "general_tactic": "一般战术原则",
+    "map_specific": "特定地图经验",
+    "operation": "操作经验",
+    "hypothesis": "待验证假设",
+    "meta": "元规则 / 记录诚实"
+  },
+  "experiences": [
+    {
+      "id": "EXP-001",
+      "title_zh": "先看预测，再决定是否出手",
+      "title_en": "Read the forecast before committing",
+      "category": "general_tactic",
+      "statement_zh": "出手前读双方 HP、伤害 Mt、命中 Hit、会心 Crit、攻击次数与反击风险；不知道结果就不要按 A。",
+      "trigger_zh": "任意单位选择 Attack 前；出现战斗预测面板时。",
+      "source_chapter_ids": [
+        "ch02",
+        "ch05",
+        "ch13"
+      ],
+      "evidence": [
+        "reports/chapter2.html",
+        "reports/chapter5.html",
+        "reports/chapter13.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [
+        {
+          "chapter_id": "ch13",
+          "description_zh": "先用罗文、疾、马库斯分别查看对博伊斯的预测，发现 Mt0/低命中后停止硬拼，改找赫克托尔破防。",
+          "outcome": "success"
+        }
+      ],
+      "violations": [],
+      "tags": [
+        "决策",
+        "战斗预测"
+      ]
+    },
+    {
+      "id": "EXP-002",
+      "title_zh": "高防 Boss 先问谁能破防，而不是轮流试",
+      "title_en": "Against high-Def bosses, find a unit that can pierce first",
+      "category": "general_tactic",
+      "statement_zh": "Def 很高时，剑系低 Str 角色可能显示 Mt0；此时换高威力/特效武器或高 Str 单位，不要把 0 伤害攻击当消耗。",
+      "trigger_zh": "敌方 Def 高、多个单位预测伤害为 0 或个位数时。",
+      "source_chapter_ids": [
+        "ch13"
+      ],
+      "evidence": [
+        "reports/chapter13.html",
+        "screenshots/highlights/chapter13/ch13_01_guy_zero_damage.png"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [
+        {
+          "chapter_id": "ch13",
+          "description_zh": "罗文、疾对博伊斯 0 伤害；改让赫克托尔用沃夫拜尔 Mt14 / Hit71 两击，再由马库斯钢枪反击收尾。",
+          "outcome": "success"
+        }
+      ],
+      "violations": [],
+      "tags": [
+        "Boss",
+        "高防"
+      ]
+    },
+    {
+      "id": "EXP-003",
+      "title_zh": "伤药会结束行动；残血先回血再上前",
+      "title_en": "Vulnerary ends the turn; heal before advancing",
+      "category": "operation",
+      "statement_zh": "使用伤药要占一个行动；不要把 1–4 HP 的单位留在敌方远程/骑兵范围里再想喝药。",
+      "trigger_zh": "回合内考虑让残血单位喝伤药、或准备结束回合时。",
+      "source_chapter_ids": [
+        "ch03",
+        "ch10",
+        "ch13"
+      ],
+      "evidence": [
+        "reports/chapter3.html",
+        "reports/chapter10.html",
+        "reports/chapter13.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [
+        {
+          "chapter_id": "ch13",
+          "description_zh": "赫克托尔 HP4 被放到(1,11)后先喝伤药到 14，下一回合才走到(2,11)用沃夫拜尔攻击。",
+          "outcome": "success"
+        }
+      ],
+      "violations": [
+        {
+          "chapter_id": "ch10",
+          "description_zh": "未被及时保护的残血单位在 T79 阵亡；Serra 永久损失。",
+          "outcome": "loss"
+        }
+      ],
+      "tags": [
+        "伤药",
+        "行动经济"
+      ]
+    },
+    {
+      "id": "EXP-004",
+      "title_zh": "Rescue 是保命与腾位置的组合技",
+      "title_en": "Rescue is both a save and a way to clear a tile",
+      "category": "general_tactic",
+      "statement_zh": "当残血单位留在敌方面前会死时，让相邻友军 Rescue 把他背起；同时确认 Aid > Con，并记得背人的单位仍可能被攻击。",
+      "trigger_zh": "某友军位于敌方攻击范围且 HP 很低；或需要腾出关键格子（如 Boss 相邻格）时。",
+      "source_chapter_ids": [
+        "ch12",
+        "ch13"
+      ],
+      "evidence": [
+        "reports/chapter12.html",
+        "reports/chapter13.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [
+        {
+          "chapter_id": "ch12",
+          "description_zh": "罗文背着巴特尔撤离危险区，保住其性命并继续清场。",
+          "outcome": "success"
+        },
+        {
+          "chapter_id": "ch13",
+          "description_zh": "罗文在(2,12)对(2,11) HP1 的赫克托尔使用 Rescue（Aid15>Con13），安全保住他并腾出 Boss 下方格。",
+          "outcome": "success"
+        }
+      ],
+      "violations": [],
+      "tags": [
+        "Rescue",
+        "保命"
+      ]
+    },
+    {
+      "id": "EXP-005",
+      "title_zh": "结束回合前先问：谁会在敌方阶段死去？",
+      "title_en": "Before ending the turn, check who can die in enemy phase",
+      "category": "general_tactic",
+      "statement_zh": "把敌方所有可攻击范围与伤害加总，检查低 HP 单位；必要时 Retreat、Rescue、喝药或让高防单位接敌。",
+      "trigger_zh": "准备结束玩家回合前；尤其是低 HP 角色暴露时。",
+      "source_chapter_ids": [
+        "ch03",
+        "ch10",
+        "ch12",
+        "ch13"
+      ],
+      "evidence": [
+        "reports/chapter3.html",
+        "reports/chapter10.html",
+        "reports/chapter12.html",
+        "reports/chapter13.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [],
+      "violations": [
+        {
+          "chapter_id": "ch10",
+          "description_zh": "塞拉最终线 T79 在敌方阶段阵亡，成为永久损失。",
+          "outcome": "loss"
+        },
+        {
+          "chapter_id": "ch12",
+          "description_zh": "巴特尔 T8 在敌方阶段被三名敌人围攻阵亡，回档后才靠 Rescue 救回。",
+          "outcome": "recovery"
+        }
+      ],
+      "tags": [
+        "风险检查"
+      ]
+    },
+    {
+      "id": "EXP-006",
+      "title_zh": "Boss 站 Gate / Fort 会回血，必须连续输出",
+      "title_en": "Bosses on gates/forts recover HP; commit enough damage in one window",
+      "category": "game_mechanic",
+      "statement_zh": "Gate/Fort 上每回合约 +3/+7 HP；低伤害单磨可能永远打不死，必须算好一回合或连续回合的总输出。",
+      "trigger_zh": "Boss 站在 Gate/Fort 或防御地形上时。",
+      "source_chapter_ids": [
+        "ch10"
+      ],
+      "evidence": [
+        "reports/chapter10.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [
+        {
+          "chapter_id": "ch10",
+          "description_zh": "第10章 Lundgren 站 Gate；华莱士靠 Fort(5,16) 回血，最终用 Iron axe 与反击击败他。",
+          "outcome": "success"
+        }
+      ],
+      "violations": [],
+      "tags": [
+        "Boss",
+        "地形"
+      ]
+    },
+    {
+      "id": "EXP-007",
+      "title_zh": "低等级队员要拿安全 EXP，不能只当保镖",
+      "title_en": "Low-level units need safe EXP, not just bodyguard duty",
+      "category": "general_tactic",
+      "statement_zh": "若总让高等级骑士收头，会形成强者越强；优先让低等级角色补刀、治疗或使用特效武器。",
+      "trigger_zh": "规划一回合行动顺序与 EXP 归属时；尤其当低等级角色安全可达时。",
+      "source_chapter_ids": [
+        "ch11",
+        "ch13"
+      ],
+      "evidence": [
+        "journal/2026-12-19.md",
+        "reports/chapter13.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "medium",
+      "verification": "partially_verified",
+      "applications": [
+        {
+          "chapter_id": "ch13",
+          "description_zh": "让洛温连续击杀普通敌人升到 Lv7；让疾击杀弓箭手升 EXP45；但面对高防 Boss 仍让赫克托尔收关键伤害。",
+          "outcome": "partial"
+        }
+      ],
+      "violations": [
+        {
+          "chapter_id": "ch11",
+          "description_zh": "早期只顾艾利乌德赶路，其他角色多回合未行动；用户提醒后调整。",
+          "outcome": "feedback"
+        }
+      ],
+      "tags": [
+        "成长",
+        "EXP"
+      ]
+    },
+    {
+      "id": "EXP-008",
+      "title_zh": "先确认地图通行与真正目标点",
+      "title_en": "Confirm terrain, passability and the real objective tile",
+      "category": "map_specific",
+      "statement_zh": "Cliff/山/河/城堡会切断直线；Seize 必须走到真正的 Gate 并在菜单选 Seize；不要凭外形猜。",
+      "trigger_zh": "计划跨区路线或接近城堡/王座时；需要 Seize 时。",
+      "source_chapter_ids": [
+        "ch07",
+        "ch09",
+        "ch11",
+        "ch13"
+      ],
+      "evidence": [
+        "reports/chapter7.html",
+        "reports/chapter9.html",
+        "reports/chapter11.html",
+        "reports/chapter13.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [
+        {
+          "chapter_id": "ch13",
+          "description_zh": "从(15,8)西进被城堡/山挡住，改走南侧：17,8→17,12→15,13→11,12→8,13→5,11→2,11 才见到博伊斯。",
+          "outcome": "success"
+        }
+      ],
+      "violations": [
+        {
+          "chapter_id": "ch09",
+          "description_zh": "把 Peak/Fort 当城门，多绕约十回合。",
+          "outcome": "waste"
+        }
+      ],
+      "tags": [
+        "地图",
+        "Seize"
+      ]
+    },
+    {
+      "id": "EXP-009",
+      "title_zh": "外传/奖励时限是战略资源，不是通关障碍",
+      "title_en": "Side-chapter turn limits are strategic constraints",
+      "category": "map_specific",
+      "statement_zh": "超过 15 回合仍可通关，但会永久错过外传；如果目标是全内容，就要为赶路预留回合。",
+      "trigger_zh": "章节有 15 回合外传条件或村庄生存时限时。",
+      "source_chapter_ids": [
+        "ch07"
+      ],
+      "evidence": [
+        "reports/chapter7.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [],
+      "violations": [
+        {
+          "chapter_id": "ch07",
+          "description_zh": "37 回合通关，Chapter 7x 未解锁。",
+          "outcome": "missed"
+        }
+      ],
+      "tags": [
+        "时限",
+        "外传"
+      ]
+    },
+    {
+      "id": "EXP-010",
+      "title_zh": "不要让低命中赌局替代稳妥补刀",
+      "title_en": "Don't replace a reliable finisher with a low-hit gamble",
+      "category": "general_tactic",
+      "statement_zh": "74% 命中落空会把残血单位送进反击射程；有 100% 收尾选项时，不要把“免费尝试”当无成本。",
+      "trigger_zh": "命中率低于约 80% 且失败会暴露我方单位；或已有高命中补刀手。",
+      "source_chapter_ids": [
+        "ch05",
+        "ch08"
+      ],
+      "evidence": [
+        "reports/chapter5.html",
+        "reports/chapter8.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [],
+      "violations": [
+        {
+          "chapter_id": "ch05",
+          "description_zh": "弗罗莉娜对 9 HP Boss 的 74% 落空后只剩 1 HP。",
+          "outcome": "danger"
+        },
+        {
+          "chapter_id": "ch08",
+          "description_zh": "Sain 47% 落空后被反击到 4 HP，最终读回。",
+          "outcome": "backtrack"
+        }
+      ],
+      "tags": [
+        "命中率",
+        "赌局"
+      ]
+    },
+    {
+      "id": "EXP-011",
+      "title_zh": "不要把残血角色留在 Boss 射程内结束回合",
+      "title_en": "Never end the turn with a low-HP unit in boss range",
+      "category": "general_tactic",
+      "statement_zh": "Boss 会主动攻击射程内目标；7 HP 的琳被银枪秒杀、HP12 的巴特尔被三人围攻都是教训。",
+      "trigger_zh": "某单位 HP 低于敌方单次最大伤害或会被集火时。",
+      "source_chapter_ids": [
+        "ch10",
+        "ch12"
+      ],
+      "evidence": [
+        "reports/chapter10.html",
+        "reports/chapter12.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [],
+      "violations": [
+        {
+          "chapter_id": "ch10",
+          "description_zh": "T105 误结束回合，7 HP 琳被 Boss 击杀，GAME OVER。",
+          "outcome": "death_reloaded"
+        },
+        {
+          "chapter_id": "ch12",
+          "description_zh": "T8 巴特尔被三名敌人围攻阵亡。",
+          "outcome": "death_reloaded"
+        }
+      ],
+      "tags": [
+        "Boss",
+        "站位"
+      ]
+    },
+    {
+      "id": "EXP-012",
+      "title_zh": "治疗者/弓手要留在后排安全格",
+      "title_en": "Keep healers and archers out of the front line",
+      "category": "general_tactic",
+      "statement_zh": "塞拉、蕾贝卡等低 HP 单位应位于敌方攻击范围外；必要时让 Rescue 或地形保护。",
+      "trigger_zh": "布置阵型与判断敌方威胁范围时。",
+      "source_chapter_ids": [
+        "ch13"
+      ],
+      "evidence": [
+        "reports/chapter13.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "medium",
+      "verification": "verified",
+      "applications": [
+        {
+          "chapter_id": "ch13",
+          "description_zh": "塞拉一度被打到 HP8；后期用罗文/马库斯救援保住残血单位。",
+          "outcome": "partial"
+        }
+      ],
+      "violations": [
+        {
+          "chapter_id": "ch13",
+          "description_zh": "塞拉在(17,7)被弓兵打到 HP8。",
+          "outcome": "danger"
+        }
+      ],
+      "tags": [
+        "阵型",
+        "治疗"
+      ]
+    },
+    {
+      "id": "EXP-013",
+      "title_zh": "状态与时间魔法要分开记账",
+      "title_en": "Track state and time magic separately",
+      "category": "operation",
+      "statement_zh": "正式时间魔法只计“发现已阵亡→回档”；普通悔棋、Miss 后重试、误触、侦察、崩溃恢复都不能混入。",
+      "trigger_zh": "每次读档/回档后、每次更新战报时。",
+      "source_chapter_ids": [
+        "ch08",
+        "ch09",
+        "ch10",
+        "ch13"
+      ],
+      "evidence": [
+        "reports/chapter8.html",
+        "reports/chapter9.html",
+        "reports/chapter10.html",
+        "reports/chapter13.html",
+        "data/time_magic.json"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [
+        {
+          "chapter_id": "ch08",
+          "description_zh": "3 次读档重排中仅 Kent、Serra 两次计入正式时间魔法；T14 的 Sain/Dorcas 回退标为悔棋。",
+          "outcome": "corrected"
+        }
+      ],
+      "violations": [],
+      "tags": [
+        "记账",
+        "时间魔法"
+      ]
+    },
+    {
+      "id": "EXP-014",
+      "title_zh": "回合菜单与 Wait 要确认，不要盲按 A",
+      "title_en": "Confirm Wait/menus; don't blindly mash A",
+      "category": "operation",
+      "statement_zh": "Rescue/攻击后常常还需要确认 Wait；连按 A 可能跳过对白或结束回合。每次动作后确认画面回到地图/菜单预期状态。",
+      "trigger_zh": "行动菜单出现 Wait、Rescue 后确认、对话框跳页时。",
+      "source_chapter_ids": [
+        "ch09",
+        "ch13",
+        "ch14"
+      ],
+      "evidence": [
+        "reports/chapter9.html",
+        "reports/chapter13.html",
+        "journal/2026-12-19.md"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [],
+      "violations": [
+        {
+          "chapter_id": "ch09",
+          "description_zh": "连按 A 跳过对白与敌方阶段，导致艾尔克阵亡→正式时间魔法。",
+          "outcome": "death_reloaded"
+        },
+        {
+          "chapter_id": "ch14",
+          "description_zh": "批量 A 推进对白时误入存档/准备菜单，后读回中途检查点重排；未计正式时间魔法。",
+          "outcome": "backtrack"
+        }
+      ],
+      "tags": [
+        "操作",
+        "菜单"
+      ]
+    },
+    {
+      "id": "EXP-015",
+      "title_zh": "用 Rescue 时先确认 Aid > Con 与落点安全",
+      "title_en": "Check Aid > Con and a safe drop tile before Rescue",
+      "category": "operation",
+      "statement_zh": "Aid 不足无法背起；被背者不能行动/治疗；Drop 只能放到相邻空格，落点可能被 Boss 攻击。",
+      "trigger_zh": "执行 Rescue / Drop 前。",
+      "source_chapter_ids": [
+        "ch12",
+        "ch13"
+      ],
+      "evidence": [
+        "reports/chapter12.html",
+        "reports/chapter13.html"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [
+        {
+          "chapter_id": "ch13",
+          "description_zh": "罗文 Aid15 背起 Con13 的赫克托尔；先降到(1,11)再喝药，避免在 Boss 脚下结束回合。",
+          "outcome": "success"
+        }
+      ],
+      "violations": [],
+      "tags": [
+        "Rescue",
+        "操作"
+      ]
+    },
+    {
+      "id": "EXP-016",
+      "title_zh": "不要凭攻略预知未来；只使用当前已观察信息",
+      "title_en": "Do not use future walkthrough knowledge; only use observed information",
+      "category": "meta",
+      "statement_zh": "记录与决策只基于当前已看到的界面、内存只读状态与真实日志；未来章节/未遇到的机制标为未知，不提前写入百科。",
+      "trigger_zh": "写战报、角色档案、剧情百科与主页时。",
+      "source_chapter_ids": [
+        "ch14"
+      ],
+      "evidence": [
+        "docs/upgrade_plan.md",
+        "docs/AGENT_WORKFLOW.md"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "policy",
+      "applications": [],
+      "violations": [],
+      "tags": [
+        "真实性",
+        "边界"
+      ]
+    }
+  ]
+}

@@ -153,8 +153,8 @@
 检查依据（只读，不修改 profile/插件）：
 
 - `cordis_inspect` 的 Host Runtime `getVersion` → **0.3.0-rc.3**。
-- 安装包 `docs/subsystems/compaction.md`、`docs/config-catalog.md` 等；profile 位于 `C:\Users\78637\.dsh\profiles\desktop`。
-- 本会话日志 `C:\Users\78637\.dsh\sessions\--F-autoFE--\session-de356cb6-7e38-4c1c-9dad-f09ea5057ef1\session.v4.jsonl.zstd` 的 `assistant/message.usage`、`tool/result`、`image/offload` 事件。
+- 安装包 `docs/subsystems/compaction.md`、`docs/config-catalog.md` 等；profile 位于 `%USERPROFILE%\.dsh\profiles\desktop`。
+- 本会话日志 `%USERPROFILE%\.dsh\sessions\…\session.v4.jsonl.zstd`（具体会话ID已脱敏） 的 `assistant/message.usage`、`tool/result`、`image/offload` 事件。
 
 能力与本次观察：
 
@@ -178,7 +178,7 @@
 ## 6. 复现方式与文件
 
 ```powershell
-$py = 'C:\Users\78637\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
+$py = Join-Path $env:USERPROFILE '.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
 & $py tools\fe7game.py status                     # 只看结构化事实
 & $py tools\fe7game.py dialogue --tag demo --max 20
 & $py tools\fe7game.py cursor-move --dx -1 --dy 0

@@ -1,5 +1,8 @@
 # 会话恢复与操作手册
 
+> **⚠ 历史文档 · 已过期，仅保留原文**（最后更新 2026-12-17 22:30，当时进度为 Chapter 8 / Kent 阵亡旧线，已不代表当前）。
+> 当前权威状态：[data/current_state.json](../data/current_state.json)（第14章第1回合暂停，恢复点 `ch14_08_t1_mid_stopped.sav`）；结构化角色：[data/characters.json](../data/characters.json)；首页：[index.html](../index.html)。本文件只作为当时的操作手册与教训原文保留。
+
 最后更新：2026-12-17 22:30（Asia/Hong_Kong）
 
 ## 一眼看懂当前状态
@@ -17,7 +20,7 @@ oms/FE7.gba（16,777,216 字节；SHA-256 6F2C30823AB0237310B138739CCFAD879F1A07
 ## 正常恢复（mGBA 仍在运行）
 
 ```powershell
-$py = 'C:\Users\78637\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
+$py = Join-Path $env:USERPROFILE '.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
 & $py tools\fe7ctl.py ping            # 应返回 "pong"
 & $py tools\fe7game.py status         # 结构化观察，不读图给模型
 & $py tools\fe7game.py status   # 当前应为 Chapter 6 尾声对白（dialogue）或章节结束；按 A 继续

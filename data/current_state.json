@@ -1,0 +1,277 @@
+{
+  "schema_version": "2.0.0",
+  "id": "state-2026-12-20T003603-ch14t1",
+  "updated_at": "2026-12-20T00:36:03+08:00",
+  "observed_at": "2026-12-20T00:36:03+08:00",
+  "mode": "paused",
+  "status_label": "暂停游玩 · 等待恢复",
+  "is_live": false,
+  "source": "mGBA live observation + saves/states/ch14_08_t1_mid_stopped.sav",
+  "chapter_id": "ch14",
+  "chapter_title_zh": "第14章 蠢动者们",
+  "story": "艾利乌德篇",
+  "turn": 1,
+  "phase": "player_phase_mid_turn",
+  "objective_zh": "敌全灭（击败所有敌方单位）",
+  "progress_zh": "第1回合中途已停手。马库斯在(14,2)用钢枪击破(14,1)的拉乌斯铁枪兵（HP22→0，经验86→90）；蕾贝卡移动到(16,2)并待机。其余我方单位尚未完成本回合行动；多尔克斯仍位于(23,5)，其行动状态未能确认。",
+  "recovery_point": "saves/states/ch14_08_t1_mid_stopped.sav",
+  "recovery_point_description": "停手时保存的 mGBA 检查点（2026-12-20 00:36:03）；恢复时优先加载它。",
+  "previous_stable_checkpoint": "saves/states/ch14_07_turn1_start.sav",
+  "paused_by_user": true,
+  "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
+  "party": [
+    {
+      "character_id": "eliwood",
+      "name_zh": "艾利乌德",
+      "pos": [
+        20,
+        2
+      ],
+      "hp": 18,
+      "max_hp": 18,
+      "level": 1,
+      "exp": 0,
+      "acted": false
+    },
+    {
+      "character_id": "marcus",
+      "name_zh": "马库斯",
+      "pos": [
+        14,
+        2
+      ],
+      "hp": 32,
+      "max_hp": 32,
+      "level": 2,
+      "exp": 90,
+      "acted": true
+    },
+    {
+      "character_id": "lowen",
+      "name_zh": "罗文",
+      "pos": [
+        20,
+        1
+      ],
+      "hp": 28,
+      "max_hp": 28,
+      "level": 7,
+      "exp": 1,
+      "acted": false
+    },
+    {
+      "character_id": "rebecca",
+      "name_zh": "蕾贝卡",
+      "pos": [
+        16,
+        2
+      ],
+      "hp": 17,
+      "max_hp": 17,
+      "level": 1,
+      "exp": 21,
+      "acted": true
+    },
+    {
+      "character_id": "bartre",
+      "name_zh": "巴特尔",
+      "pos": [
+        18,
+        3
+      ],
+      "hp": 30,
+      "max_hp": 30,
+      "level": 3,
+      "exp": 38,
+      "acted": false
+    },
+    {
+      "character_id": "hector",
+      "name_zh": "赫克托尔",
+      "pos": [
+        20,
+        3
+      ],
+      "hp": 20,
+      "max_hp": 20,
+      "level": 2,
+      "exp": 89,
+      "acted": false
+    },
+    {
+      "character_id": "oswin",
+      "name_zh": "奥森",
+      "pos": [
+        21,
+        4
+      ],
+      "hp": 28,
+      "max_hp": 28,
+      "level": 9,
+      "exp": 27,
+      "acted": false
+    },
+    {
+      "character_id": "serra",
+      "name_zh": "塞拉",
+      "pos": [
+        22,
+        4
+      ],
+      "hp": 17,
+      "max_hp": 17,
+      "level": 1,
+      "exp": 36,
+      "acted": false
+    },
+    {
+      "character_id": "guy",
+      "name_zh": "疾",
+      "pos": [
+        21,
+        5
+      ],
+      "hp": 21,
+      "max_hp": 21,
+      "level": 3,
+      "exp": 45,
+      "acted": false
+    },
+    {
+      "character_id": "dorcas",
+      "name_zh": "多尔克斯",
+      "pos": [
+        23,
+        5
+      ],
+      "hp": 31,
+      "max_hp": 31,
+      "level": 6,
+      "exp": 80,
+      "acted": null,
+      "acted_note": "未知：停手时处于选择状态，尚未确认是否已恢复原位置或已行动"
+    },
+    {
+      "character_id": "matthew",
+      "name_zh": "马修",
+      "pos": [
+        22,
+        6
+      ],
+      "hp": 18,
+      "max_hp": 18,
+      "level": 3,
+      "exp": 40,
+      "acted": false
+    }
+  ],
+  "enemies_remaining": 16,
+  "enemy_boss": {
+    "character_id": "erik",
+    "name_zh": "艾利库",
+    "pos": [
+      3,
+      7
+    ],
+    "hp": 28
+  },
+  "enemy_positions": [
+    [
+      3,
+      7,
+      28
+    ],
+    [
+      3,
+      4,
+      18
+    ],
+    [
+      12,
+      8,
+      19
+    ],
+    [
+      26,
+      4,
+      20
+    ],
+    [
+      4,
+      6,
+      22
+    ],
+    [
+      5,
+      5,
+      21
+    ],
+    [
+      0,
+      9,
+      20
+    ],
+    [
+      0,
+      8,
+      22
+    ],
+    [
+      0,
+      10,
+      21
+    ],
+    [
+      4,
+      8,
+      21
+    ],
+    [
+      3,
+      9,
+      21
+    ],
+    [
+      3,
+      10,
+      21
+    ],
+    [
+      9,
+      6,
+      21
+    ],
+    [
+      9,
+      7,
+      21
+    ],
+    [
+      9,
+      14,
+      18
+    ],
+    [
+      17,
+      8,
+      20
+    ]
+  ],
+  "next_actions_zh": [
+    "从 data/current_state.json 的 recovery_point 恢复（不要用 Turn 1 起点重复马库斯的击杀）",
+    "先只读确认多尔克斯是否已行动/是否仍在选择状态，再继续第1回合剩余行动",
+    "继续前先看全新预测；本页不会自动实时更新"
+  ],
+  "uncertainties": [
+    "多尔克斯的行动状态未知",
+    "第14章战前剧情中埃尔克（绿色NPC）与汉娜的加入状态尚未确认；他们不在本回合11名出击名单中",
+    "敌方总数以内存扫描16人为准；HUD OCR曾读到 Left21，尚未核对原因"
+  ],
+  "evidence": [
+    "saves/states/ch14_08_t1_mid_stopped.sav",
+    "tools/tmp/ch14_live_after_stop.bin（本地只读内存快照，未入库）"
+  ],
+  "notes": [
+    "第13章通关存档在 saves/gba/FE7_ch13_clear.sav；进行中的第14章尚未做游戏内存档。"
+  ]
+}

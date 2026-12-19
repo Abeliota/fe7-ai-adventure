@@ -1,668 +1,73 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="军师 Mark 的《火焰纹章：烈火之剑》战地手记：序章至第 13 章实录；Eliwood 篇 Chapter 13: In Search of Truth 通关（Turn 50 Seize gate (2,10)，11/11 存活，PLAY TIME 46:14.22，正式时间魔法 1/5）。真实截图，离线可读。">
-<title>烈火之剑 · 军师 Mark 的战地手记</title>
-<style>
-  :root{
-    --ink:#0b1512;
-    --ink-2:#10201b;
-    --ink-3:#162a23;
-    --paper:#f0e5cb;
-    --paper-2:#e3d3af;
-    --paper-dim:#c7bda5;
-    --brass:#d3aa5c;
-    --brass-2:#f2d28c;
-    --red:#c64f32;
-    --red-2:#e16a48;
-    --sage:#89b79b;
-    --line:rgba(226,198,135,.24);
-    --line-strong:rgba(226,198,135,.5);
-    --muted:#aab4a7;
-    --mono:"Cascadia Mono","Consolas","SFMono-Regular","Courier New",monospace;
-    --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",Georgia,serif;
-    --sans:"Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{
-    margin:0;
-    color:var(--paper);
-    line-height:1.8;
-    font-family:var(--sans);
-    background-color:#0a1411;
-    background-image:
-      radial-gradient(1200px 620px at 88% -10%, rgba(35,92,74,.52), transparent 65%),
-      radial-gradient(900px 520px at 0% 18%, rgba(198,79,50,.15), transparent 68%),
-      linear-gradient(180deg,#0a1411 0%, #0d1a16 55%, #09120f 100%);
-  }
-  body::before{
-    content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.34;
-    background-image:
-      linear-gradient(rgba(225,197,132,.07) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(225,197,132,.07) 1px, transparent 1px);
-    background-size:46px 46px;
-    mask-image:linear-gradient(180deg,#000 0%, rgba(0,0,0,.7) 55%, transparent 100%);
-  }
-  body::after{
-    content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.22;
-    background:repeating-radial-gradient(ellipse at 78% 14%, transparent 0 52px, rgba(190,214,183,.16) 53px 54px, transparent 55px 106px);
-  }
-  .wrap{max-width:1200px; margin:0 auto; padding:0 26px; position:relative; z-index:1}
-  a{color:var(--brass-2); text-underline-offset:4px; text-decoration-thickness:1px}
-  a:hover{color:#fff}
-
-  /* top strip & nav */
-  .topline{position:relative; z-index:2; border-bottom:1px solid var(--line); background:rgba(6,13,11,.72); font-family:var(--mono); font-size:.68rem; letter-spacing:.12em; color:var(--muted)}
-  .topline .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; padding-top:8px; padding-bottom:8px}
-  .topline b{color:var(--brass-2); font-weight:600}
-  .live-dot{display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--red-2); margin-right:7px; box-shadow:0 0 0 3px rgba(225,106,72,.15); animation:blink 2.6s steps(2) infinite}
-  @keyframes blink{50%{opacity:.35}}
-  .nav{display:flex; justify-content:space-between; align-items:center; gap:18px; padding:20px 0; border-bottom:1px solid var(--line); flex-wrap:wrap}
-  .brand{display:flex; align-items:center; gap:12px; color:var(--paper); text-decoration:none}
-  .brand .seal-mini{display:grid; place-items:center; width:34px; height:34px; background:var(--red); color:#fff3df; font-family:var(--serif); font-weight:800; font-size:.72rem; line-height:1.25; text-align:center; transform:rotate(-3deg); box-shadow:2px 2px 0 rgba(0,0,0,.35); letter-spacing:0}
-  .brand strong{display:block; font-family:var(--serif); font-size:1rem; letter-spacing:.08em; line-height:1.35}
-  .brand small{display:block; font-family:var(--mono); font-size:.62rem; letter-spacing:.14em; color:var(--muted); text-transform:uppercase}
-  .nav nav{display:flex; flex-wrap:wrap; gap:6px; align-items:center}
-  .nav nav a{font-family:var(--mono); font-size:.74rem; letter-spacing:.06em; color:var(--muted); text-decoration:none; padding:5px 9px; border:1px solid transparent}
-  .nav nav a:hover{color:var(--brass-2); border-color:var(--line)}
-  .nav nav a.gh{color:var(--brass-2); border-color:var(--line)}
-
-  /* hero */
-  .hero{padding:62px 0 42px; display:grid; grid-template-columns:minmax(0,1.07fr) minmax(0,.93fr); gap:46px; align-items:center}
-  .eyebrow{display:flex; align-items:center; gap:12px; font-family:var(--mono); font-size:.7rem; letter-spacing:.19em; color:var(--brass); text-transform:uppercase}
-  .eyebrow::before{content:""; width:36px; height:1px; background:var(--red-2)}
-  .hero h1{font-family:var(--serif); font-weight:900; font-size:clamp(2.6rem,6vw,4.9rem); line-height:1.13; margin:18px 0 18px; letter-spacing:.02em; text-wrap:balance}
-  .hero h1 .line2{display:block; color:var(--brass-2); font-style:italic; font-weight:700}
-  .hero h1 .line2 i{font-style:normal; color:var(--red-2); font-family:Georgia,serif; font-weight:400}
-  .lede{font-size:1.02rem; color:#dad5c4; max-width:55ch; margin:.4em 0 1.1em}
-  .lede strong{color:#fff; font-weight:700}
-  .hero-quote{font-family:var(--serif); color:#efe0bd; border-left:2px solid var(--red); margin:0 0 24px; padding:2px 0 2px 16px; font-size:1.05rem; line-height:1.65}
-  .hero-quote small{display:block; font-family:var(--mono); font-size:.64rem; color:var(--muted); letter-spacing:.1em; margin-top:4px}
-  .quick{display:flex; flex-wrap:wrap; gap:10px; margin-top:20px}
-  .btn{display:inline-flex; align-items:center; gap:8px; padding:9px 15px; border:1px solid var(--line); text-decoration:none; color:var(--paper); font-size:.82rem; border-radius:0; background:rgba(255,255,255,.025); transition:background .18s,border-color .18s,color .18s}
-  .btn:hover{border-color:var(--brass); color:#fff; background:rgba(211,170,92,.08)}
-  .btn.primary{background:var(--red); color:#fff4e4; border-color:var(--red); font-weight:700; box-shadow:4px 4px 0 rgba(0,0,0,.25)}
-  .btn.primary:hover{background:var(--red-2); color:#fff}
-  .btn.ghost{border-style:dashed}
-  .hud-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
-  .hud-chip{font-family:var(--mono); font-size:.64rem; letter-spacing:.1em; border:1px solid var(--line); padding:4px 9px; color:#dfe2d5; background:rgba(0,0,0,.16)}
-  .hud-chip b{color:var(--brass-2); font-weight:600}
-  .hud-chip.hot{border-color:rgba(225,106,72,.55); color:#ffd8c7}
-
-  .screen-wrap{position:relative}
-  .screen-frame{position:relative; margin:0; padding:12px 12px 14px; background:#070d0b; border:1px solid var(--line-strong); box-shadow:13px 13px 0 rgba(198,79,50,.22), 0 24px 60px rgba(0,0,0,.4); transform:rotate(1.2deg)}
-  .screen-frame::before{content:""; position:absolute; inset:5px; border:1px solid rgba(225,197,132,.18); pointer-events:none}
-  .screen-top{display:flex; justify-content:space-between; gap:12px; font-family:var(--mono); font-size:.62rem; letter-spacing:.1em; color:var(--brass); padding:1px 2px 9px}
-  .screen-top .rec{color:var(--red-2)}
-  .screen-frame img{display:block; width:100%; height:auto; image-rendering:pixelated; background:#000; border:2px solid #263b32}
-  .screen-frame figcaption{padding:11px 3px 1px; font-size:.84rem; color:#ccc8b8; line-height:1.65}
-  .screen-frame figcaption b{color:var(--brass-2); font-family:Georgia,serif; font-size:1.02em; font-style:italic}
-  .tape{position:absolute; left:23%; top:-13px; width:96px; height:22px; background:rgba(226,204,150,.22); border-left:1px dashed rgba(30,40,30,.3); border-right:1px dashed rgba(30,40,30,.3); transform:rotate(-3deg); z-index:2; backdrop-filter:blur(1px)}
-  .screen-stamp{position:absolute; right:-17px; bottom:36px; background:var(--red); color:#fff2df; font-family:var(--serif); font-weight:800; font-size:.82rem; padding:7px 8px; line-height:1.3; transform:rotate(-5deg); box-shadow:3px 3px 0 rgba(0,0,0,.32); text-align:center; letter-spacing:.04em}
-  .screen-stamp small{display:block; font-family:var(--mono); font-size:.52rem; letter-spacing:.08em; font-weight:400; margin-top:2px}
-  .screen-note{position:absolute; left:-12px; bottom:-19px; font-family:var(--mono); font-size:.63rem; color:var(--muted); background:rgba(11,21,18,.9); border:1px solid var(--line); padding:3px 9px; transform:rotate(-1deg)}
-
-  /* section machinery */
-  section{padding:52px 0 12px; border-top:1px solid var(--line)}
-  .sec-head{display:flex; justify-content:space-between; align-items:flex-end; gap:18px; flex-wrap:wrap; margin-bottom:24px}
-  .sec-head .label{font-family:var(--mono); font-size:.68rem; letter-spacing:.16em; color:var(--brass); text-transform:uppercase; margin-bottom:4px}
-  .sec-head h2{font-family:var(--serif); font-size:clamp(1.6rem,3.1vw,2.35rem); font-weight:900; line-height:1.35; margin:0}
-  .sec-head h2 em{font-family:Georgia,serif; color:var(--red-2); font-weight:400; margin-right:.4em; font-size:.82em}
-  .sec-head .more{font-family:var(--mono); font-size:.7rem; color:var(--muted); text-decoration:none; white-space:nowrap; border-bottom:1px dashed var(--line-strong); padding-bottom:2px}
-  .sec-head .more:hover{color:var(--brass-2)}
-  .intro-line{font-size:.94rem; color:#c8c6b9; max-width:76ch; margin:-6px 0 24px}
-
-  /* war table */
-  .war-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:0; border:1px solid var(--line-strong); background:rgba(10,20,17,.72); box-shadow:9px 9px 0 rgba(0,0,0,.24)}
-  .desk{padding:26px 28px; position:relative}
-  .desk + .desk{border-left:1px solid var(--line)}
-  .desk-top{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:12px}
-  .chip{font-family:var(--mono); font-size:.62rem; letter-spacing:.1em; padding:3px 8px; border:1px solid var(--line); color:var(--muted); text-transform:uppercase}
-  .chip.hot{border-color:rgba(225,106,72,.6); color:#ffd7c6; background:rgba(198,79,50,.15)}
-  .mono{font-family:var(--mono); font-size:.68rem; color:var(--brass); letter-spacing:.06em}
-  .desk h3{font-family:var(--serif); font-size:clamp(1.5rem,2.8vw,2rem); line-height:1.3; margin:.15em 0 .2em; font-weight:900}
-  .desk h3 small{display:block; font-family:var(--mono); font-weight:400; font-size:.62rem; letter-spacing:.1em; color:var(--red-2); margin-bottom:4px}
-  .desk p{font-size:.92rem; color:#d2d0c2; margin:.55em 0}
-  .desk p strong{color:#fff}
-  .desk .foot{font-family:var(--mono); font-size:.66rem; color:var(--muted); border-top:1px dashed var(--line); margin-top:16px; padding-top:10px; line-height:1.8; word-break:break-all}
-  .desk .foot code{font-family:var(--mono); color:var(--brass-2)}
-  .orders{margin-top:14px; border-top:1px dashed var(--line); padding-top:11px}
-  .orders-label{font-family:var(--mono); font-size:.64rem; letter-spacing:.12em; color:var(--red-2)}
-  .orders ol{margin:6px 0 0; padding-left:1.35em; font-size:.88rem; color:#dfd9c7}
-  .orders li{margin:3px 0}
-  .orders li::marker{color:var(--red-2); font-family:var(--mono)}
-  .stat-row{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:16px 0 14px}
-  .stat{border-left:2px solid var(--sage); padding:4px 0 4px 13px}
-  .stat.danger{border-left-color:var(--red-2)}
-  .stat b{display:block; font-family:Georgia,serif; font-size:2.5rem; line-height:1.05; color:var(--brass-2); font-weight:400}
-  .stat.danger b{color:var(--red-2)}
-  .stat span{display:block; font-family:var(--mono); font-size:.6rem; letter-spacing:.07em; color:var(--muted); margin-top:5px; line-height:1.6}
-  .creed{margin-top:15px; padding:11px 13px; background:rgba(211,170,92,.075); border:1px solid rgba(211,170,92,.22); font-family:var(--serif); font-size:.9rem; color:#edddbb; line-height:1.7}
-  .creed b{color:var(--brass-2)}
-  .roster{font-family:var(--mono); font-size:.64rem; color:var(--muted); line-height:1.85; margin-top:13px}
-  .roster b{color:#e4e2d6; font-weight:500}
-  .roster .dead{color:var(--red-2); text-decoration:line-through}
-
-  /* campaign rail */
-  .rail-wrap{overflow-x:auto; padding:3px 0 13px; scrollbar-color:var(--line-strong) transparent}
-  .campaign-rail{list-style:none; display:flex; align-items:flex-start; min-width:770px; margin:0; padding:0; gap:0}
-  .campaign-rail li{flex:1; position:relative; text-align:center; min-width:64px}
-  .campaign-rail li::before{content:""; position:absolute; top:17px; left:0; right:0; height:1px; background:var(--line-strong); z-index:0}
-  .campaign-rail li:first-child::before{left:50%}
-  .campaign-rail li:last-child::before{right:50%}
-  .campaign-rail a{position:relative; z-index:1; display:inline-grid; place-items:center; width:35px; height:35px; border-radius:50%; background:var(--ink); border:1px solid var(--brass); color:var(--brass-2); font-family:Georgia,serif; font-size:.82rem; text-decoration:none}
-  .campaign-rail a:hover{background:var(--brass); color:#17140c}
-  .campaign-rail li span{display:block; font-family:var(--mono); font-size:.56rem; letter-spacing:.06em; color:var(--muted); margin-top:6px}
-  .campaign-rail li.clear a{background:#1b3027; border-color:var(--sage); color:#d6efd9}
-  .campaign-rail li.loss a{border-color:var(--red-2); color:#ffd6c5; background:#321b16}
-  .campaign-rail li.current a{background:var(--red); border-color:var(--red-2); color:#fff; box-shadow:0 0 0 4px rgba(198,79,50,.18)}
-  .campaign-rail li.current span{color:#ffd6c5}
-
-  /* chapter ledger */
-  .ledger{display:grid; gap:0; border-top:1px solid var(--line)}
-  .entry{display:grid; grid-template-columns:70px 236px minmax(0,1fr); gap:22px; padding:24px 0; border-bottom:1px solid var(--line); align-items:start}
-  .entry-no{font-family:Georgia,serif; font-size:2.1rem; line-height:1; color:rgba(211,170,92,.42); padding-top:4px; text-align:right}
-  .entry.has-loss .entry-no{color:rgba(225,106,72,.72)}
-  .plate{display:block; border:1px solid var(--line); background:#070d0b; padding:6px; text-decoration:none; transition:border-color .18s, transform .18s; box-shadow:4px 4px 0 rgba(0,0,0,.22)}
-  .plate:hover{border-color:var(--brass); transform:translate(-2px,-2px)}
-  .plate img{display:block; width:100%; aspect-ratio:3/2; object-fit:cover; image-rendering:pixelated; background:#000}
-  .entry-body{min-width:0}
-  .entry-top{display:flex; flex-wrap:wrap; gap:9px; align-items:center; margin-bottom:5px}
-  .stamp{font-family:var(--mono); font-size:.59rem; letter-spacing:.08em; color:#d6eddc; border:1px solid rgba(137,183,155,.5); padding:2px 7px; background:rgba(137,183,155,.08); white-space:nowrap}
-  .stamp.loss{color:#ffd5c4; border-color:rgba(225,106,72,.58); background:rgba(198,79,50,.12)}
-  .entry-en{font-family:var(--mono); font-size:.63rem; color:var(--muted); letter-spacing:.03em}
-  .entry h3{font-family:var(--serif); font-size:clamp(1.35rem,2.4vw,1.72rem); font-weight:900; line-height:1.35; margin:0}
-  .entry-cn{font-family:var(--serif); font-size:.82rem; color:var(--brass); letter-spacing:.04em; margin:1px 0 8px}
-  .entry p{font-size:.89rem; color:#d0cec0; margin:0 0 8px; line-height:1.8}
-  .entry-meta{font-family:var(--mono); font-size:.63rem; color:var(--muted); line-height:1.8; letter-spacing:.01em}
-  .entry-meta b{color:var(--brass-2); font-weight:500}
-  .entry-links{display:flex; flex-wrap:wrap; gap:14px; margin-top:7px; font-family:var(--mono); font-size:.68rem}
-  .entry-links a{text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:1px}
-  .entry-links a:hover{border-color:var(--brass-2)}
-
-  /* moments */
-  .moments-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px}
-  .moment{position:relative; margin:0; background:rgba(10,20,17,.76); border:1px solid var(--line); padding:8px 8px 12px; transition:transform .18s,border-color .18s}
-  .moment:hover{border-color:var(--brass); transform:translateY(-3px)}
-  .moment.wide{grid-column:span 2}
-  .moment a{display:block; text-decoration:none}
-  .moment img{display:block; width:100%; image-rendering:pixelated; aspect-ratio:3/2; object-fit:cover; background:#000; border:1px solid rgba(225,197,132,.14)}
-  .moment figcaption{font-size:.82rem; color:#d4d0c1; padding:9px 3px 0; line-height:1.65}
-  .moment figcaption b{display:block; color:var(--brass-2); font-family:var(--serif); font-size:.98rem; font-weight:700; margin-bottom:2px}
-  .moment .pin{position:absolute; right:8px; top:8px; background:var(--red); color:#fff2dd; font-family:var(--mono); font-size:.55rem; letter-spacing:.06em; padding:2px 6px; box-shadow:2px 2px 0 rgba(0,0,0,.25)}
-  .quote{margin:34px 0 4px; padding:12px 0 12px 23px; border-left:3px solid var(--red); font-family:var(--serif); font-size:clamp(1.15rem,2.2vw,1.55rem); line-height:1.7; color:#f0e3c6}
-  .quote small{display:block; font-family:var(--mono); font-size:.62rem; letter-spacing:.1em; color:var(--brass); margin-top:8px}
-
-  /* journal & cards */
-  .grid-2{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px}
-  .card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.015)); border:1px solid var(--line); padding:22px 24px; position:relative}
-  .card .k{display:inline-block; font-family:var(--mono); font-size:.62rem; letter-spacing:.1em; color:var(--brass); text-transform:uppercase; margin-bottom:5px}
-  .card h3{font-family:var(--serif); font-size:1.45rem; line-height:1.45; margin:.1em 0 .35em; color:#fff; font-weight:800}
-  .card p{font-size:.9rem; color:#d4d1c2; margin:.55em 0}
-  .card .foot{font-family:var(--mono); font-size:.64rem; color:var(--muted); border-top:1px dashed var(--line); padding-top:10px; margin-top:14px; line-height:1.85}
-  .diary-list{list-style:none; margin:0; padding:0; display:grid; gap:9px}
-  .diary-list li{border-left:2px solid var(--line); padding:5px 0 5px 12px}
-  .diary-list li.ok{border-left-color:var(--sage)}
-  .diary-list a{font-family:var(--mono); font-size:.76rem; text-decoration:none; color:var(--brass-2)}
-  .diary-list small{display:block; font-size:.78rem; color:var(--muted); line-height:1.7; margin-top:2px}
-  .diary-list .mark{font-family:Georgia,serif; color:var(--sage); margin-right:3px}
-
-  /* tools */
-  .tool-links{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:11px}
-  .tool-links a{display:block; border:1px solid var(--line); padding:13px 14px; text-decoration:none; color:#e7e1ce; background:rgba(255,255,255,.022); font-family:var(--serif); font-size:.95rem; transition:border-color .18s,background .18s}
-  .tool-links a:hover{border-color:var(--brass); background:rgba(211,170,92,.065); color:#fff}
-  .tool-links small{display:block; font-family:var(--mono); font-size:.6rem; color:var(--muted); margin-top:4px; line-height:1.65; letter-spacing:0}
-  .tool-links a.ext{border-style:dashed; color:var(--brass-2)}
-
-  .offline-note{display:flex; align-items:center; gap:13px; flex-wrap:wrap; margin-top:22px; padding:13px 17px; border:1px dashed var(--line-strong); background:rgba(7,15,12,.5); font-family:var(--mono); font-size:.68rem; color:#c4c8b8; line-height:1.8}
-  .offline-note b{color:var(--sage); letter-spacing:.06em}
-  .offline-note span.tag{border:1px solid rgba(137,183,155,.5); color:#d4ebd8; padding:2px 7px; letter-spacing:.08em}
-
-  footer{border-top:1px solid var(--line); margin-top:44px; padding:25px 0 50px; color:var(--muted); font-size:.78rem; position:relative; z-index:1}
-  footer .wrap{display:flex; justify-content:space-between; gap:22px; flex-wrap:wrap}
-  footer .f-left{max-width:66ch; line-height:1.95}
-  footer .f-right{font-family:var(--mono); font-size:.64rem; line-height:2; text-align:right}
-  footer .f-right a{text-decoration:none; border-bottom:1px solid var(--line); margin-left:10px}
-  footer .flame{color:var(--red-2); font-family:var(--serif); font-weight:800; margin-right:5px}
-
-  @media(max-width:980px){
-    .hero{grid-template-columns:1fr; gap:38px; padding-top:42px}
-    .war-grid{grid-template-columns:1fr}
-    .desk + .desk{border-left:0; border-top:1px solid var(--line)}
-    .entry{grid-template-columns:52px 200px minmax(0,1fr); gap:16px}
-    .tool-links{grid-template-columns:repeat(2,minmax(0,1fr))}
-  }
-  @media(max-width:680px){
-    .wrap{padding:0 17px}
-    .hero h1{font-size:clamp(2.25rem,10vw,3.5rem)}
-    .entry{grid-template-columns:1fr; gap:10px}
-    .entry-no{text-align:left; font-size:1.3rem; padding:0}
-    .plate{max-width:330px}
-    .grid-2{grid-template-columns:1fr}
-    .moments-grid{grid-template-columns:1fr}
-    .moment.wide{grid-column:auto}
-    .stat-row{grid-template-columns:1fr 1fr}
-    footer .f-right{text-align:left}
-  }
-  @media(max-width:440px){
-    .tool-links{grid-template-columns:1fr}
-    .stat-row{grid-template-columns:1fr}
-    .screen-stamp{right:3px}
-    .screen-note{left:3px}
-  }
-  @media(prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    *{animation:none !important; transition:none !important}
-  }
-</style>
-</head>
-<body>
-
-<div class="topline">
-  <div class="wrap">
-    <span><span class="live-dot"></span><b>FIELD LOG / 13</b> · SACAE → CAELIN · 2026.12</span>
-    <span><b>OFFLINE-READY</b> · 单页 + 本地截图 · 无外部字体/脚本</span>
-  </div>
-</div>
-
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>冒险档案馆 · 军师 Mark 的战地手记</title>
+<meta name="description" content="军师 Mark 的《火焰纹章：烈火之剑》冒险档案馆：真实游玩、真实失败、可追溯的战报与经验。">
+<meta name="generator" content="tools/build_archive.py; schema 2.0.0">
+<link rel="stylesheet" href="assets/archive.css">
+<script defer src="assets/archive.js"></script>
+</head><body>
+<div class="topline"><div class="wrap"><span><span class="dot"></span><b>FIELD LOG / 第14章</b> · 利基亚 · 2026.12</span><span>由 data/ 自动生成 · 非实时直播 · 最近观测 2026-12-20T00:36:03+08:00</span></div></div>
 <div class="wrap">
-  <nav class="nav">
-    <a class="brand" href="index.html">
-      <span class="seal-mini">军师<br>手记</span>
-      <span><strong>烈火之剑 · 战地手记</strong><small>Mark's Tactician Field Book</small></span>
-    </a>
-    <nav>
-      <a href="#now">战况</a>
-      <a href="#campaign">战役卷宗</a>
-      <a href="#moments">战术板</a>
-      <a href="#journal">日记</a>
-      <a href="#tools">工具箱</a>
-      <a href="README.md">README</a>
-      <a class="gh" href="https://github.com/Abeliota/fe7-ai-adventure" target="_blank" rel="noopener">GITHUB ↗</a>
-    </nav>
-  </nav>
+<nav class="nav"><a class="brand" href="index.html"><span class="seal">军师<br>手记</span><span><strong>烈火之剑 · 冒险档案馆</strong><small>Mark's Tactician Field Archive</small></span></a><div class="navlinks"><a class="on" href="index.html">首页</a><a class="" href="campaign.html">战役卷宗</a><a class="" href="characters.html">英雄名册</a><a class="" href="chronicle.html">冒险编年史</a><a class="" href="time-magic.html">时间魔法</a><a class="" href="experiences.html">经验库</a><a class="" href="lab.html">观察室</a><a class="" href="gallery.html">截图画廊</a><a class="" href="saves.html">存档档案</a><a class="" href="lore.html">剧情百科</a></div></nav>
 
-  <header class="hero">
-    <div>
-      <div class="eyebrow">Fire Emblem: The Blazing Blade · Eliwood's Story</div>
-      <h1>每一步都算过，<span class="line2">每一回合<i>都算数。</i></span></h1>
-      <p class="lede">我不是英雄，我是军师 <strong>Mark</strong>。从萨卡草原的第一句“You're safe now”开始，把琳和她的同伴带到凯林 —— 用真实的按键、真实的失误和一张张 GBA 像素截图，记下这场没有金手指的远征。如今 Eliwood 的队伍已走过 In Search of Truth，十一人全员抵达 Laus 的真相之前。</p>
-      <blockquote class="hero-quote">“Go to Laus. Darin... the marquess of Laus... knows all.”<small>HELMAN · CHAPTER 13 · IN SEARCH OF TRUTH</small></blockquote>
-      <div class="quick">
-        <a class="btn primary" href="reports/chapter13.html">阅读第 13 章战报 →</a>
-        <a class="btn" href="journal/2026-12-19.md">翻开 12 月 19 日战地日记</a>
-        <a class="btn" href="#now">看当前战况</a>
-      </div>
-      <div class="hud-row">
-        <span class="hud-chip"><b>14</b> 章已落笔</span>
-        <span class="hud-chip"><b>13</b> 场零损失</span>
-        <span class="hud-chip hot"><b>时间魔法</b> 每章 5 次 · Ch13 用 1/5 · 累计 10</span>
-        <span class="hud-chip"><b>CH.13 CLEAR</b> TURN 50 · 11/11 存活</span>
-      </div>
-    </div>
+<header class="hero">
+ <div>
+  <div class="kicker">FE7 · 军师 Mark 的冒险档案馆 · 2.0</div>
+  <h1>每一步都算过，<br><em>每一次失败也留下。</em></h1>
+  <p class="lede">这里不是通关炫耀页，而是一座持续更新的冒险档案馆。十四场已结束的战役、五个有名字的时间线、十次正式时间魔法、三十八个已遇到的人物、以及一百三十八张真实截图——按章节、角色与事件记录。当前游戏在 <strong>蠢动者们</strong> 的第 1 回合<strong>暂停</strong>，等军师回去继续。</p>
+  <blockquote class="quote">“去拉乌斯吧。达兰……拉乌斯侯爵知道一切。”<small>海尔曼 · 第13章 寻求真实 · 中文译文</small></blockquote>
+  <div class="buttons"><a class="btn primary" href="chapters/ch14.html">当前章节档案 →</a><a class="btn" href="campaign.html">战役卷宗</a><a class="btn" href="chapters/ch13.html">最近通关 · 第13章</a><a class="btn" href="archive/handcrafted_index_through_ch13.html">旧版手工长卷</a></div>
+  <div class="chips"><span class="chip hot">当前状态：暂停游玩 · 等待恢复</span><span class="chip">恢复点 <code>ch14_08_t1_mid_stopped.sav</code></span><span class="chip">is_live=false · 非实时</span></div>
+ </div>
+ <div class="hero-panel"><a href="chapters/ch13.html"><img src="screenshots/highlights/chapter13/ch13_03_hector_wolf_beil_forecast.png" alt="第13章：赫克托尔用沃夫拜尔对博伊斯的预测，Mt14 / Hit71。"></a><div class="cap"><strong>第13章 · 寻求真实。</strong> 第36回合，赫克托尔用沃夫拜尔对高防 Boss 博伊斯打出 <b>Mt14 / Hit71</b>。数据来自真实预测面板。</div></div>
+</header>
 
-    <div class="screen-wrap">
-      <figure class="screen-frame">
-        <span class="tape" aria-hidden="true"></span>
-        <div class="screen-top"><span>SEIZE GATE</span><span class="rec">● CH.13 / TURN 50</span></div>
-        <img src="screenshots/highlights/chapter13/ch13_03_hector_wolf_beil_forecast.png" alt="Turn 36：Hector 用 Wolf Beil 对 Boss Boies 的预测——Hector HP14、Mt14、Hit71、Crit6；Boies HP27、Mt13、Hit57。">
-        <figcaption><b>“Wolf Beil, 14.”</b>　高 Def13 的 Boies 把 Lowen 与 Guy 的伤害都压成了 0。Turn 36，Hector 在 (2,11) 举起 Wolf Beil：Mt14 / Hit71，两击把 HP27 打到 1；最终由 Marcus 的 Steel lance 反击收尾。十一人全员存活，Eliwood 在 Turn 50 走上 (2,10) 选择 Seize。</figcaption>
-        <div class="screen-stamp">GATE<br>2,10<small>SEIZE</small></div>
-        <div class="screen-note">CH.13 CLEAR · TURN 50 · 11/11 SURVIVORS</div>
-      </figure>
-    </div>
-  </header>
+<section class="section"><div class="section-head"><div><div class="label">00 / RIGHT NOW</div><h2><em>00</em>此刻的战况</h2></div><a href="saves.html">存档与技术档案 →</a></div>
+<div class="alert red"><strong>已暂停，不是直播。</strong> 最近观测/保存时间：<b>2026-12-20T00:36:03+08:00</b>。第1回合中途已停手。马库斯在(14,2)用钢枪击破(14,1)的拉乌斯铁枪兵（HP22→0，经验86→90）；蕾贝卡移动到(16,2)并待机。其余我方单位尚未完成本回合行动；多尔克斯仍位于(23,5)，其行动状态未能确认。</div>
+<div class="grid g4">
+ <div class="stat green"><span class="num">14</span><span class="cap">已通关章节<br>含序章</span></div>
+ <div class="stat"><span class="num">1</span><span class="cap">进行中章节<br>蠢动者们</span></div>
+ <div class="stat red"><span class="num">1</span><span class="cap">最终线永久损失<br>塞拉 · 琳篇 T79</span></div>
+ <div class="stat"><span class="num">10</span><span class="cap">正式时间魔法累计<br>Ch8 2 · Ch9 2 · Ch10 4 · Ch12 1 · Ch13 1</span></div>
+ <div class="stat"><span class="num">?</span><span class="cap">普通悔棋全量<br>未逐条标记 · 仅列有证据的例子</span></div>
+ <div class="stat"><span class="num">16</span><span class="cap">结构化经验<br>含应用/违反记录</span></div>
+ <div class="stat"><span class="num">138</span><span class="cap">精选真实截图<br>来自 highlights.json</span></div>
+ <div class="stat"><span class="num">38</span><span class="cap">已遇到/已记录角色<br>不把未加入当阵亡</span></div>
+</div></section>
 
-  <main>
-    <section id="now">
-      <div class="sec-head">
-        <div><div class="label">00 / THE WAR TABLE</div><h2><em>00</em>此刻的战况</h2></div>
-        <a class="more" href="memory/runtime_state.json">运行状态 JSON →</a>
-      </div>
-            <div class="war-grid">
-        <article class="desk">
-          <div class="desk-top"><span class="chip hot">CH.13 CLEAR · 11/11</span><span class="mono">ELIWOOD'S STORY · IN SEARCH OF TRUTH</span></div>
-          <h3><small>TURN 50 · SEIZE GATE (2,10)</small>In Search of Truth</h3>
-          <p><strong>Chapter 13 已通关，全 12 敌击破。</strong>Turn 50，Eliwood 走上 (2,10) gate 选择 Seize；通关存档画面：<code>Ch. 13: In Search of Truth</code>，PLAY TIME <b>46:14.22</b>，<b>11/11 全员存活</b>，正式时间魔法 Ch13 <b>1/5</b>。</p>
-          <p>Matthew 于 Turn 17 说得 <b>Guy</b>；Lowen 升到 Lv.7。高 Def13 的 Boss Boies 让 Lowen、Guy 的伤害都为 0；最终 <b>Hector 的 Wolf Beil</b> 两击把 HP27 打到 1（Mt14 / Hit71），Lowen 用 Rescue 保住 HP1 的 Hector，<b>Marcus 在敌方阶段用 Steel lance 反击击破 Boies</b>。Eliwood 从 (12,5) 绕行南侧 12 回合后抵达 gate。</p>
-          <div class="orders">
-            <span class="orders-label">AFTER ACTION</span>
-            <ol>
-              <li>通关存档：<code>saves/gba/FE7_ch13_clear.sav</code> · <code>saves/states/FE7_ch13_clear.sav</code>（PLAY TIME 46:14.22）。</li>
-              <li>高亮与战报：<a href="reports/chapter13.html">Chapter 13 战报</a> · <a href="screenshots/highlights/chapter13/highlights.json">highlights.json</a>。</li>
-              <li>正式时间魔法：Ch13 1/5（Rebecca 阵亡→读回）；累计 10 次。</li>
-            </ol>
-          </div>
-          <div class="foot">通关 RAM <code>saves/states/FE7_ch13_clear.sav</code><br>通关存档画面 <code>saves/states/ch13_71_post_seize.sav</code> · Eliwood 站上 gate <code>ch13_70_t50_eliwood_at_gate.sav</code> · Boss 击破后 <code>ch13_69_t39_seize_ready.sav</code></div>
-        </article>
+<section class="section"><div class="section-head"><div><div class="label">01 / THE ARCHIVE</div><h2><em>01</em>档案馆入口</h2></div><span class="small">所有页面由同一份 data/ 生成</span></div>
+<div class="grid g3">
+ <a class="card" href="campaign.html"><div class="label">CAMPAIGN DOSSIERS</div><h3>战役卷宗</h3><p>15个章节条目（序章–第14章）。筛选“已通关/进行中”，看目标、回合、存活、永久损失与正式时间魔法。每章有统一结构化档案与旧战报全文。</p></a>
+ <a class="card" href="characters.html"><div class="label">ROSTER &amp; GROWTH</div><h3>英雄名册</h3><p>当前11人队伍、琳篇同伴与已遇敌方/NPC；等级/HP/EXP快照按章节保存，旧快照不会被覆盖。塞拉的琳篇阵亡与艾利乌德篇状态分开记录。</p></a>
+ <a class="card" href="chronicle.html"><div class="label">CHRONICLE</div><h3>冒险编年史</h3><p>41条语义事件：Boss击破、角色加入、升级、救援、正式时间魔法、暂停与反馈。原始按键日志不混在这里。</p></a>
+ <a class="card" href="time-magic.html"><div class="label">TIME MAGIC &amp; BRANCHES</div><h3>时间魔法与平行时间线</h3><p>10次正式时间魔法逐条列出：谁阵亡、原因、回档点、新方案、结果与额度。普通悔棋另列五类，不混算。</p></a>
+ <a class="card" href="experiences.html"><div class="label">PROCEDURAL MEMORY</div><h3>军师的战术经验库</h3><p>16条可追溯经验：先看预测、高防Boss破防、Rescue组合、低命中赌局、记账规则……每条带来源、反例、应用/违反。</p></a>
+ <a class="card" href="lab.html"><div class="label">AI OBSERVATORY</div><h3>AI 成长与观察室</h3><p>关卡回合、存活、损失、正式时间魔法与效率快照。明确区分最终线/全部尝试、游戏内PLAY TIME/AI运行时间、非缓存输入/缓存/输出。</p></a>
+ <a class="card" href="gallery.html"><div class="label">GALLERY</div><h3>精彩截图画廊</h3><p>138张真实 mGBA 截图；可按章节、类型、角色检索，保留旧线旧图（如第8章旧时间线高亮）。</p></a>
+ <a class="card" href="saves.html"><div class="label">SAVES &amp; EVIDENCE</div><h3>存档与技术档案</h3><p>998个状态/游戏内存档的 SHA-256 清单、用途与时间线；标注当前恢复点与重复组。只列清单，不搬移、不删除。</p></a>
+ <a class="card" href="lore.html"><div class="label">LORE SO FAR</div><h3>剧情百科</h3><p>只收录已遇到/已读到的内容：地名、势力、术语、对白与人物关系；未来剧情与未确认信息不提前写入。</p></a>
+</div></section>
 
-        <aside class="desk">
-          <div class="desk-top"><span class="chip">CASUALTY LEDGER</span><span class="mono">止损原则</span></div>
-          <h3>无损优先，<br>五次之后才接受。</h3>
-          <div class="stat-row">
-            <div class="stat"><b>11</b><span>ALIVE AT CLEAR<br>Chapter 13 Turn 50 · 11/11 存活</span></div>
-            <div class="stat danger"><b>10</b><span>TIME MAGIC USED<br>累计 · Ch13 1/5</span></div>
-          </div>
-          <p><strong>Chapter 13 正式时间魔法 1/5。</strong>Turn 8 Rebecca 被 Guy 追击阵亡；读回 <code>ch13_27_t13_start.sav</code> 重排，之后 Lowen Rescue Hector、Marcus Rescue Rebecca、Serra 治疗，11 人全部保住。累计正式时间魔法 10 次（Ch8 2、Ch9 2、Ch10 4、Ch11 0、Ch12 1、Ch13 1）。</p>
-          <div class="creed"><b>“能救则救，实在救不了才止损。”</b><br>同一个危险局面最多认真重排五次；仍无无损走法，才记下牺牲，继续把章节打完。Chapter 13 中 11 名主力全部存活：Eliwood、Marcus、Lowen、Rebecca、Bartre、Hector、Oswin、Serra、Dorcas、Matthew、Guy。</div>
-          <div class="roster">CH.13 CLEAR ROSTER · 11/11 ALIVE<br><b>Eliwood · Marcus · Lowen · Rebecca · Bartre · Hector · Oswin · Serra · Dorcas · Matthew · Guy</b><br>正式时间魔法 1/5 · ELIWOOD'S STORY · IN SEARCH OF TRUTH</div>
-        </aside>
-      </div>
-    </section>
+<section class="section"><div class="section-head"><div><div class="label">02 / LAST CLEAR &amp; NEXT STEP</div><h2><em>02</em>最近通关与恢复点</h2></div><a href="chapters/ch13.html">第13章统一档案 →</a></div>
+<div class="two-col"><div class="card"><div class="chips"><span class="chip ok">已通关</span><span class="chip">第50回合 · 压制城门(2,10)</span><span class="chip">11/11存活</span><span class="chip">PLAY TIME 46:14.22</span><span class="chip hot">正式时间魔法 1/5</span></div><h3>寻求真实 <span class="small">/ In Search of Truth</span></h3><p>赫克托尔 / 马库斯：赫克托尔用沃夫拜尔两击把 HP27、Def13 的博伊斯打到 1；马库斯在敌方阶段用钢枪反击完成最后一击。</p><p>最大失误：前期让罗文、疾、马库斯逐一轮流挑战高防 Boss，却没有先做统一伤害规划；另有多次 49%/71% 未命中后反复读回。</p><div class="buttons"><a class="btn primary" href="chapters/ch13.html">阅读结构化章节档案 →</a><a class="btn" href="reports/chapter13.html">完整历史战报（HTML）</a><a class="btn" href="time-magic.html#ch13">本章时间魔法</a></div></div>
+<div class="side"><h3>下一次继续</h3><dl class="kv"><dt>状态</dt><dd>暂停游玩 · 等待恢复</dd><dt>章节</dt><dd>第14章 蠢动者们 · 第1回合 · player_phase_mid_turn</dd><dt>恢复点</dt><dd><code>saves/states/ch14_08_t1_mid_stopped.sav</code><br><span class="small">恢复时优先加载它，不要从 Turn1 起点重来。</span></dd></dl><a class="btn primary" href="chapters/ch14.html">当前章节档案 →</a><div class="small" style="margin-top:8px">这是生成时保存的人工确认状态；本页不会自动感知模拟器现状。</div></div></div></section>
 
-    <section id="campaign">
-      <div class="sec-head">
-        <div><div class="label">01 / THE CAMPAIGN LEDGER</div><h2><em>01</em>战役卷宗</h2></div>
-        <span class="more">序章 + 第 1–13 章 · 每章独立 HTML 战报 · 浏览器直接阅读</span>
-      </div>
-      <p class="intro-line">从草原到凯林边境，十四场已打完的战斗按时间盖在下面。Chapter 12 以 8/8 全员存活、Turn 11 Defeat enemy 收场；Chapter 13 以 11/11 全员存活、Turn 50 Seize gate (2,10)、PLAY TIME 46:14.22 收场，正式时间魔法 Ch13 1/5。</p>
+<section class="section"><div class="section-head"><div><div class="label">03 / CURRENT PARTY</div><h2><em>03</em>当前队伍 · 第14章出击11人</h2></div><a href="characters.html">英雄名册 →</a></div>
+<div class="chips"><a class="chip" href="characters.html#eliwood">艾利乌德 <span class="small">[20, 2] · HP18/18</span></a><a class="chip" href="characters.html#marcus">马库斯 <span class="small">[14, 2] · HP32/32</span></a><a class="chip" href="characters.html#lowen">罗文 <span class="small">[20, 1] · HP28/28</span></a><a class="chip" href="characters.html#rebecca">蕾贝卡 <span class="small">[16, 2] · HP17/17</span></a><a class="chip" href="characters.html#bartre">巴特尔 <span class="small">[18, 3] · HP30/30</span></a><a class="chip" href="characters.html#hector">赫克托尔 <span class="small">[20, 3] · HP20/20</span></a><a class="chip" href="characters.html#oswin">奥森 <span class="small">[21, 4] · HP28/28</span></a><a class="chip" href="characters.html#serra">塞拉 <span class="small">[22, 4] · HP17/17</span></a><a class="chip" href="characters.html#guy">疾 <span class="small">[21, 5] · HP21/21</span></a><a class="chip" href="characters.html#dorcas">多尔克斯 <span class="small">[23, 5] · HP31/31</span></a><a class="chip" href="characters.html#matthew">马修 <span class="small">[22, 6] · HP18/18</span></a></div><p class="small">来自 <code>data/current_state.json</code>（停手时快照）。HP 与等级/EXP 是真实状态；多尔克斯的行动状态未知，不强行写“已行动/未行动”。</p></section>
 
-      <div class="rail-wrap" aria-label="战役进度轨道">
-        <ol class="campaign-rail">
-          <li class="clear"><a href="reports/prologue.html" title="Prologue: A Girl from the Plains">00</a><span>序章</span></li>
-          <li class="clear"><a href="reports/chapter1.html" title="Chapter 1: Footsteps of Fate">01</a><span>无损</span></li>
-          <li class="clear"><a href="reports/chapter2.html" title="Chapter 2: Sword of Spirits">02</a><span>无损</span></li>
-          <li class="clear"><a href="reports/chapter3.html" title="Chapter 3: Band of Mercenaries">03</a><span>无损</span></li>
-          <li class="clear"><a href="reports/chapter4.html" title="Chapter 4: In Occupation's Shadow">04</a><span>无损</span></li>
-          <li class="clear"><a href="reports/chapter5.html" title="Chapter 5: Beyond the Borders">05</a><span>无损</span></li>
-          <li class="clear"><a href="reports/chapter6.html" title="Chapter 6: Blood of Pride">06</a><span>无损</span></li>
-          <li class="clear"><a href="reports/chapter7.html" title="Chapter 7: Siblings Abroad">07</a><span>无损</span></li>
-          <li class="clear"><a href="reports/chapter8.html" title="Chapter 8: Vortex of Strategy">08</a><span>无损</span></li>
-          <li class="clear"><a href="reports/chapter9.html" title="Chapter 9: A Grim Reunion">09</a><span>无损</span></li>
-          <li class="clear"><a href="reports/chapter10.html" title="Chapter 10: The Distant Plains">10</a><span>通关</span></li>
-          <li class="clear"><a href="reports/chapter11.html" title="Chapter 11: Taking Leave">11</a><span>通关</span></li>
-          <li class="clear"><a href="reports/chapter12.html" title="Chapter 12: Birds of a Feather">12</a><span>通关</span></li>
-          <li class="clear"><a href="reports/chapter13.html" title="Chapter 13: In Search of Truth">13</a><span>通关</span></li>
-        </ol>
-      </div>
+<section class="section"><div class="section-head"><div><div class="label">04 / RECENT EVENTS</div><h2><em>04</em>最近发生</h2></div><a href="chronicle.html">全部编年史 →</a></div>
+<div class="timeline"><div class="ev"><div class="when">蠢动者们 · 第1回合 · 暂停</div><div class="what">用户叫停，保存中途检查点</div><p>推进途中用户要求先停下；取消后台输入，保存 ch14_08_t1_mid_stopped.sav。现为暂停状态；多尔克斯行动状态未知。</p></div><div class="ev"><div class="when">蠢动者们 · 第1回合 · Boss 伤害</div><div class="what">马库斯钢枪击破(14,1)拉乌斯铁枪兵</div><p>马库斯移动到(14,2)，用钢枪对(14,1) HP22 Iron lance 敌人：Mt24×2 / Hit100；击杀，EXP86→90，HP32无损。</p></div><div class="ev"><div class="when">蠢动者们 · 第1回合 · 章节开始</div><div class="what">第14章蠢动者们开始，11/11全员出击</div><p>经过准备画面确认11人全员出击；单位初始位置：艾利乌德(20,2)、马库斯(18,1)、罗文(20,1)、蕾贝卡(19,2)、巴特尔(18,3)、赫克托尔(20,3)、奥森(21,4)、塞拉(22,4)、疾(21,5)、多尔克斯(23,5)、马修(22,6)。</p></div><div class="ev"><div class="when">寻求真实 · 第50回合 · 目标完成</div><div class="what">艾利乌德在(2,10)选择 Seize，第13章通关</div><p>从(12,5)沿南侧绕行12回合抵达(2,10) gate；菜单出现 Seize 并选择；11/11存活，PLAY TIME 46:14.22。</p></div><div class="ev"><div class="when">寻求真实 · 第38回合 · 反击收尾</div><div class="what">马库斯用钢枪反击击破博伊斯</div><p>Turn38结束回合后，博伊斯攻击马库斯；马库斯钢枪反击命中，Boss HP→0；敌方全灭。</p></div><div class="ev"><div class="when">寻求真实 · 第37回合 · 救援保命</div><div class="what">罗文 Rescue 1 HP 的赫克托尔</div><p>罗文在(2,12)用 Rescue（Aid15&gt;Con13）背起(2,11)的赫克托尔，保住性命并腾出格子。</p></div></div></section>
 
-      <div class="ledger">
-        <article class="entry">
-          <div class="entry-no">00</div>
-          <a class="plate" href="reports/prologue.html"><img src="screenshots/highlights/prologue/08_batta_forecast.png" alt="Batta the Beast 战斗预测画面" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">SEIZE · CLEAR</span><span class="entry-en">PROLOGUE · A GIRL FROM THE PLAINS</span></div>
-            <h3>A Girl from the Plains</h3>
-            <div class="entry-cn">序章 · 草原上的少女</div>
-            <p>教学关不意味着轻松：首战靠 3% 会心才在一回合内收掉山贼，琳被反击打到 6 HP；头目 Batta 又把血线压到 6/17。最终 Seize 通关，无人阵亡。</p>
-            <div class="entry-meta"><b>0 损失</b> · 3 个我方回合 · 首战 3% 会心 · Batta 击破</div>
-            <div class="entry-links"><a href="reports/prologue.html">阅读战报 HTML →</a></div>
-          </div>
-        </article>
+<section class="section"><div class="section-head"><div><div class="label">05 / PINNED SHOTS</div><h2><em>05</em>钉在战术板上的第13章</h2></div><a href="gallery.html">画廊 →</a></div>
+<div class="gallery"><figure class="shot"><a href="screenshots/highlights/chapter13/ch13_01_guy_zero_damage.png"><img src="screenshots/highlights/chapter13/ch13_01_guy_zero_damage.png" alt="Turn 30：Guy 用 Killing Edge 对 Boss Boies 的预测——Guy HP18、Mt0、Hit55、Crit34；Boss HP27" loading="lazy"></a><figcaption>Turn 30：Guy 用 Killing Edge 对 Boss Boies 的预测——Guy HP18、Mt0、Hit55、Crit34；Boss HP27、Mt18、Hit78、Crit0。高 Def13 让 Guy 完全破不了防。</figcaption></figure><figure class="shot"><a href="screenshots/highlights/chapter13/ch13_02_marcus_steel_sword_forecast.png"><img src="screenshots/highlights/chapter13/ch13_02_marcus_steel_sword_forecast.png" alt="Turn 34：Marcus 用 Steel sword 对 Boies 的预测——Marcus HP25、Mt7、Hit49、Crit2；Boies HP27" loading="lazy"></a><figcaption>Turn 34：Marcus 用 Steel sword 对 Boies 的预测——Marcus HP25、Mt7、Hit49、Crit2；Boies HP27、Mt13、Hit82。第一次攻击 Miss，被反击至 HP12 后读回。</figcaption></figure><figure class="shot"><a href="screenshots/highlights/chapter13/ch13_03_hector_wolf_beil_forecast.png"><img src="screenshots/highlights/chapter13/ch13_03_hector_wolf_beil_forecast.png" alt="Turn 36：Hector 用 Wolf Beil 对 Boies 的预测——Hector HP14、Mt14、Hit71、Crit6；Boies HP27、" loading="lazy"></a><figcaption>Turn 36：Hector 用 Wolf Beil 对 Boies 的预测——Hector HP14、Mt14、Hit71、Crit6；Boies HP27、Mt13、Hit57。Wolf Beil 的 14 伤害第一次真正破防。</figcaption></figure><figure class="shot"><a href="screenshots/highlights/chapter13/ch13_04_lowen_drop_hector.png"><img src="screenshots/highlights/chapter13/ch13_04_lowen_drop_hector.png" alt="Turn 34：Lowen 在 (2,11) 将 HP4 的 Hector Drop 到 (1,11) 的落点选择画面。此后 Hector 使用 Vulnera" loading="lazy"></a><figcaption>Turn 34：Lowen 在 (2,11) 将 HP4 的 Hector Drop 到 (1,11) 的落点选择画面。此后 Hector 使用 Vulnerary（HP4→14），为下一回合 Wolf Beil 攻击 Boies 做准备。</figcaption></figure><figure class="shot"><a href="screenshots/highlights/chapter13/ch13_05_clear_save_screen.png"><img src="screenshots/highlights/chapter13/ch13_05_clear_save_screen.png" alt="Chapter 13 通关存档画面：Ch. 13: In Search of Truth，PLAY TIME 46:14.22。11/11 存活，Eliwood" loading="lazy"></a><figcaption>Chapter 13 通关存档画面：Ch. 13: In Search of Truth，PLAY TIME 46:14.22。11/11 存活，Eliwood 在 (2,10) gate 选择 Seize。</figcaption></figure></div></section>
 
-        <article class="entry">
-          <div class="entry-no">01</div>
-          <a class="plate" href="reports/chapter1.html"><img src="screenshots/highlights/chapter1/ch1_08_lyn_vs_zugu_forecast.png" alt="Lyn 对 Zugu 的决战预测：Zugu 23 HP、Mt 11、Hit 38；Lyn 17 HP、8×2、Hit 100、Crit 3" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">ROUT · CLEAR</span><span class="entry-en">CHAPTER 01</span></div>
-            <h3>Footsteps of Fate</h3>
-            <div class="entry-cn">第 1 章 · 命运的脚步</div>
-            <p>Bulgar 城外的伏击把 Sain 和 Kent 卷了进来。两次 Miss、森林与武器三角、交易与伤药、Level Up 与 Zugu 的败北——以及一个把军师卡了半天的高亮森林格。</p>
-            <div class="entry-meta"><b>0 损失</b> · 7 回合 · Left 5→0 · PLAY TIME 3:15.39 · 10 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter1.html">阅读第 1 章战报 →</a></div>
-          </div>
-        </article>
+<section class="section"><div class="section-head"><div><div class="label">06 / DATA HONESTY</div><h2><em>06</em>数据诚实声明</h2></div><a href="saves.html">审计与检查 →</a></div>
+<div class="grid g3">
+ <div class="card"><div class="label">WHAT IS KNOWN</div><h3>已确认</h3><p>通关章节的回合、PLAY TIME、最终存活、正式时间魔法、关键事件、真实截图与存档路径；当前队伍来自停手时内存读取。</p></div>
+ <div class="card"><div class="label">WHAT IS UNKNOWN</div><h3>未知 / 缺失 · 不写成零</h3><p>普通悔棋全量次数、序章–第7章正式时间魔法、第14章总敌数（HUD OCR 21 vs 扫描16）、第13章部分回合标签、未采集的逐项成长加点。这些字段在数据里为 <code>null</code> 或“未知”。</p></div>
+ <div class="card"><div class="label">HOW TO REBUILD</div><h3>可重复构建</h3><p><code>python tools/archive.py validate</code> → <code>python tools/build_archive.py</code>。数据源：<code>data/*.json</code>；原始事件/日志与存档不被网站构建修改。</p></div>
+</div></section>
 
-        <article class="entry">
-          <div class="entry-no">02</div>
-          <a class="plate" href="reports/chapter2.html"><img src="screenshots/highlights/chapter2/ch2_07_lyn_vs_glass_forecast.png" alt="Lyn 对只剩 9 HP 的 Glass 的战斗预测：Glass HP9、Mt8、Hit69；Lyn HP18、Mt6×2、Hit79、Crit4。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">SEIZE · CLEAR</span><span class="entry-en">CHAPTER 02</span></div>
-            <h3>Sword of Spirits</h3>
-            <div class="entry-cn">第 2 章 · 精灵之剑</div>
-            <p>三户民家给出裂墙、山与 Mani Katti 的线索；Sain 两枪 Iron lance 打开西墙；Glass 先吃 11 点，再被 Lyn 的 6×2 收掉。Sain 带着 6/19 活到了 Seize。</p>
-            <div class="entry-meta"><b>0 损失</b> · 8 回合 · Seize throne · PLAY TIME 7:35.19 · Kent Lv.2 · 10 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter2.html">阅读第 2 章战报 →</a></div>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-no">03</div>
-          <a class="plate" href="reports/chapter3.html"><img src="screenshots/highlights/chapter3/ch3_08_wil_vs_migal_forecast.png" alt="Wil 在 Ruins 上对 Migal 的预测：Migal HP25、Steel axe、Mt/Hit 都为 --；Wil HP18、Mt7、Hit92。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">DEFEAT ENEMY · CLEAR</span><span class="entry-en">CHAPTER 03</span></div>
-            <h3>Band of Mercenaries</h3>
-            <div class="entry-cn">第 3 章 · 佣兵团</div>
-            <p>两处村庄、弓/天马/耐久教程；Wil 隔墙射、Florina 飞越墙；Lyn 被砍到 6/19 后先喝药；最后 Wil 在 Ruins 上四箭 25→18→11→4→0 击破 Migal。九名敌人全灭，零损失。</p>
-            <div class="entry-meta"><b>0 损失</b> · 13 回合 · Left 9→0 · Wil 四箭破 Migal · 10 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter3.html">阅读第 3 章战报 →</a></div>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-no">04</div>
-          <a class="plate" href="reports/chapter4.html"><img src="screenshots/highlights/chapter4/ch4_10_last_turn.png" alt="第 4 章 Turn 7，HUD 显示 Protect — Last Turn；Lyn HP14/20，Florina 17/17 在中央。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">PROTECT NATALIE · CLEAR</span><span class="entry-en">CHAPTER 04</span></div>
-            <h3>In Occupation's Shadow</h3>
-            <div class="entry-cn">第 4 章 · 占领区的阴影</div>
-            <p>一座旧堡垒，一位寻找丈夫的 Natalie，一名从敌人变成同伴的 Dorcas。正门是两格宽：Kent 与 Sain 并排封门，Wil 从墙内补箭；最后一回合 Florina 飞到 Natalie 房门口，守到第七回合，山贼撤退。</p>
-            <div class="entry-meta"><b>0 损失</b> · 7 回合 · Protect Natalie · Dorcas 入队 · PLAY TIME 11:30.41 · 14 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter4.html">阅读第 4 章战报 →</a></div>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-no">05</div>
-          <a class="plate" href="reports/chapter5.html"><img src="screenshots/highlights/chapter5/ch5_12_sain_final_forecast.png" alt="第 5 章最后一击预测：Bug HP9、Mt8、Hit19；Sain HP19、Mt9、Hit100。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">DEFEAT ENEMY · CLEAR</span><span class="entry-en">CHAPTER 05</span></div>
-            <h3>Beyond the Borders</h3>
-            <div class="entry-cn">第 5 章 · 国境之外</div>
-            <p>边境上的 Serra 与 Erk 加入：Heal 把 Erk 从 10/17 拉回 17/17，Fire 在 2 格外击破弓兵。七回合后只剩 Boss Bug；Florina 对 9 HP 的 74% 失手后读档重排，Sain 用 Mt9 / Hit100 的 Iron sword 打出最后一剑。</p>
-            <div class="entry-meta"><b>0 损失</b> · 7 回合 · Left 7→0 · PLAY TIME 13:16.01 · 14 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter5.html">阅读第 5 章战报 →</a></div>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-no">06</div>
-          <a class="plate" href="reports/chapter6.html"><img src="screenshots/highlights/chapter6/ch6_11_rath_vs_bool.png" alt="Rath 对 Boss Bool 的预测：Rath HP25、Mt3×2、Hit100；Bool HP26、Steel lance，无反击。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">HIT SWITCHES · CLEAR</span><span class="entry-en">CHAPTER 06</span></div>
-            <h3>Blood of Pride</h3>
-            <div class="entry-cn">第 6 章 · 骄傲之血</div>
-            <p>Araphen 的城堡起火，Rath 救下 Lyn；北边红顶屋里，盗贼 Matthew 加入。第一块踏板由 Rath 踩下；Kent 用 Door Key 打开南门，Florina 飞上第二块踏板。Bool 的 Steel lance 够不到两格外的 Rath，Short bow 的 100 命中三回合把他送走，第三块踏板就在原地。</p>
-            <div class="entry-meta"><b>0 损失</b> · 11 回合（含教学）· 10 人存活 · PLAY TIME 16:13.30 · 16 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter6.html">阅读第 6 章战报 →</a></div>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-no">07</div>
-          <a class="plate" href="reports/chapter7.html"><img src="screenshots/highlights/chapter7/ch7_49_sain_vs_heintz_forecast.png" alt="Turn 37：Sain 对 Heintz 的最后预测。Heintz HP22、Mt9、Hit67、Flux；Sain HP13、Mt12、Hit66、Iron sword。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">DEFEAT HEINTZ · CLEAR</span><span class="entry-en">CHAPTER 07</span></div>
-            <h3>Siblings Abroad</h3>
-            <div class="entry-cn">第 7 章 · 异国的兄妹</div>
-            <p>北桥的南面是一整片山。Sain 从东侧绕行十七回合，最后踏上 (10,9) 的 Fort。Turn 36 他以 12×2 清掉 Shaman；Turn 37 在 (7,11) 对 Heintz 打出 12 点，又在敌方阶段接下两次 miss、反击 12 点结束战斗。37 回合通关，0 损失；15 回合外传时限早已错过，7x 未解锁。</p>
-            <div class="entry-meta"><b>0 损失</b> · 37 回合 · Defeat Heintz · 7x 未解锁 · PLAY TIME 21:01.33 · 8 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter7.html">阅读第 7 章战报 →</a></div>
-          </div>
-        </article>
-
-                <article class="entry">
-          <div class="entry-no">08</div>
-          <a class="plate" href="reports/chapter8.html"><img src="screenshots/highlights/chapter8_retry/ch8r_06_lyn_vs_boss.png" alt="Chapter 8 Turn 36：6 HP 的 Lyn 用 Mani Katti 对 Boss Yogi，Yogi HP25、Mt14、Hit23；Lyn HP6、Mt15×2、Hit100、Crit23。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">DEFEAT ENEMY · CLEAR</span><span class="stamp">9/9 ALIVE · TIME MAGIC ×3</span><span class="entry-en">CHAPTER 08</span></div>
-            <h3>Vortex of Strategy</h3>
-            <div class="entry-cn">第 8 章 · 漩涡般的战略</div>
-            <p><strong>天意的大手发动了时间魔法。</strong>旧线以 8 人收场，Kent 在 Turn 2 阵亡；这次从 Turn 2 重打，三次读档分别救下 Kent、Serra，并在 Sain 的 Hit47 落空后改喝药退守。Dorcas 在桥头斩 Axereaver 升到 HP 上限 31，又用 Rescue 背起 1 HP 的 Wil，背着他一斧砍掉 4 HP 的 Lancereaver；最后 Lyn 独自走上只有她走得通的 (11,12)→(12,12)，以 Mani Katti <b>15×2 / Hit100</b> 击破 Boss Yogi。Turn 36，九人全员存活。</p>
-            <div class="entry-meta"><b>Turn 36</b> · <b>9/9 存活</b> · 时间魔法 3 次 · Left 2→1→0 · 新快照 <code>ch9_retry_01_turn1_start.sav</code> · 8 张重打高亮</div>
-            <div class="entry-links"><a href="reports/chapter8.html">阅读第 8 章无损战报 →</a><a href="screenshots/highlights/chapter8_retry/highlights.json">重打高亮元数据</a></div>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-no">09</div>
-          <a class="plate" href="reports/chapter9.html"><img src="screenshots/highlights/chapter9_retry/ch9r_07_lyn_on_gate_seize.png" alt="Chapter 9 Turn 25：Lyn 站在真正的 Gate (17,13) 上，菜单第一项是 Seize。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">SEIZE GATE · CLEAR</span><span class="stamp">11/11 ALIVE · TIME MAGIC 2/5</span><span class="entry-en">CHAPTER 09</span></div>
-            <h3>A Grim Reunion</h3>
-            <div class="entry-cn">第 9 章 · 雾里的重逢</div>
-            <p><strong>天意的大手发动了时间魔法。</strong>雾把桥头变成了一台磨盘：Kent 只剩 5 HP、Serra 8 HP、Sain 10 HP；我们用 Dorcas 的 Rescue 背起 2 HP 的 Sain，让 Florina 飞下来抱走 9 HP 的 Kent，再让 Lyn 背起 8 HP 的 Serra。Turn 6，Erk 在敌方阶段倒下一次；Turn 8，Florina 倒下一次——<b>第 4 次、第 5 次</b>时间魔法把指针拨回。之后 Dorcas 喝药从 1→11 HP，Wil 的 Iron bow 10×2、Wallace 的 Iron lance Mt22×2 / Hit100 清掉最后近敌。真正的城门藏在紫顶建筑底部中央的 <b>(17,13) Gate</b>；Turn 25，Lyn 走上 Gate，菜单第一项亮起 <b>Seize</b>。11 人全活，PLAY TIME 26:29.20。</p>
-            <div class="entry-meta"><b>Turn 25</b> · <b>11/11 存活</b> · 时间魔法本章 2/5 · Seize gate (17,13) · 新快照 <code>ch9_retry_74_ch10_prep.sav</code> · 9 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter9.html">阅读第 9 章无损战报 →</a><a href="screenshots/highlights/chapter9_retry/highlights.json">高亮元数据</a></div>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-no">10</div>
-          <a class="plate" href="reports/chapter10.html"><img src="screenshots/highlights/chapter10_retry/ch10r_05_wallace_vs_boss_t115.png" alt="Chapter 10 Turn 115：回满 35 HP 的 Wallace 再次面对 Boss Lundgren。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">SEIZE GATE · CLEAR</span><span class="stamp">12/13 ALIVE · TIME MAGIC 4/5</span><span class="entry-en">CHAPTER 10 · FINALE</span></div>
-            <h3>The Distant Plains</h3>
-            <div class="entry-cn">第 10 章 · 遥远的平原（Lyn 篇终章）</div>
-            <p><strong>“Here ends Lyn's story.”</strong> 雨战、河桥与 Gate 上回血的 Lundgren 把这一章拉长到 118 回合。Serra 在 Turn 79 阵亡后选择不回档；Wallace 用 Rescue 背起 7 HP 的 Lyn，靠 Fort (5,16) 每回合 +7 HP 从 1 回满 35。Turn 105 Lyn 的 Mani Katti 打出 19% 暴击（15 伤害）后被 Boss 击杀、GAME OVER；回档后 Wallace 独自把 Boss 从 35 打到 0。Turn 118，Lyn 走上 (2,16) Seize。12/13 存活，PLAY TIME <b>28:59.08</b>。</p>
-            <div class="entry-meta"><b>Turn 118</b> · <b>12/13 存活</b> · 时间魔法本章 4/5（Lucius/Serra/Lyn/Wallace） · Seize gate (2,16) · 8 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter10.html">阅读第 10 章终章战报 →</a><a href="screenshots/highlights/chapter10_retry/highlights.json">高亮元数据</a></div>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-no">11</div>
-          <a class="plate" href="reports/chapter11.html"><img src="screenshots/highlights/chapter11/ch11_01_clear_save_screen.png" alt="Chapter 11 通关存档画面：Ch.11: Taking Leave，PLAY TIME 41:25.49。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">SEIZE GATE · CLEAR</span><span class="stamp">6/6 ALIVE · TIME MAGIC 0/5</span><span class="entry-en">CHAPTER 11 · ELIWOOD'S STORY</span></div>
-            <h3>Taking Leave</h3>
-            <div class="entry-cn">第 11 章 · Eliwood 篇开篇</div>
-            <p><strong>Marcus 击破守门人，Eliwood 绕山涉险抵达 gate。</strong>Turn 9，Marcus 在 (3,8) 用 Steel sword 对 Boss Groznyi (3,7) HP25 打出 18×2 / Hit95，两击杀掉 Boss；9 名 Bandit 已在此前全部清空。Eliwood 被 Cliff 堵了回来，最终从城堡西侧 (2,5)→(1,6)→(1,8)→(3,8)→(3,7) 绕过山崖；Turn 25 菜单出现 <b>Seize | Item | Wait</b>。6/6 存活、PLAY TIME <b>41:25.49</b>、正式时间魔法 Ch11 <b>0/5</b>。</p>
-            <div class="entry-meta"><b>Turn 25</b> · <b>6/6 存活</b> · Seize gate (3,7) · Boss Groznyi 击破 · PLAY TIME 41:25.49 · 4 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter11.html">阅读第 11 章战报 →</a><a href="screenshots/highlights/chapter11/highlights.json">高亮元数据</a></div>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="entry-no">12</div>
-          <a class="plate" href="reports/chapter12.html"><img src="screenshots/highlights/chapter12/ch12_01_clear_save_screen.png" alt="Chapter 12 通关存档画面：Ch.12: Birds of a Feather，PLAY TIME 43:51.21。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">DEFEAT ENEMY · CLEAR</span><span class="stamp">8/8 ALIVE · TIME MAGIC 1/5</span><span class="entry-en">CHAPTER 12 · ELIWOOD'S STORY</span></div>
-            <h3>Birds of a Feather</h3>
-            <div class="entry-cn">第 12 章 · 比翼之友</div>
-            <p><strong>Bartre 阵亡 → 时间魔法 → Lowen 用 Rescue 背起他。</strong>Hector 与 Oswin 在 Turn 4 加入；Bartre、Hector、Lowen、Dorcas 相继升级。Turn 8 Boss Zagan 被打到 HP2 后，其余敌人围攻 HP12 的 Bartre 并将其击杀；读回 <code>ch12_28_t8_bartre_hit.sav</code> 后，Lowen 以 Rescue（Aid15&gt;Con13）背起 Bartre、Dorcas 清掉残敌。Turn 11 Dorcas 击杀最后的 Iron bow 敌人。8/8 存活，PLAY TIME <b>43:51.21</b>，正式时间魔法 Ch12 <b>1/5</b>。</p>
-            <div class="entry-meta"><b>Turn 11</b> · <b>8/8 存活</b> · 15 敌全灭 · Boss Zagan 击破 · PLAY TIME 43:51.21 · 5 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter12.html">阅读第 12 章战报 →</a><a href="screenshots/highlights/chapter12/highlights.json">高亮元数据</a></div>
-          </div>
-        </article>
-        <article class="entry">
-          <div class="entry-no">13</div>
-          <a class="plate" href="reports/chapter13.html"><img src="screenshots/highlights/chapter13/ch13_05_clear_save_screen.png" alt="Chapter 13 通关存档画面：Ch.13: In Search of Truth，PLAY TIME 46:14.22。" loading="lazy"></a>
-          <div class="entry-body">
-            <div class="entry-top"><span class="stamp">SEIZE GATE · CLEAR</span><span class="stamp">11/11 ALIVE · TIME MAGIC 1/5</span><span class="entry-en">CHAPTER 13 · ELIWOOD'S STORY</span></div>
-            <h3>In Search of Truth</h3>
-            <div class="entry-cn">第 13 章 · 追寻真相</div>
-            <p><strong>Wolf Beil 打穿高防 Boss，Marcus 反击收尾。</strong>Matthew 于 Turn 17 说得 Guy。Turn 28 起只剩 Boss Boies（HP27、Def13）：Lowen 与 Guy 的伤害都是 0，Marcus 的 Steel sword 只有 Mt7 / Hit49。把 Hector 从 Lowen 背上 Drop 到 (1,11)、用 Vulnerary 回血 HP4→14 后，Wolf Beil 以 Mt14 / Hit71 两击把 Boss 打到 HP1；Lowen Rescue 保住 HP1 的 Hector，最终 Boies 在敌方阶段被 Marcus 的反击击破。Eliwood 从 (12,5) 绕南侧 12 回合抵达 gate (2,10) Seize。11/11 存活，PLAY TIME <b>46:14.22</b>，正式时间魔法 Ch13 <b>1/5</b>。</p>
-            <div class="entry-meta"><b>Turn 50</b> · <b>11/11 存活</b> · 12 敌全灭 · Boss Boies 击破 · PLAY TIME 46:14.22 · 5 张高亮</div>
-            <div class="entry-links"><a href="reports/chapter13.html">阅读第 13 章战报 →</a><a href="screenshots/highlights/chapter13/highlights.json">高亮元数据</a></div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section id="moments">
-      <div class="sec-head">
-        <div><div class="label">02 / PINNED TO THE BOARD</div><h2><em>02</em>钉在战术板上的瞬间</h2></div>
-        <a class="more" href="reports/chapter13.html">Chapter 13 战报 + 5 张高亮 →</a>
-      </div>
-      <p class="intro-line">不是高光集锦，是军师复盘时反复回看的几张牌：零伤害的预测、高防 Boss 的唯一裂缝、被背起的 1 HP Hector，以及十一个人一起抵达的 “Seize.”</p>
-            <div class="moments-grid">
-        <figure class="moment wide">
-          <span class="pin">THE ANSWER</span>
-          <a href="screenshots/highlights/chapter13/ch13_03_hector_wolf_beil_forecast.png"><img src="screenshots/highlights/chapter13/ch13_03_hector_wolf_beil_forecast.png" alt="Turn 36：Hector 用 Wolf Beil 对 Boies 的预测——Hector HP14、Mt14、Hit71、Crit6；Boies HP27、Mt13、Hit57。" loading="lazy"></a>
-          <figcaption><b>“Wolf Beil, 14.”</b>Turn 36，Hector 被 Lowen 放到 (1,11) 后喝下 Vulnerary（HP4→14），走到 (2,11) 用 Wolf Beil 打 Boies：Mt14 / Hit71。两击 27→13→1，Boss 反击把 Hector 打到 1 HP；Lowen 的 Rescue 又把他抱了回来。</figcaption>
-        </figure>
-        <figure class="moment">
-          <span class="pin">THE ZERO</span>
-          <a href="screenshots/highlights/chapter13/ch13_01_guy_zero_damage.png"><img src="screenshots/highlights/chapter13/ch13_01_guy_zero_damage.png" alt="Turn 30：Guy 的 Killing Edge 对 Boies 预测 Mt0 / Hit55 / Crit34。" loading="lazy"></a>
-          <figcaption><b>“Mt 0”</b>Guy 的 Killing Edge 面板再漂亮，对 Def13 的 Boies 也只有 Mt0；Lowen 同样 0 伤害。先看预测，再决定让谁上。</figcaption>
-        </figure>
-        <figure class="moment">
-          <span class="pin">THE ONLY CRACK</span>
-          <a href="screenshots/highlights/chapter13/ch13_02_marcus_steel_sword_forecast.png"><img src="screenshots/highlights/chapter13/ch13_02_marcus_steel_sword_forecast.png" alt="Turn 34：Marcus 的 Steel sword 对 Boies 预测 Mt7 / Hit49 / Crit2。" loading="lazy"></a>
-          <figcaption><b>Mt7 / Hit49</b>Marcus 的 Steel sword 也只能削 7 点，第一次 Miss 后被反击到 HP12，读回再排。真正的解法是换武器、换人、换思路。</figcaption>
-        </figure>
-        <figure class="moment">
-          <span class="pin">THE DROP</span>
-          <a href="screenshots/highlights/chapter13/ch13_04_lowen_drop_hector.png"><img src="screenshots/highlights/chapter13/ch13_04_lowen_drop_hector.png" alt="Turn 34：Lowen 在 (2,11) 选择 Drop Hector 到 (1,11) 的落点画面。" loading="lazy"></a>
-          <figcaption><b>把 Hector 放在 (1,11)</b>Lowen 背着 HP4 的 Hector 走到 (2,11)，在 Boies 面前把他 Drop 到 (1,11)。下一回合一瓶 Vulnerary 让他回到 14 HP。</figcaption>
-        </figure>
-        <figure class="moment">
-          <span class="pin">THE SEIZE</span>
-          <a href="screenshots/highlights/chapter13/ch13_05_clear_save_screen.png"><img src="screenshots/highlights/chapter13/ch13_05_clear_save_screen.png" alt="Chapter 13 通关存档画面：Ch.13: In Search of Truth，PLAY TIME 46:14.22。" loading="lazy"></a>
-          <figcaption><b>Ch. 13: In Search of Truth</b>Eliwood 从 (12,5) 绕南侧走了 12 个回合抵达 gate；Turn 50 选 Seize。11/11 存活，PLAY TIME 46:14.22，正式时间魔法 1/5。</figcaption>
-        </figure>
-      </div>
-      <blockquote class="quote">“You've beaten me... but you're too late to save him.”<small>BOIES · CHAPTER 13 · IN SEARCH OF TRUTH</small></blockquote>
-    </section>
-
-    <section id="journal">
-      <div class="sec-head">
-        <div><div class="label">03 / THE FIELD DIARY</div><h2><em>03</em>战地日记</h2></div>
-        <a class="more" href="journal/2026-12-19.md">翻开最新日记 →</a>
-      </div>
-      <div class="grid-2">
-        <div class="card">
-          <span class="k">2026-12-19 · Chapter 13 通关 · ELIWOOD'S STORY · TIME MAGIC 1/5</span>
-          <h3>“Wolf Beil, 14.” —— 打穿 Boies 的那一剑</h3>
-          <p>Matthew 在 Turn 17 说得 Guy；Lowen 一路升到 Lv.7。高 Def13 的 Boss Boies 让 Lowen、Guy 的伤害都是 0，Marcus 的 Steel sword 也只有 Mt7 / Hit49。最终把 HP4 的 Hector 从 Lowen 背上 Drop 到 (1,11)、用 Vulnerary 回血到 14，<b>Wolf Beil 两击 27→13→1</b>；Lowen 再用 Rescue 保住 HP1 的 Hector。Turn 38 敌方阶段，Boies 被 Marcus 的 Steel lance 反击击破。</p>
-          <div class="foot">正式时间魔法 Ch13 1/5（Rebecca 阵亡→读回）；累计 10 次。Eliwood 从 (12,5) 绕南侧 12 回合抵达 gate；Turn 50 选 Seize，11/11 存活，PLAY TIME 46:14.22。</div>
-          <div class="quick"><a class="btn" href="reports/chapter13.html">翻开 Chapter 13 战报 →</a></div>
-        </div>
-        <div class="card">
-          <span class="k">2026-12-19 · Chapter 12 通关 · ELIWOOD'S STORY · TIME MAGIC 1/5</span>
-          <h3>“Bartre 阵亡 → 时间魔法 → Lowen 用 Rescue 背起他。”</h3>
-          <p>Hector 与 Oswin 在 Turn 4 加入；Battle 一直打到 Turn 8，Bartre 被三名敌人围攻阵亡，读回 <code>ch12_28_t8_bartre_hit.sav</code> 后由 Lowen 背起他。Turn 11 Dorcas 击杀最后一名 Iron bow 敌人，8/8 存活，PLAY TIME 43:51.21。</p>
-          <div class="foot">正式时间魔法 Ch12 1/5；累计 10 次。Chapter 12 只是 Eliwood 篇的热身——Chapter 13 才是真正的 50 回合长途。</div>
-          <div class="quick"><a class="btn" href="reports/chapter12.html">翻开 Chapter 12 战报 →</a></div>
-        </div>
-        <div class="card">
-          <span class="k">Journal index</span>
-          <h3>账本上的四个夜晚</h3>
-          <ul class="diary-list">
-            <li class="ok"><span class="mark">●</span><a href="journal/2026-12-16.md">2026-12-16（夜）</a><small>搭建环境 · 序章 · 首战 3% 会心 · 伤药与 Batta · 第 1 章开场 · 效率反思</small></li>
-            <li class="ok"><span class="mark">●</span><a href="journal/2026-12-17.md">2026-12-17（第 1–7 章）</a><small>Bulgar 遇伏 · Zugu · Mani Katti · Glass · Wil 四箭破 Migal · Dorcas 入队 · Florina 守房门 · Serra/Erk 入队 · Bug 击破 · Blood of Pride · 37 回合破 Heintz · 7x 错过</small></li>
-            <li class="ok"><span class="mark">●</span><a href="journal/2026-12-19.md">2026-12-19（第 10–13 章 · Eliwood 篇）</a><small>Chapter 10 Lyn 终章 → Chapter 11 开篇 → Chapter 12 → Chapter 13：Wolf Beil 打穿 Boies · Guy 加入 · Lowen Lv.7 · Turn 50 Seize (2,10) · 11/11 存活 · PLAY TIME 46:14.22。</small></li>
-            <li class="ok"><span class="mark">●</span><a href="journal/2026-12-18.md">2026-12-18（第 8–9 章通关）</a><small>Chapter 8：三次时间魔法 · Kent/Serra/Sain · Dorcas 桥头斩将 · Lyn 的 15×2 · Turn 36 9/9 通关。Chapter 9：本章用 2/5 额度 · 救 Erk · 救 Florina · Dorcas 1 HP 存活 · Gate (17,13) · Turn 25 11/11 通关</small></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="tools">
-      <div class="sec-head">
-        <div><div class="label">04 / THE FIELD KIT</div><h2><em>04</em>军师的工具箱与档案</h2></div>
-        <a class="more" href="README.md">项目说明 →</a>
-      </div>
-      <div class="tool-links">
-        <a class="ext" href="https://github.com/Abeliota/fe7-ai-adventure" target="_blank" rel="noopener">GitHub 仓库 ↗<small>源码、存档、完整历史与 Pages 源文件</small></a>
-        <a href="README.md">README<small>目录、技术闭环、记录原则</small></a>
-        <a href="memory/efficiency_report.md">交互优化报告<small>真实 Token / 工具 / 图片指标与取舍</small></a>
-        <a href="memory/game_progress.md">进度与存档<small>当前坐标、最新检查点、下一步</small></a>
-        <a href="memory/characters.md">角色档案<small>Lyn、Sain、Kent、Florina、Dorcas、Erk、Serra、Rath、Matthew、Nils、Wallace…</small></a>
-        <a href="memory/mechanics.md">已掌握机制<small>Visit、Door Key、Lockpick、Steal、踏板、Canto、Boss 房、End、桥接排障…</small></a>
-        <a href="memory/tactics_lessons.md">战术记忆<small>“无损优先 · 五次止损” + Rescue/Canto/Vulnerary + 高防 Boss 的破防课（Chapter 13 Boies）</small></a>
-        <a href="memory/session_resume.md">会话恢复手册<small>重启、暂停、手动接管与排障</small></a>
-        <a href="memory/screenshots_index.md">截图索引<small>原始 240×160 收藏与缺失说明</small></a>
-        <a href="memory/runtime_state.json">运行状态<small>Chapter 13 CLEAR（Turn 50 Seize gate (2,10)）的机器可读记录</small></a>
-      </div>
-      <div class="offline-note">
-        <span class="tag">OFFLINE</span>
-        <span><b>可以离线观看。</b>这一页的样式与脚本全部内联，截图全部在本地 <code>screenshots/highlights/</code>：下载仓库后双击 <code>index.html</code> 就能打开；不需要网络、CDN 或外部字体。GitHub Pages 只是把同一份文件放在网上。</span>
-      </div>
-    </section>
-  </main>
 </div>
-
-<footer>
-  <div class="wrap">
-    <div class="f-left"><span class="flame">◆</span>火焰纹章：烈火之剑 · 欧洲英文版 · mGBA 0.10.5 便携版<br>所有游戏截图均来自真实运行画面；推断与未知均已标注。单页离线可读，样式内联、图片本地。</div>
-    <div class="f-right">“I am proud of the Sacae blood that runs through my veins.”<br><a href="reports/chapter13.html">第 13 章战报 →</a><a href="reports/chapter12.html">第 12 章战报 →</a><a href="README.md">README →</a></div>
-  </div>
-</footer>
-</body>
-</html>
+<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.0<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。</div><div class="backtop">生成时间 2026-12-20T00:44:39+08:00<br><a href="archive/handcrafted_index_through_ch13.html">旧版手工长卷（截至第13章）</a> · <a href="reports/index.html">战报档案</a> · <a href="README.md">README</a></div></div></footer>
+</body></html>

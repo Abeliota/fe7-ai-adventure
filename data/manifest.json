@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.0.0",
+  "generated_at": "2026-12-20T00:44:39+08:00",
+  "current_state_updated_at": "2026-12-20T00:36:03+08:00",
+  "generator": "tools/build_archive.py",
+  "source_data": {
+    "audit_findings.json": {
+      "sha256": "7c3c8c1cd874d68537f942b7eb38ee0f1a119b7d5f8ff9fedb66f590ee7d96fa",
+      "bytes": 8535
+    },
+    "chapters.json": {
+      "sha256": "4870c988c5834adf5c403f8c042d52e5d1a95bf910962bf70d3a757b9c7f8616",
+      "bytes": 18612
+    },
+    "characters.json": {
+      "sha256": "5a85363d5f7ce43f8298ec8fdd463ec1807d9816401df19e3238ce05edbbfa8d",
+      "bytes": 35726
+    },
+    "current_state.json": {
+      "sha256": "24f56e04adedb4971bbe91b80f742c36297b601e1531a2db4c5665056d470963",
+      "bytes": 5721
+    },
+    "experiences.json": {
+      "sha256": "51b6907357c0646c2876925e42d28e6397dcc326efda8b36641456a601e78730",
+      "bytes": 19321
+    },
+    "lore.json": {
+      "sha256": "1d64bdbd846e764136a1d821158a8563b361742b3fadc6d1ee55f742c914fe66",
+      "bytes": 7736
+    },
+    "metrics.json": {
+      "sha256": "c9a546c7a3080fc724e6876ca429017aab97f028109406fc040341dc80778ccf",
+      "bytes": 6027
+    },
+    "saves_index.json": {
+      "sha256": "d72847f1e666375de6befe1c507e830c2ab839a492a1c0c4d41fef734c1c6f3c",
+      "bytes": 469511
+    },
+    "screenshots.json": {
+      "sha256": "13dd6fa1afb115e9caed805879762cda8560ca4e9f4306211eb4d5dffd7a54af",
+      "bytes": 130280
+    },
+    "time_magic.json": {
+      "sha256": "21736ff00e3b8ba6819d4ffdfa600131f427cfedee8a738acae306e4a27e40fa",
+      "bytes": 14384
+    },
+    "events.jsonl": {
+      "sha256": "39f18a5c1f38fb4a348bfdd89c0d92365111805ad3e65b499bd02b654365d13d",
+      "bytes": 26459
+    }
+  },
+  "counts": {
+    "chapters": 15,
+    "cleared": 14,
+    "in_progress": 1,
+    "characters": 38,
+    "events": 41,
+    "experiences": 16,
+    "screenshots": 138,
+    "saves": 998,
+    "saves_unique_sha256": 991,
+    "audit_findings": 15,
+    "pages": 26
+  },
+  "pages": [
+    "index.html",
+    "campaign.html",
+    "characters.html",
+    "chronicle.html",
+    "time-magic.html",
+    "experiences.html",
+    "lab.html",
+    "gallery.html",
+    "saves.html",
+    "lore.html",
+    "reports/index.html",
+    "chapters/prologue.html",
+    "chapters/ch01.html",
+    "chapters/ch02.html",
+    "chapters/ch03.html",
+    "chapters/ch04.html",
+    "chapters/ch05.html",
+    "chapters/ch06.html",
+    "chapters/ch07.html",
+    "chapters/ch08.html",
+    "chapters/ch09.html",
+    "chapters/ch10.html",
+    "chapters/ch11.html",
+    "chapters/ch12.html",
+    "chapters/ch13.html",
+    "chapters/ch14.html"
+  ],
+  "notes_zh": [
+    "data/ 是网站与统计的单一事实源；markdown 原文保留为历史叙述。",
+    "current_state.json 是人工确认的暂停快照，不是实时传感数据；网页显示 is_live=false。",
+    "构建只读 data/ 与 highlights，不触碰 saves/、roms/、logs/。"
+  ]
+}

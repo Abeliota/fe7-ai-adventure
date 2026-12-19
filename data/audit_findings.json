@@ -1,0 +1,141 @@
+{
+  "schema_version": "2.0.0",
+  "updated_at": "2026-12-20T00:40:00+08:00",
+  "findings": [
+    {
+      "id": "AUD-001",
+      "severity": "high",
+      "title": "session_resume.md 严重过期",
+      "evidence": "memory/session_resume.md 顶部仍写“最新进度：序章、第1–7章已通关；当前 Chapter8 Turn3；Kent 已阵亡”，最后更新 2026-12-17 22:30；实际已到第14章。",
+      "impact": "恢复会话会读到错误坐标。",
+      "status": "mitigated",
+      "mitigation": "未删除原文；在文件顶部加入过期横幅并指向 data/current_state.json 与 generated index；生成器/AI 工作流先读 structured state。"
+    },
+    {
+      "id": "AUD-002",
+      "severity": "high",
+      "title": "characters.md 过期并混用早期时间线",
+      "evidence": "最后更新 2026-12-17 07:10；内容偏向琳篇前几章；未记录艾利乌德篇角色与第14章状态；Kent/Serra 等阵亡与回归需按篇章区分。",
+      "impact": "把旧线阵亡当当前状态，或把暂未加入当阵亡。",
+      "status": "mitigated",
+      "mitigation": "新增 data/characters.json 与角色页；旧文顶部加历史说明。"
+    },
+    {
+      "id": "AUD-003",
+      "severity": "high",
+      "title": "game_progress.md 混合多个时代的“当前进度”",
+      "evidence": "文件顶部写 2026-12-18 16:30 的“Chapter9 Turn1 起点”，后半又追加 Chapter10–13 通关记录。",
+      "impact": "读者会误判当前进度。",
+      "status": "mitigated",
+      "mitigation": "保留原文；顶部标注历史日志；当前状态用 data/current_state.json；网页自动生成。"
+    },
+    {
+      "id": "AUD-004",
+      "severity": "medium",
+      "title": "runtime_state.json 含大量历史操作和冗余描述",
+      "evidence": "last_public_state 以 Ch10 时代文本开头，并持续追加数百轮摘要（文件约69KB）；time_magic_used 缺少 Chapter11；正式账本存在 'chapter10' 与 'Chapter 10' 两种键。",
+      "impact": "机器难以可靠解析，且易把旧操作当当前状态。",
+      "status": "mitigated",
+      "mitigation": "保留兼容字段；新增 data/current_state.json、data/time_magic.json 为权威；runtime_state 增加 canonical_state 指针；工作流每章同步更新两者。"
+    },
+    {
+      "id": "AUD-005",
+      "severity": "medium",
+      "title": "第8章“三次时间魔法”与正式账本 2/5 的口径差异",
+      "evidence": "reports/chapter8.md 写“共3次读档重排/三次时间魔法”；正式账本只计 Kent T2 与 Serra T5 两次；T14 的 Sain/Dorcas 回退被规则定义为普通悔棋。",
+      "impact": "统计口径混淆。",
+      "status": "documented",
+      "mitigation": "time_magic.json 分别记录 3 次读档重排与 2 次正式；页面显示两者；原战报保留不改写。"
+    },
+    {
+      "id": "AUD-006",
+      "severity": "medium",
+      "title": "第13章若干数字/回合需要复核",
+      "evidence": "报告写“全12敌击破、蕾贝卡 Turn8 阵亡、读回 ch13_27_t13_start”；但读回点文件名标 t13（Turn13），初始敌军总数也无法从当前只读扫描复核（只剩Boss）。",
+      "impact": "不能把推断当已验证事实。",
+      "status": "open",
+      "mitigation": "在 data 中置信度标 medium；原文保留；审计报告与数据注记标明待核实。"
+    },
+    {
+      "id": "AUD-007",
+      "severity": "medium",
+      "title": "第14章 HUD 敌军数与内存扫描不一致",
+      "evidence": "Turn1 开始后 HUD OCR 读到 Left21，只读内存扫描到 17 个敌方槽；停手时 HUD 仍显示 Left21，扫描16（已击破1）。",
+      "impact": "不能确定总数/是否 OCR 误读或仍有槽位超出扫描范围。",
+      "status": "open",
+      "mitigation": "当前状态只记录“已扫描16个活跃敌方槽”；敌军总数标未知；不把21当已验证。"
+    },
+    {
+      "id": "AUD-008",
+      "severity": "high",
+      "title": "公开仓库包含本机绝对路径",
+      "evidence": "6 处 C:\\\\Users\\\\78637 出现在 README.md、memory/efficiency_report.md、memory/session_resume.md、tools/session_metrics.py；无 API key/token 等密钥模式。",
+      "impact": "泄露本机用户名与目录结构；不必要。",
+      "status": "mitigated",
+      "mitigation": "将这些路径替换为 $env:USERPROFILE / Path.home() 或可移植占位；历史 Git 提交未重写（已告知）。"
+    },
+    {
+      "id": "AUD-009",
+      "severity": "medium",
+      "title": "存档体积大且有重复",
+      "evidence": "saves/ 共2962个文件276.6MB；tracked 996个137.85MB；全量1488个 .sav 中仅992个内容唯一，171组重复，浪费约56.4MB（重复组示例：FE7_ch1_clear.sav 12份相同、prologue_after_heal.sav 10份）。",
+      "impact": "克隆与 Pages 体积；无法快速找当前恢复点。",
+      "status": "mitigated",
+      "mitigation": "未删除任何存档；生成 data/saves_index.json（SHA-256、角色/章节推断、用途、当前恢复点）；内容去重为后续建议，需用户确认。"
+    },
+    {
+      "id": "AUD-010",
+      "severity": "medium",
+      "title": "精选截图元数据两套 schema",
+      "evidence": "chapter1–7 与 prologue 用 items（event/why/characters），chapter8_retry 之后用 images（turn/caption）；旧 schema 用 file 路径不是 images。",
+      "impact": "画廊、统计工具解析不一致。",
+      "status": "mitigated",
+      "mitigation": "collect 生成 data/screenshots.json 统一规范化；原文件不改。"
+    },
+    {
+      "id": "AUD-011",
+      "severity": "medium",
+      "title": "主页手工维护、静态区块过期",
+      "evidence": "用户指出顶部 FIELD LOG / 09、Hero、数据、战术板与日记曾长期停在 Chapter9/11；Chapter13 通关后仅战况表更新。",
+      "impact": "网站不能反映最新冒险。",
+      "status": "mitigated",
+      "mitigation": "首页与全部子页改由 tools/archive.py 从 data 生成；旧版手工长卷保留在 archive/handcrafted_index_through_ch13.html；所有战报链接已为 HTML。"
+    },
+    {
+      "id": "AUD-012",
+      "severity": "low",
+      "title": "战报模板不统一、英中译名混用",
+      "evidence": "chapter1–7 标题/格式不同，有的用屏幕坐标，有的用世界坐标；Chapter13 报告使用英文人名/装备；用户要求后续全部中文。",
+      "impact": "阅读体验不一致；统计难以自动抽取。",
+      "status": "in_progress",
+      "mitigation": "建立 memory/translation_glossary.md；新增 CHAPTER DOSSIER 生成模板与复盘；原战报作为历史全文保留；新章节必须中文并走统一模板。"
+    },
+    {
+      "id": "AUD-013",
+      "severity": "low",
+      "title": "缺少语义事件日志",
+      "evidence": "logs/actions.jsonl 有3074条（顶层只有 t/cmd/target...），是工具操作而非游戏语义事件；bridge_rpc.jsonl 86MB 是底层 RPC 日志（本地未跟踪）。",
+      "impact": "无法回答“为什么当时这么决策”“经验是否被应用”。",
+      "status": "mitigated",
+      "mitigation": "新增 data/events.jsonl（语义事件：正式时间魔法与关键转折）与 data/experiences.json（应用/违反）；原始按键日志仍独立保存在 logs/（gitignore）。"
+    },
+    {
+      "id": "AUD-014",
+      "severity": "low",
+      "title": "缺少统一数据版本和稳定 ID",
+      "evidence": "之前只有 runtime_state 的章节描述和零散 JSON；无 schema_version、stable IDs。",
+      "impact": "跨工具引用易断。",
+      "status": "mitigated",
+      "mitigation": "新增 data/* v2.0.0、稳定 ID（章节 ch01…、角色、事件 ev-*、经验 EXP-*、审计 AUD-*），校验器检查唯一性与引用。"
+    },
+    {
+      "id": "AUD-015",
+      "severity": "medium",
+      "title": "自动测试/发布流程缺失",
+      "evidence": "此前靠手动 commit/push；没有 build/validate 命令；主页与数据可能不同步。",
+      "impact": "重复工作、容易遗漏。",
+      "status": "mitigated",
+      "mitigation": "新增 tools/archive.py build/validate/status/index-saves/collect-screens；tests/test_archive.py；文档 docs/AGENT_WORKFLOW.md；每章末执行统一流程。"
+    }
+  ]
+}

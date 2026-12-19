@@ -1,0 +1,211 @@
+{
+  "schema_version": "2.0.0",
+  "updated_at": "2026-12-20T00:36:03+08:00",
+  "game_progress": {
+    "chapters_cleared": 14,
+    "chapters_in_progress": 1,
+    "final_permanent_losses": 1,
+    "formal_time_magic_total": 10,
+    "ordinary_undo_count": null,
+    "ordinary_undo_note_zh": "未逐条标记，无法给出全量；只列有证据的类别/例子，见 data/time_magic.json"
+  },
+  "chapters": [
+    {
+      "chapter_id": "prologue",
+      "status": "cleared",
+      "turns": 3,
+      "play_time": null,
+      "survivors": 1,
+      "party_total": 1,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": null
+    },
+    {
+      "chapter_id": "ch01",
+      "status": "cleared",
+      "turns": 7,
+      "play_time": "3:15.39",
+      "survivors": 3,
+      "party_total": 3,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": null
+    },
+    {
+      "chapter_id": "ch02",
+      "status": "cleared",
+      "turns": 8,
+      "play_time": "7:35.19",
+      "survivors": 3,
+      "party_total": 3,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": null
+    },
+    {
+      "chapter_id": "ch03",
+      "status": "cleared",
+      "turns": 13,
+      "play_time": null,
+      "survivors": 5,
+      "party_total": 5,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": null
+    },
+    {
+      "chapter_id": "ch04",
+      "status": "cleared",
+      "turns": 7,
+      "play_time": "11:30.41",
+      "survivors": 6,
+      "party_total": 6,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": null
+    },
+    {
+      "chapter_id": "ch05",
+      "status": "cleared",
+      "turns": 7,
+      "play_time": "13:16.01",
+      "survivors": 8,
+      "party_total": 8,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": null
+    },
+    {
+      "chapter_id": "ch06",
+      "status": "cleared",
+      "turns": 11,
+      "play_time": "16:13.30",
+      "survivors": 10,
+      "party_total": 10,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": null
+    },
+    {
+      "chapter_id": "ch07",
+      "status": "cleared",
+      "turns": 37,
+      "play_time": "21:01.33",
+      "survivors": 11,
+      "party_total": 11,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": null
+    },
+    {
+      "chapter_id": "ch08",
+      "status": "cleared",
+      "turns": 36,
+      "play_time": "23:50.15",
+      "survivors": 9,
+      "party_total": 9,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": 2
+    },
+    {
+      "chapter_id": "ch09",
+      "status": "cleared",
+      "turns": 25,
+      "play_time": "26:29.20",
+      "survivors": 11,
+      "party_total": 11,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": 2
+    },
+    {
+      "chapter_id": "ch10",
+      "status": "cleared",
+      "turns": 118,
+      "play_time": "28:59.08",
+      "survivors": 12,
+      "party_total": 13,
+      "permanent_deaths": 1,
+      "formal_time_magic_used": 4
+    },
+    {
+      "chapter_id": "ch11",
+      "status": "cleared",
+      "turns": 25,
+      "play_time": "41:25.49",
+      "survivors": 6,
+      "party_total": 6,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": 0
+    },
+    {
+      "chapter_id": "ch12",
+      "status": "cleared",
+      "turns": 11,
+      "play_time": "43:51.21",
+      "survivors": 8,
+      "party_total": 8,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": 1
+    },
+    {
+      "chapter_id": "ch13",
+      "status": "cleared",
+      "turns": 50,
+      "play_time": "46:14.22",
+      "survivors": 11,
+      "party_total": 11,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": 1
+    },
+    {
+      "chapter_id": "ch14",
+      "status": "in_progress",
+      "turns": 1,
+      "play_time": null,
+      "survivors": null,
+      "party_total": 11,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": 0
+    }
+  ],
+  "ai_efficiency_snapshot": {
+    "source": "memory/efficiency_latest.json（DSH 会话日志快照；已移除本机路径）",
+    "measured_at_unix": 1797449791.7807744,
+    "assistant_messages": 1140,
+    "tool_calls_total": 1145,
+    "tool_calls_by_name": {
+      "pwsh": 708,
+      "read_image": 198,
+      "apply_patch": 86,
+      "read": 49,
+      "cua_run_code": 28,
+      "job_output": 24,
+      "grep": 13,
+      "web_fetch": 8,
+      "write": 8,
+      "web_search": 8,
+      "todo_write": 3,
+      "skill": 3,
+      "glob": 3,
+      "present": 2,
+      "create_goal": 1,
+      "load_workspace_dependencies": 1,
+      "cordis_inspect": 1,
+      "get_goal": 1
+    },
+    "tool_result_blocks": {
+      "text": 1196,
+      "image": 216
+    },
+    "image_offload_events": 10,
+    "token_usage_provider_verbatim": {
+      "inputTokens": 3508487,
+      "outputTokens": 680160,
+      "totalTokens": 351439591,
+      "cacheReadTokens": 347250944
+    },
+    "elapsed_first_to_last_assistant_min": 244.68,
+    "notes": [
+      "inputTokens is the provider's non-cached input field; totalTokens also includes cacheReadTokens and outputTokens.",
+      "tool_calls_by_name counts canonical tool invocations; cua_run_code is one tool call regardless of work done inside it.",
+      "Images submitted via read_image or cua appear as image blocks inside tool/result; text-only shell output is not counted as an image.",
+      "DSH automatic image offload was observed: the provider rejected an over-budget request and the runtime durably offloaded older image occurrences.",
+      "这是历史快照，不是实时统计；总 Token 含缓存读取与输出，不能直接当费用。",
+      "AI 实际运行时间与游戏内 PLAY TIME 口径不同，不可混用。"
+    ]
+  },
+  "caution_zh": "不要仅凭回合数变化判断能力提升；重点看同类错误是否减少、经验是否被正确使用。旧规则章节（序章–第7章）的正式时间魔法为 null。"
+}

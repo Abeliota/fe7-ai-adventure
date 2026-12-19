@@ -30,7 +30,7 @@ def find_log(explicit: str | None = None) -> Path:
     # Session directories encode the cwd with non-alphanumerics replaced by '-'.
     encoded = "--" + "-".join("".join(ch if ch.isalnum() else "-" for ch in str(cwd)).split("-")) + "--"
     # More robust: search for the session id in the current workspace's session area.
-    candidates = list((Path(os.environ.get("DSH_HOME", r"C:\Users\78637\.dsh")) / "sessions").glob(f"*/*{sid}*/session.v4.jsonl.zstd"))
+    candidates = list((Path(os.environ.get("DSH_HOME", str(Path.home() / ".dsh"))) / "sessions").glob(f"*/*{sid}*/session.v4.jsonl.zstd"))
     if candidates:
         return candidates[0]
     raise FileNotFoundError("could not locate current session log")

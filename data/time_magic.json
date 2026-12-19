@@ -1,0 +1,427 @@
+{
+  "schema_version": "2.0.0",
+  "rule_version": "formal-v2",
+  "rule_zh": "正式时间魔法只计算“发现角色已阵亡后回档”；每章上限 5 次。预防性回退、菜单纠正、攻击落空后读回、侦察读档、模拟器崩溃恢复等均记为普通悔棋，不计正式。",
+  "legacy_rule_note_zh": "序章–第7章属于旧规则时期，没有完整的正式时间魔法账本；相关读档只作历史记载，不强行折算为正式次数。",
+  "limit_per_chapter": 5,
+  "formal_total": 10,
+  "chapters_summary": [
+    {
+      "chapter_id": "ch08",
+      "used": 2,
+      "limit": 5,
+      "remaining": 3,
+      "closed": true
+    },
+    {
+      "chapter_id": "ch09",
+      "used": 2,
+      "limit": 5,
+      "remaining": 3,
+      "closed": true
+    },
+    {
+      "chapter_id": "ch10",
+      "used": 4,
+      "limit": 5,
+      "remaining": 1,
+      "closed": true
+    },
+    {
+      "chapter_id": "ch11",
+      "used": 0,
+      "limit": 5,
+      "remaining": 5,
+      "closed": true
+    },
+    {
+      "chapter_id": "ch12",
+      "used": 1,
+      "limit": 5,
+      "remaining": 4,
+      "closed": true
+    },
+    {
+      "chapter_id": "ch13",
+      "used": 1,
+      "limit": 5,
+      "remaining": 4,
+      "closed": true
+    },
+    {
+      "chapter_id": "ch14",
+      "used": 0,
+      "limit": 5,
+      "remaining": 5,
+      "closed": false
+    }
+  ],
+  "formal_events": [
+    {
+      "id": "tm-ch08-01",
+      "chapter_id": "ch08",
+      "turn": 2,
+      "phase": "enemy_phase",
+      "character_id": "kent",
+      "fate": "reloaded",
+      "cause_zh": "肯特在 Turn2 被两名骑士集火阵亡。",
+      "checkpoint": "saves/states/ch8_09_turn2_start.sav",
+      "replan_zh": "从旧线退回 Turn2；让肯特退守森林，重排站位。",
+      "outcome_zh": "肯特存活；最终 9/9 存活。",
+      "counted_formal": true,
+      "evidence": [
+        "reports/chapter8.html"
+      ],
+      "source": "chapter8 战报 + 时间魔法账本",
+      "confidence": "high",
+      "note_zh": "旧时间线 Turn43、8人存活（肯特阵亡）保留为历史分支。"
+    },
+    {
+      "id": "tm-ch08-02",
+      "chapter_id": "ch08",
+      "turn": 5,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "fate": "reloaded",
+      "cause_zh": "塞拉留在(3,6)治疗多尔克斯后，在敌方阶段被击杀。",
+      "checkpoint": "saves/states/ch8r_09_turn5_start.sav",
+      "replan_zh": "退回 Turn5，塞拉改退到(2,3)。",
+      "outcome_zh": "Turn6 起点 9/9 存活。",
+      "counted_formal": true,
+      "evidence": [
+        "reports/chapter8.html"
+      ],
+      "source": "chapter8 战报",
+      "confidence": "high",
+      "note_zh": ""
+    },
+    {
+      "id": "tm-ch09-01",
+      "chapter_id": "ch09",
+      "turn": 6,
+      "phase": "enemy_phase",
+      "character_id": "erk",
+      "fate": "reloaded",
+      "cause_zh": "艾尔克在(1,10)击杀敌人后，因连按 A 跳过对白与敌方阶段而阵亡。",
+      "checkpoint": "saves/states/ch9_retry_18_t6_sain_rescued.sav",
+      "replan_zh": "重排让艾尔克退回(0,10) Wait。",
+      "outcome_zh": "艾尔克存活；最终 11/11。",
+      "counted_formal": true,
+      "evidence": [
+        "reports/chapter9.html"
+      ],
+      "source": "chapter9 战报",
+      "confidence": "high",
+      "note_zh": ""
+    },
+    {
+      "id": "tm-ch09-02",
+      "chapter_id": "ch09",
+      "turn": 8,
+      "phase": "enemy_phase",
+      "character_id": "florina",
+      "fate": "reloaded",
+      "cause_zh": "弗罗莉娜在(2,9)被雾中骑兵击杀；背着的肯特落地。",
+      "checkpoint": "saves/states/ch9_retry_30_t8_dorcas_safe.sav",
+      "replan_zh": "让弗罗莉娜背着肯特飞回(0,10)。",
+      "outcome_zh": "两人存活；最终 11/11。",
+      "counted_formal": true,
+      "evidence": [
+        "reports/chapter9.html"
+      ],
+      "source": "chapter9 战报",
+      "confidence": "high",
+      "note_zh": ""
+    },
+    {
+      "id": "tm-ch10-01",
+      "chapter_id": "ch10",
+      "turn": 13,
+      "phase": "enemy_phase",
+      "character_id": "lucius",
+      "fate": "reloaded",
+      "cause_zh": "卢修斯在 Turn13 敌方阶段阵亡。",
+      "checkpoint": "saves/states/ch10_retry_30_t13_lyn102.sav",
+      "replan_zh": "先让塞拉治疗他再推进。",
+      "outcome_zh": "存活至最终线（最终算 12/13，仅塞拉永久阵亡）。",
+      "counted_formal": true,
+      "evidence": [
+        "reports/chapter10.html"
+      ],
+      "source": "chapter10 战报",
+      "confidence": "medium",
+      "note_zh": "具体阵亡经过在现有报告中记录较简。"
+    },
+    {
+      "id": "tm-ch10-02",
+      "chapter_id": "ch10",
+      "turn": 71,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "fate": "reloaded",
+      "cause_zh": "塞拉在较早时间线的 Turn71 敌方阶段被击杀。",
+      "checkpoint": "saves/states/ch10_retry_151_turn63b_start.sav",
+      "replan_zh": "回档重排；塞拉在此后继续存活到 Turn79。",
+      "outcome_zh": "这次读档救回；但最终线 T79 她再度阵亡，选择不再回档。",
+      "counted_formal": true,
+      "evidence": [
+        "reports/chapter10.html",
+        "memory/game_progress.md"
+      ],
+      "source": "chapter10 战报",
+      "confidence": "medium",
+      "note_zh": "Turn71 阵亡与最终 T79 永久阵亡是两次不同事件。"
+    },
+    {
+      "id": "tm-ch10-03",
+      "chapter_id": "ch10",
+      "turn": 105,
+      "phase": "player_phase",
+      "character_id": "lyn",
+      "fate": "reloaded",
+      "cause_zh": "误结束回合后，Boss 的银枪击杀 7 HP 的琳，触发 GAME OVER。",
+      "checkpoint": "saves/states/ch10_retry_277_t105_lyn_crit_boss20.sav",
+      "replan_zh": "读回曼尼·卡蒂暴击后的状态，重新安排回合。",
+      "outcome_zh": "存活至最终；最终 12/13。",
+      "counted_formal": true,
+      "evidence": [
+        "reports/chapter10.html"
+      ],
+      "source": "chapter10 战报",
+      "confidence": "high",
+      "note_zh": ""
+    },
+    {
+      "id": "tm-ch10-04",
+      "chapter_id": "ch10",
+      "turn": 107,
+      "phase": "player_phase",
+      "character_id": "wallace",
+      "fate": "reloaded",
+      "cause_zh": "华莱士把两人带到(4,16)，进入 Boss 的龙骑枪射程而被击杀。",
+      "checkpoint": "saves/states/ch10_retry_282_t107_start.sav",
+      "replan_zh": "回档后重新组织 Fort(5,16) 回血与远程消耗。",
+      "outcome_zh": "存活至最终；最终 12/13。",
+      "counted_formal": true,
+      "evidence": [
+        "reports/chapter10.html"
+      ],
+      "source": "chapter10 战报",
+      "confidence": "high",
+      "note_zh": ""
+    },
+    {
+      "id": "tm-ch12-01",
+      "chapter_id": "ch12",
+      "turn": 8,
+      "phase": "enemy_phase",
+      "character_id": "bartre",
+      "fate": "reloaded",
+      "cause_zh": "巴特尔在 Turn8 敌方阶段被三名敌人围攻阵亡。",
+      "checkpoint": "saves/states/ch12_28_t8_bartre_hit.sav",
+      "replan_zh": "读回后让罗文使用 Rescue 背起巴特尔；多尔克斯继续清怪。",
+      "outcome_zh": "巴特尔存活；最终 8/8。",
+      "counted_formal": true,
+      "evidence": [
+        "reports/chapter12.html"
+      ],
+      "source": "chapter12 战报",
+      "confidence": "high",
+      "note_zh": ""
+    },
+    {
+      "id": "tm-ch13-01",
+      "chapter_id": "ch13",
+      "turn": 8,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "fate": "reloaded",
+      "cause_zh": "蕾贝卡被疾追击阵亡。",
+      "checkpoint": "saves/states/ch13_27_t13_start.sav",
+      "replan_zh": "读回 Turn13 起点；罗文 Rescue 保护赫克托尔、马库斯 Rescue 蕾贝卡，塞拉治疗。",
+      "outcome_zh": "全员存活；最终 11/11。",
+      "counted_formal": true,
+      "evidence": [
+        "reports/chapter13.html"
+      ],
+      "source": "chapter13 战报",
+      "confidence": "medium",
+      "note_zh": "报告写 T8 阵亡、读回点却标为 Turn13 起点；二者可能是存档标签/回合计数差异，待核实，不擅自改写。"
+    }
+  ],
+  "permanent_losses": [
+    {
+      "id": "loss-ch10-serra",
+      "chapter_id": "ch10",
+      "turn": 79,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "cause_zh": "在最终线的 Turn79 敌方阶段阵亡；当时决定不再回档，作为永久损失继续推进。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "在艾利乌德篇（第12–14章）塞拉以可操作单位再次出现，Lv.1 HP17/17；按篇章分别记录，不视为同一时间线复活。",
+      "evidence": [
+        "reports/chapter10.html",
+        "data/characters.json"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "ordinary_undo": {
+    "exhaustive": false,
+    "count": null,
+    "note_zh": "原始按键日志(actions.jsonl)含 3000+ 条操作，但多数没有逐条标记“是否悔棋”；因此不给出全量次数，只列有文档证据的例子。",
+    "categories": [
+      {
+        "id": "undo-risk",
+        "label_zh": "风险预防 / 低命中试探后回退",
+        "examples": [
+          {
+            "chapter_id": "ch08",
+            "turn": 14,
+            "description_zh": "Sain 的 47% 落空后被反击到 4 HP，改读回 Turn14 起点；不计正式时间魔法。",
+            "evidence": [
+              "reports/chapter8.html"
+            ],
+            "confidence": "high"
+          },
+          {
+            "chapter_id": "ch13",
+            "turn": 38,
+            "description_zh": "马库斯多次钢枪攻击 Miss 后读回 Turn38 起点，尝试不同行动顺序；未发生阵亡，不计正式。",
+            "evidence": [
+              "reports/chapter13.html"
+            ],
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "undo-menu",
+        "label_zh": "菜单/操作纠错",
+        "examples": [
+          {
+            "chapter_id": "ch02",
+            "turn": 8,
+            "description_zh": "OCR 漏读 Seize，第一次站上王座时取消；第二次以截图确认才成功。",
+            "evidence": [
+              "reports/chapter2.html"
+            ],
+            "confidence": "high"
+          },
+          {
+            "chapter_id": "ch13",
+            "turn": 34,
+            "description_zh": "马库斯钢剑攻击 Miss 并被反击到 12 HP，读回攻击前状态（未阵亡）。",
+            "evidence": [
+              "reports/chapter13.html"
+            ],
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "undo-scouting",
+        "label_zh": "路线侦察 / 地形确认",
+        "examples": [
+          {
+            "chapter_id": "ch09",
+            "turn": 17,
+            "description_zh": "多次把 Peak/Fort 误认作城门，读回中段状态确认地形。",
+            "evidence": [
+              "reports/chapter9.html"
+            ],
+            "confidence": "medium"
+          },
+          {
+            "chapter_id": "ch11",
+            "turn": 17,
+            "description_zh": "路径误走与模拟器中断恢复后读回 Turn17 起点。",
+            "evidence": [
+              "reports/chapter11.html"
+            ],
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "undo-rng",
+        "label_zh": "刻意改变随机结果",
+        "examples": [],
+        "note_zh": "当前证据不足以断言任何读回是刻意操纵 RNG；诚实标为未知。"
+      },
+      {
+        "id": "undo-recovery",
+        "label_zh": "模拟器崩溃/输入中断恢复",
+        "examples": [
+          {
+            "chapter_id": "ch12",
+            "turn": null,
+            "description_zh": "mGBA 多次意外退出后重新启动、加载检查点；非阵亡读档不计正式。",
+            "evidence": [
+              "reports/chapter12.html"
+            ],
+            "confidence": "high"
+          }
+        ]
+      }
+    ]
+  },
+  "branches": [
+    {
+      "id": "tl-ch08-old",
+      "chapter_id": "ch08",
+      "label_zh": "旧时间线（Turn43 / 8人存活 / 肯特阵亡）",
+      "status": "abandoned",
+      "summary_zh": "旧线以 8 人收场，肯特在 Turn2 阵亡；后来改为重打，三人读档重排。",
+      "evidence": [
+        "reports/chapter8.html"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "tl-ch08-retry",
+      "chapter_id": "ch08",
+      "label_zh": "重打线（Turn36 / 9/9 全员存活）",
+      "status": "final",
+      "summary_zh": "三次回档重排中的前两次计入正式时间魔法；T14 的 Sain/Dorcas 回退为普通悔棋。",
+      "evidence": [
+        "reports/chapter8.html"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "tl-ch10-retry",
+      "chapter_id": "ch10",
+      "label_zh": "第10章多次回档线（4/5正式 + 塞拉最终阵亡）",
+      "status": "final_with_loss",
+      "summary_zh": "四名角色先后阵亡后回档；塞拉在最终线 T79 阵亡后不回档，接受永久损失。",
+      "evidence": [
+        "reports/chapter10.html"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "tl-ch12-retry",
+      "chapter_id": "ch12",
+      "label_zh": "巴特尔阵亡→读回→罗文 Rescue 线",
+      "status": "final",
+      "summary_zh": "T8 巴特尔阵亡；读回后罗文救回，最终 8/8。",
+      "evidence": [
+        "reports/chapter12.html"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "tl-ch13-retry",
+      "chapter_id": "ch13",
+      "label_zh": "蕾贝卡阵亡→读回→全员生还线",
+      "status": "final",
+      "summary_zh": "蕾贝卡 T8 阵亡；读回 T13 起点后由马库斯/罗文/塞拉保住，最终 11/11。",
+      "evidence": [
+        "reports/chapter13.html"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}
