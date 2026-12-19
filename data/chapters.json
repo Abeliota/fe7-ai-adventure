@@ -423,7 +423,7 @@
     "title_en": "False Friends",
     "status": "in_progress",
     "objective_zh": "Defeat enemy（敌全灭）",
-    "turns": 2,
+    "turns": 4,
     "turns_source": "hud",
     "play_time": null,
     "survivors": null,
@@ -438,10 +438,10 @@
     "mvp": null,
     "mvp_basis": null,
     "best_decision": "Turn1 让罗文在(16,1)救出蕾贝卡，并把马修与塞拉纳入(21,2)/(22,1)口袋，由巴特尔、奥森、赫克托尔封住近战入口；Turn2 疾击破(21,6)残血骑兵。",
-    "biggest_mistake": "Turn1 让马修独自留在(22,6)，被两骑兵夹击阵亡；第一次回档后让疾在(25,4)攻击后 HP14 孤悬，也被两骑兵夹击阵亡；第二次回档后改为口袋阵与待机。",
+    "biggest_mistake": "Turn1 让马修独自留在(22,6)，被两骑兵夹击阵亡；第一次回档后让疾在(25,4) HP14 孤悬，也被两骑兵夹击阵亡；Turn3 未能在艾尔克HP8时派出塞拉/救出他，敌方阶段后艾尔克HP0（未加入）。两次阵亡回档后改为口袋阵与待机。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20 继续游玩至第14章 Turn2 中途并保存 ch14_10_t2_mid_after_retry.sav。两次正式时间魔法（马修、疾先后阵亡→读回 Turn1 中途）；第三线全员11存活，已击破红方4名（20→16），Guy 升至Lv4，Dorcas 攻击(22,6)Miss并受7伤。战前剧情出现汉娜、艾利克、绿色NPC艾尔克；未提前写入未来信息。",
+    "notes": "2026-12-20 继续游玩至第14章 Turn4 起点并保存 ch14_11_t4_start.sav。两次正式时间魔法（马修、疾先后阵亡→读回 Turn1 中途）；第三线全员11存活推进到Turn4，Turn2 马库斯升Lv3并击杀(15,3)骑兵，Turn3 疾用伤药HP6→16、多尔克斯命中(21,7)HP20→5、巴特尔补刀Miss、马库斯击杀(13,4)弓箭手；End Turn后HUD Left14（含增援）。绿色NPC艾尔克在(11,2)HP0，未加入即失去；如实记录。未提前写入未来剧情。",
     "number": "14"
   }
 ]

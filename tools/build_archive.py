@@ -85,6 +85,7 @@ EVENT_TYPES = {
     "item_use": "道具", "item_get": "获得道具", "rescue_save": "救援保命", "chapter_start": "章节开始",
     "pause": "暂停", "enemy_defeated": "击破敌方单位", "enemy_defeated_by_counter": "反击击破",
     "feedback": "反馈", "visit_village": "访问村庄", "reward": "奖励", "note": "备注",
+    "battle_exchange": "战斗经过", "npc_lost": "友方NPC失去", "reinforcements": "敌方增援",
 }
 STATUS_LABEL = {"cleared": "已通关", "in_progress": "进行中", "unknown": "未知", "abandoned": "已放弃", "planned": "计划中"}
 CAT_LABEL = {"通关": "通关", "升级": "升级", "救援": "救援", "角色加入": "角色加入", "Boss击破": "Boss 击破", "濒死": "濒死", "战斗预测": "战斗预测", "剧情/战场": "剧情 / 战场"}

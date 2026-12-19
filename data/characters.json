@@ -106,10 +106,30 @@
       ],
       "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
       "current_status": "active",
-      "status_note_zh": "当前在队；第14章第1回合已击杀(14,1)枪兵并结束行动。",
+      "status_note_zh": "Turn4 起点：Lv3 HP27/32 EXP10；Turn2 敌方阶段升至 Lv3，Turn3 在(13,3)击杀(13,4)弓箭手。",
       "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
-      "development_zh": "从 Ch13 的 1 HP 生还到 Ch14 主动击破枪兵；继续扮演低等级角色的盾牌。",
+      "development_zh": "Lv3 HP27/32 EXP10；高等级圣骑士继续承担清场与护卫；Turn3 击杀弓箭手。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 4,
+          "label_zh": "第14章 Turn4 起点（Lv3；击杀(13,4)弓箭手后）",
+          "hp": 27,
+          "max_hp": 32,
+          "level": 3,
+          "exp": 10,
+          "pos": [
+            13,
+            3
+          ],
+          "equipment": [
+            "钢枪",
+            "钢剑"
+          ],
+          "source": "mGBA 实时游玩：Turn4 起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T03:54:24+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 1,
@@ -602,10 +622,30 @@
       ],
       "biography_zh": "被马修说得（Talk）后加入的剑士；持必杀之剑，Lv3。",
       "current_status": "active",
-      "status_note_zh": "第14章 Turn2 中途：Lv4 HP13/22 EXP11；在第三线击破(21,6)残血骑兵后升级，当前待机恢复。",
+      "status_note_zh": "Turn4 起点：Lv4 HP16/22 EXP12；Turn3 用伤药 HP6→16，已恢复至可再战；所在(21,5)。",
       "ai_evaluation_zh": "Ch13 T17 加入；对博伊斯必杀之剑 Mt0，说明高防重甲不是他的猎场；对一般敌人则可用必杀与速度。",
-      "development_zh": "Lv4 HP13/22 EXP11；必杀之剑爆发高但 HP13 偏低，应先与塞拉/口袋阵保护再补刀。",
+      "development_zh": "Lv4 HP16/22 EXP12；必杀之剑高爆发但 HP22 上限偏脆；Turn2 曾 HP13→6，Turn3 用伤药后回到16；先与口袋阵/治疗配合。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 4,
+          "label_zh": "第14章 Turn4 起点（第三次实际线；用伤药后）",
+          "hp": 16,
+          "max_hp": 22,
+          "level": 4,
+          "exp": 12,
+          "pos": [
+            21,
+            5
+          ],
+          "equipment": [
+            "必杀之剑",
+            "伤药"
+          ],
+          "source": "mGBA 实时游玩：Turn4 起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T03:54:24+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 2,
@@ -1103,10 +1143,10 @@
         "琳篇"
       ],
       "biography_zh": "边境加入的魔法师；艾尔克在琳篇可以远程输出。",
-      "current_status": "unknown",
-      "status_note_zh": "琳篇最终线存活；第14章战前以绿色NPC形式出现，是否可说得很尚未确认。",
+      "current_status": "defeated",
+      "status_note_zh": "第14章绿色NPC：Turn3 敌方阶段后 HP0（位于(11,2)）；未加入我方，塞拉未及说得。",
       "ai_evaluation_zh": "Ch9 T6 阵亡→回档后改退(0,10)；在 Ch14 开场再次出现。",
-      "development_zh": "当前状态需在游戏中确认；不因暂时不在队记作阵亡。",
+      "development_zh": "第14章未加入即倒下；第14章内已无法说得。",
       "snapshots": [],
       "evaluations": [
         {
