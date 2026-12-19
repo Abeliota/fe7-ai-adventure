@@ -47,16 +47,16 @@ Chapter 13 **In Search of Truth** 的目标是 **Seize gate (2,10)**。地图很
 ## 五、Turn 36 – Turn 38：Wolf Beil 打穿 Boies，Marcus 反击收尾
 
 - **Turn 36**：Hector 从 (1,11) 走到 (2,11)，Wolf Beil 攻击 Boies：**Mt14 / Hit71 / Crit6**，Boss Mt13 / Hit57 / Crit0。
-  - Hector 命中 14，Boss HP27→13；Boss 反击 Miss，Hector 保持 HP14。
+- Hector 命中 14，Boss HP27→13；Boss 反击 Miss，Hector 保持 HP14。
 - **Turn 37**：Hector 原地再次 Wolf Beil：命中14，**Boss HP→1**；Boss 反击命中13，**Hector HP14→1**（EXP60→89）。
-  - **Lowen 对相邻的 Hector 使用 Rescue**（Aid15 > Con13），把 HP1 的 Hector 背到 (2,12)，保住性命并腾出 (2,11)。
-  - Marcus 从 (6,12) 走到 (2,11)，Steel sword 攻击 HP1 Boies：**Miss**（Hit49）；Marcus HP25→12，EXP11→12。
-  - 回合结束，敌方阶段 Boies 攻击相邻的 Marcus；Marcus HP25→13，**Boss HP（结算后）极低**。
+- **Lowen 对相邻的 Hector 使用 Rescue**（Aid15 > Con13），把 HP1 的 Hector 背到 (2,12)，保住性命并腾出 (2,11)。
+- Marcus 从 (6,12) 走到 (2,11)，Steel sword 攻击 HP1 Boies：**Miss**（Hit49）；Marcus HP25→12，EXP11→12。
+- 回合结束，敌方阶段 Boies 攻击相邻的 Marcus；Marcus HP25→13，**Boss HP（结算后）极低**。
 - **Turn 38**：
-  - 先让 Lowen 用 Javelin 远距离打 Boies（0 伤害，不能反击，消耗 RNG）；Marcus 换 **Steel lance**（同武器位置切换后 Hit71）攻击，两次 Miss（期间读回 `ch13_67_t38_start.sav`，无阵亡，不计正式时间魔法）。
-  - 最后一次重排后 **结束回合**：敌方阶段 Boies 攻击 Marcus，**Marcus 用 Steel lance 反击命中，Boies HP→0**！
-  - Boies 台词：“You've beaten me... but you're too late to save him...” → 随后 **敌方全灭**，进入 Seize 阶段。
-  - 全员 11/11 存活；Hector HP1（被 Lowen 背着），Marcus HP1。
+- 先让 Lowen 用 Javelin 远距离打 Boies（0 伤害，不能反击，消耗 RNG）；Marcus 换 **Steel lance**（同武器位置切换后 Hit71）攻击，两次 Miss（期间读回 `ch13_67_t38_start.sav`，无阵亡，不计正式时间魔法）。
+- 最后一次重排后 **结束回合**：敌方阶段 Boies 攻击 Marcus，**Marcus 用 Steel lance 反击命中，Boies HP→0**！
+- Boies 台词：“You've beaten me... but you're too late to save him...” → 随后 **敌方全灭**，进入 Seize 阶段。
+- 全员 11/11 存活；Hector HP1（被 Lowen 背着），Marcus HP1。
 
 ## 六、Turn 39 – Turn 50：Eliwood 绕行南侧，抵达 gate Seize
 
@@ -70,8 +70,8 @@ Eliwood 从 (12,5) 出发，沿南侧已清出的路线前进：
 - **Turn 46**：→ (7,15)（过桥）；**Turn 47**：→ (6,14)；**Turn 48**：→ (7,13)。
 - **Turn 49**：→ (5,11)。
 - **Turn 50**：Eliwood 走到 **(2,10) gate**，菜单出现 **Seize | Take | Item | Trade | Wait** → 选择 **Seize**。
-  - 通关剧情：Helman 临终告知 Eliwood，Darin（Laus 侯爵）知晓一切，去 Laus 找他，并提防 **Black Fang**。
-  - 通关存档画面：`Ch. 13: In Search of Truth`，PLAY TIME **46:14.22**；写入 `saves/gba/FE7.sav`。
+- 通关剧情：Helman 临终告知 Eliwood，Darin（Laus 侯爵）知晓一切，去 Laus 找他，并提防 **Black Fang**。
+- 通关存档画面：`Ch. 13: In Search of Truth`，PLAY TIME **46:14.22**；写入 `saves/gba/FE7.sav`。
 
 ## 七、最终状态
 
