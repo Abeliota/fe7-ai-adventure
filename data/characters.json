@@ -126,7 +126,7 @@
       ],
       "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
       "current_status": "active",
-      "status_note_zh": "Turn15 起点：Lv3 HP32/32满血 EXP29，位于(14,2)，未行动；Turn14由塞拉Heal从20补满。",
+      "status_note_zh": "Turn17 起点：Lv3 HP32/32 EXP29，位于(11,2)，未行动；Turn16向西推进3格到11,2并Wait。",
       "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
       "development_zh": "Lv3 HP27/32 EXP10；高等级圣骑士继续承担清场与护卫；Turn3 击杀弓箭手。",
       "snapshots": [
@@ -337,10 +337,30 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "Turn15 起点：Lv8 HP22/29 EXP69，位于(15,4)，未行动，仍背蕾贝卡；Turn14 Iron sword击破(15,5)HP8弓手。",
+      "status_note_zh": "Turn17 起点：Lv8 HP22/29 EXP69，位于(12,4)，未行动，仍背蕾贝卡；Turn16向西推进到12,4。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 17,
+          "label_zh": "第14章 Turn17 起点（HP22/29，EXP69，位于12,4）",
+          "hp": 22,
+          "max_hp": 29,
+          "level": 8,
+          "exp": 69,
+          "pos": [
+            12,
+            4
+          ],
+          "equipment": [
+            "Iron sword",
+            "Javelin"
+          ],
+          "source": "mGBA实时游玩：Turn17起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T06:37:18+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 15,

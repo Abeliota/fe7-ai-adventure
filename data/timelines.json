@@ -271,7 +271,7 @@
       "trigger_event_id": "tm-ch14-03",
       "rollback_turn": 13,
       "rollback_checkpoint": "saves/states/ch14_28_t13_start.sav",
-      "summary_zh": "第四次实际线：Turn14清掉(15,5)弓手、马库斯补满；Turn15塞拉用第二瓶Vulnerary自疗HP8→17（剩1），巴特尔无伤药Wait；敌方阶段无伤，全员11存活进入Turn16，敌5（HUD Left5）。",
+      "summary_zh": "第四次实际线：Turn16将Lowen带蕾贝卡推进到(12,4)、Marcus推进到(11,2)；多尔克斯HP14无伤药仅Wait，塞拉HP17未动；敌方阶段无伤，全员11存活进入Turn17，敌5（HUD Left5）。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }
