@@ -300,3 +300,13 @@
 - Eliwood 长距离绕行：经 (15,6)→(12,5)→(8,5)→(5,5)→(3,5)，再从城堡西侧 **(2,5)→(1,6)→(1,8)→(3,8)→(3,7)**，Turn 25 按下 Seize。
 - 已生成 `reports/chapter11.md` / `.html`、`screenshots/highlights/chapter11/`、`saves/gba/FE7_ch11_clear.sav`、`saves/states/FE7_ch11_clear.sav`；README/journal/runtime_state 已更新。
 - 下一步：继续 Chapter 12（Eliwood 篇）。
+
+
+## Chapter 12: Birds of a Feather 通关（2026-12-19，Eliwood 篇）
+
+- **Chapter 12: Birds of a Feather — CLEAR（Turn 11，Defeat enemy，全 15 敌击破）**；PLAY TIME **43:51.21**。
+- 队伍 8/8 存活：Eliwood 18/18、Marcus 31/31 EXP78、Lowen 25/25 Lv4 EXP46、Rebecca 17/17、Bartre 30/30 Lv3 EXP38、Hector 20/20 Lv2 EXP26、Oswin 28/28 Lv9 EXP27、Dorcas 31/31 Lv6 EXP80。
+- **正式时间魔法 Chapter 12 = 1/5**：Turn 8 Bartre 阵亡 → 读回 `ch12_28_t8_bartre_hit.sav`；Lowen Rescue Bartre 成功；重排后全员存活。累计正式时间魔法 9 次（Ch8 2、Ch9 2、Ch10 4、Ch11 0、Ch12 1）。
+- Hector、Oswin 于 Turn 4 加入；村庄 (1,8) 取得 Secret Book；Hector 升 Lv.2、Lowen Lv.3→Lv.4、Bartre Lv.2→Lv.3、Dorcas Lv.5→Lv.6。
+- 已生成 `reports/chapter12.md` / `.html`、`screenshots/highlights/chapter12/`、`saves/gba/FE7_ch12_clear.sav`、`saves/states/FE7_ch12_clear.sav`；README/index/journal/runtime_state 已更新。
+- 下一步：Chapter 13（Eliwood 篇）。

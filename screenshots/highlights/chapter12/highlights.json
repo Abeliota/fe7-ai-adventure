@@ -1,0 +1,33 @@
+{
+  "chapter": "Chapter 12: Birds of a Feather — CLEAR (Defeat enemy)",
+  "result": "Turn 11 all 15 enemies defeated; 8/8 alive; PLAY TIME 43:51.21; formal time magic Ch12 1/5 (Bartre T8 death -> reload, saved via Lowen Rescue)",
+  "time_magic_used": 1,
+  "source": "real mGBA screenshots, 2026-12-19",
+  "images": [
+    {
+      "file": "ch12_01_clear_save_screen.png",
+      "turn": 11,
+      "caption": "Chapter 12 通关存档画面：Ch.12: Birds of a Feather，PLAY TIME 43:51.21。"
+    },
+    {
+      "file": "ch12_02_bartre_handaxe_boss_t8.png",
+      "turn": 8,
+      "caption": "Turn 8：Bartre 用 Hand axe 对 Boss Zagan 的预测（Mt10 / Hit60；Boss 无法反击）。命中后 Boss HP25→15。"
+    },
+    {
+      "file": "ch12_03_lowen_sword_boss_t8.png",
+      "turn": 8,
+      "caption": "Turn 8：Lowen 用 Iron sword 对 Boss Zagan 的预测：Mt8 / Hit100；Boss HP25。"
+    },
+    {
+      "file": "ch12_04_last_enemy_forecast.png",
+      "turn": 10,
+      "caption": "最后一名 Iron bow 敌人的预测：HP19，Dorcas 伤害16；随后由 Dorcas 在 Turn 11 收尾。"
+    },
+    {
+      "file": "ch12_05_village_marcus.png",
+      "turn": 2,
+      "caption": "Marcus 访问 (1,8) 西侧村庄，取得 Secret Book。"
+    }
+  ]
+}
