@@ -4,7 +4,7 @@
   "rule_zh": "正式时间魔法只计算“发现角色已阵亡后回档”；每章上限 5 次。预防性回退、菜单纠正、攻击落空后读回、侦察读档、模拟器崩溃恢复等均记为普通悔棋，不计正式。",
   "legacy_rule_note_zh": "序章–第7章属于旧规则时期，没有完整的正式时间魔法账本；相关读档只作历史记载，不强行折算为正式次数。",
   "limit_per_chapter": 5,
-  "formal_total": 12,
+  "formal_total": 13,
   "chapters_summary": [
     {
       "chapter_id": "ch08",
@@ -50,9 +50,9 @@
     },
     {
       "chapter_id": "ch14",
-      "used": 2,
+      "used": 3,
       "limit": 5,
-      "remaining": 3,
+      "remaining": 2,
       "closed": false
     }
   ],
@@ -299,6 +299,28 @@
       "confidence": "high",
       "note_zh": "角色阵亡后回档，计入正式时间魔法。",
       "timeline_id": "ch14-retry-02"
+    },
+    {
+      "id": "tm-ch14-03",
+      "chapter_id": "ch14",
+      "turn": 13,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "fate": "reloaded",
+      "cause_zh": "Turn13结束回合后，敌方阶段塞拉HP8/17被击杀（对白显示Pirate对Serra，随后弓手Lahus射伤Eliwood HP18→12）；发现塞拉HP0后立即回档。",
+      "checkpoint": "saves/states/ch14_28_t13_start.sav",
+      "replan_zh": "正式回档到Turn13起点（塞拉未行动）：塞拉先用Vulnerary自疗HP8→17并移动到(15,3)；马库斯改用Steel sword（Hit100）击杀(14,3)HP1海盗（EXP27→29）；罗文带蕾贝卡机动到(16,4)，Iron sword命中(15,4)弓手HP20→8（EXP36→44）；然后结束回合。",
+      "outcome_zh": "全员11存活进入Turn14；敌6（HUD Left6）；塞拉HP8/17 EXP71、马库斯HP20/32 EXP29、罗文HP22/29 EXP44；弓手HP8移到(15,5)。",
+      "counted_formal": true,
+      "evidence": [
+        "saves/states/ch14_28_t13_start.sav",
+        "screenshots/observations/ch14_t13_death_dialogue.png",
+        "saves/states/ch14_34_t14_start.sav"
+      ],
+      "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 战斗/对白截图",
+      "confidence": "high",
+      "note_zh": "角色阵亡后回档，计入正式时间魔法（第14章第3次，全局第13次）；新时间线 ch14-retry-03。",
+      "timeline_id": "ch14-retry-03"
     }
   ],
   "permanent_losses": [

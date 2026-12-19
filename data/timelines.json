@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-20T06:21:53+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -252,13 +252,26 @@
     {
       "id": "ch14-retry-02",
       "chapter_id": "ch14",
-      "label_zh": "第14章 当前线（全员存活至Turn2）",
-      "status": "active",
+      "label_zh": "第14章 第2次回档线（Turn13 塞拉阵亡→正式回档）",
+      "status": "abandoned",
       "parent_id": "ch14-retry-01",
       "trigger_event_id": "tm-ch14-02",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
-      "summary_zh": "第三次实际线：Turn13中途；罗文带蕾贝卡到(16,4) Iron sword命中(15,4)弓手HP20→8（EXP44），马库斯HP16、塞拉HP8撤到(18,2)，赫克托尔前移到(20,1)，艾利乌德前移到(18,1)。全员11存活，敌7；尝试疾/奥斯温接近弓手未成功。",
+      "summary_zh": "第三次实际线：推进至Turn13；Turn12清掉近身三敌后，Turn13对(14,3)HP1海盗与(15,4)弓手处理不顺；结束Turn13后塞拉HP8被击杀，遂正式回档到Turn13起点（tm-ch14-03），旧线保留。",
+      "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
+      "confidence": "high"
+    },
+    {
+      "id": "ch14-retry-03",
+      "chapter_id": "ch14",
+      "label_zh": "第14章 当前线（Turn13塞拉阵亡→重排至Turn14，全员11存活）",
+      "status": "active",
+      "parent_id": "ch14-retry-02",
+      "trigger_event_id": "tm-ch14-03",
+      "rollback_turn": 13,
+      "rollback_checkpoint": "saves/states/ch14_28_t13_start.sav",
+      "summary_zh": "第四次实际线：从Turn13起点重排；塞拉用伤药自疗HP8→17，马库斯Steel sword击杀(14,3)HP1海盗，罗文Iron sword命中(15,4)弓手至HP8；结束回合，塞拉被弓手射至HP8但存活；进入Turn14，全员11存活，敌6（HUD Left6）。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }
