@@ -277,10 +277,30 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "Turn12 中途：Lv8 HP22/29 EXP36，位于(18,1)，已行动；Iron sword 击破(17,1)HP6敌人后仍背蕾贝卡。",
+      "status_note_zh": "Turn13 中途：Lv8 HP22/29 EXP44，已移动到(16,4)（仍背蕾贝卡），已行动；Iron sword 命中(15,4)弓手HP20→8。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 13,
+          "label_zh": "第14章 Turn13 中途（(16,4)，Iron sword命中弓手，EXP44）",
+          "hp": 22,
+          "max_hp": 29,
+          "level": 8,
+          "exp": 44,
+          "pos": [
+            16,
+            4
+          ],
+          "equipment": [
+            "Iron sword",
+            "Javelin"
+          ],
+          "source": "mGBA实时游玩：Turn13中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T05:48:31+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 12,
@@ -482,7 +502,7 @@
       ],
       "biography_zh": "费雷的年轻弓手；擅长两格安全输出，成长好但血薄。",
       "current_status": "active",
-      "status_note_zh": "当前在队；第14章已从(19,2)移到(16,2)并待机。",
+      "status_note_zh": "Turn13 中途：Lv1 HP17/17 EXP21，被罗文背着位于(16,4)；罗文已行动。",
       "ai_evaluation_zh": "低等级、需保护；Ch13 被疾追击阵亡后回档救回，靠 Rescue 才能活到通关。对高防 Boies 无输出，适合清弓/法/补刀。",
       "development_zh": "Lv1 EXP21；第14章要争取安全的两格攻击与补刀经验，不能再让她暴露在骑兵追击范围。",
       "snapshots": [
