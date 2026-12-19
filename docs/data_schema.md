@@ -126,3 +126,33 @@
 - `manifest.json` 的 `source_data` 哈希必须等于当前 data 文件；counts 必须等于实际；pages 包含全部预期页面（根页面/15章/38角色/journal/体验检索页等）。
 - 所有本地 `href/src` 目标存在；`href` 中 `.html#anchor` 必须在目标页面有对应 `id`/`name`（修复 `chapters/*` → `../experiences.html#EXP-xxx`）；首页不得链接 `reports/*.md`，必须含“非实时”、`is_live=false`、当前 `status_label`。
 - 新增角色/章节/日记/经验使用日志自动进入页面/计数；不需要改代码。
+
+
+---
+
+## 2.1.1 小范围修复补充（章节编号 / 可选旧战报 / 引用完整性 / 经验日志）
+
+### 章节：三个独立概念
+- `id`：稳定唯一字符串（`ch14`、`gaiden13x`…），用于 URL 文件名 `chapters/<id>.html`、外键引用。
+- `number`：实际章节编号字符串：序章 `"0"`、主线 `"1"`…`"14"`；外传/特殊可用 `"7x"`、`"13x"`、`"16"` 等（允许字母后缀）。**必填、全表唯一**。
+- `order`：连续整数 `0..N-1`，只用于排序与时间线排序；**不代表实际编号**，也不要求与 number/id 数值一致。
+- 显示：`kind=="prologue"` 或 number `"0"` → “序章”；普通 → “第{number}章”；`kind=="side"|"gaiden"` 或 number 含字母 → “外传 · 第{number}章”。
+- 截图目录：优先 `chapters[].highlights`；否则目录 `chapter<number>` / `ch<number>` 通过 number→id 映射（如 `chapter13x` → 编号 13x 的章节，`prologue`/`chapter0` → 序章）。
+- 存档文件名：`ch<number>_...` 通过 number→id 映射（如 `ch13x_03_t3_start.sav` → 该外传章节、回合3）；`ch8r_...` 等字母 r 重试前缀回退到数字映射；未知/未登记外传号返回 `chapter_id=null`，不错误归入主线。
+- 章节变更后需 `sync-metrics` + `index-saves` + `collect-screens` + `build_archive`。
+
+### `report_html` 为可选
+- 已通关章节的**正式战报**是自动生成的 `chapters/<id>.html` 统一章节档案；`report_html`/`report_md` 是可选旧式/额外叙事链接。填了就必须存在；未填时 cleared 仍合法，`reports/index.html` 显示“以统一章节档案为正式战报（无旧式 HTML）”。
+
+### 时间线 / 存档 / 恢复点引用
+- 有 `parent_id` 的分支：必须 `trigger_event_id`、`rollback_turn`、`rollback_checkpoint`；`trigger_event_id` 必须在 `events.jsonl` 中存在且其 `timeline_id` 等于该分支 id、`chapter_id` 同章；`rollback_checkpoint` 若以 saves/ 开头必须存在。
+- 所有事件：`timeline_id` 必须存在且 `timeline.chapter_id == event.chapter_id`；`actor_ids` 必须在角色表；`boss_damage` target 必须是已登记 Boss；formal 事件同 ID 必须出现在 events。
+- 存档：`saves_index.current_recovery == current_state.recovery_point`；current 条目唯一且 sha256 = current_state.recovery_point_sha256；current 条目 `timeline_id == current_state.recovery_timeline_id`；所有存档 timeline 若为特定时间线（非 main/in_game）必须存在且 chapter 与存档 chapter 一致。
+- `current_state.recovery_timeline_id` 必须在 timelines 中且其 chapter_id == current_state.chapter_id。
+- `tools/resume.py --check`：实际恢复文件 SHA-256 == current_state.recovery_point_sha256 == saves_index current 条目 SHA。
+
+### `experience_usage.jsonl`（新增引用字段与逻辑）
+- 字段：`id,timestamp,chapter_id,turn,scene,action,query_tags,returned_ids,applicable_ids,adopted_ids,adopted,outcome,result_zh,error_category,error_note_zh,notes_zh,decision_maker,tool_role,timeline_id,trigger_event_id,save_id,recovery_point`。
+- 集合/状态逻辑：所有 ID 存在于 experiences；`applicable_ids ⊆ returned_ids`；`adopted_ids ⊆ applicable_ids`；`adopted` ∈ `adopted/partially_adopted/rejected/not_applicable/unknown`；`adopted`/`partially_adopted` 必须有 adopted_ids；`rejected`/`not_applicable`/`unknown` 不得有 adopted_ids；`not_applicable` 时 applicable_ids 为空；`outcome` ∈ `success/partial/failure/unknown/not_applicable`；`error_category` ∈ 场景文件枚举；`scene` 为单场景（log 时），`action` 若填写需在 action_scenes；`tool_role == retrieval_and_logging_only`。
+- 引用：`timeline_id` 若填写必须存在且同章；`trigger_event_id` 若填写必须存在、同章，若指定 timeline 则必须属于该时间线；`save_id` 若填写必须存在且同章，若指定 timeline 且存档有特定时间线则必须一致；`recovery_point` 若填写必须存在、在 saves_index 中，若指定 save_id 则路径一致。记录当前章节时工具自动带当前时间线与当前恢复点；历史章节可省略这些可选引用。
+- 校验在 `archive.py validate-data` 中执行；非法/被篡改的日志会报错。

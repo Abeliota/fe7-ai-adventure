@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-20T01:10:51+08:00",
+  "generated_at": "2026-12-20T02:21:41+08:00",
   "current_recovery": "saves/states/ch14_08_t1_mid_stopped.sav",
   "summary": {
     "total_files": 998,
@@ -6856,7 +6856,7 @@
       "bytes": 156543,
       "chapter_id": "ch14",
       "turn": 1,
-      "timeline_id": "main",
+      "timeline_id": "ch14-live",
       "purpose": "current_recovery",
       "status": "current",
       "tracked": true,

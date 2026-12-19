@@ -61,6 +61,13 @@ def tracked_files() -> set[str]:
 # screenshots
 # --------------------------------------------------------------------------
 
+def _norm_chapter_number(value) -> str:
+    """Normalize an actual chapter number such as '07', '7x', '13x' for matching."""
+    s = str(value if value is not None else "").strip().lower()
+    m = re.match(r"^0*(\d+)([a-z]*)$", s)
+    return (m.group(1) + m.group(2)) if m else s
+
+
 def build_dir_chapter_map(chapters: list[dict], highlight_root: Path) -> dict[str, str]:
     """Map highlight directory -> chapter id from data first, then filename heuristics.
 
@@ -68,6 +75,7 @@ def build_dir_chapter_map(chapters: list[dict], highlight_root: Path) -> dict[st
     `highlights` field or by `chapter<N>` / `ch<N>` directory names.
     """
     mapping: dict[str, str] = {}
+    number_to_id = {_norm_chapter_number(c.get("number", c.get("order"))): c["id"] for c in chapters}
     for c in chapters:
         hp = c.get("highlights")
         if hp:
@@ -76,12 +84,19 @@ def build_dir_chapter_map(chapters: list[dict], highlight_root: Path) -> dict[st
         if not d.is_dir() or d.name in mapping:
             continue
         name = re.sub(r"(_retry|_old|_abandoned|_failed)$", "", d.name, flags=re.I)
-        m = re.search(r"(?:chapter|ch)[_-]?(\d+)", name, re.I)
+        m = re.search(r"(?:chapter|ch)[_-]?(\d+[a-z]?)", name, re.I)
         if m:
-            candidate = f"ch{int(m.group(1)):02d}"
-            mapping[d.name] = candidate
+            candidate = number_to_id.get(_norm_chapter_number(m.group(1)))
+            if not candidate:
+                digits = re.match(r"\d+", m.group(1))
+                candidate = f"ch{int(digits.group(0)):02d}" if digits else None
+            if candidate:
+                mapping[d.name] = candidate
+                continue
+        if name.lower() in ("prologue", "ch00", "chapter0"):
+            mapping[d.name] = number_to_id.get("0", "prologue")
             continue
-        mapping[d.name] = "prologue" if name.lower() in ("prologue", "ch00", "chapter0") else f"extra:{d.name}"
+        mapping[d.name] = f"extra:{d.name}"
     mapping.setdefault("prologue", "prologue")
     return mapping
 
@@ -196,16 +211,35 @@ def collect_screens() -> dict:
 # saves index
 # --------------------------------------------------------------------------
 
-def _guess_chapter(name: str):
-    m = re.match(r"ch(\d+)", name, re.I)
-    if m:
-        n = int(m.group(1)); return "prologue" if n == 0 else f"ch{n:02d}"
-    if name.lower().startswith("prologue"):
+def _guess_chapter(name: str, number_to_id: dict[str, str] | None = None):
+    """Infer chapter_id from a save filename using the actual chapter-number map.
+
+    ID and actual number are separate: e.g. gaiden13x may have id 'gaiden13x'
+    and number '13x'; ch16 has id 'ch16' / number '16'. The filename 'ch13x_...'
+    is looked up by number, not transformed into a hardcoded 'chNN' id.
+    """
+    number_to_id = number_to_id or {}
+    low = name.lower()
+    if low.startswith("prologue"):
         return "prologue"
-    m = re.search(r"FE7_ch(\d+)_", name, re.I)
-    if m:
-        n = int(m.group(1)); return f"ch{n:02d}"
-    return None
+    m = re.search(r"(?:^|_)ch[_-]?(\d+[a-z]?)(?=[_\-.])", low)
+    if not m:
+        m = re.search(r"(?:^|_)ch[_-]?(\d+[a-z]?)", low)
+    if not m:
+        return None
+    num = _norm_chapter_number(m.group(1))
+    if num in number_to_id:
+        return number_to_id[num]
+    digits = re.match(r"\d+", num)
+    if not digits:
+        return None
+    suffix = num[len(digits.group(0)):]
+    if suffix in ("x", "xx", "side"):
+        # A side-chapter-looking save without a registered side chapter must
+        # not silently be attributed to the base chapter number.
+        return None
+    # 'ch8r_...' (historical retry) and similar letters fall back to the digit map.
+    return number_to_id.get(digits.group(0))
 
 
 def _guess_turn(name: str):
@@ -219,6 +253,8 @@ def index_saves() -> dict:
     tracked = tracked_files()
     cur = load("current_state.json")
     recovery = cur.get("recovery_point")
+    chapters = load("chapters.json")
+    number_to_id = {_norm_chapter_number(c.get("number", c.get("order"))): c["id"] for c in chapters}
     timeline_doc = load("timelines.json") if (DATA / "timelines.json").exists() else {"timelines": []}
     prefix_rules = []
     for t in timeline_doc.get("timelines", []):
@@ -230,7 +266,7 @@ def index_saves() -> dict:
         for p in sorted((ROOT / folder).glob("*.sav")):
             rel = p.relative_to(ROOT).as_posix()
             name = p.name
-            cid = _guess_chapter(name)
+            cid = _guess_chapter(name, number_to_id)
             turn = _guess_turn(name)
             lower = name.lower()
             if rel == recovery:
@@ -252,6 +288,8 @@ def index_saves() -> dict:
                     if tstatus in ("abandoned", "superseded"):
                         status = "superseded"
                     break
+            if rel == recovery and cur.get("recovery_timeline_id"):
+                timeline = cur["recovery_timeline_id"]
             entries.append({
                 "id": "save-" + hashlib.sha1(rel.encode()).hexdigest()[:12],
                 "path": rel, "kind": "state" if folder.endswith("states") else "gba_save",
@@ -358,20 +396,23 @@ def validate_data() -> tuple[bool, list[str], list[str], dict]:
     req(isinstance(chs, list) and len(chs) >= 1, "chapters.json must contain at least one chapter")
     ids = [c.get("id") for c in chs]
     req(len(ids) == len(set(ids)), "chapter IDs not unique")
+    numbers = [_norm_chapter_number(c.get("number")) for c in chs]
+    req(all(c.get("number") not in (None, "") for c in chs), "every chapter needs an actual number field (e.g. '7', '13x')")
+    req(len(numbers) == len(set(numbers)), "chapter actual numbers not unique")
     req([c.get("order") for c in chs] == list(range(len(chs))), "chapter order must be contiguous 0..N-1")
     chapter_by = {c["id"]: c for c in chs}
     for c in chs:
-        for key in ("id", "order", "story", "title_zh", "title_en", "status", "objective_zh"):
+        for key in ("id", "number", "order", "story", "title_zh", "title_en", "status", "objective_zh"):
             req(key in c, f"chapter {c.get('id')} missing key {key}")
         req(c.get("status") in ALLOWED_CHAPTER_STATUS, f"chapter {c.get('id')} invalid status {c.get('status')}")
-        if c.get("status") == "cleared":
-            req(bool(c.get("report_html")), f"cleared chapter {c['id']} must link report_html")
+        # A cleared chapter's formal report is the auto-generated unified dossier
+        # (chapters/<id>.html). report_html is OPTIONAL legacy/extra narrative and
+        # must not be forced for future chapters.
         for key in ("report_html", "report_md", "highlights"):
             if c.get(key):
                 req((ROOT / c[key]).exists(), f"missing chapter file {c['id']}: {c[key]}")
-        # a cleared chapter must have a rendered HTML report; in-progress may have no report yet
-        if c.get("status") == "cleared" and c.get("report_html"):
-            req((ROOT / c["report_html"]).stat().st_size > 0, f"empty report {c['report_html']}")
+        if c.get("report_html"):
+            req((ROOT / c["report_html"]).stat().st_size > 0, f"empty legacy report {c['report_html']}")
     # latest chapter may be cleared or in progress; no fixed chapter number/status requirement
     req(len(chs) >= 1, "no chapters")
 
@@ -443,6 +484,8 @@ def validate_data() -> tuple[bool, list[str], list[str], dict]:
     tmap = {t["id"]: t for t in tls}
     if cur.get("recovery_timeline_id"):
         req(cur["recovery_timeline_id"] in tmap, f"current_state.recovery_timeline_id not in timelines.json: {cur['recovery_timeline_id']}")
+        if cur["recovery_timeline_id"] in tmap:
+            req(tmap[cur["recovery_timeline_id"]].get("chapter_id") == cur.get("chapter_id"), "current_state chapter_id must match recovery_timeline chapter_id")
     for t in tls:
         for key in ("id", "chapter_id", "label_zh", "status"):
             req(key in t, f"timeline {t.get('id')} missing {key}")
@@ -491,6 +534,10 @@ def validate_data() -> tuple[bool, list[str], list[str], dict]:
             req(key in e, f"formal event {e.get('id')} missing {key}")
         req(e.get("chapter_id") in chapter_by, f"formal event bad chapter {e.get('id')}")
         req(e.get("character_id") in char_by, f"formal event bad character {e.get('id')}")
+        if e.get("timeline_id") is not None:
+            req(e["timeline_id"] in tmap, f"formal event {e.get('id')} unknown timeline {e.get('timeline_id')}")
+            if e["timeline_id"] in tmap:
+                req(tmap[e["timeline_id"]].get("chapter_id") == e.get("chapter_id"), f"formal event {e.get('id')} timeline/chapter mismatch")
     # permanent losses must match chapter lists (order-insensitive)
     losses = tm.get("permanent_losses", [])
     loss_pairs = {(x.get("chapter_id"), x.get("character_id")) for x in losses}
@@ -515,6 +562,8 @@ def validate_data() -> tuple[bool, list[str], list[str], dict]:
         req(e.get("chapter_id") in chapter_by, f"event bad chapter: {e.get('id')}")
         req(e.get("type") in ALLOWED_EVENT_TYPES, f"event bad type: {e.get('id')} -> {e.get('type')}")
         req(e.get("timeline_id") in tmap, f"event unknown timeline: {e.get('id')} -> {e.get('timeline_id')}")
+        if e.get("timeline_id") in tmap:
+            req(tmap[e["timeline_id"]].get("chapter_id") == e.get("chapter_id"), f"event {e.get('id')} timeline/chapter mismatch: {e.get('timeline_id')}")
         for a in e.get("actor_ids", []) or []:
             req(a in char_by, f"event {e['id']} unknown actor {a}")
         if e.get("type") == "boss_damage":
@@ -526,6 +575,14 @@ def validate_data() -> tuple[bool, list[str], list[str], dict]:
     evid_set = set(eids)
     for f in formal:
         req(f.get("id") in evid_set, f"formal time magic event {f.get('id')} missing from events.jsonl")
+    ev_by_id = {e["id"]: e for e in evs}
+    for t in tls:
+        trig = t.get("trigger_event_id")
+        if trig is not None:
+            req(trig in ev_by_id, f"timeline {t['id']} trigger_event_id missing from events: {trig}")
+            if trig in ev_by_id:
+                req(ev_by_id[trig].get("timeline_id") == t["id"], f"timeline {t['id']} trigger event {trig} belongs to {ev_by_id[trig].get('timeline_id')}")
+                req(ev_by_id[trig].get("chapter_id") == t.get("chapter_id"), f"timeline {t['id']} trigger event chapter mismatch")
 
     # ---- experiences ----
     exdoc = load("experiences.json")
@@ -544,6 +601,74 @@ def validate_data() -> tuple[bool, list[str], list[str], dict]:
             req(app.get("chapter_id") in chapter_by, f"experience {x['id']} app bad chapter")
         for v in x.get("violations", []):
             req(v.get("chapter_id") in chapter_by, f"experience {x['id']} violation bad chapter")
+
+    # ---- experience usage log (retrieval/applicability/adoption/outcome references) ----
+    usage_path = DATA / "experience_usage.jsonl"
+    if usage_path.exists():
+        usage = [json.loads(l) for l in usage_path.read_text(encoding="utf-8").splitlines() if l.strip()]
+        uids = [u.get("id") for u in usage]
+        req(len(uids) == len(set(uids)), "experience usage IDs not unique")
+        scdoc = load("experience_scenes.json")
+        allowed_err = set(scdoc.get("error_categories", {}).keys())
+        allowed_adopted = set(scdoc.get("adopted_values", []))
+        allowed_outcome = set(scdoc.get("outcome_values", []))
+        scenes_map = scdoc.get("scenes", {})
+        action_map = scdoc.get("action_scenes", {})
+        si_u = load("saves_index.json") if (DATA / "saves_index.json").exists() else {"entries": []}
+        save_by_id_u = {s["id"]: s for s in si_u.get("entries", [])}
+        for u in usage:
+            uid = u.get("id", "?")
+            for k in ("id", "timestamp", "chapter_id", "scene", "returned_ids", "applicable_ids", "adopted_ids", "adopted", "outcome", "error_category", "tool_role"):
+                req(k in u, f"usage {uid} missing {k}")
+            req(u.get("chapter_id") in chapter_by, f"usage {uid} bad chapter {u.get('chapter_id')}")
+            req(u.get("tool_role") == "retrieval_and_logging_only", f"usage {uid} tool_role must be retrieval_and_logging_only")
+            req(u.get("scene") in scenes_map, f"usage {uid} bad scene {u.get('scene')}")
+            if u.get("action") is not None:
+                req(u["action"] in action_map, f"usage {uid} bad action {u.get('action')}")
+            ret = u.get("returned_ids") or []; app = u.get("applicable_ids") or []; ado = u.get("adopted_ids") or []
+            for nm, ids in (("returned", ret), ("applicable", app), ("adopted", ado)):
+                req(isinstance(ids, list), f"usage {uid}.{nm}_ids must be a list")
+                req(len(ids) == len(set(ids)), f"usage {uid}.{nm}_ids has duplicates")
+                for i in ids:
+                    req(i in exids, f"usage {uid} {nm} unknown experience {i}")
+            req(set(app).issubset(set(ret)), f"usage {uid}: applicable_ids must be subset of returned_ids")
+            req(set(ado).issubset(set(app)), f"usage {uid}: adopted_ids must be subset of applicable_ids")
+            req(u.get("adopted") in allowed_adopted, f"usage {uid} bad adopted status {u.get('adopted')}")
+            req(u.get("outcome") in allowed_outcome, f"usage {uid} bad outcome {u.get('outcome')}")
+            req(u.get("error_category") in allowed_err, f"usage {uid} bad error_category {u.get('error_category')}")
+            if u.get("adopted") in ("adopted", "partially_adopted"):
+                req(len(ado) > 0, f"usage {uid}: adopted/partially_adopted requires adopted_ids")
+            else:
+                req(len(ado) == 0, f"usage {uid}: adopted_ids must be empty unless adopted is adopted/partially_adopted")
+            if u.get("adopted") == "not_applicable":
+                req(len(app) == 0, f"usage {uid}: not_applicable requires applicable_ids empty")
+            tli = u.get("timeline_id")
+            if tli is not None:
+                req(tli in tmap, f"usage {uid} unknown timeline_id {tli}")
+                if tli in tmap:
+                    req(tmap[tli].get("chapter_id") == u.get("chapter_id"), f"usage {uid} timeline/chapter mismatch")
+            tev = u.get("trigger_event_id")
+            if tev is not None:
+                req(tev in ev_by_id, f"usage {uid} unknown trigger_event_id {tev}")
+                if tev in ev_by_id:
+                    req(ev_by_id[tev].get("chapter_id") == u.get("chapter_id"), f"usage {uid} trigger_event chapter mismatch")
+                    if tli is not None:
+                        req(ev_by_id[tev].get("timeline_id") == tli, f"usage {uid} trigger_event timeline mismatch")
+            sid = u.get("save_id")
+            if sid is not None:
+                req(sid in save_by_id_u, f"usage {uid} unknown save_id {sid}")
+                if sid in save_by_id_u:
+                    sv = save_by_id_u[sid]
+                    req((ROOT / sv["path"]).exists(), f"usage {uid} referenced save missing: {sv['path']}")
+                    if sv.get("chapter_id") is not None:
+                        req(sv["chapter_id"] == u.get("chapter_id"), f"usage {uid} save/chapter mismatch")
+                    if tli is not None and sv.get("timeline_id") not in ("main", "in_game"):
+                        req(sv.get("timeline_id") == tli, f"usage {uid} save/timeline mismatch")
+            rp = u.get("recovery_point")
+            if rp is not None:
+                req((ROOT / rp).exists(), f"usage {uid} recovery_point missing: {rp}")
+                if sid is not None and sid in save_by_id_u:
+                    req(save_by_id_u[sid]["path"] == rp, f"usage {uid} recovery_point/save_id mismatch")
 
     # ---- lore / audit ----
     L = load("lore.json")
@@ -583,11 +708,16 @@ def validate_data() -> tuple[bool, list[str], list[str], dict]:
         req(e.get("status") in allowed_save_status, f"bad save status {e.get('path')}")
         req((ROOT / e["path"]).exists(), f"save missing {e['path']}")
         req(e.get("chapter_id") is None or e.get("chapter_id") in chapter_by, f"save bad chapter {e.get('path')}: {e.get('chapter_id')}")
+        tl_id = e.get("timeline_id")
+        req(tl_id in ("main", "in_game") or tl_id in tmap, f"save {e.get('path')} unknown timeline_id {tl_id}")
+        if tl_id in tmap and e.get("chapter_id") is not None:
+            req(tmap[tl_id].get("chapter_id") == e["chapter_id"], f"save {e.get('path')} timeline/chapter mismatch: {tl_id} vs {e['chapter_id']}")
     cur_saves = [e for e in entries if e.get("status") == "current"]
     req(len(cur_saves) == 1, "exactly one saves_index entry should be status=current")
     if cur_saves:
         req(cur_saves[0]["path"] == cur.get("recovery_point"), "current saves entry must be current_state recovery_point")
         req(cur_saves[0]["sha256"] == cur.get("recovery_point_sha256"), "current saves entry sha256 must match current_state.recovery_point_sha256")
+        req(cur_saves[0].get("timeline_id") == cur.get("recovery_timeline_id"), "current save timeline_id must match current_state.recovery_timeline_id")
 
     # ---- metrics (dynamic consistency) ----
     m = load("metrics.json")

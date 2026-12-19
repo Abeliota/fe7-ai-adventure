@@ -26,7 +26,8 @@
     "biggest_mistake": null,
     "luckiest": "3% 会心收掉山贼。",
     "next_chapter": "ch01",
-    "notes": "历史报告使用早期模板。"
+    "notes": "历史报告使用早期模板。",
+    "number": "0"
   },
   {
     "id": "ch01",
@@ -54,7 +55,8 @@
     "biggest_mistake": "交易/行医后误以为全员行动完会自动换边；应等 Wait 确认。",
     "luckiest": null,
     "next_chapter": "ch02",
-    "notes": "角色名早期战报用英文；本数据层后续以中文为准。"
+    "notes": "角色名早期战报用英文；本数据层后续以中文为准。",
+    "number": "1"
   },
   {
     "id": "ch02",
@@ -82,7 +84,8 @@
     "biggest_mistake": "OCR 漏读 Seize，第一次站上王座却取消；应以截图确认菜单。",
     "luckiest": null,
     "next_chapter": "ch03",
-    "notes": "旧报告里的坐标有屏幕坐标，不能直接当世界地图坐标。"
+    "notes": "旧报告里的坐标有屏幕坐标，不能直接当世界地图坐标。",
+    "number": "2"
   },
   {
     "id": "ch03",
@@ -110,7 +113,8 @@
     "biggest_mistake": "Turn 4 让琳站在多方攻击范围内，被打到 6/19。",
     "luckiest": null,
     "next_chapter": "ch04",
-    "notes": ""
+    "notes": "",
+    "number": "3"
   },
   {
     "id": "ch04",
@@ -138,7 +142,8 @@
     "biggest_mistake": "早期尝试让弗罗莉娜靠左墙，被弓手射杀并读档；旧失败支线保留为历史。",
     "luckiest": null,
     "next_chapter": "ch05",
-    "notes": "Dorcas 由琳说得加入；早期失败尝试的完整回合未全部记录。"
+    "notes": "Dorcas 由琳说得加入；早期失败尝试的完整回合未全部记录。",
+    "number": "4"
   },
   {
     "id": "ch05",
@@ -166,7 +171,8 @@
     "biggest_mistake": "弗罗莉娜对 9 HP Boss 的 74% 落空后只剩 1 HP；低命中赌局险些送命。",
     "luckiest": null,
     "next_chapter": "ch06",
-    "notes": "塞拉、艾尔克在边境加入。"
+    "notes": "塞拉、艾尔克在边境加入。",
+    "number": "5"
   },
   {
     "id": "ch06",
@@ -194,7 +200,8 @@
     "biggest_mistake": "把右上角放破甲剑的宝箱房误当成第二块踏板房。",
     "luckiest": null,
     "next_chapter": "ch07",
-    "notes": "Rath、Matthew、Nils 在此章加入/可操作。"
+    "notes": "Rath、Matthew、Nils 在此章加入/可操作。",
+    "number": "6"
   },
   {
     "id": "ch07",
@@ -222,7 +229,8 @@
     "biggest_mistake": "37 回合才通关，超过 15 回合外传时限，第7x章未解锁。",
     "luckiest": null,
     "next_chapter": "ch08",
-    "notes": "Erk 的两次阵亡支线保留在存档中（ch7_26、ch7_35）。"
+    "notes": "Erk 的两次阵亡支线保留在存档中（ch7_26、ch7_35）。",
+    "number": "7"
   },
   {
     "id": "ch08",
@@ -251,7 +259,8 @@
     "biggest_mistake": "把第14回合的 47% 命中赌局当机会，结果落空；后改为预防性悔棋与喝药退守。",
     "luckiest": "琳的 Mani Katti 15×2 两次命中收尾；非依赖暴击。",
     "next_chapter": "ch09",
-    "notes": "统计口径：总读档3次；正式时间魔法2次；普通悔棋1次。旧线保留。"
+    "notes": "统计口径：总读档3次；正式时间魔法2次；普通悔棋1次。旧线保留。",
+    "number": "8"
   },
   {
     "id": "ch09",
@@ -280,7 +289,8 @@
     "biggest_mistake": "误把三座山顶/堡垒当成城门，耗了约十个回合；Erk、Florina 两次阵亡后靠正式时间魔法救回。",
     "luckiest": null,
     "next_chapter": "ch10",
-    "notes": "城墙/Fort/Peak 的坐标教训见经验库 EXP-008。"
+    "notes": "城墙/Fort/Peak 的坐标教训见经验库 EXP-008。",
+    "number": "9"
   },
   {
     "id": "ch10",
@@ -311,7 +321,8 @@
     "biggest_mistake": "Turn105 误结束回合让 Boss 击杀 7 HP 的琳（GAME OVER）；Turn107 又把琳带到龙骑枪射程内，华莱士阵亡。",
     "luckiest": "Mani Katti 19% 暴击（15伤害）让 Boss 35→20，创造窗口；但随后琳被反杀，仍需回档。",
     "next_chapter": "ch11",
-    "notes": "琳篇终章；塞拉琳篇阵亡与艾利乌德篇的塞拉状态需按篇章分开看。"
+    "notes": "琳篇终章；塞拉琳篇阵亡与艾利乌德篇的塞拉状态需按篇章分开看。",
+    "number": "10"
   },
   {
     "id": "ch11",
@@ -340,7 +351,8 @@
     "biggest_mistake": "曾在 (13,8) 把艾利乌德带进山崖死路；也一度只顾赶路而让其他角色空过。",
     "luckiest": null,
     "next_chapter": "ch12",
-    "notes": "用户反馈：不要让低等级角色长期没有 EXP；此后开始给罗文、巴特尔等机会。"
+    "notes": "用户反馈：不要让低等级角色长期没有 EXP；此后开始给罗文、巴特尔等机会。",
+    "number": "11"
   },
   {
     "id": "ch12",
@@ -369,7 +381,8 @@
     "biggest_mistake": "Turn8 把 12 HP 的巴特尔留在三名敌人围攻范围内，导致阵亡回档。",
     "luckiest": null,
     "next_chapter": "ch13",
-    "notes": "赫克托尔、奥森在 T4 加入；村庄取得秘传书。"
+    "notes": "赫克托尔、奥森在 T4 加入；村庄取得秘传书。",
+    "number": "12"
   },
   {
     "id": "ch13",
@@ -398,7 +411,8 @@
     "biggest_mistake": "前期让罗文、疾、马库斯逐一轮流挑战高防 Boss，却没有先做统一伤害规划；另有多次 49%/71% 未命中后反复读回。",
     "luckiest": "赫克托尔第一次沃夫拜尔攻击时，博伊斯 57 命中的反击 Miss，赫克托尔得以保持 14 HP 再打第二击。",
     "next_chapter": "ch14",
-    "notes": "Guy 于 T17 由马修说得。全12敌击破（报告口径；初始敌数未在数据层独立复核）；Rebecca 阵亡回合(报告 T8)与读回点标签 t13 的差异见审计。"
+    "notes": "Guy 于 T17 由马修说得。全12敌击破（报告口径；初始敌数未在数据层独立复核）；Rebecca 阵亡回合(报告 T8)与读回点标签 t13 的差异见审计。",
+    "number": "13"
   },
   {
     "id": "ch14",
@@ -427,6 +441,7 @@
     "biggest_mistake": null,
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20 00:36 停手；停在 Turn1 中途，马库斯已击破(14,1)枪兵，蕾贝卡在(16,2)待机，其余行动未完成。当前恢复点见 data/current_state.json。战前剧情中出现汉娜、艾利克、绿色NPC艾尔克等；第14章完整数据未知，不提前填入未来信息。"
+    "notes": "2026-12-20 00:36 停手；停在 Turn1 中途，马库斯已击破(14,1)枪兵，蕾贝卡在(16,2)待机，其余行动未完成。当前恢复点见 data/current_state.json。战前剧情中出现汉娜、艾利克、绿色NPC艾尔克等；第14章完整数据未知，不提前填入未来信息。",
+    "number": "14"
   }
 ]

@@ -104,7 +104,7 @@ def page(title, active, body, base="", desc=""):
     links = "".join(f'<a class="{"on" if f == active else ""}" href="{base}{f}">{e(n)}</a>' for f, n in nav)
     desc = desc or "军师 Mark 的《火焰纹章：烈火之剑》冒险档案馆：真实游玩、真实失败、可追溯的战报与经验。"
     cur_label = CUR.get("status_label") or MODE_LABEL.get(CUR.get("mode"), "未知")
-    ch_label = "序章" if CUR_CH["order"] == 0 else f"第{CUR_CH['order']}章"
+    ch_label = chapter_display(CUR_CH)
     legacy = f' · <a href="{base}{LEGACY_PAGE}">旧版手工长卷（历史版本）</a>' if (ROOT / LEGACY_PAGE).exists() else ""
     body = f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -154,8 +154,19 @@ def latest_snapshot(ch):
     return snaps[0] if snaps else None
 
 
+def chapter_number(c):
+    """Actual chapter number (e.g. '0', '7', '13x', '16') — independent of id and order."""
+    n = c.get("number")
+    return str(n) if n not in (None, "") else str(c.get("order", "?"))
+
+
 def chapter_display(c):
-    return "序章" if c["order"] == 0 else f"第{c['order']}章"
+    """Display label derived from the actual number, not from sort order or ID."""
+    n = chapter_number(c)
+    if c.get("kind") == "prologue" or n in ("0", "序章"):
+        return "序章"
+    side = c.get("kind") in ("side", "gaiden") or bool(re.search(r"[a-z]", n, re.I))
+    return ("外传 · " if side else "") + f"第{n}章"
 
 
 def event_type_label(t):
@@ -221,7 +232,7 @@ def build_index():
 
     latest_block = ""
     if LATEST:
-        latest_block = f'''<div class="two-col"><div class="card"><div class="chips"><span class="chip ok">已通关</span>{(f'<span class="chip">第{LATEST["turns"]}回合 · {e(LATEST.get("objective_zh",""))}</span>') if LATEST.get("turns") is not None else ''}{(f'<span class="chip">{LATEST["survivors"]}/{LATEST["party_total"]}存活</span>') if LATEST.get("survivors") is not None else ''}{(f'<span class="chip">PLAY TIME {e(LATEST["play_time"])}</span>') if LATEST.get("play_time") else ''}{('<span class="chip hot">正式时间魔法 '+str(LATEST["formal_time_magic_used"])+'/'+str(TM.get("limit_per_chapter"))+'</span>') if LATEST.get("formal_time_magic_used") is not None else ''}</div><h3>{e(LATEST["title_zh"])} <span class="small">/ {e(LATEST["title_en"])}</span></h3><p>{fmt_unknown(LATEST.get("mvp"))}{("："+e(LATEST["mvp_basis"])) if LATEST.get("mvp_basis") else ""}</p><p>最大失误：{fmt_unknown(LATEST.get("biggest_mistake"))}</p><div class="buttons"><a class="btn primary" href="chapters/{e(LATEST["id"])}.html">阅读结构化章节档案 →</a>{('<a class="btn" href="'+e(LATEST["report_html"])+'">完整历史战报（HTML）</a>') if LATEST.get("report_html") else ''}<a class="btn" href="time-magic.html">时间魔法档案</a></div></div>'''
+        latest_block = f'''<div class="two-col"><div class="card"><div class="chips"><span class="chip ok">已通关</span>{(f'<span class="chip">第{LATEST["turns"]}回合 · {e(LATEST.get("objective_zh",""))}</span>') if LATEST.get("turns") is not None else ''}{(f'<span class="chip">{LATEST["survivors"]}/{LATEST["party_total"]}存活</span>') if LATEST.get("survivors") is not None else ''}{(f'<span class="chip">PLAY TIME {e(LATEST["play_time"])}</span>') if LATEST.get("play_time") else ''}{('<span class="chip hot">正式时间魔法 '+str(LATEST["formal_time_magic_used"])+'/'+str(TM.get("limit_per_chapter"))+'</span>') if LATEST.get("formal_time_magic_used") is not None else ''}</div><h3>{e(LATEST["title_zh"])} <span class="small">/ {e(LATEST["title_en"])}</span></h3><p>{fmt_unknown(LATEST.get("mvp"))}{("："+e(LATEST["mvp_basis"])) if LATEST.get("mvp_basis") else ""}</p><p>最大失误：{fmt_unknown(LATEST.get("biggest_mistake"))}</p><div class="buttons"><a class="btn primary" href="chapters/{e(LATEST["id"])}.html">阅读结构化章节档案 →</a>{('<a class="btn" href="'+e(LATEST["report_html"])+'">旧版完整战报（HTML）</a>') if LATEST.get("report_html") else ''}<a class="btn" href="time-magic.html">时间魔法档案</a></div></div>'''
     else:
         latest_block = '<div class="card">尚无已通关章节。</div>'
     latest_block += f'''<div class="side"><h3>下一次继续</h3><dl class="kv"><dt>状态</dt><dd>{e(cur_label)}</dd><dt>章节</dt><dd>{e(CUR_CH["title_zh"])} · 第{CUR["turn"]}回合 · {e(CUR.get("phase",""))}</dd><dt>恢复点</dt><dd><code>{e(CUR["recovery_point"])}</code><br><span class="small">恢复时优先加载它；不要用更早的起点重复已完成动作。</span></dd></dl><a class="btn primary" href="chapters/{e(CUR["chapter_id"])}.html">当前章节档案 →</a><div class="small" style="margin-top:8px">这是生成时保存的人工/只读确认状态；本页不会自动感知模拟器现状。非实时直播。</div></div></div>'''
@@ -309,10 +320,10 @@ def build_campaign():
     for c in CH:
         cur = '<span class="chip hot">当前</span>' if c["id"] == CUR["chapter_id"] else ""
         cards.append(f'''<article class="card js-item" data-g-status="{e(c["status"])}" data-q="{e(c["title_zh"]+" "+c["title_en"]+" "+c["story"]+" "+c["objective_zh"])}">
-<div class="chips">{tag(STATUS_LABEL.get(c["status"], c["status"]), c["status"])}{cur}<span class="chip ghost">{e(c["story"])}</span><span class="chip ghost">#{c["order"]:02d}</span></div>
+<div class="chips">{tag(STATUS_LABEL.get(c["status"], c["status"]), c["status"])}{cur}<span class="chip ghost">{e(c["story"])}</span><span class="chip ghost">{e(chapter_display(c))}</span></div>
 <h3>{e(c["title_zh"])}</h3><div class="small mono" style="margin-top:-4px">{e(c["title_en"])}</div>
 <p>{e(c["objective_zh"])}</p><p class="small">{e(chapter_stats_line(c))}</p>
-<div class="buttons"><a class="btn small primary" href="chapters/{e(c["id"])}.html">结构化章节档案 →</a>{('<a class="btn small" href="'+e(c["report_html"])+'">完整历史战报</a>') if c.get("report_html") else ''}</div>
+<div class="buttons"><a class="btn small primary" href="chapters/{e(c["id"])}.html">结构化章节档案 →</a>{('<a class="btn small" href="'+e(c["report_html"])+'">旧版战报</a>') if c.get("report_html") else ''}</div>
 </article>''')
     body = f'''
 <header class="hero" style="padding-bottom:18px"><div><div class="kicker">01 / CAMPAIGN DOSSIERS</div><h1>战役卷宗</h1><p class="lede">从 <b>{e(CH[0]["title_zh"])}</b> 到 <b>{e(CH[-1]["title_zh"])}</b>。共 <b>{len(CLEARED)}</b> 场已通关（含序章）、<b>{len(IN_PROGRESS)}</b> 场进行中；每章都有可检索的结构化档案，旧战报全文保留。</p><div class="alert">统计口径：<b>最终线</b> 的回合/存活/损失与 <b>正式时间魔法</b> 分开；部分早期章节没有正式账本，显示“未记录”，不是 0。已放弃时间线只在时间魔法页与旧战报中保留。</div></div></header>
@@ -348,7 +359,7 @@ def build_chapters():
             evhtml = '<div class="timeline">' + "".join(
                 f'<div class="ev"><div class="when">第{e(x.get("turn") or "?")}回合 · {e(x.get("phase") or "阶段未知")} · {e(x.get("timeline_id") or "时间线未知")} · {e(event_type_label(x["type"]))}</div><div class="what">{e(x["title_zh"])}</div><p>{e(x["summary_zh"])}</p><div class="meta">可信度：{e(x.get("confidence") or "未知")} · {e(x.get("verified") or "未标注")} · 时间线：<a href="../time-magic.html#tl-{e(x.get("timeline_id"))}">{e(x.get("timeline_id"))}</a></div></div>' for x in evs) + '</div>'
         else:
-            evhtml = '<div class="alert">本章尚无结构化关键事件记录；请以“完整历史战报”与原始存档为准。不凭空补写。</div>'
+            evhtml = '<div class="alert">本章尚无结构化关键事件记录；请以统一章节档案与原始存档为准；旧版战报如有会另附链接。不凭空补写。</div>'
         if shots:
             shtml = '<div class="gallery">' + ''.join(f'<figure class="shot"><a href="../{e(s["file"])}"><img src="../{e(s["file"])}" alt="{e(s["caption_zh"][:90])}" loading="lazy"></a><figcaption>{e(s["caption_zh"])}</figcaption></figure>' for s in shots) + '</div>'
         else:
@@ -386,7 +397,8 @@ def build_chapters():
         if prev: pn += f'<a href="{e(prev["id"])}.html">← 上一章：{e(prev["title_zh"])}</a> '
         if nxt: pn += f'<a href="{e(nxt["id"])}.html">下一章：{e(nxt["title_zh"])} →</a>'
         links = f'<div class="pathlinks">{pn}</div>'
-        reportlink = f'<a class="btn primary" href="../{e(c["report_html"])}">完整历史战报（HTML）→</a>' if c.get("report_html") else ''
+        reportlink = f'<a class="btn primary" href="../{e(c["report_html"])}">旧版完整战报（HTML）→</a>' if c.get("report_html") else ''
+        formal_note = '' if c.get("report_html") else '<div class="alert green"><strong>正式战报：</strong>本章以本页的自动生成「统一章节档案」作为正式战报；无旧式 HTML 全文，无需重复编写。若日后补写旧式叙事，可在 <code>chapters.json</code> 填 <code>report_html</code>，页面会自动出现链接。</div>'
         # new plan / review fields (from ch14 onward; historical unknown stays unknown)
         plan_html = _list_or_unknown(c.get("prebattle_plan_zh"))
         deploy_html = _list_or_unknown(c.get("deployment_zh"))
@@ -405,7 +417,7 @@ def build_chapters():
         body = f'''
 {links}
 <header class="hero" style="padding-bottom:16px"><div>
-<div class="kicker">CHAPTER DOSSIER · #{c["order"]:02d} · {e(c["story"])}</div>
+<div class="kicker">CHAPTER DOSSIER · {e(chapter_display(c))} · {e(c["story"])}</div>
 <h1>{e(c["title_zh"])}</h1><div class="mono small">{e(c["title_en"])}</div>
 <div class="chips" style="margin-top:12px">{tag(STATUS_LABEL.get(c["status"], c["status"]), c["status"])}<span class="chip">{e(c["objective_zh"])}</span><span class="chip">统一模板 v2.1</span></div>
 <p class="lede">{e(c.get("summary_zh") or "")}</p>
@@ -462,7 +474,7 @@ def build_chapters():
 <p class="small">MVP/最佳辅助/最佳决策/最大失误/最幸运均由 AI 玩家主观评选，理由字段即评选依据；无记录时保留“未记录”。</p></section>
 
 <section class="section" id="sec8"><div class="section-head"><div><div class="label">08 / EVIDENCE &amp; SAVES</div><h2><em>⑧</em>存档与证据链接</h2></div><a href="../saves.html">全部存档清单 →</a></div>
-<div class="buttons">{reportlink}{('<a class="btn" href="../'+e(c["highlights"])+'">高亮元数据</a>') if c.get("highlights") else ''}</div>{sh}
+{formal_note}<div class="buttons">{reportlink}{('<a class="btn" href="../'+e(c["highlights"])+'">高亮元数据</a>') if c.get("highlights") else ''}</div>{sh}
 <p class="small">证据链：<a href="../data/chapters.json">章节数据</a> · <a href="../data/events.jsonl">语义事件日志</a> · <a href="../chronicle.html">编年史</a> · <a href="../lab.html">AI 观察室</a></p></section>
 {links}
 '''
@@ -695,14 +707,14 @@ def build_character_pages():
 
 # ---------------------- chronicle ----------------------
 def build_chronicle():
-    chapters_opts = "".join(f'<option value="{e(c["id"])}">{c["order"]:02d} · {e(c["title_zh"])}</option>' for c in CH)
+    chapters_opts = "".join(f'<option value="{e(c["id"])}">{e(chapter_display(c))} · {e(c["title_zh"])}</option>' for c in CH)
     items = []
     for x in sorted(EVENTS, key=lambda x: (CH_BY[x["chapter_id"]]["order"], x.get("turn") or 0, x["id"])):
         ch = CH_BY[x["chapter_id"]]
         evd = ", ".join(v for v in (x.get("evidence") or {}).values() if isinstance(v, str))
         tli = x.get("timeline_id")
         items.append(f'''<div class="ev js-item" data-g-chapter="{e(x["chapter_id"])}" data-q="{e(x["title_zh"]+' '+x["summary_zh"]+' '+ch["title_zh"])}">
-<div class="when">{ch["order"]:02d} · {e(ch["title_zh"])} · {("第"+str(x["turn"])+"回合") if x.get("turn") else "回合未知"} · {e(x["phase"])} · {e(tli)} · {e(event_type_label(x["type"]))}</div>
+<div class="when">{e(chapter_display(ch))} · {e(ch["title_zh"])} · {("第"+str(x["turn"])+"回合") if x.get("turn") else "回合未知"} · {e(x["phase"])} · {e(tli)} · {e(event_type_label(x["type"]))}</div>
 <div class="what">{e(x["title_zh"])}</div><p>{e(x["summary_zh"])}</p>
 <div class="meta">行动者：{e("、".join(CHAR_BY.get(a,{}).get("name_zh",a) for a in x.get("actor_ids",[])) or "—")} · 置信度 {e(x.get("confidence"))} · {e(x.get("verified"))} · <a href="chapters/{e(x["chapter_id"])}.html">章节档案</a> · <a href="time-magic.html#tl-{e(tli)}">时间线 {e(tli)}</a>{(" · 证据 "+e(evd)) if evd else ""}</div></div>''')
     body = f'''
@@ -763,8 +775,8 @@ def build_experiences():
 {("<p class=small><b>应用记录："+str(len(x.get("applications",[])))+"</b></p><ul>"+apps+"</ul>") if apps else ""}
 {("<p class=small><b>违反/失误记录："+str(len(x.get("violations",[])))+"</b></p><ul>"+viol+"</ul>") if viol else ""}
 </article>''')
-    usage_rows = ''.join(f'<tr><td><span class="mono small">{e(u.get("id",""))}</span><br>{e(u.get("timestamp",""))}</td><td><code>{e(u.get("scene",""))}</code></td><td>{e(", ".join(u.get("returned_ids",[])))}</td><td>{e(", ".join(u.get("applicable_ids",[])))}</td><td>{e(", ".join(u.get("adopted_ids",[])))}</td><td>{e(u.get("adopted",""))}</td><td>{e(u.get("result_zh",""))}</td><td>{e(u.get("error_category") or "—")}</td><td><a href="chapters/{e(u.get("chapter_id") or "")}.html">{e(u.get("chapter_id") or "")}</a></td></tr>' for u in USAGE[-20:][::-1])
-    usage_html = '<div style="overflow-x:auto"><table><thead><tr><th>使用记录</th><th>场景</th><th>检索返回</th><th>适用经验</th><th>采用经验</th><th>是否采用</th><th>结果</th><th>错误归因</th><th>章节</th></tr></thead><tbody>' + (usage_rows or '<tr><td colspan="9">尚无游戏内使用时记录。升级测试不计入正式使用日志。</td></tr>') + '</tbody></table></div>'
+    usage_rows = ''.join(f'<tr><td><span class="mono small">{e(u.get("id",""))}</span><br>{e(u.get("timestamp",""))}</td><td><code>{e(u.get("scene",""))}</code></td><td>{e(", ".join(u.get("returned_ids",[])))}</td><td>{e(", ".join(u.get("applicable_ids",[])))}</td><td>{e(", ".join(u.get("adopted_ids",[])))}</td><td>{e(u.get("adopted",""))}</td><td>{e(u.get("result_zh",""))}</td><td>{e(u.get("error_category") or "—")}</td><td><span class="mono small">{e(u.get("timeline_id") or "—")}</span><br><span class="small">{e(u.get("trigger_event_id") or "")}{(" · " if u.get("trigger_event_id") and u.get("save_id") else "")}{e(u.get("save_id") or "")}</span></td><td><a href="chapters/{e(u.get("chapter_id") or "")}.html">{e(u.get("chapter_id") or "")}</a></td></tr>' for u in USAGE[-20:][::-1])
+    usage_html = '<div style="overflow-x:auto"><table><thead><tr><th>使用记录</th><th>场景</th><th>检索返回</th><th>适用经验</th><th>采用经验</th><th>是否采用</th><th>结果</th><th>错误归因</th><th>引用（时间线 / 事件 / 存档）</th><th>章节</th></tr></thead><tbody>' + (usage_rows or '<tr><td colspan="10">尚无游戏内使用时记录。升级测试不计入正式使用日志。</td></tr>') + '</tbody></table></div>'
     body = f'''
 <header class="hero" style="padding-bottom:12px"><div><div class="kicker">05 / PROCEDURAL MEMORY</div><h1>军师的战术经验库</h1><p class="lede">{len(EXPS_LIST)} 条结构化经验，按“客观机制 / 一般战术 / 特定地图 / 操作经验 / 假设 / 元规则”分类。每条带来源、证据、已知例外、应用与违反记录；<b>单次成功不等于普遍规律</b>。</p></div></header>
 <div class="alert"><strong>闭环：</strong>战前计划（检索经验）→ 回合检查（触发情境）→ 行动后核对（预测 vs 实际）→ 战后复盘（应用/违反/错误归因）→ 经验更新（新条目/反例）。检索工具只返回相关经验与提示，<b>不代替 AI 决策</b>。<br>命令：<code>python tools/experience_lookup.py --scene end_turn --chapter ch14</code>；记录：<code>--log</code>。</div>
@@ -826,7 +838,7 @@ def build_lab():
     timeline_rows = [("最终保留/Final 线", sum(1 for t in TIMELINES if t.get("status") == "final"), ""), ("进行中/Active 线", sum(1 for t in TIMELINES if t.get("status") == "active"), ""), ("废弃/失败旧线", sum(1 for t in TIMELINES if t.get("status") in ("abandoned", "failed", "superseded")), ""), ("正式回档事件", len(TM["formal_events"]), "仅阵亡回档"), ("有记录的普通悔棋例子", sum(len(c.get("examples", [])) for c in TM["ordinary_undo"]["categories"]), "非全量；全量未知")]
     rows = ''
     for c in CH:
-        rows += f'<tr><td><a href="chapters/{e(c["id"])}.html">{c["order"]:02d} · {e(c["title_zh"])}</a></td><td>{e(STATUS_LABEL.get(c["status"]))}</td><td>{e(c.get("turns")) if c.get("turns") is not None else "未知"}</td><td>{e(c.get("play_time") or "未知")}</td><td>{(str(c["survivors"])+"/"+str(c["party_total"])) if c.get("survivors") is not None else "未知"}</td><td>{e(len(c["permanent_losses"]))}</td><td>{fmt_formal(c.get("formal_time_magic_used"))}</td></tr>'
+        rows += f'<tr><td><a href="chapters/{e(c["id"])}.html">{e(chapter_display(c))} · {e(c["title_zh"])}</a></td><td>{e(STATUS_LABEL.get(c["status"]))}</td><td>{e(c.get("turns")) if c.get("turns") is not None else "未知"}</td><td>{e(c.get("play_time") or "未知")}</td><td>{(str(c["survivors"])+"/"+str(c["party_total"])) if c.get("survivors") is not None else "未知"}</td><td>{e(len(c["permanent_losses"]))}</td><td>{fmt_formal(c.get("formal_time_magic_used"))}</td></tr>'
     ongoing = [c for c in CH if c["status"] == "in_progress"]
     ongoing_note = "；".join(f"{c['title_zh']} 进行中：回合 {c.get('turns') or '?'}，存活 {str(c['survivors'])+'/'+str(c['party_total']) if c.get('survivors') is not None else '未知'}" for c in ongoing) or "当前没有进行中的章节。"
     body = f'''
@@ -859,7 +871,7 @@ def build_lab():
 # ---------------------- gallery ----------------------
 def build_gallery():
     cids = [c["id"] for c in CH if any(s["chapter_id"] == c["id"] for s in SHOTS)]
-    opts = "".join(f'<option value="{e(cid)}">{CH_BY[cid]["order"]:02d} · {e(CH_BY[cid]["title_zh"])}</option>' for cid in cids)
+    opts = "".join(f'<option value="{e(cid)}">{e(chapter_display(CH_BY[cid]))} · {e(CH_BY[cid]["title_zh"])}</option>' for cid in cids)
     cats = sorted(set(s["category"] for s in SHOTS), key=lambda x: list(CAT_LABEL).index(x) if x in CAT_LABEL else 99)
     items = []
     for s in SHOTS:
@@ -868,7 +880,7 @@ def build_gallery():
         cap = s.get("caption_zh") or ""
         tl = TL_BY.get(s.get("timeline_id"))
         old_chip = '<span class="chip ghost">旧时间线</span>' if (tl and tl.get("status") in ("abandoned", "failed", "superseded")) else ''
-        items.append(f'''<figure class="shot js-item" data-g-gallerychapter="{e(s["chapter_id"])}" data-g-gallerycat="{e(s["category"])}" data-q="{e(cap+' '+ch.get('title_zh','')+' '+names+' '+s['highlight_set'])}"><a href="{e(s["file"])}"><img src="{e(s["file"])}" alt="{e(cap[:100])}" loading="lazy"></a><figcaption>{e(cap)}<div class="tags"><span class="chip ghost">{ch.get("order", 0):02d} · {e(ch.get("title_zh",""))}</span><span class="chip">{e(CAT_LABEL.get(s["category"],s["category"]))}</span>{old_chip}{('<span class="chip ghost">'+e(names)+'</span>') if names else ''}</div></figcaption></figure>''')
+        items.append(f'''<figure class="shot js-item" data-g-gallerychapter="{e(s["chapter_id"])}" data-g-gallerycat="{e(s["category"])}" data-q="{e(cap+' '+ch.get('title_zh','')+' '+names+' '+s['highlight_set'])}"><a href="{e(s["file"])}"><img src="{e(s["file"])}" alt="{e(cap[:100])}" loading="lazy"></a><figcaption>{e(cap)}<div class="tags"><span class="chip ghost">{e(chapter_display(ch))} · {e(ch.get("title_zh",""))}</span><span class="chip">{e(CAT_LABEL.get(s["category"],s["category"]))}</span>{old_chip}{('<span class="chip ghost">'+e(names)+'</span>') if names else ''}</div></figcaption></figure>''')
     body = f'''
 <header class="hero" style="padding-bottom:12px"><div><div class="kicker">07 / SCREENSHOT GALLERY</div><h1>精彩截图画廊</h1><p class="lede">{len(SHOTS)} 张真实 mGBA 原生截图，来自 <code>screenshots/highlights/*/highlights.json</code>。按章节、类型、角色或关键词筛选；旧线图（如第8章旧高亮）保留不删。</p><div class="alert">类型标签按文件/图注关键词动态推断，属于检索辅助；原始图注（旧 items 的 event/why，新 images 的 caption）完整保留。截图本身未经修改。</div></div></header>
 <div class="filter-scope"><div class="filters"><select class="js-select" data-group="gallerychapter" aria-label="按章节筛选"><option value="">全部章节</option>{opts}</select>''' + ''.join(f'<button class="btn js-filter" data-group="gallerycat" data-val="{e(c)}">{e(CAT_LABEL.get(c,c))} {sum(1 for s in SHOTS if s["category"]==c)}</button>' for c in cats) + '''<input class="js-search" type="search" placeholder="搜索图注 / 角色 / 事件…" aria-label="搜索截图"><span class="small js-count"></span></div>
@@ -1001,14 +1013,18 @@ def build_journal():
 def build_reports_index():
     rows = ""
     for c in CH:
+        hl = f'<a href="../{e(c["highlights"])}">高亮元数据</a>' if c.get("highlights") else "—"
         if c.get("report_html"):
-            rows += f'<tr><td>{c["order"]:02d}</td><td><a href="../chapters/{e(c["id"])}.html">{e(c["title_zh"])}</a></td><td><a href="../{e(c["report_html"])}">旧版战报 HTML</a></td><td><a href="../{e(c["highlights"])}">高亮元数据</a></td></tr>'
+            legacy = f'<a href="../{e(c["report_html"])}">旧版完整战报（HTML，历史原文）</a>'
+        elif c.get("status") == "cleared":
+            legacy = '<span class="small">以统一章节档案为正式战报（无旧式 HTML）</span>'
         else:
-            rows += f'<tr><td>{c["order"]:02d}</td><td><a href="../chapters/{e(c["id"])}.html">{e(c["title_zh"])}</a></td><td>尚未通关 / 尚未生成</td><td>—</td></tr>'
+            legacy = '<span class="small">尚未通关 / 尚未生成</span>'
+        rows += f'<tr><td>{e(chapter_display(c))}</td><td><a href="../chapters/{e(c["id"])}.html">{e(c["title_zh"])}</a></td><td>{legacy}</td><td>{hl}</td></tr>'
     body = f'''
-<header class="hero" style="padding-bottom:12px"><div><div class="kicker">REPORTS INDEX</div><h1>战报档案</h1><p class="lede">旧的逐章战报全文作为<b>历史记录</b>保留，不删改；新的统一模板见每章 <b>结构化章节档案</b>（① 章节档案 → ⑧ 证据与存档）。旧的日记、Markdown 与 HTML 链接保留供研究。</p></div></header>
-<div class="alert">“完整历史战报”保留写作当时的原文（包括旧英文名、旧口径与早期失败线）；“结构化章节档案”从 data/ 自动生成，负责口径统一、筛选与复盘。两者互不替代。新的战前计划/关键决策/复盘字段从第14章起记录，旧章节保持“未记录”。</div>
-<table><thead><tr><th>#</th><th>章节档案（统一模板）</th><th>完整历史战报</th><th>高亮元数据</th></tr></thead><tbody>{rows}</tbody></table>
+<header class="hero" style="padding-bottom:12px"><div><div class="kicker">REPORTS INDEX</div><h1>战报档案</h1><p class="lede">每章的<b>自动生成「统一章节档案」</b>就是正式战报（章节档案 → 复盘 → 证据/存档），不要求为未来新章重复写旧式 HTML。已有旧战报全文作为<b>历史原文</b>保留，不删改。</p></div></header>
+<div class="alert"><strong>正式战报规则：</strong>新章节只需维护 <code>data/</code>、真实截图与日记，统一章节档案即正式战报；<code>report_html</code> 是可选的旧式/额外叙事链接，不再强制。已通关但无 <code>report_html</code> 的章节显示“以统一章节档案为正式战报”，不会误标为未通关。旧战报原文保留写作当时的口径与失败线。</div>
+<table><thead><tr><th>章节编号</th><th>章节档案（统一模板 · 正式战报）</th><th>旧式完整战报（可选历史原文）</th><th>高亮元数据</th></tr></thead><tbody>{rows}</tbody></table>
 <p class="small">日记网页：<a href="../journal/index.html">Mark 的战地日记索引</a>（第一人称全文，不带原始 Markdown 入口）。</p>'''
     write("reports/index.html", page("战报档案", "campaign.html", body, base="../"))
 
@@ -1058,7 +1074,7 @@ def update_readme_status():
         f"- **已通关**：{len(CLEARED)} 章（含序章）；进行中 {len(IN_PROGRESS)} 章；最终线永久损失 **{len(TM.get('permanent_losses', []))}**（{losses}）；正式时间魔法累计 **{TM['formal_total']}** 次（每章上限 {TM.get('limit_per_chapter')}）。",
         f"- **数据规模**：{len(CHARS)} 位角色 · {len(EVENTS)} 条语义事件 · {len(EXPS_LIST)} 条经验 · {len(SHOTS)} 张精选截图 · {len(SAVES['entries'])} 个存档索引 · {len(TIMELINES)} 条时间线。",
         f"- **在线入口**：{_readme_status_links()} · [角色名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [战地日记](https://abeliota.github.io/fe7-ai-adventure/journal/index.html)。",
-        "- **文档**：[审计报告](docs/audit_report.md) · [2.1 升级计划](docs/upgrade_plan_2.1.md) · [数据字典](docs/data_schema.md) · [长期工作规范](docs/AGENT_WORKFLOW.md) · [中文译名表](memory/translation_glossary.md)。",
+        "- **文档**：[审计报告](docs/audit_report.md) · [2.1 升级计划](docs/upgrade_plan_2.1.md) · [2.1.1 修复补丁](docs/patch_2.1.1.md) · [数据字典](docs/data_schema.md) · [长期工作规范](docs/AGENT_WORKFLOW.md) · [中文译名表](memory/translation_glossary.md)。",
         "- **历史/恢复**：旧版手工长卷保留在 [archive/handcrafted_index_through_ch13.html](archive/handcrafted_index_through_ch13.html)；旧恢复手册归档在 [archive/session_resume_through_ch13.md](archive/session_resume_through_ch13.md)（旧命令勿执行）；现行恢复入口为 `tools/resume.py --check` 与 [memory/session_resume.md](memory/session_resume.md)；`memory/characters.md`、`game_progress.md` 为历史原文。",
         end,
     ])

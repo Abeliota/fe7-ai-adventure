@@ -51,9 +51,12 @@ $py = Join-Path $env:USERPROFILE '.dsh\dsh-runtimes\dsh-primary-runtime\dependen
 ```powershell
 & $py tools\experience_lookup.py --scene low_hp --chapter ch14 --turn 2 --log `
   --returned EXP-003,EXP-005,EXP-011 --applicable EXP-005,EXP-011 `
-  --adopted EXP-005 --outcome success --result "退回安全格并结束回合" `
+  --adopted adopted --adopted-ids EXP-005 --outcome success --result "退回安全格并结束回合" `
   --error-category none
 ```
+- 采用状态枚举：`adopted` / `partially_adopted` / `rejected` / `not_applicable` / `unknown`；`--adopted-ids` 只列**实际采用**的经验。逻辑校验：`applicable ⊆ returned`、`adopted-ids ⊆ applicable`；`adopted`/`partially_adopted` 必须有 `--adopted-ids`；`rejected`/`not_applicable`/`unknown` 不得带 adopted IDs；`not_applicable` 时 `applicable` 必须为空。未显式 `--adopted` 但有 `--adopted-ids` 时自动视为 `adopted`；没有采用时默认 `unknown`。也兼容旧简写 `--adopted EXP-005`（等价 adopted-ids）。
+- **轻量原则（重要）**：只为**重要决策**记一条：回合开始/结束回合、高防 Boss、残血/救援、招募、任务/外传节点、时间魔法/读档、发生错误或新教训。**不要为每一次普通光标移动、菜单翻页、查看预测、普通攻击/待机逐条写分析**；常规移动不产生 usage 记录。一次决策只记一行；`--returned` 可省略（默认本次检索结果），`--applicable` 只列真正适用的，`--adopted-ids` 只列真正采用的。记录不应拖慢游玩；没有经验适用的普通行动无需强行记录。
+- 日志会自动在“记录当前章节”时关联 `timeline_id`（当前 `recovery_timeline_id`）与当前恢复点 `save_id`；也可用 `--timeline/--event/--save-id/--recovery-point` 显式引用（可省略，不强制）；填了就必须存在且章节/时间线/事件一致。
 - 错误归因：`knowledge_gap`（知识缺失）/ `retrieval_failure`（检索失败）/ `judgment_error`（判断失误）/ `observation_error`（观察错误）/ `execution_error`（操作错误）/ `uncontrollable_random`（不可控随机）/ `none`。可用 `--error-note` 说明。
 - 若失败暴露新教训：更新 `data/experiences.json` 的 `violations`/`applications`、`evidence`、`exceptions_zh`，必要时新增经验并同步 `data/experience_scenes.json`；不要覆盖旧条目，除非修正事实错误且记原因。
 - 结构化使用日志位于 `data/experience_usage.jsonl`；记录器会校验枚举和 ID。
@@ -69,6 +72,14 @@ $py = Join-Path $env:USERPROFILE '.dsh\dsh-runtimes\dsh-primary-runtime\dependen
 5. **模拟器故障恢复**：单列 `failure_recovery` 类别/事件备注，不占正式；无法区分则 unknown。
 6. 读档后更新 `data/current_state.json`：`recovery_point`、`recovery_point_sha256`、`recovery_timeline_id`、`observed_at`、party/hp/acted、enemy 字段、uncertainties；然后 `index-saves`。
 7. 旧时间线、旧事件、旧存档不删；新分支不覆盖旧线。
+
+### 章节编号 / ID / 顺序（不要混用）
+
+- `chapters.json`：`id` 是稳定唯一字符串（如 `ch14`、`gaiden13x`）；`number` 是**实际章节编号**（`"0"`=序章、`"7"`、`"13x"`、`"16"` 等，可含字母）；`order` 是连续整数排序（0..N-1），只用于展示排序与时间线排序。三者独立，**不要从 id 或 order 推导显示编号，也不假设 order==number**。
+- 显示：序章→“序章”；普通→“第{n}章”；带字母/外传 → “外传 · 第{n}章”（如 `13x` → 外传 · 第13x章）。排序用 `order`；链接文件名用 `chapters/<id>.html`。
+- 截图目录：优先在章节 `highlights` 字段写路径；未写时按目录名 `chapter<number>`/`ch<number>` 自动映射（如 `chapter13x` → 编号 `13x` 的章节；`prologue`/`chapter0` → 序章）。外传章节推荐显式写 `highlights`，但 heuristic 也支持 `chapter7x` 这类。
+- 存档文件名：`ch<number>_...`（如 `ch13x_01_t3_start.sav`、`ch16_02_start.sav`）会按 `number → id` 映射；`ch8r_...` 等历史重试前缀仍会按数字回退到对应主线章。**新时间线/分支不能只靠文件名推断**；新读档仍必须在 `timelines.json` 登记，存档用途/时间线以登记表与 `recovery_timeline_id` 为准。
+- 外传/特殊章节的 `report_html` 可为 null（统一章节档案即正式战报）；`timelines.json` 的 `chapter_id` 用稳定 `id`，`chapter.number` 仅用于展示与文件命名映射。
 
 ## 5. 新章节 / 战前 / 战中 / 战后记录（从第14章及后续）
 
@@ -91,7 +102,7 @@ $py = Join-Path $env:USERPROFILE '.dsh\dsh-runtimes\dsh-primary-runtime\dependen
 - 更新 `data/current_state.json` 到通关/下一章准备状态（mode=cleared 或 paused/active；静态页 is_live=false）；新章节条目、timeline、metrics 同步。
 - 写 Mark 第一人称日记 `journal/YYYY-MM-DD.md`（故事/人物感受为主，不复述整份战报；新作全中文译名）；重建后自动出现 `journal/<date>.html` 与索引。
 - 旧战报全文保留不动；新章按统一模板由 `chapters/<id>.html` 自动生成（无需手写 HTML）。
-- 新章 `report_html` 仍可保留旧版叙述链接；若某新章无旧式 HTML，可将 `report_html` 设为 null 或生成一份中文新战报。
+- **正式战报 = 自动生成的 `chapters/<id>.html` 统一章节档案**。新章**不要求**另写旧式 HTML；`report_html` / `report_md` 是可选的旧式或额外叙事链接，可为 `null`。`validate-data` 只要求“填了就必须存在”，不再要求 cleared 章节必须有 `report_html`；`reports/index.html` 对已通关但无旧式 HTML 的章节显示“以统一章节档案为正式战报”。
 
 ## 6. 英雄名册 / 评价 / 培养计划
 
@@ -113,7 +124,7 @@ $py = Join-Path $env:USERPROFILE '.dsh\dsh-runtimes\dsh-primary-runtime\dependen
 # 或统一：& $py tools\release.py  （默认不 push；发布加 --push）
 ```
 
-- `validate-data` 检查数据之间的一致性（formal total = 事件数 = 各章 used = summary used；permanent losses 双向；timeline/event/actor/chapter 引用；enemy scanned/inferred 分字段；manifest 不在数据阶段要求）。**不再检查 chapters==15、paused、party==11、enemies==16、formal==10、events==41 等当前快照常量。**
+- `validate-data` 检查数据之间的一致性（formal total = 事件数 = 各章 used = summary used；permanent losses 双向；timeline/event/actor/chapter 引用；trigger 事件必须属于该时间线且同章；存档 current 时间线 = `recovery_timeline_id`；usage 日志的 returned/applicable/adopted 集合关系与时间线/事件/存档引用；enemy scanned/inferred 分字段；manifest 不在数据阶段要求）。**不再检查 chapters==15、paused、party==11、enemies==16、formal==10、events==41 等当前快照常量；也不再强制 cleared 章节必须有旧式 report_html。**
 - `validate-site` 检查生成物：manifest source hash 最新、counts 与实际一致、所有页面存在、本地链接/`.html#anchor` 有效、首页不链接 `reports/*.md`、首页含“非实时”和 `is_live=false`、当前状态标签。
 - 新增/修改 `data/` 后必须先 build 再 validate-site；`validate-data` 可在 build 前跑。测试不依赖真实进度；fixture 在临时目录运行，绝不写正式 data/saves。
 - 发布：只有确认数据/页面/测试通过才 `git add -A` → commit → `git push origin main`；验证 `git ls-remote origin refs/heads/main` 与在线页面。push 失败可重试；不要重置/覆盖旧存档。

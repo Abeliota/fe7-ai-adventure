@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-20T01:15:03+08:00",
+  "generated_at": "2026-12-20T02:21:42+08:00",
   "current_state_updated_at": "2026-12-20T00:36:03+08:00",
   "generator": "tools/build_archive.py",
   "source_data": {
@@ -13,8 +13,8 @@
       "bytes": 19701
     },
     "chapters.json": {
-      "sha256": "4870c988c5834adf5c403f8c042d52e5d1a95bf910962bf70d3a757b9c7f8616",
-      "bytes": 18612
+      "sha256": "8041b1656a3f248d3b73d8aa61dbda0473a1ec287fa964cdeea951bfef37a987",
+      "bytes": 18919
     },
     "characters.json": {
       "sha256": "461085c116d4df7c2c6db50dcde094be1d938ee47cb161020532caad071eea7f",
@@ -37,15 +37,15 @@
       "bytes": 8091
     },
     "metrics.json": {
-      "sha256": "4a289c59d1d5ded469afebf38ebd7ed3511535f59436a8de37b883e73403f06b",
+      "sha256": "320294cdac4d6f81008ccdcb5c46157241e72ef4aee8af0696903bb8a383b545",
       "bytes": 6029
     },
     "saves_index.json": {
-      "sha256": "f02b1e620b0f0925791b1c0f4f30297fecd9f54ef3ee974c7d9521181537cfaf",
-      "bytes": 470040
+      "sha256": "b2f108ff55c09e1f0d7a427abb8d3456f27d35643aee9333e0f6e1faa0796ffb",
+      "bytes": 470045
     },
     "screenshots.json": {
-      "sha256": "71b3d2c92a9cbc2fa83eab978dd5ae9211f744f118765f023a95a91a1924994b",
+      "sha256": "0627918cfddf8d9658f3593e487ed78c44f5f882cae8dc61ef932214f3a30934",
       "bytes": 130307
     },
     "time_magic.json": {

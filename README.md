@@ -14,13 +14,13 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-20T01:15:03+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `暂停游玩 · 等待恢复`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-20T02:21:42+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `暂停游玩 · 等待恢复`。
 
 - **当前**：蠢动者们 · 第 1 回合 · `player_phase_mid_turn`；恢复点 `saves/states/ch14_08_t1_mid_stopped.sav`。
 - **已通关**：14 章（含序章）；进行中 1 章；最终线永久损失 **1**（塞拉（遥远的平原 · 第79回合））；正式时间魔法累计 **10** 次（每章上限 5）。
 - **数据规模**：38 位角色 · 41 条语义事件 · 16 条经验 · 138 张精选截图 · 998 个存档索引 · 17 条时间线。
 - **在线入口**：[冒险档案馆首页](https://abeliota.github.io/fe7-ai-adventure/) · [战役卷宗](https://abeliota.github.io/fe7-ai-adventure/campaign.html) · [英雄名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [时间魔法](https://abeliota.github.io/fe7-ai-adventure/time-magic.html) · [经验库](https://abeliota.github.io/fe7-ai-adventure/experiences.html) · [AI 观察室](https://abeliota.github.io/fe7-ai-adventure/lab.html) · [截图画廊](https://abeliota.github.io/fe7-ai-adventure/gallery.html) · [存档档案](https://abeliota.github.io/fe7-ai-adventure/saves.html) · [角色名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [战地日记](https://abeliota.github.io/fe7-ai-adventure/journal/index.html)。
-- **文档**：[审计报告](docs/audit_report.md) · [2.1 升级计划](docs/upgrade_plan_2.1.md) · [数据字典](docs/data_schema.md) · [长期工作规范](docs/AGENT_WORKFLOW.md) · [中文译名表](memory/translation_glossary.md)。
+- **文档**：[审计报告](docs/audit_report.md) · [2.1 升级计划](docs/upgrade_plan_2.1.md) · [2.1.1 修复补丁](docs/patch_2.1.1.md) · [数据字典](docs/data_schema.md) · [长期工作规范](docs/AGENT_WORKFLOW.md) · [中文译名表](memory/translation_glossary.md)。
 - **历史/恢复**：旧版手工长卷保留在 [archive/handcrafted_index_through_ch13.html](archive/handcrafted_index_through_ch13.html)；旧恢复手册归档在 [archive/session_resume_through_ch13.md](archive/session_resume_through_ch13.md)（旧命令勿执行）；现行恢复入口为 `tools/resume.py --check` 与 [memory/session_resume.md](memory/session_resume.md)；`memory/characters.md`、`game_progress.md` 为历史原文。
 <!-- ARCHIVE_STATUS_END -->
 
@@ -177,6 +177,10 @@ FE7-Agent = F:\autoFE\
 ## 冒险档案馆 2.1 升级结构（当前）
 
 - `data/`：统一结构化数据层（`schema_version 2.1.0`），新增 `timelines.json`、`avatars.json`、`experience_scenes.json`、`experience_usage.jsonl`；`current_state` 区分 `recovery_point_sha256`（恢复点 SHA-256）与 `recovery_timeline_id`；敌数分 `enemy_scanned_count` / `enemy_inferred_remaining` / `enemy_hud_left_ocr`。
+- **章节三元分离**：`id`（稳定唯一，如 `ch14` / `gaiden13x`）、`number`（实际编号 `"0"`、`"7"`、`"13x"`、`"16"`）、`order`（0..N-1 排序）互不推导；显示与文件名映射用实际编号，链接用 id，排序用 order。外传/特殊章节（如 `chapter13x` 截图目录、`ch13x_...sav`）自动映射并通过隔离 fixture 验证。
+- **正式战报 = 自动生成的统一章节档案**：新章无需重复编写旧式 HTML；`chapters[].report_html`/`report_md` 为可选历史/额外叙事链接，`validate-data` 不再要求 cleared 章节必须有 `report_html`。
+- **经验日志逻辑**：`--adopted` 支持 `adopted / partially_adopted / rejected / not_applicable / unknown`；`--adopted-ids` 列实际采用。校验 `applicable ⊆ returned`、`adopted-ids ⊆ applicable`；采用类状态需 adopted IDs，其余不得带；`not_applicable` 时 applicable 为空。只为重要决策记一行；默认 `--returned` 用本次检索，记录当前章节时自动关联当前时间线与恢复点；普通光标移动不记录。
+- **引用完整性**：`validate-data` 检查时间线 trigger 事件属于该时间线且同章、事件 timeline/chapter 一致、存档 current 时间线 = `recovery_timeline_id`、使用日志的章节/时间线/事件/存档/恢复点引用；`tools/resume.py --check` 校验恢复点 SHA-256。
 - `tools/archive.py`：只读采集与校验（`collect-screens` / `index-saves` / `sync-metrics` / `validate-data` / `validate-site` / `validate` / `status`）。`sync-metrics` 从 chapters+time_magic 自动重算派生统计；一致性校验，不再写死当前章节/暂停/人数/敌数/时间魔法总数/事件数。
 - `tools/build_archive.py`：从 `data/` 动态生成 **71 页**（首页、战役卷宗、英雄名册 + **38 个角色详情页**、编年史、时间魔法/时间线、经验库、经验检索台、AI 观察室图表、画廊、存档、百科、15 章档案、**战地日记索引 + 正文页**、战报索引）。
 - `assets/archive.css` + `assets/archive.js`：统一墨绿/黄铜风格；新增头像/HP 条/成长曲线/离线条形图/日记排版；无 CDN/外部字体，`file://` 可读。
@@ -184,7 +188,7 @@ FE7-Agent = F:\autoFE\
 - `tools/resume.py`：统一恢复入口；`--check` 只读校验恢复点存在/SHA-256/当前时间线；`--load` 必须 `--user-approved`，且只 ping→load→status，不按键。
 - `tools/experience_lookup.py`：场景/标签/章节/行动检索经验；`--log` 记录检索、适用、采用、结果与错误归因（knowledge_gap/retrieval_failure/judgment_error/observation_error/execution_error/uncontrollable_random）；不替 AI 决策。
 - `tools/release.py`：发布顺序：采集索引 → `validate-data` → 生成 → `validate-site` → 测试 →（可选 `--push`）。
-- `tests/test_archive.py`：20 条测试，含**隔离 fixture**：在 `.tmp/` 临时副本模拟新通关章节/进行中章节、新截图、新角色加入/永久阵亡、新事件、正式时间魔法、普通悔棋、分支时间线，以及 active/paused/cleared/unknown 四种状态；不写真实 data/saves。
+- `tests/test_archive.py`：21 条测试，含**隔离 fixture**：在 `.tmp/` 临时副本模拟外传/特殊编号章节（无旧式 report_html）、进行中章节、新截图（`chapter<编号>x` 目录）与 `ch<编号>x_...` 存档自动映射、新角色加入/永久阵亡、新事件、正式时间魔法、普通悔棋、分支时间线、经验日志五状态与引用完整性负向测试、active/paused/cleared/unknown 四种状态；不写真实 data/saves。
 - `docs/`：[2.1 计划](docs/upgrade_plan_2.1.md) · [2.1 报告](docs/upgrade_report_2.1.md) · [长期规范](docs/AGENT_WORKFLOW.md) · [信息边界](docs/INFORMATION_BOUNDARY.md) · [数据字典](docs/data_schema.md)。
 - 旧版手工主页：`archive/handcrafted_index_through_ch13.html`（原文保留）；旧恢复手册：`archive/session_resume_through_ch13.md`（原文保留，旧命令勿执行）；`memory/characters.md`、`game_progress.md` 保留历史原文+横幅；`memory/WORKING.md` 改为动态入口，不再写死状态。
 - 日常发布：`python tools/release.py`（默认不 push）；或按 [长期规范](docs/AGENT_WORKFLOW.md) 手动执行。

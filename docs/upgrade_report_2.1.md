@@ -92,7 +92,7 @@
 修改：
 - `tools/archive.py`（动态校验 + sync-metrics + 截图/存档映射）
 - `tools/build_archive.py`（2.1 动态生成器 + 角色/日记/图表/检索/文档链接）
-- `tests/test_archive.py`（20 条：真实数据一致性 + 隔离 fixture）
+- `tests/test_archive.py`（20 条：真实数据一致性 + 隔离 fixture；2.1.1 后为 21 条）
 - `README.md`、`docs/AGENT_WORKFLOW.md`、`docs/data_schema.md`、`memory/session_resume.md`、`memory/WORKING.md`、`.gitignore`
 - `data/characters.json`、`current_state.json`、`events.jsonl`、`time_magic.json`、`metrics.json`、`manifest.json`、`screenshots.json`、`saves_index.json`
 - `assets/archive.css`（2.1 样式）、根页面与 15 章档案等生成物
@@ -107,7 +107,7 @@ tools/archive.py sync-metrics → chapters_cleared=14, in_progress=1, losses=1, 
 tools/release.py              → 6/6 全部通过；Pipeline passed（未 push）
 tools/archive.py validate-data → checks 7413, errors [], warnings [], PASSED
 tools/archive.py validate-site → checks 3188, pages_expected 33, pages_in_manifest 71, errors [], PASSED
-python -m unittest discover -s tests → Ran 20 tests ... OK
+python -m unittest discover -s tests → Ran 20 tests ... OK（2.1.1 后：21 tests OK；详见 [patch_2.1.1.md](patch_2.1.1.md)）
 ```
 
 ### 动态测试（隔离 fixture，不写正式 data/saves）
