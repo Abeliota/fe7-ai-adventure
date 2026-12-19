@@ -258,7 +258,7 @@
       "trigger_event_id": "tm-ch14-02",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
-      "summary_zh": "第三次实际线：全员11存活推进至Turn12中途；回载起点重排（无阵亡不计正式）后巴特尔击破(20,7)、多尔克斯+疾清掉(21,6)、罗文击破(17,1)，红方10→7（HUD Left7）；近身威胁全清；巴特尔HP6、多尔克斯HP14、马库斯HP12、罗文HP22/29仍背蕾贝卡。",
+      "summary_zh": "第三次实际线：Turn12清掉近身三敌后推进至Turn13；敌方阶段马库斯HP24→20、塞拉HP17→8；Turn13马库斯攻击(14,3)HP1未命中并受伤至HP16，塞拉HP8撤到(18,2)。全员11存活，敌7（HUD Left7），巴特尔HP6、多尔克斯HP14。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }

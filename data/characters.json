@@ -106,10 +106,30 @@
       ],
       "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
       "current_status": "active",
-      "status_note_zh": "Turn12 起点：Lv3 HP12/32 EXP23，位于(14,2)；Turn11敌方阶段再受6伤，需后撤/治疗。",
+      "status_note_zh": "Turn13 中途：Lv3 HP16/32 EXP27，位于(14,2)，已行动；对(14,3)HP1海盗未命中并受4反击伤；需优先保护/治疗。",
       "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
       "development_zh": "Lv3 HP27/32 EXP10；高等级圣骑士继续承担清场与护卫；Turn3 击杀弓箭手。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 13,
+          "label_zh": "第14章 Turn13 中途（HP16/32，EXP27，未命中后）",
+          "hp": 16,
+          "max_hp": 32,
+          "level": 3,
+          "exp": 27,
+          "pos": [
+            14,
+            2
+          ],
+          "equipment": [
+            "Steel lance",
+            "Steel sword"
+          ],
+          "source": "mGBA实时游玩：Turn13中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T05:41:26+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 12,
@@ -534,7 +554,7 @@
       ],
       "biography_zh": "费雷的豪爽战士；斧系高伤，Lv3，血厚。",
       "current_status": "active",
-      "status_note_zh": "Turn12 中途：Lv3 HP6/30 EXP86，位于(21,7)，已行动；Iron axe 击破(20,7)HP8海盗后，近身威胁清除，暂安全。",
+      "status_note_zh": "Turn13 中途：Lv3 HP6/30 EXP86，位于(21,7)，未行动；Turn12已亲手击破(20,7)HP8海盗，目前近身无敌。",
       "ai_evaluation_zh": "Ch12 因站位过深阵亡回档，被罗文 Rescue 救回；斧系输出在 Ch14 的骑兵/枪兵面前有相克价值。",
       "development_zh": "Lv3 HP6/30 EXP51；Turn11敌方阶段被两海盗重创（HP24→6）。虽然EXP增到51，但必须避免继续在前线单独承伤。",
       "snapshots": [
@@ -821,10 +841,29 @@
       ],
       "biography_zh": "琳篇加入的修女，性格活泼；治疗是队伍的命脉。",
       "current_status": "active",
-      "status_note_zh": "Turn12 中途：Lv1 HP17/17 EXP69，位于(19,1)，已行动；第三次成功Heal（本次把罗文补到29/29）。",
+      "status_note_zh": "Turn13 中途：Lv1 HP8/17 EXP70，位于(18,2)，已行动；被弓手打伤后从(15,2)撤到安全位置，尚未治疗本回合。",
       "ai_evaluation_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
       "development_zh": "琳篇的塞拉在最终线 Turn79 永久阵亡；艾利乌德篇的塞拉以 Lv1/17 HP 重新可操作，按篇章分开记录。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 13,
+          "label_zh": "第14章 Turn13 中途（HP8/17，撤到18,2，EXP70）",
+          "hp": 8,
+          "max_hp": 17,
+          "level": 1,
+          "exp": 70,
+          "pos": [
+            18,
+            2
+          ],
+          "equipment": [
+            "Heal"
+          ],
+          "source": "mGBA实时游玩：Turn13中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T05:41:26+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 12,
