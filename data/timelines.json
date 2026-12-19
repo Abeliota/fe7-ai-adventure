@@ -271,7 +271,7 @@
       "trigger_event_id": "tm-ch14-03",
       "rollback_turn": 13,
       "rollback_checkpoint": "saves/states/ch14_28_t13_start.sav",
-      "summary_zh": "第四次实际线：Turn19马库斯前出(6,7)；敌方阶段Boss HP28→15、Lahus HP21被反杀，马库斯HP29→15 EXP45；敌3→2（HUD Left2）；全员11存活进入Turn20，仅余Boss(6,8)HP15与(9,14)HP18。",
+      "summary_zh": "第四次实际线：Turn20马库斯Steel lance命中击破Boss艾利克（HP15→0），晋升Lv4 HP15/33 EXP20；红方2→1（HUD Left1），全员11存活；仅剩(9,14)HP18。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }
