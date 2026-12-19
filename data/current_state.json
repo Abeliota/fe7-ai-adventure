@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T065944-ch14t20bosskill",
-  "updated_at": "2026-12-20T06:59:44+08:00",
-  "observed_at": "2026-12-20T06:59:44+08:00",
+  "id": "state-2026-12-20T070950-ch14t21start",
+  "updated_at": "2026-12-20T07:09:50+08:00",
+  "observed_at": "2026-12-20T07:09:50+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · Turn20 中途（Boss艾利克已击破！敌仅剩1，HUD Left1；马库斯晋升Lv4 HP15/33 EXP20），等待继续",
+  "status_label": "暂停游玩 · Turn21 起点（Boss已击破；敌仅1 在(9,14)HP18，HUD Left1；全员11存活），等待继续",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch14_43_t20_bosskill.sav",
+  "source": "mGBA live observation + saves/states/ch14_44_t21_start.sav",
   "chapter_id": "ch14",
   "chapter_title_zh": "第14章 蠢动者们",
   "story": "艾利乌德篇",
-  "turn": 20,
-  "phase": "player_phase_mid_turn",
+  "turn": 21,
+  "phase": "player_phase_start",
   "objective_zh": "敌全灭（击败所有敌方单位）",
-  "progress_zh": "Turn20：马库斯在(6,7)HP15/32以 Steel lance攻击相邻Boss艾利克(6,8)HP15：预测 Marcus Mt16/Hit62 vs Boss HP15/Mt12/Hit69；实际命中，造成16伤害，Boss HP15→0，Boss被击破！马库斯升级 Lv3→Lv4，HP上限32→33，HP15/33，EXP45→20；已行动。红方2→1，HUD Left1。当前敌仅剩(9,14)HP18。全员11存活；马库斯位于(6,7)已行动HP15/33 Lv4 EXP20；其余10人未行动。Lowen HP22/29 EXP69带蕾贝卡在(12,4)；Hector(19,1)；Serra HP17(14,3)；Bartre HP6(21,7)；Dorcas HP14(22,6)。目标仍是敌全灭：需要处理南侧(9,14)HP18，并验证Boss击破后的章节结束/剧情；尚未通关。正式时间魔法仍3/5（全局13）。",
-  "recovery_point": "saves/states/ch14_43_t20_bosskill.sav",
-  "recovery_point_description": "Turn20 中途保存的 mGBA 检查点（2026-12-20 06:59:17；马库斯已用Steel lance击破Boss艾利克，红方2→1 HUD Left1；马库斯晋升Lv4 HP15/33 EXP20位于(6,7)已行动；全员11存活；仅余(9,14)HP18）。",
-  "previous_stable_checkpoint": "saves/states/ch14_42_t20_start.sav",
+  "progress_zh": "Turn20 Boss击破后：尝试让罗文(12,4)继续南下接近(9,14)，但下移目标未成功（多次尝试后取消，Lowen仍在12,4）；未移动其他单位。结束Turn20；敌方阶段仅剩的(9,14)HP18未移动/未攻击；无伤害。进入Turn21，全员11存活，敌1（HUD Left1）：(9,14)HP18。Turn21全员可行动；马库斯已行动状态已重置为未行动（Lv4 HP15/33 EXP20在6,7）；Lowen HP22/29 EXP69带蕾贝卡在12,4；Hector(19,1)；Serra HP17(14,3)；Bartre HP6(21,7)；Dorcas HP14(22,6)。Boss艾利克已击破；第14章尚未通关：仍需击破最后(9,14)并确认章节结算。正式时间魔法仍3/5（全局13）。",
+  "recovery_point": "saves/states/ch14_44_t21_start.sav",
+  "recovery_point_description": "Turn21 起点保存的 mGBA 检查点（2026-12-20 07:09:31；全员11存活；Boss已击破，敌1在(9,14)HP18，HUD Left1；马库斯Lv4 HP15/33 EXP20在(6,7)；Lowen HP22/29 EXP69带蕾贝卡在(12,4)）。",
+  "previous_stable_checkpoint": "saves/states/ch14_43_t20_bosskill.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -44,7 +44,7 @@
       "max_hp": 33,
       "level": 4,
       "exp": 20,
-      "acted": true
+      "acted": false
     },
     {
       "character_id": "lowen",
@@ -174,29 +174,30 @@
     ]
   ],
   "next_actions_zh": [
-    "从 recovery_point 恢复（Turn20中途；Boss已击破，敌仅剩1；马库斯已行动Lv4 HP15/33 EXP20；其余10人未行动）",
-    "向(9,14)HP18推进并击破最后敌人：Lowen(12,4)、Hector(19,1)、Guy(21,5)、Dorcas(22,6)、Bartre(21,7)等可选择接近路线；先治疗/保护马库斯。",
-    "留意Boss击破后的剧情对白/增援；若出现通关条件，需按真实画面确认后再记章节完成与后续章节。"
+    "从 recovery_point 恢复（Turn21起点；全员可行动；敌仅1 在(9,14)HP18，HUD Left1）",
+    "寻找能把单位送近(9,14)的路线：Lowen(12,4)南下；Hector(19,1)/Guy(21,5)/Dorcas(22,6)/Bartre(21,7)也可考虑从东南侧接近。",
+    "注意马库斯HP15在(6,7)，先治疗或保持安全；让塞拉治疗巴特尔HP6/多尔克斯HP14。",
+    "击破最后(9,14)HP18后确认章节通关/剧情，再记录章节完成与后续章节。"
   ],
   "uncertainties": [
-    "Turn20：马库斯 Steel lance命中Boss（预测Hit62/Mt16），Boss HP15→0被击破；马库斯晋升Lv4 HP15/33 EXP20；已行动；红方2→1（HUD Left1）。",
-    "当前仅剩(9,14)HP18；全员11存活；其余10人未行动。",
-    "马库斯HP15/33 Lv4 EXP20在(6,7)；Lowen HP22/29 EXP69带蕾贝卡在(12,4)；Hector HP20(19,1)；Serra HP17(14,3)；Bartre HP6(21,7)；Dorcas HP14(22,6)。",
-    "第14章尚未通关；需继续处理(9,14)敌人并确认击破Boss后的章节结束/剧情；正式时间魔法第14章3/5、全局13，本轮无新增。"
+    "Turn20剩余时间：尝试Lowen从(12,4)南移接近(9,14)多次未成功，取消；Lowen仍在(12,4)。其余单位未动。",
+    "Turn20敌方阶段(9,14)HP18未移动/未攻击；无伤害；Turn21起点全员11存活可行动，敌1（HUD Left1）。",
+    "马库斯Lv4 HP15/33 EXP20在(6,7)未行动；Lowen HP22/29 EXP69带蕾贝卡(12,4)；Hector HP20(19,1)；Serra HP17(14,3)；Bartre HP6(21,7)；Dorcas HP14(22,6)；Eliwood HP18(20,2)；Oswin HP28(18,3)；Guy HP16(21,5)；Matthew HP18(21,2)。",
+    "第14章尚未通关；仍需处理(9,14)HP18并确认Boss击破后的章节结束/剧情；正式时间魔法第14章3/5、全局13，本轮无新增。"
   ],
   "evidence": [
-    "saves/states/ch14_43_t20_bosskill.sav",
-    "screenshots/observations/ch14_t20_marcus_boss_forecast.png"
+    "saves/states/ch14_44_t21_start.sav",
+    "screenshots/observations/ch14_t20_lowen_range2.png"
   ],
   "notes": [
-    "2026-12-20 凌晨：Turn20马库斯Steel lance命中并击破Boss艾利克（HP15→0），晋升Lv4 HP15/33 EXP20；红方2→1（HUD Left1），仅剩(9,14)HP18；全员11存活；新恢复点ch14_43_t20_bosskill.sav；正式时间魔法仍3/5（全局13）。",
+    "2026-12-20 凌晨继续：Turn20 Boss击破后，尝试Lowen南移未成功；End Turn无敌移动/伤害，全员11存活进入Turn21，敌1（HUD Left1）在(9,14)HP18；新恢复点ch14_44_t21_start.sav；正式时间魔法仍3/5（全局13）。",
     "第14章尚未通关；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "6a7a3cc82f3d84b2f59033256b75179a0c2ec7886288574097cb1b2592211068",
+  "recovery_point_sha256": "afe80683ad92801e8e56be660c5dc1f496ea5427bf658cb6723432f20bd12e97",
   "enemy_scanned_count": 1,
   "enemy_inferred_remaining": 1,
   "enemy_hud_left_ocr": 1,
-  "enemy_count_note_zh": "HUD Left1与只读单位槽红方1一致：Boss艾利克已被马库斯击破（Boss HP15→0，红方2→1）；仅余(9,14)HP18。绿色NPC艾尔克已HP0、槽75异常值不计。",
+  "enemy_count_note_zh": "HUD Left1与只读单位槽红方1一致：Boss艾利克已在Turn20被马库斯击破；仅余(9,14)HP18。绿色NPC艾尔克已HP0、槽75异常值不计。",
   "recovery_timeline_id": "ch14-retry-03",
   "timeline_id": "ch14-retry-03"
 }

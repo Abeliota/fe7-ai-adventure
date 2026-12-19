@@ -423,7 +423,7 @@
     "title_en": "False Friends",
     "status": "in_progress",
     "objective_zh": "Defeat enemy（敌全灭）",
-    "turns": 20,
+    "turns": 21,
     "turns_source": "hud",
     "play_time": null,
     "survivors": null,
@@ -441,7 +441,7 @@
     "biggest_mistake": "Turn1 马修孤悬阵亡→回档；第一次重排疾孤悬阵亡→回档；Turn3未救下绿色NPC艾尔克；Turn5–6罗文前线HP4；Turn11巴特尔HP24被打到HP6；Turn13旧线HP8的塞拉被海盗击杀→正式回档（第14章第3次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20 继续至第14章 Turn20 中途并保存 ch14_43_t20_bosskill.sav。Boss艾利克在(6,8)HP15被马库斯Steel lance命中击破（HP15→0，Hit62/Mt16）；马库斯晋升Lv4 HP15/33 EXP20，已行动；红方2→1，HUD Left1。全员11存活，仅剩(9,14)HP18；其余10人未行动。第14章尚未通关：仍需处理最后敌人并确认Boss击破后的剧情/章节结束条件。正式时间魔法仍3/5（全局13）。未提前写入未来剧情。",
+    "notes": "2026-12-20 继续至第14章 Turn21 起点并保存 ch14_44_t21_start.sav。Boss艾利克已在Turn20被马库斯Steel lance击破；红方2→1（HUD Left1）。Turn20余下Lowen南移尝试未成功（仍在12,4），End Turn后仅剩(9,14)HP18未移动/无伤；进入Turn21全员11存活且可行动，敌1（HUD Left1）：(9,14)HP18。马库斯Lv4 HP15/33 EXP20在(6,7)；Lowen HP22/29 EXP69带蕾贝卡在(12,4)；Hector19,1；SerraHP17在14,3；BartreHP6、DorcasHP14未治疗。第14章尚未通关，仍需处理最后敌人并确认通关/剧情。正式时间魔法仍3/5（全局13）。未提前写入未来剧情。",
     "number": "14"
   }
 ]
