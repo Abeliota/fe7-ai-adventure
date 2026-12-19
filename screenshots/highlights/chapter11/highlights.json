@@ -1,0 +1,28 @@
+{
+  "chapter": "Chapter 11: Taking Leave — CLEAR (Seize gate 3,7)",
+  "result": "Turn 25 Seize gate (3,7); 6/6 alive; PLAY TIME 41:25.49; formal time magic Ch11 0/5",
+  "time_magic_used": 0,
+  "source": "real mGBA screenshots, 2026-12-19",
+  "images": [
+    {
+      "file": "ch11_01_clear_save_screen.png",
+      "turn": 25,
+      "caption": "Chapter 11 通关存档画面：Ch.11: Taking Leave，PLAY TIME 41:25.49。"
+    },
+    {
+      "file": "ch11_02_marcus_vs_groznyi.png",
+      "turn": 9,
+      "caption": "Turn 9：Marcus 在 (3,8) 对 Boss Groznyi 的攻击预测（Marcus Mt18×2 Hit95 Crit6；Boss HP25 Mt4 Hit38）。随后两击带走 Boss。"
+    },
+    {
+      "file": "ch11_03_minimap_start.png",
+      "turn": 1,
+      "caption": "Chapter 11 开局小地图：Eliwood 一行的起点、9 名 Bandit 与 Boss 所在的 gate。"
+    },
+    {
+      "file": "ch11_04_mountain_route.png",
+      "turn": 15,
+      "caption": "Eliwood 行军途中：中央山崖阻断了直线路径，只能绕到东侧再沿上方通道走。"
+    }
+  ]
+}

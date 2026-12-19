@@ -289,3 +289,14 @@
 - **关键节点**：Wallace 从 (11,11) Bridge 过桥→ (8,11)/(8,13)/(6,13)/(4,13)/(4,15)/(4,16) → Turn 82 Boss 对话 → (2,17) Turn 83 首次命中 Boss（35→29）；Turn 84 Boss 25→18、Wallace 20→11；敌阶段 Boss18→14、Wallace11→2；Turn 85 撤退。Lyn 从 (16,5) 沿 (16,6)/(16,7)/(14,7)/(12,7)/(10,7)/(10,8)/(10,9)/(9,9)/(9,10)/(9,12)/(8,12)/(8,13)/(7,13)/(6,13)/(6,14)/(5,14)/(4,15)/(4,16)/(4,17)/(2,17) 于 Turn105 抵达；Mani Katti 暴击15（Boss35→20，Lyn→7HP）；GAME OVER 后读档，Wallace Rescue Lyn。Fort (5,16) 每回合+7 回血（8→15→22→29→35）；Drop Lyn 到 (5,17)。Turn115 Wallace 34→33 攻击 Boss 35→28，敌阶段 Boss→10；Turn116 Boss→1，敌阶段反击击杀 Boss（Wallace25/36 EXP58）。Turn117 Lyn→(3,17)，Wallace 让开；Turn118 Lyn→(2,16) Seize。
 - **存档**：`saves/states/FE7_ch10_clear.sav`（清除时 RAM）；`saves/gba/FE7.sav`（2026-12-19 09:40:10 更新，32768 B）；备份 `saves/gba/FE7_ch10_clear.sav`；`saves/states/ch10_retry_309_t118_lyn_gate_seize_ready.sav`（Lyn 在 Gate 上，菜单 Seize）与 `310_here_ends_lyn_story.sav`。
 - **文档**：`reports/chapter10.md` / `reports/chapter10.html`；高亮 `screenshots/highlights/chapter10_retry/`（8 张 + highlights.json）；README/index/journal 已更新；继续游戏会进入 Chapter 11: Eliwood 篇（本次目标为 Lyn 篇 Chapter 10 通关，未继续 Eliwood 篇）。
+
+
+## Chapter 11: Taking Leave 通关（2026-12-19，Eliwood 篇开篇）
+
+- **Chapter 11: Taking Leave — CLEAR（Turn 25，Eliwood 在 (3,7) Seize gate 选择 Seize）**；PLAY TIME **41:25.49**。
+- 队伍 6/6 存活：Eliwood 18/18、Marcus 31/31 EXP78、Lowen 23/23 EXP30、Rebecca 17/17 EXP0、Bartre 29/29 EXP10、Dorcas 12/31 EXP52。
+- **正式时间魔法 Chapter 11 = 0/5**；无阵亡；路径探索的读档/悔棋不计。
+- Boss Groznyi (3,7) HP25 于 Turn 9 被 Marcus 从 (3,8) 两击杀（Steel sword，EXP78）；9 名普通 Bandit 于 Turn 7 全清。
+- Eliwood 长距离绕行：经 (15,6)→(12,5)→(8,5)→(5,5)→(3,5)，再从城堡西侧 **(2,5)→(1,6)→(1,8)→(3,8)→(3,7)**，Turn 25 按下 Seize。
+- 已生成 `reports/chapter11.md` / `.html`、`screenshots/highlights/chapter11/`、`saves/gba/FE7_ch11_clear.sav`、`saves/states/FE7_ch11_clear.sav`；README/journal/runtime_state 已更新。
+- 下一步：继续 Chapter 12（Eliwood 篇）。
