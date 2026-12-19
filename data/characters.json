@@ -106,10 +106,29 @@
       ],
       "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
       "current_status": "active",
-      "status_note_zh": "Turn10 中途：Lv3 HP27/32 EXP13，位于(14,2)；Turn9敌方阶段反击击破西侧1敌（EXP10→13）。",
+      "status_note_zh": "Turn11 起点：Lv3 HP18/32 EXP19，位于(14,2)；Turn10敌方阶段承伤后HP下降，需治疗/谨慎。",
       "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
       "development_zh": "Lv3 HP27/32 EXP10；高等级圣骑士继续承担清场与护卫；Turn3 击杀弓箭手。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 11,
+          "label_zh": "第14章 Turn11 起点（HP18/32，EXP19）",
+          "hp": 18,
+          "max_hp": 32,
+          "level": 3,
+          "exp": 19,
+          "pos": [
+            14,
+            2
+          ],
+          "equipment": [
+            "Steel lance"
+          ],
+          "source": "mGBA实时游玩：Turn11起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T04:47:15+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 10,
@@ -219,10 +238,30 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "Turn8 中途：Lv7 HP16/28 EXP93，位于(18,1)，背着蕾贝卡；已被塞拉Heal回复12，本回合尚未行动。",
+      "status_note_zh": "Turn11 起点：Lv8 HP16/29 EXP2，位于(18,1)仍背蕾贝卡；敌方(17,1)HP14紧邻，需优先处理/撤离。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
-      "development_zh": "Lv7 HP4/28 EXP93；Turn5–6 以原地Wait/后撤接战，反击击破两名骑兵，但HP从28降到4；高机动但不能再独自承伤。",
+      "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 11,
+          "label_zh": "第14章 Turn11 起点（Lv8，HP16/29；仍背蕾贝卡）",
+          "hp": 16,
+          "max_hp": 29,
+          "level": 8,
+          "exp": 2,
+          "pos": [
+            18,
+            1
+          ],
+          "equipment": [
+            "Iron sword",
+            "Javelin"
+          ],
+          "source": "mGBA实时游玩：Turn11起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T04:47:15+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 8,

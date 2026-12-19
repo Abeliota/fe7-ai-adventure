@@ -423,7 +423,7 @@
     "title_en": "False Friends",
     "status": "in_progress",
     "objective_zh": "Defeat enemy（敌全灭）",
-    "turns": 10,
+    "turns": 11,
     "turns_source": "hud",
     "play_time": null,
     "survivors": null,
@@ -441,7 +441,7 @@
     "biggest_mistake": "Turn1 让马修独自留在(22,6)，被两骑兵夹击阵亡；第一次回档后让疾在(25,4) HP14 孤悬，也被两骑兵夹击阵亡；Turn3 未能在艾尔克HP8时派出塞拉/救出他，敌方阶段后艾尔克HP0（未加入）；Turn5–6 让罗文以4–12 HP在前线接战，最终虽靠反击清掉两敌但HP只剩4/28。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20 继续至第14章 Turn10 中途并保存 ch14_18_t10_mid.sav。全员11存活，罗文HP16/28仍背蕾贝卡；Turn8塞拉Heal罗文HP4→16（EXP36→47）；Turn9敌方阶段马库斯反击击破1敌（EXP10→13），红方14→13；Turn10巴特尔移到(21,7)以手斧射程2攻(21,9)海盗Miss，EXP40。正式时间魔法仍2/5；未提前写入未来剧情。",
+    "notes": "2026-12-20 继续至第14章 Turn11 起点并保存 ch14_19_t11_start.sav。全员11存活；Turn8塞拉Heal罗文HP4→16（EXP36→47）；Turn9马库斯反击击破1敌；Turn10巴特尔手斧Miss；Turn10敌方阶段红方13→11，罗文升至Lv8 HP16/29 EXP2，马库斯HP18/32 EXP19。正式时间魔法仍2/5；未提前写入未来剧情。",
     "number": "14"
   }
 ]

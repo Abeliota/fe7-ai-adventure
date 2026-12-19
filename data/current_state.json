@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T044218-ch14t10mid",
-  "updated_at": "2026-12-20T04:42:18+08:00",
-  "observed_at": "2026-12-20T04:42:18+08:00",
+  "id": "state-2026-12-20T044715-ch14t11start",
+  "updated_at": "2026-12-20T04:47:15+08:00",
+  "observed_at": "2026-12-20T04:47:15+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · Turn10 中途检查点（巴特尔手斧Miss），等待继续",
+  "status_label": "暂停游玩 · Turn11 起点检查点（敌11，罗文Lv8），等待继续",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch14_18_t10_mid.sav",
+  "source": "mGBA live observation + saves/states/ch14_19_t11_start.sav",
   "chapter_id": "ch14",
   "chapter_title_zh": "第14章 蠢动者们",
   "story": "艾利乌德篇",
-  "turn": 10,
-  "phase": "player_phase_mid_turn",
+  "turn": 11,
+  "phase": "player_phase_start",
   "objective_zh": "敌全灭（击败所有敌方单位）",
-  "progress_zh": "第10回合中途已保存。Turn8 后半结束回合；Turn9 开始后尝试接近(21,11)未达成，结束回合；Turn9 敌方阶段马库斯反击击破西侧1名敌人（EXP10→13，HP27不变，逐帧未录），红方14→13，HUD13，全员存活。Turn10：巴特尔从(21,6)下移到(21,7)，以 Handaxe（射程2）攻击(21,9)的海盗 HP21：预测 Mt13/Hit50/Crit2，实际 Miss（EXP39→40），敌HP21不变；因射程2未受反击。现巴特尔已行动位于(21,7)。敌13（HUD Left13）：近处(21,9)/(25,9) HP21海盗；西侧Boss(3,7)HP28等；南侧(9,13)/(9,14)等。其余未行动：艾利乌德、马库斯、罗文、赫克托尔、奥森、塞拉、疾、多尔克斯、马修。罗文HP16/28仍背蕾贝卡于(18,1)。第14章正式时间魔法仍2/5。",
-  "recovery_point": "saves/states/ch14_18_t10_mid.sav",
-  "recovery_point_description": "Turn10 中途保存的 mGBA 检查点（2026-12-20 04:43 左右；全员11存活，罗文HP16/28，巴特尔已行动，敌HUD Left13）。",
-  "previous_stable_checkpoint": "saves/states/ch14_16_t8_healed.sav",
+  "progress_zh": "第11回合起点已保存。Turn10 结束回合后敌方阶段：马库斯 HP27→18、EXP13→19；罗文升级至 Lv8（HP上限28→29，HP16/29，EXP93→2）；红方13→11，HUD Left11；全员11存活。逐次战斗只捕获到部分画面（Bandit→Marcus、Pirate→Marcus、Lahus→Lowen等），未逐帧确认每槽归属；按扫描差记录2敌被反击/战斗击破。Turn11起点：敌方11（Boss艾利克(3,7)HP28、西侧(17,1)HP14紧邻罗文(18,1)、罗文HP16/29仍背蕾贝卡、马库斯HP18/32）；我方全员可行动。南侧残敌(11,10)HP21、(19,8)HP21、(24,6)HP21、(9,14)HP18。正式时间魔法仍2/5。",
+  "recovery_point": "saves/states/ch14_19_t11_start.sav",
+  "recovery_point_description": "Turn11 起点保存的 mGBA 检查点（2026-12-20 04:47:01；全员11存活，罗文Lv8 HP16/29仍背蕾贝卡，马库斯HP18/32，敌HUD Left11）。",
+  "previous_stable_checkpoint": "saves/states/ch14_18_t10_mid.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -40,10 +40,10 @@
         14,
         2
       ],
-      "hp": 27,
+      "hp": 18,
       "max_hp": 32,
       "level": 3,
-      "exp": 13,
+      "exp": 19,
       "acted": false
     },
     {
@@ -54,9 +54,9 @@
         1
       ],
       "hp": 16,
-      "max_hp": 28,
-      "level": 7,
-      "exp": 93,
+      "max_hp": 29,
+      "level": 8,
+      "exp": 2,
       "acted": false
     },
     {
@@ -83,7 +83,7 @@
       "max_hp": 30,
       "level": 3,
       "exp": 40,
-      "acted": true
+      "acted": false
     },
     {
       "character_id": "hector",
@@ -164,7 +164,7 @@
       "acted": false
     }
   ],
-  "enemies_remaining": 13,
+  "enemies_remaining": 11,
   "enemy_boss": {
     "character_id": "erik",
     "name_zh": "艾利库",
@@ -186,14 +186,9 @@
       18
     ],
     [
-      9,
-      2,
+      12,
+      1,
       22
-    ],
-    [
-      11,
-      2,
-      21
     ],
     [
       4,
@@ -201,19 +196,19 @@
       22
     ],
     [
-      9,
-      13,
+      11,
+      10,
       21
-    ],
-    [
-      9,
-      5,
-      20
     ],
     [
       13,
       4,
-      21
+      20
+    ],
+    [
+      17,
+      1,
+      14
     ],
     [
       4,
@@ -221,19 +216,14 @@
       21
     ],
     [
-      21,
-      9,
+      19,
+      8,
       21
     ],
     [
-      25,
-      9,
+      24,
+      6,
       21
-    ],
-    [
-      12,
-      5,
-      20
     ],
     [
       9,
@@ -242,31 +232,30 @@
     ]
   ],
   "next_actions_zh": [
-    "从 recovery_point 恢复（Turn10 中途；巴特尔已行动；其余9人未行动）",
-    "近处(21,9)/(25,9)两名HP21海盗；巴特尔已在(21,7)，可让多尔克斯/疾/赫克托尔等夹击；注意先看预测与敌方攻击范围。",
-    "罗文HP16/28仍背蕾贝卡，可撤至后方或Drop；塞拉已HP/EXP47可再治疗一次。",
-    "西侧Boss艾利克(3,7)HP28与残敌未动；南侧(9,13)/(9,14)等仍在。"
+    "从 recovery_point 恢复（Turn11起点；全员可行动；罗文HP16/29背蕾贝卡，马库斯HP18/32）",
+    "先处理(17,1)HP14敌人（或让罗文远离）；塞拉可治疗马库斯/罗文。",
+    "西侧Boss(3,7)HP28与残敌、南侧(11,10)/(19,8)/(24,6)等仍存；查看预测后再推进。"
   ],
   "uncertainties": [
-    "Turn9 敌方阶段只读结果：红方14→13，马库斯EXP10→13、HP27/32不变；具体哪个敌人攻击了马库斯及战斗画面未逐帧确认，事件按观察到的槽位减少记录为“马库斯反击击破西侧1敌”。",
-    "巴特尔在(21,7)已行动；本回合手动操作多尔克斯移动未成功（已取消，未改变状态）；其余9人未行动。",
-    "罗文HP16/28仍背蕾贝卡于(18,1)；本章尚未通关，未来增援/奖励未知。"
+    "Turn10敌方阶段只读结果：红方13→11，马库斯HP27→18/EXP13→19，罗文升至Lv8 HP16/29 EXP2；只捕获到部分战斗画面，具体哪两名敌人被谁击破未逐帧确认。",
+    "敌方(17,1)HP14紧邻罗文(18,1)；罗文HP16/29且仍背蕾贝卡，Turn11需优先处理/撤离。",
+    "马库斯HP18/32，位于(14,2)；可治疗或后撤。",
+    "第14章尚未通关；未来增援/奖励未知。"
   ],
   "evidence": [
+    "saves/states/ch14_19_t11_start.sav",
     "saves/states/ch14_18_t10_mid.sav",
-    "saves/states/ch14_16_t8_healed.sav",
-    "screenshots/observations/ch14_t10_bartre_forecast2.png",
-    "screenshots/observations/ch14_t10_dorcas_range.png"
+    "screenshots/observations/ch14_t10_dorcas_now.png"
   ],
   "notes": [
-    "2026-12-20 凌晨继续：Turn8末→Turn9→Turn10中途；全员11存活，红方14→13，巴特尔手斧Miss；正式时间魔法仍2/5（全局12）。",
-    "ch14_18_t10_mid.sav 为中途检查点，不是通关存档；未改ROM、未用金手指。"
+    "2026-12-20 凌晨继续：Turn10敌方阶段后红方13→11，罗文升Lv8，全员11存活；正式时间魔法仍2/5（全局12）。",
+    "ch14_19_t11_start.sav 为 Turn11 起点检查点，不是通关存档；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "4f53f6af2839c1b0e0613a19bd5a1a007c3e61c241ea921e4e2ec681fda567e2",
-  "enemy_scanned_count": 13,
-  "enemy_inferred_remaining": 13,
-  "enemy_hud_left_ocr": 13,
-  "enemy_count_note_zh": "HUD Left13 与只读单位槽红方13一致（Turn9敌方阶段后少1；含Boss艾利克HP28、近处(21,9)/(25,9)海盗HP21）。绿色NPC艾尔克已HP0不计。",
+  "recovery_point_sha256": "3764d693f20e89bf7aa5a674f4457b2231fa8db60db217d093a5211b38eb61bd",
+  "enemy_scanned_count": 11,
+  "enemy_inferred_remaining": 11,
+  "enemy_hud_left_ocr": 11,
+  "enemy_count_note_zh": "HUD Left11 与只读单位槽红方11一致；含Boss艾利克(3,7)HP28与紧邻罗文西侧的(17,1)HP14敌人；绿色NPC艾尔克已HP0不计。",
   "recovery_timeline_id": "ch14-retry-02",
   "timeline_id": "ch14-retry-02"
 }
