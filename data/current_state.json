@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T051913-ch14t12safe",
-  "updated_at": "2026-12-20T05:19:13+08:00",
-  "observed_at": "2026-12-20T05:19:13+08:00",
+  "id": "state-2026-12-20T052228-ch14t12guykill",
+  "updated_at": "2026-12-20T05:22:28+08:00",
+  "observed_at": "2026-12-20T05:22:28+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · Turn12 中途（巴特尔已撤到22,7并Wait，HP6），等待继续",
+  "status_label": "暂停游玩 · Turn12 中途（疾击破(21,6)海盗，敌9；巴特尔HP6已撤到22,7），等待继续",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch14_23_t12_bartre_safe.sav",
+  "source": "mGBA live observation + saves/states/ch14_24_t12_guy_kill.sav",
   "chapter_id": "ch14",
   "chapter_title_zh": "第14章 蠢动者们",
   "story": "艾利乌德篇",
   "turn": 12,
   "phase": "player_phase_mid_turn",
   "objective_zh": "敌全灭（击败所有敌方单位）",
-  "progress_zh": "第12回合中途：巴特尔终于成功从(21,7)右移到(22,7)并 Wait；HP6/30，已行动，已不再与(21,6)HP4或(20,7)HP8海盗直接相邻。多尔克斯已从(22,6)以 Steel axe 击中(21,6)海盗至HP4，自身HP14/32、EXP20、已行动。当前敌10（HUD Left10）：(21,6)HP4、(20,7)HP8、(17,1)HP6等；马库斯HP12/32、罗文HP22/29仍背蕾贝卡。未行动：艾利乌德、马库斯、罗文、赫克托尔、奥森、塞拉、疾、马修；已行动：巴特尔、多尔克斯。正式时间魔法仍2/5。",
-  "recovery_point": "saves/states/ch14_23_t12_bartre_safe.sav",
-  "recovery_point_description": "Turn12 中途保存的 mGBA 检查点（2026-12-20 05:18 左右；巴特尔已撤到(22,7)HP6并Wait，多尔克斯(22,6)HP14已行动；敌10，HUD Left10）。",
-  "previous_stable_checkpoint": "saves/states/ch14_22_t12_mid.sav",
+  "progress_zh": "第12回合中途：疾在(21,5)以 Killing Edge 攻击相邻的(21,6)海盗HP4：预测Hit100/Crit36，实际击杀，敌HP4→0；疾EXP12→45（+33），HP16/22，已行动。HUD 10→9，红方剩9。巴特尔已从(21,7)撤到(22,7)并Wait（HP6/30，已行动）；多尔克斯(22,6)HP14/32 EXP20已行动（曾将21,6打到HP4）。当前敌方9：剩余近旁(20,7)海盗HP8仍存；另有(17,1)HP6、Boss(3,7)HP28、(12,6)HP21、(14,4)HP20等。未行动：艾利乌德、马库斯、罗文、赫克托尔、奥森、塞拉、马修（6人）；已行动：巴特尔、多尔克斯、疾。马库斯HP12/32、罗文HP22/29仍背蕾贝卡。试图让艾利乌德从20,2下到20,6未成功（已取消，状态未变）；不要结束回合前忘记(20,7)HP8可能靠近巴特尔。正式时间魔法仍2/5。",
+  "recovery_point": "saves/states/ch14_24_t12_guy_kill.sav",
+  "recovery_point_description": "Turn12 中途保存的 mGBA 检查点（2026-12-20 05:26 左右；疾击破(21,6)海盗，敌9，HUD Left9；巴特尔HP6已撤到(22,7)并行动；多尔克斯/疾已行动）。",
+  "previous_stable_checkpoint": "saves/states/ch14_23_t12_bartre_safe.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -134,8 +134,8 @@
       "hp": 16,
       "max_hp": 22,
       "level": 4,
-      "exp": 12,
-      "acted": false
+      "exp": 45,
+      "acted": true
     },
     {
       "character_id": "dorcas",
@@ -164,7 +164,7 @@
       "acted": false
     }
   ],
-  "enemies_remaining": 10,
+  "enemies_remaining": 9,
   "enemy_boss": {
     "character_id": "erik",
     "name_zh": "艾利库",
@@ -216,40 +216,37 @@
       8
     ],
     [
-      21,
-      6,
-      4
-    ],
-    [
       9,
       14,
       18
     ]
   ],
   "next_actions_zh": [
-    "从 recovery_point 恢复（Turn12中途；巴特尔/多尔克斯已行动；其余8人未行动）",
-    "让疾（21,5，HP16）或其他人处理(21,6)HP4与(20,7)HP8；或让塞拉治疗多尔克斯/罗文/马库斯。",
-    "巴特尔HP6需保持安全，不可再直接结束回合而不处理两海盗。"
+    "从 recovery_point 恢复（Turn12中途；巴特尔/多尔克斯/疾已行动；6人未行动）",
+    "处理(20,7)HP8海盗：可让塞拉给某人治疗、让赫克托尔/奥森/艾利乌德等接近夹击；也可让疾之外的人挡在21,7。",
+    "巴特尔HP6需保护；不可直接结束回合让(20,7)敌靠近。",
+    "之后处理(17,1)HP6与西侧Boss等9名敌人。"
   ],
   "uncertainties": [
-    "巴特尔已撤到(22,7)HP6并Wait，脱离了与两海盗的直接相邻；但敌(20,7)HP8与(21,6)HP4仍可在敌方阶段移动接近/攻击，仍需有人接应。",
-    "多尔克斯HP14/32已行动、位于(22,6)；马库斯HP12/32、罗文HP22/29背蕾贝卡。",
-    "未行动：艾利乌德、马库斯、罗文、赫克托尔、奥森、塞拉、疾、马修；已行动：巴特尔、多尔克斯。"
+    "红方剩9；近旁仅剩(20,7)HP8海盗，仍在巴特尔(22,7)斜距2格处；若其敌方阶段移到21,7可能威胁HP6的巴特尔；尚未处理。",
+    "已行动：巴特尔HP6/30在(22,7)、多尔克斯HP14/32在(22,6)、疾HP16/22 EXP45在(21,5)。未行动：艾利乌德、马库斯、罗文、赫克托尔、奥森、塞拉、马修。",
+    "尝试让艾利乌德下到20,6攻击未成功（已取消，状态未变）。",
+    "马库斯HP12/32、罗文HP22/29背蕾贝卡。第14章尚未通关。"
   ],
   "evidence": [
+    "saves/states/ch14_24_t12_guy_kill.sav",
     "saves/states/ch14_23_t12_bartre_safe.sav",
-    "saves/states/ch14_22_t12_mid.sav",
-    "screenshots/observations/ch14_t12_bartre_range.png"
+    "screenshots/observations/ch14_t12_guy_forecast2.png"
   ],
   "notes": [
-    "2026-12-20 凌晨继续：Turn12中途巴特尔成功撤到(22,7)并Wait（HP6）；多尔克斯HP14在(22,6)已行动；敌10；正式时间魔法仍2/5（全局12）。",
-    "ch14_23_t12_bartre_safe.sav 为中途检查点，不是通关存档；未改ROM、未用金手指。"
+    "2026-12-20 凌晨继续：Turn12疾 Killing Edge 击杀(21,6)海盗（EXP12→45），敌10→9；巴特尔已撤(22,7)HP6；多尔克斯HP14、疾HP16；正式时间魔法仍2/5（全局12）。",
+    "ch14_24_t12_guy_kill.sav为中途检查点，不是通关；未改ROM/金手指。"
   ],
-  "recovery_point_sha256": "7155f3cb66d9dfe2debd47cdd043ee2fb6b777c8f7ebd0ed787b2d18f6ce9826",
-  "enemy_scanned_count": 10,
-  "enemy_inferred_remaining": 10,
-  "enemy_hud_left_ocr": 10,
-  "enemy_count_note_zh": "HUD Left10与只读单位槽红方10一致；含Boss艾利克(3,7)HP28、(21,6)HP4与(20,7)HP8海盗、(17,1)HP6。绿色NPC艾尔克已HP0不计。",
+  "recovery_point_sha256": "7f9bfda132bac129d2351f4ca5d003f45567b2d61f23cedcd1d417b954fbcb7d",
+  "enemy_scanned_count": 9,
+  "enemy_inferred_remaining": 9,
+  "enemy_hud_left_ocr": 9,
+  "enemy_count_note_zh": "HUD Left9与只读单位槽红方9一致；含Boss艾利克(3,7)HP28、近旁唯一残敌(20,7)HP8、(17,1)HP6。绿色NPC艾尔克已HP0、槽75异常值不计。",
   "recovery_timeline_id": "ch14-retry-02",
   "timeline_id": "ch14-retry-02"
 }

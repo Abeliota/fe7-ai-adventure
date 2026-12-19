@@ -877,10 +877,29 @@
       ],
       "biography_zh": "被马修说得（Talk）后加入的剑士；持必杀之剑，Lv3。",
       "current_status": "active",
-      "status_note_zh": "Turn4 起点：Lv4 HP16/22 EXP12；Turn3 用伤药 HP6→16，已恢复至可再战；所在(21,5)。",
+      "status_note_zh": "Turn12 中途：Lv4 HP16/22 EXP45，位于(21,5)，已行动；Killing Edge 击破(21,6)HP4海盗（EXP12→45）。",
       "ai_evaluation_zh": "Ch13 T17 加入；对博伊斯必杀之剑 Mt0，说明高防重甲不是他的猎场；对一般敌人则可用必杀与速度。",
       "development_zh": "Lv4 HP16/22 EXP12；必杀之剑高爆发但 HP22 上限偏脆；Turn2 曾 HP13→6，Turn3 用伤药后回到16；先与口袋阵/治疗配合。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 12,
+          "label_zh": "第14章 Turn12 中途（击破(21,6)海盗后，EXP45）",
+          "hp": 16,
+          "max_hp": 22,
+          "level": 4,
+          "exp": 45,
+          "pos": [
+            21,
+            5
+          ],
+          "equipment": [
+            "Killing Edge"
+          ],
+          "source": "mGBA实时游玩：Turn12中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T05:22:28+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 4,
