@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T063718-ch14t17start",
-  "updated_at": "2026-12-20T06:37:18+08:00",
-  "observed_at": "2026-12-20T06:37:18+08:00",
+  "id": "state-2026-12-20T064116-ch14t18start",
+  "updated_at": "2026-12-20T06:41:16+08:00",
+  "observed_at": "2026-12-20T06:41:16+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · Turn17 起点（Lowen已到12,4、Marcus到11,2西进；全员11存活；敌5，HUD Left5）",
+  "status_label": "暂停游玩 · Turn18 起点（赫克托尔已前移到19,1；全员11存活；敌5，HUD Left5）",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch14_38_t17_start.sav",
+  "source": "mGBA live observation + saves/states/ch14_39_t18_start.sav",
   "chapter_id": "ch14",
   "chapter_title_zh": "第14章 蠢动者们",
   "story": "艾利乌德篇",
-  "turn": 17,
+  "turn": 18,
   "phase": "player_phase_start",
   "objective_zh": "敌全灭（击败所有敌方单位）",
-  "progress_zh": "Turn16：① 检查多尔克斯物品栏（Steel axe18、Energy ring1，无伤药），选择Wait，HP14/32未治疗、已行动；② 尝试让塞拉向(18,4)接近治疗，但路径不可达，取消选择、未移动（保留HP17、EXP82在14,3，未行动）；③ 罗文带蕾贝卡从(15,4)左移3格到(12,4)并Wait，HP22/29、EXP69，已行动；④ 马库斯从(14,2)左移到(11,2)并Wait，HP32/32、EXP29，已行动；⑤ 结束Turn16；敌方阶段剩余5敌未接近、无伤害。进入Turn17，全员11存活，敌5（HUD Left5）：Boss(3,7)HP28、(3,4)HP18、(4,6)HP22、(4,8)HP21、(9,14)HP18。Turn17全员可行动；Lowen(12,4)与Marcus(11,2)已向西推进；巴特尔HP6、多尔克斯HP14尚未治疗；塞拉HP17在(14,3)。正式时间魔法仍3/5（全局13）。",
-  "recovery_point": "saves/states/ch14_38_t17_start.sav",
-  "recovery_point_description": "Turn17 起点保存的 mGBA 检查点（2026-12-20 06:36:57；全员11存活，敌5，HUD Left5；Lowen HP22/29 EXP69带蕾贝卡在(12,4)，Marcus HP32/32在(11,2)，塞拉HP17在(14,3)；巴特尔HP6、多尔克斯HP14未治疗）。",
-  "previous_stable_checkpoint": "saves/states/ch14_37_t16_start.sav",
+  "progress_zh": "Turn17：① 尝试让罗文从(12,4)左移，目标(10,4)/(11,4)均不可达（森林/地形阻挡），已取消选择、状态未变（HP22/29 EXP69仍背蕾贝卡在12,4）；② 赫克托尔从(23,1)左移4格到(19,1)（House地形附近）并Wait，HP20/20 EXP89，已行动；③ 结束Turn17；敌方阶段5敌未接近、无伤害。进入Turn18，全员11存活，敌5（HUD Left5）：Boss(3,7)HP28、(3,4)HP18、(4,6)HP22、(4,8)HP21、(9,14)HP18。Turn18全员可行动；Hector(19,1)、Marcus(11,2)、Lowen(12,4)带蕾贝卡在前；塞拉HP17在(14,3)；巴特尔HP6(21,7)、多尔克斯HP14(22,6)未治疗。正式时间魔法仍3/5（全局13）。",
+  "recovery_point": "saves/states/ch14_39_t18_start.sav",
+  "recovery_point_description": "Turn18 起点保存的 mGBA 检查点（2026-12-20 06:40:57；全员11存活，敌5，HUD Left5；Hector HP20在(19,1)；Lowen HP22/29 EXP69带蕾贝卡在(12,4)；Marcus HP32在(11,2)；塞拉HP17在(14,3)；巴特尔HP6、多尔克斯HP14未治疗）。",
+  "previous_stable_checkpoint": "saves/states/ch14_38_t17_start.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -89,7 +89,7 @@
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "pos": [
-        23,
+        19,
         1
       ],
       "hp": 20,
@@ -202,28 +202,27 @@
     ]
   ],
   "next_actions_zh": [
-    "从 recovery_point 恢复（Turn17起点；全员可行动；敌5，HUD Left5；Lowen12,4、Marcus11,2在西侧）",
-    "优先让巴特尔HP6、多尔克斯HP14获得治疗：塞拉需继续向东南移动；或他们保持安全等待。",
-    "继续向西推进：Marcus(11,2)与Lowen(12,4)已在前；其余人跟进；目标Boss(3,7)HP28与(3,4)/(4,6)/(4,8)/(9,14)。",
-    "注意敌方攻击范围与可能的增援；不要冒进。"
+    "从 recovery_point 恢复（Turn18起点；全员可行动；敌5，HUD Left5）",
+    "让Marcus/Hector/Lowen寻找绕过森林/地形的进攻路线；西侧Boss(3,7)HP28与(3,4)/(4,6)/(4,8)；南侧(9,14)HP18。",
+    "优先治疗巴特尔HP6、多尔克斯HP14；塞拉HP17需继续向东南移动。",
+    "注意敌方增援/攻击范围，不要冒进。"
   ],
   "uncertainties": [
-    "Turn16：多尔克斯无伤药（Steel axe18、Energy ring1）仅Wait HP14；塞拉尝试去(18,4)不可达，未行动（HP17、EXP82在14,3）；Lowen移动(15,4)→(12,4)并Wait；Marcus(14,2)→(11,2)并Wait。",
-    "Turn16敌方阶段5敌均未接近、无伤害；Turn17起点全员11存活且可行动，敌5（HUD Left5）。",
-    "Lowen HP22/29 EXP69带蕾贝卡在(12,4)，Marcus HP32/32 EXP29在(11,2)，Eliwood HP18(20,2)，Hector HP20(23,1)，Oswin HP28(18,3)，Guy HP16(21,5)，Matthew HP18(21,2)。",
-    "塞拉HP17/17 EXP82在(14,3)，巴特尔HP6/30 EXP86在(21,7)，多尔克斯HP14/32 EXP20在(22,6)，均未治疗/未行动。",
+    "Turn17：Lowen尝试从(12,4)左移不可达（已取消，未变）；Hector从(23,1)→(19,1)并Wait，HP20/20 EXP89已行动。",
+    "Turn17敌方阶段5敌未接近、无伤害；Turn18起点全员11存活且可行动，敌5（HUD Left5）。",
+    "Hector HP20(19,1)，Marcus HP32/32 EXP29(11,2)，Lowen HP22/29 EXP69带蕾贝卡(12,4)，Eliwood HP18(20,2)，Oswin HP28(18,3)，Guy HP16(21,5)，Matthew HP18(21,2)。",
+    "Serra HP17/17 EXP82(14,3)，Bartre HP6/30 EXP86(21,7)，Dorcas HP14/32 EXP20(22,6)仍未治疗。",
     "第14章尚未通关；正式时间魔法第14章3/5、全局13，本轮无新增。"
   ],
   "evidence": [
-    "saves/states/ch14_38_t17_start.sav",
-    "saves/states/ch14_37_t16_start.sav",
-    "screenshots/observations/ch14_t16_dorcas_items.png"
+    "saves/states/ch14_39_t18_start.sav",
+    "saves/states/ch14_38_t17_start.sav"
   ],
   "notes": [
-    "2026-12-20 凌晨继续：Turn16 Lowen移到12,4、Marcus移到11,2并Wait，多尔克斯无伤药Wait，塞拉未动；敌方阶段无伤，全员11存活进入Turn17，敌5；新恢复点ch14_38_t17_start.sav；正式时间魔法仍3/5（全局13）。",
+    "2026-12-20 凌晨继续：Turn17 Lowen左移不可达未动，Hector前移到(19,1)并Wait；敌方阶段无伤，全员11存活进入Turn18，敌5；新恢复点ch14_39_t18_start.sav；正式时间魔法仍3/5（全局13）。",
     "第14章尚未通关；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "a39026188e2ab6b4f4f7f4d3fb8baacad8bfcd08d14216648dbbb342b909b935",
+  "recovery_point_sha256": "2d8130aa911d22d12080be2ddb164d6eba869073b3cd8f6a2a58a96d908904f0",
   "enemy_scanned_count": 5,
   "enemy_inferred_remaining": 5,
   "enemy_hud_left_ocr": 5,

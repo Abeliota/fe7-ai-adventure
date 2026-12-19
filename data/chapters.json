@@ -423,7 +423,7 @@
     "title_en": "False Friends",
     "status": "in_progress",
     "objective_zh": "Defeat enemy（敌全灭）",
-    "turns": 17,
+    "turns": 18,
     "turns_source": "hud",
     "play_time": null,
     "survivors": null,
@@ -441,7 +441,7 @@
     "biggest_mistake": "Turn1 马修孤悬阵亡→回档；第一次重排疾孤悬阵亡→回档；Turn3未救下绿色NPC艾尔克；Turn5–6罗文前线HP4；Turn11巴特尔HP24被打到HP6；Turn13旧线（ch14-retry-02）让HP8的塞拉站在(18,2)未自疗、未先清(14,3)HP1海盗，结束回合后被海盗击杀→正式回档（第14章第3次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20 继续至第14章 Turn17 起点并保存 ch14_38_t17_start.sav。Turn16：多尔克斯无伤药仅Wait（HP14）；塞拉尝试去(18,4)不可达未动；Lowen带蕾贝卡(15,4)→(12,4) Wait、Marcus(14,2)→(11,2) Wait；End Turn后无敌接近，全员11存活进入Turn17，敌5（HUD Left5）：Boss(3,7)HP28、(3,4)HP18、(4,6)HP22、(4,8)HP21、(9,14)HP18。Turn17全员可行动；Lowen HP22/29 EXP69在12,4，Marcus HP32/32在11,2；塞拉HP17在14,3、巴特尔HP6在21,7、多尔克斯HP14在22,6尚未治疗。正式时间魔法仍3/5（全局13）。未提前写入未来剧情。",
+    "notes": "2026-12-20 继续至第14章 Turn18 起点并保存 ch14_39_t18_start.sav。Turn17：Lowen自(12,4)左移不可达（取消未动）；Hector(23,1)→(19,1)并Wait；End Turn后无敌接近，全员11存活进入Turn18，敌5（HUD Left5）：Boss(3,7)HP28、(3,4)HP18、(4,6)HP22、(4,8)HP21、(9,14)HP18。Turn18全员可行动；Hector19,1、Marcus11,2、Lowen22/29 EXP69带蕾贝卡12,4；塞拉HP17在14,3、巴特尔HP6在21,7、多尔克斯HP14在22,6未治疗。正式时间魔法仍3/5（全局13）。未提前写入未来剧情。",
     "number": "14"
   }
 ]
