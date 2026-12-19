@@ -200,10 +200,30 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "Turn7 起点：Lv7 HP4/28 EXP93；在(18,2)背着蕾贝卡，HP极危，必须优先治疗/撤离。",
+      "status_note_zh": "Turn8 中途：Lv7 HP4/28 EXP93，位于(18,1)，仍背着蕾贝卡；未行动；塞拉已可接近治疗。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv7 HP4/28 EXP93；Turn5–6 以原地Wait/后撤接战，反击击破两名骑兵，但HP从28降到4；高机动但不能再独自承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 8,
+          "label_zh": "第14章 Turn8 中途（后撤到(18,1)，等待塞拉治疗）",
+          "hp": 4,
+          "max_hp": 28,
+          "level": 7,
+          "exp": 93,
+          "pos": [
+            18,
+            1
+          ],
+          "equipment": [
+            "Iron sword",
+            "Javelin"
+          ],
+          "source": "mGBA实时游玩：Turn8 中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T04:30:44+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 7,
@@ -525,7 +545,7 @@
       ],
       "biography_zh": "奥斯迪亚的重甲骑士；本局 Lv9，高防御的前排。",
       "current_status": "active",
-      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "status_note_zh": "Turn8 中途：Lv9 HP28/28 EXP27，已从(20,1)移到(18,2)让路，等待塞拉治疗罗文后重新布防。",
       "ai_evaluation_zh": "高等级重甲，适合卡位与吸收伤害；因 EXP 价值低，优先让低等级角色收头。",
       "development_zh": "Lv9；对骑兵的枪兵有威胁，注意不要堵住低等级角色输出路径。",
       "snapshots": [
