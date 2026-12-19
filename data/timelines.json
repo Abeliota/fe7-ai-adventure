@@ -271,7 +271,7 @@
       "trigger_event_id": "tm-ch14-03",
       "rollback_turn": 13,
       "rollback_checkpoint": "saves/states/ch14_28_t13_start.sav",
-      "summary_zh": "第四次实际线：Turn17 Hector前出到(19,1)，Lowen在(12,4)受地形阻挡；敌方阶段无伤，全员11存活进入Turn18，敌5（HUD Left5）。",
+      "summary_zh": "第四次实际线：Turn18马库斯前出到(6,2)，敌方阶段反击击杀(3,4)Lahus与(4,6)两敌（HP29/32 EXP35）；红方5→3（HUD Left3）；全员11存活进入Turn19，敌3：Boss(3,7)HP28、(4,8)HP21、(9,14)HP18。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }
