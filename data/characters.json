@@ -17,10 +17,30 @@
       ],
       "biography_zh": "费雷侯爵艾尔巴特之子，为寻找失踪的父亲踏上旅程；队伍的核心与压制点。",
       "current_status": "active",
-      "status_note_zh": "当前在队，第14章第1回合尚未行动。",
+      "status_note_zh": "Turn13 中途：Lv1 HP18/18 EXP0，位于(18,1)，已行动；从(20,2)前移到(18,1)支援。",
       "ai_evaluation_zh": "低等级但必须保命；用细剑对骑兵/重甲特效创造补刀机会。",
       "development_zh": "还在成长期；与马库斯、罗文等老骑士的等级差明显，后续要让他多拿安全 EXP，不能只当移动的压制点。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 13,
+          "label_zh": "第14章 Turn13 中途（前移到(18,1)，已行动）",
+          "hp": 18,
+          "max_hp": 18,
+          "level": 1,
+          "exp": 0,
+          "pos": [
+            18,
+            1
+          ],
+          "equipment": [
+            "Rapier",
+            "Iron sword"
+          ],
+          "source": "mGBA实时游玩：Turn13中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T06:06:16+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 1,
