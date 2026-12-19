@@ -258,7 +258,7 @@
       "trigger_event_id": "tm-ch14-02",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
-      "summary_zh": "第三次实际线：两次正式时间魔法后全员11存活推进至Turn11起点；Turn8塞拉Heal罗文4→16；Turn10敌方阶段红方13→11，罗文升Lv8 HP16/29，马库斯HP18/32；敌11。",
+      "summary_zh": "第三次实际线：两次正式时间魔法后全员11存活推进至Turn11中途；Turn11罗文攻(17,1)敌至HP6、被反击到13，塞拉Heal回25/29（EXP58）；敌11，罗文/塞拉已行动。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }

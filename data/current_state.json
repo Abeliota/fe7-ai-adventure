@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T044715-ch14t11start",
-  "updated_at": "2026-12-20T04:47:15+08:00",
-  "observed_at": "2026-12-20T04:47:15+08:00",
+  "id": "state-2026-12-20T045223-ch14t11mid",
+  "updated_at": "2026-12-20T04:52:23+08:00",
+  "observed_at": "2026-12-20T04:52:23+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · Turn11 起点检查点（敌11，罗文Lv8），等待继续",
+  "status_label": "暂停游玩 · Turn11 中途（罗文HP25/29，已行动），等待继续",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch14_19_t11_start.sav",
+  "source": "mGBA live observation + saves/states/ch14_20_t11_mid.sav",
   "chapter_id": "ch14",
   "chapter_title_zh": "第14章 蠢动者们",
   "story": "艾利乌德篇",
   "turn": 11,
-  "phase": "player_phase_start",
+  "phase": "player_phase_mid_turn",
   "objective_zh": "敌全灭（击败所有敌方单位）",
-  "progress_zh": "第11回合起点已保存。Turn10 结束回合后敌方阶段：马库斯 HP27→18、EXP13→19；罗文升级至 Lv8（HP上限28→29，HP16/29，EXP93→2）；红方13→11，HUD Left11；全员11存活。逐次战斗只捕获到部分画面（Bandit→Marcus、Pirate→Marcus、Lahus→Lowen等），未逐帧确认每槽归属；按扫描差记录2敌被反击/战斗击破。Turn11起点：敌方11（Boss艾利克(3,7)HP28、西侧(17,1)HP14紧邻罗文(18,1)、罗文HP16/29仍背蕾贝卡、马库斯HP18/32）；我方全员可行动。南侧残敌(11,10)HP21、(19,8)HP21、(24,6)HP21、(9,14)HP18。正式时间魔法仍2/5。",
-  "recovery_point": "saves/states/ch14_19_t11_start.sav",
-  "recovery_point_description": "Turn11 起点保存的 mGBA 检查点（2026-12-20 04:47:01；全员11存活，罗文Lv8 HP16/29仍背蕾贝卡，马库斯HP18/32，敌HUD Left11）。",
-  "previous_stable_checkpoint": "saves/states/ch14_18_t10_mid.sav",
+  "progress_zh": "第11回合中途已保存。罗文在(18,1)以 Iron sword 攻击紧邻的(17,1) Lahus Iron lance 敌人（HP14）：预测 Lowen Mt8/Hit73、敌 Mt3/Hit86；实际命中，敌HP14→6，敌反击 Lowen HP16→13，EXP2→10。塞拉在(19,1)对罗文施放 Heal：HP13→25/29（+12），塞拉EXP47→58，已行动。罗文已行动，仍位于(18,1)背蕾贝卡。尚未击杀(17,1)HP6敌人；敌11（HUD Left11），其余未行动：艾利乌德、马库斯、巴特尔、赫克托尔、奥森、疾、多尔克斯、马修。马库斯HP18/32位于(14,2)。正式时间魔法仍2/5。",
+  "recovery_point": "saves/states/ch14_20_t11_mid.sav",
+  "recovery_point_description": "Turn11 中途保存的 mGBA 检查点（2026-12-20 04:52 左右；全员11存活，罗文HP25/29已行动仍背蕾贝卡，塞拉已行动EXP58，敌HUD Left11）。",
+  "previous_stable_checkpoint": "saves/states/ch14_19_t11_start.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -53,11 +53,11 @@
         18,
         1
       ],
-      "hp": 16,
+      "hp": 25,
       "max_hp": 29,
       "level": 8,
-      "exp": 2,
-      "acted": false
+      "exp": 10,
+      "acted": true
     },
     {
       "character_id": "rebecca",
@@ -121,8 +121,8 @@
       "hp": 17,
       "max_hp": 17,
       "level": 1,
-      "exp": 47,
-      "acted": false
+      "exp": 58,
+      "acted": true
     },
     {
       "character_id": "guy",
@@ -208,7 +208,7 @@
     [
       17,
       1,
-      14
+      6
     ],
     [
       4,
@@ -232,30 +232,30 @@
     ]
   ],
   "next_actions_zh": [
-    "从 recovery_point 恢复（Turn11起点；全员可行动；罗文HP16/29背蕾贝卡，马库斯HP18/32）",
-    "先处理(17,1)HP14敌人（或让罗文远离）；塞拉可治疗马库斯/罗文。",
-    "西侧Boss(3,7)HP28与残敌、南侧(11,10)/(19,8)/(24,6)等仍存；查看预测后再推进。"
+    "从 recovery_point 恢复（Turn11 中途；罗文/塞拉已行动；其余8人未行动）",
+    "用奥森/马库斯/艾利乌德等补刀(17,1) HP6敌人，或结束回合让罗文反击收尾；同时保护HP25/29的罗文与HP18/32的马库斯。",
+    "可让塞拉下回合治疗马库斯；西北与南侧残敌仍在（10名之外加Boss）。"
   ],
   "uncertainties": [
-    "Turn10敌方阶段只读结果：红方13→11，马库斯HP27→18/EXP13→19，罗文升至Lv8 HP16/29 EXP2；只捕获到部分战斗画面，具体哪两名敌人被谁击破未逐帧确认。",
-    "敌方(17,1)HP14紧邻罗文(18,1)；罗文HP16/29且仍背蕾贝卡，Turn11需优先处理/撤离。",
-    "马库斯HP18/32，位于(14,2)；可治疗或后撤。",
+    "敌方(17,1) HP6尚未击破；罗文已行动、HP25/29，若本回合结束，该敌可能再攻击罗文（敌Mt3），罗文可反击8。",
+    "马库斯HP18/32位于(14,2)，靠近(12,1)HP22、(13,4)HP20等敌；本回合尚未行动/治疗。",
+    "其余未行动：艾利乌德、马库斯、巴特尔、赫克托尔、奥森、疾、多尔克斯、马修。",
     "第14章尚未通关；未来增援/奖励未知。"
   ],
   "evidence": [
+    "saves/states/ch14_20_t11_mid.sav",
     "saves/states/ch14_19_t11_start.sav",
-    "saves/states/ch14_18_t10_mid.sav",
-    "screenshots/observations/ch14_t10_dorcas_now.png"
+    "screenshots/observations/ch14_t11_lowen_forecast.png"
   ],
   "notes": [
-    "2026-12-20 凌晨继续：Turn10敌方阶段后红方13→11，罗文升Lv8，全员11存活；正式时间魔法仍2/5（全局12）。",
-    "ch14_19_t11_start.sav 为 Turn11 起点检查点，不是通关存档；未改ROM、未用金手指。"
+    "2026-12-20 凌晨继续：Turn11中途罗文攻(17,1)至HP6、塞拉Heal罗文13→25（Serra EXP58）；全员11存活，敌11；正式时间魔法仍2/5（全局12）。",
+    "ch14_20_t11_mid.sav 为中途检查点，不是通关存档；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "3764d693f20e89bf7aa5a674f4457b2231fa8db60db217d093a5211b38eb61bd",
+  "recovery_point_sha256": "3ce1669353e73c4e4078b6c682551888c35dad74d589b89950fb010b91ff1bfd",
   "enemy_scanned_count": 11,
   "enemy_inferred_remaining": 11,
   "enemy_hud_left_ocr": 11,
-  "enemy_count_note_zh": "HUD Left11 与只读单位槽红方11一致；含Boss艾利克(3,7)HP28与紧邻罗文西侧的(17,1)HP14敌人；绿色NPC艾尔克已HP0不计。",
+  "enemy_count_note_zh": "HUD Left11 与只读单位槽红方11一致；西侧紧邻罗文的(17,1)敌人已从HP14削到HP6；含Boss艾利克(3,7)HP28。绿色NPC艾尔克已HP0不计。",
   "recovery_timeline_id": "ch14-retry-02",
   "timeline_id": "ch14-retry-02"
 }

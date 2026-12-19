@@ -238,10 +238,30 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "Turn11 起点：Lv8 HP16/29 EXP2，位于(18,1)仍背蕾贝卡；敌方(17,1)HP14紧邻，需优先处理/撤离。",
+      "status_note_zh": "Turn11 中途：Lv8 HP25/29 EXP10，位于(18,1)仍背蕾贝卡，已行动；曾攻(17,1)敌至HP6。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 11,
+          "label_zh": "第14章 Turn11 中途（Heal后HP25/29，攻击后EXP10）",
+          "hp": 25,
+          "max_hp": 29,
+          "level": 8,
+          "exp": 10,
+          "pos": [
+            18,
+            1
+          ],
+          "equipment": [
+            "Iron sword",
+            "Javelin"
+          ],
+          "source": "mGBA实时游玩：Turn11 中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T04:52:23+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 11,
@@ -702,10 +722,29 @@
       ],
       "biography_zh": "琳篇加入的修女，性格活泼；治疗是队伍的命脉。",
       "current_status": "active",
-      "status_note_zh": "Turn8 中途：Lv1 HP17/17 EXP47；从(22,1)走到(19,1)，对罗文施放Heal（HP4→16），已行动。",
+      "status_note_zh": "Turn11 中途：Lv1 HP17/17 EXP58，位于(19,1)；连续两次Heal（Turn8、Turn11）后已行动。",
       "ai_evaluation_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
       "development_zh": "琳篇的塞拉在最终线 Turn79 永久阵亡；艾利乌德篇的塞拉以 Lv1/17 HP 重新可操作，按篇章分开记录。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 11,
+          "label_zh": "第14章 Turn11 中途（第二次Heal罗文后，EXP58）",
+          "hp": 17,
+          "max_hp": 17,
+          "level": 1,
+          "exp": 58,
+          "pos": [
+            19,
+            1
+          ],
+          "equipment": [
+            "Heal"
+          ],
+          "source": "mGBA实时游玩：Turn11 中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T04:52:23+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 8,
