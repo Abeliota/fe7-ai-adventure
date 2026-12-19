@@ -728,10 +728,29 @@
       ],
       "biography_zh": "奥斯迪亚侯爵之弟，艾利乌德的挚友；持专用斧沃夫拜尔（对重甲/骑兵特效）。",
       "current_status": "active",
-      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "status_note_zh": "Turn13 中途：Lv2 HP20/20 EXP89，位于(20,1)，已行动；从左翼前移3格到House地形等待。",
       "ai_evaluation_zh": "Ch13 的破局 MVP：在(2,11)用沃夫拜尔两次命中，把 HP27/Def13 的博伊斯打到 1；之后靠罗文 Rescue 活下来。",
       "development_zh": "低等级但关键；Lv2→3 近在眼前。需要养成先回血再上前、保留伤药的习惯。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 13,
+          "label_zh": "第14章 Turn13 中途（前移到(20,1)，已行动）",
+          "hp": 20,
+          "max_hp": 20,
+          "level": 2,
+          "exp": 89,
+          "pos": [
+            20,
+            1
+          ],
+          "equipment": [
+            "Wolf Beil"
+          ],
+          "source": "mGBA实时游玩：Turn13中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T05:56:50+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 1,

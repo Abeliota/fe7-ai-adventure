@@ -258,7 +258,7 @@
       "trigger_event_id": "tm-ch14-02",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
-      "summary_zh": "第三次实际线：Turn13中途；马库斯HP16已行动（对14,3 HP1未命中），塞拉HP8撤到(18,2)，罗文带蕾贝卡机动到(16,4) Iron sword命中(15,4)弓手HP20→8（EXP44）。全员11存活，敌7。",
+      "summary_zh": "第三次实际线：Turn13中途；罗文带蕾贝卡到(16,4) Iron sword命中(15,4)弓手HP20→8（EXP44），马库斯HP16、塞拉HP8撤到(18,2)，赫克托尔前移到(20,1)。全员11存活，敌7；尝试疾/奥斯温/艾利乌德接近弓手未成功。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }
