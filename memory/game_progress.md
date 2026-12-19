@@ -274,3 +274,18 @@
 - **存档**：`saves/gba/FE7.sav`（32768 字节，2026-12-18 19:02:52）；备份 `saves/gba/FE7_ch9_retry_clear.sav`；准备界面 `saves/states/ch9_retry_74_ch10_prep.sav`；关键状态：`ch9_retry_69_t23_lyn_healed.sav`、`ch9_retry_71_t24_start.sav`、`ch9_retry_72_t24_lyn_1714.sav`、`ch9_retry_73_t25_start.sav`。
 - **文档**：`reports/chapter9.md` / `reports/chapter9.html`；`screenshots/highlights/chapter9_retry/`（9 图 + highlights.json）；journal 追加 23:15 通关条目。
 - **当前章节**：**Chapter 10: The Distant Plains — 准备界面**（13/13 出击位；尚未配置出击）。
+
+
+## Chapter 10 通关（2026-12-19，Lyn 篇终章）
+
+- **Chapter 10: The Distant Plains — CLEAR（Turn 118，Seize gate (2,16)）**；PLAY TIME **28:59.08**；结算界面 `Ch.10: The Distant Plains`；通关后出现 “Here ends Lyn's story.” 与存档询问。
+- **12/13 存活**：Serra 在 Turn 79 敌方阶段被 Flux 击杀（HP0，flags 0500）；其余 12 人均存活。Wallace 最终 25/36 EXP58；Lyn 7/23 EXP44。
+- **正式时间魔法（仅阵亡回档）Chapter 10 = 4/5**：
+  - #1 Lucius Turn13 阵亡 → 读回 `ch10_retry_30_t13_lyn102.sav`；
+  - #2 Serra Turn71d 被 Flux 击杀 → 读回 `ch10_retry_151_turn63b_start.sav`；
+  - #3 Lyn Turn105 被 Boss 击杀（GAME OVER）→ 读回 `ch10_retry_277_t105_lyn_crit_boss20.sav`；
+  - #4 Wallace Turn107 被 Boss Javelin 击杀 → 读回 `ch10_retry_282_t107_start.sav`。
+  - 其余菜单误触/不可达移动/预防性回退均属悔棋，不计入。
+- **关键节点**：Wallace 从 (11,11) Bridge 过桥→ (8,11)/(8,13)/(6,13)/(4,13)/(4,15)/(4,16) → Turn 82 Boss 对话 → (2,17) Turn 83 首次命中 Boss（35→29）；Turn 84 Boss 25→18、Wallace 20→11；敌阶段 Boss18→14、Wallace11→2；Turn 85 撤退。Lyn 从 (16,5) 沿 (16,6)/(16,7)/(14,7)/(12,7)/(10,7)/(10,8)/(10,9)/(9,9)/(9,10)/(9,12)/(8,12)/(8,13)/(7,13)/(6,13)/(6,14)/(5,14)/(4,15)/(4,16)/(4,17)/(2,17) 于 Turn105 抵达；Mani Katti 暴击15（Boss35→20，Lyn→7HP）；GAME OVER 后读档，Wallace Rescue Lyn。Fort (5,16) 每回合+7 回血（8→15→22→29→35）；Drop Lyn 到 (5,17)。Turn115 Wallace 34→33 攻击 Boss 35→28，敌阶段 Boss→10；Turn116 Boss→1，敌阶段反击击杀 Boss（Wallace25/36 EXP58）。Turn117 Lyn→(3,17)，Wallace 让开；Turn118 Lyn→(2,16) Seize。
+- **存档**：`saves/states/FE7_ch10_clear.sav`（清除时 RAM）；`saves/gba/FE7.sav`（2026-12-19 09:40:10 更新，32768 B）；备份 `saves/gba/FE7_ch10_clear.sav`；`saves/states/ch10_retry_309_t118_lyn_gate_seize_ready.sav`（Lyn 在 Gate 上，菜单 Seize）与 `310_here_ends_lyn_story.sav`。
+- **文档**：`reports/chapter10.md` / `reports/chapter10.html`；高亮 `screenshots/highlights/chapter10_retry/`（8 张 + highlights.json）；README/index/journal 已更新；继续游戏会进入 Chapter 11: Eliwood 篇（本次目标为 Lyn 篇 Chapter 10 通关，未继续 Eliwood 篇）。

@@ -203,3 +203,11 @@
 - 真实存档：`saves/gba/FE7.sav`（2026-12-18 02:11:17，32768 B）；副本 `saves/gba/FE7_ch8_clear.sav`；下一章准备画面：`saves/states/ch9_01_preparations.sav`（Chapter 9: A Grim Reunion，目标 Seize gate）。
 - 过关时存活：Lyn HP6/20、Sain HP9/22、Florina HP18/18、Wil HP22/22、Dorcas HP30/31、Erk HP1/18、Serra HP7/17、Rath HP3/26；Kent 阵亡（Turn 2 被两名 Cavalier 集火）。
 - 相关文件：`reports/chapter8.md`、`reports/chapter8.html`、`screenshots/highlights/chapter8/`（8 图 + highlights.json）、`journal/2026-12-18.md`。
+
+
+## Chapter 10 通关观测（2026-12-19）
+
+- 高亮目录：`screenshots/highlights/chapter10_retry/`（8 张，带 `highlights.json`）
+- 关键通关证据：`ch10r_07_here_ends_lyn_story.png`（“Here ends Lyn's story.”）、`ch10r_08_clear_save_screen.png`（Ch.10 The Distant Plains，PLAY TIME 28:59.08）
+- 关键战斗预测：`ch10r_04_lyn_vs_boss_t105.png`、`ch10r_05_wallace_vs_boss_t115.png`
+- 其他过程截图：`screenshots/observations/ch10_retry_*.png`（约 80 张）与关键存档 `saves/states/ch10_retry_*.sav`

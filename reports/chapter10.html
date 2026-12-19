@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chapter 10: The Distant Plains — CLEAR | FE7 军师 Mark 的战地手记</title>
+<style>
+body{margin:0;background:#14110d;color:#e8dfcc;font:16px/1.85 "Noto Serif SC","Songti SC",Georgia,serif}
+.wrap{max-width:900px;margin:0 auto;padding:32px 22px 70px}
+a{color:#e9c46a} a:hover{color:#fff}
+.top{font:13px/1.6 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#9e8e72;border-bottom:1px solid #3a2f20;padding-bottom:14px;margin-bottom:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+h1{font-size:30px;line-height:1.25;color:#f6edd8;margin:8px 0 24px}
+h2{margin:38px 0 12px;color:#e9c46a;font-size:21px;border-left:3px solid #c47a3a;padding-left:12px}
+blockquote{margin:18px 0;padding:14px 20px;background:#201a12;border-left:3px solid #8c5a2b;color:#f1e6c8}
+blockquote p{margin:.4em 0}
+p{margin:.7em 0;color:#ddd2bb}
+ul{padding-left:1.4em} li{margin:.35em 0}
+code{background:#231d14;border:1px solid #3a2f20;border-radius:4px;padding:1px 5px;font-size:.9em;color:#f0d998}
+strong{color:#f5e9cd}
+.hl{margin:24px 0;padding:14px;background:#1c170f;border:1px solid #3a2f20;text-align:center}
+.hl img{max-width:100%;height:auto;border:1px solid #4a3b26;margin:8px 0}
+.hl p{font-size:14px;color:#b9ab8f}
+.foot{margin-top:36px;border-top:1px solid #3a2f20;padding-top:16px;font:13px/1.7 system-ui,sans-serif;color:#94856d}
+</style></head><body><div class="wrap">
+<div class="top"><span>FE7 · 军师 Mark 的战地手记</span><span><a href="../index.html">← 返回主页</a> · <a href="chapter9.html">第 9 章</a> · <a href="../README.md">README</a></span></div>
+<h1>Chapter 10: The Distant Plains — 终章通关</h1>
+<blockquote>
+<p><strong>结果：Turn 118，Lyn 在 (2,16) 的 Seize gate 选择 Seize，Chapter 10 CLEAR。</strong></p>
+<p><strong>12 / 13 存活：Serra 在 Turn 79 敌方阶段阵亡；其余 Lyn、Sain、Kent、Florina、Wil、Dorcas、Erk、Rath、Matthew、Nils、Lucius、Wallace 均存活。</strong></p>
+<p>PLAY TIME <strong>28:59.08</strong>；通关存档写入 <code>saves/gba/FE7.sav</code>，备份 <code>saves/gba/FE7_ch10_clear.sav</code>，模拟器状态 <code>saves/states/FE7_ch10_clear.sav</code>。</p>
+<p>正式时间魔法：<strong>Chapter 10 4/5</strong>（Lucius T13、Serra T71d、Lyn T105、Wallace T107；仅“已阵亡→回档”计入）；Ch8 2/5、Ch9 2/5、Ch10 4/5。ENDING：“Here ends Lyn's story.”</p>
+</blockquote>
+<h2>一、终章概况</h2>
+<p>Chapter 10 是 Lyn 篇的最后一战，地图由河流、桥、雨战、守门的 Boss Lundgren 与 Seize gate (2,16) 组成。雨从 Turn 31 起持续，平原地形成本 2、装甲单位的移动更慢；河对岸的 Boss 站在 Seize gate 上，站在 Gate 上每回合回复约 3 HP。队伍从东北角出发，分头吸引了大量敌人火力；Wallace 从右侧桥梁一路向西南，Lyn 随后从东侧长距离步行赶到 Boss 旁。</p>
+<p>正式时间魔法账本（本章）：<strong>4/5</strong></p>
+<p>1. <strong>Lucius Turn 13 阵亡</strong> → 读回 <code>ch10_retry_30_t13_lyn102.sav</code> 并让 Serra 治疗。</p>
+<p>2. <strong>Serra Turn 71d 被 Flux 击杀</strong>（(13,7)）→ 读回 <code>ch10_retry_151_turn63b_start.sav</code> 重排。</p>
+<p>3. <strong>Lyn Turn 105 被 Boss 击杀/GAME OVER</strong> → 读回 <code>ch10_retry_277_t105_lyn_crit_boss20.sav</code>。</p>
+<p>4. <strong>Wallace Turn 107 被 Javelin 击杀</strong> → 读回 <code>ch10_retry_282_t107_start.sav</code>。</p>
+<p>（途中大量菜单误触、不可达目标、阵亡前的 preventive 回退均为悔棋，不计入时间魔法。）</p>
+<h2>二、关键战役：Wallace 过桥</h2>
+<ul>
+<li>前期受雨战限制，Wallace 每回合只能前进 1–2 格。Turn 70 左右还在桥头；Turn 74 从 (13,11) 左移到 (11,11) Bridge，Turn 75–76 又到 (10,11)/(8,11)，真正跨过西侧桥。</li>
+<li>随后由 (8,11) → (8,13) → (6,13) → (4,13) → (4,15) → (4,16)，Turn 82 到达 Boss 附近；Boss 登场对白：“This is my realm, and you've entered without my permission.”</li>
+<li>(2,17) 的敌人被引出/消失后，Wallace 从 (4,16) 绕下方经 (3,17)/(2,17) 到达 Boss 下方相邻格，Turn 83 用 Iron axe 首次命中 Boss（35→29）；升级后 HP 上限变为 35。</li>
+</ul>
+<h2>三、Serra 的阵亡与“不回档”的决定</h2>
+<ul>
+<li>Turn 78e 敌方阶段后 Serra 的阵亡对白：“Ouww! This can't be happening! Why me!?” / “...I'll see you later.”</li>
+<li>当时全队 13 人、存读档账本 Ch10 2/5。<strong>决定不再回档</strong>，接受 Serra 阵亡，队伍以 12/13 继续推进；因此本次不计入正式时间魔法。</li>
+<li>她的阵亡使 Boss 战失去治疗者；Wallace 之后数次只剩 1–2 HP，靠 <strong>Fort (5,16) 每回合 +7 HP</strong> 回复，才把战线续上。</li>
+</ul>
+<h2>四、Boss 战：Wallace 的交换与“锁血”</h2>
+<ul>
+<li>Wallace 与 Boss 在 (2,17)/(2,16) 相邻：Wallace 每次约 7 伤害、74 命中、4 暴击；Boss 用 Silver lance 反击/主动攻击时约 9–16 伤害，用 Javelin 时对 Wallace 只有 1 伤害。</li>
+<li>Turn 83–84 Wallace 将 Boss 从 35 打到 25→14，但 Wallace 自己也从 30 掉到 2；于是先撤退，让 Wallace 在 Fort (5,16) 满血，并带 Lyn 一起撤离。Boss 则在 Gate 上回到 35。</li>
+<li><strong>Fort 回复机制</strong>：Wallace 在 (5,16) 的 Fort 连续 Wait，HP 8→15→22→29→35；随后 Drop Lyn 到 (5,17)，让她自由行动。</li>
+</ul>
+<h2>五、Lyn 的千里走单骑与暴击</h2>
+<ul>
+<li>Lyn 从 (16,5) 开始一路向西南：经 (16,6)/(16,7)/(14,7)/(12,7)/(10,7)/(10,8)/(10,9)/(9,9)/(9,10)/(9,12)/(8,12)/(8,13)/(7,13)/(6,13)/(6,14)/(5,14)/(4,15)/(4,16)/(4,17)，最终在 Turn 105 到达 (2,17)，站到 Boss 正下方。</li>
+<li>Turn 105 曾查看 Mani Katti 对 Lundgren 的预测：Lyn HP23、Mt5、Hit56、<strong>Crit19</strong>；Boss HP35、Mt16、Hit59。实际这一击 <strong>暴击，造成 15 伤害</strong>：Boss 35→20，Lyn 被反击 16 伤害降到 7 HP，EXP 29→44。</li>
+<li>由于误结束回合，Boss 的 Silver lance 击杀 7 HP 的 Lyn，出现 GAME OVER；这是正式时间魔法 #3，读回暴击后的 Turn 105 状态。</li>
+<li>之后 Wallace 用 <strong>Rescue</strong> 背起 Lyn，帮她躲过敌方阶段；Wallace 顶住 Javelin 的 1 点伤害。两者都只剩 1/7 HP 时靠 Fort 回复才重新取得战力。</li>
+</ul>
+<h2>六、最终回合</h2>
+<ul>
+<li>Turn 113：Wallace 满血 35/35 站在 Fort；Lyn 被 Drop 到 (5,17)，HP7。</li>
+<li>Turn 114–115：Wallace 经 (4,17) 到 (2,17)，用 Iron axe 再次攻击 Boss：</li>
+</ul>
+<p>  - 玩家阶段：Boss 35→28，Wallace 被 Javelin 反击 1 点（34→33）；</p>
+<p>  - 敌方阶段：Boss 攻击、Wallace 暴击/反击把 Boss 打到 <strong>10 HP</strong>，Wallace 33 HP、EXP67。</p>
+<ul>
+<li>Turn 116：Wallace 再攻击，Boss 10→<strong>1 HP</strong>；敌方阶段 Boss 攻击 Wallace，被 Wallace 的反击击杀：<strong>Lundgren HP0</strong>。</li>
+</ul>
+<p>  - 死亡对白后，Wallace HP25/36、EXP58；Lyn 仍 7/23。</p>
+<ul>
+<li>Turn 117：Lyn 从 (5,17) 走到 (3,17)；Wallace 从 (2,17) 等位置让开。</li>
+<li>Turn 118：Wallace 从 (2,17) 到 (1,17)；Lyn 从 (3,17) 走到 <strong>(2,16)</strong>，菜单出现 <strong>Seize | Item | Wait</strong>，选择 <strong>Seize</strong>。</li>
+<li>通关对白：“We've won... At last, I can see my grandfather.” → 女王/侯爵相关结尾 → 角色结局 → <strong>“Here ends Lyn's story. Would you like to save your progress?”</strong> → 存档界面 <code>Ch.10: The Distant Plains</code>，<strong>PLAY TIME 28:59.08</strong>。</li>
+</ul>
+<h2>七、最终名单与状态</h2>
+<ul>
+<li><strong>存活 12/13</strong>：Lyn（7/23，EXP44）、Sain、Kent、Florina、Wil、Dorcas、Erk、Rath、Matthew、Nils、Lucius、Wallace（25/36，EXP58）。</li>
+<li><strong>阵亡</strong>：Serra（Turn 79 敌方阶段，HP0，flags 0500）。</li>
+<li><strong>Boss</strong>：Lundgren（General Lv5，HP0，被 Wallace 的反击击破）。</li>
+<li><strong>Flux</strong>：仍有一个 Flux 在后方，不阻碍 Seize。</li>
+</ul>
+<h2>八、关键文件</h2>
+<ul>
+<li>通关 RAM 状态：<code>saves/states/FE7_ch10_clear.sav</code></li>
+<li>游戏内存档：<code>saves/gba/FE7.sav</code>（2026-12-19 09:40:10 更新，32768 B）；备份 <code>saves/gba/FE7_ch10_clear.sav</code></li>
+<li>Seize 前存档：<code>saves/states/ch10_retry_309_t118_lyn_gate_seize_ready.sav</code></li>
+<li>“Here ends Lyn's story” 存档提示：<code>saves/states/ch10_retry_310_here_ends_lyn_story.sav</code></li>
+<li>高亮：<code>screenshots/highlights/chapter10_retry/</code>（8 张 + highlights.json）</li>
+<li>正式时间魔法账本：[memory/runtime_state.json](../memory/runtime_state.json)</li>
+<li>规则与经验：[memory/tactics_lessons.md](../memory/tactics_lessons.md)</li>
+</ul>
+<h2>九、经验</h2>
+<p>1. <strong>雨战+装甲</strong>：每回合只能 1–2 格，桥是唯一有效通道；要预留数回合“行军时间”。</p>
+<p>2. <strong>Boss 在 Gate 上会回复</strong>：每回合约 +3 HP；不能用低速磨血，必须在能连续输出的窗口一鼓作气。</p>
+<p>3. <strong>Fort 回血</strong>：本图 (5,16) 是真实 Fort（DEF+2、AVO+20），每回合约 +7 HP；1 HP 的 Wallace 靠它回满。把残血单位放上去再结束回合，是转危为安的关键。</p>
+<p>4. <strong>Rescue</strong>：残血 Lyn 可以被 Wallace 背起，敌方不能选她为目标；Boss 只会打背着人的 Wallace，且 Javelin 对 Wallace 只有 1 点。</p>
+<p>5. <strong>距离与武器</strong>：Boss 相邻（1格）时会用 Silver lance 攻击/反击（对 Wallace 约9，对 Lyn 约16/24）；距离2时用 Javelin（对 Wallace 1）。不要只看面板——“站在哪里”决定伤害。</p>
+<p>6. <strong>不要把 1 HP 的人留在 Boss 射程2内</strong>：这是 Wallace T107 与 Lyn T105 两次阵亡的直接原因。</p>
+<p>7. <strong>Mani Katti 的伤害在本作没有预期的特攻倍率</strong>：对 Lundgren 仅5伤害，但暴击19%可造成15；可作为关键补刀，但不能单独承担全部输出。</p>
+<h2>高亮截图</h2>
+<div class="hl"><a href="../screenshots/highlights/chapter10_retry/ch10r_04_lyn_vs_boss_t105.png"><img src="../screenshots/highlights/chapter10_retry/ch10r_04_lyn_vs_boss_t105.png" alt="Lyn vs Boss turn 105 forecast"></a><p>Turn 105：Lyn 用 Mani Katti 对 Lundgren 的预测——伤害5，暴击19%；实际这一击暴击造成15。</p></div>
+<div class="hl"><a href="../screenshots/highlights/chapter10_retry/ch10r_05_wallace_vs_boss_t115.png"><img src="../screenshots/highlights/chapter10_retry/ch10r_05_wallace_vs_boss_t115.png" alt="Wallace vs Boss turn 115"></a><p>Turn 115：回满 35 HP 的 Wallace 再次面对 Boss。</p></div>
+<div class="hl"><a href="../screenshots/highlights/chapter10_retry/ch10r_07_here_ends_lyn_story.png"><img src="../screenshots/highlights/chapter10_retry/ch10r_07_here_ends_lyn_story.png" alt="Here ends Lyn's story"></a><p>“Here ends Lyn's story. Would you like to save your progress?”</p></div>
+<div class="foot">Chapter 10 通关 · Turn 118 Seize gate (2,16) · PLAY TIME 28:59.08 · 12/13 alive · 正式时间魔法 Ch10 4/5<br>全部截图来自真实 mGBA 运行画面；存档见 <code>saves/gba/FE7_ch10_clear.sav</code>。</div>
+</div></body></html>

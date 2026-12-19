@@ -212,3 +212,15 @@
 - 魔法：Lucius（Light，可双击）或 Erk（Fire）可对 Boss 做远程 chip；但注意 Javelin 反击与必杀。
 - 让 Lyn 击杀 Boss 在剧情上有意义但难度高：她通常被 Silver lance 秒杀；更稳的是 Wallace 击杀 Boss，再由 Lyn 站上 (2,16) Seize。
 - 我方实际位置 Turn43：Wallace(15,8)22/34、Lyn(16,6)19/23、Serra(16,4)17/18；Boss 在左下 (2,16)，Flux 法师在 (15,12)，(9,10)18，(2,17)19。
+
+
+## Chapter 10 终章（2026-12-19 通关）最终教训
+
+- **Gate 回复**：Boss 站在 Seize gate 上每回合约 +3 HP；低伤害磨血会被回满，必须在窗口期连续输出。
+- **Fort 回复**：本图 (5,16) 是 Fort（DEF+2 AVO+20），每回合约 +7 HP。Wallace 1 HP 上去 Wait：1→8→15→22→29→35（满）。残血脱战后上 Fort 是本章唯一可靠治疗。
+- **距离决定 Boss 武器**：Boss 相邻（1格）主动/反击用 Silver lance（对 Wallace 9，对 Lyn 16–24）；距离2用 Javelin（对 Wallace 只有 1）。把 Wallace 放2格处可以安全吃 Javelin；不要以 1 HP 留在其射程2内结束回合（Wallace T107 死因）。
+- **Rescue 保 Lyn**：Wallace 在 (3,17) Rescue (2,17) 的 7 HP Lyn；背着时敌方不能选 Lyn，Boss 只打 Wallace，Javelin 1 伤害；之后 Drop 到 (5,17)。
+- **不要把1 HP的人留在射程内**：Lyn T105 与 Wallace T107 均因误结束回合阵亡（Ch10 正式时间魔法 #3/#4）。
+- **Mani Katti 对 Lundgren**：普通伤害仅5，暴击19%可打15（实测暴击一次：35→20，Lyn 23→7）；Iron sword 对 Boss 伤害0（不要装备）。可作为补刀但不能单挑。
+- **雨战与桥**：Turn31 起下雨，平原消耗2、装甲更慢；必须在桥头排队推进，预留数回合行军时间。
+- **Seize 是唯一胜利条件**：击败 Lundgren 后仍需 Lyn 亲自走上 (2,16) 选 Seize；本章 Lyn 从 (16,5) 一路走到 (2,17)/(2,16)，最终 Turn118 通关。

@@ -1,0 +1,48 @@
+{
+  "chapter": "Chapter 10: The Distant Plains — CLEAR (Seize gate 2,16)",
+  "result": "Turn 118 Seize gate; 12/13 alive (Serra died Turn 79); PLAY TIME 28:59.08; formal time magic Ch10 4/5 (Lucius T13, Serra T71d, Lyn T105, Wallace T107)",
+  "time_magic_used": 4,
+  "source": "real mGBA screenshots, 2026-12-19",
+  "images": [
+    {
+      "file": "ch10r_01_map_t42.png",
+      "turn": 42,
+      "caption": "Chapter 10 小地图（Turn 42）：河流、桥与左下方 Boss Lundgren 所在的 Seize gate。"
+    },
+    {
+      "file": "ch10r_02_wallace_bridge_t70.png",
+      "turn": 70,
+      "caption": "Turn 70：Wallace 向桥头推进；雨战中地形移动消耗上升。"
+    },
+    {
+      "file": "ch10r_03_wallace_vs_boss_t83.png",
+      "turn": 83,
+      "caption": "Turn 83：Wallace（Iron axe）对 Boss Lundgren（Javelin）的首次攻击预测：Wallace Mt6 Hit72，Boss HP35 Mt1 Hit58。"
+    },
+    {
+      "file": "ch10r_04_lyn_vs_boss_t105.png",
+      "turn": 105,
+      "caption": "Turn 105：Lyn 用 Mani Katti 对 Lundgren 的预测：Lyn HP23 Mt5 Hit56 Crit19；Boss HP35 Mt16 Hit59。随后这一击暴击，造成15伤害。"
+    },
+    {
+      "file": "ch10r_05_wallace_vs_boss_t115.png",
+      "turn": 115,
+      "caption": "Turn 115：回满血后的 Wallace 再次面对 Boss：Boss HP35 Mt1 Hit58，Wallace HP34 Mt7 Hit74 Crit4。"
+    },
+    {
+      "file": "ch10r_06_after_seize.png",
+      "turn": 118,
+      "caption": "Chapter 10 通关：Lyn 在 (2,16) 的 Seize gate 选择 Seize 后，进入 “We've won... At last, I can see my grandfather.” 对话。"
+    },
+    {
+      "file": "ch10r_07_here_ends_lyn_story.png",
+      "turn": 118,
+      "caption": "“Here ends Lyn's story. Would you like to save your progress?” —— Lyn 篇终章通关确认。"
+    },
+    {
+      "file": "ch10r_08_clear_save_screen.png",
+      "turn": 118,
+      "caption": "通关存档界面：Ch.10: The Distant Plains，PLAY TIME 28:59.08。"
+    }
+  ]
+}
