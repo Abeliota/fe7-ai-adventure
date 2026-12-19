@@ -106,10 +106,29 @@
       ],
       "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
       "current_status": "active",
-      "status_note_zh": "Turn4 起点：Lv3 HP27/32 EXP10；Turn2 敌方阶段升至 Lv3，Turn3 在(13,3)击杀(13,4)弓箭手。",
+      "status_note_zh": "Turn10 中途：Lv3 HP27/32 EXP13，位于(14,2)；Turn9敌方阶段反击击破西侧1敌（EXP10→13）。",
       "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
       "development_zh": "Lv3 HP27/32 EXP10；高等级圣骑士继续承担清场与护卫；Turn3 击杀弓箭手。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 10,
+          "label_zh": "第14章 Turn10 中途（反击击破西侧1敌后 EXP13）",
+          "hp": 27,
+          "max_hp": 32,
+          "level": 3,
+          "exp": 13,
+          "pos": [
+            14,
+            2
+          ],
+          "equipment": [
+            "Steel lance"
+          ],
+          "source": "mGBA实时游玩：Turn10 中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T04:42:18+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 4,
@@ -417,10 +436,30 @@
       ],
       "biography_zh": "费雷的豪爽战士；斧系高伤，Lv3，血厚。",
       "current_status": "active",
-      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "status_note_zh": "Turn10 中途：Lv3 HP24/30 EXP40，位于(21,7)，已行动；手斧射程2攻(21,9)海盗Miss。",
       "ai_evaluation_zh": "Ch12 因站位过深阵亡回档，被罗文 Rescue 救回；斧系输出在 Ch14 的骑兵/枪兵面前有相克价值。",
       "development_zh": "仍 Lv3；需要让他多参与实际击杀，而不是全程站桩。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 10,
+          "label_zh": "第14章 Turn10 中途（手斧Miss后）",
+          "hp": 24,
+          "max_hp": 30,
+          "level": 3,
+          "exp": 40,
+          "pos": [
+            21,
+            7
+          ],
+          "equipment": [
+            "Handaxe",
+            "Iron axe"
+          ],
+          "source": "mGBA实时游玩：Turn10 中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T04:42:18+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 1,
