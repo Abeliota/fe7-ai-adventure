@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T043044-ch14t8mid",
-  "updated_at": "2026-12-20T04:30:44+08:00",
-  "observed_at": "2026-12-20T04:30:44+08:00",
+  "id": "state-2026-12-20T043453-ch14t8healed",
+  "updated_at": "2026-12-20T04:34:53+08:00",
+  "observed_at": "2026-12-20T04:34:53+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · Turn8 中途检查点（塞拉尚未治疗罗文），等待继续",
+  "status_label": "暂停游玩 · Turn8 中途（罗文已治疗至HP16），等待继续",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch14_15_t8_mid.sav",
+  "source": "mGBA live observation + saves/states/ch14_16_t8_healed.sav",
   "chapter_id": "ch14",
   "chapter_title_zh": "第14章 蠢动者们",
   "story": "艾利乌德篇",
   "turn": 8,
   "phase": "player_phase_mid_turn",
   "objective_zh": "敌全灭（击败所有敌方单位）",
-  "progress_zh": "第8回合中途已保存。Turn7 中罗文从(18,2)移到(18,1)（HP4/28，仍背蕾贝卡）；End Turn 后敌方阶段无战斗，全员存活；Turn8 开始后奥森从(20,1)移到(18,2)并 Wait，为塞拉让开(20,1)-(19,1)路线。塞拉仍在(22,1)、HP17/17，尚未移动/治疗；罗文仍在(18,1) HP4/28 且本回合未行动。其余未行动：艾利乌德、马库斯、罗文、巴特尔、赫克托尔、塞拉、疾、多尔克斯、马修（奥森已行动）。敌方14（HUD Left14）：西侧(3,7)Boss等与南侧(21,13)/(27,12)/(10,13)/(8,14)/(9,14)推进，尚未进入接触。第14章正式时间魔法仍2/5。",
-  "recovery_point": "saves/states/ch14_15_t8_mid.sav",
-  "recovery_point_description": "Turn8 中途保存的 mGBA 检查点（2026-12-20 04:41 左右；全员11存活，罗文HP4/28，奥森已让路到(18,2)，塞拉尚未治疗）。",
-  "previous_stable_checkpoint": "saves/states/ch14_14_t7_start.sav",
+  "progress_zh": "第8回合中途，罗文已完成治疗：塞拉从(22,1)左移3格到(19,1)，对相邻的罗文使用 Heal，罗文 HP4/28→16/28（+12），塞拉 EXP36→47，已行动。此前奥森已从(20,1)移到(18,2)并Wait（已行动）。罗文仍在(18,1)背着蕾贝卡，本回合未行动；其余未行动：艾利乌德、马库斯、罗文、巴特尔、赫克托尔、疾、多尔克斯、马修。敌方14（HUD Left14）：西侧Boss(3,7)等与南侧(21,13)/(27,12)/(10,13)/(8,14)/(9,14)压近，当前尚未接触。第14章正式时间魔法仍2/5。",
+  "recovery_point": "saves/states/ch14_16_t8_healed.sav",
+  "recovery_point_description": "Turn8 中途治疗后的 mGBA 检查点（2026-12-20 04:34:41；全员11存活，罗文HP16/28，奥森/塞拉已行动）。",
+  "previous_stable_checkpoint": "saves/states/ch14_15_t8_mid.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -53,7 +53,7 @@
         18,
         1
       ],
-      "hp": 4,
+      "hp": 16,
       "max_hp": 28,
       "level": 7,
       "exp": 93,
@@ -115,14 +115,14 @@
       "character_id": "serra",
       "name_zh": "塞拉",
       "pos": [
-        22,
+        19,
         1
       ],
       "hp": 17,
       "max_hp": 17,
       "level": 1,
-      "exp": 36,
-      "acted": false
+      "exp": 47,
+      "acted": true
     },
     {
       "character_id": "guy",
@@ -247,32 +247,30 @@
     ]
   ],
   "next_actions_zh": [
-    "从 data/current_state.json 的 recovery_point 恢复（Turn8 中途；奥森已行动；罗文/塞拉等未行动）",
-    "让塞拉从(22,1)左移3步到(19,1)（路径21,1→20,1→19,1均已清空），对相邻(18,1)的罗文使用 Heal；然后再用其余单位布防。",
-    "罗文 HP4，本回合未行动；也可在塞拉治疗前保持原地，不要进入敌方近战范围。",
-    "南侧(21,13)/(27,12)等敌接近；西侧Boss等也在推进。治疗后再看危险范围。"
+    "从 data/current_state.json 的 recovery_point 恢复（Turn8 中途，罗文HP16；奥森/塞拉已行动）",
+    "下一步可让罗文撤到安全处或Drop蕾贝卡；其余未行动：艾利乌德、马库斯、罗文、巴特尔、赫克托尔、疾、多尔克斯、马修。",
+    "南侧(21,13)/(27,12)等敌接近；西侧Boss等也在推进。布防时先看危险范围与战斗预测。"
   ],
   "uncertainties": [
-    "罗文 HP4/28，仍背着蕾贝卡，位于(18,1)，Turn8尚未行动；必须优先由塞拉治疗或撤到安全处。",
-    "塞拉位于(22,1)，到(19,1)的路线(21,1)-(20,1)已清空；本回合仍可移动5格并使用Heal（Heal基础回复约10+，具体数值以游戏为准）。",
-    "本章未通关；敌方增援后续与Boss战未知，不预填。",
-    "艾尔克仍为已HP0绿色NPC（未加入）；不追溯补救。"
+    "罗文 HP16/28 已获治疗，但仍背蕾贝卡、位于(18,1)，Turn8尚未行动；应尽早撤到安全处或放下蕾贝卡。",
+    "塞拉在(19,1)，已行动；EXP47。治疗杖耐久与剩余治疗次数未逐项核对（本次成功Heal回复12）。",
+    "本章未通关；后续增援与Boss战未知，不预填。"
   ],
   "evidence": [
+    "saves/states/ch14_16_t8_healed.sav",
     "saves/states/ch14_15_t8_mid.sav",
-    "saves/states/ch14_14_t7_start.sav",
-    "screenshots/observations/ch14_t8_oswin_moved.png",
-    "screenshots/observations/ch14_t8_afterB.png"
+    "screenshots/observations/ch14_t8_serra_staff_target.png",
+    "screenshots/observations/ch14_t8_serra_heal_menu.png"
   ],
   "notes": [
-    "2026-12-20 凌晨继续：Turn7后撤/让路，Turn8中途保存；全员11存活，罗文HP4；未用新的正式时间魔法（仍2/5，全局12）。",
-    "ch14_15_t8_mid.sav 为中途检查点，不是通关存档；未改ROM、未用金手指。"
+    "2026-12-20 凌晨继续：Turn8 中途完成塞拉→罗文 Heal（HP4→16，Serra EXP36→47）；全员11存活；正式时间魔法仍2/5（全局12）。",
+    "ch14_16_t8_healed.sav 为中途检查点，不是通关存档；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "3a87425bb1a4c3d1bf38d76a42abf451ca5d8ba347307064420c9d21f978ad8b",
+  "recovery_point_sha256": "6ee5851e980b619ad09c3bb571ac40f77b21c4525351fd86e26052aeefb6da75",
   "enemy_scanned_count": 14,
   "enemy_inferred_remaining": 14,
   "enemy_hud_left_ocr": 14,
-  "enemy_count_note_zh": "HUD Left14 与只读单位槽红方14一致（含Boss艾利克HP28；南侧(21,13)/(27,12)/(10,13)/(8,14)/(9,14)压近）；绿色NPC艾尔克已HP0不计。",
+  "enemy_count_note_zh": "HUD Left14与只读单位槽红方14一致（含Boss艾利克HP28；南侧(21,13)/(27,12)/(10,13)/(8,14)/(9,14)压近）；绿色NPC艾尔克已HP0不计。",
   "recovery_timeline_id": "ch14-retry-02",
   "timeline_id": "ch14-retry-02"
 }

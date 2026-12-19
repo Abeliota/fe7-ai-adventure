@@ -258,7 +258,7 @@
       "trigger_event_id": "tm-ch14-02",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
-      "summary_zh": "第三次实际线：两次正式时间魔法后全员11存活推进至Turn8中途；Turn4–6反击清敌/增援，Turn7后撤；罗文HP4/28仍背蕾贝卡；奥森已让路到(18,2)，塞拉尚未治疗。",
+      "summary_zh": "第三次实际线：两次正式时间魔法后全员11存活推进至Turn8中途；罗文HP4→16经塞拉Heal，仍背蕾贝卡；奥森/塞拉已行动。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }
