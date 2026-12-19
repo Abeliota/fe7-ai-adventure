@@ -258,7 +258,7 @@
       "trigger_event_id": "tm-ch14-02",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
-      "summary_zh": "第三次实际线：全员11存活推进至Turn12中途；Turn12多尔克斯将(21,6)海盗打到HP4（自身14/32），巴特尔仍HP6在(21,7)未撤离；敌10。",
+      "summary_zh": "第三次实际线：全员11存活推进至Turn12中途；多尔克斯将(21,6)海盗打到HP4（自身HP14），巴特尔已成功撤到(22,7)并Wait（HP6，已行动）；敌10。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }
