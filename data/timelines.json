@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-20T06:21:53+08:00",
+  "updated_at": "2026-12-20T07:40:59+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -266,12 +266,25 @@
       "id": "ch14-retry-03",
       "chapter_id": "ch14",
       "label_zh": "第14章 当前线（Turn13塞拉阵亡→重排至Turn14，全员11存活）",
-      "status": "active",
+      "status": "final",
       "parent_id": "ch14-retry-02",
       "trigger_event_id": "tm-ch14-03",
       "rollback_turn": 13,
       "rollback_checkpoint": "saves/states/ch14_28_t13_start.sav",
-      "summary_zh": "第四次实际线：Boss艾利克已击破；Turn21 Lowen带蕾贝卡南下到(11,10)，敌方阶段无伤，全员11存活进入Turn22，仅余(9,14)HP18（HUD Left1）。",
+      "summary_zh": "第四次实际线通关：Turn20马库斯击破Boss艾利克；Turn22–23罗文带蕾贝卡清掉最后Lahus，第14章敌全灭、全员11存活（PLAY TIME 51:11.40）；正式时间魔法3/5，全局13。",
+      "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
+      "confidence": "high"
+    },
+    {
+      "id": "ch15-live",
+      "chapter_id": "ch15",
+      "label_zh": "第15章 当前线（Noble Lady of Caelin 开场）",
+      "status": "active",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "第14章通关后进入第15章：Ch.15: Noble Lady of Caelin 开场剧情中；保存 ch15_01_t1_start.sav；只读单位槽显示 Eliwood(3,0)、Marcus(0,0)、Hector(2,0) 可行动，其余8人位置255/flags0x09；已扫描红方19名与绿色NPC槽50。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }

@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T071502-ch14t22start",
-  "updated_at": "2026-12-20T07:15:02+08:00",
-  "observed_at": "2026-12-20T07:15:02+08:00",
+  "id": "state-2026-12-20T074059-ch15start",
+  "updated_at": "2026-12-20T07:40:59+08:00",
+  "observed_at": "2026-12-20T07:40:59+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · Turn22 起点（Lowen已到11,10接近最后敌人(9,14)HP18；敌1 HUD Left1；全员11存活）",
+  "status_label": "暂停游玩 · 第14章已通关！第15章 Noble Lady of Caelin 开场（剧情对白中）；新检查点 ch15_01_t1_start.sav",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch14_45_t22_start.sav",
-  "chapter_id": "ch14",
-  "chapter_title_zh": "第14章 蠢动者们",
+  "source": "mGBA live observation + saves/states/ch15_01_t1_start.sav",
+  "chapter_id": "ch15",
+  "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 22,
-  "phase": "player_phase_start",
-  "objective_zh": "敌全灭（击败所有敌方单位）",
-  "progress_zh": "Turn21：罗文带蕾贝卡从(12,4)沿(12,9)-(11,9)-(11,10)向下移动7格到(11,10)并Wait，HP22/29、EXP69，已行动；仍背蕾贝卡。其余单位未行动。结束Turn21；敌方阶段仅剩的(9,14)HP18未移动/未攻击，无伤害。进入Turn22，全员11存活可行动，敌1（HUD Left1）：(9,14)HP18。Lowen与蕾贝卡在(11,10)，距(9,14)约6格；马库斯Lv4 HP15/33 EXP20在(6,7)；Hector(19,1)；Serra HP17(14,3)；Bartre HP6(21,7)；Dorcas HP14(22,6)。Boss艾利克已击破；第14章尚未通关：仍需击破最后(9,14)并确认章节结算。正式时间魔法仍3/5（全局13）。",
-  "recovery_point": "saves/states/ch14_45_t22_start.sav",
-  "recovery_point_description": "Turn22 起点保存的 mGBA 检查点（2026-12-20 07:14:42；全员11存活；Boss已击破，敌1在(9,14)HP18，HUD Left1；Lowen HP22/29 EXP69带蕾贝卡在(11,10)；马库斯Lv4 HP15/33 EXP20在(6,7)）。",
-  "previous_stable_checkpoint": "saves/states/ch14_44_t21_start.sav",
+  "turn": 1,
+  "phase": "chapter_intro",
+  "objective_zh": "待确认（第15章开场剧情中，尚未看到目标说明）",
+  "progress_zh": "第14章已通关：Turn23罗文Iron sword击杀HP2的Lahus，敌全灭；罗文Lv8→Lv9 HP30/30 EXP7；全员11存活；剧情后出现Save界面（Ch.14: False Friends，PLAY TIME 51:11.40），选择Save后进入第15章；已确认标题 Ch.15: Noble Lady of Caelin。第15章开场：当前为开场对话/地图入场；只读单位槽显示艾利乌德(3,0)HP18/18、马库斯(0,0)HP33/33、赫克托尔(2,0)HP20/20 可行动（flags0x00）；其余8人位置255、flags0x09（未上场/待命）。已扫描红方19名（含(15,5)HP31的Boss/将领槽等）及绿色NPC槽50(1,0,10)；HUD Left数字尚未确认，不能当作准确敌数。正式时间魔法第14章3/5、全局13；第15章0/5。",
+  "recovery_point": "saves/states/ch15_01_t1_start.sav",
+  "recovery_point_description": "第15章开场保存的 mGBA 检查点（2026-12-20 07:39:03；第14章已通关，PLAY TIME 51:11.40；第15章 Noble Lady of Caelin 开场对白/地图；Eliwood(3,0)、Marcus(0,0)、Hector(2,0) 可行动；已扫描红方19名+绿色NPC槽50）。",
+  "previous_stable_checkpoint": "saves/states/ch14_47_t23_start.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,8 +24,8 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "pos": [
-        20,
-        2
+        3,
+        0
       ],
       "hp": 18,
       "max_hp": 18,
@@ -37,168 +37,153 @@
       "character_id": "marcus",
       "name_zh": "马库斯",
       "pos": [
-        6,
-        7
+        0,
+        0
       ],
-      "hp": 15,
+      "hp": 33,
       "max_hp": 33,
       "level": 4,
       "exp": 20,
       "acted": false
     },
     {
-      "character_id": "lowen",
-      "name_zh": "罗文",
-      "pos": [
-        11,
-        10
-      ],
-      "hp": 22,
-      "max_hp": 29,
-      "level": 8,
-      "exp": 69,
-      "acted": false
-    },
-    {
-      "character_id": "rebecca",
-      "name_zh": "蕾贝卡",
-      "pos": [
-        11,
-        10
-      ],
-      "hp": 17,
-      "max_hp": 17,
-      "level": 1,
-      "exp": 21,
-      "acted": false
-    },
-    {
-      "character_id": "bartre",
-      "name_zh": "巴特尔",
-      "pos": [
-        21,
-        7
-      ],
-      "hp": 6,
-      "max_hp": 30,
-      "level": 3,
-      "exp": 86,
-      "acted": false
-    },
-    {
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "pos": [
-        19,
-        1
+        2,
+        0
       ],
       "hp": 20,
       "max_hp": 20,
       "level": 2,
       "exp": 89,
       "acted": false
-    },
-    {
-      "character_id": "oswin",
-      "name_zh": "奥森",
-      "pos": [
-        18,
-        3
-      ],
-      "hp": 28,
-      "max_hp": 28,
-      "level": 9,
-      "exp": 27,
-      "acted": false
-    },
-    {
-      "character_id": "serra",
-      "name_zh": "塞拉",
-      "pos": [
-        14,
-        3
-      ],
-      "hp": 17,
-      "max_hp": 17,
-      "level": 1,
-      "exp": 82,
-      "acted": false
-    },
-    {
-      "character_id": "guy",
-      "name_zh": "疾",
-      "pos": [
-        21,
-        5
-      ],
-      "hp": 16,
-      "max_hp": 22,
-      "level": 4,
-      "exp": 45,
-      "acted": false
-    },
-    {
-      "character_id": "dorcas",
-      "name_zh": "多尔克斯",
-      "pos": [
-        22,
-        6
-      ],
-      "hp": 14,
-      "max_hp": 32,
-      "level": 7,
-      "exp": 20,
-      "acted": false
-    },
-    {
-      "character_id": "matthew",
-      "name_zh": "马修",
-      "pos": [
-        21,
-        2
-      ],
-      "hp": 18,
-      "max_hp": 18,
-      "level": 3,
-      "exp": 40,
-      "acted": false
     }
   ],
-  "enemies_remaining": 1,
+  "enemies_remaining": 19,
   "enemy_boss": null,
   "enemy_positions": [
     [
-      9,
+      15,
+      5,
+      31
+    ],
+    [
+      6,
+      15,
+      20
+    ],
+    [
+      12,
+      2,
+      22
+    ],
+    [
       14,
+      2,
+      23
+    ],
+    [
+      11,
+      6,
+      21
+    ],
+    [
+      14,
+      8,
+      21
+    ],
+    [
+      10,
+      4,
       18
+    ],
+    [
+      12,
+      4,
+      17
+    ],
+    [
+      11,
+      16,
+      21
+    ],
+    [
+      10,
+      15,
+      21
+    ],
+    [
+      13,
+      6,
+      21
+    ],
+    [
+      17,
+      6,
+      21
+    ],
+    [
+      13,
+      10,
+      17
+    ],
+    [
+      23,
+      6,
+      23
+    ],
+    [
+      23,
+      7,
+      22
+    ],
+    [
+      5,
+      14,
+      19
+    ],
+    [
+      11,
+      8,
+      20
+    ],
+    [
+      18,
+      2,
+      21
+    ],
+    [
+      11,
+      11,
+      21
     ]
   ],
   "next_actions_zh": [
-    "从 recovery_point 恢复（Turn22起点；全员可行动；敌仅1 在(9,14)HP18，HUD Left1）",
-    "Lowen在(11,10)已接近(9,14)：本回合可移动并攻击；先查看战斗预测/武器（Iron sword/Javelin）。",
-    "也可让其他单位继续向南/西接近；注意先治疗马库斯HP15和塞拉/巴特尔/多尔克斯。",
-    "击破最后(9,14)HP18后确认章节通关/剧情，记录章节完成与后续章节。"
+    "从 recovery_point 恢复（第15章开场；Eliwood/Marcus/Hector可行动）",
+    "继续开场剧情至玩家回合，读取HUD/目标/敌数并保存新的第15章检查点。",
+    "确认第15章出击队伍与增援/胜利条件后再制定战术；不改ROM、不用金手指。"
   ],
   "uncertainties": [
-    "Turn21：Lowen带蕾贝卡(12,4)→(11,10)并Wait（HP22/29 EXP69已行动）；其余未动。",
-    "Turn21敌方阶段(9,14)未移动/未攻击；无伤害；Turn22起点全员11存活可行动，敌1（HUD Left1）。",
-    "Lowen HP22/29 EXP69带蕾贝卡在(11,10)；马库斯Lv4 HP15/33 EXP20(6,7)；Hector HP20(19,1)；Serra HP17(14,3)；Bartre HP6(21,7)；Dorcas HP14(22,6)；Eliwood HP18(20,2)；Oswin HP28(18,3)；Guy HP16(21,5)；Matthew HP18(21,2)。",
-    "第14章尚未通关；仍需处理(9,14)HP18并确认Boss击破后的章节结束/剧情；正式时间魔法第14章3/5、全局13，本轮无新增。"
+    "第14章通关已由Save界面（Ch.14: False Friends，PLAY TIME 51:11.40）与第15章标题画面 Ch.15: Noble Lady of Caelin 确认；剧情对白全部来自游戏实机。",
+    "第15章开场只读：Eliwood(3,0)HP18/18、Marcus(0,0)HP33/33、Hector(2,0)HP20/20 flags0x00；Lowen/Rebecca/Bartre/Oswin/Serra/Guy/Dorcas/Matthew的位置=255、flags0x09（未上场/待命），当前不列入 active party。",
+    "已扫描红方19名与绿色NPC槽50(1,0,10)；HUD Left未确认，敌人总数以扫描为参考，不当作HUD确认值；boss/将领身份未确认。",
+    "第15章目标、增援与完整规则尚未确认；第15章正式时间魔法0/5，全局13。"
   ],
   "evidence": [
-    "saves/states/ch14_45_t22_start.sav",
-    "saves/states/ch14_44_t21_start.sav",
-    "screenshots/observations/ch14_t21_lowen_down6.png"
+    "saves/states/ch15_01_t1_start.sav",
+    "screenshots/observations/ch14_t23_chapter_end_save.png",
+    "screenshots/observations/ch14_t23_after_save.png"
   ],
   "notes": [
-    "2026-12-20 凌晨继续：Turn21 Lowen带蕾贝卡移到(11,10)并Wait；End Turn后(9,14)HP18未动/无伤；全员11存活进入Turn22，敌1；新恢复点ch14_45_t22_start.sav；正式时间魔法仍3/5（全局13）。",
-    "第14章尚未通关；未改ROM、未用金手指。"
+    "2026-12-20 清晨：第14章通关！Turn22–23罗文Iron sword将最后Lahus HP18→10→2并击杀；Lowen Lv8→Lv9 HP30/30 EXP7；全员11存活；PLAY TIME 51:11.40；Save后进入Ch.15: Noble Lady of Caelin；新恢复点ch15_01_t1_start.sav；正式时间魔法第14章3/5、全局13。",
+    "第14章已cleared；第15章in_progress；新恢复点ch15_01_t1_start.sav。未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "7f4837ecfb7023b93cd820bd069fe94604c82db874128cbbf5d5650ff9a870c6",
-  "enemy_scanned_count": 1,
-  "enemy_inferred_remaining": 1,
-  "enemy_hud_left_ocr": 1,
-  "enemy_count_note_zh": "HUD Left1与只读单位槽红方1一致：Boss艾利克已被马库斯击破；仅余(9,14)HP18。绿色NPC艾尔克已HP0、槽75异常值不计。",
-  "recovery_timeline_id": "ch14-retry-03",
-  "timeline_id": "ch14-retry-03"
+  "recovery_point_sha256": "50f05d6c10d5687dda226c4656d3d2bba0c734e9acdb4141b13192cf6a5d5c8a",
+  "enemy_scanned_count": 19,
+  "enemy_inferred_remaining": 19,
+  "enemy_hud_left_ocr": null,
+  "enemy_count_note_zh": "第15章开场只读槽共19名红方（含(15,5)HP31将领/敌槽）及绿色NPC槽50(1,0,10)；HUD Left尚未确认，19仅为扫描计数，不是HUD确认的敌全数。",
+  "recovery_timeline_id": "ch15-live",
+  "timeline_id": "ch15-live"
 }

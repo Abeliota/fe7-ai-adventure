@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-20T07:15:05+08:00",
+  "updated_at": "2026-12-20T07:41:21+08:00",
   "game_progress": {
-    "chapters_cleared": 14,
+    "chapters_cleared": 15,
     "chapters_in_progress": 1,
     "final_permanent_losses": 1,
     "formal_time_magic_total": 13,
@@ -152,13 +152,23 @@
     },
     {
       "chapter_id": "ch14",
+      "status": "cleared",
+      "turns": 23,
+      "play_time": "51:11.40",
+      "survivors": 11,
+      "party_total": 11,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": 3
+    },
+    {
+      "chapter_id": "ch15",
       "status": "in_progress",
-      "turns": 22,
+      "turns": 1,
       "play_time": null,
       "survivors": null,
       "party_total": 11,
       "permanent_deaths": 0,
-      "formal_time_magic_used": 3
+      "formal_time_magic_used": 0
     }
   ],
   "ai_efficiency_snapshot": {

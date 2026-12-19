@@ -17,7 +17,7 @@
       ],
       "biography_zh": "费雷侯爵艾尔巴特之子，为寻找失踪的父亲踏上旅程；队伍的核心与压制点。",
       "current_status": "active",
-      "status_note_zh": "Turn13 中途：Lv1 HP18/18 EXP0，位于(18,1)，已行动；从(20,2)前移到(18,1)支援。",
+      "status_note_zh": "第14章通关：Lv1 HP18/18 EXP0；第15章开场位于(3,0)，可行动。",
       "ai_evaluation_zh": "低等级但必须保命；用细剑对骑兵/重甲特效创造补刀机会。",
       "development_zh": "还在成长期；与马库斯、罗文等老骑士的等级差明显，后续要让他多拿安全 EXP，不能只当移动的压制点。",
       "snapshots": [
@@ -126,7 +126,7 @@
       ],
       "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
       "current_status": "active",
-      "status_note_zh": "Turn20 中途：Lv4 HP15/33 EXP20，位于(6,7)，已行动；Steel lance命中击破Boss艾利克，升级Lv3→Lv4（HP上限32→33）。",
+      "status_note_zh": "第14章通关：Lv4 HP33/33 EXP20（HP全满）；第15章开场位于(0,0)，可行动。",
       "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
       "development_zh": "Turn18–20连续前出承伤：击败(3,4)/(4,6)、(5,7)Lahus，并在Turn20以Steel lance击破Boss艾利克；Lv3→Lv4，HP上限32→33，当前HP15/33 EXP20。",
       "snapshots": [
@@ -397,10 +397,30 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "Turn22 起点：Lv8 HP22/29 EXP69，位于(11,10)，未行动，仍背蕾贝卡；Turn21南下7格接近最后敌人(9,14)。",
+      "status_note_zh": "第14章通关：Lv9 HP30/30 EXP7（Lv8→Lv9），最后用Iron sword击杀Lahus HP2；第15章开场位置255/flags0x09未上场。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 23,
+          "label_zh": "第14章通关（Lv9 HP30/30 EXP7，击杀最后Lahus）",
+          "hp": 30,
+          "max_hp": 30,
+          "level": 9,
+          "exp": 7,
+          "pos": [
+            10,
+            14
+          ],
+          "equipment": [
+            "Iron sword",
+            "Javelin"
+          ],
+          "source": "mGBA实时游玩：第14章通关后只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T07:40:59+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 22,
@@ -928,7 +948,7 @@
       ],
       "biography_zh": "奥斯迪亚侯爵之弟，艾利乌德的挚友；持专用斧沃夫拜尔（对重甲/骑兵特效）。",
       "current_status": "active",
-      "status_note_zh": "Turn18 起点：Lv2 HP20/20 EXP89，位于(19,1)，未行动；Turn17向战线前出4格到19,1。",
+      "status_note_zh": "第14章通关：Lv2 HP20/20 EXP89；第15章开场位于(2,0)，可行动。",
       "ai_evaluation_zh": "Ch13 的破局 MVP：在(2,11)用沃夫拜尔两次命中，把 HP27/Def13 的博伊斯打到 1；之后靠罗文 Rescue 活下来。",
       "development_zh": "低等级但关键；Lv2→3 近在眼前。需要养成先回血再上前、保留伤药的习惯。",
       "snapshots": [
