@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>冒险编年史 · 军师 Mark 的战地手记</title>
 <meta name="description" content="军师 Mark 的《火焰纹章：烈火之剑》冒险档案馆：真实游玩、真实失败、可追溯的战报与经验。">
-<meta name="generator" content="tools/build_archive.py; schema 2.0.0">
+<meta name="generator" content="tools/build_archive.py; schema 2.1.0">
 <link rel="stylesheet" href="assets/archive.css">
 <script defer src="assets/archive.js"></script>
 </head><body>
@@ -10,132 +10,132 @@
 <div class="wrap">
 <nav class="nav"><a class="brand" href="index.html"><span class="seal">军师<br>手记</span><span><strong>烈火之剑 · 冒险档案馆</strong><small>Mark's Tactician Field Archive</small></span></a><div class="navlinks"><a class="" href="index.html">首页</a><a class="" href="campaign.html">战役卷宗</a><a class="" href="characters.html">英雄名册</a><a class="on" href="chronicle.html">冒险编年史</a><a class="" href="time-magic.html">时间魔法</a><a class="" href="experiences.html">经验库</a><a class="" href="lab.html">观察室</a><a class="" href="gallery.html">截图画廊</a><a class="" href="saves.html">存档档案</a><a class="" href="lore.html">剧情百科</a></div></nav>
 
-<header class="hero" style="padding-bottom:12px"><div><div class="kicker">03 / THE CHRONICLE</div><h1>冒险编年史</h1><p class="lede">41 条<b>语义事件</b>：不是原始按键流水，而是“发生了什么、涉及谁、结果如何、当时依据是什么”。原始按键日志仍留在本地 <code>logs/actions.jsonl</code>，不混入叙事层。</p><div class="alert">事件证据来自战报、截图、存档名与人工确认状态；无法核实者标置信度与“未知”。旧失败线事件以时间线 ID 区分，不覆盖。</div></div></header>
+<header class="hero" style="padding-bottom:12px"><div><div class="kicker">03 / THE CHRONICLE</div><h1>冒险编年史</h1><p class="lede">41 条<b>语义事件</b>：不是原始按键流水，而是“发生了什么、涉及谁、结果如何、当时依据是什么”。原始按键日志仍留在本地 <code>logs/actions.jsonl</code>，不混入叙事层。</p><div class="alert">事件证据来自战报、截图、存档名与人工确认状态；无法核实者标置信度与“未知”。旧失败线事件以时间线 ID 区分，不覆盖。新事件的类型、敌人数量与行动结果分开记录（例：普通枪兵击破 = <code>enemy_defeated</code>，不是 <code>boss_damage</code>）。</div></div></header>
 <div class="filter-scope"><div class="filters"><select class="js-select" data-group="chapter" aria-label="按章节筛选"><option value="">全部章节</option><option value="prologue">00 · 草原上的少女</option><option value="ch01">01 · 命运的脚步</option><option value="ch02">02 · 精灵之剑</option><option value="ch03">03 · 小小佣兵团</option><option value="ch04">04 · 占领下的阴影</option><option value="ch05">05 · 跨越国境</option><option value="ch06">06 · 骄傲之血</option><option value="ch07">07 · 异乡的兄妹</option><option value="ch08">08 · 漩涡般的战略</option><option value="ch09">09 · 雾中的重逢</option><option value="ch10">10 · 遥远的平原</option><option value="ch11">11 · 旅行开始</option><option value="ch12">12 · 比翼之友</option><option value="ch13">13 · 寻求真实</option><option value="ch14">14 · 蠢动者们</option></select><input class="js-search" type="search" placeholder="搜索事件、人物、关键词…" aria-label="搜索事件"><span class="small js-count"></span></div>
 <div class="timeline"><div class="ev js-item" data-g-chapter="prologue" data-q="琳以 3% 会心击破山贼 首次出战，对山贼用铁剑命中并触发会心，7×3 伤害完成击杀。 草原上的少女">
 <div class="when">00 · 草原上的少女 · 第2回合 · player_phase · prologue-final · 关键击破</div>
 <div class="what">琳以 3% 会心击破山贼</div><p>首次出战，对山贼用铁剑命中并触发会心，7×3 伤害完成击杀。</p>
-<div class="meta">行动者：琳 · 置信度 medium · verified · <a href="chapters/prologue.html">章节档案</a> · 证据 reports/prologue.html</div></div><div class="ev js-item" data-g-chapter="ch01" data-q="琳击破 Boss 祖古 在森林诱敌后，第7回合用铁剑击破祖古；第1章通关。 命运的脚步">
+<div class="meta">行动者：琳 · 置信度 medium · verified · <a href="chapters/prologue.html">章节档案</a> · <a href="time-magic.html#tl-prologue-final">时间线 prologue-final</a> · 证据 reports/prologue.html</div></div><div class="ev js-item" data-g-chapter="ch01" data-q="琳击破 Boss 祖古 在森林诱敌后，第7回合用铁剑击破祖古；第1章通关。 命运的脚步">
 <div class="when">01 · 命运的脚步 · 第7回合 · player_phase · ch01-final · Boss 击破</div>
 <div class="what">琳击破 Boss 祖古</div><p>在森林诱敌后，第7回合用铁剑击破祖古；第1章通关。</p>
-<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch01.html">章节档案</a> · 证据 reports/chapter1.html</div></div><div class="ev js-item" data-g-chapter="ch02" data-q="琳击破 Boss 格拉斯并压制王座 琳以 6×2 的伤害收掉残血 Glass，随后踏上传送王座选择 Seize。 精灵之剑">
+<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch01.html">章节档案</a> · <a href="time-magic.html#tl-ch01-final">时间线 ch01-final</a> · 证据 reports/chapter1.html</div></div><div class="ev js-item" data-g-chapter="ch02" data-q="琳击破 Boss 格拉斯并压制王座 琳以 6×2 的伤害收掉残血 Glass，随后踏上传送王座选择 Seize。 精灵之剑">
 <div class="when">02 · 精灵之剑 · 第8回合 · player_phase · ch02-final · Boss 击破</div>
 <div class="what">琳击破 Boss 格拉斯并压制王座</div><p>琳以 6×2 的伤害收掉残血 Glass，随后踏上传送王座选择 Seize。</p>
-<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch02.html">章节档案</a> · 证据 reports/chapter2.html</div></div><div class="ev js-item" data-g-chapter="ch03" data-q="威尔四箭击破米加尔 威尔在遗迹上以弓的2格射程连续攻击，米加尔的钢斧无法反击。 小小佣兵团">
+<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch02.html">章节档案</a> · <a href="time-magic.html#tl-ch02-final">时间线 ch02-final</a> · 证据 reports/chapter2.html</div></div><div class="ev js-item" data-g-chapter="ch03" data-q="威尔四箭击破米加尔 威尔在遗迹上以弓的2格射程连续攻击，米加尔的钢斧无法反击。 小小佣兵团">
 <div class="when">03 · 小小佣兵团 · 第13回合 · player_phase · ch03-final · Boss 击破</div>
 <div class="what">威尔四箭击破米加尔</div><p>威尔在遗迹上以弓的2格射程连续攻击，米加尔的钢斧无法反击。</p>
-<div class="meta">行动者：威尔 · 置信度 high · verified · <a href="chapters/ch03.html">章节档案</a> · 证据 reports/chapter3.html</div></div><div class="ev js-item" data-g-chapter="ch04" data-q="守住娜塔莉七回合 肯特与赛因封住正门，弗罗莉娜最后回合堵住娜塔莉房门；第七章后山贼撤退。 占领下的阴影">
+<div class="meta">行动者：威尔 · 置信度 high · verified · <a href="chapters/ch03.html">章节档案</a> · <a href="time-magic.html#tl-ch03-final">时间线 ch03-final</a> · 证据 reports/chapter3.html</div></div><div class="ev js-item" data-g-chapter="ch04" data-q="守住娜塔莉七回合 肯特与赛因封住正门，弗罗莉娜最后回合堵住娜塔莉房门；第七章后山贼撤退。 占领下的阴影">
 <div class="when">04 · 占领下的阴影 · 第7回合 · enemy_phase · ch04-final · 目标完成</div>
 <div class="what">守住娜塔莉七回合</div><p>肯特与赛因封住正门，弗罗莉娜最后回合堵住娜塔莉房门；第七章后山贼撤退。</p>
-<div class="meta">行动者：肯特、赛因、弗罗莉娜 · 置信度 high · verified · <a href="chapters/ch04.html">章节档案</a> · 证据 reports/chapter4.html</div></div><div class="ev js-item" data-g-chapter="ch06" data-q="拉斯短弓击破 Boss 布尔 拉斯三回合用短弓削血并击杀 Bool；Bool 的钢枪射程1无法反击站在2格外的弓手。 骄傲之血">
+<div class="meta">行动者：肯特、赛因、弗罗莉娜 · 置信度 high · verified · <a href="chapters/ch04.html">章节档案</a> · <a href="time-magic.html#tl-ch04-final">时间线 ch04-final</a> · 证据 reports/chapter4.html</div></div><div class="ev js-item" data-g-chapter="ch06" data-q="拉斯短弓击破 Boss 布尔 拉斯三回合用短弓削血并击杀 Bool；Bool 的钢枪射程1无法反击站在2格外的弓手。 骄傲之血">
 <div class="when">06 · 骄傲之血 · 第11回合 · player_phase · ch06-final · Boss 击破</div>
 <div class="what">拉斯短弓击破 Boss 布尔</div><p>拉斯三回合用短弓削血并击杀 Bool；Bool 的钢枪射程1无法反击站在2格外的弓手。</p>
-<div class="meta">行动者：拉斯 · 置信度 high · verified · <a href="chapters/ch06.html">章节档案</a> · 证据 reports/chapter6.html</div></div><div class="ev js-item" data-g-chapter="ch07" data-q="赛因反击击破海因茨 第37回合，赛因在(7,11)以铁剑反击击破海因茨。 异乡的兄妹">
+<div class="meta">行动者：拉斯 · 置信度 high · verified · <a href="chapters/ch06.html">章节档案</a> · <a href="time-magic.html#tl-ch06-final">时间线 ch06-final</a> · 证据 reports/chapter6.html</div></div><div class="ev js-item" data-g-chapter="ch07" data-q="赛因反击击破海因茨 第37回合，赛因在(7,11)以铁剑反击击破海因茨。 异乡的兄妹">
 <div class="when">07 · 异乡的兄妹 · 第37回合 · enemy_phase · ch07-final · Boss 击破</div>
 <div class="what">赛因反击击破海因茨</div><p>第37回合，赛因在(7,11)以铁剑反击击破海因茨。</p>
-<div class="meta">行动者：赛因 · 置信度 high · verified · <a href="chapters/ch07.html">章节档案</a> · 证据 reports/chapter7.html</div></div><div class="ev js-item" data-g-chapter="ch07" data-q="第7x章未解锁 37回合通关超过15回合时限，Chapter 7x The Black Shadow 未解锁。 异乡的兄妹">
+<div class="meta">行动者：赛因 · 置信度 high · verified · <a href="chapters/ch07.html">章节档案</a> · <a href="time-magic.html#tl-ch07-final">时间线 ch07-final</a> · 证据 reports/chapter7.html</div></div><div class="ev js-item" data-g-chapter="ch07" data-q="第7x章未解锁 37回合通关超过15回合时限，Chapter 7x The Black Shadow 未解锁。 异乡的兄妹">
 <div class="when">07 · 异乡的兄妹 · 第37回合 · player_phase · ch07-old · 战略失利</div>
 <div class="what">第7x章未解锁</div><p>37回合通关超过15回合时限，Chapter 7x The Black Shadow 未解锁。</p>
-<div class="meta">行动者：— · 置信度 high · verified · <a href="chapters/ch07.html">章节档案</a> · 证据 reports/chapter7.html</div></div><div class="ev js-item" data-g-chapter="ch08" data-q="正式时间魔法：肯特在 Turn2 被两名骑士集火阵亡。 从旧线退回 Turn2；让肯特退守森林，重排站位。 肯特存活；最终 9/9 存活。 漩涡般的战略">
-<div class="when">08 · 漩涡般的战略 · 第2回合 · enemy_phase · retry · 时间魔法</div>
+<div class="meta">行动者：— · 置信度 high · verified · <a href="chapters/ch07.html">章节档案</a> · <a href="time-magic.html#tl-ch07-old">时间线 ch07-old</a> · 证据 reports/chapter7.html</div></div><div class="ev js-item" data-g-chapter="ch08" data-q="正式时间魔法：肯特在 Turn2 被两名骑士集火阵亡。 从旧线退回 Turn2；让肯特退守森林，重排站位。 肯特存活；最终 9/9 存活。 漩涡般的战略">
+<div class="when">08 · 漩涡般的战略 · 第2回合 · enemy_phase · ch08-retry-final · 正式时间魔法</div>
 <div class="what">正式时间魔法：肯特在 Turn2 被两名骑士集火阵亡。</div><p>从旧线退回 Turn2；让肯特退守森林，重排站位。 肯特存活；最终 9/9 存活。</p>
-<div class="meta">行动者：肯特 · 置信度 high · verified · <a href="chapters/ch08.html">章节档案</a> · 证据 reports/chapter8.html</div></div><div class="ev js-item" data-g-chapter="ch08" data-q="正式时间魔法：塞拉留在(3,6)治疗多尔克斯后，在敌方阶段被击杀。 退回 Turn5，塞拉改退到(2,3)。 Turn6 起点 9/9 存活。 漩涡般的战略">
-<div class="when">08 · 漩涡般的战略 · 第5回合 · enemy_phase · retry · 时间魔法</div>
+<div class="meta">行动者：肯特 · 置信度 high · verified · <a href="chapters/ch08.html">章节档案</a> · <a href="time-magic.html#tl-ch08-retry-final">时间线 ch08-retry-final</a> · 证据 reports/chapter8.html</div></div><div class="ev js-item" data-g-chapter="ch08" data-q="正式时间魔法：塞拉留在(3,6)治疗多尔克斯后，在敌方阶段被击杀。 退回 Turn5，塞拉改退到(2,3)。 Turn6 起点 9/9 存活。 漩涡般的战略">
+<div class="when">08 · 漩涡般的战略 · 第5回合 · enemy_phase · ch08-retry-final · 正式时间魔法</div>
 <div class="what">正式时间魔法：塞拉留在(3,6)治疗多尔克斯后，在敌方阶段被击杀。</div><p>退回 Turn5，塞拉改退到(2,3)。 Turn6 起点 9/9 存活。</p>
-<div class="meta">行动者：塞拉 · 置信度 high · verified · <a href="chapters/ch08.html">章节档案</a> · 证据 reports/chapter8.html</div></div><div class="ev js-item" data-g-chapter="ch08" data-q="琳以 Mani Katti 15×2 击破约吉 Turn36，6 HP 的琳在(12,14)以 Mani Katti 对 Boss Yogi：Mt15×2 / Hit100；25→10→0。 漩涡般的战略">
+<div class="meta">行动者：塞拉 · 置信度 high · verified · <a href="chapters/ch08.html">章节档案</a> · <a href="time-magic.html#tl-ch08-retry-final">时间线 ch08-retry-final</a> · 证据 reports/chapter8.html</div></div><div class="ev js-item" data-g-chapter="ch08" data-q="琳以 Mani Katti 15×2 击破约吉 Turn36，6 HP 的琳在(12,14)以 Mani Katti 对 Boss Yogi：Mt15×2 / Hit100；25→10→0。 漩涡般的战略">
 <div class="when">08 · 漩涡般的战略 · 第36回合 · player_phase · ch08-retry-final · Boss 击破</div>
 <div class="what">琳以 Mani Katti 15×2 击破约吉</div><p>Turn36，6 HP 的琳在(12,14)以 Mani Katti 对 Boss Yogi：Mt15×2 / Hit100；25→10→0。</p>
-<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch08.html">章节档案</a> · 证据 reports/chapter8.html</div></div><div class="ev js-item" data-g-chapter="ch09" data-q="正式时间魔法：艾尔克在(1,10)击杀敌人后，因连按 A 跳过对白与敌方阶段而阵亡。 重排让艾尔克退回(0,10) Wait。 艾尔克存活；最终 11/11。 雾中的重逢">
-<div class="when">09 · 雾中的重逢 · 第6回合 · enemy_phase · retry · 时间魔法</div>
+<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch08.html">章节档案</a> · <a href="time-magic.html#tl-ch08-retry-final">时间线 ch08-retry-final</a> · 证据 reports/chapter8.html</div></div><div class="ev js-item" data-g-chapter="ch09" data-q="正式时间魔法：艾尔克在(1,10)击杀敌人后，因连按 A 跳过对白与敌方阶段而阵亡。 重排让艾尔克退回(0,10) Wait。 艾尔克存活；最终 11/11。 雾中的重逢">
+<div class="when">09 · 雾中的重逢 · 第6回合 · enemy_phase · ch09-retry-final · 正式时间魔法</div>
 <div class="what">正式时间魔法：艾尔克在(1,10)击杀敌人后，因连按 A 跳过对白与敌方阶段而阵亡。</div><p>重排让艾尔克退回(0,10) Wait。 艾尔克存活；最终 11/11。</p>
-<div class="meta">行动者：艾尔克 · 置信度 high · verified · <a href="chapters/ch09.html">章节档案</a> · 证据 reports/chapter9.html</div></div><div class="ev js-item" data-g-chapter="ch09" data-q="正式时间魔法：弗罗莉娜在(2,9)被雾中骑兵击杀；背着的肯特落地。 让弗罗莉娜背着肯特飞回(0,10)。 两人存活；最终 11/11。 雾中的重逢">
-<div class="when">09 · 雾中的重逢 · 第8回合 · enemy_phase · retry · 时间魔法</div>
+<div class="meta">行动者：艾尔克 · 置信度 high · verified · <a href="chapters/ch09.html">章节档案</a> · <a href="time-magic.html#tl-ch09-retry-final">时间线 ch09-retry-final</a> · 证据 reports/chapter9.html</div></div><div class="ev js-item" data-g-chapter="ch09" data-q="正式时间魔法：弗罗莉娜在(2,9)被雾中骑兵击杀；背着的肯特落地。 让弗罗莉娜背着肯特飞回(0,10)。 两人存活；最终 11/11。 雾中的重逢">
+<div class="when">09 · 雾中的重逢 · 第8回合 · enemy_phase · ch09-retry-final · 正式时间魔法</div>
 <div class="what">正式时间魔法：弗罗莉娜在(2,9)被雾中骑兵击杀；背着的肯特落地。</div><p>让弗罗莉娜背着肯特飞回(0,10)。 两人存活；最终 11/11。</p>
-<div class="meta">行动者：弗罗莉娜 · 置信度 high · verified · <a href="chapters/ch09.html">章节档案</a> · 证据 reports/chapter9.html</div></div><div class="ev js-item" data-g-chapter="ch09" data-q="琳在真正城门(17,13)选择 Seize 绕开三座假城堡后，Turn25 琳走上(17,13) Gate 菜单选 Seize；11/11存活。 雾中的重逢">
+<div class="meta">行动者：弗罗莉娜 · 置信度 high · verified · <a href="chapters/ch09.html">章节档案</a> · <a href="time-magic.html#tl-ch09-retry-final">时间线 ch09-retry-final</a> · 证据 reports/chapter9.html</div></div><div class="ev js-item" data-g-chapter="ch09" data-q="琳在真正城门(17,13)选择 Seize 绕开三座假城堡后，Turn25 琳走上(17,13) Gate 菜单选 Seize；11/11存活。 雾中的重逢">
 <div class="when">09 · 雾中的重逢 · 第25回合 · player_phase · ch09-retry-final · 目标完成</div>
 <div class="what">琳在真正城门(17,13)选择 Seize</div><p>绕开三座假城堡后，Turn25 琳走上(17,13) Gate 菜单选 Seize；11/11存活。</p>
-<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch09.html">章节档案</a> · 证据 reports/chapter9.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="正式时间魔法：卢修斯在 Turn13 敌方阶段阵亡。 先让塞拉治疗他再推进。 存活至最终线（最终算 12/13，仅塞拉永久阵亡）。 遥远的平原">
-<div class="when">10 · 遥远的平原 · 第13回合 · enemy_phase · retry · 时间魔法</div>
+<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch09.html">章节档案</a> · <a href="time-magic.html#tl-ch09-retry-final">时间线 ch09-retry-final</a> · 证据 reports/chapter9.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="正式时间魔法：卢修斯在 Turn13 敌方阶段阵亡。 先让塞拉治疗他再推进。 存活至最终线（最终算 12/13，仅塞拉永久阵亡）。 遥远的平原">
+<div class="when">10 · 遥远的平原 · 第13回合 · enemy_phase · ch10-final · 正式时间魔法</div>
 <div class="what">正式时间魔法：卢修斯在 Turn13 敌方阶段阵亡。</div><p>先让塞拉治疗他再推进。 存活至最终线（最终算 12/13，仅塞拉永久阵亡）。</p>
-<div class="meta">行动者：卢修斯 · 置信度 medium · verified · <a href="chapters/ch10.html">章节档案</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="正式时间魔法：塞拉在较早时间线的 Turn71 敌方阶段被击杀。 回档重排；塞拉在此后继续存活到 Turn79。 这次读档救回；但最终线 T79 她再度阵亡，选择不再回档。 遥远的平原">
-<div class="when">10 · 遥远的平原 · 第71回合 · enemy_phase · retry · 时间魔法</div>
+<div class="meta">行动者：卢修斯 · 置信度 medium · verified · <a href="chapters/ch10.html">章节档案</a> · <a href="time-magic.html#tl-ch10-final">时间线 ch10-final</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="正式时间魔法：塞拉在较早时间线的 Turn71 敌方阶段被击杀。 回档重排；塞拉在此后继续存活到 Turn79。 这次读档救回；但最终线 T79 她再度阵亡，选择不再回档。 遥远的平原">
+<div class="when">10 · 遥远的平原 · 第71回合 · enemy_phase · ch10-final · 正式时间魔法</div>
 <div class="what">正式时间魔法：塞拉在较早时间线的 Turn71 敌方阶段被击杀。</div><p>回档重排；塞拉在此后继续存活到 Turn79。 这次读档救回；但最终线 T79 她再度阵亡，选择不再回档。</p>
-<div class="meta">行动者：塞拉 · 置信度 medium · verified · <a href="chapters/ch10.html">章节档案</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="塞拉在 Turn79 阵亡；选择不再回档 最终线 Turn79 敌方阶段塞拉阵亡；当时决定接受永久损失继续推进。 遥远的平原">
+<div class="meta">行动者：塞拉 · 置信度 medium · verified · <a href="chapters/ch10.html">章节档案</a> · <a href="time-magic.html#tl-ch10-final">时间线 ch10-final</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="塞拉在 Turn79 阵亡；选择不再回档 最终线 Turn79 敌方阶段塞拉阵亡；当时决定接受永久损失继续推进。 遥远的平原">
 <div class="when">10 · 遥远的平原 · 第79回合 · enemy_phase · ch10-final · 永久阵亡</div>
 <div class="what">塞拉在 Turn79 阵亡；选择不再回档</div><p>最终线 Turn79 敌方阶段塞拉阵亡；当时决定接受永久损失继续推进。</p>
-<div class="meta">行动者：塞拉 · 置信度 high · verified · <a href="chapters/ch10.html">章节档案</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="正式时间魔法：误结束回合后，Boss 的银枪击杀 7 HP 的琳，触发 GAME OVER。 读回曼尼·卡蒂暴击后的状态，重新安排回合。 存活至最终；最终 12/13。 遥远的平原">
-<div class="when">10 · 遥远的平原 · 第105回合 · player_phase · retry · 时间魔法</div>
+<div class="meta">行动者：塞拉 · 置信度 high · verified · <a href="chapters/ch10.html">章节档案</a> · <a href="time-magic.html#tl-ch10-final">时间线 ch10-final</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="正式时间魔法：误结束回合后，Boss 的银枪击杀 7 HP 的琳，触发 GAME OVER。 读回曼尼·卡蒂暴击后的状态，重新安排回合。 存活至最终；最终 12/13。 遥远的平原">
+<div class="when">10 · 遥远的平原 · 第105回合 · player_phase · ch10-final · 正式时间魔法</div>
 <div class="what">正式时间魔法：误结束回合后，Boss 的银枪击杀 7 HP 的琳，触发 GAME OVER。</div><p>读回曼尼·卡蒂暴击后的状态，重新安排回合。 存活至最终；最终 12/13。</p>
-<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch10.html">章节档案</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="正式时间魔法：华莱士把两人带到(4,16)，进入 Boss 的龙骑枪射程而被击杀。 回档后重新组织 Fort(5,16) 回血与远程消耗。 存活至最终；最终 12/13。 遥远的平原">
-<div class="when">10 · 遥远的平原 · 第107回合 · player_phase · retry · 时间魔法</div>
+<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch10.html">章节档案</a> · <a href="time-magic.html#tl-ch10-final">时间线 ch10-final</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="正式时间魔法：华莱士把两人带到(4,16)，进入 Boss 的龙骑枪射程而被击杀。 回档后重新组织 Fort(5,16) 回血与远程消耗。 存活至最终；最终 12/13。 遥远的平原">
+<div class="when">10 · 遥远的平原 · 第107回合 · player_phase · ch10-final · 正式时间魔法</div>
 <div class="what">正式时间魔法：华莱士把两人带到(4,16)，进入 Boss 的龙骑枪射程而被击杀。</div><p>回档后重新组织 Fort(5,16) 回血与远程消耗。 存活至最终；最终 12/13。</p>
-<div class="meta">行动者：华莱士 · 置信度 high · verified · <a href="chapters/ch10.html">章节档案</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="琳在(2,16)选择 Seize，琳篇终章通关 华莱士反击击破 Lundgren 后，琳走上(2,16) Gate 选择 Seize；Here ends Lyn&#x27;s story. 遥远的平原">
+<div class="meta">行动者：华莱士 · 置信度 high · verified · <a href="chapters/ch10.html">章节档案</a> · <a href="time-magic.html#tl-ch10-final">时间线 ch10-final</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch10" data-q="琳在(2,16)选择 Seize，琳篇终章通关 华莱士反击击破 Lundgren 后，琳走上(2,16) Gate 选择 Seize；Here ends Lyn&#x27;s story. 遥远的平原">
 <div class="when">10 · 遥远的平原 · 第118回合 · player_phase · ch10-final · 目标完成</div>
 <div class="what">琳在(2,16)选择 Seize，琳篇终章通关</div><p>华莱士反击击破 Lundgren 后，琳走上(2,16) Gate 选择 Seize；Here ends Lyn&#x27;s story.</p>
-<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch10.html">章节档案</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch11" data-q="马库斯两击击破格罗兹尼 马库斯在(3,8)用钢剑对Boss Groznyi：18×2 / Hit95，两击杀。 旅行开始">
+<div class="meta">行动者：琳 · 置信度 high · verified · <a href="chapters/ch10.html">章节档案</a> · <a href="time-magic.html#tl-ch10-final">时间线 ch10-final</a> · 证据 reports/chapter10.html</div></div><div class="ev js-item" data-g-chapter="ch11" data-q="马库斯两击击破格罗兹尼 马库斯在(3,8)用钢剑对Boss Groznyi：18×2 / Hit95，两击杀。 旅行开始">
 <div class="when">11 · 旅行开始 · 第9回合 · player_phase · ch11-final · Boss 击破</div>
 <div class="what">马库斯两击击破格罗兹尼</div><p>马库斯在(3,8)用钢剑对Boss Groznyi：18×2 / Hit95，两击杀。</p>
-<div class="meta">行动者：马库斯 · 置信度 high · verified · <a href="chapters/ch11.html">章节档案</a> · 证据 reports/chapter11.html</div></div><div class="ev js-item" data-g-chapter="ch11" data-q="艾利乌德绕西侧抵达(3,7) Seize 被中央 Cliff 堵路后改从城堡西侧绕行，最终在(3,7)选择 Seize；6/6存活。 旅行开始">
+<div class="meta">行动者：马库斯 · 置信度 high · verified · <a href="chapters/ch11.html">章节档案</a> · <a href="time-magic.html#tl-ch11-final">时间线 ch11-final</a> · 证据 reports/chapter11.html</div></div><div class="ev js-item" data-g-chapter="ch11" data-q="艾利乌德绕西侧抵达(3,7) Seize 被中央 Cliff 堵路后改从城堡西侧绕行，最终在(3,7)选择 Seize；6/6存活。 旅行开始">
 <div class="when">11 · 旅行开始 · 第25回合 · player_phase · ch11-final · 目标完成</div>
 <div class="what">艾利乌德绕西侧抵达(3,7) Seize</div><p>被中央 Cliff 堵路后改从城堡西侧绕行，最终在(3,7)选择 Seize；6/6存活。</p>
-<div class="meta">行动者：艾利乌德 · 置信度 high · verified · <a href="chapters/ch11.html">章节档案</a> · 证据 reports/chapter11.html</div></div><div class="ev js-item" data-g-chapter="ch12" data-q="赫克托尔、奥森加入 Turn4 开场赫克托尔与奥森加入艾利乌德队伍；本章 8 人全活。 比翼之友">
+<div class="meta">行动者：艾利乌德 · 置信度 high · verified · <a href="chapters/ch11.html">章节档案</a> · <a href="time-magic.html#tl-ch11-final">时间线 ch11-final</a> · 证据 reports/chapter11.html</div></div><div class="ev js-item" data-g-chapter="ch12" data-q="赫克托尔、奥森加入 Turn4 开场赫克托尔与奥森加入艾利乌德队伍；本章 8 人全活。 比翼之友">
 <div class="when">12 · 比翼之友 · 第4回合 · player_phase · ch12-final · 角色加入</div>
 <div class="what">赫克托尔、奥森加入</div><p>Turn4 开场赫克托尔与奥森加入艾利乌德队伍；本章 8 人全活。</p>
-<div class="meta">行动者：赫克托尔、奥森 · 置信度 high · verified · <a href="chapters/ch12.html">章节档案</a> · 证据 reports/chapter12.html</div></div><div class="ev js-item" data-g-chapter="ch12" data-q="正式时间魔法：巴特尔在 Turn8 敌方阶段被三名敌人围攻阵亡。 读回后让罗文使用 Rescue 背起巴特尔；多尔克斯继续清怪。 巴特尔存活；最终 8/8。 比翼之友">
-<div class="when">12 · 比翼之友 · 第8回合 · enemy_phase · retry · 时间魔法</div>
+<div class="meta">行动者：赫克托尔、奥森 · 置信度 high · verified · <a href="chapters/ch12.html">章节档案</a> · <a href="time-magic.html#tl-ch12-final">时间线 ch12-final</a> · 证据 reports/chapter12.html</div></div><div class="ev js-item" data-g-chapter="ch12" data-q="正式时间魔法：巴特尔在 Turn8 敌方阶段被三名敌人围攻阵亡。 读回后让罗文使用 Rescue 背起巴特尔；多尔克斯继续清怪。 巴特尔存活；最终 8/8。 比翼之友">
+<div class="when">12 · 比翼之友 · 第8回合 · enemy_phase · ch12-final · 正式时间魔法</div>
 <div class="what">正式时间魔法：巴特尔在 Turn8 敌方阶段被三名敌人围攻阵亡。</div><p>读回后让罗文使用 Rescue 背起巴特尔；多尔克斯继续清怪。 巴特尔存活；最终 8/8。</p>
-<div class="meta">行动者：巴特尔 · 置信度 high · verified · <a href="chapters/ch12.html">章节档案</a> · 证据 reports/chapter12.html</div></div><div class="ev js-item" data-g-chapter="ch12" data-q="罗文击杀扎甘 罗文在(14,12)用铁剑（Hit100）击杀 HP2 的 Boss Zagan。 比翼之友">
+<div class="meta">行动者：巴特尔 · 置信度 high · verified · <a href="chapters/ch12.html">章节档案</a> · <a href="time-magic.html#tl-ch12-final">时间线 ch12-final</a> · 证据 reports/chapter12.html</div></div><div class="ev js-item" data-g-chapter="ch12" data-q="罗文击杀扎甘 罗文在(14,12)用铁剑（Hit100）击杀 HP2 的 Boss Zagan。 比翼之友">
 <div class="when">12 · 比翼之友 · 第9回合 · player_phase · ch12-final · Boss 击破</div>
 <div class="what">罗文击杀扎甘</div><p>罗文在(14,12)用铁剑（Hit100）击杀 HP2 的 Boss Zagan。</p>
-<div class="meta">行动者：罗文 · 置信度 high · verified · <a href="chapters/ch12.html">章节档案</a> · 证据 reports/chapter12.html</div></div><div class="ev js-item" data-g-chapter="ch12" data-q="多尔克斯击杀最后铁弓敌人 Turn11 Dorcas 击杀最后(16,12) HP3 Iron bow 敌人，敌全灭，Chapter12 CLEAR。 比翼之友">
+<div class="meta">行动者：罗文 · 置信度 high · verified · <a href="chapters/ch12.html">章节档案</a> · <a href="time-magic.html#tl-ch12-final">时间线 ch12-final</a> · 证据 reports/chapter12.html</div></div><div class="ev js-item" data-g-chapter="ch12" data-q="多尔克斯击杀最后铁弓敌人 Turn11 Dorcas 击杀最后(16,12) HP3 Iron bow 敌人，敌全灭，Chapter12 CLEAR。 比翼之友">
 <div class="when">12 · 比翼之友 · 第11回合 · player_phase · ch12-final · 目标完成</div>
 <div class="what">多尔克斯击杀最后铁弓敌人</div><p>Turn11 Dorcas 击杀最后(16,12) HP3 Iron bow 敌人，敌全灭，Chapter12 CLEAR。</p>
-<div class="meta">行动者：多尔克斯 · 置信度 high · verified · <a href="chapters/ch12.html">章节档案</a> · 证据 reports/chapter12.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="正式时间魔法：蕾贝卡被疾追击阵亡。 读回 Turn13 起点；罗文 Rescue 保护赫克托尔、马库斯 Rescue 蕾贝卡，塞拉治疗。 全员存活；最终 11/11。 寻求真实">
-<div class="when">13 · 寻求真实 · 第8回合 · enemy_phase · retry · 时间魔法</div>
+<div class="meta">行动者：多尔克斯 · 置信度 high · verified · <a href="chapters/ch12.html">章节档案</a> · <a href="time-magic.html#tl-ch12-final">时间线 ch12-final</a> · 证据 reports/chapter12.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="正式时间魔法：蕾贝卡被疾追击阵亡。 读回 Turn13 起点；罗文 Rescue 保护赫克托尔、马库斯 Rescue 蕾贝卡，塞拉治疗。 全员存活；最终 11/11。 寻求真实">
+<div class="when">13 · 寻求真实 · 第8回合 · enemy_phase · ch13-final · 正式时间魔法</div>
 <div class="what">正式时间魔法：蕾贝卡被疾追击阵亡。</div><p>读回 Turn13 起点；罗文 Rescue 保护赫克托尔、马库斯 Rescue 蕾贝卡，塞拉治疗。 全员存活；最终 11/11。</p>
-<div class="meta">行动者：蕾贝卡 · 置信度 medium · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="马修说得疾，疾加入 Matthew (16,6) Talk Guy (16,7)；疾以必杀之剑加入，敌方7→6。 寻求真实">
+<div class="meta">行动者：蕾贝卡 · 置信度 medium · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="马修说得疾，疾加入 Matthew (16,6) Talk Guy (16,7)；疾以必杀之剑加入，敌方7→6。 寻求真实">
 <div class="when">13 · 寻求真实 · 第17回合 · player_phase · ch13-final · 角色加入</div>
 <div class="what">马修说得疾，疾加入</div><p>Matthew (16,6) Talk Guy (16,7)；疾以必杀之剑加入，敌方7→6。</p>
-<div class="meta">行动者：马修、疾 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="疾击杀(17,9)铁弓山贼 疾用必杀之剑击杀HP9铁弓山贼：EXP10→45。 寻求真实">
+<div class="meta">行动者：马修、疾 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="疾击杀(17,9)铁弓山贼 疾用必杀之剑击杀HP9铁弓山贼：EXP10→45。 寻求真实">
 <div class="when">13 · 寻求真实 · 第19回合 · player_phase · ch13-final · Boss 击破</div>
 <div class="what">疾击杀(17,9)铁弓山贼</div><p>疾用必杀之剑击杀HP9铁弓山贼：EXP10→45。</p>
-<div class="meta">行动者：疾 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="罗文升至Lv7，普通敌人清空 Turn26/27 罗文连杀山贼并反击击杀，从Lv5升至Lv7；Turn27结束只剩Boss博伊斯HP27。 寻求真实">
+<div class="meta">行动者：疾 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="罗文升至Lv7，普通敌人清空 Turn26/27 罗文连杀山贼并反击击杀，从Lv5升至Lv7；Turn27结束只剩Boss博伊斯HP27。 寻求真实">
 <div class="when">13 · 寻求真实 · 第27回合 · enemy_phase · ch13-final · 升级</div>
 <div class="what">罗文升至Lv7，普通敌人清空</div><p>Turn26/27 罗文连杀山贼并反击击杀，从Lv5升至Lv7；Turn27结束只剩Boss博伊斯HP27。</p>
-<div class="meta">行动者：罗文 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="确认罗文、疾、马库斯对博伊斯的预测 罗文Mt0、疾Mt0；马库斯钢剑Mt7/Hit49。先用预测确认伤害，没有继续用低伤害单位磨血。 寻求真实">
+<div class="meta">行动者：罗文 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="确认罗文、疾、马库斯对博伊斯的预测 罗文Mt0、疾Mt0；马库斯钢剑Mt7/Hit49。先用预测确认伤害，没有继续用低伤害单位磨血。 寻求真实">
 <div class="when">13 · 寻求真实 · 第34回合 · player_phase · ch13-final · 预测侦察</div>
 <div class="what">确认罗文、疾、马库斯对博伊斯的预测</div><p>罗文Mt0、疾Mt0；马库斯钢剑Mt7/Hit49。先用预测确认伤害，没有继续用低伤害单位磨血。</p>
-<div class="meta">行动者：罗文、疾、马库斯 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="罗文把赫克托尔放到(1,11) 罗文背赫克托尔到(2,11)，Drop 到(1,11)；敌方阶段博伊斯把罗文打到HP7。 寻求真实">
+<div class="meta">行动者：罗文、疾、马库斯 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="罗文把赫克托尔放到(1,11) 罗文背赫克托尔到(2,11)，Drop 到(1,11)；敌方阶段博伊斯把罗文打到HP7。 寻求真实">
 <div class="when">13 · 寻求真实 · 第34回合 · player_phase · ch13-final · 救援/放下</div>
 <div class="what">罗文把赫克托尔放到(1,11)</div><p>罗文背赫克托尔到(2,11)，Drop 到(1,11)；敌方阶段博伊斯把罗文打到HP7。</p>
-<div class="meta">行动者：罗文、赫克托尔 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="赫克托尔使用伤药：HP4→14 赫克托尔在(1,11)使用伤药，HP4→14，剩余2瓶。 寻求真实">
+<div class="meta">行动者：罗文、赫克托尔 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="赫克托尔使用伤药：HP4→14 赫克托尔在(1,11)使用伤药，HP4→14，剩余2瓶。 寻求真实">
 <div class="when">13 · 寻求真实 · 第35回合 · player_phase · ch13-final · 道具</div>
 <div class="what">赫克托尔使用伤药：HP4→14</div><p>赫克托尔在(1,11)使用伤药，HP4→14，剩余2瓶。</p>
-<div class="meta">行动者：赫克托尔 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="赫克托尔沃夫拜尔命中博伊斯：HP27→13 赫克托尔从(1,11)到(2,11)用沃夫拜尔：Mt14/Hit71，命中后Boss HP27→13；Boss反击Miss。 寻求真实">
+<div class="meta">行动者：赫克托尔 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="赫克托尔沃夫拜尔命中博伊斯：HP27→13 赫克托尔从(1,11)到(2,11)用沃夫拜尔：Mt14/Hit71，命中后Boss HP27→13；Boss反击Miss。 寻求真实">
 <div class="when">13 · 寻求真实 · 第36回合 · player_phase · ch13-final · Boss 伤害</div>
 <div class="what">赫克托尔沃夫拜尔命中博伊斯：HP27→13</div><p>赫克托尔从(1,11)到(2,11)用沃夫拜尔：Mt14/Hit71，命中后Boss HP27→13；Boss反击Miss。</p>
-<div class="meta">行动者：赫克托尔 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="赫克托尔第二击：博伊斯HP→1；赫克托尔HP→1 赫克托尔再命中14→Boss HP1；Boss反击命中13→赫克托尔HP1（EXP60→89）。 寻求真实">
+<div class="meta">行动者：赫克托尔 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="赫克托尔第二击：博伊斯HP→1；赫克托尔HP→1 赫克托尔再命中14→Boss HP1；Boss反击命中13→赫克托尔HP1（EXP60→89）。 寻求真实">
 <div class="when">13 · 寻求真实 · 第37回合 · player_phase · ch13-final · Boss 伤害</div>
 <div class="what">赫克托尔第二击：博伊斯HP→1；赫克托尔HP→1</div><p>赫克托尔再命中14→Boss HP1；Boss反击命中13→赫克托尔HP1（EXP60→89）。</p>
-<div class="meta">行动者：赫克托尔 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="罗文 Rescue 1 HP 的赫克托尔 罗文在(2,12)用 Rescue（Aid15&gt;Con13）背起(2,11)的赫克托尔，保住性命并腾出格子。 寻求真实">
+<div class="meta">行动者：赫克托尔 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="罗文 Rescue 1 HP 的赫克托尔 罗文在(2,12)用 Rescue（Aid15&gt;Con13）背起(2,11)的赫克托尔，保住性命并腾出格子。 寻求真实">
 <div class="when">13 · 寻求真实 · 第37回合 · player_phase · ch13-final · 救援保命</div>
 <div class="what">罗文 Rescue 1 HP 的赫克托尔</div><p>罗文在(2,12)用 Rescue（Aid15&gt;Con13）背起(2,11)的赫克托尔，保住性命并腾出格子。</p>
-<div class="meta">行动者：罗文、赫克托尔 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="马库斯用钢枪反击击破博伊斯 Turn38结束回合后，博伊斯攻击马库斯；马库斯钢枪反击命中，Boss HP→0；敌方全灭。 寻求真实">
+<div class="meta">行动者：罗文、赫克托尔 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="马库斯用钢枪反击击破博伊斯 Turn38结束回合后，博伊斯攻击马库斯；马库斯钢枪反击命中，Boss HP→0；敌方全灭。 寻求真实">
 <div class="when">13 · 寻求真实 · 第38回合 · enemy_phase · ch13-final · 反击收尾</div>
 <div class="what">马库斯用钢枪反击击破博伊斯</div><p>Turn38结束回合后，博伊斯攻击马库斯；马库斯钢枪反击命中，Boss HP→0；敌方全灭。</p>
-<div class="meta">行动者：马库斯 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="艾利乌德在(2,10)选择 Seize，第13章通关 从(12,5)沿南侧绕行12回合抵达(2,10) gate；菜单出现 Seize 并选择；11/11存活，PLAY TIME 46:14.22。 寻求真实">
+<div class="meta">行动者：马库斯 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch13" data-q="艾利乌德在(2,10)选择 Seize，第13章通关 从(12,5)沿南侧绕行12回合抵达(2,10) gate；菜单出现 Seize 并选择；11/11存活，PLAY TIME 46:14.22。 寻求真实">
 <div class="when">13 · 寻求真实 · 第50回合 · player_phase · ch13-final · 目标完成</div>
 <div class="what">艾利乌德在(2,10)选择 Seize，第13章通关</div><p>从(12,5)沿南侧绕行12回合抵达(2,10) gate；菜单出现 Seize 并选择；11/11存活，PLAY TIME 46:14.22。</p>
-<div class="meta">行动者：艾利乌德 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch14" data-q="第14章蠢动者们开始，11/11全员出击 经过准备画面确认11人全员出击；单位初始位置：艾利乌德(20,2)、马库斯(18,1)、罗文(20,1)、蕾贝卡(19,2)、巴特尔(18,3)、赫克托尔(20,3)、奥森(21,4)、塞拉(22,4)、疾(21,5)、多尔克斯(23,5)、马修(22,6)。 蠢动者们">
+<div class="meta">行动者：艾利乌德 · 置信度 high · verified · <a href="chapters/ch13.html">章节档案</a> · <a href="time-magic.html#tl-ch13-final">时间线 ch13-final</a> · 证据 reports/chapter13.html</div></div><div class="ev js-item" data-g-chapter="ch14" data-q="第14章蠢动者们开始，11/11全员出击 经过准备画面确认11人全员出击；单位初始位置：艾利乌德(20,2)、马库斯(18,1)、罗文(20,1)、蕾贝卡(19,2)、巴特尔(18,3)、赫克托尔(20,3)、奥森(21,4)、塞拉(22,4)、疾(21,5)、多尔克斯(23,5)、马修(22,6)。 蠢动者们">
 <div class="when">14 · 蠢动者们 · 第1回合 · player_phase · ch14-live · 章节开始</div>
 <div class="what">第14章蠢动者们开始，11/11全员出击</div><p>经过准备画面确认11人全员出击；单位初始位置：艾利乌德(20,2)、马库斯(18,1)、罗文(20,1)、蕾贝卡(19,2)、巴特尔(18,3)、赫克托尔(20,3)、奥森(21,4)、塞拉(22,4)、疾(21,5)、多尔克斯(23,5)、马修(22,6)。</p>
-<div class="meta">行动者：— · 置信度 high · verified · <a href="chapters/ch14.html">章节档案</a> · 证据 saves/states/ch14_07_turn1_start.sav</div></div><div class="ev js-item" data-g-chapter="ch14" data-q="马库斯钢枪击破(14,1)拉乌斯铁枪兵 马库斯移动到(14,2)，用钢枪对(14,1) HP22 Iron lance 敌人：Mt24×2 / Hit100；击杀，EXP86→90，HP32无损。 蠢动者们">
-<div class="when">14 · 蠢动者们 · 第1回合 · player_phase · ch14-live · Boss 伤害</div>
-<div class="what">马库斯钢枪击破(14,1)拉乌斯铁枪兵</div><p>马库斯移动到(14,2)，用钢枪对(14,1) HP22 Iron lance 敌人：Mt24×2 / Hit100；击杀，EXP86→90，HP32无损。</p>
-<div class="meta">行动者：马库斯 · 置信度 high · verified · <a href="chapters/ch14.html">章节档案</a> · 证据 saves/states/ch14_08_t1_mid_stopped.sav</div></div><div class="ev js-item" data-g-chapter="ch14" data-q="用户叫停，保存中途检查点 推进途中用户要求先停下；取消后台输入，保存 ch14_08_t1_mid_stopped.sav。现为暂停状态；多尔克斯行动状态未知。 蠢动者们">
+<div class="meta">行动者：— · 置信度 high · verified · <a href="chapters/ch14.html">章节档案</a> · <a href="time-magic.html#tl-ch14-live">时间线 ch14-live</a> · 证据 saves/states/ch14_07_turn1_start.sav</div></div><div class="ev js-item" data-g-chapter="ch14" data-q="马库斯钢枪击破(14,1)拉乌斯铁枪兵 马库斯移动到(14,2)，用钢枪对(14,1) HP22 的拉乌斯普通枪兵：Mt24×2 / Hit100；击杀，EXP86→90，HP32无损。 蠢动者们">
+<div class="when">14 · 蠢动者们 · 第1回合 · player_phase · ch14-live · 击破敌方单位</div>
+<div class="what">马库斯钢枪击破(14,1)拉乌斯铁枪兵</div><p>马库斯移动到(14,2)，用钢枪对(14,1) HP22 的拉乌斯普通枪兵：Mt24×2 / Hit100；击杀，EXP86→90，HP32无损。</p>
+<div class="meta">行动者：马库斯 · 置信度 high · verified · <a href="chapters/ch14.html">章节档案</a> · <a href="time-magic.html#tl-ch14-live">时间线 ch14-live</a> · 证据 saves/states/ch14_08_t1_mid_stopped.sav</div></div><div class="ev js-item" data-g-chapter="ch14" data-q="用户叫停，保存中途检查点 推进途中用户要求先停下；取消后台输入，保存 ch14_08_t1_mid_stopped.sav。现为暂停状态；多尔克斯行动状态未知。 蠢动者们">
 <div class="when">14 · 蠢动者们 · 第1回合 · player_phase · ch14-live · 暂停</div>
 <div class="what">用户叫停，保存中途检查点</div><p>推进途中用户要求先停下；取消后台输入，保存 ch14_08_t1_mid_stopped.sav。现为暂停状态；多尔克斯行动状态未知。</p>
-<div class="meta">行动者：— · 置信度 high · verified · <a href="chapters/ch14.html">章节档案</a> · 证据 saves/states/ch14_08_t1_mid_stopped.sav, screenshots/observations/ch14_14_map_start.png</div></div></div></div>
+<div class="meta">行动者：— · 置信度 high · verified · <a href="chapters/ch14.html">章节档案</a> · <a href="time-magic.html#tl-ch14-live">时间线 ch14-live</a> · 证据 saves/states/ch14_08_t1_mid_stopped.sav, screenshots/observations/ch14_14_map_start.png</div></div></div></div>
 </div>
-<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.0<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。</div><div class="backtop">生成时间 2026-12-20T00:50:50+08:00<br><a href="archive/handcrafted_index_through_ch13.html">旧版手工长卷（截至第13章）</a> · <a href="reports/index.html">战报档案</a> · <a href="README.md">README</a></div></div></footer>
+<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-20T01:10:52+08:00<br><a href="reports/index.html">战报档案</a> · <a href="journal/index.html">战地日记</a> · <a href="README.md">README</a> · <a href="archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
 </body></html>

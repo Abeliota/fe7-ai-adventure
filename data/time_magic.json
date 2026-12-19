@@ -74,7 +74,8 @@
       ],
       "source": "chapter8 战报 + 时间魔法账本",
       "confidence": "high",
-      "note_zh": "旧时间线 Turn43、8人存活（肯特阵亡）保留为历史分支。"
+      "note_zh": "旧时间线 Turn43、8人存活（肯特阵亡）保留为历史分支。",
+      "timeline_id": "ch08-retry-final"
     },
     {
       "id": "tm-ch08-02",
@@ -93,7 +94,8 @@
       ],
       "source": "chapter8 战报",
       "confidence": "high",
-      "note_zh": ""
+      "note_zh": "",
+      "timeline_id": "ch08-retry-final"
     },
     {
       "id": "tm-ch09-01",
@@ -112,7 +114,8 @@
       ],
       "source": "chapter9 战报",
       "confidence": "high",
-      "note_zh": ""
+      "note_zh": "",
+      "timeline_id": "ch09-retry-final"
     },
     {
       "id": "tm-ch09-02",
@@ -131,7 +134,8 @@
       ],
       "source": "chapter9 战报",
       "confidence": "high",
-      "note_zh": ""
+      "note_zh": "",
+      "timeline_id": "ch09-retry-final"
     },
     {
       "id": "tm-ch10-01",
@@ -150,7 +154,8 @@
       ],
       "source": "chapter10 战报",
       "confidence": "medium",
-      "note_zh": "具体阵亡经过在现有报告中记录较简。"
+      "note_zh": "具体阵亡经过在现有报告中记录较简。",
+      "timeline_id": "ch10-final"
     },
     {
       "id": "tm-ch10-02",
@@ -170,7 +175,8 @@
       ],
       "source": "chapter10 战报",
       "confidence": "medium",
-      "note_zh": "Turn71 阵亡与最终 T79 永久阵亡是两次不同事件。"
+      "note_zh": "Turn71 阵亡与最终 T79 永久阵亡是两次不同事件。",
+      "timeline_id": "ch10-final"
     },
     {
       "id": "tm-ch10-03",
@@ -189,7 +195,8 @@
       ],
       "source": "chapter10 战报",
       "confidence": "high",
-      "note_zh": ""
+      "note_zh": "",
+      "timeline_id": "ch10-final"
     },
     {
       "id": "tm-ch10-04",
@@ -208,7 +215,8 @@
       ],
       "source": "chapter10 战报",
       "confidence": "high",
-      "note_zh": ""
+      "note_zh": "",
+      "timeline_id": "ch10-final"
     },
     {
       "id": "tm-ch12-01",
@@ -227,7 +235,8 @@
       ],
       "source": "chapter12 战报",
       "confidence": "high",
-      "note_zh": ""
+      "note_zh": "",
+      "timeline_id": "ch12-final"
     },
     {
       "id": "tm-ch13-01",
@@ -246,7 +255,8 @@
       ],
       "source": "chapter13 战报",
       "confidence": "medium",
-      "note_zh": "报告写 T8 阵亡、读回点却标为 Turn13 起点；二者可能是存档标签/回合计数差异，待核实，不擅自改写。"
+      "note_zh": "报告写 T8 阵亡、读回点却标为 Turn13 起点；二者可能是存档标签/回合计数差异，待核实，不擅自改写。",
+      "timeline_id": "ch13-final"
     }
   ],
   "permanent_losses": [
@@ -377,7 +387,8 @@
       "evidence": [
         "reports/chapter8.html"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "timeline_id": "ch08-old"
     },
     {
       "id": "tl-ch08-retry",
@@ -388,7 +399,8 @@
       "evidence": [
         "reports/chapter8.html"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "timeline_id": "ch08-retry-final"
     },
     {
       "id": "tl-ch10-retry",
@@ -399,7 +411,8 @@
       "evidence": [
         "reports/chapter10.html"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "timeline_id": "ch10-final"
     },
     {
       "id": "tl-ch12-retry",
@@ -410,7 +423,8 @@
       "evidence": [
         "reports/chapter12.html"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "timeline_id": "ch12-final"
     },
     {
       "id": "tl-ch13-retry",
@@ -421,7 +435,8 @@
       "evidence": [
         "reports/chapter13.html"
       ],
-      "confidence": "medium"
+      "confidence": "medium",
+      "timeline_id": "ch13-final"
     }
   ]
 }

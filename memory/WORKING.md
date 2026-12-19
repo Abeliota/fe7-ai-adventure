@@ -1,11 +1,27 @@
-# Working Memory · 当前局面（恢复先读这里）
+# Working Memory · 动态入口（2.1）
 
-> 更新时间：2026-12-20 00:36:03 +08:00。**非实时直播；游戏已暂停。**
-> 单一事实源是 `data/current_state.json`，本页是摘要；如不一致以结构化文件为准。
+> 本页不再写死“现在第几章 / 哪个回合 / 哪些人 / 哪个存档”。当前状态只有一处：`data/current_state.json`；恢复点校验只有一处：`tools/resume.py --check`。
 
-- 章节：第14章《蠢动者们》（艾利乌德篇）· 第1回合 · 玩家阶段中途。
-- 状态：**暂停**（用户叫停；未继续输入）。恢复点 `saves/states/ch14_08_t1_mid_stopped.sav`；不要从 Turn1 起点重来。
-- 已做：马库斯在(14,2)用钢枪击破(14,1)拉乌斯铁枪兵（HP22→0，EXP86→90）；蕾贝卡移到(16,2)并待机。
-- 其余：艾利乌德(20,2)、罗文(20,1)、巴特尔(18,3)、赫克托尔(20,3)、奥森(21,4)、塞拉(22,4)、疾(21,5)、马修(22,6)尚未行动；**多尔克斯(23,5)行动状态未知**。
-- 敌方：内存扫描16个活跃槽；Boss 艾利库在(3,7) HP28；HUD OCR `Left21` 与扫描不一致，总敌数未知。
-- 下一步：用户允许继续后，先只读确认多尔克斯状态，再从恢复点继续第1回合。详见 `docs/AGENT_WORKFLOW.md`。
+## 恢复先读
+
+```powershell
+$py = Join-Path $env:USERPROFILE '.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
+& $py tools\resume.py --check
+```
+
+输出包含：当前 mode/状态标签、章节与回合、恢复点、时间线 ID、文件存在性与 SHA-256 校验、next_actions、uncertainties。
+
+## 然后读
+
+1. `data/current_state.json`：当前快照（静态、非实时直播；`mode` 可为 paused/active/cleared/unknown）。
+2. `data/timelines.json`：`recovery_timeline_id` 对应的时间线分支。
+3. `python tools/experience_lookup.py --scene turn_start --chapter <当前章>`：按场景检索经验。
+4. 需要时再读 `data/events.jsonl`、`data/time_magic.json`、`data/characters.json`、`data/chapters.json` 与 `docs/AGENT_WORKFLOW.md`。
+
+## 不要
+
+- 不要读旧 `memory/game_progress.md` / `runtime_state.json` 的旧“当前状态”当事实；
+- 不要在用户未允许时运行 `tools/resume.py --load` 或发送按键；
+- 不要为历史无可靠记录的数据补写/追溯（保持 null/未知）。
+
+恢复/停止/读档/发布流程见 [AGENT_WORKFLOW.md](../docs/AGENT_WORKFLOW.md)。

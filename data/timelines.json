@@ -1,0 +1,240 @@
+{
+  "schema_version": "2.0.0",
+  "updated_at": "2026-12-20",
+  "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
+  "timelines": [
+    {
+      "id": "prologue-final",
+      "chapter_id": "prologue",
+      "label_zh": "第00章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "该章最终保留的时间线。历史旧分支如未被单独记录，不强行补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch01-final",
+      "chapter_id": "ch01",
+      "label_zh": "第01章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "该章最终保留的时间线。历史旧分支如未被单独记录，不强行补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch02-final",
+      "chapter_id": "ch02",
+      "label_zh": "第02章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "该章最终保留的时间线。历史旧分支如未被单独记录，不强行补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch03-final",
+      "chapter_id": "ch03",
+      "label_zh": "第03章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "该章最终保留的时间线。历史旧分支如未被单独记录，不强行补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch04-final",
+      "chapter_id": "ch04",
+      "label_zh": "第04章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "该章最终保留的时间线。历史旧分支如未被单独记录，不强行补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch05-final",
+      "chapter_id": "ch05",
+      "label_zh": "第05章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "该章最终保留的时间线。历史旧分支如未被单独记录，不强行补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch06-final",
+      "chapter_id": "ch06",
+      "label_zh": "第06章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "该章最终保留的时间线。历史旧分支如未被单独记录，不强行补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch07-final",
+      "chapter_id": "ch07",
+      "label_zh": "第07章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "该章最终保留的时间线。历史旧分支如未被单独记录，不强行补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch08-retry-final",
+      "chapter_id": "ch08",
+      "label_zh": "第08章 最终线",
+      "status": "final",
+      "parent_id": "ch08-old",
+      "trigger_event_id": "tm-ch08-01",
+      "rollback_turn": 2,
+      "rollback_checkpoint": "saves/states/ch8_09_turn2_start.sav",
+      "summary_zh": "重打线：Turn36 / 9/9 全员存活；三次读档中的前两次计入正式时间魔法。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high",
+      "save_prefixes": [
+        "ch8r_"
+      ],
+      "highlight_dirs": [
+        "chapter8_retry"
+      ]
+    },
+    {
+      "id": "ch09-retry-final",
+      "chapter_id": "ch09",
+      "label_zh": "第09章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": "tm-ch09-01",
+      "rollback_turn": 6,
+      "rollback_checkpoint": "saves/states/ch9_retry_18_t6_sain_rescued.sav",
+      "summary_zh": "第9章回档线：Erk、Florina 先后阵亡→读回；最终 11/11。旧父线未单独结构化，不补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch10-final",
+      "chapter_id": "ch10",
+      "label_zh": "第10章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": "tm-ch10-01",
+      "rollback_turn": 13,
+      "rollback_checkpoint": "saves/states/ch10_retry_30_t13_lyn102.sav",
+      "summary_zh": "第10章多次回档线：Lucius、Serra、Lyn、Wallace 阵亡→回档；Serra 最终线 T79 再次阵亡，接受永久损失。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch11-final",
+      "chapter_id": "ch11",
+      "label_zh": "第11章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "该章最终保留的时间线。历史旧分支如未被单独记录，不强行补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch12-final",
+      "chapter_id": "ch12",
+      "label_zh": "第12章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": "tm-ch12-01",
+      "rollback_turn": 8,
+      "rollback_checkpoint": "saves/states/ch12_28_t8_bartre_hit.sav",
+      "summary_zh": "第12章：Bartre T8 阵亡→读回；Lowen Rescue 救回；最终 8/8。旧父线未单独结构化，不补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch13-final",
+      "chapter_id": "ch13",
+      "label_zh": "第13章 最终线",
+      "status": "final",
+      "parent_id": null,
+      "trigger_event_id": "tm-ch13-01",
+      "rollback_turn": 8,
+      "rollback_checkpoint": "saves/states/ch13_27_t13_start.sav",
+      "summary_zh": "第13章：Rebecca T8 阵亡→读回；最终 11/11。旧父线/检查点回合标签仍按原文保留，未核实部分不补造。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch14-live",
+      "chapter_id": "ch14",
+      "label_zh": "第14章 当前进行线",
+      "status": "active",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "当前进行中的第14章线；尚未发生正式回档。",
+      "source": "历史整理：战报/时间魔法账本/事件记录",
+      "confidence": "high"
+    },
+    {
+      "id": "ch07-old",
+      "chapter_id": "ch07",
+      "label_zh": "第07章 旧线（艾尔克两次阵亡）",
+      "status": "abandoned",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "summary_zh": "旧线保留在战报/存档中；最终线未沿用。旧分支形成过程未单独结构化，不补造。",
+      "source": "历史整理：战报",
+      "confidence": "medium"
+    },
+    {
+      "id": "ch08-old",
+      "chapter_id": "ch08",
+      "label_zh": "第08章 旧线（Turn43 / 8人存活 / 肯特阵亡）",
+      "status": "abandoned",
+      "parent_id": null,
+      "trigger_event_id": null,
+      "rollback_turn": null,
+      "rollback_checkpoint": null,
+      "save_prefixes": [
+        "ch8_"
+      ],
+      "highlight_dirs": [
+        "chapter8"
+      ],
+      "summary_zh": "旧线以8人收场；后来改为重打。旧线存档与旧高亮保留。",
+      "source": "历史整理：战报/存档名/高亮目录",
+      "confidence": "high"
+    }
+  ]
+}

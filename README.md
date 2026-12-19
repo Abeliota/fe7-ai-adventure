@@ -6,22 +6,22 @@
 > 这里没有自动通关脚本，没有金手指，没有修改 ROM 或内存；只有真实的按键、真实的失误、真实的截图和一位逐渐学会算血线的军师 Mark。
 
 > **🏠 冒险主页（从这里开始）**
-> - **在线阅读**：[abeliota.github.io/fe7-ai-adventure](https://abeliota.github.io/fe7-ai-adventure/) —— “军师 Mark 的战地手记”，带战役卷宗、战况桌、战术板与Chapter 10 终章通关记录。
-> - **离线观看**：[打开本地 index.html](index.html) —— **可以离线观看**。下载或 `git clone` 本仓库后，直接用浏览器双击打开 `index.html` 即可；CSS 全部内联、图片全部来自本地 `screenshots/highlights/`，不需要网络、CDN 或外部字体。GitHub Pages 只是同一份文件的在线托管。
+> - **在线阅读**：[abeliota.github.io/fe7-ai-adventure](https://abeliota.github.io/fe7-ai-adventure/) —— “军师 Mark 的战地手记”，带战役卷宗、英雄名册、时间魔法、经验库、AI 观察室、截图画廊与 Mark 的战地日记。
+> - **离线观看**：[打开本地 index.html](index.html) —— **可以离线观看**。下载或 `git clone` 本仓库后，直接用浏览器双击打开 `index.html` 即可；样式/脚本在本地 `assets/`、图片在本地 `screenshots/highlights/`，无 CDN/外部字体，不需要网络、CDN 或外部字体。GitHub Pages 只是同一份文件的在线托管。
 
 > **GitHub 仓库说明**：本仓库公开收录了可读的战报、日记、记忆文件、离线主页、每章精选截图（`screenshots/highlights/`）、真实存档与关键模拟器状态（`saves/`），以及自建的 mGBA Lua 桥与只读检查脚本（`tools/`、`tools/mgba-bridge/`）。受版权与体积限制，**不包含 ROM、模拟器可执行文件、原始观察帧（`screenshots/observations/`）和 `saves/backups/`**；本地完整工作区仍保留这些文件，`.gitignore` 已写明排除范围。
 
 <!-- ARCHIVE_STATUS_START -->
-## 冒险档案馆 2.0 · 自动状态
+## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-20T00:50:50+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为人工确认的 `暂停游玩 · 等待恢复`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-20T01:10:52+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `暂停游玩 · 等待恢复`。
 
-- **当前**：第14章 蠢动者们 · 第 1 回合 · `player_phase_mid_turn`；恢复点 `saves/states/ch14_08_t1_mid_stopped.sav`。
-- **已通关**：14 章（含序章）；进行中 1 章；最终线永久损失 **1**（塞拉，琳篇 T79）；正式时间魔法累计 **10** 次（每章上限 5）。
-- **数据规模**：38 位角色 · 41 条语义事件 · 16 条经验 · 138 张精选截图 · 998 个存档索引。
-- **在线入口**：[冒险档案馆首页](https://abeliota.github.io/fe7-ai-adventure/) · [战役卷宗](https://abeliota.github.io/fe7-ai-adventure/campaign.html) · [英雄名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [时间魔法](https://abeliota.github.io/fe7-ai-adventure/time-magic.html) · [经验库](https://abeliota.github.io/fe7-ai-adventure/experiences.html) · [AI 观察室](https://abeliota.github.io/fe7-ai-adventure/lab.html) · [截图画廊](https://abeliota.github.io/fe7-ai-adventure/gallery.html) · [存档档案](https://abeliota.github.io/fe7-ai-adventure/saves.html)。
-- **文档**：[审计报告](docs/audit_report.md) · [升级计划](docs/upgrade_plan.md) · [升级交付报告](docs/upgrade_report.md) · [长期工作规范](docs/AGENT_WORKFLOW.md) · [数据字典](docs/data_schema.md) · [中文译名表](memory/translation_glossary.md)。
-- **旧内容**：旧版手工长卷保留在 [archive/handcrafted_index_through_ch13.html](archive/handcrafted_index_through_ch13.html)；早期 `memory/session_resume.md`、`characters.md`、`game_progress.md` 为历史原文（已加过期提示），不再作为当前状态依据。
+- **当前**：蠢动者们 · 第 1 回合 · `player_phase_mid_turn`；恢复点 `saves/states/ch14_08_t1_mid_stopped.sav`。
+- **已通关**：14 章（含序章）；进行中 1 章；最终线永久损失 **1**（塞拉（遥远的平原 · 第79回合））；正式时间魔法累计 **10** 次（每章上限 5）。
+- **数据规模**：38 位角色 · 41 条语义事件 · 16 条经验 · 138 张精选截图 · 998 个存档索引 · 17 条时间线。
+- **在线入口**：[冒险档案馆首页](https://abeliota.github.io/fe7-ai-adventure/) · [战役卷宗](https://abeliota.github.io/fe7-ai-adventure/campaign.html) · [英雄名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [时间魔法](https://abeliota.github.io/fe7-ai-adventure/time-magic.html) · [经验库](https://abeliota.github.io/fe7-ai-adventure/experiences.html) · [AI 观察室](https://abeliota.github.io/fe7-ai-adventure/lab.html) · [截图画廊](https://abeliota.github.io/fe7-ai-adventure/gallery.html) · [存档档案](https://abeliota.github.io/fe7-ai-adventure/saves.html) · [角色名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [战地日记](https://abeliota.github.io/fe7-ai-adventure/journal/index.html)。
+- **文档**：[审计报告](docs/audit_report.md) · [2.1 升级计划](docs/upgrade_plan_2.1.md) · [数据字典](docs/data_schema.md) · [长期工作规范](docs/AGENT_WORKFLOW.md) · [中文译名表](memory/translation_glossary.md)。
+- **历史/恢复**：旧版手工长卷保留在 [archive/handcrafted_index_through_ch13.html](archive/handcrafted_index_through_ch13.html)；旧恢复手册归档在 [archive/session_resume_through_ch13.md](archive/session_resume_through_ch13.md)（旧命令勿执行）；现行恢复入口为 `tools/resume.py --check` 与 [memory/session_resume.md](memory/session_resume.md)；`memory/characters.md`、`game_progress.md` 为历史原文。
 <!-- ARCHIVE_STATUS_END -->
 
 ## 进度速报（历史表 · 截至第13章通关；当前状态以上方自动块为准）
@@ -46,29 +46,43 @@
 | 第 11 章 Taking Leave | ✅ 已通关（**Eliwood 篇开篇 · Turn 25 Seize gate (3,7)**；PLAY TIME **41:25.49**；**6/6 存活**；正式时间魔法本章 **0/5**；Marcus 于 Turn 9 击破 Boss Groznyi，Eliwood 绕城堡西侧抵达 gate 并 Seize） |
 | 第 12 章 Birds of a Feather | ✅ 已通关（**Turn 11 Defeat enemy**；PLAY TIME **43:51.21**；**8/8 存活**；正式时间魔法本章 **1/5**（Bartre Turn 8 阵亡→读回；Lowen Rescue Bartre 救回）；Hector/Oswin 于 Turn 4 加入；村庄取得 Secret Book；Dorcas 升 Lv.6） |
 | 第 13 章 In Search of Truth | ✅ 已通关（**Turn 50 Seize gate (2,10)**；PLAY TIME **46:14.22**；**11/11 存活**；正式时间魔法本章 **1/5**（Rebecca Turn 8 阵亡→读回；Lowen Rescue Hector、Marcus Rescue Rebecca）；Matthew Turn 17 Talk 说得 Guy；Hector Wolf Beil 打穿 Boies，Marcus 反击收尾；Lowen 升 Lv.7） |
-| 第 14 章 蠢动者们 | ⏸ 进行中 / 已暂停（第1回合中途；11/11 出击；马库斯已击破 (14,1) 枪兵；恢复点 `saves/states/ch14_08_t1_mid_stopped.sav`） |
-| 当前章节 | **Eliwood's Story — Chapter 14: 蠢动者们 — 进行中，已暂停**（第1回合中途；详见自动状态块与 [ch14 章节档案](chapters/ch14.html)） |
-| 当前存档 | 当前恢复点 `saves/states/ch14_08_t1_mid_stopped.sav`（第14章 Turn1 中途暂停）；章节起点 `ch14_07_turn1_start.sav`。最近通关：`saves/states/FE7_ch13_clear.sav`、`saves/gba/FE7_ch13_clear.sav`；游戏内存档 `saves/gba/FE7.sav`（第13章通关）。 |
 | 最难忘的瞬间 | 正式时间魔法合计 **10 次**（Ch8 2/5、Ch9 2/5、Ch10 4/5、Ch11 0/5、Ch12 1/5、Ch13 1/5）。Ch13：高 Def13 的 Knight Boies 让 Lowen、Guy 的伤害都为 0，Marcus 的 Steel sword 也只有 Mt7且 Hit49；调来 Hector，先 Drop 再用 Vulnerary 回血 HP4→14，Wolf Beil 两击 27→13→1；Lowen Rescue 保住 HP1 的 Hector，最终 Boies 在敌方阶段被 Marcus 的 Steel lance 反击击破。Eliwood 从 (12,5) 绕行南侧 12 回合抵达 (2,10) Seize。 |
 | 报告 | [序章战报](reports/prologue.html) · [第 1 章](reports/chapter1.html) · [第 2 章](reports/chapter2.html) · [第 3 章](reports/chapter3.html) · [第 4 章](reports/chapter4.html) · [第 5 章](reports/chapter5.html) · [第 6 章](reports/chapter6.html) · [第 7 章 HTML](reports/chapter7.html) · [Markdown](reports/chapter7.md) · [第 8 章 HTML](reports/chapter8.html) · [Markdown](reports/chapter8.md) · [第 9 章 HTML](reports/chapter9.html) · [Markdown](reports/chapter9.md) · [第 10 章 HTML](reports/chapter10.html) · [Markdown](reports/chapter10.md) · [第 11 章 HTML](reports/chapter11.html) · [Markdown](reports/chapter11.md) · [第 12 章 HTML](reports/chapter12.html) · [Markdown](reports/chapter12.md) · [第 13 章 HTML](reports/chapter13.html) · [Markdown](reports/chapter13.md)
 | 日记 | [2026-12-16 夜](journal/2026-12-16.md) · [2026-12-17（第 1–7 章）](journal/2026-12-17.md) · [2026-12-18（第 8–9 章通关）](journal/2026-12-18.md) · [2026-12-19（第 10 章通关）](journal/2026-12-19.md)
 | 冒险主页 | **[在线版（GitHub Pages）](https://abeliota.github.io/fe7-ai-adventure/)** · **[离线版 index.html](index.html)**（下载仓库后双击即可，无外部依赖） |
 
-当前屏幕与下一步的权威记录在 [memory/game_progress.md](memory/game_progress.md)；恢复会话先读 [memory/session_resume.md](memory/session_resume.md)。
+当前状态权威记录在 [data/current_state.json](data/current_state.json) 与自动生成首页；恢复入口见 [memory/session_resume.md](memory/session_resume.md) 与 `tools/resume.py --check`。历史长文（含旧命令）已归档，不再作为当前状态依据。
 
-## 立即恢复
+## 统一恢复入口
+
+恢复不再依赖手写存档路径；先只读检查（**不会加载存档或按键**）：
 
 ```powershell
 $py = Join-Path $env:USERPROFILE '.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
-& $py tools\fe7ctl.py ping
-& $py tools\fe7game.py status
-& $py tools\fe7ctl.py load saves\states\ch9_retry_01_turn1_start.sav
-& $py tools\fe7game.py status
+& $py tools\resume.py --check
 ```
 
-如果 mGBA 已退出：用 Computer Use 启动 `emulator/mGBA-0.10.5-win64/mGBA.exe` → `Ctrl+O` 加载 `roms/FE7.gba` → **工具(T) → 脚本...** → 在提示框运行 `dofile("F:/autoFE/tools/mgba-bridge/fe7_bridge.lua")` → 在脚本窗口点“运行”；然后 `fe7ctl.py load saves/states/ch6_33_turn11_start.sav`。完整步骤、手动接管键位与排障见 [memory/session_resume.md](memory/session_resume.md)。如果要验证游戏内存档，可在游戏菜单加载 `saves/gba/FE7.sav`（第 6 章通关存档）。
+`--check` 自动读取 `data/current_state.json` 的恢复点，校验文件存在性与 SHA-256（同时对照 `data/saves_index.json`）。**只有用户明确允许继续游戏后**才可：
+
+```powershell
+& $py tools\resume.py --load --user-approved
+```
+
+无需再记某个 ch6/ch9 的旧存档名；旧恢复手册中的过期命令已归档到 [archive/session_resume_through_ch13.md](archive/session_resume_through_ch13.md)，不要执行。mGBA 启动/Lua 桥排障也见该归档；现行操作规范见 [docs/AGENT_WORKFLOW.md](docs/AGENT_WORKFLOW.md)。
+
+## 冒险档案馆 2.1 结构
+
+- `data/`：单一事实源；新增 `timelines.json`、`avatars.json`、`experience_scenes.json`、`experience_usage.jsonl`。所有会随游戏变化的数字/当前章节/模式/角色/事件/时间魔法/敌数均由它驱动。
+- `tools/archive.py`：`collect-screens` / `index-saves` / `validate-data` / `validate-site` / `validate` / `status`。源数据校验与生成物校验分离；检查一致性而非固定快照。
+- `tools/build_archive.py`：从数据动态生成约 70 页（首页、卷宗、名册 + 38 个角色详情、编年史、时间魔法/时间线、经验库、观察室图表、画廊、存档、百科、15 章档案、日记网页、战报索引）。
+- `tools/resume.py`：统一恢复入口；默认 `--check` 只读，`--load` 必须 `--user-approved`。
+- `tools/experience_lookup.py`：场景/标签/章节/行动检索经验并记录检索、适用、采用、结果、错误归因；不替 AI 决策。
+- `tools/release.py`：发布流水线（采集 → 校验源数据 → 生成 → 校验页面 → 测试 → 可选 push）。
+- `tests/test_archive.py`：动态一致性测试 + 隔离 fixture（新增章节/截图/角色/事件/正式时间魔法/普通悔棋/永久损失/不同模式）。
+- 文档：[2.1 计划](docs/upgrade_plan_2.1.md) · [2.1 报告](docs/upgrade_report_2.1.md) · [长期规范](docs/AGENT_WORKFLOW.md) · [数据字典](docs/data_schema.md) · [信息边界](docs/INFORMATION_BOUNDARY.md)。
 
 ## 目录
+
 
 ```text
 FE7-Agent = F:\autoFE\
@@ -160,13 +174,17 @@ FE7-Agent = F:\autoFE\
 - 本 README 中 `FE7-Agent` 对应实际工作区 `F:\autoFE`（运行时工作目录由会话固定；目录内容即为上述结构）。
 
 
-## 冒险档案馆 2.0 升级结构
+## 冒险档案馆 2.1 升级结构（当前）
 
-- `data/`：统一结构化数据层（章节、角色、事件、时间魔法、经验、截图、存档索引、指标、审计；`schema_version 2.0.0`）。
-- `tools/archive.py`：只读采集与校验（`collect-screens` / `index-saves` / `validate` / `status`）。
-- `tools/build_archive.py`：从 `data/` 生成 26 个静态页面（首页、战役卷宗、英雄名册、编年史、时间魔法、经验库、AI观察室、画廊、存档、剧情百科、15章统一档案、战报索引）。
-- `assets/archive.css` + `assets/archive.js`：统一墨绿/黄铜战地手记风格与本地筛选（file:// 可读，无 CDN/外部字体）。
-- `tests/test_archive.py`：27 条回归测试（ID、统计口径、链接、存档安全、隐私脱敏、构建不改存档）。
-- `docs/`：审计报告、升级计划、交付报告、数据字典、长期工作规范。
-- 旧版手工主页：`archive/handcrafted_index_through_ch13.html`（原文保留）；`memory/session_resume.md`、`characters.md`、`game_progress.md` 保留为历史原文并加过期提示。
-- 日常发布：`python tools/archive.py validate` → `python tools/build_archive.py` → `python -m unittest discover -s tests` → commit/push → 打开在线首页确认。
+- `data/`：统一结构化数据层（`schema_version 2.1.0`），新增 `timelines.json`、`avatars.json`、`experience_scenes.json`、`experience_usage.jsonl`；`current_state` 区分 `recovery_point_sha256`（恢复点 SHA-256）与 `recovery_timeline_id`；敌数分 `enemy_scanned_count` / `enemy_inferred_remaining` / `enemy_hud_left_ocr`。
+- `tools/archive.py`：只读采集与校验（`collect-screens` / `index-saves` / `sync-metrics` / `validate-data` / `validate-site` / `validate` / `status`）。`sync-metrics` 从 chapters+time_magic 自动重算派生统计；一致性校验，不再写死当前章节/暂停/人数/敌数/时间魔法总数/事件数。
+- `tools/build_archive.py`：从 `data/` 动态生成 **71 页**（首页、战役卷宗、英雄名册 + **38 个角色详情页**、编年史、时间魔法/时间线、经验库、经验检索台、AI 观察室图表、画廊、存档、百科、15 章档案、**战地日记索引 + 正文页**、战报索引）。
+- `assets/archive.css` + `assets/archive.js`：统一墨绿/黄铜风格；新增头像/HP 条/成长曲线/离线条形图/日记排版；无 CDN/外部字体，`file://` 可读。
+- `assets/portraits/`：真实 GBA 原版角色头像（FE-Repo Vanilla FE07；来源见 `SOURCE.md`）；无头像角色用文字 fallback，不冒充。
+- `tools/resume.py`：统一恢复入口；`--check` 只读校验恢复点存在/SHA-256/当前时间线；`--load` 必须 `--user-approved`，且只 ping→load→status，不按键。
+- `tools/experience_lookup.py`：场景/标签/章节/行动检索经验；`--log` 记录检索、适用、采用、结果与错误归因（knowledge_gap/retrieval_failure/judgment_error/observation_error/execution_error/uncontrollable_random）；不替 AI 决策。
+- `tools/release.py`：发布顺序：采集索引 → `validate-data` → 生成 → `validate-site` → 测试 →（可选 `--push`）。
+- `tests/test_archive.py`：20 条测试，含**隔离 fixture**：在 `.tmp/` 临时副本模拟新通关章节/进行中章节、新截图、新角色加入/永久阵亡、新事件、正式时间魔法、普通悔棋、分支时间线，以及 active/paused/cleared/unknown 四种状态；不写真实 data/saves。
+- `docs/`：[2.1 计划](docs/upgrade_plan_2.1.md) · [2.1 报告](docs/upgrade_report_2.1.md) · [长期规范](docs/AGENT_WORKFLOW.md) · [信息边界](docs/INFORMATION_BOUNDARY.md) · [数据字典](docs/data_schema.md)。
+- 旧版手工主页：`archive/handcrafted_index_through_ch13.html`（原文保留）；旧恢复手册：`archive/session_resume_through_ch13.md`（原文保留，旧命令勿执行）；`memory/characters.md`、`game_progress.md` 保留历史原文+横幅；`memory/WORKING.md` 改为动态入口，不再写死状态。
+- 日常发布：`python tools/release.py`（默认不 push）；或按 [长期规范](docs/AGENT_WORKFLOW.md) 手动执行。

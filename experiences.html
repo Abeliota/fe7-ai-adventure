@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>军师的战术经验库 · 军师 Mark 的战地手记</title>
 <meta name="description" content="军师 Mark 的《火焰纹章：烈火之剑》冒险档案馆：真实游玩、真实失败、可追溯的战报与经验。">
-<meta name="generator" content="tools/build_archive.py; schema 2.0.0">
+<meta name="generator" content="tools/build_archive.py; schema 2.1.0">
 <link rel="stylesheet" href="assets/archive.css">
 <script defer src="assets/archive.js"></script>
 </head><body>
@@ -10,121 +10,139 @@
 <div class="wrap">
 <nav class="nav"><a class="brand" href="index.html"><span class="seal">军师<br>手记</span><span><strong>烈火之剑 · 冒险档案馆</strong><small>Mark's Tactician Field Archive</small></span></a><div class="navlinks"><a class="" href="index.html">首页</a><a class="" href="campaign.html">战役卷宗</a><a class="" href="characters.html">英雄名册</a><a class="" href="chronicle.html">冒险编年史</a><a class="" href="time-magic.html">时间魔法</a><a class="on" href="experiences.html">经验库</a><a class="" href="lab.html">观察室</a><a class="" href="gallery.html">截图画廊</a><a class="" href="saves.html">存档档案</a><a class="" href="lore.html">剧情百科</a></div></nav>
 
-<header class="hero" style="padding-bottom:12px"><div><div class="kicker">05 / PROCEDURAL MEMORY</div><h1>军师的战术经验库</h1><p class="lede">16 条结构化经验，按“客观机制 / 一般战术 / 特定地图 / 操作经验”分类。每条带来源、证据、已知例外、应用与违反记录；<b>单次成功不等于普遍规律</b>。</p></div></header>
-<div class="alert"><strong>闭环：</strong>战前计划（检索经验）→ 回合检查（触发情境）→ 行动后核对（预测 vs 实际）→ 战后复盘（应用/违反）→ 经验更新（新条目/反例）。本页只展示已经写下的；未来假设会标为“待验证”。</div>
-<div class="filter-scope"><div class="filters"><button class="btn js-filter on" data-group="cat" data-val="">全部 16</button><button class="btn js-filter" data-group="cat" data-val="game_mechanic">游戏客观机制 1</button><button class="btn js-filter" data-group="cat" data-val="general_tactic">一般战术原则 8</button><button class="btn js-filter" data-group="cat" data-val="map_specific">特定地图经验 2</button><button class="btn js-filter" data-group="cat" data-val="operation">操作经验 4</button><button class="btn js-filter" data-group="cat" data-val="hypothesis">待验证假设 0</button><button class="btn js-filter" data-group="cat" data-val="meta">元规则 / 记录诚实 1</button><input class="js-search" type="search" placeholder="搜索经验 / 情境 / 证据…" aria-label="搜索经验"><span class="small js-count"></span></div><div class="grid g2"><article class="card js-item" id="EXP-001" data-g-cat="general_tactic" data-q="EXP-001 先看预测，再决定是否出手 出手前读双方 HP、伤害 Mt、命中 Hit、会心 Crit、攻击次数与反击风险；不知道结果就不要按 A。 任意单位选择 Attack 前；出现战斗预测面板时。">
+<header class="hero" style="padding-bottom:12px"><div><div class="kicker">05 / PROCEDURAL MEMORY</div><h1>军师的战术经验库</h1><p class="lede">16 条结构化经验，按“客观机制 / 一般战术 / 特定地图 / 操作经验 / 假设 / 元规则”分类。每条带来源、证据、已知例外、应用与违反记录；<b>单次成功不等于普遍规律</b>。</p></div></header>
+<div class="alert"><strong>闭环：</strong>战前计划（检索经验）→ 回合检查（触发情境）→ 行动后核对（预测 vs 实际）→ 战后复盘（应用/违反/错误归因）→ 经验更新（新条目/反例）。检索工具只返回相关经验与提示，<b>不代替 AI 决策</b>。<br>命令：<code>python tools/experience_lookup.py --scene end_turn --chapter ch14</code>；记录：<code>--log</code>。</div>
+<div class="filter-scope"><div class="filters"><button class="btn js-filter on" data-group="cat" data-val="">全部 16</button><button class="btn js-filter" data-group="cat" data-val="game_mechanic">游戏客观机制 1</button><button class="btn js-filter" data-group="cat" data-val="general_tactic">一般战术原则 8</button><button class="btn js-filter" data-group="cat" data-val="map_specific">特定地图经验 2</button><button class="btn js-filter" data-group="cat" data-val="operation">操作经验 4</button><button class="btn js-filter" data-group="cat" data-val="hypothesis">待验证假设 0</button><button class="btn js-filter" data-group="cat" data-val="meta">元规则 / 记录诚实 1</button><input class="js-search" type="search" placeholder="搜索经验 / 情境 / 证据 / 标签…" aria-label="搜索经验"><span class="small js-count"></span></div><div class="grid g2"><article class="card js-item" id="EXP-001" data-g-cat="general_tactic" data-q="EXP-001 先看预测，再决定是否出手 出手前读双方 HP、伤害 Mt、命中 Hit、会心 Crit、攻击次数与反击风险；不知道结果就不要按 A。 任意单位选择 Attack 前；出现战斗预测面板时。 [&#x27;决策&#x27;, &#x27;战斗预测&#x27;]">
 <div class="chips"><span class="chip">EXP-001</span><span class="chip">一般战术原则</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>先看预测，再决定是否出手</h3><p><b>经验：</b>出手前读双方 HP、伤害 Mt、命中 Hit、会心 Crit、攻击次数与反击风险；不知道结果就不要按 A。</p><p><b>触发情境：</b>任意单位选择 Attack 前；出现战斗预测面板时。</p>
+<div class="chips"><span class="chip">#决策</span><span class="chip">#战斗预测</span></div>
 <p class="small"><b>来源章节：</b>精灵之剑、跨越国境、寻求真实 · <b>证据：</b>reports/chapter2.html, reports/chapter5.html, reports/chapter13.html</p>
 
 <p class=small><b>应用记录：1</b></p><ul><li><b>寻求真实</b>：先用罗文、疾、马库斯分别查看对博伊斯的预测，发现 Mt0/低命中后停止硬拼，改找赫克托尔破防。 <span class="small">→ success</span></li></ul>
 
-</article><article class="card js-item" id="EXP-002" data-g-cat="general_tactic" data-q="EXP-002 高防 Boss 先问谁能破防，而不是轮流试 Def 很高时，剑系低 Str 角色可能显示 Mt0；此时换高威力/特效武器或高 Str 单位，不要把 0 伤害攻击当消耗。 敌方 Def 高、多个单位预测伤害为 0 或个位数时。">
+</article><article class="card js-item" id="EXP-002" data-g-cat="general_tactic" data-q="EXP-002 高防 Boss 先问谁能破防，而不是轮流试 Def 很高时，剑系低 Str 角色可能显示 Mt0；此时换高威力/特效武器或高 Str 单位，不要把 0 伤害攻击当消耗。 敌方 Def 高、多个单位预测伤害为 0 或个位数时。 [&#x27;Boss&#x27;, &#x27;高防&#x27;]">
 <div class="chips"><span class="chip">EXP-002</span><span class="chip">一般战术原则</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>高防 Boss 先问谁能破防，而不是轮流试</h3><p><b>经验：</b>Def 很高时，剑系低 Str 角色可能显示 Mt0；此时换高威力/特效武器或高 Str 单位，不要把 0 伤害攻击当消耗。</p><p><b>触发情境：</b>敌方 Def 高、多个单位预测伤害为 0 或个位数时。</p>
+<div class="chips"><span class="chip">#Boss</span><span class="chip">#高防</span></div>
 <p class="small"><b>来源章节：</b>寻求真实 · <b>证据：</b>reports/chapter13.html, screenshots/highlights/chapter13/ch13_01_guy_zero_damage.png</p>
 
 <p class=small><b>应用记录：1</b></p><ul><li><b>寻求真实</b>：罗文、疾对博伊斯 0 伤害；改让赫克托尔用沃夫拜尔 Mt14 / Hit71 两击，再由马库斯钢枪反击收尾。 <span class="small">→ success</span></li></ul>
 
-</article><article class="card js-item" id="EXP-003" data-g-cat="operation" data-q="EXP-003 伤药会结束行动；残血先回血再上前 使用伤药要占一个行动；不要把 1–4 HP 的单位留在敌方远程/骑兵范围里再想喝药。 回合内考虑让残血单位喝伤药、或准备结束回合时。">
+</article><article class="card js-item" id="EXP-003" data-g-cat="operation" data-q="EXP-003 伤药会结束行动；残血先回血再上前 使用伤药要占一个行动；不要把 1–4 HP 的单位留在敌方远程/骑兵范围里再想喝药。 回合内考虑让残血单位喝伤药、或准备结束回合时。 [&#x27;伤药&#x27;, &#x27;行动经济&#x27;]">
 <div class="chips"><span class="chip">EXP-003</span><span class="chip">操作经验</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>伤药会结束行动；残血先回血再上前</h3><p><b>经验：</b>使用伤药要占一个行动；不要把 1–4 HP 的单位留在敌方远程/骑兵范围里再想喝药。</p><p><b>触发情境：</b>回合内考虑让残血单位喝伤药、或准备结束回合时。</p>
+<div class="chips"><span class="chip">#伤药</span><span class="chip">#行动经济</span></div>
 <p class="small"><b>来源章节：</b>小小佣兵团、遥远的平原、寻求真实 · <b>证据：</b>reports/chapter3.html, reports/chapter10.html, reports/chapter13.html</p>
 
 <p class=small><b>应用记录：1</b></p><ul><li><b>寻求真实</b>：赫克托尔 HP4 被放到(1,11)后先喝伤药到 14，下一回合才走到(2,11)用沃夫拜尔攻击。 <span class="small">→ success</span></li></ul>
 <p class=small><b>违反/失误记录：1</b></p><ul><li><b>遥远的平原</b>：未被及时保护的残血单位在 T79 阵亡；Serra 永久损失。 <span class="small">→ loss</span></li></ul>
-</article><article class="card js-item" id="EXP-004" data-g-cat="general_tactic" data-q="EXP-004 Rescue 是保命与腾位置的组合技 当残血单位留在敌方面前会死时，让相邻友军 Rescue 把他背起；同时确认 Aid &gt; Con，并记得背人的单位仍可能被攻击。 某友军位于敌方攻击范围且 HP 很低；或需要腾出关键格子（如 Boss 相邻格）时。">
+</article><article class="card js-item" id="EXP-004" data-g-cat="general_tactic" data-q="EXP-004 Rescue 是保命与腾位置的组合技 当残血单位留在敌方面前会死时，让相邻友军 Rescue 把他背起；同时确认 Aid &gt; Con，并记得背人的单位仍可能被攻击。 某友军位于敌方攻击范围且 HP 很低；或需要腾出关键格子（如 Boss 相邻格）时。 [&#x27;Rescue&#x27;, &#x27;保命&#x27;]">
 <div class="chips"><span class="chip">EXP-004</span><span class="chip">一般战术原则</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>Rescue 是保命与腾位置的组合技</h3><p><b>经验：</b>当残血单位留在敌方面前会死时，让相邻友军 Rescue 把他背起；同时确认 Aid &gt; Con，并记得背人的单位仍可能被攻击。</p><p><b>触发情境：</b>某友军位于敌方攻击范围且 HP 很低；或需要腾出关键格子（如 Boss 相邻格）时。</p>
+<div class="chips"><span class="chip">#Rescue</span><span class="chip">#保命</span></div>
 <p class="small"><b>来源章节：</b>比翼之友、寻求真实 · <b>证据：</b>reports/chapter12.html, reports/chapter13.html</p>
 
 <p class=small><b>应用记录：2</b></p><ul><li><b>比翼之友</b>：罗文背着巴特尔撤离危险区，保住其性命并继续清场。 <span class="small">→ success</span></li><li><b>寻求真实</b>：罗文在(2,12)对(2,11) HP1 的赫克托尔使用 Rescue（Aid15&gt;Con13），安全保住他并腾出 Boss 下方格。 <span class="small">→ success</span></li></ul>
 
-</article><article class="card js-item" id="EXP-005" data-g-cat="general_tactic" data-q="EXP-005 结束回合前先问：谁会在敌方阶段死去？ 把敌方所有可攻击范围与伤害加总，检查低 HP 单位；必要时 Retreat、Rescue、喝药或让高防单位接敌。 准备结束玩家回合前；尤其是低 HP 角色暴露时。">
+</article><article class="card js-item" id="EXP-005" data-g-cat="general_tactic" data-q="EXP-005 结束回合前先问：谁会在敌方阶段死去？ 把敌方所有可攻击范围与伤害加总，检查低 HP 单位；必要时 Retreat、Rescue、喝药或让高防单位接敌。 准备结束玩家回合前；尤其是低 HP 角色暴露时。 [&#x27;风险检查&#x27;]">
 <div class="chips"><span class="chip">EXP-005</span><span class="chip">一般战术原则</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>结束回合前先问：谁会在敌方阶段死去？</h3><p><b>经验：</b>把敌方所有可攻击范围与伤害加总，检查低 HP 单位；必要时 Retreat、Rescue、喝药或让高防单位接敌。</p><p><b>触发情境：</b>准备结束玩家回合前；尤其是低 HP 角色暴露时。</p>
+<div class="chips"><span class="chip">#风险检查</span></div>
 <p class="small"><b>来源章节：</b>小小佣兵团、遥远的平原、比翼之友、寻求真实 · <b>证据：</b>reports/chapter3.html, reports/chapter10.html, reports/chapter12.html, reports/chapter13.html</p>
 
 
 <p class=small><b>违反/失误记录：2</b></p><ul><li><b>遥远的平原</b>：塞拉最终线 T79 在敌方阶段阵亡，成为永久损失。 <span class="small">→ loss</span></li><li><b>比翼之友</b>：巴特尔 T8 在敌方阶段被三名敌人围攻阵亡，回档后才靠 Rescue 救回。 <span class="small">→ recovery</span></li></ul>
-</article><article class="card js-item" id="EXP-006" data-g-cat="game_mechanic" data-q="EXP-006 Boss 站 Gate / Fort 会回血，必须连续输出 Gate/Fort 上每回合约 +3/+7 HP；低伤害单磨可能永远打不死，必须算好一回合或连续回合的总输出。 Boss 站在 Gate/Fort 或防御地形上时。">
+</article><article class="card js-item" id="EXP-006" data-g-cat="game_mechanic" data-q="EXP-006 Boss 站 Gate / Fort 会回血，必须连续输出 Gate/Fort 上每回合约 +3/+7 HP；低伤害单磨可能永远打不死，必须算好一回合或连续回合的总输出。 Boss 站在 Gate/Fort 或防御地形上时。 [&#x27;Boss&#x27;, &#x27;地形&#x27;]">
 <div class="chips"><span class="chip">EXP-006</span><span class="chip">游戏客观机制</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>Boss 站 Gate / Fort 会回血，必须连续输出</h3><p><b>经验：</b>Gate/Fort 上每回合约 +3/+7 HP；低伤害单磨可能永远打不死，必须算好一回合或连续回合的总输出。</p><p><b>触发情境：</b>Boss 站在 Gate/Fort 或防御地形上时。</p>
+<div class="chips"><span class="chip">#Boss</span><span class="chip">#地形</span></div>
 <p class="small"><b>来源章节：</b>遥远的平原 · <b>证据：</b>reports/chapter10.html</p>
 
 <p class=small><b>应用记录：1</b></p><ul><li><b>遥远的平原</b>：第10章 Lundgren 站 Gate；华莱士靠 Fort(5,16) 回血，最终用 Iron axe 与反击击败他。 <span class="small">→ success</span></li></ul>
 
-</article><article class="card js-item" id="EXP-007" data-g-cat="general_tactic" data-q="EXP-007 低等级队员要拿安全 EXP，不能只当保镖 若总让高等级骑士收头，会形成强者越强；优先让低等级角色补刀、治疗或使用特效武器。 规划一回合行动顺序与 EXP 归属时；尤其当低等级角色安全可达时。">
+</article><article class="card js-item" id="EXP-007" data-g-cat="general_tactic" data-q="EXP-007 低等级队员要拿安全 EXP，不能只当保镖 若总让高等级骑士收头，会形成强者越强；优先让低等级角色补刀、治疗或使用特效武器。 规划一回合行动顺序与 EXP 归属时；尤其当低等级角色安全可达时。 [&#x27;成长&#x27;, &#x27;EXP&#x27;]">
 <div class="chips"><span class="chip">EXP-007</span><span class="chip">一般战术原则</span><span class="chip ghost">可信度 medium</span><span class="chip ghost">partially_verified</span></div>
 <h3>低等级队员要拿安全 EXP，不能只当保镖</h3><p><b>经验：</b>若总让高等级骑士收头，会形成强者越强；优先让低等级角色补刀、治疗或使用特效武器。</p><p><b>触发情境：</b>规划一回合行动顺序与 EXP 归属时；尤其当低等级角色安全可达时。</p>
+<div class="chips"><span class="chip">#成长</span><span class="chip">#EXP</span></div>
 <p class="small"><b>来源章节：</b>旅行开始、寻求真实 · <b>证据：</b>journal/2026-12-19.md, reports/chapter13.html</p>
 
 <p class=small><b>应用记录：1</b></p><ul><li><b>寻求真实</b>：让洛温连续击杀普通敌人升到 Lv7；让疾击杀弓箭手升 EXP45；但面对高防 Boss 仍让赫克托尔收关键伤害。 <span class="small">→ partial</span></li></ul>
 <p class=small><b>违反/失误记录：1</b></p><ul><li><b>旅行开始</b>：早期只顾艾利乌德赶路，其他角色多回合未行动；用户提醒后调整。 <span class="small">→ feedback</span></li></ul>
-</article><article class="card js-item" id="EXP-008" data-g-cat="map_specific" data-q="EXP-008 先确认地图通行与真正目标点 Cliff/山/河/城堡会切断直线；Seize 必须走到真正的 Gate 并在菜单选 Seize；不要凭外形猜。 计划跨区路线或接近城堡/王座时；需要 Seize 时。">
+</article><article class="card js-item" id="EXP-008" data-g-cat="map_specific" data-q="EXP-008 先确认地图通行与真正目标点 Cliff/山/河/城堡会切断直线；Seize 必须走到真正的 Gate 并在菜单选 Seize；不要凭外形猜。 计划跨区路线或接近城堡/王座时；需要 Seize 时。 [&#x27;地图&#x27;, &#x27;Seize&#x27;]">
 <div class="chips"><span class="chip">EXP-008</span><span class="chip">特定地图经验</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>先确认地图通行与真正目标点</h3><p><b>经验：</b>Cliff/山/河/城堡会切断直线；Seize 必须走到真正的 Gate 并在菜单选 Seize；不要凭外形猜。</p><p><b>触发情境：</b>计划跨区路线或接近城堡/王座时；需要 Seize 时。</p>
+<div class="chips"><span class="chip">#地图</span><span class="chip">#Seize</span></div>
 <p class="small"><b>来源章节：</b>异乡的兄妹、雾中的重逢、旅行开始、寻求真实 · <b>证据：</b>reports/chapter7.html, reports/chapter9.html, reports/chapter11.html, reports/chapter13.html</p>
 
 <p class=small><b>应用记录：1</b></p><ul><li><b>寻求真实</b>：从(15,8)西进被城堡/山挡住，改走南侧：17,8→17,12→15,13→11,12→8,13→5,11→2,11 才见到博伊斯。 <span class="small">→ success</span></li></ul>
 <p class=small><b>违反/失误记录：1</b></p><ul><li><b>雾中的重逢</b>：把 Peak/Fort 当城门，多绕约十回合。 <span class="small">→ waste</span></li></ul>
-</article><article class="card js-item" id="EXP-009" data-g-cat="map_specific" data-q="EXP-009 外传/奖励时限是战略资源，不是通关障碍 超过 15 回合仍可通关，但会永久错过外传；如果目标是全内容，就要为赶路预留回合。 章节有 15 回合外传条件或村庄生存时限时。">
+</article><article class="card js-item" id="EXP-009" data-g-cat="map_specific" data-q="EXP-009 外传/奖励时限是战略资源，不是通关障碍 超过 15 回合仍可通关，但会永久错过外传；如果目标是全内容，就要为赶路预留回合。 章节有 15 回合外传条件或村庄生存时限时。 [&#x27;时限&#x27;, &#x27;外传&#x27;]">
 <div class="chips"><span class="chip">EXP-009</span><span class="chip">特定地图经验</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>外传/奖励时限是战略资源，不是通关障碍</h3><p><b>经验：</b>超过 15 回合仍可通关，但会永久错过外传；如果目标是全内容，就要为赶路预留回合。</p><p><b>触发情境：</b>章节有 15 回合外传条件或村庄生存时限时。</p>
+<div class="chips"><span class="chip">#时限</span><span class="chip">#外传</span></div>
 <p class="small"><b>来源章节：</b>异乡的兄妹 · <b>证据：</b>reports/chapter7.html</p>
 
 
 <p class=small><b>违反/失误记录：1</b></p><ul><li><b>异乡的兄妹</b>：37 回合通关，Chapter 7x 未解锁。 <span class="small">→ missed</span></li></ul>
-</article><article class="card js-item" id="EXP-010" data-g-cat="general_tactic" data-q="EXP-010 不要让低命中赌局替代稳妥补刀 74% 命中落空会把残血单位送进反击射程；有 100% 收尾选项时，不要把“免费尝试”当无成本。 命中率低于约 80% 且失败会暴露我方单位；或已有高命中补刀手。">
+</article><article class="card js-item" id="EXP-010" data-g-cat="general_tactic" data-q="EXP-010 不要让低命中赌局替代稳妥补刀 74% 命中落空会把残血单位送进反击射程；有 100% 收尾选项时，不要把“免费尝试”当无成本。 命中率低于约 80% 且失败会暴露我方单位；或已有高命中补刀手。 [&#x27;命中率&#x27;, &#x27;赌局&#x27;]">
 <div class="chips"><span class="chip">EXP-010</span><span class="chip">一般战术原则</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>不要让低命中赌局替代稳妥补刀</h3><p><b>经验：</b>74% 命中落空会把残血单位送进反击射程；有 100% 收尾选项时，不要把“免费尝试”当无成本。</p><p><b>触发情境：</b>命中率低于约 80% 且失败会暴露我方单位；或已有高命中补刀手。</p>
+<div class="chips"><span class="chip">#命中率</span><span class="chip">#赌局</span></div>
 <p class="small"><b>来源章节：</b>跨越国境、漩涡般的战略 · <b>证据：</b>reports/chapter5.html, reports/chapter8.html</p>
 
 
 <p class=small><b>违反/失误记录：2</b></p><ul><li><b>跨越国境</b>：弗罗莉娜对 9 HP Boss 的 74% 落空后只剩 1 HP。 <span class="small">→ danger</span></li><li><b>漩涡般的战略</b>：Sain 47% 落空后被反击到 4 HP，最终读回。 <span class="small">→ backtrack</span></li></ul>
-</article><article class="card js-item" id="EXP-011" data-g-cat="general_tactic" data-q="EXP-011 不要把残血角色留在 Boss 射程内结束回合 Boss 会主动攻击射程内目标；7 HP 的琳被银枪秒杀、HP12 的巴特尔被三人围攻都是教训。 某单位 HP 低于敌方单次最大伤害或会被集火时。">
+</article><article class="card js-item" id="EXP-011" data-g-cat="general_tactic" data-q="EXP-011 不要把残血角色留在 Boss 射程内结束回合 Boss 会主动攻击射程内目标；7 HP 的琳被银枪秒杀、HP12 的巴特尔被三人围攻都是教训。 某单位 HP 低于敌方单次最大伤害或会被集火时。 [&#x27;Boss&#x27;, &#x27;站位&#x27;]">
 <div class="chips"><span class="chip">EXP-011</span><span class="chip">一般战术原则</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>不要把残血角色留在 Boss 射程内结束回合</h3><p><b>经验：</b>Boss 会主动攻击射程内目标；7 HP 的琳被银枪秒杀、HP12 的巴特尔被三人围攻都是教训。</p><p><b>触发情境：</b>某单位 HP 低于敌方单次最大伤害或会被集火时。</p>
+<div class="chips"><span class="chip">#Boss</span><span class="chip">#站位</span></div>
 <p class="small"><b>来源章节：</b>遥远的平原、比翼之友 · <b>证据：</b>reports/chapter10.html, reports/chapter12.html</p>
 
 
 <p class=small><b>违反/失误记录：2</b></p><ul><li><b>遥远的平原</b>：T105 误结束回合，7 HP 琳被 Boss 击杀，GAME OVER。 <span class="small">→ death_reloaded</span></li><li><b>比翼之友</b>：T8 巴特尔被三名敌人围攻阵亡。 <span class="small">→ death_reloaded</span></li></ul>
-</article><article class="card js-item" id="EXP-012" data-g-cat="general_tactic" data-q="EXP-012 治疗者/弓手要留在后排安全格 塞拉、蕾贝卡等低 HP 单位应位于敌方攻击范围外；必要时让 Rescue 或地形保护。 布置阵型与判断敌方威胁范围时。">
+</article><article class="card js-item" id="EXP-012" data-g-cat="general_tactic" data-q="EXP-012 治疗者/弓手要留在后排安全格 塞拉、蕾贝卡等低 HP 单位应位于敌方攻击范围外；必要时让 Rescue 或地形保护。 布置阵型与判断敌方威胁范围时。 [&#x27;阵型&#x27;, &#x27;治疗&#x27;]">
 <div class="chips"><span class="chip">EXP-012</span><span class="chip">一般战术原则</span><span class="chip ghost">可信度 medium</span><span class="chip ghost">verified</span></div>
 <h3>治疗者/弓手要留在后排安全格</h3><p><b>经验：</b>塞拉、蕾贝卡等低 HP 单位应位于敌方攻击范围外；必要时让 Rescue 或地形保护。</p><p><b>触发情境：</b>布置阵型与判断敌方威胁范围时。</p>
+<div class="chips"><span class="chip">#阵型</span><span class="chip">#治疗</span></div>
 <p class="small"><b>来源章节：</b>寻求真实 · <b>证据：</b>reports/chapter13.html</p>
 
 <p class=small><b>应用记录：1</b></p><ul><li><b>寻求真实</b>：塞拉一度被打到 HP8；后期用罗文/马库斯救援保住残血单位。 <span class="small">→ partial</span></li></ul>
 <p class=small><b>违反/失误记录：1</b></p><ul><li><b>寻求真实</b>：塞拉在(17,7)被弓兵打到 HP8。 <span class="small">→ danger</span></li></ul>
-</article><article class="card js-item" id="EXP-013" data-g-cat="operation" data-q="EXP-013 状态与时间魔法要分开记账 正式时间魔法只计“发现已阵亡→回档”；普通悔棋、Miss 后重试、误触、侦察、崩溃恢复都不能混入。 每次读档/回档后、每次更新战报时。">
+</article><article class="card js-item" id="EXP-013" data-g-cat="operation" data-q="EXP-013 状态与时间魔法要分开记账 正式时间魔法只计“发现已阵亡→回档”；普通悔棋、Miss 后重试、误触、侦察、崩溃恢复都不能混入。 每次读档/回档后、每次更新战报时。 [&#x27;记账&#x27;, &#x27;时间魔法&#x27;]">
 <div class="chips"><span class="chip">EXP-013</span><span class="chip">操作经验</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>状态与时间魔法要分开记账</h3><p><b>经验：</b>正式时间魔法只计“发现已阵亡→回档”；普通悔棋、Miss 后重试、误触、侦察、崩溃恢复都不能混入。</p><p><b>触发情境：</b>每次读档/回档后、每次更新战报时。</p>
+<div class="chips"><span class="chip">#记账</span><span class="chip">#时间魔法</span></div>
 <p class="small"><b>来源章节：</b>漩涡般的战略、雾中的重逢、遥远的平原、寻求真实 · <b>证据：</b>reports/chapter8.html, reports/chapter9.html, reports/chapter10.html, reports/chapter13.html, data/time_magic.json</p>
 
 <p class=small><b>应用记录：1</b></p><ul><li><b>漩涡般的战略</b>：3 次读档重排中仅 Kent、Serra 两次计入正式时间魔法；T14 的 Sain/Dorcas 回退标为悔棋。 <span class="small">→ corrected</span></li></ul>
 
-</article><article class="card js-item" id="EXP-014" data-g-cat="operation" data-q="EXP-014 回合菜单与 Wait 要确认，不要盲按 A Rescue/攻击后常常还需要确认 Wait；连按 A 可能跳过对白或结束回合。每次动作后确认画面回到地图/菜单预期状态。 行动菜单出现 Wait、Rescue 后确认、对话框跳页时。">
+</article><article class="card js-item" id="EXP-014" data-g-cat="operation" data-q="EXP-014 回合菜单与 Wait 要确认，不要盲按 A Rescue/攻击后常常还需要确认 Wait；连按 A 可能跳过对白或结束回合。每次动作后确认画面回到地图/菜单预期状态。 行动菜单出现 Wait、Rescue 后确认、对话框跳页时。 [&#x27;操作&#x27;, &#x27;菜单&#x27;]">
 <div class="chips"><span class="chip">EXP-014</span><span class="chip">操作经验</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>回合菜单与 Wait 要确认，不要盲按 A</h3><p><b>经验：</b>Rescue/攻击后常常还需要确认 Wait；连按 A 可能跳过对白或结束回合。每次动作后确认画面回到地图/菜单预期状态。</p><p><b>触发情境：</b>行动菜单出现 Wait、Rescue 后确认、对话框跳页时。</p>
+<div class="chips"><span class="chip">#操作</span><span class="chip">#菜单</span></div>
 <p class="small"><b>来源章节：</b>雾中的重逢、寻求真实、蠢动者们 · <b>证据：</b>reports/chapter9.html, reports/chapter13.html, journal/2026-12-19.md</p>
 
 
 <p class=small><b>违反/失误记录：2</b></p><ul><li><b>雾中的重逢</b>：连按 A 跳过对白与敌方阶段，导致艾尔克阵亡→正式时间魔法。 <span class="small">→ death_reloaded</span></li><li><b>蠢动者们</b>：批量 A 推进对白时误入存档/准备菜单，后读回中途检查点重排；未计正式时间魔法。 <span class="small">→ backtrack</span></li></ul>
-</article><article class="card js-item" id="EXP-015" data-g-cat="operation" data-q="EXP-015 用 Rescue 时先确认 Aid &gt; Con 与落点安全 Aid 不足无法背起；被背者不能行动/治疗；Drop 只能放到相邻空格，落点可能被 Boss 攻击。 执行 Rescue / Drop 前。">
+</article><article class="card js-item" id="EXP-015" data-g-cat="operation" data-q="EXP-015 用 Rescue 时先确认 Aid &gt; Con 与落点安全 Aid 不足无法背起；被背者不能行动/治疗；Drop 只能放到相邻空格，落点可能被 Boss 攻击。 执行 Rescue / Drop 前。 [&#x27;Rescue&#x27;, &#x27;操作&#x27;]">
 <div class="chips"><span class="chip">EXP-015</span><span class="chip">操作经验</span><span class="chip ghost">可信度 high</span><span class="chip ghost">verified</span></div>
 <h3>用 Rescue 时先确认 Aid &gt; Con 与落点安全</h3><p><b>经验：</b>Aid 不足无法背起；被背者不能行动/治疗；Drop 只能放到相邻空格，落点可能被 Boss 攻击。</p><p><b>触发情境：</b>执行 Rescue / Drop 前。</p>
+<div class="chips"><span class="chip">#Rescue</span><span class="chip">#操作</span></div>
 <p class="small"><b>来源章节：</b>比翼之友、寻求真实 · <b>证据：</b>reports/chapter12.html, reports/chapter13.html</p>
 
 <p class=small><b>应用记录：1</b></p><ul><li><b>寻求真实</b>：罗文 Aid15 背起 Con13 的赫克托尔；先降到(1,11)再喝药，避免在 Boss 脚下结束回合。 <span class="small">→ success</span></li></ul>
 
-</article><article class="card js-item" id="EXP-016" data-g-cat="meta" data-q="EXP-016 不要凭攻略预知未来；只使用当前已观察信息 记录与决策只基于当前已看到的界面、内存只读状态与真实日志；未来章节/未遇到的机制标为未知，不提前写入百科。 写战报、角色档案、剧情百科与主页时。">
+</article><article class="card js-item" id="EXP-016" data-g-cat="meta" data-q="EXP-016 不要凭攻略预知未来；只使用当前已观察信息 记录与决策只基于当前已看到的界面、内存只读状态与真实日志；未来章节/未遇到的机制标为未知，不提前写入百科。 写战报、角色档案、剧情百科与主页时。 [&#x27;真实性&#x27;, &#x27;边界&#x27;]">
 <div class="chips"><span class="chip">EXP-016</span><span class="chip">元规则 / 记录诚实</span><span class="chip ghost">可信度 high</span><span class="chip ghost">policy</span></div>
 <h3>不要凭攻略预知未来；只使用当前已观察信息</h3><p><b>经验：</b>记录与决策只基于当前已看到的界面、内存只读状态与真实日志；未来章节/未遇到的机制标为未知，不提前写入百科。</p><p><b>触发情境：</b>写战报、角色档案、剧情百科与主页时。</p>
+<div class="chips"><span class="chip">#真实性</span><span class="chip">#边界</span></div>
 <p class="small"><b>来源章节：</b>蠢动者们 · <b>证据：</b>docs/upgrade_plan.md, docs/AGENT_WORKFLOW.md</p>
 
 
 
 </article></div></div>
+<section class="section"><div class="section-head"><div><div class="label">USAGE LOG</div><h2><em>检索 / 适用 / 采用 / 结果</em></h2></div><span class="small">记录经验是否被检索、是否适用、是否采用、最终结果与错误归因</span></div><div style="overflow-x:auto"><table><thead><tr><th>使用记录</th><th>场景</th><th>检索返回</th><th>适用经验</th><th>采用经验</th><th>是否采用</th><th>结果</th><th>错误归因</th><th>章节</th></tr></thead><tbody><tr><td colspan="9">尚无游戏内使用时记录。升级测试不计入正式使用日志。</td></tr></tbody></table></div>
+<div class="alert">错误归因分类：<code>knowledge_gap</code>（知识缺失）、<code>retrieval_failure</code>（经验检索失败）、<code>judgment_error</code>（判断失误）、<code>observation_error</code>（观察错误）、<code>execution_error</code>（操作错误）、<code>uncontrollable_random</code>（不可控随机）、<code>none</code>（无错误）。场景：turn_start / end_turn / boss_high_def / low_hp / rescue / recruit / objective / promotion / item_use / planning。</div></section>
 </div>
-<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.0<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。</div><div class="backtop">生成时间 2026-12-20T00:50:50+08:00<br><a href="archive/handcrafted_index_through_ch13.html">旧版手工长卷（截至第13章）</a> · <a href="reports/index.html">战报档案</a> · <a href="README.md">README</a></div></div></footer>
+<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-20T01:10:52+08:00<br><a href="reports/index.html">战报档案</a> · <a href="journal/index.html">战地日记</a> · <a href="README.md">README</a> · <a href="archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
 </body></html>

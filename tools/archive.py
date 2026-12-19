@@ -25,7 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 TZ = timezone(timedelta(hours=8))
-SCHEMA_VERSION = "2.0.0"
+SCHEMA_VERSION = "2.1.0"
 
 
 def now_iso() -> str:
@@ -61,17 +61,34 @@ def tracked_files() -> set[str]:
 # screenshots
 # --------------------------------------------------------------------------
 
-DIR_TO_CHAPTER = {
-    "prologue": "prologue", "chapter1": "ch01", "chapter2": "ch02", "chapter3": "ch03",
-    "chapter4": "ch04", "chapter5": "ch05", "chapter6": "ch06", "chapter7": "ch07",
-    "chapter8": "ch08", "chapter8_retry": "ch08", "chapter9_retry": "ch09",
-    "chapter10_retry": "ch10", "chapter11": "ch11", "chapter12": "ch12", "chapter13": "ch13",
-}
+def build_dir_chapter_map(chapters: list[dict], highlight_root: Path) -> dict[str, str]:
+    """Map highlight directory -> chapter id from data first, then filename heuristics.
+
+    No chapter number is hardcoded: new chapters automatically map by their
+    `highlights` field or by `chapter<N>` / `ch<N>` directory names.
+    """
+    mapping: dict[str, str] = {}
+    for c in chapters:
+        hp = c.get("highlights")
+        if hp:
+            mapping[Path(hp).parent.name] = c["id"]
+    for d in highlight_root.iterdir() if highlight_root.exists() else []:
+        if not d.is_dir() or d.name in mapping:
+            continue
+        name = re.sub(r"(_retry|_old|_abandoned|_failed)$", "", d.name, flags=re.I)
+        m = re.search(r"(?:chapter|ch)[_-]?(\d+)", name, re.I)
+        if m:
+            candidate = f"ch{int(m.group(1)):02d}"
+            mapping[d.name] = candidate
+            continue
+        mapping[d.name] = "prologue" if name.lower() in ("prologue", "ch00", "chapter0") else f"extra:{d.name}"
+    mapping.setdefault("prologue", "prologue")
+    return mapping
 
 
-def _infer_shot_category(text: str) -> str:
+def _infer_shot_category(text: str, boss_names: tuple[str, ...] = ()) -> str:
     t = text.lower()
-    if any(k in t for k in ["clear_save", "save_screen", "clear_save_screen", "通关存档", "存档画面", "终章", "chapter 10", "chapter 12 通关", "chapter 13 通关"]):
+    if any(k in t for k in ["clear_save", "save_screen", "clear_save_screen", "通关存档", "存档画面", "终章", "通关", "victory", "chapter clear"]):
         return "通关"
     if any(k in t for k in ["level up", "level-up", "升级", "lv.", "lv ", "升到", "升至"]):
         return "升级"
@@ -79,7 +96,8 @@ def _infer_shot_category(text: str) -> str:
         return "救援"
     if any(k in t for k in ["talk", "说得", "加入", "recruit"]):
         return "角色加入"
-    if any(k in t for k in ["boss", "boies", "zagan", "lundgren", "yogi", "heintz", "migal", "bool", "batta", "zugu", "glass", "grozny", "博伊斯", "扎甘", "伦德格伦", "海因茨", "米加尔", "巴格"]):
+    names = [x.lower() for x in boss_names if x]
+    if any(k in t for k in ["boss", "头目", "ボス", "boss击破", "boss 击破"] + names):
         return "Boss击破"
     if any(k in t for k in ["1 hp", "1hp", "hp1", "濒死", "残血", "hp4", "hp7", "hp→1", "hp 1"]):
         return "濒死"
@@ -96,35 +114,39 @@ def _shot_characters(text: str, chars: list[dict]) -> list[str]:
             if n and n.lower() in text.lower():
                 ids.append(c["id"])
                 break
-    # common short names not always present in text
-    alias = {"琳": "lyn", "艾利乌德": "eliwood", "马库斯": "marcus", "罗文": "lowen", "蕾贝卡": "rebecca",
-             "巴特尔": "bartre", "赫克托尔": "hector", "奥森": "oswin", "塞拉": "serra", "疾": "guy",
-             "多尔克斯": "dorcas", "马修": "matthew", "拉斯": "rath", "威尔": "wil", "艾尔克": "erk"}
-    for k, v in alias.items():
-        if k in text and v not in ids:
-            ids.append(v)
     return ids
 
 
 def collect_screens() -> dict:
     chars = load("characters.json")["characters"]
+    chapters = load("chapters.json")
+    timeline_doc = load("timelines.json")
+    dir_map = build_dir_chapter_map(chapters, ROOT / "screenshots" / "highlights")
+    chapter_ids = {c["id"] for c in chapters}
+    dir_timeline: dict[str, str] = {}
+    for t in timeline_doc.get("timelines", []):
+        for hd in t.get("highlight_dirs", []):
+            dir_timeline[hd] = t["id"]
+    boss_names = tuple(n for c in chars if c.get("role") == "boss" for n in (c.get("name_zh"), c.get("name_en")))
     sets = []
     for d in sorted((ROOT / "screenshots" / "highlights").iterdir()):
-        if not d.is_dir() or d.name not in DIR_TO_CHAPTER:
+        if not d.is_dir() or d.name not in dir_map:
             continue
         jp = d / "highlights.json"
         if not jp.exists():
             continue
         raw = json.loads(jp.read_text(encoding="utf-8"))
         entries = raw.get("images") or raw.get("items") or []
-        cid = DIR_TO_CHAPTER[d.name]
-        timeline = "ch08-old" if d.name == "chapter8" else ("ch08-final" if d.name == "chapter8_retry" else "main")
+        cid = dir_map[d.name]
+        if cid not in chapter_ids:
+            continue
+        timeline = dir_timeline.get(d.name, "main")
         for idx, it in enumerate(entries, 1):
             fname = it.get("file")
             if not fname:
                 continue
             text = " ".join(str(it.get(k, "")) for k in ("caption", "event", "why", "characters", "turn"))
-            cat = _infer_shot_category(fname + " " + text)
+            cat = _infer_shot_category(fname + " " + text, boss_names)
             if raw.get("images"):
                 caption = it.get("caption", "")
                 why = ""
@@ -190,7 +212,6 @@ def _guess_turn(name: str):
     m = re.search(r"(?:_t|turn)(\d+)", name, re.I)
     if m:
         return int(m.group(1))
-    m = re.search(r"ch14_(\d+)_", name)
     return None
 
 
@@ -198,6 +219,12 @@ def index_saves() -> dict:
     tracked = tracked_files()
     cur = load("current_state.json")
     recovery = cur.get("recovery_point")
+    timeline_doc = load("timelines.json") if (DATA / "timelines.json").exists() else {"timelines": []}
+    prefix_rules = []
+    for t in timeline_doc.get("timelines", []):
+        for pref in t.get("save_prefixes", []) or []:
+            prefix_rules.append((pref, t["id"], t.get("status")))
+    prefix_rules.sort(key=lambda x: -len(x[0]))
     entries = []
     for folder in ("saves/states", "saves/gba"):
         for p in sorted((ROOT / folder).glob("*.sav")):
@@ -210,7 +237,7 @@ def index_saves() -> dict:
                 purpose = "current_recovery"; status = "current"
             elif "prep" in lower or "preparation" in lower:
                 purpose = "preparation"; status = "historical"
-            elif "clear" in lower or "ch13_71_post_seize" in lower or "ch13_70_t50" in lower:
+            elif any(k in lower for k in ("clear", "post_seize", "at_gate", "seize_ready", "boss_down", "boss_defeated", "victory", "ending")):
                 purpose = "chapter_clear_or_end"; status = "historical"
             elif "boss" in lower or "seize" in lower:
                 purpose = "key_event"; status = "historical"
@@ -218,12 +245,13 @@ def index_saves() -> dict:
                 purpose = "turn_start"; status = "historical"
             else:
                 purpose = "checkpoint"; status = "historical"
-            if name.startswith("ch8_"):
-                timeline = "ch08-old"; status = "superseded"
-            elif name.startswith("ch8r_"):
-                timeline = "ch08-final"
-            else:
-                timeline = "main" if folder == "saves/states" else "in_game"
+            timeline = "main" if folder == "saves/states" else "in_game"
+            for pref, tid, tstatus in prefix_rules:
+                if name.startswith(pref):
+                    timeline = tid
+                    if tstatus in ("abandoned", "superseded"):
+                        status = "superseded"
+                    break
             entries.append({
                 "id": "save-" + hashlib.sha1(rel.encode()).hexdigest()[:12],
                 "path": rel, "kind": "state" if folder.endswith("states") else "gba_save",
@@ -267,167 +295,449 @@ def index_saves() -> dict:
 # validation
 # --------------------------------------------------------------------------
 
-def validate() -> tuple[bool, list[str], dict]:
+ALLOWED_MODES = {"paused", "active", "playing", "in_progress", "cleared", "unknown"}
+ALLOWED_CHAPTER_STATUS = {"cleared", "in_progress", "planned", "unknown", "missed", "unavailable"}
+ALLOWED_EVENT_TYPES = {
+    "time_magic_reload", "boss_breakthrough", "boss_defeated", "boss_damage", "boss_counter_kill",
+    "objective_complete", "side_chapter_missed", "permanent_death", "recruit", "level_up",
+    "forecast_scouted", "rescue_drop", "item_use", "rescue_save", "chapter_start", "pause",
+    "enemy_defeated", "enemy_defeated_by_counter", "feedback", "level_up", "promotion", "item_get",
+    "visit_village", "reward", "note",
+}
+ALLOWED_TIMELINE_STATUS = {"active", "final", "historical", "abandoned", "superseded", "failed"}
+
+
+def _evidence_paths_exist(ev: dict, errors: list[str], checks_holder: list[int], eid: str):
+    for v in (ev.get("evidence") or {}).values():
+        if isinstance(v, str) and (v.startswith("reports/") or v.startswith("screenshots/") or v.startswith("saves/")):
+            checks_holder[0] += 1
+            if not (ROOT / v).exists():
+                errors.append(f"event {eid} evidence missing: {v}")
+
+
+def sync_metrics() -> dict:
+    """Regenerate derived chapter/game metrics from chapters + time_magic.
+
+    AI efficiency snapshot is historical and preserved. This avoids hand-editing
+    duplicated counts after adding/clearing a chapter.
+    """
+    chs = load("chapters.json"); tm = load("time_magic.json")
+    m = load("metrics.json")
+    gp = dict(m.get("game_progress", {}))
+    gp.update({
+        "chapters_cleared": sum(1 for c in chs if c.get("status") == "cleared"),
+        "chapters_in_progress": sum(1 for c in chs if c.get("status") == "in_progress"),
+        "final_permanent_losses": len(tm.get("permanent_losses", [])),
+        "formal_time_magic_total": tm.get("formal_total"),
+        "ordinary_undo_count": tm.get("ordinary_undo", {}).get("count"),
+    })
+    m["game_progress"] = gp
+    m["chapters"] = [{"chapter_id": c["id"], "status": c["status"], "turns": c.get("turns"), "play_time": c.get("play_time"),
+                       "survivors": c.get("survivors"), "party_total": c.get("party_total"),
+                       "permanent_deaths": len(c.get("permanent_losses", [])),
+                       "formal_time_magic_used": c.get("formal_time_magic_used")} for c in chs]
+    m["schema_version"] = SCHEMA_VERSION
+    m["updated_at"] = now_iso()
+    dump(DATA / "metrics.json", m)
+    return m
+
+
+def validate_data() -> tuple[bool, list[str], list[str], dict]:
     errors: list[str] = []
     warnings: list[str] = []
     checks = 0
+
     def req(cond, msg):
         nonlocal checks
         checks += 1
         if not cond:
             errors.append(msg)
 
+    # ---- chapters ----
     chs = load("chapters.json")
-    ids = [c["id"] for c in chs]
+    req(isinstance(chs, list) and len(chs) >= 1, "chapters.json must contain at least one chapter")
+    ids = [c.get("id") for c in chs]
     req(len(ids) == len(set(ids)), "chapter IDs not unique")
-    req([c["order"] for c in chs] == list(range(len(chs))), "chapter order must be 0..N-1")
-    req(len(chs) >= 15 and chs[-1]["id"] == "ch14" and chs[-1]["status"] == "in_progress", "expected ch14 in_progress as latest chapter")
+    req([c.get("order") for c in chs] == list(range(len(chs))), "chapter order must be contiguous 0..N-1")
     chapter_by = {c["id"]: c for c in chs}
     for c in chs:
+        for key in ("id", "order", "story", "title_zh", "title_en", "status", "objective_zh"):
+            req(key in c, f"chapter {c.get('id')} missing key {key}")
+        req(c.get("status") in ALLOWED_CHAPTER_STATUS, f"chapter {c.get('id')} invalid status {c.get('status')}")
+        if c.get("status") == "cleared":
+            req(bool(c.get("report_html")), f"cleared chapter {c['id']} must link report_html")
         for key in ("report_html", "report_md", "highlights"):
             if c.get(key):
                 req((ROOT / c[key]).exists(), f"missing chapter file {c['id']}: {c[key]}")
-        for drop in ("deliverables",):
-            pass
-        if c["status"] == "cleared":
-            req(c["report_html"] is not None, f"cleared chapter {c['id']} needs report_html")
+        # a cleared chapter must have a rendered HTML report; in-progress may have no report yet
+        if c.get("status") == "cleared" and c.get("report_html"):
+            req((ROOT / c["report_html"]).stat().st_size > 0, f"empty report {c['report_html']}")
+    # latest chapter may be cleared or in progress; no fixed chapter number/status requirement
+    req(len(chs) >= 1, "no chapters")
 
-    tm = load("time_magic.json")
-    req(tm["schema_version"] == SCHEMA_VERSION, "time_magic schema version")
-    formal = [e for e in tm["formal_events"] if e["counted_formal"]]
-    req(len(formal) == len(tm["formal_events"]), "all formal_events must be counted_formal")
-    req(len(formal) == tm["formal_total"] == 10, "formal time magic total must be 10")
-    for s in tm["chapters_summary"]:
-        evs = [e for e in formal if e["chapter_id"] == s["chapter_id"]]
-        req(len(evs) == s["used"], f"formal count mismatch {s['chapter_id']}: {len(evs)} != {s['used']}")
-        ch = chapter_by[s["chapter_id"]]
-        if ch.get("formal_time_magic_used") is not None:
-            req(ch["formal_time_magic_used"] == s["used"], f"chapter formal count mismatch {s['chapter_id']}")
-        req(0 <= s["used"] <= 5 and s["remaining"] == 5 - s["used"], f"formal limit invalid {s['chapter_id']}")
-    # unknown must stay null, not zero
-    for c in chs:
-        if c["order"] <= 7:
-            req(c.get("formal_time_magic_used") is None, f"early chapter {c['id']} formal count must stay null (unknown), not 0")
-    req(sum(1 for c in chs if c["status"] == "cleared") == 14, "expected 14 cleared entries incl prologue")
-
+    # ---- current state ----
     cur = load("current_state.json")
-    req(cur.get("is_live") is False and cur.get("mode") == "paused", "current_state must be truthful paused/not-live")
-    req(cur.get("chapter_id") in chapter_by, "current_state chapter exists")
-    req(cur.get("recovery_point") and (ROOT / cur["recovery_point"]).exists(), "current recovery point missing")
-    req((ROOT / cur["recovery_point"]).stat().st_size > 0, "current recovery point empty")
-    req(len(cur.get("party", [])) == 11, "current party must list 11 active units")
+    req(cur.get("is_live") is False, "current_state.is_live must be false for a static archive snapshot")
+    req(cur.get("mode") in ALLOWED_MODES, f"current_state.mode invalid: {cur.get('mode')}")
+    req(cur.get("chapter_id") in chapter_by, "current_state chapter must exist in chapters.json")
+    req(bool(cur.get("status_label")), "current_state.status_label required")
+    req(bool(cur.get("recovery_point")), "current_state.recovery_point required")
+    if cur.get("recovery_point"):
+        rp = ROOT / cur["recovery_point"]
+        req(rp.exists() and rp.stat().st_size > 0, f"current recovery point missing/empty: {cur['recovery_point']}")
+        if rp.exists():
+            actual_rp_sha = sha256_file(rp)
+            if cur.get("recovery_point_sha256"):
+                req(actual_rp_sha == cur["recovery_point_sha256"], "current recovery SHA-256 does not match current_state.recovery_point_sha256")
+            else:
+                warnings.append("current_state.recovery_point_sha256 missing (recommended for tools/resume.py --check)")
+    party = cur.get("party", [])
+    req(isinstance(party, list), "current_state.party must be a list")
+    pids = [p.get("character_id") for p in party]
+    req(len(pids) == len(set(pids)), "current party has duplicate characters")
+    if cur.get("mode") in ("paused", "active", "playing", "in_progress"):
+        req(len(party) > 0, "active/paused current_state should list current party (or set mode=cleared/unknown)")
+    for p in party:
+        req(p.get("character_id") in {c["id"] for c in load("characters.json")["characters"]}, f"party character missing: {p.get('character_id')}")
+        if p.get("hp") is not None and p.get("max_hp") is not None:
+            req(0 <= p["hp"] <= p["max_hp"], f"invalid HP for {p.get('character_id')}")
+    # enemy counts: scanned vs inferred are separate; do not require 16
+    scanned = cur.get("enemy_scanned_count")
+    inferred = cur.get("enemy_inferred_remaining")
+    if scanned is not None:
+        req(isinstance(scanned, int) and scanned >= 0, "enemy_scanned_count must be non-negative int or null")
+        if isinstance(cur.get("enemy_positions"), list):
+            req(len(cur["enemy_positions"]) == scanned, "enemy_scanned_count must equal len(enemy_positions)")
+    if inferred is not None:
+        req(isinstance(inferred, int) and inferred >= 0, "enemy_inferred_remaining must be non-negative int or null")
+        if scanned is not None:
+            req(inferred <= scanned, "inferred remaining should not exceed scanned count (unless documented separately)")
+    if "enemies_remaining" in cur and inferred is not None:
+        req(cur["enemies_remaining"] == inferred, "legacy enemies_remaining should mirror enemy_inferred_remaining if present")
+    if cur.get("enemy_hud_left_ocr") is not None:
+        req(isinstance(cur["enemy_hud_left_ocr"], int), "enemy_hud_left_ocr must be an int or null")
+    # unknown must stay null, not silently 0 -> explicitly allow null; no fixed count
+
+    # ---- characters ----
     chars = load("characters.json")["characters"]
     cids = [c["id"] for c in chars]
     req(len(cids) == len(set(cids)), "character IDs not unique")
-    for p in cur["party"]:
-        req(p["character_id"] in cids, f"party character missing: {p['character_id']}")
-        req(0 < p["hp"] <= p["max_hp"], f"invalid HP for {p['character_id']}")
-    req(cur.get("enemies_remaining") == 16, "ch14 enemies remaining expected 16")
+    req(len(chars) >= 1, "characters must not be empty")
+    char_by = {c["id"]: c for c in chars}
+    roles = {"lord", "playable", "npc", "boss"}
+    for c in chars:
+        for key in ("id", "name_zh", "name_en", "role", "class_zh", "stories", "current_status", "snapshots"):
+            req(key in c, f"character {c.get('id')} missing key {key}")
+        req(c.get("role") in roles, f"character {c.get('id')} invalid role {c.get('role')}")
+        req(isinstance(c.get("snapshots", []), list), f"character {c.get('id')} snapshots must be list")
+        for s in c.get("snapshots", []):
+            req("chapter_id" in s and (s["chapter_id"] in chapter_by or s.get("scope") == "external"), f"character {c['id']} snapshot chapter invalid")
+            # snapshots are append-only history; we cannot enforce 'first is latest'; UI must sort explicitly
 
-    # events
+    # ---- timelines ----
+    tl_doc = load("timelines.json")
+    tls = tl_doc.get("timelines", [])
+    tlids = [t.get("id") for t in tls]
+    req(len(tlids) == len(set(tlids)), "timeline IDs not unique")
+    req(len(tls) >= 1, "timelines.json must contain timelines")
+    tmap = {t["id"]: t for t in tls}
+    if cur.get("recovery_timeline_id"):
+        req(cur["recovery_timeline_id"] in tmap, f"current_state.recovery_timeline_id not in timelines.json: {cur['recovery_timeline_id']}")
+    for t in tls:
+        for key in ("id", "chapter_id", "label_zh", "status"):
+            req(key in t, f"timeline {t.get('id')} missing {key}")
+        req(t.get("status") in ALLOWED_TIMELINE_STATUS, f"timeline {t['id']} invalid status {t.get('status')}")
+        parent = t.get("parent_id")
+        if parent is not None:
+            req(parent in tmap, f"timeline {t['id']} unknown parent {parent}")
+        req(t.get("chapter_id") in chapter_by, f"timeline {t['id']} bad chapter {t.get('chapter_id')}")
+        # new timeline branches must carry a stable trigger/rollback metadata if they are not the main line
+        if t.get("parent_id"):
+            for key in ("trigger_event_id", "rollback_turn", "rollback_checkpoint"):
+                req(key in t and t[key] is not None, f"branch timeline {t['id']} missing {key}")
+            if isinstance(t.get("rollback_checkpoint"), str) and t["rollback_checkpoint"].startswith("saves/"):
+                req((ROOT / t["rollback_checkpoint"]).exists(), f"branch timeline {t['id']} rollback checkpoint missing: {t['rollback_checkpoint']}")
+    # cycle check
+    for t in tls:
+        seen = set(); x = t
+        while x and x.get("parent_id"):
+            if x["id"] in seen: errors.append(f"timeline cycle at {x['id']}"); break
+            seen.add(x["id"]); x = tmap.get(x["parent_id"])
+    # every event / formal event references a known timeline
+    # ---- time magic ----
+    tm = load("time_magic.json")
+    limit = tm.get("limit_per_chapter")
+    req(isinstance(limit, int) and limit >= 0, "limit_per_chapter must be int")
+    formal = [e for e in tm.get("formal_events", []) if e.get("counted_formal")]
+    req(len(formal) == len(tm.get("formal_events", [])), "all formal_events must be counted_formal")
+    ftotal = tm.get("formal_total")
+    req(isinstance(ftotal, int), "formal_total must be int")
+    req(ftotal == len(formal), f"formal_total ({ftotal}) must equal number of formal events ({len(formal)})")
+    req(ftotal == sum(s.get("used", 0) for s in tm.get("chapters_summary", [])), "formal_total must equal sum of chapters_summary.used")
+    known_ch_sum = sum((c.get("formal_time_magic_used") or 0) for c in chs if c.get("formal_time_magic_used") is not None)
+    req(ftotal == known_ch_sum, f"formal_total ({ftotal}) must equal sum of non-null chapter formal_time_magic_used ({known_ch_sum})")
+    for s in tm.get("chapters_summary", []):
+        req(s.get("chapter_id") in chapter_by, f"formal summary bad chapter {s.get('chapter_id')}")
+        used = s.get("used", 0)
+        req(isinstance(used, int) and 0 <= used <= limit, f"formal used out of limit {s.get('chapter_id')}: {used}/{limit}")
+        req(s.get("limit") == limit, f"formal limit mismatch {s.get('chapter_id')}")
+        req(s.get("remaining") == limit - used, f"formal remaining mismatch {s.get('chapter_id')}")
+        req(len([e for e in formal if e.get("chapter_id") == s.get("chapter_id")]) == used, f"formal events/chapter summary mismatch {s.get('chapter_id')}")
+        ch = chapter_by.get(s.get("chapter_id"))
+        if ch is not None and ch.get("formal_time_magic_used") is not None:
+            req(ch["formal_time_magic_used"] == used, f"chapter/summary formal count mismatch {s.get('chapter_id')}")
+    for e in tm.get("formal_events", []):
+        for key in ("id", "chapter_id", "turn", "phase", "character_id", "cause_zh", "checkpoint", "replan_zh", "outcome_zh", "counted_formal"):
+            req(key in e, f"formal event {e.get('id')} missing {key}")
+        req(e.get("chapter_id") in chapter_by, f"formal event bad chapter {e.get('id')}")
+        req(e.get("character_id") in char_by, f"formal event bad character {e.get('id')}")
+    # permanent losses must match chapter lists (order-insensitive)
+    losses = tm.get("permanent_losses", [])
+    loss_pairs = {(x.get("chapter_id"), x.get("character_id")) for x in losses}
+    chapter_loss_pairs = {(c["id"], cid) for c in chs for cid in c.get("permanent_losses", [])}
+    req(loss_pairs == chapter_loss_pairs, f"permanent losses mismatch between time_magic and chapters: {loss_pairs ^ chapter_loss_pairs}")
+    for x in losses:
+        req(x.get("chapter_id") in chapter_by and x.get("character_id") in char_by, f"permanent loss bad ref {x.get('id')}")
+    ou = tm.get("ordinary_undo", {})
+    req(isinstance(ou.get("categories", []), list), "ordinary_undo.categories must be list")
+    req(ou.get("count") is None or isinstance(ou.get("count"), int), "ordinary undo count must be int or null (unknown)")
+    # ---- events ----
     evp = DATA / "events.jsonl"
-    evs = [json.loads(l) for l in evp.read_text(encoding="utf-8").splitlines() if l.strip()]
+    req(evp.exists(), "events.jsonl missing")
+    evs = [json.loads(l) for l in evp.read_text(encoding="utf-8").splitlines() if l.strip()] if evp.exists() else []
     eids = [e["id"] for e in evs]
     req(len(eids) == len(set(eids)), "event IDs not unique")
+    req(len(evs) >= 1, "events.jsonl should not be empty")
+    evidence_checks = [0]
     for e in evs:
-        req(e["chapter_id"] in chapter_by, f"event bad chapter: {e['id']}")
         for k in ("id", "chapter_id", "turn", "phase", "timeline_id", "type", "title_zh", "summary_zh", "source", "confidence"):
             req(k in e, f"event {e.get('id')} missing {k}")
-        for evd in (e.get("evidence") or {}).values():
-            if isinstance(evd, str) and (evd.startswith("reports/") or evd.startswith("screenshots/") or evd.startswith("saves/")):
-                req((ROOT / evd).exists(), f"event {e['id']} evidence missing: {evd}")
-        if e["actor_ids"]:
-            for a in e["actor_ids"]:
-                req(a in cids or a == "Lahus soldier" or a in ("Bandit", "Natalie"), f"event {e['id']} unknown actor {a}")
+        req(e.get("chapter_id") in chapter_by, f"event bad chapter: {e.get('id')}")
+        req(e.get("type") in ALLOWED_EVENT_TYPES, f"event bad type: {e.get('id')} -> {e.get('type')}")
+        req(e.get("timeline_id") in tmap, f"event unknown timeline: {e.get('id')} -> {e.get('timeline_id')}")
+        for a in e.get("actor_ids", []) or []:
+            req(a in char_by, f"event {e['id']} unknown actor {a}")
+        if e.get("type") == "boss_damage":
+            target = e.get("target")
+            boss_names = {n for c in chars if c.get("role") == "boss" for n in (c.get("id"), c.get("name_zh"), c.get("name_en")) if n}
+            req(target in boss_names or any(b in str(target or "") for b in boss_names), f"boss_damage event {e['id']} target must be a boss, not {target!r}")
+        _evidence_paths_exist(e, errors, evidence_checks, e.get("id", "?"))
+    # formal events should be present in events.jsonl by same stable id (if events layer exists)
+    evid_set = set(eids)
+    for f in formal:
+        req(f.get("id") in evid_set, f"formal time magic event {f.get('id')} missing from events.jsonl")
 
-    # experiences
-    ex = load("experiences.json")["experiences"]
+    # ---- experiences ----
+    exdoc = load("experiences.json")
+    ex = exdoc.get("experiences", [])
     exids = [x["id"] for x in ex]
     req(len(exids) == len(set(exids)), "experience IDs not unique")
+    req(len(ex) >= 1, "experiences must not be empty")
+    cats = set(exdoc.get("categories", {}).keys())
     for x in ex:
-        for cid in x["source_chapter_ids"]:
+        for k in ("id", "title_zh", "category", "statement_zh", "trigger_zh", "source_chapter_ids", "evidence", "confidence", "verification", "applications", "violations"):
+            req(k in x, f"experience {x.get('id')} missing {k}")
+        req(x.get("category") in cats, f"experience {x.get('id')} invalid category {x.get('category')}")
+        for cid in x.get("source_chapter_ids", []):
             req(cid in chapter_by, f"experience {x['id']} bad chapter {cid}")
-        req(x["confidence"] in ("high", "medium", "low"), f"experience {x['id']} confidence")
         for app in x.get("applications", []):
-            req(app["chapter_id"] in chapter_by, f"experience {x['id']} app bad chapter")
+            req(app.get("chapter_id") in chapter_by, f"experience {x['id']} app bad chapter")
         for v in x.get("violations", []):
-            req(v["chapter_id"] in chapter_by, f"experience {x['id']} violation bad chapter")
+            req(v.get("chapter_id") in chapter_by, f"experience {x['id']} violation bad chapter")
 
-    # screenshots
+    # ---- lore / audit ----
+    L = load("lore.json")
+    for key, idkey in (("places", "id"), ("terms", "id"), ("quotes", "id")):
+        vals = [x.get(idkey) for x in L.get(key, [])]
+        req(len(vals) == len(set(vals)), f"lore {key} IDs duplicated")
+    for q in L.get("quotes", []):
+        req(q.get("chapter_id") in chapter_by, f"lore quote bad chapter {q.get('id')}")
+    a = load("audit_findings.json")["findings"]
+    req(len({x["id"] for x in a}) == len(a), "audit IDs not unique")
+
+    # ---- screenshots ----
     shots = load("screenshots.json")["images"]
     sids = [s["id"] for s in shots]
     req(len(sids) == len(set(sids)), "screenshot IDs not unique")
-    req(len(shots) >= 90, "expected >=90 normalized highlight screenshots")
     for s in shots:
         req((ROOT / s["file"]).exists(), f"missing screenshot {s['file']}")
-        req(s["chapter_id"] in chapter_by, f"screenshot bad chapter {s['id']}")
+        req(s.get("chapter_id") in chapter_by, f"screenshot bad chapter {s['id']}")
         for c in s.get("character_ids", []):
-            req(c in cids, f"screenshot {s['id']} bad character {c}")
+            req(c in char_by, f"screenshot {s['id']} bad character {c}")
 
-    # saves index
+    # ---- saves index ----
     si = load("saves_index.json")
-    req(si["current_recovery"] == cur["recovery_point"], "saves_index current_recovery mismatch")
-    req(len(si["entries"]) >= 900, "expected >=900 save entries")
-    req(len(si["duplicate_groups"]) >= 1, "expected duplicate groups recorded")
-    for e in si["entries"]:
-        req(len(e["sha256"]) == 64, f"bad sha in {e['id']}")
+    req(si.get("current_recovery") == cur.get("recovery_point"), "saves_index current_recovery mismatch")
+    entries = si.get("entries", [])
+    req(len(entries) >= 1, "saves_index must contain at least the recovery point")
+    summary = si.get("summary", {})
+    req(summary.get("total_files") == len(entries), "saves summary total_files mismatch")
+    req(summary.get("total_bytes") == sum(e.get("bytes", 0) for e in entries), "saves summary total_bytes mismatch")
+    req(summary.get("unique_sha256") == len({e["sha256"] for e in entries}), "saves summary unique_sha256 mismatch")
+    req(summary.get("duplicate_groups") == len(si.get("duplicate_groups", [])), "saves summary duplicate_groups mismatch")
+    allowed_purpose = {"current_recovery", "preparation", "chapter_clear_or_end", "key_event", "turn_start", "checkpoint"}
+    allowed_save_status = {"current", "historical", "superseded"}
+    for e in entries:
+        req(len(e.get("sha256", "")) == 64, f"bad sha in {e.get('id')}")
+        req(e.get("purpose") in allowed_purpose, f"bad save purpose {e.get('path')}")
+        req(e.get("status") in allowed_save_status, f"bad save status {e.get('path')}")
         req((ROOT / e["path"]).exists(), f"save missing {e['path']}")
-        req(e["chapter_id"] is None or e["chapter_id"] in chapter_by, f"save bad chapter {e['path']}: {e['chapter_id']}")
+        req(e.get("chapter_id") is None or e.get("chapter_id") in chapter_by, f"save bad chapter {e.get('path')}: {e.get('chapter_id')}")
+    cur_saves = [e for e in entries if e.get("status") == "current"]
+    req(len(cur_saves) == 1, "exactly one saves_index entry should be status=current")
+    if cur_saves:
+        req(cur_saves[0]["path"] == cur.get("recovery_point"), "current saves entry must be current_state recovery_point")
+        req(cur_saves[0]["sha256"] == cur.get("recovery_point_sha256"), "current saves entry sha256 must match current_state.recovery_point_sha256")
 
-    # metrics
+    # ---- metrics (dynamic consistency) ----
     m = load("metrics.json")
-    req(m["game_progress"]["formal_time_magic_total"] == 10, "metrics formal total")
-    req(m["game_progress"]["ordinary_undo_count"] is None, "ordinary undo count unknown must be null")
-    req(m["game_progress"]["final_permanent_losses"] == 1, "metrics permanent losses")
-    req(m["game_progress"]["chapters_cleared"] == 14, "metrics cleared count")
+    gp = m.get("game_progress", {})
+    cleared = sum(1 for c in chs if c.get("status") == "cleared")
+    inprog = sum(1 for c in chs if c.get("status") == "in_progress")
+    req(gp.get("chapters_cleared") == cleared, f"metrics chapters_cleared {gp.get('chapters_cleared')} != {cleared}")
+    req(gp.get("chapters_in_progress") == inprog, f"metrics chapters_in_progress {gp.get('chapters_in_progress')} != {inprog}")
+    req(gp.get("final_permanent_losses") == len(losses), "metrics final_permanent_losses mismatch")
+    req(gp.get("formal_time_magic_total") == ftotal, "metrics formal_time_magic_total mismatch")
+    req(gp.get("ordinary_undo_count") == ou.get("count"), "metrics ordinary_undo_count must mirror time_magic.ordinary_undo.count (null=unknown)")
+    req(m.get("chapters") == [{"chapter_id": c["id"], "status": c["status"], "turns": c.get("turns"), "play_time": c.get("play_time"),
+                               "survivors": c.get("survivors"), "party_total": c.get("party_total"),
+                               "permanent_deaths": len(c.get("permanent_losses", [])), "formal_time_magic_used": c.get("formal_time_magic_used")} for c in chs],
+        "metrics.chapters out of sync with chapters.json (run build_archive or update metrics)")
+    # token accounting sanity: if present, total should be >= input+cache+output? do not impose exact provider semantics, just fields exist
+    a = m.get("ai_efficiency_snapshot", {})
+    if a:
+        tu = a.get("token_usage_provider_verbatim", {})
+        for k in ("inputTokens", "cacheReadTokens", "outputTokens", "totalTokens"):
+            req(k in tu, f"ai_efficiency token field missing: {k}")
 
-    # audit / lore
-    a = load("audit_findings.json")["findings"]
-    req(len({x["id"] for x in a}) == len(a), "audit IDs not unique")
-    L = load("lore.json")
-    req(len({x["id"] for x in L["places"]}) == len(L["places"]), "lore place IDs duplicated")
-    req(len({x["id"] for x in L["terms"]}) == len(L["terms"]), "lore term IDs duplicated")
-
-    # generated pages & links
-    pages = ["index.html", "campaign.html", "characters.html", "chronicle.html", "time-magic.html",
-             "experiences.html", "lab.html", "gallery.html", "saves.html", "lore.html", "reports/index.html"]
-    for pn in pages:
-        p = ROOT / pn
-        req(p.exists() and p.stat().st_size > 500, f"missing generated page {pn}")
-        if p.exists():
-            t = p.read_text(encoding="utf-8")
-            for href in re.findall(r'(?:href|src)="([^"#]+)"', t):
-                if href.startswith(("http://", "https://", "mailto:", "data:", "javascript:")):
-                    continue
-                target = (p.parent / href).resolve()
-                try:
-                    target.relative_to(ROOT.resolve())
-                except ValueError:
-                    continue
-                req(target.exists(), f"broken link in {pn}: {href}")
-    idx = (ROOT / "index.html").read_text(encoding="utf-8")
-    req("reports/chapter" in idx or "reports/prologue" in idx, "homepage should link reports")
-    req(not re.search(r'href="reports/[^"]+\.md"', idx), "homepage must not link raw markdown reports")
-    req("paused" in idx.lower() or "暂停" in idx, "homepage should show paused state truthfully")
-    req("generated" in idx.lower() or "档案" in idx, "homepage generated marker")
-    req((ROOT / "archive/handcrafted_index_through_ch13.html").exists(), "legacy handcrafted homepage missing")
-
-    # privacy: no account path in tracked text files
-    for rel in ("README.md", "memory/session_resume.md", "memory/efficiency_report.md", "tools/session_metrics.py"):
+    # ---- privacy & legacy docs (static text only) ----
+    for rel in ("README.md", "memory/efficiency_report.md", "memory/session_resume.md", "tools/session_metrics.py"):
         if (ROOT / rel).exists():
             t = (ROOT / rel).read_text(encoding="utf-8", errors="ignore")
             req("C:\\Users\\78637" not in t, f"account path remains in {rel}")
+    # required isolation: builder is not allowed to change saves; validation itself only reads.
 
-    # legacy docs preserved and marked
-    for rel in ("memory/session_resume.md", "memory/characters.md", "memory/game_progress.md"):
-        t = (ROOT / rel).read_text(encoding="utf-8", errors="ignore")
-        req(("历史" in t and ("data/current_state.json" in t or "data/characters.json" in t or "data/" in t)), f"legacy doc not marked: {rel}")
-
-    summary = {"errors": errors, "warnings": warnings, "checks": checks,
+    summary = {"stage": "data", "errors": errors, "warnings": warnings, "checks": checks + evidence_checks[0],
                "chapters": len(chs), "events": len(evs), "experiences": len(ex), "screenshots": len(shots),
-               "saves": len(si["entries"]), "save_duplicate_groups": len(si["duplicate_groups"]),
-               "pages": len(pages)}
-    return (len(errors) == 0), errors, summary
+               "saves": len(entries), "save_duplicate_groups": len(si.get("duplicate_groups", [])),
+               "timelines": len(tls), "characters": len(chars), "formal_total": ftotal}
+    return (len(errors) == 0), errors, warnings, summary
+
+
+def _extract_anchors(text: str) -> set[str]:
+    return set(re.findall(r'(?:id|name)=["\']([^"\']+)["\']', text))
+
+
+def validate_site() -> tuple[bool, list[str], list[str], dict]:
+    errors: list[str] = []
+    warnings: list[str] = []
+    checks = 0
+
+    def req(cond, msg):
+        nonlocal checks
+        checks += 1
+        if not cond:
+            errors.append(msg)
+
+    manp = DATA / "manifest.json"
+    req(manp.exists(), "manifest.json missing; run build_archive.py")
+    if not manp.exists():
+        return False, errors, warnings, {"stage": "site", "errors": errors, "warnings": warnings, "checks": checks}
+    man = json.loads(manp.read_text(encoding="utf-8"))
+    req(man.get("schema_version") == SCHEMA_VERSION, "manifest schema_version mismatch")
+    # source hashes must match
+    for name, info in (man.get("source_data") or {}).items():
+        p = DATA / name
+        req(p.exists(), f"manifest source missing: {name}")
+        if p.exists():
+            req(sha256_file(p) == info.get("sha256"), f"manifest source hash outdated: {name} (rebuild after data changes)")
+    # counts must match current data
+    counts = man.get("counts", {})
+    chs = load("chapters.json")
+    tm = load("time_magic.json")
+    shots = load("screenshots.json")["images"]
+    si = load("saves_index.json")
+    cur = load("current_state.json")
+    expected_counts = {
+        "chapters": len(chs),
+        "cleared": sum(1 for c in chs if c.get("status") == "cleared"),
+        "in_progress": sum(1 for c in chs if c.get("status") == "in_progress"),
+        "characters": len(load("characters.json")["characters"]),
+        "events": len([l for l in (DATA / "events.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]),
+        "experiences": len(load("experiences.json")["experiences"]),
+        "screenshots": len(shots),
+        "saves": len(si["entries"]),
+        "saves_unique_sha256": si["summary"]["unique_sha256"],
+        "audit_findings": len(load("audit_findings.json")["findings"]),
+    }
+    for k, v in expected_counts.items():
+        req(counts.get(k) == v, f"manifest count {k} ({counts.get(k)}) != actual ({v})")
+    pages = man.get("pages", [])
+    req(len(pages) >= 1 and "index.html" in pages, "manifest pages must include index.html")
+    # every expected generated page for the current data exists
+    # (derive expected root + subpages dynamically rather than fixed counts)
+    expected_pages = ["index.html", "campaign.html", "characters.html", "chronicle.html", "time-magic.html",
+                      "experiences.html", "experience-lookup.html", "lab.html", "gallery.html", "saves.html", "lore.html",
+                      "reports/index.html", "journal/index.html"] + [f"chapters/{c['id']}.html" for c in chs]
+    if (ROOT / "journal").exists():
+        expected_pages += [f"journal/{p.stem}.html" for p in sorted((ROOT / "journal").glob("*.md"))]
+    for pn in expected_pages:
+        req(pn in pages, f"manifest pages missing expected generated page {pn}")
+    # every character has a detail page (new 2.1 requirement; see build_archive)
+    chars = load("characters.json")["characters"]
+    for c in chars:
+        req(f"characters/{c['id']}.html" in pages, f"manifest pages missing character detail page characters/{c['id']}.html")
+    # verify files + links + anchors
+    html_cache = {}
+    for pn in pages:
+        p = ROOT / pn
+        req(p.exists() and p.stat().st_size > 300, f"missing/empty generated page {pn}")
+        if not p.exists():
+            continue
+        t = p.read_text(encoding="utf-8")
+        html_cache[pn] = t
+        for raw in re.findall(r'(?:href|src)="([^"]+)"', t):
+            href = raw.strip()
+            if not href or href.startswith(("http://", "https://", "mailto:", "data:", "javascript:")):
+                continue
+            path_part, _, anchor = href.partition("#")
+            if not path_part:
+                target = p
+            else:
+                target = (p.parent / path_part).resolve()
+            if not target.exists():
+                errors.append(f"broken link in {pn}: {href}")
+                checks += 1
+                continue
+            checks += 1
+            if anchor and target.suffix.lower() == ".html":
+                try:
+                    rel = target.relative_to(ROOT.resolve()).as_posix()
+                except ValueError:
+                    rel = None
+                tt = html_cache.get(rel) if rel else None
+                if tt is None and target.exists():
+                    tt = target.read_text(encoding="utf-8")
+                if tt is None or anchor not in _extract_anchors(tt):
+                    errors.append(f"broken anchor in {pn}: {href}")
+    idx = html_cache.get("index.html", (ROOT / "index.html").read_text(encoding="utf-8") if (ROOT / "index.html").exists() else "")
+    req(len(idx) > 300, "index.html missing")
+    req("非实时" in idx, "homepage must state it is not a live feed")
+    req("is_live=false" in idx or "is_live = false" in idx, "homepage should expose is_live=false state")
+    req(cur.get("status_label", "") in idx or "当前状态" in idx, "homepage should show current status label")
+    req(not re.search(r'href="reports/[^"]+\.md"', idx), "homepage must not link raw markdown reports")
+    req((ROOT / "reports" / "index.html").exists(), "reports/index.html missing")
+    # old legacy page is optional, but if linked it must exist (link check above covers)
+    # stage summary
+    summary = {"stage": "site", "errors": errors, "warnings": warnings, "checks": checks,
+               "pages_expected": len(expected_pages), "pages_in_manifest": len(pages), "characters": len(chars)}
+    return (len(errors) == 0), errors, warnings, summary
+
+
+def validate() -> tuple[bool, list[str], dict]:
+    ok1, e1, w1, s1 = validate_data()
+    ok2, e2, w2, s2 = validate_site()
+    return ok1 and ok2, e1 + e2, {"data": s1, "site": s2, "errors": e1 + e2, "warnings": w1 + w2}
 
 
 def main(argv=None):
@@ -436,6 +746,9 @@ def main(argv=None):
     sub.add_parser("collect-screens")
     sub.add_parser("index-saves")
     sub.add_parser("validate")
+    sub.add_parser("validate-data")
+    sub.add_parser("validate-site")
+    sub.add_parser("sync-metrics")
     sub.add_parser("status")
     args = ap.parse_args(argv)
     if args.cmd == "collect-screens":
@@ -443,6 +756,16 @@ def main(argv=None):
     elif args.cmd == "index-saves":
         o = index_saves(); s = o["summary"]
         print(f"wrote data/saves_index.json: {s['total_files']} files, {s['unique_sha256']} unique, {s['duplicate_groups']} duplicate groups, wasted {s['duplicate_wasted_bytes']/1048576:.1f} MB")
+    elif args.cmd in ("validate-data", "validate-site"):
+        ok, errors, warnings, summary = validate_data() if args.cmd == "validate-data" else validate_site()
+        print(json.dumps(summary, ensure_ascii=False, indent=2))
+        if not ok:
+            print("VALIDATION FAILED:")
+            for e in errors:
+                print(" -", e)
+            return 1
+        print("ARCHIVE DATA VALIDATION PASSED" if args.cmd == "validate-data" else "ARCHIVE SITE VALIDATION PASSED")
+        return 0
     elif args.cmd == "validate":
         ok, errors, summary = validate()
         print(json.dumps(summary, ensure_ascii=False, indent=2))
@@ -453,12 +776,20 @@ def main(argv=None):
             return 1
         print("ARCHIVE VALIDATION PASSED")
         return 0
+    elif args.cmd == "sync-metrics":
+        m = sync_metrics()
+        print("synced data/metrics.json from chapters + time_magic:",
+              {k: m["game_progress"].get(k) for k in ("chapters_cleared", "chapters_in_progress", "final_permanent_losses", "formal_time_magic_total", "ordinary_undo_count")})
+        return 0
     elif args.cmd == "status":
         c = load("current_state.json")
         print(f"{c['status_label']} | {c['chapter_title_zh']} | Turn {c['turn']} | {c['phase']}")
-        print(f"recovery: {c['recovery_point']}")
-        print("party:", ", ".join(f"{p['name_zh']}({p['pos'][0]},{p['pos'][1]}) HP{p['hp']}/{p['max_hp']}" for p in c["party"]))
-        print("enemies remaining:", c.get("enemies_remaining"))
+        print(f"mode={c.get('mode')} is_live={c.get('is_live')} recovery={c['recovery_point']}")
+        p = ROOT / c["recovery_point"]
+        print(f"recovery exists={p.exists()} sha256={sha256_file(p)[:16] if p.exists() else 'MISSING'}")
+        print("party:", ", ".join(f"{x['name_zh']}({x.get('pos')}) HP{x.get('hp')}/{x.get('max_hp')}" for x in c.get("party", [])))
+        print("enemies scanned:", c.get("enemy_scanned_count"), "| inferred remaining:", c.get("enemy_inferred_remaining"), "| HUD OCR:", c.get("enemy_hud_left_ocr"))
+        print("next:", "; ".join(c.get("next_actions_zh", [])[:3]))
     return 0
 
 

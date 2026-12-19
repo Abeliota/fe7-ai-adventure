@@ -1,0 +1,304 @@
+{
+  "schema_version": "2.0.0",
+  "source": "Klokinator/FE-Repo · Vanilla FE07 (GBA Vanilla portraits)",
+  "source_page": "https://github.com/Klokinator/FE-Repo/tree/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20%28Binding%20Blade%2C%20Blazing%20Sword%29/Vanilla%20FE07",
+  "license_note_zh": "火焰纹章 GBA 原版角色头像（媒体素材，仅用于本非商业游玩档案；版权归任天堂/Intelligent Systems）。",
+  "avatars": [
+    {
+      "character_id": "eliwood",
+      "file": "assets/portraits/eliwood.png",
+      "source_name": "Eliwood.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Eliwood.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Eliwood.png",
+      "bytes": 5715
+    },
+    {
+      "character_id": "marcus",
+      "file": "assets/portraits/marcus.png",
+      "source_name": "Marcus.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Marcus.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Marcus.png",
+      "bytes": 5351
+    },
+    {
+      "character_id": "lowen",
+      "file": "assets/portraits/lowen.png",
+      "source_name": "Lowen.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Lowen.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Lowen.png",
+      "bytes": 5094
+    },
+    {
+      "character_id": "rebecca",
+      "file": "assets/portraits/rebecca.png",
+      "source_name": "Rebecca.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Rebecca.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Rebecca.png",
+      "bytes": 5300
+    },
+    {
+      "character_id": "bartre",
+      "file": "assets/portraits/bartre.png",
+      "source_name": "Bartre.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Bartre.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Bartre.png",
+      "bytes": 5883
+    },
+    {
+      "character_id": "hector",
+      "file": "assets/portraits/hector.png",
+      "source_name": "Hector.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Hector.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Hector.png",
+      "bytes": 6172
+    },
+    {
+      "character_id": "oswin",
+      "file": "assets/portraits/oswin.png",
+      "source_name": "Oswin.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Oswin.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Oswin.png",
+      "bytes": 5828
+    },
+    {
+      "character_id": "serra",
+      "file": "assets/portraits/serra.png",
+      "source_name": "Serra.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Serra.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Serra.png",
+      "bytes": 5189
+    },
+    {
+      "character_id": "guy",
+      "file": "assets/portraits/guy.png",
+      "source_name": "Guy.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Guy.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Guy.png",
+      "bytes": 5083
+    },
+    {
+      "character_id": "dorcas",
+      "file": "assets/portraits/dorcas.png",
+      "source_name": "Dorcas.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Dorcas.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Dorcas.png",
+      "bytes": 5561
+    },
+    {
+      "character_id": "matthew",
+      "file": "assets/portraits/matthew.png",
+      "source_name": "Matthew.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Matthew.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Matthew.png",
+      "bytes": 5119
+    },
+    {
+      "character_id": "lyn",
+      "file": "assets/portraits/lyn.png",
+      "source_name": "Lyn.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Lyn.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Lyn.png",
+      "bytes": 5155
+    },
+    {
+      "character_id": "sain",
+      "file": "assets/portraits/sain.png",
+      "source_name": "Sain.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Sain.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Sain.png",
+      "bytes": 5664
+    },
+    {
+      "character_id": "kent",
+      "file": "assets/portraits/kent.png",
+      "source_name": "Kent.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Kent.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Kent.png",
+      "bytes": 5256
+    },
+    {
+      "character_id": "florina",
+      "file": "assets/portraits/florina.png",
+      "source_name": "Florina.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Florina.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Florina.png",
+      "bytes": 5268
+    },
+    {
+      "character_id": "wil",
+      "file": "assets/portraits/wil.png",
+      "source_name": "Wil.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Wil.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Wil.png",
+      "bytes": 5362
+    },
+    {
+      "character_id": "erk",
+      "file": "assets/portraits/erk.png",
+      "source_name": "Erk.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Erk.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Erk.png",
+      "bytes": 5223
+    },
+    {
+      "character_id": "rath",
+      "file": "assets/portraits/rath.png",
+      "source_name": "Rath.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Rath.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Rath.png",
+      "bytes": 5659
+    },
+    {
+      "character_id": "nils",
+      "file": "assets/portraits/nils.png",
+      "source_name": "Nils.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Nils.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Nils.png",
+      "bytes": 4813
+    },
+    {
+      "character_id": "lucius",
+      "file": "assets/portraits/lucius.png",
+      "source_name": "Lucius.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Lucius.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Lucius.png",
+      "bytes": 5426
+    },
+    {
+      "character_id": "wallace",
+      "file": "assets/portraits/wallace.png",
+      "source_name": "Wallace.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Wallace.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Wallace.png",
+      "bytes": 5085
+    },
+    {
+      "character_id": "hannah",
+      "file": "assets/portraits/hannah.png",
+      "source_name": "Hannah.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Hannah.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Hannah.png",
+      "bytes": 3754
+    },
+    {
+      "character_id": "erik",
+      "file": "assets/portraits/erik.png",
+      "source_name": "Erik.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Erik.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Erik.png",
+      "bytes": 5488
+    },
+    {
+      "character_id": "boies",
+      "file": "assets/portraits/boies.png",
+      "source_name": "Boies.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Boies.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Boies.png",
+      "bytes": 5309
+    },
+    {
+      "character_id": "zagan",
+      "file": "assets/portraits/zagan.png",
+      "source_name": "Zagan.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Zagan.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Zagan.png",
+      "bytes": 5563
+    },
+    {
+      "character_id": "groznyi",
+      "file": "assets/portraits/groznyi.png",
+      "source_name": "Groznyi.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Groznyi.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Groznyi.png",
+      "bytes": 5915
+    },
+    {
+      "character_id": "migal",
+      "file": "assets/portraits/migal.png",
+      "source_name": "Migal.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Migal.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Migal.png",
+      "bytes": 5250
+    },
+    {
+      "character_id": "glass",
+      "file": "assets/portraits/glass.png",
+      "source_name": "Glass.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Glass.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Glass.png",
+      "bytes": 4681
+    },
+    {
+      "character_id": "bug",
+      "file": "assets/portraits/bug.png",
+      "source_name": "Bug.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Bug.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Bug.png",
+      "bytes": 5672
+    },
+    {
+      "character_id": "heintz",
+      "file": "assets/portraits/heintz.png",
+      "source_name": "Heintz.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Heintz.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Heintz.png",
+      "bytes": 3932
+    },
+    {
+      "character_id": "yogi",
+      "file": "assets/portraits/yogi.png",
+      "source_name": "Yogi.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Yogi.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Yogi.png",
+      "bytes": 5613
+    },
+    {
+      "character_id": "lundgren",
+      "file": "assets/portraits/lundgren.png",
+      "source_name": "Lundgren.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Lundgren.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Lundgren.png",
+      "bytes": 5953
+    },
+    {
+      "character_id": "batta",
+      "file": "assets/portraits/batta.png",
+      "source_name": "Batta The Beast.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Batta%20The%20Beast.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Batta%20The%20Beast.png",
+      "bytes": 5089
+    },
+    {
+      "character_id": "zugu",
+      "file": "assets/portraits/zugu.png",
+      "source_name": "Zugu.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Zugu.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Zugu.png",
+      "bytes": 6293
+    },
+    {
+      "character_id": "darin",
+      "file": "assets/portraits/darin.png",
+      "source_name": "Darin.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Darin.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Darin.png",
+      "bytes": 5748
+    },
+    {
+      "character_id": "elbert",
+      "file": "assets/portraits/elbert.png",
+      "source_name": "Elbert +Chibi {Klokinator}.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Elbert%20%2BChibi%20%7BKlokinator%7D.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Elbert +Chibi {Klokinator}.png",
+      "bytes": 5392
+    },
+    {
+      "character_id": "ephidel",
+      "file": "assets/portraits/ephidel.png",
+      "source_name": "Ephidel.png",
+      "source_url": "https://github.com/Klokinator/FE-Repo/blob/main/Portrait%20Repository/FE06,%2007%20Mugs%20(Binding%20Blade,%20Blazing%20Sword)/Vanilla%20FE07/Ephidel.png",
+      "download_url": "https://raw.githubusercontent.com/Klokinator/FE-Repo/main/Portrait%20Repository/FE06%2C%2007%20Mugs%20(Binding%20Blade%2C%20Blazing%20Sword)/Vanilla%20FE07/Ephidel.png",
+      "bytes": 4420
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "schema_version": "2.0.0",
-  "updated_at": "2026-12-20T00:36:03+08:00",
+  "schema_version": "2.1.0",
+  "updated_at": "2026-12-20T01:00:00+08:00",
   "characters": [
     {
       "id": "eliwood",
@@ -38,7 +38,9 @@
             "伤药"
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
-          "confidence": "high"
+          "confidence": "high",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
         },
         {
           "chapter_id": "ch13",
@@ -52,8 +54,40 @@
             2,
             10
           ],
-          "source": "reports/chapter13.html",
-          "confidence": "high"
+          "source": "reports/chapter13.html + screenshots/observations/ch13_status_R.png",
+          "confidence": "high",
+          "stats": {
+            "Str": 5,
+            "Skill": 5,
+            "Spd": 7,
+            "Luck": 7,
+            "Def": 5,
+            "Res": 0,
+            "Move": 5,
+            "Con": 7,
+            "Aid": 6
+          },
+          "note_zh": "属性来自真实状态画面 ch13_status_R.png（Eliwood 页）；等级/HP来自第13章通关记录。"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-eliwood-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "低等级但必须保命；用细剑对骑兵/重甲特效创造补刀机会。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-eliwood-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "还在成长期；与马库斯、罗文等老骑士的等级差明显，后续要让他多拿安全 EXP，不能只当移动的压制点。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -94,7 +128,9 @@
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
           "confidence": "high",
-          "note_zh": "钢枪耐久约29；经验从86升到90。"
+          "note_zh": "钢枪耐久约29；经验从86升到90。",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
         },
         {
           "chapter_id": "ch13",
@@ -106,6 +142,26 @@
           "exp": 86,
           "source": "reports/chapter13.html",
           "confidence": "high"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-marcus-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-marcus-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "从 Ch13 的 1 HP 生还到 Ch14 主动击破枪兵；继续扮演低等级角色的盾牌。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -146,7 +202,9 @@
             "标枪"
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
-          "confidence": "high"
+          "confidence": "high",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
         },
         {
           "chapter_id": "ch13",
@@ -169,6 +227,26 @@
           "exp": 0,
           "source": "reports/chapter13.html",
           "confidence": "high"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-lowen-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-lowen-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "从 Lv5→Lv7；若后续能保持安全前排，是最值得继续投入 EXP 的艾利乌德篇角色之一。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -207,7 +285,9 @@
             "铁弓"
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
-          "confidence": "high"
+          "confidence": "high",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
         },
         {
           "chapter_id": "ch13",
@@ -219,6 +299,26 @@
           "exp": 21,
           "source": "reports/chapter13.html",
           "confidence": "high"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-rebecca-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "低等级、需保护；Ch13 被疾追击阵亡后回档救回，靠 Rescue 才能活到通关。对高防 Boies 无输出，适合清弓/法/补刀。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-rebecca-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "Lv1 EXP21；第14章要争取安全的两格攻击与补刀经验，不能再让她暴露在骑兵追击范围。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -259,7 +359,9 @@
             "手斧"
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
-          "confidence": "high"
+          "confidence": "high",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
         },
         {
           "chapter_id": "ch13",
@@ -271,6 +373,26 @@
           "exp": 38,
           "source": "reports/chapter13.html",
           "confidence": "high"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-bartre-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Ch12 因站位过深阵亡回档，被罗文 Rescue 救回；斧系输出在 Ch14 的骑兵/枪兵面前有相克价值。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-bartre-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "仍 Lv3；需要让他多参与实际击杀，而不是全程站桩。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -311,7 +433,9 @@
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
           "confidence": "high",
-          "note_zh": "伤药在第13章用掉1瓶；原为3瓶。"
+          "note_zh": "伤药在第13章用掉1瓶；原为3瓶。",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
         },
         {
           "chapter_id": "ch13",
@@ -323,6 +447,26 @@
           "exp": 89,
           "source": "reports/chapter13.html",
           "confidence": "high"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-hector-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Ch13 的破局 MVP：在(2,11)用沃夫拜尔两次命中，把 HP27/Def13 的博伊斯打到 1；之后靠罗文 Rescue 活下来。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-hector-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "低等级但关键；Lv2→3 近在眼前。需要养成先回血再上前、保留伤药的习惯。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -358,7 +502,29 @@
             4
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
-          "confidence": "high"
+          "confidence": "high",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-oswin-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "高等级重甲，适合卡位与吸收伤害；因 EXP 价值低，优先让低等级角色收头。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-oswin-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "Lv9；对骑兵的枪兵有威胁，注意不要堵住低等级角色输出路径。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -395,7 +561,29 @@
             4
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
-          "confidence": "high"
+          "confidence": "high",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-serra-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-serra-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "琳篇的塞拉在最终线 Turn79 永久阵亡；艾利乌德篇的塞拉以 Lv1/17 HP 重新可操作，按篇章分开记录。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -434,7 +622,9 @@
             "必杀之剑"
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
-          "confidence": "high"
+          "confidence": "high",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
         },
         {
           "chapter_id": "ch13",
@@ -446,6 +636,26 @@
           "exp": 45,
           "source": "reports/chapter13.html",
           "confidence": "high"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-guy-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Ch13 T17 加入；对博伊斯必杀之剑 Mt0，说明高防重甲不是他的猎场；对一般敌人则可用必杀与速度。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-guy-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "Lv3 EXP45；需要安全练级与补刀，而不是硬碰重甲。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -483,7 +693,29 @@
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
           "confidence": "high",
-          "note_zh": "acted：未知（停手时可能处于选择状态）"
+          "note_zh": "acted：未知（停手时可能处于选择状态）",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-dorcas-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Lv6，高 HP；Ch12 收掉最后的铁弓敌人，Ch13 多次清杂；是队伍稳定前排。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-dorcas-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "斧系对 Ch14 枪兵/骑兵有相克潜力；但先确认他是否已行动。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -520,7 +752,29 @@
             6
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
-          "confidence": "high"
+          "confidence": "high",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-matthew-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Ch13 T17 在(16,6) Talk 说得疾，是本章关键外交手；Lv3 但适合收尾与探索。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-matthew-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "保留给说得/开锁；不要让他顶骑兵。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -550,6 +804,50 @@
           "hp": "7/23",
           "source": "memory/game_progress.md",
           "confidence": "medium"
+        },
+        {
+          "chapter_id": "ch03",
+          "turn": null,
+          "label_zh": "第3章 状态画面（真实截图）",
+          "hp": 18,
+          "max_hp": 19,
+          "level": 5,
+          "exp": 7,
+          "stats": {
+            "Str": 6,
+            "Skill": 9,
+            "Spd": 12,
+            "Luck": 7,
+            "Def": 2,
+            "Res": 0,
+            "Move": 5,
+            "Con": 5,
+            "Aid": 4
+          },
+          "source": "screenshots/observations/ch3_06_lyn_status.png",
+          "confidence": "high",
+          "note_zh": "从真实状态画面逐项读取；武器熟练度未在该页显示。",
+          "observed_at": null
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-lyn-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "琳篇的成长核心；Mani Katti 是关键输出。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-lyn-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "当前未在艾利乌德篇队伍中，不记为阵亡。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -579,6 +877,50 @@
           "hp": "2/23",
           "source": "memory/game_progress.md",
           "confidence": "medium"
+        },
+        {
+          "chapter_id": "ch03",
+          "turn": null,
+          "label_zh": "第3章 状态画面（真实截图）",
+          "hp": 19,
+          "max_hp": 20,
+          "level": 2,
+          "exp": 3,
+          "stats": {
+            "Str": 9,
+            "Skill": 4,
+            "Spd": 6,
+            "Luck": 4,
+            "Def": 7,
+            "Res": 0,
+            "Move": 7,
+            "Con": 9,
+            "Aid": 16
+          },
+          "source": "screenshots/observations/ch3_10_sain_status.png",
+          "confidence": "high",
+          "note_zh": "从真实状态画面逐项读取；武器熟练度未在该页显示。",
+          "observed_at": null
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-sain-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "琳篇多次关键击破，尤其 Ch7 反击击破 Heintz。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-sain-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "当前未在艾利乌德篇队伍中，不记为阵亡。",
+          "note_zh": "旧版汇总；未标注精确章节。"
         }
       ]
     },
@@ -600,7 +942,52 @@
       "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中（不是阵亡）。旧时间线曾在 Ch8 Turn2 阵亡，已因正式时间魔法被改写，不计入最终线。",
       "ai_evaluation_zh": "最终线活着；旧线阵亡仅作为废弃时间线历史保留。",
       "development_zh": "曾因 Turn2 阵亡成为 Ch8 第1次正式时间魔法；重排后存活至终章。",
-      "snapshots": []
+      "snapshots": [
+        {
+          "chapter_id": "ch02",
+          "turn": null,
+          "label_zh": "第2章 升级后状态画面（真实截图）",
+          "hp": 20,
+          "max_hp": 20,
+          "level": 2,
+          "exp": 20,
+          "stats": {
+            "Str": 6,
+            "Skill": 7,
+            "Spd": 7,
+            "Luck": 2,
+            "Def": 5,
+            "Res": 1,
+            "Move": 7,
+            "Con": 9,
+            "Aid": 16
+          },
+          "source": "screenshots/observations/ch2_05_kent_status_after_levelup.png",
+          "confidence": "high",
+          "note_zh": "从真实状态画面逐项读取；武器熟练度未在该页显示。",
+          "observed_at": null
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-kent-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "最终线活着；旧线阵亡仅作为废弃时间线历史保留。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-kent-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "曾因 Turn2 阵亡成为 Ch8 第1次正式时间魔法；重排后存活至终章。",
+          "note_zh": "旧版汇总；未标注精确章节。"
+        }
+      ]
     },
     {
       "id": "florina",
@@ -620,7 +1007,27 @@
       "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
       "ai_evaluation_zh": "Ch9 背着肯特飞回安全区；多次在 Fort 回血。",
       "development_zh": "以前是“脆皮”，但学会用机动与地形保护她。",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-florina-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Ch9 背着肯特飞回安全区；多次在 Fort 回血。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-florina-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "以前是“脆皮”，但学会用机动与地形保护她。",
+          "note_zh": "旧版汇总；未标注精确章节。"
+        }
+      ]
     },
     {
       "id": "wil",
@@ -640,7 +1047,27 @@
       "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
       "ai_evaluation_zh": "Ch3 在遗迹上四箭击破 Migal。",
       "development_zh": "未在艾利乌德篇当前队。",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-wil-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Ch3 在遗迹上四箭击破 Migal。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-wil-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "未在艾利乌德篇当前队。",
+          "note_zh": "旧版汇总；未标注精确章节。"
+        }
+      ]
     },
     {
       "id": "erk",
@@ -660,7 +1087,27 @@
       "status_note_zh": "琳篇最终线存活；第14章战前以绿色NPC形式出现，是否可说得很尚未确认。",
       "ai_evaluation_zh": "Ch9 T6 阵亡→回档后改退(0,10)；在 Ch14 开场再次出现。",
       "development_zh": "当前状态需在游戏中确认；不因暂时不在队记作阵亡。",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-erk-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Ch9 T6 阵亡→回档后改退(0,10)；在 Ch14 开场再次出现。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-erk-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "当前状态需在游戏中确认；不因暂时不在队记作阵亡。",
+          "note_zh": "旧版汇总；未标注精确章节。"
+        }
+      ]
     },
     {
       "id": "rath",
@@ -680,7 +1127,27 @@
       "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
       "ai_evaluation_zh": "Ch6 的 MVP：三回合短弓无伤击破 Boss Bool。",
       "development_zh": "未在艾利乌德篇当前队。",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-rath-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Ch6 的 MVP：三回合短弓无伤击破 Boss Bool。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-rath-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "未在艾利乌德篇当前队。",
+          "note_zh": "旧版汇总；未标注精确章节。"
+        }
+      ]
     },
     {
       "id": "nils",
@@ -700,7 +1167,27 @@
       "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
       "ai_evaluation_zh": "Ch7 起与琳同行；用 Play 创造再动。",
       "development_zh": "未在艾利乌德篇当前队。",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-nils-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Ch7 起与琳同行；用 Play 创造再动。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-nils-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "未在艾利乌德篇当前队。",
+          "note_zh": "旧版汇总；未标注精确章节。"
+        }
+      ]
     },
     {
       "id": "lucius",
@@ -720,7 +1207,27 @@
       "status_note_zh": "琳篇最终线存活；Ch10 T13 曾阵亡并回档救回。",
       "ai_evaluation_zh": "Ch10 T13 阵亡→读回治疗；最终线存活。",
       "development_zh": "未在艾利乌德篇当前队。",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-lucius-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Ch10 T13 阵亡→读回治疗；最终线存活。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-lucius-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "未在艾利乌德篇当前队。",
+          "note_zh": "旧版汇总；未标注精确章节。"
+        }
+      ]
     },
     {
       "id": "wallace",
@@ -740,7 +1247,27 @@
       "status_note_zh": "琳篇最终线存活；Ch10 T107 阵亡后回档救回。",
       "ai_evaluation_zh": "Ch10 用 Fort(5,16) 回血并反击击破 Boss Lundgren。",
       "development_zh": "未在艾利乌德篇当前队。",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-wallace-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Ch10 用 Fort(5,16) 回血并反击击破 Boss Lundgren。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-wallace-legacy",
+          "chapter_id": null,
+          "status": "historical",
+          "plan_zh": "未在艾利乌德篇当前队。",
+          "note_zh": "旧版汇总；未标注精确章节。"
+        }
+      ]
     },
     {
       "id": "hannah",
@@ -760,7 +1287,19 @@
       "status_note_zh": "第14章战前剧情中出现；当前11名出击名单不含她，是否入队/能否操作尚未确认。",
       "ai_evaluation_zh": "已知会给出战前提示；未知是否为可操作单位。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-hannah-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "已知会给出战前提示；未知是否为可操作单位。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "erik",
@@ -792,9 +1331,23 @@
           ],
           "source": "ch14_08_t1_mid_stopped.sav",
           "confidence": "medium",
-          "note_zh": "敌方槽0x1170；未读取等级/职业名称。"
+          "note_zh": "敌方槽0x1170；未读取等级/职业名称。",
+          "observed_at": "2026-12-20T00:36:03+08:00",
+          "observed_at_note": "停手时只读快照时间"
         }
-      ]
+      ],
+      "evaluations": [
+        {
+          "id": "eval-erik-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "当前仅为已观察信息，未提前引入后续剧情。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "boies",
@@ -814,7 +1367,19 @@
       "status_note_zh": "第13章被马库斯的钢枪反击击破。",
       "ai_evaluation_zh": "低Str剑系对他伤害为0；赫克托尔的沃夫拜尔14伤害破防。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-boies-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "低Str剑系对他伤害为0；赫克托尔的沃夫拜尔14伤害破防。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "zagan",
@@ -834,7 +1399,19 @@
       "status_note_zh": "第12章通关时击破。",
       "ai_evaluation_zh": "曾把巴特尔打至危险线；最终由罗文收掉。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-zagan-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "曾把巴特尔打至危险线；最终由罗文收掉。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "groznyi",
@@ -854,7 +1431,19 @@
       "status_note_zh": "第11章击败。",
       "ai_evaluation_zh": "马库斯的关键首功。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-groznyi-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "马库斯的关键首功。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "migal",
@@ -874,7 +1463,19 @@
       "status_note_zh": "第3章击败。",
       "ai_evaluation_zh": "弓手安全输出示范。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-migal-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "弓手安全输出示范。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "glass",
@@ -894,7 +1495,19 @@
       "status_note_zh": "第2章击败。",
       "ai_evaluation_zh": "王座 DEF+2 / AVO+20；先手时需计算反击。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-glass-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "王座 DEF+2 / AVO+20；先手时需计算反击。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "bug",
@@ -914,7 +1527,19 @@
       "status_note_zh": "第5章击败。",
       "ai_evaluation_zh": "低命中赌局的反面教材。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-bug-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "低命中赌局的反面教材。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "heintz",
@@ -934,7 +1559,19 @@
       "status_note_zh": "第7章 Turn37 敌方阶段被反击击破。",
       "ai_evaluation_zh": "北桥绕路17回合的代价；反击收尾。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-heintz-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "北桥绕路17回合的代价；反击收尾。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "yogi",
@@ -954,7 +1591,19 @@
       "status_note_zh": "第8章击败。",
       "ai_evaluation_zh": "6 HP 的琳以 100% 命中完成收尾。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-yogi-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "6 HP 的琳以 100% 命中完成收尾。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "lundgren",
@@ -974,7 +1623,19 @@
       "status_note_zh": "第10章击败。",
       "ai_evaluation_zh": "Gate 回血 +7 机制；华莱士靠 Fort 回血。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-lundgren-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "Gate 回血 +7 机制；华莱士靠 Fort 回血。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "batta",
@@ -994,7 +1655,19 @@
       "status_note_zh": "序章击败。",
       "ai_evaluation_zh": "首个Boss，教学战。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-batta-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "首个Boss，教学战。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "zugu",
@@ -1014,7 +1687,19 @@
       "status_note_zh": "第1章击败。",
       "ai_evaluation_zh": "森林诱敌的范例。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-zugu-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "森林诱敌的范例。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "darin",
@@ -1034,7 +1719,19 @@
       "status_note_zh": "第14章战前剧情提及；尚未直接在本章接触。",
       "ai_evaluation_zh": "当前信息来自剧情对白；不提前写入未来。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-darin-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "当前信息来自剧情对白；不提前写入未来。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "helman",
@@ -1054,7 +1751,19 @@
       "status_note_zh": "第13章通关剧情中病逝/伤重离世；属于剧情事件，不是战败阵亡。",
       "ai_evaluation_zh": "临终托付推动主线。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-helman-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "临终托付推动主线。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "elbert",
@@ -1074,7 +1783,19 @@
       "status_note_zh": "剧情中失踪；是否生还未知。",
       "ai_evaluation_zh": "不把未知写成阵亡。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-elbert-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "不把未知写成阵亡。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     },
     {
       "id": "ephidel",
@@ -1094,7 +1815,19 @@
       "status_note_zh": "剧情提及；尚未正面遭遇/确认身份。",
       "ai_evaluation_zh": "黑之牙相关线索；按当前剧情记录。",
       "development_zh": "",
-      "snapshots": []
+      "snapshots": [],
+      "evaluations": [
+        {
+          "id": "eval-ephidel-legacy",
+          "chapter_id": null,
+          "label_zh": "2.0 历史汇总评价",
+          "summary_zh": "黑之牙相关线索；按当前剧情记录。",
+          "basis_zh": "来自旧版角色档案；未标注精确章节，不强行归到某一章。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": []
     }
   ]
 }

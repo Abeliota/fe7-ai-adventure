@@ -1,0 +1,48 @@
+{
+  "schema_version": "2.1.0",
+  "note_zh": "场景 → 经验 ID 的轻量映射。工具只返回相关经验与提示，不替 AI 做决策。新经验/新场景可在此追加。",
+  "scenes": {
+    "turn_start": {"label_zh": "回合开始", "description_zh": "确认目标、可行动单位、敌方威胁与经验提醒", "exp_ids": ["EXP-001", "EXP-013", "EXP-014", "EXP-016"]},
+    "planning": {"label_zh": "战前 / 重要计划", "description_zh": "部署、路线、资源与任务决策", "exp_ids": ["EXP-001", "EXP-005", "EXP-007", "EXP-008", "EXP-009", "EXP-013", "EXP-016"]},
+    "end_turn": {"label_zh": "准备结束回合", "description_zh": "敌方阶段前检查残血、射程、地形回复与治疗者安全", "exp_ids": ["EXP-005", "EXP-006", "EXP-011", "EXP-012"]},
+    "boss_high_def": {"label_zh": "攻击高防 Boss", "description_zh": "先找能破防/特效武器的人，不轮流试 0 伤害", "exp_ids": ["EXP-001", "EXP-002", "EXP-006", "EXP-010", "EXP-011"]},
+    "low_hp": {"label_zh": "角色残血", "description_zh": "回血/救援/撤离/安全格优先", "exp_ids": ["EXP-003", "EXP-004", "EXP-005", "EXP-011", "EXP-012", "EXP-015"]},
+    "rescue": {"label_zh": "使用救援 / 放下", "description_zh": "Aid > Con、落点安全、救援者的站位", "exp_ids": ["EXP-004", "EXP-015", "EXP-012"]},
+    "recruit": {"label_zh": "招募 / 对话", "description_zh": "确认说得者、路线与对话选项", "exp_ids": ["EXP-014", "EXP-001", "EXP-016"]},
+    "objective": {"label_zh": "重要任务 / 目标点", "description_zh": "Seize/访问/宝箱/增援/时限与外传", "exp_ids": ["EXP-008", "EXP-009", "EXP-016"]},
+    "promotion": {"label_zh": "转职 / 培养", "description_zh": "成长与资源分配", "exp_ids": ["EXP-007", "EXP-001"]},
+    "item_use": {"label_zh": "使用道具", "description_zh": "伤药结束行动、耐久与携带", "exp_ids": ["EXP-003", "EXP-014"]},
+    "heal": {"label_zh": "治疗 / 修女站位", "description_zh": "治疗者不要留在前线危险格", "exp_ids": ["EXP-012", "EXP-003", "EXP-011"]},
+    "move": {"label_zh": "移动 / 路线", "description_zh": "地形通行、真正入口与目标", "exp_ids": ["EXP-008", "EXP-014"]},
+    "time_magic": {"label_zh": "读档 / 时间魔法记账", "description_zh": "正式、普通悔棋、故障恢复分开记录", "exp_ids": ["EXP-013", "EXP-005", "EXP-016"]}
+  },
+  "action_scenes": {
+    "attack": ["planning", "boss_high_def"],
+    "attack_boss": ["boss_high_def"],
+    "end_turn": ["end_turn"],
+    "rescue": ["rescue"],
+    "drop": ["rescue"],
+    "recruit": ["recruit"],
+    "talk": ["recruit"],
+    "heal": ["heal"],
+    "item": ["item_use"],
+    "wait": ["turn_start"],
+    "move": ["move"],
+    "seize": ["objective"],
+    "visit": ["objective"],
+    "open_chest": ["objective"],
+    "promote": ["promotion"],
+    "time_magic": ["time_magic"]
+  },
+  "error_categories": {
+    "none": "无错误 / 未归因",
+    "knowledge_gap": "知识缺失：规则/机制/地图信息本来不知道",
+    "retrieval_failure": "经验检索失败：库里有但没检索到或没看",
+    "judgment_error": "判断失误：信息齐全但权衡错误",
+    "observation_error": "观察错误：看错 HP/命中/威胁范围/敌人数量",
+    "execution_error": "操作错误：菜单、光标、误按、Wait/位置操作失误",
+    "uncontrollable_random": "不可控随机：Miss/暴击/敌方随机选择等不由决策控制"
+  },
+  "adopted_values": ["adopted", "partially_adopted", "rejected", "not_applicable", "unknown"],
+  "outcome_values": ["success", "partial", "failure", "unknown", "not_applicable"]
+}

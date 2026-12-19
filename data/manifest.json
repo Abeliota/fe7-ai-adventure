@@ -1,6 +1,6 @@
 {
-  "schema_version": "2.0.0",
-  "generated_at": "2026-12-20T00:50:50+08:00",
+  "schema_version": "2.1.0",
+  "generated_at": "2026-12-20T01:10:52+08:00",
   "current_state_updated_at": "2026-12-20T00:36:03+08:00",
   "generator": "tools/build_archive.py",
   "source_data": {
@@ -8,17 +8,25 @@
       "sha256": "1f8f32224dfadc43d2da15e2a2e8c33a94a89d2ae650fe459c8b041d860fd0d7",
       "bytes": 9234
     },
+    "avatars.json": {
+      "sha256": "a8d7bc9cf517e045698e6f73aebb44bafeec06becceaa244c2ad6a01cc086d76",
+      "bytes": 19701
+    },
     "chapters.json": {
       "sha256": "4870c988c5834adf5c403f8c042d52e5d1a95bf910962bf70d3a757b9c7f8616",
       "bytes": 18612
     },
     "characters.json": {
-      "sha256": "5a85363d5f7ce43f8298ec8fdd463ec1807d9816401df19e3238ce05edbbfa8d",
-      "bytes": 35726
+      "sha256": "461085c116d4df7c2c6db50dcde094be1d938ee47cb161020532caad071eea7f",
+      "bytes": 63920
     },
     "current_state.json": {
-      "sha256": "24f56e04adedb4971bbe91b80f742c36297b601e1531a2db4c5665056d470963",
-      "bytes": 5721
+      "sha256": "63b4e71bc259062bc5222e0308f74b29560844caf713232a4777fbd8e3f3f510",
+      "bytes": 6272
+    },
+    "experience_scenes.json": {
+      "sha256": "0bf36f2448bfc0ce2467d23e2fc232a460dbb86a8ccd1324dfecaa8080ef4b45",
+      "bytes": 3659
     },
     "experiences.json": {
       "sha256": "51b6907357c0646c2876925e42d28e6397dcc326efda8b36641456a601e78730",
@@ -29,24 +37,32 @@
       "bytes": 7736
     },
     "metrics.json": {
-      "sha256": "c9a546c7a3080fc724e6876ca429017aab97f028109406fc040341dc80778ccf",
-      "bytes": 6027
+      "sha256": "8e478ca73196619a5904ec09999f885c7bfb268a49eeb3a9071cfc019d8087f0",
+      "bytes": 6029
     },
     "saves_index.json": {
-      "sha256": "d72847f1e666375de6befe1c507e830c2ab839a492a1c0c4d41fef734c1c6f3c",
-      "bytes": 469511
+      "sha256": "f02b1e620b0f0925791b1c0f4f30297fecd9f54ef3ee974c7d9521181537cfaf",
+      "bytes": 470040
     },
     "screenshots.json": {
-      "sha256": "13dd6fa1afb115e9caed805879762cda8560ca4e9f4306211eb4d5dffd7a54af",
-      "bytes": 130280
+      "sha256": "71b3d2c92a9cbc2fa83eab978dd5ae9211f744f118765f023a95a91a1924994b",
+      "bytes": 130307
     },
     "time_magic.json": {
-      "sha256": "21736ff00e3b8ba6819d4ffdfa600131f427cfedee8a738acae306e4a27e40fa",
-      "bytes": 14384
+      "sha256": "8afb7f8af4af429ad7bf2c02388f98f5857e347dfcee07ebc64d162e55310856",
+      "bytes": 14954
+    },
+    "timelines.json": {
+      "sha256": "aa482b27341b936d4ecf6a423250c91d1f535c6a1d1040fa93a5f3881c8f08de",
+      "bytes": 9051
     },
     "events.jsonl": {
-      "sha256": "39f18a5c1f38fb4a348bfdd89c0d92365111805ad3e65b499bd02b654365d13d",
-      "bytes": 26459
+      "sha256": "bf370c2286632d8e1f2ecfabd2342293d435b5d70cd9b1e7ce40bfbfedcbb942",
+      "bytes": 26575
+    },
+    "experience_usage.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
     }
   },
   "counts": {
@@ -60,7 +76,11 @@
     "saves": 998,
     "saves_unique_sha256": 991,
     "audit_findings": 15,
-    "pages": 26
+    "timelines": 17,
+    "avatars": 37,
+    "experience_usage": 0,
+    "journal_entries": 5,
+    "pages": 71
   },
   "pages": [
     "index.html",
@@ -69,11 +89,13 @@
     "chronicle.html",
     "time-magic.html",
     "experiences.html",
+    "experience-lookup.html",
     "lab.html",
     "gallery.html",
     "saves.html",
     "lore.html",
     "reports/index.html",
+    "journal/index.html",
     "chapters/prologue.html",
     "chapters/ch01.html",
     "chapters/ch02.html",
@@ -88,11 +110,55 @@
     "chapters/ch11.html",
     "chapters/ch12.html",
     "chapters/ch13.html",
-    "chapters/ch14.html"
+    "chapters/ch14.html",
+    "characters/eliwood.html",
+    "characters/marcus.html",
+    "characters/lowen.html",
+    "characters/rebecca.html",
+    "characters/bartre.html",
+    "characters/hector.html",
+    "characters/oswin.html",
+    "characters/serra.html",
+    "characters/guy.html",
+    "characters/dorcas.html",
+    "characters/matthew.html",
+    "characters/lyn.html",
+    "characters/sain.html",
+    "characters/kent.html",
+    "characters/florina.html",
+    "characters/wil.html",
+    "characters/erk.html",
+    "characters/rath.html",
+    "characters/nils.html",
+    "characters/lucius.html",
+    "characters/wallace.html",
+    "characters/hannah.html",
+    "characters/erik.html",
+    "characters/boies.html",
+    "characters/zagan.html",
+    "characters/groznyi.html",
+    "characters/migal.html",
+    "characters/glass.html",
+    "characters/bug.html",
+    "characters/heintz.html",
+    "characters/yogi.html",
+    "characters/lundgren.html",
+    "characters/batta.html",
+    "characters/zugu.html",
+    "characters/darin.html",
+    "characters/helman.html",
+    "characters/elbert.html",
+    "characters/ephidel.html",
+    "journal/2026-12-16.html",
+    "journal/2026-12-17.html",
+    "journal/2026-12-18.html",
+    "journal/2026-12-19.html",
+    "journal/2026-12-20.html"
   ],
   "notes_zh": [
     "data/ 是网站与统计的单一事实源；markdown 原文保留为历史叙述。",
-    "current_state.json 是人工确认的暂停快照，不是实时传感数据；网页显示 is_live=false。",
-    "构建只读 data/ 与 highlights，不触碰 saves/、roms/、logs/。"
+    "current_state.json 是人工/只读确认的快照，不是实时传感数据；网页显示 is_live=false。",
+    "构建只读 data/、highlights、journal、avatars 与 assets，不触碰 saves/、roms/、logs/。",
+    "页面/角色/统计均动态生成；测试不依赖当前章节编号或具体数量。"
   ]
 }

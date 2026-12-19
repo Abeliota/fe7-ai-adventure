@@ -265,7 +265,7 @@
   "uncertainties": [
     "多尔克斯的行动状态未知",
     "第14章战前剧情中埃尔克（绿色NPC）与汉娜的加入状态尚未确认；他们不在本回合11名出击名单中",
-    "敌方总数以内存扫描16人为准；HUD OCR曾读到 Left21，尚未核对原因"
+    "敌方扫描16个活跃槽（初始17、已击破1）；HUD OCR 曾读 Left21，尚未核实，故 enemy_hud_left_ocr=21 仅为未核实观察，不作为剩余数"
   ],
   "evidence": [
     "saves/states/ch14_08_t1_mid_stopped.sav",
@@ -273,5 +273,12 @@
   ],
   "notes": [
     "第13章通关存档在 saves/gba/FE7_ch13_clear.sav；进行中的第14章尚未做游戏内存档。"
-  ]
+  ],
+  "recovery_point_sha256": "f06a8df520a13514eb570d6fc880c4b2720144e61321c28335491f1624d09cd8",
+  "enemy_scanned_count": 16,
+  "enemy_inferred_remaining": 16,
+  "enemy_hud_left_ocr": 21,
+  "enemy_count_note_zh": "内存扫描活跃敌方槽16（停手时，初始17、已击破1）；enemy_inferred_remaining=16 同为本快照推断；HUD OCR 曾读 Left21，未能核实，单列不混用。",
+  "recovery_timeline_id": "ch14-live",
+  "timeline_id": "ch14-live"
 }
