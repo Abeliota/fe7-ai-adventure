@@ -53,8 +53,9 @@
       "title": "第13章若干数字/回合需要复核",
       "evidence": "报告写“全12敌击破、蕾贝卡 Turn8 阵亡、读回 ch13_27_t13_start”；但读回点文件名标 t13（Turn13），初始敌军总数也无法从当前只读扫描复核（只剩Boss）。",
       "impact": "不能把推断当已验证事实。",
-      "status": "open",
-      "mitigation": "在 data 中置信度标 medium；原文保留；审计报告与数据注记标明待核实。"
+      "status": "accepted_unknown",
+      "mitigation": "在 data 中置信度标 medium；原文保留；审计报告与数据注记标明待核实。",
+      "acceptance_note_zh": "用户决定：属于历史问题且没有可靠记录，不再追溯；保留原文与未知标记，不强行修正。"
     },
     {
       "id": "AUD-007",
@@ -63,7 +64,8 @@
       "evidence": "Turn1 开始后 HUD OCR 读到 Left21，只读内存扫描到 17 个敌方槽；停手时 HUD 仍显示 Left21，扫描16（已击破1）。",
       "impact": "不能确定总数/是否 OCR 误读或仍有槽位超出扫描范围。",
       "status": "open",
-      "mitigation": "当前状态只记录“已扫描16个活跃敌方槽”；敌军总数标未知；不把21当已验证。"
+      "mitigation": "当前状态只记录“已扫描16个活跃敌方槽”；敌军总数标未知；不把21当已验证。",
+      "acceptance_note_zh": "敌数口径可随第14章继续游玩时自然观察；不预先推断，不阻塞历史档案。"
     },
     {
       "id": "AUD-008",
@@ -98,8 +100,9 @@
       "title": "主页手工维护、静态区块过期",
       "evidence": "用户指出顶部 FIELD LOG / 09、Hero、数据、战术板与日记曾长期停在 Chapter9/11；Chapter13 通关后仅战况表更新。",
       "impact": "网站不能反映最新冒险。",
-      "status": "mitigated",
-      "mitigation": "首页与全部子页改由 tools/archive.py 从 data 生成；旧版手工长卷保留在 archive/handcrafted_index_through_ch13.html；所有战报链接已为 HTML。"
+      "status": "accepted_unknown",
+      "mitigation": "首页与全部子页改由 tools/archive.py 从 data 生成；旧版手工长卷保留在 archive/handcrafted_index_through_ch13.html；所有战报链接已为 HTML。",
+      "acceptance_note_zh": "用户决定：属于历史问题且没有可靠记录，不再追溯；保留原文与未知标记，不强行修正。"
     },
     {
       "id": "AUD-012",
@@ -137,5 +140,6 @@
       "status": "mitigated",
       "mitigation": "新增 tools/archive.py build/validate/status/index-saves/collect-screens；tests/test_archive.py；文档 docs/AGENT_WORKFLOW.md；每章末执行统一流程。"
     }
-  ]
+  ],
+  "accepted_unknown_policy_zh": "历史问题若没有可靠记录，不再耗时追溯；保持原文、null 与“未知/未记录”标签，不编造也不强行修正。只有未来游玩中自然出现的新观测才更新记录。"
 }
