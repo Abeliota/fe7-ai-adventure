@@ -258,7 +258,7 @@
       "trigger_event_id": "tm-ch14-02",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch14_08_t1_mid_stopped.sav",
-      "summary_zh": "第三次实际线：全员11存活推进至Turn12中途；疾 Killing Edge 击破(21,6)HP4海盗（EXP45），敌10→9；巴特尔已撤(22,7)HP6；多尔克斯HP14；罗文HP22/29背蕾贝卡；近旁仅余(20,7)HP8。",
+      "summary_zh": "第三次实际线：全员11存活推进至Turn12中途；疾击破(21,6)HP4海盗（敌9，EXP45），巴特尔撤(22,7)HP6，多尔克斯HP14，塞拉Heal罗文至29/29满血（EXP69）；近旁仅余(20,7)HP8。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }
