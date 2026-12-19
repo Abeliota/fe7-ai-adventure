@@ -106,10 +106,29 @@
       ],
       "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
       "current_status": "active",
-      "status_note_zh": "Turn11 起点：Lv3 HP18/32 EXP19，位于(14,2)；Turn10敌方阶段承伤后HP下降，需治疗/谨慎。",
+      "status_note_zh": "Turn12 起点：Lv3 HP12/32 EXP23，位于(14,2)；Turn11敌方阶段再受6伤，需后撤/治疗。",
       "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
       "development_zh": "Lv3 HP27/32 EXP10；高等级圣骑士继续承担清场与护卫；Turn3 击杀弓箭手。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 12,
+          "label_zh": "第14章 Turn12 起点（HP12/32，EXP23）",
+          "hp": 12,
+          "max_hp": 32,
+          "level": 3,
+          "exp": 23,
+          "pos": [
+            14,
+            2
+          ],
+          "equipment": [
+            "Steel lance"
+          ],
+          "source": "mGBA实时游玩：Turn12起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T04:56:54+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 11,
@@ -238,7 +257,7 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "Turn11 中途：Lv8 HP25/29 EXP10，位于(18,1)仍背蕾贝卡，已行动；曾攻(17,1)敌至HP6。",
+      "status_note_zh": "Turn12 起点：Lv8 HP22/29 EXP11，位于(18,1)，仍背蕾贝卡；Turn11被(17,1)HP6敌反击/攻击损失3。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
@@ -495,10 +514,30 @@
       ],
       "biography_zh": "费雷的豪爽战士；斧系高伤，Lv3，血厚。",
       "current_status": "active",
-      "status_note_zh": "Turn10 中途：Lv3 HP24/30 EXP40，位于(21,7)，已行动；手斧射程2攻(21,9)海盗Miss。",
+      "status_note_zh": "Turn12 起点：Lv3 HP6/30 EXP51，位于(21,7)；被(20,7)HP8与(21,6)HP21海盗夹住，极危，必须先撤离/清敌。",
       "ai_evaluation_zh": "Ch12 因站位过深阵亡回档，被罗文 Rescue 救回；斧系输出在 Ch14 的骑兵/枪兵面前有相克价值。",
-      "development_zh": "仍 Lv3；需要让他多参与实际击杀，而不是全程站桩。",
+      "development_zh": "Lv3 HP6/30 EXP51；Turn11敌方阶段被两海盗重创（HP24→6）。虽然EXP增到51，但必须避免继续在前线单独承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch14",
+          "turn": 12,
+          "label_zh": "第14章 Turn12 起点（HP6/30极危）",
+          "hp": 6,
+          "max_hp": 30,
+          "level": 3,
+          "exp": 51,
+          "pos": [
+            21,
+            7
+          ],
+          "equipment": [
+            "Handaxe",
+            "Iron axe"
+          ],
+          "source": "mGBA实时游玩：Turn12起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T04:56:54+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 10,
