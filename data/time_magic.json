@@ -1140,9 +1140,30 @@
       "attempt_outcome": "abandoned_restarted_chapter",
       "voided_by_restart": "restart-ch16-01",
       "later_note_zh": "按用户授权从第16章Turn1起点重开ch16-restart-01；Rebecca损失作废，不计当前线永久损失。"
+    },
+    {
+      "id": "loss-ch16-restart1-rebecca",
+      "chapter_id": "ch16",
+      "turn": 3,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "name_zh": "蕾贝卡",
+      "cause_zh": "第16章ch16-restart-01 Turn3敌方阶段，Rebecca在(10,26) HP17被多个弓手（Lahus Ironbow等）攻击HP17→0击杀（flags0x05；死亡对白“Forgive me... Brother...”）；正式时间魔法已用尽5/5。",
+      "timeline_id": "ch16-restart-01",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16_020_t3_restart01.sav",
+        "saves/states/ch16_021_t3_restart01_mid.sav",
+        "saves/states/ch16_022_t4_restart01.sav"
+      ],
+      "confidence": "high",
+      "attempt_outcome": "abandoned_restarted_chapter",
+      "voided_by_restart": "restart-ch16-02",
+      "later_note_zh": "按用户授权再次从第16章Turn1起点重开ch16-restart-02；Rebecca损失作废，不计当前线永久损失。"
     }
   ],
-  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。",
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。",
   "chapter_restarts": [
     {
       "id": "restart-ch15-01",
@@ -1401,6 +1422,35 @@
         "saves/states/ch16_001_t1_restart6.sav",
         "saves/states/ch16_011_t4_restart6.sav",
         "screenshots/observations/ch16_t5_dialogue@4x.png"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "restart-ch16-02",
+      "chapter_id": "ch16",
+      "attempt_index": 2,
+      "authorized_by_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”",
+      "reason_zh": "第16章ch16-restart-01（正式5/5已用尽后首次章首重试）Turn3敌方阶段Rebecca HP17被多个弓手击杀HP0；无正式时间魔法余量，再次从第16章Turn1起点重开。",
+      "from_timeline_id": "ch16-restart-01",
+      "new_timeline_id": "ch16-restart-02",
+      "from_checkpoint": "saves/states/ch16_016_t1_restart01.sav",
+      "new_checkpoint": "saves/states/ch16_023_t1_restart02.sav",
+      "restart_turn": 1,
+      "started_at": "2026-12-21T00:27:21+08:00",
+      "formal_counted": false,
+      "formal_total_after": 23,
+      "formal_rule_note_zh": "正式5/5不重置；本次从章首重开不计正式回档。",
+      "failed_attempt_losses": [
+        {
+          "character_id": "rebecca",
+          "name_zh": "rebecca",
+          "loss_id": "loss-ch16-restart1-rebecca"
+        }
+      ],
+      "evidence": [
+        "saves/states/ch16_023_t1_restart02.sav",
+        "saves/states/ch16_016_t1_restart01.sav",
+        "saves/states/ch16_022_t4_restart01.sav"
       ],
       "confidence": "high"
     }

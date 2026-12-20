@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-21T00:12:48+08:00",
+  "updated_at": "2026-12-21T00:27:21+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -497,14 +497,29 @@
       "id": "ch16-restart-01",
       "chapter_id": "ch16",
       "label_zh": "第16章 第二次从章首重试（正式5/5用尽后按授权重启；Turn1起点；蓝11全员存活）",
-      "status": "active",
+      "status": "failed",
       "parent_id": "ch16-restart-06",
       "trigger_event_id": "ev-ch16-005",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_016_t1_restart01.sav",
       "started_at": "2026-12-21T00:12:48+08:00",
-      "summary_zh": "第16章 Whereabouts Unknown（Eliwood Tale；Castle Caelin；Seize throne）第2次章首重试线：ch16-restart-06 正式5/5用尽后（Turn1 Eliwood、Turn2/Turn3/Turn4 Serra、Turn4 Rebecca共5次正式回档），按用户“如果时间魔法用尽，就从这一章的开始重试”授权，读第16章Turn1起点ch16_001_t1_restart6.sav重开；正式5/5不重置，全局23，新线无正式次数可用。Turn1起点ch16_016_t1_restart01.sav：蓝11全员存活初始值（Eliwood11,25 HP18/18 EXP11；Marcus8,26 Lv4 HP33/33 EXP20；Lowen10,26 Lv11 HP31/31 EXP59；Rebecca11,26 Lv1 HP17/17 EXP97；Bartre12,26 Lv4 HP31/31 EXP59；Hector14,26 Lv4 HP22/22 EXP30；Oswin7,27 Lv13 HP32/32 EXP59；Serra9,27 Lv4 HP19/19 EXP15；Guy11,27 Lv5 HP23/23 EXP68；Dorcas13,27 Lv9 HP34/34 EXP10；Matthew15,27 Lv3 HP18/18 EXP70）；绿色Lyn15,26 Lv5 HP18/18 EXP255+4名Caelin士兵（16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；红25（Boss Bernard14,1 HP29；其余24名同Turn1初）；Merlinus未部署。",
+      "summary_zh": "第16章 Whereabouts Unknown（Eliwood Tale；Castle Caelin；Seize throne）第2次章首重试线：ch16-restart-06 正式5/5用尽后（Turn1 Eliwood、Turn2/Turn3/Turn4 Serra、Turn4 Rebecca共5次正式回档），按用户“如果时间魔法用尽，就从这一章的开始重试”授权，读第16章Turn1起点ch16_001_t1_restart6.sav重开；正式5/5不重置，全局23，新线无正式次数可用。Turn1起点ch16_016_t1_restart01.sav：蓝11全员存活初始值（Eliwood11,25 HP18/18 EXP11；Marcus8,26 Lv4 HP33/33 EXP20；Lowen10,26 Lv11 HP31/31 EXP59；Rebecca11,26 Lv1 HP17/17 EXP97；Bartre12,26 Lv4 HP31/31 EXP59；Hector14,26 Lv4 HP22/22 EXP30；Oswin7,27 Lv13 HP32/32 EXP59；Serra9,27 Lv4 HP19/19 EXP15；Guy11,27 Lv5 HP23/23 EXP68；Dorcas13,27 Lv9 HP34/34 EXP10；Matthew15,27 Lv3 HP18/18 EXP70）；绿色Lyn15,26 Lv5 HP18/18 EXP255+4名Caelin士兵（16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；红25（Boss Bernard14,1 HP29；其余24名同Turn1初）；Merlinus未部署。 【实际进展】Turn1：Lowen10,26→11,22 Iron sword打11,21→9（EXP67）；End Turn1→蓝11存活；Turn2起点ch16_018（Eliwood11,25 HP11 EXP13；Lowen11,22 HP28 EXP91；红24）。Turn2：Eliwood→12,25 Item Vulnerary HP11→18（Vulnerary3→2）；Bartre12,26原地Rescue（目标默认Eliwood，Aid12）携Eliwood；Rebecca11,26→10,27；Guy无法Rescue Rebecca（Aid4<Con5）；敌阶段红17→10,26 HP22、红18→10,25 HP16等；LowenHP27 EXP92、SerraHP9 EXP16、Rebecca升Lv2 HP8/17 EXP9；全员存活；Turn3起点ch16_020。Turn3：Guy11,27→11,26 Killing edge杀10,26红17 HP22（13×2 hit95；升Lv6 HP23/24 EXP1）；Serra用Vulnerary HP9→19；Rebecca→10,26用Vulnerary HP8→17；End Turn3→敌阶段Rebecca被多个弓手（Ironbow等）HP17→0阵亡（“Forgive me... Brother...”）；LowenHP27 EXP93；Turn4起点ch16_022。正式已用尽；按授权重启ch16-restart-02（Turn1起点ch16_023_t1_restart02.sav）；Rebecca记失败线损失loss-ch16-restart1-rebecca。",
       "source": "实时游玩：mGBA输入+只读单位/敌槽+截图；授权依据：用户“时间魔法用尽从章首重试”",
+      "confidence": "high",
+      "losses": []
+    },
+    {
+      "id": "ch16-restart-02",
+      "chapter_id": "ch16",
+      "label_zh": "第16章 第三次章首重试（无正式魔法；Turn1起点；蓝11全员初始存活）",
+      "status": "active",
+      "parent_id": "ch16-restart-01",
+      "trigger_event_id": "ev-ch16-009",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch16_023_t1_restart02.sav",
+      "started_at": "2026-12-21T00:27:21+08:00",
+      "summary_zh": "第16章 Whereabouts Unknown 第3次章首尝试：ch16-restart-01 Turn3 Rebecca HP17被多个弓手击杀HP0，正式时间魔法已用尽5/5（全局23）；按用户授权再次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_023_t1_restart02.sav；正式不重置，新线0次可用。Turn1起点蓝11全员初始存活（Eliwood11,25 HP18/18 EXP11；Marcus8,26 Lv4 HP33/33 EXP20；Lowen10,26 Lv11 HP31/31 EXP59；Rebecca11,26 Lv1 HP17/17 EXP97；Bartre12,26 Lv4 HP31/31 EXP59；Hector14,26 Lv4 HP22/22 EXP30；Oswin7,27 Lv13 HP32/32 EXP59；Serra9,27 Lv4 HP19/19 EXP15；Guy11,27 Lv5 HP23/23 EXP68；Dorcas13,27 Lv9 HP34/34 EXP10；Matthew15,27 Lv3 HP18/18 EXP70）；绿色Lyn15,26 HP18+4士兵（16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；红25（Boss Bernard14,1 HP29）。失败线ch16-restart-01损失Rebecca记历史，不计当前线永久损失。",
+      "source": "实时游玩：mGBA输入+死亡对白+只读单位槽；授权依据用户“时间魔法用尽从章首重试”",
       "confidence": "high",
       "losses": []
     }
