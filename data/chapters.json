@@ -434,7 +434,7 @@
     "formal_ledger_note": "3/5：Turn1 马修阵亡→回档；第一次重排线疾阵亡→回档；Turn13旧线塞拉HP8阵亡→正式回档到Turn13起点（tm-ch14-03，ch14-retry-03）；之后全员存活至通关。",
     "report_html": null,
     "report_md": null,
-    "highlights": null,
+    "highlights": "screenshots/highlights/chapter14/highlights.json",
     "mvp": "马库斯 / 罗文",
     "mvp_basis": "马库斯Turn18–20连续反击击杀3名敌人并击破Boss；罗文带蕾贝卡清掉最后弓手/海盗路线并在Turn22–23收掉最后Lahus，Lv8→Lv9。",
     "best_decision": "Turn18–20马库斯连续前出承伤并反击击杀(3,4)Lahus、(4,6)、(5,7)Lahus，Turn20以Steel lance命中击破Boss艾利克（HP15→0，Hit62），晋升Lv4；Turn22–23罗文带蕾贝卡下到(11,10)→(10,14)，用Iron sword消掉最后Lahus（HP18→10→2），Turn23补刀击杀HP2，敌全灭。",
@@ -453,12 +453,14 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 10,
+    "turns": 13,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
     "party_total": 11,
-    "permanent_losses": [],
+    "permanent_losses": [
+      "florina"
+    ],
     "formal_time_magic_used": 5,
     "formal_time_magic_limit": 5,
     "formal_ledger_note": "5/5（用尽）：Turn6 Lyn→Turn1；Turn3 Serra→Turn3中途；Turn3 Florina→Turn3中途；Turn5 Florina→Turn5起点；Turn5 Lowen→Turn4起点。全局18。",
@@ -471,7 +473,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章 restart-01 到Turn10起点ch15_59_t10_restart1.sav。Turn7 Lowen救起Dorcas并Canto到3,5；Serra12→1、Hector20→9存活；Turn8 Guy救起Serra、Lowen+Rebecca+Marcus击杀3,7；敌阶段Hector9→3升Lv3、Guy18→10；Turn9 Eliwood+Hector杀7,4、Oswin+Marcus杀5,6；Marcus27→26；全员11存活，Lyn10、Florina17等绿方5全活；敌15只读。正式5/5用尽未重置。",
+    "notes": "2026-12-20晚：第15章restart-06（用户指示先查攻略再重新读档，从restart-05 Turn10起点重开）到Turn13起点ch15_291_t13_restart6.sav（本地未发布）：Turn10-11按攻略重打，全员11存活（Lowen升Lv10 EXP24、Hector升Lv3 EXP26、Bartre升Lv4 EXP6等）。Turn12为保Rebecca/Matthew三次读取同一Turn12起点调整方案（用户授权重读档，正式5/5仍用尽）；最终方案D：Serra治Dorcas→33 EXP59；Bartre→4,3 Iron axe杀4,4HP8 EXP39；Hector→2,2 Wolf Beil杀3,2HP12 EXP94；Dorcas→3,6 Steel axe杀3,5HP14 EXP52；Rebecca5,5与Matthew5,4原地不动；敌阶段Hector HP20/21、Lowen26/30 EXP46；绿色NPC Florina(4,5)HP8→0阵亡（不触发失败条件）；蓝11全员存活；敌14；Turn13起点：Eliwood4,6 HP18 EXP0；Marcus2,8 HP33 EXP20；Lowen4,8 Lv10 HP26/30 EXP46；Rebecca5,5 HP9 EXP23；Bartre4,3 Lv4 HP24/31 EXP39；Hector2,2 Lv3 HP20/21 EXP94；Oswin5,8 Lv10 HP28/29 EXP43；Serra4,7 Lv2 HP17 EXP59；Guy5,6 Lv4 HP22 EXP78；Dorcas3,6 Lv8 HP33/33 EXP52；Matthew5,4 Lv3 HP18 EXP55；绿4存活（Lyn3/24；槽12 22/23；槽13 22/22；槽15 23/23），Florina阵亡；敌14只读；当前线永久损失Florina（绿NPC）；正式5/5仍用尽。攻略reports/ch15_guide.md。",
     "number": "15",
     "failed_attempt_losses": [
       {
@@ -488,8 +490,78 @@
         "timeline_id": "ch15-retry-06",
         "loss_id": "loss-ch15-eliwood",
         "character_id": "eliwood"
+      },
+      {
+        "timeline_id": "ch15-restart-01",
+        "loss_id": "loss-ch15-restart1-dorcas",
+        "character_id": "dorcas"
+      },
+      {
+        "timeline_id": "ch15-restart-02",
+        "loss_id": "loss-ch15-restart2-dorcas",
+        "character_id": "dorcas"
+      },
+      {
+        "timeline_id": "ch15-restart-03",
+        "loss_id": "loss-ch15-restart3-dorcas",
+        "character_id": "dorcas"
+      },
+      {
+        "timeline_id": "ch15-restart-03",
+        "loss_id": "loss-ch15-restart3-florina",
+        "character_id": "florina"
+      },
+      {
+        "timeline_id": "ch15-restart-03",
+        "loss_id": "loss-ch15-restart3-rebecca",
+        "character_id": "rebecca"
+      },
+      {
+        "timeline_id": "ch15-restart-03",
+        "loss_id": "loss-ch15-restart3-matthew",
+        "character_id": "matthew"
+      },
+      {
+        "timeline_id": "ch15-restart-03",
+        "loss_id": "loss-ch15-restart3-guy",
+        "character_id": "guy"
+      },
+      {
+        "timeline_id": "ch15-restart-04",
+        "loss_id": "loss-ch15-restart4-rebecca",
+        "character_id": "rebecca"
+      },
+      {
+        "timeline_id": "ch15-restart-04",
+        "loss_id": "loss-ch15-restart4-matthew",
+        "character_id": "matthew"
+      },
+      {
+        "timeline_id": "ch15-restart-04",
+        "loss_id": "loss-ch15-restart4-dorcas",
+        "character_id": "dorcas"
+      },
+      {
+        "timeline_id": "ch15-restart-04",
+        "loss_id": "loss-ch15-restart4-serra",
+        "character_id": "serra"
+      },
+      {
+        "timeline_id": "ch15-restart-04",
+        "loss_id": "loss-ch15-restart4-eliwood",
+        "character_id": "eliwood"
+      },
+      {
+        "timeline_id": "ch15-restart-05",
+        "loss_id": "loss-ch15-restart5-rebecca",
+        "character_id": "rebecca"
+      },
+      {
+        "timeline_id": "ch15-restart-05",
+        "loss_id": "loss-ch15-restart5-matthew",
+        "character_id": "matthew"
       }
     ],
-    "restart_count": 1
+    "restart_count": 6
   }
 ]

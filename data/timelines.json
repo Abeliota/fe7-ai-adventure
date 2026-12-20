@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-20T12:24:23+08:00",
+  "updated_at": "2026-12-20T20:06:33+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -359,7 +359,7 @@
       "id": "ch15-restart-01",
       "chapter_id": "ch15",
       "label_zh": "第15章 重试线 restart-01（用户授权：时间魔法用尽→从本章开始重试；Turn1起点）",
-      "status": "active",
+      "status": "failed",
       "parent_id": "ch15-retry-06",
       "trigger_event_id": "ev-ch15-30",
       "rollback_turn": 1,
@@ -369,7 +369,114 @@
       "source": "用户授权 + 载入第15章起始存档 + mGBA只读单位/敌槽扫描",
       "confidence": "high",
       "restart_of": "ch15-retry-06",
-      "formal_time_magic_available": 0
+      "formal_time_magic_available": 0,
+      "ended_at": "2026-12-20T12:40:55+08:00",
+      "outcome_zh": "Turn11敌方阶段 Dorcas HP4→0阵亡（非GAME OVER，按零阵亡原则中止）；正式5/5用尽，按用户授权从章首重开。",
+      "losses": [
+        "dorcas"
+      ]
+    },
+    {
+      "id": "ch15-restart-02",
+      "chapter_id": "ch15",
+      "label_zh": "第15章 重试线 restart-02（restart-01因Dorcas阵亡终止后，按用户授权再次从Turn1起点重开）",
+      "status": "failed",
+      "parent_id": "ch15-restart-01",
+      "trigger_event_id": "ev-ch15-41",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "started_at": "2026-12-20T12:40:55+08:00",
+      "summary_zh": "第15章 restart-02：restart-01在Turn11敌方阶段Dorcas阵亡后，正式5/5仍用尽，按用户授权再次从Turn1起点ch15_02_t1_player.sav重开；蓝方11、绿方5全存活，敌19；新起点ch15_62_t1_restart2.sav；正式5/5未重置。",
+      "source": "用户授权 + 载入第15章起始存档 + mGBA只读确认",
+      "confidence": "high",
+      "ended_at": "2026-12-20T12:51:39+08:00",
+      "outcome_zh": "Turn2敌方阶段 Dorcas HP25→9→0阵亡（非GAME OVER，按零阵亡原则中止）；正式5/5用尽，按用户授权从章首重开。",
+      "losses": [
+        "dorcas"
+      ]
+    },
+    {
+      "id": "ch15-restart-03",
+      "chapter_id": "ch15",
+      "label_zh": "第15章 重试线 restart-03（restart-02 Turn2 Dorcas阵亡后按用户授权再开；更保守阵型）",
+      "status": "failed",
+      "parent_id": "ch15-restart-02",
+      "trigger_event_id": "ev-ch15-42",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "started_at": "2026-12-20T12:51:39+08:00",
+      "summary_zh": "第15章 restart-03（本地未发布）：Turn1-8推进至x9,8，Dorcas Turn8阵亡并接受；Turn9-11 Lowen Lv12（无武器HP21）、Oswin Lv10、Hector Lv3；Florina Turn10、Rebecca+Matthew+Guy Turn12阵亡；Bartre升Lv4；Turn13起点蓝方仅7人（Eliwood、Marcus、Lowen、Bartre、Hector、Oswin、Serra），绿方4人（Lyn3/24、槽12 22/23、槽13 22/22、槽15 23/23）；敌13只读；检查点ch15_89_t13_restart3.sav；局势危急，下轮评估继续或再重开。",
+      "source": "用户授权 + 载入第15章起始存档 + mGBA只读确认",
+      "confidence": "high",
+      "ended_at": "2026-12-20T13:53:35+08:00",
+      "outcome_zh": "Turn13仅余蓝方7人、Lowen无武器被夹、Lyn3/24、敌13，无法稳妥继续；按用户授权终止并从章首重开restart-04。",
+      "losses": [
+        "dorcas",
+        "florina",
+        "rebecca",
+        "matthew",
+        "guy"
+      ]
+    },
+    {
+      "id": "ch15-restart-04",
+      "chapter_id": "ch15",
+      "label_zh": "第15章 重试线 restart-04（全员抱团推进；Turn2起点全员满，敌19）",
+      "status": "failed",
+      "parent_id": "ch15-restart-03",
+      "trigger_event_id": "ev-ch15-47",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "started_at": "2026-12-20T13:53:35+08:00",
+      "summary_zh": "第15章 restart-04（全员抱团；本地未发布）：Turn1-77推进，Rebecca Turn11、Matthew Turn12、Dorcas Turn32、Serra Turn45阵亡；Turn78 Eliwood→12,1、Lowen→2,2探路，敌2不动/无伤；Turn79起点ch15_252_t79_restart4.sav：蓝7存活（Eliwood12,1 HP18 EXP61；Marcus3,8 HP33 EXP23；Lowen2,2 Lv10 HP31/31 EXP13；Bartre7,4 Lv4 HP28/31 EXP51；Hector3,3 Lv4 HP18/22 EXP94；Oswin23,10 Lv12 HP22/31 EXP65；Guy17,9 Lv5 HP12/23 EXP71；Rebecca、Matthew、Dorcas、Serra阵亡），绿5存活（Lyn8/24、Florina12,1 Lv3 HP17、槽12 22/24、槽13 22/22、槽15 23/23）；敌2只读（21,3 31；18,2 20）；正式5/5仍用尽。",
+      "source": "用户授权 + 载入第15章起始存档 + mGBA只读确认",
+      "confidence": "high",
+      "losses": [
+        "rebecca",
+        "matthew",
+        "dorcas",
+        "serra",
+        "eliwood"
+      ],
+      "ended_at": "2026-12-20T18:07:12+08:00",
+      "outcome_zh": "Turn80敌方阶段Eliwood HP4在(11,1)被(15,1)HP20敌击杀HP0，GAME OVER；restart-04失败；正式时间魔法5/5用尽，按用户授权第5次从章首重开restart-05。"
+    },
+    {
+      "id": "ch15-restart-05",
+      "chapter_id": "ch15",
+      "label_zh": "第15章 重试线 restart-05（restart-04 Turn80 GAME OVER后按用户授权从章首第5次重开；Turn1全员满）",
+      "status": "abandoned",
+      "parent_id": "ch15-restart-04",
+      "trigger_event_id": "ev-ch15-112",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "started_at": "2026-12-20T18:07:12+08:00",
+      "summary_zh": "第15章 restart-05（从Turn1起点重开；本地未发布）：Turn1-11推进，Rebecca Turn11阵亡；Turn12 Matthew→5,5避险、Serra治Dorcas→33、Dorcas打3,5→5、Bartre未命中；敌阶段Matthew在5,5 HP7阵亡（永久损失），Bartre HP15 EXP88，Lowen HP25 EXP98，敌17→19增援；干净Turn13起点ch15_282_t13_restart5.sav：蓝9存活（Eliwood4,6 HP18 EXP0；Lowen4,8 HP25/30 EXP98；Bartre3,4 HP15/30 EXP88；Oswin5,8 Lv10 HP28/29 EXP68；Serra4,7 Lv2 HP17 EXP59；Guy5,7 HP22 EXP78；Dorcas3,6 Lv8 HP24/33 EXP36；Marcus2,8 HP33；Hector1,3 HP20），绿5存活（Lyn3/24；Florina8/18），敌19只读；正式5/5仍用尽。",
+      "source": "用户授权 + 载入第15章起始存档 + mGBA只读确认",
+      "confidence": "high",
+      "losses": [
+        "rebecca",
+        "matthew"
+      ],
+      "ended_at": "2026-12-20T19:33:52+08:00",
+      "outcome_zh": "按用户晚间指示：先查第15章攻略，再重新读档；从restart-05 Turn10起点（全员11存活）重读，开启restart-06。restart-05在Turn11–12的Rebecca/Matthew损失作废，仅记失败尝试历史。"
+    },
+    {
+      "id": "ch15-restart-06",
+      "chapter_id": "ch15",
+      "label_zh": "第15章 restart-06（用户指示先查攻略后重新读档；从restart-05 Turn10起点重开，蓝11全员存活、敌15）",
+      "status": "active",
+      "parent_id": "ch15-restart-05",
+      "trigger_event_id": "ev-ch15-125",
+      "rollback_turn": 10,
+      "rollback_checkpoint": "saves/states/ch15_275_t10_restart5.sav",
+      "started_at": "2026-12-20T19:33:52+08:00",
+      "summary_zh": "第15章 restart-06（用户指示先查攻略后重新读档；从restart-05 Turn10起点重开；本地未发布）：Turn10-11按攻略重打，全员11存活；Lowen升Lv10 EXP24、Hector升Lv3 EXP26、Bartre升Lv4 EXP6。Turn12三次读取同一Turn12起点调整方案（用户授权；正式5/5未新增），最终方案D：Serra治Dorcas→33（EXP59）；Bartre→4,3 Iron axe杀4,4HP8（EXP39）；Hector→2,2 Wolf Beil杀3,2HP12（EXP94）；Dorcas→3,6 Steel axe杀3,5HP14（EXP52）；Rebecca5,5、Matthew5,4原地不动；敌阶段Hector HP20/21、Lowen26/30 EXP46；绿色NPC Florina(4,5)HP8→0阵亡；蓝11全员存活；敌14。Turn13起点ch15_291_t13_restart6.sav：蓝11全员存活（Lowen4,8 Lv10 HP26/30 EXP46；Hector2,2 Lv3 HP20/21 EXP94；Bartre4,3 Lv4 HP24/31 EXP39；Serra4,7 Lv2 HP17 EXP59；Dorcas3,6 Lv8 HP33/33 EXP52；Rebecca5,5 HP9 EXP23；Matthew5,4 HP18 EXP55；Oswin5,8 Lv10 HP28/29 EXP43；Guy5,6 Lv4 HP22 EXP78；Eliwood4,6 HP18 EXP0；Marcus2,8 HP33 EXP20），绿4存活（Lyn3/24；槽12 22/23；槽13 22/22；槽15 23/23；Florina阵亡），敌14只读（Boss21,3 31；1,0 22；3,0 23；3,5 22；11,5 19；12,2 21；14,2 22；14,8 21；10,4 19；13,6 20；17,6 22；11,8 21；18,2 20；11,11 21）；正式5/5仍用尽；当前线永久损失Florina（绿色NPC）。",
+      "source": "用户指示 + 外部攻略 + mGBA载入与只读确认",
+      "confidence": "high",
+      "losses": [
+        "florina"
+      ]
     }
   ]
 }

@@ -61,8 +61,8 @@
       "limit": 5,
       "remaining": 0,
       "closed": false,
-      "restarts": 1,
-      "note_zh": "正式时间魔法5/5用尽（used5/remaining0），未重置；用户授权在GAME OVER后从本章Turn1起点重开重试线ch15-restart-01（不计正式，不增加可用回档）。"
+      "restarts": 6,
+      "note_zh": "正式时间魔法5/5用尽（used5/remaining0），未重置；用户授权从章首重开五次后，2026-12-20晚间又按用户指示“先查攻略再重新读档”从restart-05 Turn10起点重开restart-06（蓝11全员存活；Turn12三次读同一Turn12起点调整后方案D成功；Turn13起点敌14；绿色NPC Florina阵亡计当前线永久损失）。攻略reports/ch15_guide.md。"
     }
   ],
   "formal_events": [
@@ -455,6 +455,22 @@
         "data/characters.json"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "loss-ch15-restart6-florina",
+      "chapter_id": "ch15",
+      "turn": 12,
+      "phase": "enemy_phase",
+      "character_id": "florina",
+      "cause_zh": "restart-06 Turn12敌方阶段：绿色NPC Florina（槽14，4,5）HP8/17被Lahus Iron lance骑兵击杀（HP0）；死亡对白“I am so sorry..”等。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "Florina为本章绿色NPC；其阵亡不触发本关失败条件（失败条件仅Eliwood/Hector/Lyn）；蓝方11人仍全员存活。Turn12曾读取同一Turn12起点调整方案（用户授权重读档，未新增正式时间魔法）。",
+      "evidence": [
+        "saves/states/ch15_291_t13_restart6.sav",
+        "reports/ch15_guide.md"
+      ],
+      "confidence": "high"
     }
   ],
   "ordinary_undo": {
@@ -710,6 +726,283 @@
       "timeline_id": "ch15-retry-06",
       "attempt_outcome": "failed_game_over",
       "voided_by_restart": "restart-ch15-01"
+    },
+    {
+      "id": "loss-ch15-restart1-dorcas",
+      "chapter_id": "ch15",
+      "turn": 11,
+      "phase": "enemy_phase",
+      "character_id": "dorcas",
+      "cause_zh": "第15章 restart-01 Turn11敌方阶段，Dorcas在(1,5) HP13被峰上(2,4)残敌/其他敌人攻击，HP13→4→0阵亡；死亡对白“I'm sorry, Natalie.”、“I swore I'd help you... and now, I've broken my oath.”、“Forgive me... Brother...”。正式时间魔法5/5已用尽，按用户授权从本章Turn1重开，故只记入失败尝试历史。",
+      "reloaded": true,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-01",
+      "attempt_outcome": "failed_unit_death_restart",
+      "voided_by_restart": "restart-ch15-02",
+      "later_note_zh": "restart-01失败尝试中的阵亡；用户授权“如果时间魔法用尽，就从这一章的开始重试”后，从第15章Turn1起点重开restart-02，故不计入最终永久损失。",
+      "evidence": [
+        "saves/states/ch15_61_t11_restart1.sav",
+        "data/current_state.json"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "loss-ch15-restart2-dorcas",
+      "chapter_id": "ch15",
+      "turn": 2,
+      "phase": "enemy_phase",
+      "character_id": "dorcas",
+      "cause_zh": "第15章 restart-02 Turn2敌方阶段，Dorcas在(5,8) HP25被夹击，HP25→9→0阵亡；死亡对白“I'm sorry, Natalie.”等。正式5/5用尽，按用户授权从章首重开restart-03，仅记失败历史。",
+      "reloaded": true,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-02",
+      "attempt_outcome": "failed_unit_death_restart",
+      "voided_by_restart": "restart-ch15-03",
+      "later_note_zh": "restart-02失败尝试中的阵亡；按用户授权再次从第15章Turn1起点重开restart-03，不计最终永久损失。",
+      "evidence": [
+        "saves/states/ch15_64_t2_restart2.sav",
+        "data/current_state.json"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "loss-ch15-restart3-dorcas",
+      "chapter_id": "ch15",
+      "turn": 8,
+      "phase": "enemy_phase",
+      "character_id": "dorcas",
+      "cause_zh": "第15章 restart-03 Turn8敌方阶段，Dorcas在(8,9) HP19先被打到8（EXP31→65），随后再被击倒HP0；死亡对白“I'm sorry, Natalie.”等，flags0x05。此前restart-01 Turn11、restart-02 Turn2也两次在失败尝试中阵亡。正式时间魔法5/5已用尽，三次重开仍未保住；决定接受为永久损失继续第15章。",
+      "reloaded": false,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-03",
+      "attempt_outcome": "failed_attempt_voided_by_restart",
+      "evidence": [
+        "saves/states/ch15_79_t8_restart3_mid.sav",
+        "saves/states/ch15_80_t9_restart3.sav",
+        "data/current_state.json"
+      ],
+      "confidence": "high",
+      "voided_by_restart": "restart-ch15-04",
+      "later_note_zh": "restart-03全章重开后的失败尝试损失；用户授权从第15章Turn1再次重开restart-04，故不计入当前线永久损失，仅保留为失败尝试历史。"
+    },
+    {
+      "id": "loss-ch15-restart3-florina",
+      "chapter_id": "ch15",
+      "turn": 10,
+      "phase": "enemy_phase",
+      "character_id": "florina",
+      "cause_zh": "第15章 restart-03 Turn10敌方阶段，绿色友军Florina在(4,5) HP6被敌击破；死亡对白“I'm so sorry... I'm always such trouble...”。正式时间魔法5/5用尽，接受为永久失败损失继续（非GAME OVER）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-03",
+      "attempt_outcome": "failed_attempt_voided_by_restart",
+      "evidence": [
+        "saves/states/ch15_85_t11_restart3.sav",
+        "data/current_state.json"
+      ],
+      "confidence": "high",
+      "voided_by_restart": "restart-ch15-04",
+      "later_note_zh": "restart-03全章重开后的失败尝试损失；用户授权从第15章Turn1再次重开restart-04，故不计入当前线永久损失，仅保留为失败尝试历史。"
+    },
+    {
+      "id": "loss-ch15-restart3-rebecca",
+      "chapter_id": "ch15",
+      "turn": 11,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "cause_zh": "第15章 restart-03 Turn11敌方阶段，Rebecca在(2,3) HP8被Lahus Iron lance击破，死亡对白“Forgive me... Brother...”，flags0x05。正式时间魔法5/5用尽，接受为永久失败损失继续（非GAME OVER）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-03",
+      "attempt_outcome": "failed_attempt_voided_by_restart",
+      "evidence": [
+        "saves/states/ch15_86_t11_restart3_mid.sav",
+        "saves/states/ch15_87_t12_restart3.sav",
+        "data/current_state.json"
+      ],
+      "confidence": "high",
+      "voided_by_restart": "restart-ch15-04",
+      "later_note_zh": "restart-03全章重开后的失败尝试损失；用户授权从第15章Turn1再次重开restart-04，故不计入当前线永久损失，仅保留为失败尝试历史。"
+    },
+    {
+      "id": "loss-ch15-restart3-matthew",
+      "chapter_id": "ch15",
+      "turn": 12,
+      "phase": "enemy_phase",
+      "character_id": "matthew",
+      "cause_zh": "第15章 restart-03 Turn12敌方阶段，Matthew在(5,5) HP7被敌击破，死亡对白“Leila...”，flags0x05。正式时间魔法5/5用尽，接受为永久失败损失继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-03",
+      "attempt_outcome": "failed_attempt_voided_by_restart",
+      "evidence": [
+        "saves/states/ch15_88_t12_restart3_mid.sav",
+        "saves/states/ch15_89_t13_restart3.sav",
+        "data/current_state.json"
+      ],
+      "confidence": "high",
+      "voided_by_restart": "restart-ch15-04",
+      "later_note_zh": "restart-03全章重开后的失败尝试损失；用户授权从第15章Turn1再次重开restart-04，故不计入当前线永久损失，仅保留为失败尝试历史。"
+    },
+    {
+      "id": "loss-ch15-restart3-guy",
+      "chapter_id": "ch15",
+      "turn": 12,
+      "phase": "enemy_phase",
+      "character_id": "guy",
+      "cause_zh": "第15章 restart-03 Turn12敌方阶段，Guy在(5,6) HP13先被打到4并升Lv5 HP4/22 EXP15，随后再被击倒HP0，死亡对白“I will be... the best swordsman in all of Sacae...”，flags0x05。正式时间魔法5/5用尽，接受为永久失败损失继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-03",
+      "attempt_outcome": "failed_attempt_voided_by_restart",
+      "evidence": [
+        "saves/states/ch15_88_t12_restart3_mid.sav",
+        "saves/states/ch15_89_t13_restart3.sav",
+        "data/current_state.json"
+      ],
+      "confidence": "high",
+      "voided_by_restart": "restart-ch15-04",
+      "later_note_zh": "restart-03全章重开后的失败尝试损失；用户授权从第15章Turn1再次重开restart-04，故不计入当前线永久损失，仅保留为失败尝试历史。"
+    },
+    {
+      "id": "loss-ch15-restart4-eliwood",
+      "chapter_id": "ch15",
+      "turn": 80,
+      "phase": "enemy_phase",
+      "character_id": "eliwood",
+      "cause_zh": "第15章 restart-04 Turn80敌方阶段，Eliwood HP4在(11,1)被(15,1)HP20敌击杀HP0（死亡对白“Mother...Father. Please... forgive me...”），GAME OVER，restart-04失败。正式5/5用尽；按用户授权从章首重开restart-05。",
+      "reloaded": false,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-04",
+      "attempt_outcome": "failed_attempt_voided_by_restart",
+      "voided_by_restart": "restart-ch15-05",
+      "evidence": [
+        "saves/states/ch15_255_t80_restart4_mid.sav",
+        "saves/states/ch15_254_t80_restart4.sav",
+        "screenshots/observations/ch15_restart4_t80_gameover@4x.png"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "loss-ch15-restart4-rebecca",
+      "chapter_id": "ch15",
+      "turn": 11,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "cause_zh": "第15章 restart-04 Turn11敌方阶段，Rebecca在(2,3) HP17先被Iron lance打到7（EXP26），随后再被攻击17→7→0阵亡；死亡对白“Forgive me... Brother...”，flags0x05。正式时间魔法5/5用尽；接受为当前线永久损失继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-04",
+      "attempt_outcome": "failed_attempt_voided_by_restart",
+      "evidence": [
+        "saves/states/ch15_113_t11_restart4_mid.sav",
+        "saves/states/ch15_114_t12_restart4.sav",
+        "data/current_state.json"
+      ],
+      "confidence": "high",
+      "voided_by_restart": "restart-ch15-05",
+      "later_note_zh": "restart-04 Turn80 GAME OVER后按用户授权从章首重开restart-05；该损失仅作失败尝试历史，不计当前线永久损失。"
+    },
+    {
+      "id": "loss-ch15-restart4-matthew",
+      "chapter_id": "ch15",
+      "turn": 12,
+      "phase": "enemy_phase",
+      "character_id": "matthew",
+      "cause_zh": "第15章 restart-04 Turn12敌方阶段，Matthew在(5,5) HP7被敌击破，死亡对白“Leila...”，HP0 flags0x05。正式时间魔法5/5用尽；接受为当前线永久损失继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-04",
+      "attempt_outcome": "failed_attempt_voided_by_restart",
+      "evidence": [
+        "saves/states/ch15_115_t12_restart4_mid.sav",
+        "saves/states/ch15_116_t13_restart4.sav",
+        "data/current_state.json"
+      ],
+      "confidence": "high",
+      "voided_by_restart": "restart-ch15-05",
+      "later_note_zh": "restart-04 Turn80 GAME OVER后按用户授权从章首重开restart-05；该损失仅作失败尝试历史，不计当前线永久损失。"
+    },
+    {
+      "id": "loss-ch15-restart4-dorcas",
+      "chapter_id": "ch15",
+      "turn": 32,
+      "phase": "enemy_phase",
+      "character_id": "dorcas",
+      "cause_zh": "第15章 restart-04 Turn32敌方阶段，Dorcas在(10,7) 先被重创至HP15，反击击杀一敌（EXP48）后又被Fire攻击 HP4→0阵亡，HP0 flags0x05。正式时间魔法5/5用尽；接受为当前线永久损失继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-04",
+      "attempt_outcome": "failed_attempt_voided_by_restart",
+      "evidence": [
+        "saves/states/ch15_156_t32_restart4_mid.sav",
+        "saves/states/ch15_157_t33_restart4.sav",
+        "data/current_state.json"
+      ],
+      "confidence": "high",
+      "voided_by_restart": "restart-ch15-05",
+      "later_note_zh": "restart-04 Turn80 GAME OVER后按用户授权从章首重开restart-05；该损失仅作失败尝试历史，不计当前线永久损失。"
+    },
+    {
+      "id": "loss-ch15-restart4-serra",
+      "chapter_id": "ch15",
+      "turn": 45,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "cause_zh": "第15章 restart-04 Turn45敌方阶段，Serra在(15,7) HP7被攻击到HP0阵亡，死亡对白“Ooh! Why me? This is so annoying!”，HP0 flags0x05。正式时间魔法5/5用尽；接受为当前线永久损失继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "timeline_id": "ch15-restart-04",
+      "attempt_outcome": "failed_attempt_voided_by_restart",
+      "evidence": [
+        "saves/states/ch15_184_t45_restart4_mid.sav",
+        "saves/states/ch15_185_t46_restart4.sav",
+        "data/current_state.json"
+      ],
+      "confidence": "high",
+      "voided_by_restart": "restart-ch15-05",
+      "later_note_zh": "restart-04 Turn80 GAME OVER后按用户授权从章首重开restart-05；该损失仅作失败尝试历史，不计当前线永久损失。"
+    },
+    {
+      "id": "loss-ch15-restart5-rebecca",
+      "chapter_id": "ch15",
+      "turn": 11,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "name_zh": "蕾贝卡",
+      "cause_zh": "restart-05 Turn11敌方阶段，Rebecca在(2,3) HP9被Iron lance围攻击杀HP0（flags0x05；死亡对白“Forgive me... Brother.”）；蓝10存活继续。",
+      "timeline_id": "ch15-restart-05",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch15_278_t11_restart5_mid.sav",
+        "saves/states/ch15_279_t12_restart5.sav",
+        "screenshots/observations/ch15_restart5_t11_rebecca_atk@4x.png"
+      ],
+      "confidence": "high",
+      "attempt_outcome": "abandoned_reloaded",
+      "voided_by_restart": "restart-ch15-06",
+      "later_note_zh": "按用户晚间指示先查攻略后重新读档到restart-06 Turn10起点；restart-05的Rebecca/Matthew损失作废，不计当前线永久损失。"
+    },
+    {
+      "id": "loss-ch15-restart5-matthew",
+      "chapter_id": "ch15",
+      "turn": 12,
+      "phase": "enemy_phase",
+      "character_id": "matthew",
+      "name_zh": "马修",
+      "cause_zh": "restart-05 Turn12敌方阶段，Matthew在(5,5) HP7被击杀HP0（flags0x05；死亡对白“Leila...”“I'm so sorry..”“I'm... I'm always such trouble....”）；蓝9存活继续。",
+      "timeline_id": "ch15-restart-05",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch15_279_t12_restart5.sav",
+        "saves/states/ch15_282_t13_restart5.sav"
+      ],
+      "confidence": "high",
+      "attempt_outcome": "abandoned_reloaded",
+      "voided_by_restart": "restart-ch15-06",
+      "later_note_zh": "按用户晚间指示先查攻略后重新读档到restart-06 Turn10起点；restart-05的Rebecca/Matthew损失作废，不计当前线永久损失。"
     }
   ],
   "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。",
@@ -750,6 +1043,197 @@
         "saves/states/ch15_42_t1_restart1.sav",
         "saves/states/ch15_02_t1_player.sav",
         "saves/states/ch15_41_t13_gameover.sav"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "restart-ch15-02",
+      "chapter_id": "ch15",
+      "attempt_index": 2,
+      "authorized_by_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试”",
+      "reason_zh": "第15章 restart-01 在 Turn11 敌方阶段 Dorcas 阵亡（HP13→4→0；死亡对白出现）；正式时间魔法5/5已用尽，按用户授权终止该重试线并从本章开始重开。",
+      "from_timeline_id": "ch15-restart-01",
+      "new_timeline_id": "ch15-restart-02",
+      "from_checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "new_checkpoint": "saves/states/ch15_62_t1_restart2.sav",
+      "restart_turn": 1,
+      "started_at": "2026-12-20T12:40:55+08:00",
+      "formal_counted": false,
+      "formal_total_after": 18,
+      "formal_rule_note_zh": "整章从 Turn1 起点重开，不是阵亡后中途回档；未增加正式时间魔法次数。ch15 used仍5/5、remaining=0；重试线中途不再有正式回档可用。",
+      "failed_attempt_losses": [
+        {
+          "character_id": "dorcas",
+          "name_zh": "Dorcas",
+          "loss_id": "loss-ch15-restart1-dorcas"
+        }
+      ],
+      "evidence": [
+        "saves/states/ch15_62_t1_restart2.sav",
+        "saves/states/ch15_02_t1_player.sav",
+        "saves/states/ch15_61_t11_restart1.sav"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "restart-ch15-03",
+      "chapter_id": "ch15",
+      "attempt_index": 3,
+      "authorized_by_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试”",
+      "reason_zh": "第15章 restart-02 在 Turn2 敌方阶段 Dorcas 再次阵亡（HP25→9→0，死亡对白出现；因Turn2让他前出(5,8)被夹击）；正式5/5已用尽，按用户授权再从章首重开。",
+      "from_timeline_id": "ch15-restart-02",
+      "new_timeline_id": "ch15-restart-03",
+      "from_checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "new_checkpoint": "saves/states/ch15_65_t1_restart3.sav",
+      "restart_turn": 1,
+      "started_at": "2026-12-20T12:51:39+08:00",
+      "formal_counted": false,
+      "formal_total_after": 18,
+      "formal_rule_note_zh": "整章从 Turn1 起点重开，不是阵亡后中途回档；未增加正式时间魔法次数。ch15 used仍5/5、remaining=0。",
+      "failed_attempt_losses": [
+        {
+          "character_id": "dorcas",
+          "name_zh": "Dorcas",
+          "loss_id": "loss-ch15-restart2-dorcas"
+        }
+      ],
+      "evidence": [
+        "saves/states/ch15_65_t1_restart3.sav",
+        "saves/states/ch15_02_t1_player.sav",
+        "saves/states/ch15_64_t2_restart2.sav"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "restart-ch15-04",
+      "chapter_id": "ch15",
+      "attempt_index": 4,
+      "authorized_by_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试”",
+      "reason_zh": "第15章 restart-03 到Turn13仅剩7名蓝方、Lowen无武器被夹、Lyn3/24、敌13，已无法稳妥继续；正式5/5已用尽，按用户授权第四次从章首重开。",
+      "from_timeline_id": "ch15-restart-03",
+      "new_timeline_id": "ch15-restart-04",
+      "from_checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "new_checkpoint": "saves/states/ch15_92_t2_restart4.sav",
+      "restart_turn": 1,
+      "started_at": "2026-12-20T13:53:35+08:00",
+      "formal_counted": false,
+      "formal_total_after": 18,
+      "formal_rule_note_zh": "整章从Turn1起点重开，不是阵亡后中途回档；未增加正式时间魔法次数。ch15 used仍5/5、remaining=0。",
+      "failed_attempt_losses": [
+        {
+          "character_id": "dorcas",
+          "name_zh": "dorcas",
+          "loss_id": "loss-ch15-restart3-dorcas"
+        },
+        {
+          "character_id": "florina",
+          "name_zh": "florina",
+          "loss_id": "loss-ch15-restart3-florina"
+        },
+        {
+          "character_id": "rebecca",
+          "name_zh": "rebecca",
+          "loss_id": "loss-ch15-restart3-rebecca"
+        },
+        {
+          "character_id": "matthew",
+          "name_zh": "matthew",
+          "loss_id": "loss-ch15-restart3-matthew"
+        },
+        {
+          "character_id": "guy",
+          "name_zh": "guy",
+          "loss_id": "loss-ch15-restart3-guy"
+        }
+      ],
+      "evidence": [
+        "saves/states/ch15_92_t2_restart4.sav",
+        "saves/states/ch15_02_t1_player.sav",
+        "saves/states/ch15_89_t13_restart3.sav"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "restart-ch15-05",
+      "chapter_id": "ch15",
+      "attempt_index": 5,
+      "authorized_by_zh": "用户授权：“如果时间魔法用尽，就从这一章的开始重试”",
+      "reason_zh": "第15章 restart-04 Turn80敌方阶段Eliwood HP4被(15,1)HP20敌击杀HP0，GAME OVER；正式时间魔法5/5已用尽，按用户授权第5次从章首重开。",
+      "from_timeline_id": "ch15-restart-04",
+      "new_timeline_id": "ch15-restart-05",
+      "from_checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "new_checkpoint": "saves/states/ch15_256_t1_restart5.sav",
+      "restart_turn": 1,
+      "started_at": "2026-12-20T18:07:12+08:00",
+      "formal_counted": false,
+      "formal_total_after": 18,
+      "formal_rule_note_zh": "整章从Turn1起点重开，不是阵亡后中途回档；未增加正式时间魔法次数。ch15 used仍5/5、remaining=0。",
+      "failed_attempt_losses": [
+        {
+          "character_id": "rebecca",
+          "name_zh": "rebecca",
+          "loss_id": "loss-ch15-restart4-rebecca"
+        },
+        {
+          "character_id": "matthew",
+          "name_zh": "matthew",
+          "loss_id": "loss-ch15-restart4-matthew"
+        },
+        {
+          "character_id": "dorcas",
+          "name_zh": "dorcas",
+          "loss_id": "loss-ch15-restart4-dorcas"
+        },
+        {
+          "character_id": "serra",
+          "name_zh": "serra",
+          "loss_id": "loss-ch15-restart4-serra"
+        },
+        {
+          "character_id": "eliwood",
+          "name_zh": "eliwood",
+          "loss_id": "loss-ch15-restart4-eliwood"
+        }
+      ],
+      "evidence": [
+        "saves/states/ch15_256_t1_restart5.sav",
+        "saves/states/ch15_02_t1_player.sav",
+        "screenshots/observations/ch15_restart4_t80_gameover@4x.png"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "restart-ch15-06",
+      "chapter_id": "ch15",
+      "attempt_index": 6,
+      "authorized_by_zh": "用户2026-12-20晚间：“做好攻略再重新读档去打吧。”",
+      "reason_zh": "第15章restart-05到Turn13时蓝9存活（Rebecca/Matthew阵亡），用户认为难通关，指示先查章节简介/攻略再重读档；已检索外部资料确认增援机制并写攻略reports/ch15_guide.md，读回restart-05 Turn10起点（全员11存活）重开restart-06。",
+      "from_timeline_id": "ch15-restart-05",
+      "new_timeline_id": "ch15-restart-06",
+      "from_checkpoint": "saves/states/ch15_275_t10_restart5.sav",
+      "new_checkpoint": "saves/states/ch15_283_t10_restart6.sav",
+      "restart_turn": 10,
+      "started_at": "2026-12-20T19:33:52+08:00",
+      "formal_counted": false,
+      "formal_total_after": 18,
+      "formal_rule_note_zh": "按用户明确指示重新读档，从restart-05 Turn10起点重开；不是阵亡后自动回档，ch15正式5/5仍用尽、未重置。",
+      "failed_attempt_losses": [
+        {
+          "character_id": "rebecca",
+          "name_zh": "rebecca",
+          "loss_id": "loss-ch15-restart5-rebecca"
+        },
+        {
+          "character_id": "matthew",
+          "name_zh": "matthew",
+          "loss_id": "loss-ch15-restart5-matthew"
+        }
+      ],
+      "evidence": [
+        "saves/states/ch15_283_t10_restart6.sav",
+        "saves/states/ch15_275_t10_restart5.sav",
+        "reports/ch15_guide.md",
+        "screenshots/highlights/chapter14/ch14_01_marcus_boss_forecast.png"
       ],
       "confidence": "high"
     }

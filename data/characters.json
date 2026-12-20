@@ -17,7 +17,7 @@
       ],
       "biography_zh": "费雷侯爵艾尔巴特之子，为寻找失踪的父亲踏上旅程；队伍的核心与压制点。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-01 Turn10 起点：Lv1 HP13/18 EXP11，位于(7,3)，未行动。",
+      "status_note_zh": "第15章 restart-04 Turn80敌方阶段在(11,1) HP4被(15,1)HP20敌击杀HP0（“Mother...Father. Please... forgive me...”）→GAME OVER；restart-04失败；已按授权从章首重开restart-05 Turn1（Eliwood3,3 HP18 EXP0）。",
       "ai_evaluation_zh": "低等级但必须保命；用细剑对骑兵/重甲特效创造补刀机会。",
       "development_zh": "还在成长期；与马库斯、罗文等老骑士的等级差明显，后续要让他多拿安全 EXP，不能只当移动的压制点。",
       "snapshots": [
@@ -177,7 +177,7 @@
       ],
       "biography_zh": "费雷的老牌圣骑士；高初始能力、低成长，前期负责开路与保命。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-01 Turn10 起点：Lv4 HP26/33 EXP39，位于(5,7)，未行动。",
+      "status_note_zh": "restart-04 Turn35 起点：Lv4 HP33/33 EXP23，位于(3,8)，未行动。",
       "ai_evaluation_zh": "可靠的保护者与补刀手，但不应长期独占 EXP；关键击杀（13章反击博伊斯）体现了高防 Boss 收尾价值。",
       "development_zh": "Turn18–20连续前出承伤：击败(3,4)/(4,6)、(5,7)Lahus，并在Turn20以Steel lance击破Boss艾利克；Lv3→Lv4，HP上限32→33，当前HP15/33 EXP20。",
       "snapshots": [
@@ -448,7 +448,7 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-01 Turn10 起点：Lv9 HP26/30 EXP47，位于(3,5)，携带Dorcas(HP22)，未行动。",
+      "status_note_zh": "restart-04 Turn79 起点：Lv10 HP31/31 EXP13，位于(2,2)，未行动；Turn78下移1格探路。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
@@ -843,7 +843,7 @@
       ],
       "biography_zh": "费雷的年轻弓手；擅长两格安全输出，成长好但血薄。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-01 Turn10 起点：Lv1 HP17/17 EXP69，位于(2,6)，未行动。",
+      "status_note_zh": "第15章 restart-04 Turn11敌方阶段阵亡（(2,3) HP17→7→0，Iron lance连击；死亡对白“Forgive me... Brother...”），已接受为当前线永久损失 loss-ch15-restart4-rebecca。",
       "ai_evaluation_zh": "低等级、需保护；Ch13 被疾追击阵亡后回档救回，靠 Rescue 才能活到通关。对高防 Boies 无输出，适合清弓/法/补刀。",
       "development_zh": "Lv1 EXP21；第14章要争取安全的两格攻击与补刀经验，不能再让她暴露在骑兵追击范围。",
       "snapshots": [
@@ -947,7 +947,7 @@
       ],
       "biography_zh": "费雷的豪爽战士；斧系高伤，Lv3，血厚。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-01 Turn10 起点：Lv3 HP30/30 EXP86，位于(4,4)，未行动。",
+      "status_note_zh": "restart-04 Turn35 起点：Lv4 HP28/31 EXP51，位于(7,4)，未行动。",
       "ai_evaluation_zh": "Ch12 因站位过深阵亡回档，被罗文 Rescue 救回；斧系输出在 Ch14 的骑兵/枪兵面前有相克价值。",
       "development_zh": "Lv3 HP6/30 EXP51；Turn11敌方阶段被两海盗重创（HP24→6）。虽然EXP增到51，但必须避免继续在前线单独承伤。",
       "snapshots": [
@@ -1121,7 +1121,7 @@
       ],
       "biography_zh": "奥斯迪亚侯爵之弟，艾利乌德的挚友；持专用斧沃夫拜尔（对重甲/骑兵特效）。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-01 Turn10 起点：Lv3 HP3/21 EXP34，位于(6,4)（Turn8升Lv3），未行动。",
+      "status_note_zh": "restart-04 Turn35 起点：Lv4 HP18/22 EXP94，位于(3,3)，未行动。",
       "ai_evaluation_zh": "Ch13 的破局 MVP：在(2,11)用沃夫拜尔两次命中，把 HP27/Def13 的博伊斯打到 1；之后靠罗文 Rescue 活下来。",
       "development_zh": "低等级但关键；Lv2→3 近在眼前。需要养成先回血再上前、保留伤药的习惯。",
       "snapshots": [
@@ -1249,7 +1249,7 @@
       ],
       "biography_zh": "奥斯迪亚的重甲骑士；本局 Lv9，高防御的前排。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-01 Turn10 起点：Lv9 HP28/28 EXP80，位于(5,5)，未行动。",
+      "status_note_zh": "restart-04 Turn79 起点：Lv12 HP22/31 EXP65，位于(23,10)，未行动；右侧死路。",
       "ai_evaluation_zh": "高等级重甲，适合卡位与吸收伤害；因 EXP 价值低，优先让低等级角色收头。",
       "development_zh": "第15章Turn1前出至(7,4)，敌方阶段遭Lahus Javelin攻击无伤（DMG0），反击命中13使Lahus HP22→9，EXP27→35。",
       "snapshots": [
@@ -1401,7 +1401,7 @@
       ],
       "biography_zh": "琳篇加入的修女，性格活泼；治疗是队伍的命脉。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-01 Turn10 起点：Lv1 HP1/17 EXP97，位于(3,6)，被Guy携带；Vulnerary用完。",
+      "status_note_zh": "第15章 restart-05 Turn1 起点：Lv1 HP17/17 EXP82，位于(2,5)，全员满血重置。",
       "ai_evaluation_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
       "development_zh": "Lv1 HP8/17 EXP71；Turn13旧线HP8阵亡→正式回档；重排使用Vulnerary自疗HP8→17，扛弓手一击后HP8进入Turn14。已三次/四次治疗队友（累计EXP）。",
       "snapshots": [
@@ -1701,7 +1701,7 @@
       ],
       "biography_zh": "被马修说得（Talk）后加入的剑士；持必杀之剑，Lv3。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-01 Turn10 起点：Lv4 HP10/22 EXP55，位于(3,6)，携带Serra(HP1)，未行动。",
+      "status_note_zh": "第15章 restart-05 Turn1 起点：Lv4 HP22/22 EXP45，位于(2,4)，全员满血重置。",
       "ai_evaluation_zh": "Ch13 T17 加入；对博伊斯必杀之剑 Mt0，说明高防重甲不是他的猎场；对一般敌人则可用必杀与速度。",
       "development_zh": "Lv4 HP16/22 EXP12；必杀之剑高爆发但 HP22 上限偏脆；Turn2 曾 HP13→6，Turn3 用伤药后回到16；先与口袋阵/治疗配合。",
       "snapshots": [
@@ -1871,7 +1871,7 @@
       ],
       "biography_zh": "琳篇早期加入的战士；忠厚可靠，斧系输出。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-01 Turn10 起点：Lv7 HP22/32 EXP22，位于(3,5)，被Lowen携带。",
+      "status_note_zh": "第15章 restart-04 Turn32敌方阶段阵亡（(10,7) HP15→4→0，Fire；此前反击击杀一敌EXP16→48；HP0 flags0x05），已接受为当前线永久损失 loss-ch15-restart4-dorcas。",
       "ai_evaluation_zh": "Lv6，高 HP；Ch12 收掉最后的铁弓敌人，Ch13 多次清杂；是队伍稳定前排。",
       "development_zh": "Lv7 HP24/32 EXP11；已从Lv6升到Lv7（HP上限+1到32），是东侧近战主力。",
       "snapshots": [
@@ -2024,7 +2024,7 @@
       ],
       "biography_zh": "盗贼，琳篇加入；艾利乌德篇中由他负责侦察、开锁与说得。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-01 Turn10 起点：Lv3 HP18/18 EXP78，位于(2,7)，未行动。",
+      "status_note_zh": "第15章 restart-04 Turn12敌方阶段阵亡（(5,5) HP7→0，死亡对白“Leila...”，HP0 flags0x05），已接受为当前线永久损失 loss-ch15-restart4-matthew。",
       "ai_evaluation_zh": "Ch13 T17 在(16,6) Talk 说得疾，是本章关键外交手；Lv3 但适合收尾与探索。",
       "development_zh": "保留给说得/开锁；不要让他顶骑兵。",
       "snapshots": [
@@ -2309,7 +2309,7 @@
       ],
       "biography_zh": "伊利耶的见习天马骑士；怕生但飞行机动无可替代。",
       "current_status": "standby",
-      "status_note_zh": "第15章 restart-01 Turn5 起点：HP17/17，位于(4,5)，存活（新重试线）。",
+      "status_note_zh": "restart-04 Turn79 起点：绿方Florina Lv3 HP17/17，位于(12,1)（与Eliwood同格；疑似被救援/携带）。",
       "ai_evaluation_zh": "Ch9 背着肯特飞回安全区；多次在 Fort 回血。",
       "development_zh": "以前是“脆皮”，但学会用机动与地形保护她。",
       "snapshots": [

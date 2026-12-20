@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T122423-ch15restart1t10",
-  "updated_at": "2026-12-20T12:24:23+08:00",
-  "observed_at": "2026-12-20T12:24:23+08:00",
+  "id": "state-2026-12-20T200633-ch15restart6t13",
+  "updated_at": "2026-12-20T20:06:33+08:00",
+  "observed_at": "2026-12-20T20:06:33+08:00",
   "mode": "paused",
-  "status_label": "游玩中 · 第15章 restart-01 Turn10 起点（全员11存活；Lyn HP10/24；Hector Lv3 HP3；Guy HP10带Serra HP1；Lowen HP26带Dorcas HP22；敌15；正式5/5仍用尽）",
+  "status_label": "游玩中 · 第15章 restart-06 Turn13 起点（攻略重打；蓝11全员存活：Lowen4,8 Lv10 HP26/30 EXP46；Hector2,2 Lv3 HP20/21 EXP94；Bartre4,3 Lv4 HP24/31 EXP39；Serra4,7 EXP59；Dorcas3,6 HP33/33 EXP52；Rebecca5,5 HP9；Matthew5,4 HP18；Oswin5,8 EXP43；Guy5,6 EXP78；Eliwood4,6 HP18；Marcus2,8 HP33；绿4存活Lyn3/24；绿色NPC Florina阵亡；敌14只读；正式5/5用尽；本地未发布）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch15",
   "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 10,
+  "turn": 13,
   "phase": "player_phase_start",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "第15章 restart-01 Turn7-9：Turn7 Lowen5,6→5,7→5,8，Rescue Dorcas（Aid15≥Con14）并Canto回3,5；Marcus→5,7，Oswin→5,5；敌阶段Serra HP12→1（EXP97）、Hector HP20→9（EXP90）但全员存活，Lyn10，敌16。Turn8 Guy4,6 Rescue Serra3,6（HP1被携带）；Lowen3,5 Javelin打(3,7)22→12（EXP39→47）；Rebecca2,6 Iron bow打→8（EXP58→69）；Marcus5,7→4,7 Steel sword击杀(3,7)8（EXP29→32）；Eliwood6,4→6,3；Hector6,5→6,4；敌阶段Hector HP9→3并升Lv3（HP3/21，EXP90→1后合计34）、Guy HP18→10（EXP54→55）；全员存活，敌15。Turn9 Eliwood6,3→7,3 Rapier打(7,4)9→2（自身HP18→13，EXP11）；Hector6,4 Wolf Beil杀(7,4)2（HP3，EXP1→34）；Oswin5,5 Iron lance打(5,6)22→9（EXP72→80）；Marcus4,7→5,7 Steel sword杀(5,6)9（HP27，EXP32→35）；Guy带Serra退3,6；敌阶段Marcus HP27→26（EXP35→39）；全员存活，敌15。Turn10起点：Eliwood7,3 HP13 EXP11；Marcus5,7 HP26 EXP39；Lowen3,5 HP26 EXP47（携带Dorcas HP22/32 EXP22）；Rebecca2,6 HP17 EXP69；Bartre4,4 HP30 EXP86；Hector6,4 Lv3 HP3/21 EXP34；Oswin5,5 HP28 EXP80；Guy3,6 HP10/22 EXP55（携带Serra HP1/17 EXP97）；Matthew2,7 HP18 EXP78；绿方Lyn10/24、Florina17等5人全活；敌15只读。正式5/5用尽未重置。",
-  "recovery_point": "saves/states/ch15_59_t10_restart1.sav",
-  "recovery_point_description": "第15章 restart-01 Turn10 起点（2026-12-20 12:23:51；全员蓝方11存活；Lyn HP10/24、Florina HP17；Eliwood7,3 HP13 EXP11；Marcus5,7 HP26 EXP39；Lowen3,5 HP26 EXP47携带Dorcas HP22；Rebecca2,6 HP17 EXP69；Hector6,4 Lv3 HP3/21 EXP34；Oswin5,5 HP28 EXP80；Guy3,6 HP10 EXP55携带Serra HP1；敌15只读；正式5/5仍用尽未重置）。",
-  "previous_stable_checkpoint": "saves/states/ch15_57_t9_restart1.sav",
+  "progress_zh": "第15章 restart-06（用户指示先查攻略再重新读档；从restart-05 Turn10起点重开）：Turn10-11按攻略重打，全员11存活；Lowen升Lv10 EXP24、Hector升Lv3 EXP26、Bartre升Lv4 EXP6。Turn12三次读取同一Turn12起点调整（用户授权重读档；正式5/5仍用尽）；最终方案D：Serra治Dorcas→33 EXP59；Bartre→4,3 Iron axe杀4,4HP8 EXP39；Hector→2,2 Wolf Beil杀3,2HP12 EXP94；Dorcas→3,6 Steel axe杀3,5HP14 EXP52；Rebecca5,5、Matthew5,4原地不动；敌阶段Hector HP20/21、Lowen26/30 EXP46；绿色NPC Florina(4,5)HP8→0阵亡（非失败条件）；蓝11全员存活；敌14；Turn13起点ch15_291_t13_restart6.sav：Eliwood4,6 HP18 EXP0；Marcus2,8 HP33 EXP20；Lowen4,8 Lv10 HP26/30 EXP46；Rebecca5,5 HP9 EXP23；Bartre4,3 Lv4 HP24/31 EXP39；Hector2,2 Lv3 HP20/21 EXP94；Oswin5,8 Lv10 HP28/29 EXP43；Serra4,7 Lv2 HP17 EXP59；Guy5,6 Lv4 HP22 EXP78；Dorcas3,6 Lv8 HP33/33 EXP52；Matthew5,4 Lv3 HP18 EXP55；绿4存活（Lyn3/24；槽12 22/23；槽13 22/22；槽15 23/23），Florina阵亡；敌14只读。",
+  "recovery_point": "saves/states/ch15_291_t13_restart6.sav",
+  "recovery_point_description": "第15章 restart-05 Turn3 起点（2026-12-20 18:44:32；蓝11存活：Eliwood3,5 HP18 EXP0；Marcus2,8 HP33 EXP20；Lowen4,8 Lv9 HP30 EXP15；Rebecca1,1 HP17 EXP21；Bartre3,4 Lv3 HP30 EXP86；Hector1,3 Lv2 HP20 EXP89；Oswin5,7 Lv9 HP28 EXP35；Serra2,5 Lv1 HP17 EXP82；Guy5,6 Lv4 HP22 EXP45；Dorcas3,7 Lv7 HP16/32 EXP29；Matthew4,4 Lv3 HP18 EXP40；绿5满；敌18只读；正式5/5用尽未重置）。",
+  "previous_stable_checkpoint": "saves/states/ch15_287_t12_restart6.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,53 +24,52 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "pos": [
-        7,
-        3
+        4,
+        6
       ],
-      "hp": 13,
+      "hp": 18,
       "max_hp": 18,
       "level": 1,
-      "exp": 11,
+      "exp": 0,
       "acted": false
     },
     {
       "character_id": "marcus",
       "name_zh": "马库斯",
       "pos": [
-        5,
-        7
+        2,
+        8
       ],
-      "hp": 26,
+      "hp": 33,
       "max_hp": 33,
       "level": 4,
-      "exp": 39,
+      "exp": 20,
       "acted": false
     },
     {
       "character_id": "lowen",
       "name_zh": "罗文",
       "pos": [
-        3,
-        5
+        4,
+        8
       ],
       "hp": 26,
       "max_hp": 30,
-      "level": 9,
-      "exp": 47,
-      "acted": false,
-      "rescuing": "dorcas"
+      "level": 10,
+      "exp": 46,
+      "acted": false
     },
     {
       "character_id": "rebecca",
       "name_zh": "蕾贝卡",
       "pos": [
-        2,
-        6
+        5,
+        5
       ],
-      "hp": 17,
+      "hp": 9,
       "max_hp": 17,
       "level": 1,
-      "exp": 69,
+      "exp": 23,
       "acted": false
     },
     {
@@ -78,25 +77,25 @@
       "name_zh": "巴特尔",
       "pos": [
         4,
-        4
+        3
       ],
-      "hp": 30,
-      "max_hp": 30,
-      "level": 3,
-      "exp": 86,
+      "hp": 24,
+      "max_hp": 31,
+      "level": 4,
+      "exp": 39,
       "acted": false
     },
     {
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "pos": [
-        6,
-        4
+        2,
+        2
       ],
-      "hp": 3,
+      "hp": 20,
       "max_hp": 21,
       "level": 3,
-      "exp": 34,
+      "exp": 94,
       "acted": false
     },
     {
@@ -104,71 +103,68 @@
       "name_zh": "奥森",
       "pos": [
         5,
-        5
+        8
       ],
       "hp": 28,
-      "max_hp": 28,
-      "level": 9,
-      "exp": 80,
+      "max_hp": 29,
+      "level": 10,
+      "exp": 43,
       "acted": false
     },
     {
       "character_id": "serra",
       "name_zh": "塞拉",
       "pos": [
-        3,
-        6
+        4,
+        7
       ],
-      "hp": 1,
+      "hp": 17,
       "max_hp": 17,
-      "level": 1,
-      "exp": 97,
-      "acted": false,
-      "rescued_by": "guy"
+      "level": 2,
+      "exp": 59,
+      "acted": false
     },
     {
       "character_id": "guy",
       "name_zh": "疾",
       "pos": [
-        3,
+        5,
         6
       ],
-      "hp": 10,
+      "hp": 22,
       "max_hp": 22,
       "level": 4,
-      "exp": 55,
-      "acted": false,
-      "rescuing": "serra"
+      "exp": 78,
+      "acted": false
     },
     {
       "character_id": "dorcas",
       "name_zh": "多尔克斯",
       "pos": [
         3,
-        5
+        6
       ],
-      "hp": 22,
-      "max_hp": 32,
-      "level": 7,
-      "exp": 22,
-      "acted": false,
-      "rescued_by": "lowen"
+      "hp": 33,
+      "max_hp": 33,
+      "level": 8,
+      "exp": 52,
+      "acted": false
     },
     {
       "character_id": "matthew",
       "name_zh": "马修",
       "pos": [
-        2,
-        7
+        5,
+        4
       ],
       "hp": 18,
       "max_hp": 18,
       "level": 3,
-      "exp": 78,
+      "exp": 55,
       "acted": false
     }
   ],
-  "enemies_remaining": 15,
+  "enemies_remaining": 14,
   "enemy_boss": null,
   "enemy_positions": [
     [
@@ -177,8 +173,8 @@
       31
     ],
     [
-      12,
-      14,
+      1,
+      0,
       22
     ],
     [
@@ -187,14 +183,14 @@
       21
     ],
     [
-      6,
-      12,
-      21
+      14,
+      2,
+      22
     ],
     [
-      1,
+      3,
       0,
-      22
+      23
     ],
     [
       14,
@@ -207,14 +203,9 @@
       19
     ],
     [
-      3,
-      0,
-      22
-    ],
-    [
-      15,
-      4,
-      7
+      11,
+      5,
+      19
     ],
     [
       13,
@@ -227,12 +218,12 @@
       22
     ],
     [
+      3,
       5,
-      8,
-      1
+      22
     ],
     [
-      6,
+      11,
       8,
       21
     ],
@@ -248,87 +239,157 @@
     ]
   ],
   "next_actions_zh": [
-    "从 ch15_59_t10_restart1.sav 恢复（restart-01 Turn10；全员11存活；Lyn10；Hector3；Guy10带Serra1；Lowen26带Dorcas22；敌15；正式5/5用尽）",
-    "先清(5,8)HP1和(6,8)HP21（Marcus5,7 Steel sword打5,8；Oswin5,5→5,6 Javelin可打5,8；Lowen/其他人注意保护Guy带Serra与Hector）",
-    "尽量把Serra带到后方并Drop，让Guy恢复行动；用Oswin/Rebecca/Bartre/Marcus防线，继续向东南推进接应Lyn。",
-    "不可冒险让任何蓝方阵亡（否则按用户规则再从章首重来）。"
+    "restart-06 Turn13起点ch15_291_t13_restart6.sav：蓝11全员存活（Lowen4,8 Lv10 HP26/30 EXP46；Hector2,2 Lv3 HP20/21 EXP94；Bartre4,3 Lv4 HP24/31 EXP39；Serra4,7 Lv2 HP17 EXP59；Dorcas3,6 Lv8 HP33/33 EXP52；Rebecca5,5 HP9 EXP23；Matthew5,4 HP18 EXP55；Oswin5,8 Lv10 HP28/29 EXP43；Guy5,6 Lv4 HP22 EXP78；Eliwood4,6 HP18 EXP0；Marcus2,8 HP33 EXP20）；绿4存活（Lyn3/24；槽12 22/23；槽13 22/22；槽15 23/23）；Florina阵亡；敌14只读。",
+    "Turn13（按攻略）：①Serra优先治Rebecca9→满或Lowen26→30；②收残敌3,5HP22/1,0/3,0骑兵；③保住Rebecca9、Matthew18、Hector20/21；④Lyn3/24绝不能死；目标斩首Boss Bauker停止增援并让Eliwood占gate。",
+    "正式5/5用尽；mGBA若断连重载ch15_291_t13_restart6.sav。"
   ],
   "uncertainties": [
-    "ch15-restart-01 Turn7-9完成：全员11存活；Lyn HP10/24、Florina17；Hector Lv3 HP3、Guy HP10带Serra HP1、Lowen HP26带Dorcas HP22、Eliwood HP13、Marcus HP26；敌15只读；正式5/5仍用尽未重置。",
-    "Turn10起点：敌人(5,8)HP1与(6,8)21贴近Marcus5,7/Lowen3,5/Guy3,6；必须优先清掉或继续后撤；Lyn10血极危急。"
+    "Turn35起点：蓝8存活（Rebecca、Matthew、Dorcas已阵亡）；Oswin11,8 Lv11 HP22/30 EXP89；Serra10,10 Lv3 HP7/18 EXP77；Guy10,9 HP22/22 EXP89；Lowen6,4 Lv10 HP31/31 EXP13；Bartre7,4 HP28 EXP51；Eliwood4,6 HP18 EXP61；Hector3,3 HP18/22 EXP94；Marcus3,8 HP33；绿方Lyn8/24、Florina Lv3 HP17；敌6只读。",
+    "正式5/5仍用尽；按用户指示不逐回合更新GitHub，仅本地记录。"
   ],
   "evidence": [
-    "saves/states/ch15_59_t10_restart1.sav",
-    "saves/states/ch15_57_t9_restart1.sav",
-    "saves/states/ch15_56_t8_restart1_mid.sav"
+    "saves/states/ch15_291_t13_restart6.sav",
+    "saves/states/ch15_290_t12_restart6_mid.sav",
+    "saves/states/ch15_287_t12_restart6.sav",
+    "reports/ch15_guide.md"
   ],
   "notes": [
-    "2026-12-20 下午：第15章 restart-01 Turn10起点ch15_59_t10_restart1.sav；全员11存活；Lyn10/24、Florina17；Eliwood7,3 HP13 EXP11、Marcus5,7 HP26 EXP39、Lowen3,5 HP26 EXP47带Dorcas22、Rebecca2,6 HP17 EXP69、Hector6,4 Lv3 HP3 EXP34、Oswin5,5 HP28 EXP80、Guy3,6 HP10 EXP55带Serra1、Matthew2,7 HP18 EXP78；敌15只读；正式5/5仍未重置。",
-    "第14章已cleared；第15章重新进行中；未改ROM、未用金手指。"
+    "2026-12-20 晚：restart-06 Turn12方案D：蓝11全员存活（Rebecca/Matthew保住）；绿色NPC Florina阵亡（永久损失loss-ch15-restart6-florina）；敌14；Turn13起点ch15_291_t13_restart6.sav。Turn12曾三次读取同一Turn12起点调整（用户授权；正式5/5未新增）。",
+    "2026-12-20 晚：restart-06 Turn10-11按攻略重打：Serra治Dorcas、撤离Rebecca/Matthew、Lowen升Lv10杀3,8、Hector升Lv3杀2,3、Bartre升Lv4；敌阶段无蓝阵亡；蓝11全员存活、敌17；Turn12起点ch15_287_t12_restart6.sav。",
+    "2026-12-20 晚：用户指示查攻略+重新读档；离线主页已为第14章补图ch14_01_marcus_boss_forecast.png；攻略笔记reports/ch15_guide.md；按指示载入restart-05 Turn10起点并保存restart-06 Turn10 ch15_283_t10_restart6.sav（蓝11全员存活、绿5存活Lyn3/24、敌15只读）；restart-05标abandoned、其Rebecca/Matthew损失转历史不计当前线；正式5/5仍用尽。",
+    "2026-12-20 晚上：restart-05 Turn12敌方阶段Matthew在5,5阵亡（永久损失）；Bartre HP15/30 EXP88；敌17→19增援；干净Turn13起点ch15_282_t13_restart5.sav（蓝9存活；Rebecca、Matthew阵亡）；此前ch15_281为中途不可用。",
+    "2026-12-20 晚上：restart-05 Turn12 Matthew→5,5、Serra治Dorcas→33、Dorcas打3,5→5、Bartre未命中；敌阶段Lowen HP25 EXP98；敌17；Turn13起点ch15_281_t13_restart5.sav；蓝10存活、Rebecca已阵亡。",
+    "2026-12-20 晚上：restart-05 Turn11 Oswin杀3,8HP9、Serra治Dorcas→22、Rebecca→2,3射2,1→18；敌阶段Rebecca HP9被Iron lance围攻击杀HP0→永久损失；Matthew HP7/18 EXP56；Florina8/17；敌15→17；Turn12起点ch15_279_t12_restart5.sav；蓝10存活。",
+    "2026-12-20 傍晚：restart-05 Turn9 Serra治Lowen→30 EXP26；Lowen/Oswin攻击未中；Guy→5,7；敌阶段Dorcas升Lv8 HP14/33 EXP26，敌16→15；Turn10起点ch15_275_t10_restart5.sav。",
+    "2026-12-20 傍晚：restart-05 Turn8 Lowen打6,8→1、Oswin击杀6,8并升Lv10 HP28/29 EXP24；敌阶段Lowen HP27 EXP88，敌17→16；干净Turn9起点ch15_273_t9_restart5.sav；蓝11存活。",
+    "2026-12-20 傍晚：restart-05 Turn7 Guy杀5,5HP4 EXP78、Oswin打7,8 EXP97；敌阶段无伤、敌18→17；Turn8起点ch15_270_t8_restart5.sav；蓝11全员满血。",
+    "2026-12-20 傍晚：restart-05 Turn6 Lowen杀3,8HP8 EXP72、Serra治Dorcas→32 EXP15；敌阶段Lyn3/24存活、敌21→18；Turn7起点ch15_268_t7_restart5.sav。",
+    "2026-12-20 傍晚：restart-05 Turn5 Lowen/Oswin Javelin攻击、Guy→5,7；敌阶段Dorcas HP24 EXP30，敌18→21增援；Turn6起点ch15_266_t6_restart5.sav；蓝11存活、绿5存活Lyn8/23。",
+    "2026-12-20 傍晚：restart-05 Turn4 Serra治Dorcas→32并升Lv2 EXP4；敌阶段无伤、敌16→18增援；Turn5起点ch15_264_t5_restart5.sav；蓝11全员满血、绿5存活Lyn8/23。",
+    "2026-12-20 傍晚：restart-05 Turn3 Lowen杀3,8、Serra治Dorcas→28、Eliwood→4,6；敌阶段Oswin EXP80无伤、Lyn8/23存活、敌18→16；Turn4起点ch15_262_t4_restart5.sav；蓝11存活。",
+    "2026-12-20 傍晚：restart-05 Turn2 Oswin/Lowen Javelin命中、Guy→5,6；敌阶段Dorcas HP32→16；敌19→18；Turn3起点ch15_260_t3_restart5.sav；蓝11存活。",
+    "2026-12-20 傍晚：restart-05 Turn1按验证阵型前移7人，Rebecca/Hector/Matthew/Serra留原地；敌阶段无伤；蓝11满血、敌19移动；Turn2起点ch15_258_t2_restart5.sav。",
+    "2026-12-20 傍晚：restart-04 Turn80 Eliwood HP4被(15,1)HP20敌击杀HP0→GAME OVER；按用户授权从ch15_02_t1_player.sav第5次重开restart-05 Turn1（蓝11满血，敌19）；ch15_256_t1_restart5.sav。",
+    "2026-12-20 下午：Turn78 Eliwood→12,1、Lowen→2,2探路；无伤；敌2（21,3 31；18,2 20）；Turn79起点ch15_252_t79_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn77 Eliwood→11,1、Lowen→2,1探路；无伤；敌2（21,3 31；18,2 20）；Turn78起点ch15_250_t78_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn76 Eliwood→10,1、Lowen→3,1探路；无伤；敌2（21,3 31；18,2 20）；Turn77起点ch15_248_t77_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn75 Eliwood→9,1、Lowen→4,1探路；无伤；敌2（21,3 31；18,2 20）；Turn76起点ch15_246_t76_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn74 Eliwood→9,2、Lowen→4,2探路；无伤；敌2（21,3 31；18,2 20）；Turn75起点ch15_244_t75_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn73 Eliwood→8,2、Lowen→4,3探路；无伤；敌2（21,3 31；18,2 20）；Turn74起点ch15_242_t74_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn72 Eliwood→8,3、Lowen→4,4探路；无伤；敌2（21,3 31；18,2 20）；Turn73起点ch15_240_t73_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn71 Eliwood→7,3、Lowen→5,4探路；无伤；敌2（21,3 31；18,2 20）；Turn72起点ch15_238_t72_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn70 Eliwood→6,3、Lowen→5,5探路；无伤；敌2（21,3 31；18,2 20）；Turn71起点ch15_236_t71_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn69 Eliwood→6,4并访问村庄（支援/占卜对白）；无伤；敌2（21,3 31；18,2 20）；Turn70起点ch15_234_t70_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn68 Eliwood→5,4、Lowen→6,5探路；无伤；敌2（21,3 31；18,2 20）；Turn69起点ch15_232_t69_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn67 Eliwood→2,4探路（Florina同格）；无伤；敌2（21,3 31；18,2 20）；Turn68起点ch15_229_t68_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn66 Eliwood→2,6探路（Florina也2,6）；无伤；敌2（21,3 31；18,2 20）；Turn67起点ch15_227_t67_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn65 Oswin在23,10上/左被地形挡（右侧死路）；截图西侧地图；无伤；敌2（21,3 31；18,2 20）；Turn66起点ch15_225_t66_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn64 Oswin→23,10沿最右边缘上移；无伤；敌2（21,3 31；18,2 20）；Turn65起点ch15_223_t65_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn63 Oswin→23,11沿最右边缘上移；无伤；敌2（21,3 31；18,2 20）；Turn64起点ch15_221_t64_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn62 Oswin→23,12最右边缘寻绕路；无伤；敌2（21,3 31；18,2 20）；Turn63起点ch15_219_t63_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn61 Oswin→22,12探索更右侧绕路；无伤；敌2（21,3 31；18,2 20）；Turn62起点ch15_217_t62_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn60 Oswin上移受阻改左移→20,10；无伤；敌2（21,3 31；18,2 20）；Turn61起点ch15_215_t61_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn59 Oswin→21,10（House）；物品栏仅Ironlance41；无伤；敌2（21,3 31；18,2 20）；Turn60起点ch15_213_t60_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn58 Oswin→21,11并访问村庄（武器对白；奖励待核对）；无伤；Florina→4,6；敌2（21,3 31；18,2 20）；Turn59起点ch15_211_t59_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn57 Oswin→21,12最右列寻绕路；无伤；敌2（21,3 31；18,2 20）；Turn58起点ch15_209_t58_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn56 Oswin→19,12沿悬崖下方寻绕路；无伤；敌2（21,3 31；18,2 20）；Turn57起点ch15_207_t57_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn55截图确认18,9北面悬崖；Oswin→18,12寻绕路；无伤；敌2（21,3 31；18,2 20）；Turn56起点ch15_205_t56_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn54 Guy→17,9让路、Oswin→18,9；无伤；敌2（21,3 31；18,2 20）；Turn55起点ch15_203_t55_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn53 Guy→18,9、Oswin→18,10；无伤；敌2（21,3 31；18,2 20）；Turn54起点ch15_201_t54_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn52 Oswin右/上被地形挡；Guy→17,9让路；Oswin→16,10；无伤；敌2（21,3 31；18,2 20）；Turn53起点ch15_199_t53_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn51 Guy→16,9让路；Oswin→15,8→16,8绕过16,7；无伤；敌2（21,3 31；18,2 20）；Turn52起点ch15_197_t52_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn50 Oswin→15,7、Guy→16,8；无伤；敌2（21,3 31；18,2 20）；Turn51起点ch15_195_t51_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn49 Oswin→14,7、Guy→15,8让路；无伤；敌2（21,3 31；18,2 20）；Turn50起点ch15_193_t50_restart4.sav；蓝7存活。",
+    "2026-12-20 下午：Turn46-48 Guy/Oswin连续击杀13,7、13,5、12,7，敌5→2；Oswin13,7 Lv12 HP22/31 EXP65；Guy15,7 Lv5 HP12/23 EXP71；Turn49起点ch15_191_t49_restart4.sav；蓝7存活，敌2仅Boss21,3 31与18,2 20。",
+    "2026-12-20 下午：Turn45 Serra治Guy到22（EXP21）后，敌阶段Serra15,7 HP7→0阵亡；Guy Killing edge杀13,7升Lv5 HP22/23 EXP32；Oswin14,6 HP22/31 EXP3；Turn46起点ch15_185_t46_185?；蓝7存活，敌5（13,7 20/15,5 22/18,2 20/15,2 21/21,3 31）。",
+    "2026-12-20 下午：Turn44 Serra升Lv4并治满Guy22（EXP10）；Guy退14,7；敌Iron sword砍Guy22→16（EXP99）；Turn45起点ch15_183_t45_restart4.sav；蓝8存活，敌6（13,7 18贴身/14,4 20/15,5 22/18,2 20/15,2 21）。",
+    "2026-12-20 下午：Turn43 Serra治Guy15→22（EXP99）；Oswin→14,6；敌Steelbow再射Guy22→15（EXP97）；Turn44起点ch15_180_t44_restart4.sav；蓝8存活，敌6（15,4 14/15,5 20/17,7 22/18,2 20/15,2 21）。",
+    "2026-12-20 下午：Turn42 Oswin/Guy尝试接近15,5未成；Serra→15,8；Steelbow射Guy22→15（EXP95）；Turn43起点ch15_178_t43_restart4.sav；蓝8存活，敌6（15,4 10/15,5 20/17,7 22/18,2 20/15,2 20）。",
+    "2026-12-20 下午：Turn41 Oswin Ironlance打14,6→6并升级Lv12 HP22/31 EXP0；Guy→15,7 EXP94；无伤；Turn42起点ch15_175_t42_restart4.sav；蓝8存活，敌6（15,4 6/15,5 20/17,7 22/18,2 20/15,2 16）。",
+    "2026-12-20 下午：Turn40 Guy退15,8；Serra→15,9把Guy治满22（EXP88）；Oswin退14,7；无伤；Oswin EXP93；Turn41起点ch15_173_t41_restart4.sav；蓝8存活，敌6（14,6 21贴Oswin/15,5 20/17,7 22/18,2 20/15,2 12）。",
+    "2026-12-20 下午：Turn39 Oswin尝试走15,6未成；待机；Steelbow射Guy22→13（EXP92）；Oswin EXP92；Turn40起点ch15_171_t40_restart4.sav；蓝8存活，敌6（15,4 21/15,5 20/17,7 22/15,2 8）。",
+    "2026-12-20 下午：Turn38 Oswin Javelin耗尽（菜单仅Item|Wait），Guy被地形卡16,8；待机；Steelbow射Guy未伤；Oswin/Guy EXP91；Turn39起点ch15_169_t39_restart4.sav；蓝8存活，敌6（15,4 21/15,5 20/17,7 22/15,2 4）。",
+    "2026-12-20 下午：Turn37 Oswin→15,7、Guy→16,8、Serra→15,10；Steelbow射Guy未伤；Oswin/Guy EXP90；Turn38起点ch15_167_t38_restart4.sav；蓝8存活，敌6（15,4 18/15,5 20/17,7 22）。",
+    "2026-12-20 下午：Turn36 Oswin→15,8、Guy→15,9、Serra→14,10前压；无伤；敌6（15,4 14）；Turn37起点ch15_165_t37_restart4.sav；蓝8存活。",
+    "2026-12-20 下午：Turn35 Oswin→13,8、Guy→13,9、Serra→12,10；无伤；敌6（15,4 10）；Turn36起点ch15_163_t36_restart4.sav；蓝8存活。",
+    "2026-12-20 下午：restart-04推进到Turn35起点ch15_161_t35_restart4.sav（本地未发布）；蓝8存活（Oswin11,8 Lv11 HP22/30 EXP89；Guy10,9 HP22/22 EXP89；Serra10,10 Lv3 HP7/18 EXP77；Lowen6,4 HP31；Bartre7,4 HP28；Eliwood4,6 HP18；Hector3,3 HP18/22；Marcus3,8 HP33）；Dorcas Turn32已阵亡（永久损失），Rebecca、Matthew亦已阵亡；绿方5存活（Lyn8/24），敌6（15,4 6；15,2 20；15,1 4；17,6 22；18,2 20；21,3 31）；正式5/5仍用尽。",
+    "Turn33-34 Serra退10,10（HP7）；Oswin打11,7→6后EXP80；Turn34 Oswin打11,9Fire→4承伤22 EXP89，Guy kills11,9 EXP89；敌7→6；无伤。",
+    "用户最新指示：不必每回合更新github，每一章更新一次即可；因此只在章节节点统一发布，当前为本地未发布记录。"
   ],
-  "recovery_point_sha256": "bf0a0a1da8e14cbb0ff0785801f8c571ed6f2367d3b68780c1e1779d4d44b7e5",
-  "enemy_scanned_count": 15,
-  "enemy_inferred_remaining": 15,
+  "recovery_point_sha256": "d08d428193ff5740b06047c32c1c0485876a34872b3233e959916166ac846575",
+  "enemy_scanned_count": 14,
+  "enemy_inferred_remaining": 14,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "restart-01 Turn10起点只读红方15名；含(5,8)HP1、(6,8)21贴近Marcus5,7/Lowen3,5/Guy3,6；HUD Left未确认。",
-  "recovery_timeline_id": "ch15-restart-01",
-  "timeline_id": "ch15-restart-01",
-  "green_allies": {
-    "lyn": {
+  "enemy_count_note_zh": "restart-06 Turn13起点只读红方14名（Boss21,3 31；1,0 22；3,0 23；3,5 22；11,5 19；12,2 21；14,2 22；14,8 21；10,4 19；13,6 20；17,6 22；11,8 21；18,2 20；11,11 21）。",
+  "recovery_timeline_id": "ch15-restart-06",
+  "timeline_id": "ch15-restart-06",
+  "green_allies": [
+    {
       "slot": 11,
+      "name_zh": "琳",
       "pos": [
         21,
         14
       ],
-      "hp": 10,
+      "hp": 3,
       "max_hp": 24
     },
-    "others": [
-      {
-        "slot": 12,
-        "pos": [
-          19,
-          15
-        ],
-        "hp": 22,
-        "max_hp": 23
-      },
-      {
-        "slot": 13,
-        "pos": [
-          20,
-          14
-        ],
-        "hp": 22,
-        "max_hp": 22
-      },
-      {
-        "slot": 14,
-        "name_zh": "Florina/弗罗莉娜",
-        "pos": [
-          4,
-          5
-        ],
-        "hp": 17,
-        "max_hp": 17
-      },
-      {
-        "slot": 15,
-        "pos": [
-          22,
-          13
-        ],
-        "hp": 23,
-        "max_hp": 23
-      }
-    ]
-  },
-  "green_ally_note_zh": "⚠️Lyn槽11 HP10/24；Florina槽14 HP17/17满；槽12 22/23、槽13 22/22、槽15 23/23。5人全存活。",
-  "permanent_losses": [],
+    {
+      "slot": 12,
+      "pos": [
+        19,
+        15
+      ],
+      "hp": 22,
+      "max_hp": 23
+    },
+    {
+      "slot": 13,
+      "pos": [
+        20,
+        14
+      ],
+      "hp": 22,
+      "max_hp": 22
+    },
+    {
+      "slot": 15,
+      "pos": [
+        22,
+        13
+      ],
+      "hp": 23,
+      "max_hp": 23
+    }
+  ],
+  "green_ally_note_zh": "restart-06 Turn12敌阶段绿色NPC Florina(4,5,HP8/17)阵亡（HP0）；绿色NPC现4人存活（Lyn3/24；槽12 22/23；槽13 22/22；槽15 23/23）。Florina不计入失败条件；记当前线永久损失-florina。",
+  "permanent_losses": [
+    "florina"
+  ],
   "failed_attempt_permanent_losses": [
     "florina",
     "rebecca",
-    "eliwood"
+    "eliwood",
+    "dorcas",
+    "matthew",
+    "guy",
+    "serra"
   ],
-  "restart_of": "ch15-retry-06"
+  "restart_of": "ch15-restart-05",
+  "green_losses": [
+    {
+      "slot": 14,
+      "character_id": "florina",
+      "name_zh": "芙萝拉",
+      "pos": [
+        4,
+        5
+      ],
+      "hp": 0,
+      "max_hp": 17,
+      "turn": 12,
+      "phase": "enemy_phase",
+      "note_zh": "绿色NPC；被Lahus Iron lance骑兵击杀；不触发本关失败条件。"
+    }
+  ]
 }
