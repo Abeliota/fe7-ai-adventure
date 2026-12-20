@@ -1161,9 +1161,66 @@
       "attempt_outcome": "abandoned_restarted_chapter",
       "voided_by_restart": "restart-ch16-02",
       "later_note_zh": "按用户授权再次从第16章Turn1起点重开ch16-restart-02；Rebecca损失作废，不计当前线永久损失。"
+    },
+    {
+      "id": "loss-ch16-restart2-guy",
+      "chapter_id": "ch16",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "guy",
+      "name_zh": "疾",
+      "cause_zh": "第16章ch16-restart-02 Turn9敌方阶段，Guy在(10,27) HP1被Lahus Ironbow弓手射杀HP0（flags0x05；死亡对白“I will be... the best swordsman in all of Sacae...”）。",
+      "timeline_id": "ch16-restart-02",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16_040_t9_restart02.sav"
+      ],
+      "confidence": "high",
+      "attempt_outcome": "abandoned_restarted_chapter",
+      "voided_by_restart": "restart-ch16-03",
+      "later_note_zh": "正式5/5用尽后按用户授权第3次从第16章Turn1重开ch16-restart-03；该损失作废，不计当前线永久损失。"
+    },
+    {
+      "id": "loss-ch16-restart2-serra",
+      "chapter_id": "ch16",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "name_zh": "塞拉",
+      "cause_zh": "第16章ch16-restart-02 Turn9敌方阶段，Serra在(12,24) HP9（被Dorcas携带）被Lahus Ironbow射杀HP0（flags0x05；死亡对白“Ooh! Why me? This is SO annoying!”）。",
+      "timeline_id": "ch16-restart-02",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16_040_t9_restart02.sav"
+      ],
+      "confidence": "high",
+      "attempt_outcome": "abandoned_restarted_chapter",
+      "voided_by_restart": "restart-ch16-03",
+      "later_note_zh": "正式5/5用尽后按用户授权第3次从第16章Turn1重开ch16-restart-03；该损失作废，不计当前线永久损失。"
+    },
+    {
+      "id": "loss-ch16-restart2-dorcas",
+      "chapter_id": "ch16",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "dorcas",
+      "name_zh": "多尔克斯",
+      "cause_zh": "第16章ch16-restart-02 Turn9敌方阶段，Dorcas在(12,24) HP26被Lahus Ironbow等攻击HP0（flags0x05；死亡对白“I'm so sorry, Natalie... I swore I'd help you... and now, I've broken my oath.”）。",
+      "timeline_id": "ch16-restart-02",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16_040_t9_restart02.sav"
+      ],
+      "confidence": "high",
+      "attempt_outcome": "abandoned_restarted_chapter",
+      "voided_by_restart": "restart-ch16-03",
+      "later_note_zh": "正式5/5用尽后按用户授权第3次从第16章Turn1重开ch16-restart-03；该损失作废，不计当前线永久损失。"
     }
   ],
-  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。",
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。",
   "chapter_restarts": [
     {
       "id": "restart-ch15-01",
@@ -1451,6 +1508,45 @@
         "saves/states/ch16_023_t1_restart02.sav",
         "saves/states/ch16_016_t1_restart01.sav",
         "saves/states/ch16_022_t4_restart01.sav"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "restart-ch16-03",
+      "chapter_id": "ch16",
+      "attempt_index": 3,
+      "authorized_by_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”",
+      "reason_zh": "第16章ch16-restart-02（正式5/5用尽后第2次章首重试）Turn9敌阶段Guy/Serra/Dorcas阵亡HP0（另2名Caelin士兵阵亡）；无正式时间魔法余量，第三次从第16章Turn1起点重开。",
+      "from_timeline_id": "ch16-restart-02",
+      "new_timeline_id": "ch16-restart-03",
+      "from_checkpoint": "saves/states/ch16_016_t1_restart01.sav",
+      "new_checkpoint": "saves/states/ch16_043_t1_restart03.sav",
+      "restart_turn": 1,
+      "started_at": "2026-12-21T01:17:15+08:00",
+      "formal_counted": false,
+      "formal_total_after": 23,
+      "formal_rule_note_zh": "正式5/5不重置；本次从章首重开不计正式回档。",
+      "failed_attempt_losses": [
+        {
+          "character_id": "guy",
+          "name_zh": "guy",
+          "loss_id": "loss-ch16-restart2-guy"
+        },
+        {
+          "character_id": "serra",
+          "name_zh": "serra",
+          "loss_id": "loss-ch16-restart2-serra"
+        },
+        {
+          "character_id": "dorcas",
+          "name_zh": "dorcas",
+          "loss_id": "loss-ch16-restart2-dorcas"
+        }
+      ],
+      "evidence": [
+        "saves/states/ch16_043_t1_restart03.sav",
+        "saves/states/ch16_040_t9_restart02.sav",
+        "saves/states/ch16_041_t9_restart02_mid.sav"
       ],
       "confidence": "high"
     }
