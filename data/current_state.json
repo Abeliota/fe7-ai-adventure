@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T203348-ch15restart6t18",
-  "updated_at": "2026-12-20T20:33:48+08:00",
-  "observed_at": "2026-12-20T20:33:48+08:00",
+  "id": "state-2026-12-20T204141-ch15restart6t20",
+  "updated_at": "2026-12-20T20:41:40+08:00",
+  "observed_at": "2026-12-20T20:41:40+08:00",
   "mode": "paused",
-  "status_label": "游玩中 · 第15章 restart-06 Turn18 起点（攻略重打；蓝11全员存活：Eliwood4,6 HP9 EXP11；Lowen4,8 Lv11 HP16/31 EXP18；Serra5,6 Lv3 HP17/18 EXP14；Guy5,7 Lv4 HP18/22 EXP82；Oswin5,8 HP20/29 EXP53；Rebecca HP17；Bartre HP10；Hector4,3 Lv4 HP20/22 EXP29；Dorcas3,5 Lv9 HP33/34 EXP10；Matthew6,3 HP7；Marcus2,8 HP33；绿4存活Lyn3/24；Florina阵亡；敌9只读；正式5/5用尽）",
+  "status_label": "游玩中 · 第15章 restart-06 Turn20 起点（攻略重打；蓝11全员存活：Eliwood4,6 HP18 EXP11；Lowen4,8 Lv11 HP16/31 EXP18；Hector7,4 Lv4 HP20/22 EXP30；Dorcas5,5 Lv9 HP33/34 EXP10；Oswin7,8 Lv10 HP20/29 EXP53；Rebecca6,5 HP17；Guy5,7 HP22/22；Serra5,6 Lv3 HP17/18 EXP36；Bartre3,4 HP10；Matthew6,3 HP7；Marcus2,8 HP33；绿4存活Lyn3/24；Florina阵亡；敌9只读；正式5/5用尽）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch15",
   "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 18,
+  "turn": 20,
   "phase": "player_phase_start",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "第15章 restart-06：Turn13 Guy→6,8；Serra→5,6治Rebecca9→17 EXP70；Bartre→3,4打3,5→10；Dorcas杀3,5 EXP81；敌阶段Rebecca7、Matthew7、Guy12，全员存活；敌14→13。Turn14 Serra治Rebecca7→17 EXP81；Bartre打4,4→6（HP17→10 EXP59）；Eliwood Rapier打4,5→12（HP18→9 EXP11）；Rebecca射4,4→2（EXP35）；Hector→4,3 Wolf Beil杀4,4并升Lv4 HP20/22 EXP29；Dorcas→3,5 Steel axe杀4,5并升Lv9 HP33/34 EXP10；Matthew→6,3、Guy→5,7；敌阶段Guy12→2 EXP80、Oswin EXP51；蓝11全员存活；敌13→11；Turn15起点ch15_296_t15_restart6.sav：Eliwood4,6 HP9 EXP11；Marcus2,8 HP33 EXP20；Lowen4,8 Lv10 HP26/30 EXP46；Rebecca5,5 HP17 EXP35；Bartre3,4 Lv4 HP10/31 EXP59；Hector4,3 Lv4 HP20/22 EXP29；Oswin5,8 Lv10 HP28/29 EXP51；Serra5,6 Lv2 HP17 EXP81；Guy5,7 Lv4 HP2/22 EXP80；Dorcas3,5 Lv9 HP33/34 EXP10；Matthew6,3 Lv3 HP7/18 EXP70；绿4存活（Lyn3/24；槽12 22/23；槽13 22/22；槽15 23/23）；Florina阵亡；敌11只读。 Turn15：Serra治Guy2→14 EXP92；Oswin Javelin未中6,8HP5；Lowen Javelin击杀6,8HP5 EXP71；敌阶段Guy14→4 EXP81；蓝11全员存活；敌11→10；Turn16起点ch15_298_t16_restart6.sav：Eliwood4,6 HP9 EXP11；Marcus2,8 HP33 EXP20；Lowen4,8 Lv10 HP26/30 EXP71；Rebecca5,5 HP17 EXP35；Bartre3,4 Lv4 HP10/31 EXP59；Hector4,3 Lv4 HP20/22 EXP29；Oswin5,8 Lv10 HP28/29 EXP52；Serra5,6 Lv2 HP17 EXP92；Guy5,7 Lv4 HP4/22 EXP81；Dorcas3,5 Lv9 HP33/34 EXP10；Matthew6,3 Lv3 HP7/18 EXP70；绿4存活（Lyn3/24等）；敌10只读。 Turn16：Serra治Guy4→16并升Lv3 HP17/18 EXP3；Lowen Javelin打6,8HP21→8 EXP80；Oswin未中并被Fire反击HP28→20 EXP53；敌阶段Guy16→6；蓝11全员存活；敌10。Turn17：Serra治Guy6→18 EXP14；Lowen Javelin击杀6,8HP8并升Lv11 HP16/31 EXP18（被Fire反击）；敌阶段无伤；蓝11全员存活；敌10→9；Turn18起点ch15_302_t18_restart6.sav：Eliwood4,6 HP9 EXP11；Marcus2,8 HP33 EXP20；Lowen4,8 Lv11 HP16/31 EXP18；Rebecca5,5 HP17 EXP35；Bartre3,4 Lv4 HP10/31 EXP59；Hector4,3 Lv4 HP20/22 EXP29；Oswin5,8 Lv10 HP20/29 EXP53；Serra5,6 Lv3 HP17/18 EXP14；Guy5,7 Lv4 HP18/22 EXP82；Dorcas3,5 Lv9 HP33/34 EXP10；Matthew6,3 Lv3 HP7/18 EXP70；绿4存活；敌9只读。",
-  "recovery_point": "saves/states/ch15_302_t18_restart6.sav",
+  "progress_zh": "第15章 restart-06：Turn13 Guy→6,8；Serra→5,6治Rebecca9→17 EXP70；Bartre→3,4打3,5→10；Dorcas杀3,5 EXP81；敌阶段Rebecca7、Matthew7、Guy12，全员存活；敌14→13。Turn14 Serra治Rebecca7→17 EXP81；Bartre打4,4→6（HP17→10 EXP59）；Eliwood Rapier打4,5→12（HP18→9 EXP11）；Rebecca射4,4→2（EXP35）；Hector→4,3 Wolf Beil杀4,4并升Lv4 HP20/22 EXP29；Dorcas→3,5 Steel axe杀4,5并升Lv9 HP33/34 EXP10；Matthew→6,3、Guy→5,7；敌阶段Guy12→2 EXP80、Oswin EXP51；蓝11全员存活；敌13→11；Turn15起点ch15_296_t15_restart6.sav：Eliwood4,6 HP9 EXP11；Marcus2,8 HP33 EXP20；Lowen4,8 Lv10 HP26/30 EXP46；Rebecca5,5 HP17 EXP35；Bartre3,4 Lv4 HP10/31 EXP59；Hector4,3 Lv4 HP20/22 EXP29；Oswin5,8 Lv10 HP28/29 EXP51；Serra5,6 Lv2 HP17 EXP81；Guy5,7 Lv4 HP2/22 EXP80；Dorcas3,5 Lv9 HP33/34 EXP10；Matthew6,3 Lv3 HP7/18 EXP70；绿4存活（Lyn3/24；槽12 22/23；槽13 22/22；槽15 23/23）；Florina阵亡；敌11只读。 Turn15：Serra治Guy2→14 EXP92；Oswin Javelin未中6,8HP5；Lowen Javelin击杀6,8HP5 EXP71；敌阶段Guy14→4 EXP81；蓝11全员存活；敌11→10；Turn16起点ch15_298_t16_restart6.sav：Eliwood4,6 HP9 EXP11；Marcus2,8 HP33 EXP20；Lowen4,8 Lv10 HP26/30 EXP71；Rebecca5,5 HP17 EXP35；Bartre3,4 Lv4 HP10/31 EXP59；Hector4,3 Lv4 HP20/22 EXP29；Oswin5,8 Lv10 HP28/29 EXP52；Serra5,6 Lv2 HP17 EXP92；Guy5,7 Lv4 HP4/22 EXP81；Dorcas3,5 Lv9 HP33/34 EXP10；Matthew6,3 Lv3 HP7/18 EXP70；绿4存活（Lyn3/24等）；敌10只读。 Turn16：Serra治Guy4→16并升Lv3 HP17/18 EXP3；Lowen Javelin打6,8HP21→8 EXP80；Oswin未中并被Fire反击HP28→20 EXP53；敌阶段Guy16→6；蓝11全员存活；敌10。Turn17：Serra治Guy6→18 EXP14；Lowen Javelin击杀6,8HP8并升Lv11 HP16/31 EXP18（被Fire反击）；敌阶段无伤；蓝11全员存活；敌10→9；Turn18起点ch15_302_t18_restart6.sav：Eliwood4,6 HP9 EXP11；Marcus2,8 HP33 EXP20；Lowen4,8 Lv11 HP16/31 EXP18；Rebecca5,5 HP17 EXP35；Bartre3,4 Lv4 HP10/31 EXP59；Hector4,3 Lv4 HP20/22 EXP29；Oswin5,8 Lv10 HP20/29 EXP53；Serra5,6 Lv3 HP17/18 EXP14；Guy5,7 Lv4 HP18/22 EXP82；Dorcas3,5 Lv9 HP33/34 EXP10；Matthew6,3 Lv3 HP7/18 EXP70；绿4存活；敌9只读。 Turn18：Serra治Eliwood9→18 EXP25；Hector→6,4、Dorcas→4,5、Rebecca→6,5、Oswin→6,8；无伤；敌9。Turn19：Serra治Guy18→22 EXP36；Hector→7,4、Oswin→7,8、Dorcas→5,5；无伤；蓝11全员存活；敌9（9,4 22；10,4 19逼近）；Turn20起点ch15_306_t20_restart6.sav：Eliwood4,6 HP18 EXP11；Marcus2,8 HP33 EXP20；Lowen4,8 Lv11 HP16/31 EXP18；Rebecca6,5 HP17 EXP35；Bartre3,4 Lv4 HP10/31 EXP59；Hector7,4 Lv4 HP20/22 EXP30；Oswin7,8 Lv10 HP20/29 EXP53；Serra5,6 Lv3 HP17/18 EXP36；Guy5,7 Lv4 HP22/22 EXP82；Dorcas5,5 Lv9 HP33/34 EXP10；Matthew6,3 Lv3 HP7/18 EXP70；绿4存活；敌9只读。",
+  "recovery_point": "saves/states/ch15_306_t20_restart6.sav",
   "recovery_point_description": "第15章 restart-05 Turn3 起点（2026-12-20 18:44:32；蓝11存活：Eliwood3,5 HP18 EXP0；Marcus2,8 HP33 EXP20；Lowen4,8 Lv9 HP30 EXP15；Rebecca1,1 HP17 EXP21；Bartre3,4 Lv3 HP30 EXP86；Hector1,3 Lv2 HP20 EXP89；Oswin5,7 Lv9 HP28 EXP35；Serra2,5 Lv1 HP17 EXP82；Guy5,6 Lv4 HP22 EXP45；Dorcas3,7 Lv7 HP16/32 EXP29；Matthew4,4 Lv3 HP18 EXP40；绿5满；敌18只读；正式5/5用尽未重置）。",
-  "previous_stable_checkpoint": "saves/states/ch15_298_t16_restart6.sav",
+  "previous_stable_checkpoint": "saves/states/ch15_302_t18_restart6.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -27,7 +27,7 @@
         4,
         6
       ],
-      "hp": 9,
+      "hp": 18,
       "max_hp": 18,
       "level": 1,
       "exp": 11,
@@ -63,7 +63,7 @@
       "character_id": "rebecca",
       "name_zh": "蕾贝卡",
       "pos": [
-        5,
+        6,
         5
       ],
       "hp": 17,
@@ -89,20 +89,20 @@
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "pos": [
-        4,
-        3
+        7,
+        4
       ],
       "hp": 20,
       "max_hp": 22,
       "level": 4,
-      "exp": 29,
+      "exp": 30,
       "acted": false
     },
     {
       "character_id": "oswin",
       "name_zh": "奥森",
       "pos": [
-        5,
+        7,
         8
       ],
       "hp": 20,
@@ -121,7 +121,7 @@
       "hp": 17,
       "max_hp": 18,
       "level": 3,
-      "exp": 14,
+      "exp": 36,
       "acted": false
     },
     {
@@ -131,7 +131,7 @@
         5,
         7
       ],
-      "hp": 18,
+      "hp": 22,
       "max_hp": 22,
       "level": 4,
       "exp": 82,
@@ -141,7 +141,7 @@
       "character_id": "dorcas",
       "name_zh": "多尔克斯",
       "pos": [
-        3,
+        5,
         5
       ],
       "hp": 33,
@@ -178,8 +178,8 @@
       21
     ],
     [
-      14,
-      2,
+      9,
+      4,
       22
     ],
     [
@@ -214,21 +214,22 @@
     ]
   ],
   "next_actions_zh": [
-    "restart-06 Turn18起点ch15_302_t18_restart6.sav：蓝11全员存活（Eliwood4,6 HP9 EXP11；Marcus2,8 HP33 EXP20；Lowen4,8 Lv11 HP16/31 EXP18；Rebecca5,5 HP17 EXP35；Bartre3,4 Lv4 HP10/31 EXP59；Hector4,3 Lv4 HP20/22 EXP29；Oswin5,8 Lv10 HP20/29 EXP53；Serra5,6 Lv3 HP17/18 EXP14；Guy5,7 Lv4 HP18/22 EXP82；Dorcas3,5 Lv9 HP33/34 EXP10；Matthew6,3 Lv3 HP7/18 EXP70）；绿4存活（Lyn3/24；槽12 22/23；槽13 22/22；槽15 23/23）；Florina阵亡；敌9只读（Boss21,3 31；10,4 19；11,11 21；12,2 21；13,6 20；14,2 22；14,8 21；17,6 22；18,2 20）。",
-    "Turn18（按攻略）：①Serra先治Eliwood9→满或Lowen16/31/Oswin20/Bartre10；②开始向东推进，10,4HP19与11,11HP21是下一道障碍；③保住Eliwood9、Guy18、Matthew7；Lyn3绝不能死；④向Boss Bauker（21,3）与gate推进，击败Boss停止增援；Eliwood占gate。",
-    "正式5/5用尽；mGBA若断连重载ch15_302_t18_restart6.sav。"
+    "restart-06 Turn20起点ch15_306_t20_restart6.sav：蓝11全员存活（Eliwood4,6 HP18 EXP11；Marcus2,8 HP33 EXP20；Lowen4,8 Lv11 HP16/31 EXP18；Rebecca6,5 HP17 EXP35；Bartre3,4 Lv4 HP10/31 EXP59；Hector7,4 Lv4 HP20/22 EXP30；Oswin7,8 Lv10 HP20/29 EXP53；Serra5,6 Lv3 HP17/18 EXP36；Guy5,7 Lv4 HP22/22 EXP82；Dorcas5,5 Lv9 HP33/34 EXP10；Matthew6,3 Lv3 HP7/18 EXP70）；绿4存活（Lyn3/24；槽12 22/23；槽13 22/22；槽15 23/23）；Florina阵亡；敌9只读（Boss21,3 31；9,4 22；10,4 19；11,11 21；12,2 21；13,6 20；14,8 21；17,6 22；18,2 20）。",
+    "Turn20（按攻略）：①9,4HP22与10,4HP19已逼近Hector7,4，需集火/Hector Wolf Beil斩杀；②Serra先治Lowen16/31或Oswin20/29/Bartre10；③保住Eliwood18、Hector20、Matthew7；Lyn3绝不能死；④继续向东推进，斩首Boss Bauker（21,3）停止增援，Eliwood占gate。",
+    "正式5/5用尽；mGBA若断连重载ch15_306_t20_restart6.sav。"
   ],
   "uncertainties": [
     "Turn35起点：蓝8存活（Rebecca、Matthew、Dorcas已阵亡）；Oswin11,8 Lv11 HP22/30 EXP89；Serra10,10 Lv3 HP7/18 EXP77；Guy10,9 HP22/22 EXP89；Lowen6,4 Lv10 HP31/31 EXP13；Bartre7,4 HP28 EXP51；Eliwood4,6 HP18 EXP61；Hector3,3 HP18/22 EXP94；Marcus3,8 HP33；绿方Lyn8/24、Florina Lv3 HP17；敌6只读。",
     "正式5/5仍用尽；按用户指示不逐回合更新GitHub，仅本地记录。"
   ],
   "evidence": [
-    "saves/states/ch15_302_t18_restart6.sav",
-    "saves/states/ch15_301_t17_restart6_mid.sav",
-    "saves/states/ch15_299_t16_restart6_mid.sav",
+    "saves/states/ch15_306_t20_restart6.sav",
+    "saves/states/ch15_305_t19_restart6_mid.sav",
+    "saves/states/ch15_303_t18_restart6_mid.sav",
     "reports/ch15_guide.md"
   ],
   "notes": [
+    "2026-12-20 晚：restart-06 Turn18-20：东进设前沿Hector7,4/Oswin7,8/Dorcas5,5，Serra治Eliwood/Guy；蓝11全员存活；敌9逼近；Turn20起点ch15_306_t20_restart6.sav。",
     "2026-12-20 晚：restart-06 Turn16-18：Serra升Lv3、Lowen升Lv11并击杀6,8；蓝11全员存活；敌9；Turn18起点ch15_302_t18_restart6.sav。",
     "2026-12-20 晚：restart-06 Turn15-16：Serra治Guy、Lowen杀6,8；蓝11全员存活；Guy HP4；敌10；Turn16起点ch15_298_t16_restart6.sav；已推送在线主页（含第14章钉图）。",
     "2026-12-20 晚：已按用户要求推送在线主页同步第14章钉图；随后restart-06 Turn13-14打完，全员11存活；Hector升Lv4、Dorcas升Lv9；Turn15起点ch15_296_t15_restart6.sav（敌11）。",
@@ -294,11 +295,11 @@
     "Turn33-34 Serra退10,10（HP7）；Oswin打11,7→6后EXP80；Turn34 Oswin打11,9Fire→4承伤22 EXP89，Guy kills11,9 EXP89；敌7→6；无伤。",
     "用户最新指示：不必每回合更新github，每一章更新一次即可；因此只在章节节点统一发布，当前为本地未发布记录。"
   ],
-  "recovery_point_sha256": "0a6d28b2eac63a86ae1ebe4fd7455b7524d3185871e369953ed30a1894a4311a",
+  "recovery_point_sha256": "9423fa57b70b7f03e11085bb5ccbfd21c59de8e13726e42c1491fdd55787efbe",
   "enemy_scanned_count": 9,
   "enemy_inferred_remaining": 9,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "restart-06 Turn18起点只读红方9名（Boss21,3 31；12,2 21；14,2 22；14,8 21；10,4 19；13,6 20；17,6 22；18,2 20；11,11 21）。",
+  "enemy_count_note_zh": "restart-06 Turn20起点只读红方9名（Boss21,3 31；12,2 21；9,4 22；10,4 19；13,6 20；14,8 21；17,6 22；18,2 20；11,11 21）。",
   "recovery_timeline_id": "ch15-restart-06",
   "timeline_id": "ch15-restart-06",
   "green_allies": [
