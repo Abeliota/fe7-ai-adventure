@@ -416,10 +416,29 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-02 Turn2 起点：Lv9 HP30/30 EXP7，位于(2,6)，未行动；Turn1前出。",
+      "status_note_zh": "第15章 retry-02 Turn3 中途：Lv9 HP30/30 EXP47，位于(4,9)，已行动；Turn2打(7,7)Lahus到11、Turn3击杀(5,9)Lahus。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 3,
+          "label_zh": "第15章 retry-02 Turn3 中途（HP30/30 EXP47，4,9，击杀(5,9)Lahus）",
+          "hp": 30,
+          "max_hp": 30,
+          "level": 9,
+          "exp": 47,
+          "pos": [
+            4,
+            9
+          ],
+          "equipment": [
+            "Javelin"
+          ],
+          "source": "mGBA实时游玩：Turn3中途只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T09:00:25+08:00"
+        },
         {
           "chapter_id": "ch15",
           "turn": 5,

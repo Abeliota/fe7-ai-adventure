@@ -297,7 +297,7 @@
       "trigger_event_id": "tm-ch15-01",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
-      "summary_zh": "第15章 retry-02：Turn1仅Lowen→(2,6)；敌方阶段无伤；绿色Lyn等HP全满；全员11存活进入Turn2，敌19；检查点ch15_12_t2_retry2.sav；正式1/5（全局14）。",
+      "summary_zh": "第15章 retry-02：Turn2 Lowen到5,7打(7,7)Lahus到11（EXP15）；Turn3 Lowen到4,9并Javelin击杀(5,9)Lahus HP6（EXP47）；Lyn仍23/23满血；全员11存活；中途检查点ch15_14_t3_retry2_mid.sav；正式1/5（全局14）。",
       "source": "实时游玩：正式回档与重排",
       "confidence": "high"
     }
