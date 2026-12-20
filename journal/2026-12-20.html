@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="../assets/archive.css">
 <script defer src="../assets/archive.js"></script>
 </head><body>
-<div class="topline"><div class="wrap"><span><span class="dot"></span><b>FIELD LOG / 第16章</b> · 利基亚 · 2026.12</span><span>由 data/ 自动生成 · 非实时直播 · 最近观测 2026-12-21T00:02:02+08:00</span></div></div>
+<div class="topline"><div class="wrap"><span><span class="dot"></span><b>FIELD LOG / 第16章</b> · 利基亚 · 2026.12</span><span>由 data/ 自动生成 · 非实时直播 · 最近观测 2026-12-21T00:12:48+08:00</span></div></div>
 <div class="wrap">
 <nav class="nav"><a class="brand" href="../index.html"><span class="seal">军师<br>手记</span><span><strong>烈火之剑 · 冒险档案馆</strong><small>Mark's Tactician Field Archive</small></span></a><div class="navlinks"><a class="" href="../index.html">首页</a><a class="" href="../campaign.html">战役卷宗</a><a class="" href="../characters.html">英雄名册</a><a class="" href="../chronicle.html">冒险编年史</a><a class="" href="../time-magic.html">时间魔法</a><a class="" href="../experiences.html">经验库</a><a class="" href="../lab.html">观察室</a><a class="" href="../gallery.html">截图画廊</a><a class="" href="../saves.html">存档档案</a><a class="" href="../lore.html">剧情百科</a></div></nav>
 <div class="pathlinks"><a href="index.html">← 日记索引</a></div><div class="kicker">JOURNAL · 2026-12-20</div><article class="journal"><h1>2026-12-20 · 停在蠢动者们的门槛前</h1>
@@ -671,7 +671,18 @@
 <li><strong>正式时间魔法</strong>：ch16 <strong>3/5</strong>（剩余2），全局 <strong>21</strong>。当前线永久损失仅Florina（第15章）。教训：End Turn前必须确认菜单；弓手射程/救援Serra要优先处理；Guy可携Serra保命。</li>
 <li>数据/时间线/事件/日记已更新，validate-data PASS；已重建站点并推送。</li>
 </ul>
+<p>—— 军师 Mark</p>
+<h2>续记一百六十五：第16章正式5/5用尽→按用户授权从章首重开ch16-restart-01 Turn1；旧线Turn4两度折损Serra/Rebecca（tm-ch16-04/05，全局23）</h2>
+<ul>
+<li><strong>重要实况校正</strong>：Turn3结束后的敌方阶段实际尚未完毕；Eliwood HP11→4 EXP40、Rebecca升Lv2 HP10/18 EXP55，实际Turn4起点应为<code>ch16_011_t4_restart6.sav</code>（非ch16_010）。<strong>必须在PLAYER PHASE真正开始后再判定回合/存档。</strong></li>
+<li><strong>Turn4第一次（tm-ch16-04，ch16第4次/全局22）</strong>：Guy Drop Serra到(10,26)；Bartre(12,24)→(11,24) Rescue Eliwood HP4；Rebecca→(12,26)。End Turn4后红7弓手移动至(10,24)射击Serra HP9→0阵亡（“Ooh! Why me? This is SO annoying!”）。回档实际Turn4起点<code>ch16_011</code>。</li>
+<li><strong>Turn4第二次（tm-ch16-05，ch16第5次/全局23，正式用尽）</strong>：不Drop Serra（Guy继续携Serra）；Bartre Rescue Eliwood；Rebecca→(12,27)。End Turn4后红7→(12,25)、红18→(13,26)、红11→(10,27)等；Rebecca HP10→1→0被弓手击杀（“Forgive me... Brother...”确认HP0）。正式5/5用尽。</li>
+<li><strong>按用户授权重启第16章</strong>（“如果时间魔法用尽，就从这一章的开始重试”）：读第16章Turn1起点<code>ch16_001_t1_restart6.sav</code>，新存<code>ch16_016_t1_restart01.sav</code>，新线<strong>ch16-restart-01</strong>；旧线ch16-restart-06标记failed，Rebecca阵亡记入历史失败线损失（不计当前线永久损失）；正式5/5不重置、全局23，新线<strong>0次正式余量</strong>。</li>
+<li><strong>新线Turn1起点</strong>：蓝11全员初始存活：Eliwood(11,25) Lv1 HP18/18 EXP11；Marcus(8,26) Lv4 HP33/33 EXP20；Lowen(10,26) Lv11 HP31/31 EXP59；Rebecca(11,26) Lv1 HP17/17 EXP97；Bartre(12,26) Lv4 HP31/31 EXP59；Hector(14,26) Lv4 HP22/22 EXP30；Oswin(7,27) Lv13 HP32/32 EXP59；Serra(9,27) Lv4 HP19/19 EXP15；Guy(11,27) Lv5 HP23/23 EXP68；Dorcas(13,27) Lv9 HP34/34 EXP10；Matthew(15,27) Lv3 HP18/18 EXP70。绿色Lyn(15,26) HP18+4名Caelin士兵（16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）。红25（Boss Bernard 14,1 HP29）。Merlinus未部署。</li>
+<li><strong>教训</strong>：①低HP单位（Serra/Rebecca）绝不能进入弓手2格射程；②Guy携Serra/ Bartre携Eliwood是保命手段，但低HP的Rebecca必须远离战线；③End Turn前确认菜单；④敌阶段可能长达40秒且有对白，必须等“PLAYER PHASE”出现；⑤每回合保存、稳扎稳打；新线无正式时间魔法，任何死亡只能按授权再次从章首重开。</li>
+<li>数据/时间线/事件/时间魔法账本/日记已更新，validate-data PASS；已重建并推送。</li>
+</ul>
 <p>—— 军师 Mark</p></article><div class="pathlinks"><a href="index.html">← 返回日记索引</a></div>
 </div>
-<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-21T00:02:13+08:00<br><a href="../reports/index.html">战报档案</a> · <a href="../journal/index.html">战地日记</a> · <a href="../README.md">README</a> · <a href="../archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
+<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-21T00:12:58+08:00<br><a href="../reports/index.html">战报档案</a> · <a href="../journal/index.html">战地日记</a> · <a href="../README.md">README</a> · <a href="../archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
 </body></html>

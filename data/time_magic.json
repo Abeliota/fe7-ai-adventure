@@ -4,7 +4,7 @@
   "rule_zh": "正式时间魔法只计算“发现角色已阵亡后回档”；每章上限 5 次。预防性回退、菜单纠正、攻击落空后读回、侦察读档、模拟器崩溃恢复等均记为普通悔棋，不计正式。",
   "legacy_rule_note_zh": "序章–第7章属于旧规则时期，没有完整的正式时间魔法账本；相关读档只作历史记载，不强行折算为正式次数。",
   "limit_per_chapter": 5,
-  "formal_total": 21,
+  "formal_total": 23,
   "chapters_summary": [
     {
       "chapter_id": "ch08",
@@ -66,10 +66,12 @@
     },
     {
       "chapter_id": "ch16",
-      "used": 3,
+      "used": 5,
       "limit": 5,
-      "remaining": 2,
-      "closed": false
+      "remaining": 0,
+      "closed": false,
+      "restarts": 1,
+      "note_zh": "正式时间魔法5/5用尽（used5/remaining0）；Turn1/2/3/Turn4两次死亡回档用尽后，按用户授权从第16章Turn1起点重开新线ch16-restart-01（正式不重置）。"
     }
   ],
   "formal_events": [
@@ -508,6 +510,48 @@
       "source": "实时游玩：mGBA输入+对白/死亡画面+只读单位槽",
       "confidence": "high",
       "note_zh": "第16章第3次、全局第21次正式时间魔法；ch16-restart-06继续。",
+      "timeline_id": "ch16-restart-06"
+    },
+    {
+      "id": "tm-ch16-04",
+      "chapter_id": "ch16",
+      "turn": 4,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "fate": "reloaded",
+      "cause_zh": "第16章Turn4第一次（实际Turn4起点ch16_011：Eliwood HP4 EXP40、Rebecca Lv2 HP10 EXP55、Serra HP9被Guy携带）：Guy11,26 Drop Serra到10,26；Bartre12,24→11,24 Rescue Eliwood HP4；Rebecca10,25→12,26 Wait；End Turn4。敌阶段红7弓手移动至10,24射击Serra HP9→0阵亡（flags0x05；“Ooh! Why me? This is SO annoying!”）。",
+      "checkpoint": "saves/states/ch16_011_t4_restart6.sav",
+      "replan_zh": "读取Turn4实际起点ch16_011重打：不Drop Serra（Guy继续携Serra保命）；Bartre12,24→11,24 Rescue Eliwood；Rebecca10,25→12,27；End Turn4。",
+      "outcome_zh": "重打后敌阶段Rebecca仍被弓手HP10→1→0击杀；触发后续restart-ch16-01。",
+      "counted_formal": true,
+      "evidence": [
+        "saves/states/ch16_011_t4_restart6.sav",
+        "saves/states/ch16_016_t1_restart01.sav"
+      ],
+      "source": "实时游玩：mGBA输入+死亡对白+只读单位槽",
+      "confidence": "high",
+      "note_zh": "第16章第4次正式回档",
+      "timeline_id": "ch16-restart-06"
+    },
+    {
+      "id": "tm-ch16-05",
+      "chapter_id": "ch16",
+      "turn": 4,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "fate": "reloaded",
+      "cause_zh": "第16章Turn4第二次（不Drop Serra；Guy继续携Serra；Bartre Rescue Eliwood；Rebecca移至12,27 HP10）：End Turn4→敌阶段红7→12,25、红18→13,26、红11→10,27等包围；Rebecca HP10→1→0被弓手击杀（HP0 flags0x05；死亡对白“Forgive me... Brother...”）。",
+      "checkpoint": "saves/states/ch16_011_t4_restart6.sav",
+      "replan_zh": "第16章正式时间魔法5/5用尽；按用户“如果时间魔法用尽，就从这一章的开始重试”授权，读第16章Turn1起点ch16_001_t1_restart6.sav并保存ch16_016_t1_restart01.sav，开启新线ch16-restart-01；正式5/5不重置（全局23）；新线无正式次数可用。",
+      "outcome_zh": "ch16-restart-01 Turn1起点：蓝11全员存活初始值（Eliwood11,25 HP18 EXP11等）；红25；绿Lyn+4士兵；旧线ch16-restart-06 failed，Rebecca阵亡记为历史失败线损失。",
+      "counted_formal": true,
+      "evidence": [
+        "saves/states/ch16_011_t4_restart6.sav",
+        "saves/states/ch16_016_t1_restart01.sav"
+      ],
+      "source": "实时游玩：mGBA输入+死亡对白+只读单位槽",
+      "confidence": "high",
+      "note_zh": "第16章第5次正式回档；正式用尽，按用户授权从章首重开",
       "timeline_id": "ch16-restart-06"
     }
   ],
@@ -1075,9 +1119,30 @@
       "attempt_outcome": "abandoned_reloaded",
       "voided_by_restart": "restart-ch15-06",
       "later_note_zh": "按用户晚间指示先查攻略后重新读档到restart-06 Turn10起点；restart-05的Rebecca/Matthew损失作废，不计当前线永久损失。"
+    },
+    {
+      "id": "loss-ch16-restart6-rebecca",
+      "chapter_id": "ch16",
+      "turn": 4,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "name_zh": "蕾贝卡",
+      "cause_zh": "第16章ch16-restart-06 Turn4第二次尝试，Rebecca在(12,27) HP10被弓手攻击HP10→1→0击杀（flags0x05；死亡对白“Forgive me... Brother...”）；此时正式时间魔法已用尽。",
+      "timeline_id": "ch16-restart-06",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16_014_t5_restart6.sav",
+        "saves/states/ch16_015_t4_restart6_mid3.sav",
+        "screenshots/observations/ch16_t5_dialogue@4x.png"
+      ],
+      "confidence": "high",
+      "attempt_outcome": "abandoned_restarted_chapter",
+      "voided_by_restart": "restart-ch16-01",
+      "later_note_zh": "按用户授权从第16章Turn1起点重开ch16-restart-01；Rebecca损失作废，不计当前线永久损失。"
     }
   ],
-  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。",
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。",
   "chapter_restarts": [
     {
       "id": "restart-ch15-01",
@@ -1306,6 +1371,36 @@
         "saves/states/ch15_275_t10_restart5.sav",
         "reports/ch15_guide.md",
         "screenshots/highlights/chapter14/ch14_01_marcus_boss_forecast.png"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "restart-ch16-01",
+      "chapter_id": "ch16",
+      "attempt_index": 1,
+      "authorized_by_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”",
+      "reason_zh": "第16章正式时间魔法5/5用尽（Turn1 Eliwood、Turn2 Serra、Turn3 Serra、Turn4 Serra、Turn4 Rebecca共5次正式回档）；Turn4第二次Rebecca阵亡后，按授权从第16章Turn1起点重开。",
+      "from_timeline_id": "ch16-restart-06",
+      "new_timeline_id": "ch16-restart-01",
+      "from_checkpoint": "saves/states/ch16_001_t1_restart6.sav",
+      "new_checkpoint": "saves/states/ch16_016_t1_restart01.sav",
+      "restart_turn": 1,
+      "started_at": "2026-12-21T00:12:48+08:00",
+      "formal_counted": false,
+      "formal_total_after": 23,
+      "formal_rule_note_zh": "正式5/5不重置；本次从章首重开不计正式回档。",
+      "failed_attempt_losses": [
+        {
+          "character_id": "rebecca",
+          "name_zh": "rebecca",
+          "loss_id": "loss-ch16-restart6-rebecca"
+        }
+      ],
+      "evidence": [
+        "saves/states/ch16_016_t1_restart01.sav",
+        "saves/states/ch16_001_t1_restart6.sav",
+        "saves/states/ch16_011_t4_restart6.sav",
+        "screenshots/observations/ch16_t5_dialogue@4x.png"
       ],
       "confidence": "high"
     }
