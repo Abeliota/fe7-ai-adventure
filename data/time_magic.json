@@ -1238,9 +1238,29 @@
       "attempt_outcome": "abandoned_restarted_chapter",
       "voided_by_restart": "restart-ch16-04",
       "later_note_zh": "正式5/5用尽后按用户授权第4次从第16章Turn1重开ch16-restart-04；该损失作废，不计当前线永久损失。"
+    },
+    {
+      "id": "loss-ch16-restart4-guy",
+      "chapter_id": "ch16",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "guy",
+      "name_zh": "疾",
+      "cause_zh": "第16章ch16-restart-04 Turn9敌方阶段，Guy在(10,25) HP23（已用Vulnerary回满）被多Ironbow集火HP23→15→10→0阵亡（flags0x05；死亡对白“I will be... the best swordsman in all of Sacae...”）。",
+      "timeline_id": "ch16-restart-04",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16_076_t9_restart04.sav",
+        "saves/states/ch16_077_t9_restart04_mid.sav"
+      ],
+      "confidence": "high",
+      "attempt_outcome": "abandoned_restarted_chapter",
+      "voided_by_restart": "restart-ch16-05",
+      "later_note_zh": "正式5/5用尽后按用户授权第5次从第16章Turn1重开ch16-restart-05；该损失作废，不计当前线永久损失。"
     }
   ],
-  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。",
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。",
   "chapter_restarts": [
     {
       "id": "restart-ch15-01",
@@ -1596,6 +1616,42 @@
         "saves/states/ch16_060_t1_restart04.sav",
         "saves/states/ch16_058_t8_restart03.sav",
         "saves/states/ch16_059_t8_restart03_mid.sav"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "restart-ch16-05",
+      "chapter_id": "ch16",
+      "attempt_index": 5,
+      "authorized_by_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”",
+      "reason_zh": "第16章ch16-restart-04（正式5/5用尽后第4次章首重试）Turn9敌阶段Guy HP23在(10,25)被多Ironbow集火HP0阵亡（另绿色Caelin士兵槽51阵亡）；蓝10存活；无正式时间魔法余量，第五次从第16章Turn1起点重开。",
+      "from_timeline_id": "ch16-restart-04",
+      "new_timeline_id": "ch16-restart-05",
+      "from_checkpoint": "saves/states/ch16_016_t1_restart01.sav",
+      "new_checkpoint": "saves/states/ch16_079_t1_restart05.sav",
+      "restart_turn": 1,
+      "started_at": "2026-12-21T02:36:32+08:00",
+      "formal_counted": false,
+      "formal_total_after": 23,
+      "formal_rule_note_zh": "正式5/5不重置；本次从章首重开不计正式回档。",
+      "failed_attempt_losses": [
+        {
+          "character_id": "guy",
+          "name_zh": "guy",
+          "loss_id": "loss-ch16-restart4-guy"
+        }
+      ],
+      "green_losses": [
+        {
+          "slot": 51,
+          "name_zh": "Caelin士兵",
+          "note_zh": "Turn9敌阶段Raven/战斗阵亡；旧线作废"
+        }
+      ],
+      "evidence": [
+        "saves/states/ch16_079_t1_restart05.sav",
+        "saves/states/ch16_076_t9_restart04.sav",
+        "saves/states/ch16_077_t9_restart04_mid.sav"
       ],
       "confidence": "high"
     }
