@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-21T03:05:33+08:00",
+  "updated_at": "2026-12-21T03:14:00+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -557,14 +557,29 @@
       "id": "ch16-restart-05",
       "chapter_id": "ch16",
       "label_zh": "第16章 第6次章首尝试（无正式魔法；Turn1起点；蓝11初始存活）",
-      "status": "active",
+      "status": "failed",
       "parent_id": "ch16-restart-04",
       "trigger_event_id": "ev-ch16-018",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_079_t1_restart05.sav",
       "started_at": "2026-12-21T02:36:32+08:00",
-      "summary_zh": "第16章 Whereabouts Unknown 第6次章首尝试：ch16-restart-04 Turn9敌阶段Guy HP23在(10,25)被多Ironbow集火HP0阵亡，另1名Caelin士兵阵亡；蓝10存活；正式5/5已用尽（全局23）；按用户授权第5次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_079_t1_restart05.sav；正式不重置，新线0次可用。Turn1起点蓝11全员初始存活；绿Lyn+4士兵；红25（Boss Bernard14,1 HP29）；失败线Guy记历史损失loss-ch16-restart4-guy，不计当前线永久损失。教训：Turn7-9必须把无武器的Guy撤到绝对后方（如11,27/12,27/13,27），不能留在(10,25)前排当弓手靶；Turn8让Lowen Rescue Rebecca是正确的。 【实际进展Turn1-9】Turn1：Eliwood→10,27 Wait；Lowen→11,22 Iron sword打11,21→9（EXP67）；End Turn1→长Raven/Lucius剧情；LowenHP28 EXP91、SerraHP19 EXP16、EliwoodHP18→11 EXP12；红17→10,26 HP22、红18→10,25 HP22；Turn2 ch16_081。Turn2：Serra Heal Eliwood10,27 HP11→18（EXP27）；Bartre Hand axe打10,26未中（HP24 EXP60）；Eliwood原地Rapier打红17 HP22→13（EXP24）；End Turn2→Lowen28 EXP92、Serra9 EXP28、Eliwood18 EXP25；Turn3 ch16_082。Turn3：Bartre Hand axe杀红17 HP13→0（EXP97）；Eliwood→10,26 Rapier打红18 HP22→14（EXP37）；Guy→11,25 Killing edge杀红18升Lv6 HP23 EXP1（红24→22）；Serra用Vulnerary HP9→19（EXP28；Vulnerary耗尽）；End Turn3→EliwoodHP18→11 EXP38、Lowen28 EXP93；红7→10,24 HP22、红11→11,20 HP21；Turn4 ch16_084。Turn4：Guy→10,25 Killing edge杀红7 HP22→0（EXP1→40；红22→21）；Serra→10,27 Heal Eliwood HP11→18（EXP39；Heal损坏）；End Turn4→EliwoodHP18 EXP39；Turn5 ch16_086。Turn5：Guy10,25 Killing edge杀10,24红11 HP21→0（EXP40→72；红21→20）；End Turn5→无敌方战斗；Turn6 ch16_088。Turn6原地待机→Eliwood被Ironbow但HP18存活；Turn7 ch16_090（长Lucius/魔法教学；Eliwood10,26 HP18 EXP40；Guy10,25 HP23 EXP72；Lowen11,22 HP28 EXP93；Bartre12,26 HP24 EXP97；Rebecca11,26 HP17；Serra10,27 HP19；红20）。Turn7：Eliwood10,26→11,24 Rapier打10,24红6 HP21→13（EXP52）；End Turn7→LowenHP28 EXP95、EliwoodHP18→11 EXP53、红22；Turn8 ch16_092。Turn8（关键改进）：Guy10,25→12,27撤到绝对后方并Wait；Eliwood11,24→11,27 Wait；Lowen11,22→11,25 Rescue Rebecca成功（携Rebecca，HP28；确认Wait后flags0x52）；Bartre12,26 HP24、Dorcas13,27 HP34留位；End Turn8→敌阶段Serra被Ironlance/Ironbow多次攻击HP19→8 EXP41（存活）；LowenHP28→24 EXP97（仍携Rebecca HP17）；MarcusHP33→30 EXP24；OswinHP32 EXP66；EliwoodHP18→11 EXP53；BartreHP24；GuyHP23在12,27未受伤；红增援至25（red5 6,27 HP8；red7 7,26 HP6；red17 0,27 HP23；red18 0,26 HP23；red11 5,8 HP17；red6 10,25 HP13；red21 10,26 HP19；red19 10,24 HP23；red20 11,23 HP22；red23 11,24 HP22；red9 15,15 HP21；red24 10,9 HP25；Boss Bernard14,1 HP29等）；绿4士兵移动到16,9 HP18/11,11 HP24/13,11 HP24/12,11 HP25全活；Turn9 ch16_094_t9_restart05：Eliwood11,27 HP11 EXP53；Lowen11,25 HP24/31 EXP97携Rebecca11,25 HP17；Bartre12,26 HP24/31 EXP97；Guy12,27 HP23/23 EXP72（安全后方）；Serra10,27 HP8/19 EXP41；Dorcas13,27 HP34/34 EXP10；Marcus8,26 HP30/33 EXP24；Oswin7,27 HP32/32 EXP66；Hector14,26 HP22；Matthew15,27 HP18；红25；绿Lyn15,26 HP18+4士兵全活；正式5/5用尽、全局23；当前线永久损失[]。",
+      "summary_zh": "第16章 Whereabouts Unknown 第6次章首尝试：ch16-restart-04 Turn9敌阶段Guy HP23在(10,25)被多Ironbow集火HP0阵亡，另1名Caelin士兵阵亡；蓝10存活；正式5/5已用尽（全局23）；按用户授权第5次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_079_t1_restart05.sav；正式不重置，新线0次可用。Turn1起点蓝11全员初始存活；绿Lyn+4士兵；红25（Boss Bernard14,1 HP29）；失败线Guy记历史损失loss-ch16-restart4-guy，不计当前线永久损失。教训：Turn7-9必须把无武器的Guy撤到绝对后方（如11,27/12,27/13,27），不能留在(10,25)前排当弓手靶；Turn8让Lowen Rescue Rebecca是正确的。 【实际进展Turn1-9】Turn1：Eliwood→10,27 Wait；Lowen→11,22 Iron sword打11,21→9（EXP67）；End Turn1→长Raven/Lucius剧情；LowenHP28 EXP91、SerraHP19 EXP16、EliwoodHP18→11 EXP12；红17→10,26 HP22、红18→10,25 HP22；Turn2 ch16_081。Turn2：Serra Heal Eliwood10,27 HP11→18（EXP27）；Bartre Hand axe打10,26未中（HP24 EXP60）；Eliwood原地Rapier打红17 HP22→13（EXP24）；End Turn2→Lowen28 EXP92、Serra9 EXP28、Eliwood18 EXP25；Turn3 ch16_082。Turn3：Bartre Hand axe杀红17 HP13→0（EXP97）；Eliwood→10,26 Rapier打红18 HP22→14（EXP37）；Guy→11,25 Killing edge杀红18升Lv6 HP23 EXP1（红24→22）；Serra用Vulnerary HP9→19（EXP28；Vulnerary耗尽）；End Turn3→EliwoodHP18→11 EXP38、Lowen28 EXP93；红7→10,24 HP22、红11→11,20 HP21；Turn4 ch16_084。Turn4：Guy→10,25 Killing edge杀红7 HP22→0（EXP1→40；红22→21）；Serra→10,27 Heal Eliwood HP11→18（EXP39；Heal损坏）；End Turn4→EliwoodHP18 EXP39；Turn5 ch16_086。Turn5：Guy10,25 Killing edge杀10,24红11 HP21→0（EXP40→72；红21→20）；End Turn5→无敌方战斗；Turn6 ch16_088。Turn6原地待机→Eliwood被Ironbow但HP18存活；Turn7 ch16_090（长Lucius/魔法教学；Eliwood10,26 HP18 EXP40；Guy10,25 HP23 EXP72；Lowen11,22 HP28 EXP93；Bartre12,26 HP24 EXP97；Rebecca11,26 HP17；Serra10,27 HP19；红20）。Turn7：Eliwood10,26→11,24 Rapier打10,24红6 HP21→13（EXP52）；End Turn7→LowenHP28 EXP95、EliwoodHP18→11 EXP53、红22；Turn8 ch16_092。Turn8（关键改进）：Guy10,25→12,27撤到绝对后方并Wait；Eliwood11,24→11,27 Wait；Lowen11,22→11,25 Rescue Rebecca成功（携Rebecca，HP28；确认Wait后flags0x52）；Bartre12,26 HP24、Dorcas13,27 HP34留位；End Turn8→敌阶段Serra被Ironlance/Ironbow多次攻击HP19→8 EXP41（存活）；LowenHP28→24 EXP97（仍携Rebecca HP17）；MarcusHP33→30 EXP24；OswinHP32 EXP66；EliwoodHP18→11 EXP53；BartreHP24；GuyHP23在12,27未受伤；红增援至25（red5 6,27 HP8；red7 7,26 HP6；red17 0,27 HP23；red18 0,26 HP23；red11 5,8 HP17；red6 10,25 HP13；red21 10,26 HP19；red19 10,24 HP23；red20 11,23 HP22；red23 11,24 HP22；red9 15,15 HP21；red24 10,9 HP25；Boss Bernard14,1 HP29等）；绿4士兵移动到16,9 HP18/11,11 HP24/13,11 HP24/12,11 HP25全活；Turn9 ch16_094_t9_restart05：Eliwood11,27 HP11 EXP53；Lowen11,25 HP24/31 EXP97携Rebecca11,25 HP17；Bartre12,26 HP24/31 EXP97；Guy12,27 HP23/23 EXP72（安全后方）；Serra10,27 HP8/19 EXP41；Dorcas13,27 HP34/34 EXP10；Marcus8,26 HP30/33 EXP24；Oswin7,27 HP32/32 EXP66；Hector14,26 HP22；Matthew15,27 HP18；红25；绿Lyn15,26 HP18+4士兵全活；正式5/5用尽、全局23；当前线永久损失[]。 【Turn9失败/GAME OVER】Turn9：Serra10,27 HP8→13,26 Wait；Lowen11,25→11,26携Rebecca Wait；Eliwood11,27使用Vulnerary HP11→18；Bartre12,26 Hand axe打10,26红21 HP19→5（升Lv5 HP24/32 EXP7）；Dorcas13,27→12,25 Wait；Oswin7,27 Iron lance杀7,26红7 HP6→0（EXP66→89）；Marcus8,26→6,26杀6,27红5 HP8→0（EXP24→28）；End Turn9→敌阶段红21 HP5 Ironlance攻击Eliwood，随后多Ironbow集火Eliwood HP18→0阵亡（flags0x05；“Mother...Father... Please forgive me...”）；GAME OVER；绿Caelin士兵槽51阵亡（仅50 16,9 HP18；52 13,11 HP24；53 12,11 HP25存活）；Oswin升Lv14 HP32/33 EXP12；Bartre Lv5 HP24/32 EXP7；MarcusHP27/33 EXP32；LowenHP24携Rebecca HP17；GuyHP23；SerraHP8；Dorcas34；Hector22；Matthew18；红21；蓝10存活（Eliwood阵亡）；正式5/5用尽→第6次章首重开ch16-restart-07；旧线失败损失Eliwood记历史loss-ch16-restart5-eliwood（不计当前线永久损失）。教训：Turn9若将Eliwood移到14,27等后方可避开红21 Ironlance+多弓集火；HP18仍不足以在前排扛住Ironlance+多弓。",
       "source": "实时游玩：mGBA输入+死亡对白+只读单位槽；授权依据用户“时间魔法用尽从章首重试”",
+      "confidence": "high",
+      "losses": []
+    },
+    {
+      "id": "ch16-restart-07",
+      "chapter_id": "ch16",
+      "label_zh": "第16章 第7次章首尝试（无正式魔法；Turn1起点；蓝11初始存活）",
+      "status": "active",
+      "parent_id": "ch16-restart-05",
+      "trigger_event_id": "ev-ch16-020",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch16_097_t1_restart07.sav",
+      "started_at": "2026-12-21T03:14:00+08:00",
+      "summary_zh": "第16章 Whereabouts Unknown 第7次章首尝试：ch16-restart-05 Turn9敌阶段Eliwood HP18在(11,27)被红21 Ironlance及多Ironbow集火HP18→0阵亡（GAME OVER，“Mother...Father... Please forgive me...”），另1名Caelin士兵阵亡；蓝10存活；正式5/5已用尽（全局23）；按用户授权第6次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_097_t1_restart07.sav；正式不重置，新线0次可用。Turn1起点蓝11全员初始存活；绿Lyn+4士兵；红25（Boss Bernard14,1 HP29）；失败线Eliwood记历史损失loss-ch16-restart5-eliwood，不计当前线永久损失。关键教训：①Turn8 Guy撤至12,27正确，成功避免Guy阵亡；②Turn9 Eliwood HP18也不要留在11,27前排——红21 Ironlance+多Ironbow可在同一敌阶段打空HP18；应把Eliwood移到14,27等绝对后方（或由人携带/救援保护）再结束回合；③Lowen携Rebecca在11,26 HP24撑住了Turn9，Rebecca安全。",
+      "source": "实时游玩：mGBA输入+死亡对白+GAME OVER+只读单位槽；授权依据用户“时间魔法用尽从章首重试”",
       "confidence": "high",
       "losses": []
     }
