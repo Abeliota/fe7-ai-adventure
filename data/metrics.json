@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-20T21:44:01+08:00",
+  "updated_at": "2026-12-20T21:48:24+08:00",
   "game_progress": {
     "chapters_cleared": 15,
     "chapters_in_progress": 1,
@@ -163,7 +163,7 @@
     {
       "chapter_id": "ch15",
       "status": "in_progress",
-      "turns": 32,
+      "turns": 33,
       "play_time": null,
       "survivors": null,
       "party_total": 11,
