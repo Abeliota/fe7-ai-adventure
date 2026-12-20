@@ -14,11 +14,11 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-20T09:07:12+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第15章重排线3 Turn4 起点（Serra阵亡→正式回档；Serra HP17存活；Lyn HP8/23危急存活；全员11存活；敌17；正式2/5，全局15）`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-20T09:17:31+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第15章重排线4 Turn4 真正起点（Serra/Florina双救回；Florina HP4、Lyn HP8危急存活；全员11存活；敌16；正式3/5，全局16）`。
 
-- **当前**：卡琳的贵妇人（暂译） · 第 4 回合 · `player_phase_start`；恢复点 `saves/states/ch15_16_t4_retry3.sav`。
-- **已通关**：15 章（含序章）；进行中 1 章；最终线永久损失 **1**（塞拉（遥远的平原 · 第79回合））；正式时间魔法累计 **15** 次（每章上限 5）。
-- **数据规模**：38 位角色 · 128 条语义事件 · 16 条经验 · 138 张精选截图 · 1050 个存档索引 · 23 条时间线。
+- **当前**：卡琳的贵妇人（暂译） · 第 4 回合 · `player_phase_start`；恢复点 `saves/states/ch15_18_t4_retry4.sav`。
+- **已通关**：15 章（含序章）；进行中 1 章；最终线永久损失 **1**（塞拉（遥远的平原 · 第79回合））；正式时间魔法累计 **16** 次（每章上限 5）。
+- **数据规模**：38 位角色 · 130 条语义事件 · 16 条经验 · 138 张精选截图 · 1052 个存档索引 · 24 条时间线。
 - **在线入口**：[冒险档案馆首页](https://abeliota.github.io/fe7-ai-adventure/) · [战役卷宗](https://abeliota.github.io/fe7-ai-adventure/campaign.html) · [英雄名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [时间魔法](https://abeliota.github.io/fe7-ai-adventure/time-magic.html) · [经验库](https://abeliota.github.io/fe7-ai-adventure/experiences.html) · [AI 观察室](https://abeliota.github.io/fe7-ai-adventure/lab.html) · [截图画廊](https://abeliota.github.io/fe7-ai-adventure/gallery.html) · [存档档案](https://abeliota.github.io/fe7-ai-adventure/saves.html) · [角色名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [战地日记](https://abeliota.github.io/fe7-ai-adventure/journal/index.html)。
 - **文档**：[审计报告](docs/audit_report.md) · [2.1 升级计划](docs/upgrade_plan_2.1.md) · [2.1.1 修复补丁](docs/patch_2.1.1.md) · [数据字典](docs/data_schema.md) · [长期工作规范](docs/AGENT_WORKFLOW.md) · [中文译名表](memory/translation_glossary.md)。
 - **历史/恢复**：旧版手工长卷保留在 [archive/handcrafted_index_through_ch13.html](archive/handcrafted_index_through_ch13.html)；旧恢复手册归档在 [archive/session_resume_through_ch13.md](archive/session_resume_through_ch13.md)（旧命令勿执行）；现行恢复入口为 `tools/resume.py --check` 与 [memory/session_resume.md](memory/session_resume.md)；`memory/characters.md`、`game_progress.md` 为历史原文。

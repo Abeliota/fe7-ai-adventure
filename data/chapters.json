@@ -459,9 +459,9 @@
     "survivors": null,
     "party_total": 11,
     "permanent_losses": [],
-    "formal_time_magic_used": 2,
+    "formal_time_magic_used": 3,
     "formal_time_magic_limit": 5,
-    "formal_ledger_note": "2/5：Turn6 Lyn阵亡→回档Turn1（tm-ch15-01）；Turn3 Serra阵亡→回档Turn3中途（tm-ch15-02）。",
+    "formal_ledger_note": "3/5：Turn6 Lyn阵亡→Turn1（tm-ch15-01）；Turn3 Serra阵亡→Turn3中途（tm-ch15-02）；Turn3 Florina阵亡→Turn3中途（tm-ch15-03）。",
     "report_html": null,
     "report_md": null,
     "highlights": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章重排线3，Turn4起点 ch15_16_t4_retry3.sav。Turn3敌方阶段Serra在(2,5)HP17被击杀（“Ooh! Why me?...”，HP0/17 EXP83 flags0x05）；正式回档Turn3中途 ch15_14_t3_retry2_mid.sav（ch15-retry-02→superseded），第15章正式2/5（全局15）。重排：Serra(2,5)→(1,5)后撤；End Turn后Serra HP17存活，Lyn HP23→8仍存活，全员11存活进入Turn4；敌17只读（HUD未确认）。Turn4起点：Lowen(4,9)HP30 EXP47已行动状态重置为可行动；Oswin(7,4)HP28 EXP35、Eliwood(3,3)、Serra(1,5)HP17、其余原位。Lyn HP8危急；目标Seize gate/救Lyn；正式2/5，全局15。",
+    "notes": "2026-12-20：第15章重排线4 Turn4真正起点 ch15_18_t4_retry4.sav。Serra回档重排后，Turn3继续的敌方阶段Florina（绿色槽14，4,5，HP13）被(4,6)Lahus击杀→HP0（“I'm... I'm always such trouble...”），第15章第3次正式时间魔法（全局16），retry-03→superseded，新线retry-04。再回档Turn3中途：Serra→0,3；Matthew→3,5；Dorcas→3,6（攻击4,6未中，HP25 EXP21）；Oswin→4,4 Javelin击杀(4,6)Lahus HP12（EXP35→56）；End Turn后Serra17/17、Florina4/17、Lyn8/23存活，全员11存活；红方只读16。Turn4真正起点：Lowen4,9 HP30 EXP47；Oswin4,4 HP28 EXP56；Dorcas3,6 HP25 EXP21；Matthew3,5；Serra0,3；Florina4,5 HP4；Lyn HP8危急；敌16；目标Seize gate；正式3/5，全局16。",
     "number": "15"
   }
 ]

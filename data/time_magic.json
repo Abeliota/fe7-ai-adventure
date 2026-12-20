@@ -4,7 +4,7 @@
   "rule_zh": "正式时间魔法只计算“发现角色已阵亡后回档”；每章上限 5 次。预防性回退、菜单纠正、攻击落空后读回、侦察读档、模拟器崩溃恢复等均记为普通悔棋，不计正式。",
   "legacy_rule_note_zh": "序章–第7章属于旧规则时期，没有完整的正式时间魔法账本；相关读档只作历史记载，不强行折算为正式次数。",
   "limit_per_chapter": 5,
-  "formal_total": 15,
+  "formal_total": 16,
   "chapters_summary": [
     {
       "chapter_id": "ch08",
@@ -57,9 +57,9 @@
     },
     {
       "chapter_id": "ch15",
-      "used": 2,
+      "used": 3,
       "limit": 5,
-      "remaining": 3,
+      "remaining": 2,
       "closed": false
     }
   ],
@@ -360,8 +360,8 @@
       "fate": "reloaded",
       "cause_zh": "重排线2 Turn3敌方阶段，塞拉HP17/17在(2,5)被敌方连续攻击阵亡（HP0/17、EXP83、flags0x05）；出现死亡对白“Ooh! Why me? This is so annoying!”。",
       "checkpoint": "saves/states/ch15_14_t3_retry2_mid.sav",
-      "replan_zh": "读回Turn3中途 ch15_14_t3_retry2_mid.sav（Lowen已行动、击杀(5,9)且EXP47；Serra HP17、Lyn HP23）；先让Serra从(2,5)后撤到(1,5)并Wait，再结束回合；其余保持。",
-      "outcome_zh": "重排后Turn3敌方阶段Serra HP17/17存活；绿色Lyn HP8/23仍存活；全员11存活进入Turn4；敌只读17。",
+      "replan_zh": "读回Turn3中途 ch15_14_t3_retry2_mid.sav；第一次仅让Serra(2,5)→(1,5)后撤，但敌方阶段仍在继续，Serra HP17→10→0再次阵亡（同一次重排失败）。最终重排：Serra从(2,5)经1,5-1,4-0,4撤到(0,3)；Dorcas(3,4)→(3,6)攻击(4,6)未命中；Matthew(4,4)→(3,5)；Oswin(7,4)→(4,4)以Javelin击杀(4,6)Lahus HP12（EXP35→56）；End Turn。",
+      "outcome_zh": "最终重排后Turn3敌方阶段Serra HP17/17存活；Florina HP4/17存活；Lyn HP8/23存活；全员11存活进入真正Turn4；敌只读16。第一次单独后撤(1,5)的尝试失败，不另计新正式事件（同一次Serra阵亡回档的重排）。",
       "counted_formal": true,
       "evidence": [
         "saves/states/ch15_15_t4_retry2.sav",
@@ -372,6 +372,28 @@
       "confidence": "high",
       "note_zh": "角色阵亡后正式回档，计入第15章第2次、全局第15次正式时间魔法；新时间线 ch15-retry-03。",
       "timeline_id": "ch15-retry-03"
+    },
+    {
+      "id": "tm-ch15-03",
+      "chapter_id": "ch15",
+      "turn": 3,
+      "phase": "enemy_phase",
+      "character_id": "florina",
+      "fate": "reloaded",
+      "cause_zh": "重排线3 Turn3敌方阶段，绿色友军Florina（弗罗莉娜，绿色槽14，4,5，Lv2 HP13/17→0）被(4,6)的Lahus击杀；死亡对白截图“I'm... I'm always such trouble...”及飞马被击落画面，槽14 HP0/17。",
+      "checkpoint": "saves/states/ch15_14_t3_retry2_mid.sav",
+      "replan_zh": "再读回Turn3中途 ch15_14_t3_retry2_mid.sav。Serra撤到(0,3)；Matthew让位到(3,5)；Dorcas到(3,6)未能击杀(4,6)HP12；Oswin移到(4,4)以Javelin击杀(4,6)Lahus（EXP35→56）；End Turn。",
+      "outcome_zh": "Turn4真正起点：Serra HP17/17存活；Florina HP4/17存活；绿色Lyn HP8/23存活；全员11存活；敌只读16；恢复点 ch15_18_t4_retry4.sav。",
+      "counted_formal": true,
+      "evidence": [
+        "screenshots/observations/ch15_retry3_t3_trouble@4x.png",
+        "saves/states/ch15_17_t3_retry3_mid2.sav",
+        "saves/states/ch15_18_t4_retry4.sav"
+      ],
+      "source": "实时游玩：mGBA 输入 + 战斗对白截图 + 只读绿色槽14 HP0",
+      "confidence": "high",
+      "note_zh": "角色（绿色飞马Florina）阵亡后正式回档，计入第15章第3次、全局第16次正式时间魔法；新时间线 ch15-retry-04。",
+      "timeline_id": "ch15-retry-04"
     }
   ],
   "permanent_losses": [

@@ -1675,10 +1675,26 @@
       ],
       "biography_zh": "琳篇早期加入的战士；忠厚可靠，斧系输出。",
       "current_status": "active",
-      "status_note_zh": "第15章 Turn6 起点：Lv7 HP8/32 EXP38，位于(5,5)，未行动；Turn5被(5,6)敌打至8血，危急。",
+      "status_note_zh": "第15章 retry-04 Turn4起点：Lv7 HP25/32 EXP21，位于(3,6)，未行动；Turn3攻击(4,6)Lahus未中并受伤7。",
       "ai_evaluation_zh": "Lv6，高 HP；Ch12 收掉最后的铁弓敌人，Ch13 多次清杂；是队伍稳定前排。",
       "development_zh": "Lv7 HP24/32 EXP11；已从Lv6升到Lv7（HP上限+1到32），是东侧近战主力。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 4,
+          "label_zh": "第15章 retry-04 Turn4起点（HP25/32 EXP21，3,6）",
+          "hp": 25,
+          "max_hp": 32,
+          "level": 7,
+          "exp": 21,
+          "pos": [
+            3,
+            6
+          ],
+          "source": "mGBA实时游玩：Turn4起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T09:17:28+08:00"
+        },
         {
           "chapter_id": "ch15",
           "turn": 6,
@@ -2097,10 +2113,27 @@
       ],
       "biography_zh": "伊利耶的见习天马骑士；怕生但飞行机动无可替代。",
       "current_status": "standby",
-      "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
+      "status_note_zh": "第15章 retry-04 Turn4起点：绿色友军，槽14，Lv2 HP4/17，位于(4,5)；Turn3敌方阶段曾HP0阵亡→正式回档救回，HP4危急存活。",
       "ai_evaluation_zh": "Ch9 背着肯特飞回安全区；多次在 Fort 回血。",
       "development_zh": "以前是“脆皮”，但学会用机动与地形保护她。",
-      "snapshots": [],
+      "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 4,
+          "label_zh": "第15章 retry-04 Turn4起点（绿色飞马，HP4/17危急存活）",
+          "hp": 4,
+          "max_hp": 17,
+          "level": 2,
+          "exp": null,
+          "pos": [
+            4,
+            5
+          ],
+          "source": "mGBA实时游玩：Turn4起点只读绿色槽14",
+          "confidence": "high",
+          "observed_at": "2026-12-20T09:17:28+08:00"
+        }
+      ],
       "evaluations": [
         {
           "id": "eval-florina-legacy",

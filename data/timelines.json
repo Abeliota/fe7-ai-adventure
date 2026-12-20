@@ -305,12 +305,25 @@
       "id": "ch15-retry-03",
       "chapter_id": "ch15",
       "label_zh": "第15章 重排线3（Serra回档后重排；救Lyn/冲门）",
-      "status": "active",
+      "status": "superseded",
       "parent_id": "ch15-retry-02",
       "trigger_event_id": "tm-ch15-02",
       "rollback_turn": 3,
       "rollback_checkpoint": "saves/states/ch15_14_t3_retry2_mid.sav",
-      "summary_zh": "第15章 retry-03：Serra Turn3阵亡→正式回档Turn3中途；重排后Serra先撤(1,5)，Turn3敌方阶段Serra HP17存活、Lyn HP8存活；全员11存活进入Turn4（敌17只读）；检查点ch15_16_t4_retry3.sav。正式第15章2/5，全局15。",
+      "summary_zh": "第15章 retry-03：Serra回档后首次重排；Turn3继续的敌方阶段Florina HP0阵亡→再回档；该线作废，由 ch15-retry-04 接续。",
+      "source": "实时游玩：正式回档与重排",
+      "confidence": "high"
+    },
+    {
+      "id": "ch15-retry-04",
+      "chapter_id": "ch15",
+      "label_zh": "第15章 重排线4（救Serra+Florina；真正Turn4起点；救Lyn/冲门）",
+      "status": "active",
+      "parent_id": "ch15-retry-03",
+      "trigger_event_id": "tm-ch15-03",
+      "rollback_turn": 3,
+      "rollback_checkpoint": "saves/states/ch15_14_t3_retry2_mid.sav",
+      "summary_zh": "第15章 retry-04：Florina Turn3阵亡→正式回档Turn3中途；重排Serra撤0,3、Oswin击杀(4,6)Lahus救Florina；Turn4真正起点（ch15_18_t4_retry4.sav）：Serra17、Florina4、Lyn8、全员11存活；敌16只读；正式第15章3/5，全局16。",
       "source": "实时游玩：正式回档与重排",
       "confidence": "high"
     }
