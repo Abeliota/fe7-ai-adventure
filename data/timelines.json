@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-20T23:18:10+08:00",
+  "updated_at": "2026-12-20T23:26:08+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -477,6 +477,21 @@
       "losses": [
         "florina"
       ]
+    },
+    {
+      "id": "ch16-restart-06",
+      "chapter_id": "ch16",
+      "label_zh": "第16章 行踪不明（第15章restart-06通关后的新章节；Turn1起点；蓝11全员存活）",
+      "status": "active",
+      "parent_id": "ch15-restart-06",
+      "trigger_event_id": "ev-ch16-001",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch16_001_t1_restart6.sav",
+      "started_at": "2026-12-20T23:26:08+08:00",
+      "summary_zh": "第16章 Whereabouts Unknown（Eliwood Tale；Castle Caelin；胜利Seize throne；失败Eliwood/Hector/Lyn任一死亡）。2026-12-20 晚由第15章restart-06通关后准备画面按START Fight!进入；Merlinus Deploy选No；蓝11全员存活带入（Eliwood11,25 HP18 EXP11；Marcus8,26 HP33 EXP20；Lowen10,26 Lv11 HP31 EXP59；Rebecca11,26 HP17 EXP97；Bartre12,26 Lv4 HP31 EXP59；Hector14,26 Lv4 HP22 EXP30；Oswin7,27 Lv13 HP32 EXP59；Serra9,27 Lv4 HP19 EXP15；Guy11,27 Lv5 HP23 EXP68；Dorcas13,27 Lv9 HP34 EXP10；Matthew15,27 Lv3 HP18 EXP70）。绿色友军：Lyn Lv5 HP18/18 EXP255（槽11，15,26）及4名Caelin士兵（槽50-53：16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；至少1名NPC士兵存活解锁16x。红方只读25名（Boss Bernard 14,1 HP29 Lv1；其余24名）；Turn1起点ch16_001_t1_restart6.sav。正式时间魔法本章0/5未用（全局18）。",
+      "source": "实时游玩：mGBA输入+只读单位/敌槽+截图；章节信息参考Fire Emblem Wiki/RPGClassics",
+      "confidence": "high",
+      "losses": []
     }
   ]
 }

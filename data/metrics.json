@@ -1,9 +1,9 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-20T23:18:38+08:00",
+  "updated_at": "2026-12-20T23:26:46+08:00",
   "game_progress": {
     "chapters_cleared": 16,
-    "chapters_in_progress": 0,
+    "chapters_in_progress": 1,
     "final_permanent_losses": 2,
     "formal_time_magic_total": 18,
     "ordinary_undo_count": null,
@@ -169,6 +169,16 @@
       "party_total": 11,
       "permanent_deaths": 1,
       "formal_time_magic_used": 5
+    },
+    {
+      "chapter_id": "ch16",
+      "status": "in_progress",
+      "turns": 1,
+      "play_time": null,
+      "survivors": null,
+      "party_total": 11,
+      "permanent_deaths": 0,
+      "formal_time_magic_used": 0
     }
   ],
   "ai_efficiency_snapshot": {
