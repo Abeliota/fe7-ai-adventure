@@ -416,10 +416,26 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-02 Turn3 中途：Lv9 HP30/30 EXP47，位于(4,9)，已行动；Turn2打(7,7)Lahus到11、Turn3击杀(5,9)Lahus。",
+      "status_note_zh": "第15章 retry-04 Turn5 起点：Lv9 HP14/30 EXP75，位于(9,10)，未行动；Turn4前出后连续受击，HP危急。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 5,
+          "label_zh": "第15章 retry-04 Turn5起点（HP14/30 EXP75，9,10，危急）",
+          "hp": 14,
+          "max_hp": 30,
+          "level": 9,
+          "exp": 75,
+          "pos": [
+            9,
+            10
+          ],
+          "source": "mGBA实时游玩：Turn5起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T09:28:24+08:00"
+        },
         {
           "chapter_id": "ch15",
           "turn": 3,
@@ -1117,10 +1133,26 @@
       ],
       "biography_zh": "奥斯迪亚的重甲骑士；本局 Lv9，高防御的前排。",
       "current_status": "active",
-      "status_note_zh": "第15章 Turn5 起点：Lv9 HP28/28 EXP95，位于(6,5)，未行动；Turn4 Javelin将(7,6)Lahus打至9。",
+      "status_note_zh": "第15章 retry-04 Turn5 起点：Lv9 HP28/28 EXP80，位于(5,4)，未行动；Turn4 Iron lance击杀(5,5)Lahus。",
       "ai_evaluation_zh": "高等级重甲，适合卡位与吸收伤害；因 EXP 价值低，优先让低等级角色收头。",
       "development_zh": "第15章Turn1前出至(7,4)，敌方阶段遭Lahus Javelin攻击无伤（DMG0），反击命中13使Lahus HP22→9，EXP27→35。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 5,
+          "label_zh": "第15章 retry-04 Turn5起点（HP28/28 EXP80，5,4）",
+          "hp": 28,
+          "max_hp": 28,
+          "level": 9,
+          "exp": 80,
+          "pos": [
+            5,
+            4
+          ],
+          "source": "mGBA实时游玩：Turn5起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T09:28:24+08:00"
+        },
         {
           "chapter_id": "ch15",
           "turn": 5,

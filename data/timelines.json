@@ -323,7 +323,7 @@
       "trigger_event_id": "tm-ch15-03",
       "rollback_turn": 3,
       "rollback_checkpoint": "saves/states/ch15_14_t3_retry2_mid.sav",
-      "summary_zh": "第15章 retry-04：Florina Turn3阵亡→正式回档Turn3中途；重排Serra撤0,3、Oswin击杀(4,6)Lahus救Florina；Turn4真正起点（ch15_18_t4_retry4.sav）：Serra17、Florina4、Lyn8、全员11存活；敌16只读；正式第15章3/5，全局16。",
+      "summary_zh": "第15章 retry-04：Turn3重排救Serra/Florina；Turn4普通重载一次后Lowen→9,10、Oswin Iron lance击杀(5,5) EXP80；敌方阶段Lowen HP14 EXP75；全员11、Lyn8、Florina4存活进入Turn5；敌17只读；检查点ch15_20_t5_retry4.sav；正式3/5（全局16）。",
       "source": "实时游玩：正式回档与重排",
       "confidence": "high"
     }

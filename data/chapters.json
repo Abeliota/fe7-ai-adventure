@@ -453,7 +453,7 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 4,
+    "turns": 5,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章重排线4 Turn4真正起点 ch15_18_t4_retry4.sav。Serra回档重排后，Turn3继续的敌方阶段Florina（绿色槽14，4,5，HP13）被(4,6)Lahus击杀→HP0（“I'm... I'm always such trouble...”），第15章第3次正式时间魔法（全局16），retry-03→superseded，新线retry-04。再回档Turn3中途：Serra→0,3；Matthew→3,5；Dorcas→3,6（攻击4,6未中，HP25 EXP21）；Oswin→4,4 Javelin击杀(4,6)Lahus HP12（EXP35→56）；End Turn后Serra17/17、Florina4/17、Lyn8/23存活，全员11存活；红方只读16。Turn4真正起点：Lowen4,9 HP30 EXP47；Oswin4,4 HP28 EXP56；Dorcas3,6 HP25 EXP21；Matthew3,5；Serra0,3；Florina4,5 HP4；Lyn HP8危急；敌16；目标Seize gate；正式3/5，全局16。",
+    "notes": "2026-12-20：第15章retry-04 Turn5起点 ch15_20_t5_retry4.sav。Turn4普通重载一次（无死亡，不计正式）；最终Lowen→9,10、Oswin→5,4 Iron lance击杀(5,5)HP7（EXP56→80）；敌方阶段Lowen HP14/30 EXP75；全员11、Lyn8、Florina4存活；敌17只读。Turn5：Lowen9,10 HP14 EXP75；Oswin5,4 EXP80；Dorcas3,6 HP25 EXP21；Eliwood3,3 HP18；Serra0,3 HP17；目标Seize gate；正式3/5，全局16。",
     "number": "15"
   }
 ]
