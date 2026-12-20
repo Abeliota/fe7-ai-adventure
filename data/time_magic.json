@@ -4,7 +4,7 @@
   "rule_zh": "正式时间魔法只计算“发现角色已阵亡后回档”；每章上限 5 次。预防性回退、菜单纠正、攻击落空后读回、侦察读档、模拟器崩溃恢复等均记为普通悔棋，不计正式。",
   "legacy_rule_note_zh": "序章–第7章属于旧规则时期，没有完整的正式时间魔法账本；相关读档只作历史记载，不强行折算为正式次数。",
   "limit_per_chapter": 5,
-  "formal_total": 13,
+  "formal_total": 14,
   "chapters_summary": [
     {
       "chapter_id": "ch08",
@@ -53,6 +53,13 @@
       "used": 3,
       "limit": 5,
       "remaining": 2,
+      "closed": false
+    },
+    {
+      "chapter_id": "ch15",
+      "used": 1,
+      "limit": 5,
+      "remaining": 4,
       "closed": false
     }
   ],
@@ -321,6 +328,28 @@
       "confidence": "high",
       "note_zh": "角色阵亡后回档，计入正式时间魔法（第14章第3次，全局第13次）；新时间线 ch14-retry-03。",
       "timeline_id": "ch14-retry-03"
+    },
+    {
+      "id": "tm-ch15-01",
+      "chapter_id": "ch15",
+      "turn": 6,
+      "phase": "enemy_phase",
+      "character_id": "lyn",
+      "fate": "reloaded",
+      "cause_zh": "第15章 Turn6 敌方阶段，绿色友军 Lyn（琳，玩家侧绿色槽11，21,14，HP8/23、Lv9）被敌击破；出现死亡对白“Oh... But I have so much... Oh, Mark...”随后 GAME OVER。全员我方11人仍HP>0（Eliwood HP10等），败北来自绿色领主Lyn阵亡，而非我方角色。",
+      "checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "replan_zh": "读回 Turn1 玩家回合起点（ch15_02_t1_player.sav；Lyn HP23/23满血）。放弃 ch15-live 线（Turn1–6），重排 ch15-retry-02：更激进向东/东南推进，争取在 Turn6 前接近并保护Lyn或抢先Seize gate，避免其HP8时被击杀。",
+      "outcome_zh": "回档后 Turn1 起点全员11存活、Lyn HP23/23活；尚未重新通关。",
+      "counted_formal": true,
+      "evidence": [
+        "saves/states/ch15_09_t6_start.sav",
+        "screenshots/observations/ch15_t6_gameover.png",
+        "screenshots/observations/ch15_t6_lyn_death_dialogue.png"
+      ],
+      "source": "实时游玩：mGBA 输入 + 战斗/对白 + 只读槽（玩家侧槽11 HP0）+ 截图",
+      "confidence": "high",
+      "note_zh": "角色（绿色领主Lyn）阵亡后正式回档，计入第15章第1次、全局第14次正式时间魔法；新时间线 ch15-retry-02。",
+      "timeline_id": "ch15-retry-02"
     }
   ],
   "permanent_losses": [

@@ -1831,10 +1831,26 @@
       ],
       "biography_zh": "洛卡族最后的少女，琳篇主角；后与艾利乌德合流。",
       "current_status": "standby",
-      "status_note_zh": "琳篇最终线存活；艾利乌德篇当前11人出击名单中未出现。",
+      "status_note_zh": "第15章 Turn6敌方阶段绿色领主形态HP8/23被击破→GAME OVER；正式回档至Turn1起点后HP23/23存活（绿色友军，槽11，21,14）。",
       "ai_evaluation_zh": "琳篇的成长核心；Mani Katti 是关键输出。",
       "development_zh": "当前未在艾利乌德篇队伍中，不记为阵亡。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 1,
+          "label_zh": "第15章 Turn1 回档后（绿色友军 Lyn HP23/23 存活）",
+          "hp": 23,
+          "max_hp": 23,
+          "level": 9,
+          "exp": null,
+          "pos": [
+            21,
+            14
+          ],
+          "source": "mGBA实时游玩：回档后只读玩家侧60槽（绿色槽11）",
+          "confidence": "high",
+          "observed_at": "2026-12-20T08:46:06+08:00"
+        },
         {
           "chapter_id": "ch10",
           "turn": 118,

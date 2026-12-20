@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T083307-ch15t6start",
-  "updated_at": "2026-12-20T08:33:07+08:00",
-  "observed_at": "2026-12-20T08:33:07+08:00",
+  "id": "state-2026-12-20T084606-ch15retry2t1start",
+  "updated_at": "2026-12-20T08:46:06+08:00",
+  "observed_at": "2026-12-20T08:46:06+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · 第15章 Turn6 起点（Guy Killing edge击杀(5,9)Lahus→Lv5 HP22/23 EXP11；敌17→16；Dorcas HP8/32 EXP38；Eliwood EXP11；全员11存活）",
+  "status_label": "暂停游玩 · 第15章重排线2 Turn1 起点（Lyn死亡GAME OVER→正式回档；第15章正式1/5，全局14；全员11存活，Lyn HP23/23；目标Seize gate）",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch15_09_t6_start.sav",
+  "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch15",
   "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 6,
+  "turn": 1,
   "phase": "player_phase_start",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "Turn5：Guy(4,6)→(5,8)，以Killing edge攻击(5,9)Lahus HP9：预测Guy HP22/Mt8x2/Hit74/Crit36 vs Lahus HP9/Mt9/Hit76；命中击杀（HP9→0），Guy升级 Lv4→Lv5，HP上限22→23，当前HP22/23、EXP11；红方17→16。Serra仍HP6在(1,5)；Dorcas HP16(5,5)；未再移动其他单位。End Turn。Turn5敌方阶段：敌(6,9)HP22→(5,6)攻击Dorcas：Dorcas HP16→8/32、EXP29→38；Dorcas反击命中造成13，敌HP22→9。另有敌槽1(8,1)HP22→(7,3)HP12；Eliwood HP18/18不变、EXP0→11（推断遭其攻击并反击10，未亲眼见该场动画，仅以结果记录）。其他己方HP不变；全员11存活。Turn6起点：全员11可行动（Hector背Matthew）；敌16（HUD Left未确认）：Boss槽0(21,3)HP31、近敌(5,6)HP9、(7,3)HP12、(10,5)HP22、(9,5)HP22、(10,4)HP19等。Dorcas HP8、Serra HP6危急；目标Seize gate；正式时间魔法0/5，全局13。",
-  "recovery_point": "saves/states/ch15_09_t6_start.sav",
-  "recovery_point_description": "第15章 Turn6 起点保存的 mGBA 检查点（2026-12-20 08:32:51；Turn5后全员11存活；Guy Lv5 HP22/23 EXP11在(5,8)；Dorcas HP8/32 EXP38在(5,5)；Eliwood HP18/18 EXP11；Serra HP6在(1,5)；Hector背Matthew；敌16只读；目标Seize gate）。",
-  "previous_stable_checkpoint": "saves/states/ch15_08_t5_start.sav",
+  "progress_zh": "旧线ch15-live在Turn6敌方阶段失败：绿色领主Lyn（绿色槽11，21,14，HP8/23 Lv9）被击破；对白“Oh... But I have so much... Oh, Mark...”后GAME OVER。重读玩家侧60槽确认我方11人仍HP>0（Eliwood HP10、Dorcas HP8、Serra HP6等），绿色槽11 HP0、其余绿色槽12/13/14/15仍存活；败因是Lyn阵亡。已按正式时间魔法回档至Turn1起点 ch15_02_t1_player.sav（Lyn HP23/23满血；Turn1全员11存活；敌19只读）。第15章正式时间魔法1/5，全局14；旧线ch15-live标superseded，新线ch15-retry-02 active。Turn1起点：Eliwood(3,3)18/18、Marcus(0,5)33/33 Lv4 EXP20、Lowen(1,4)30/30 Lv9 EXP7、Rebecca(1,1)17/17、Bartre(2,2)30/30、Hector(1,3)20/20、Oswin(4,3)28/28 Lv9 EXP27、Serra(2,5)17/17、Guy(2,4)22/22、Dorcas(3,4)32/32、Matthew(4,4)18/18；目标Seize gate；敌19（HUD未确认）。重排计划：更激进向东南/右上推进，用Lowen/Marcus等机动，争取Turn6前接近保护Lyn或抢先Seize gate。",
+  "recovery_point": "saves/states/ch15_02_t1_player.sav",
+  "recovery_point_description": "正式回档至第15章 Turn1 玩家回合起点 ch15_02_t1_player.sav（2026-12-20 07:53:29；全员11存活；Lyn HP23/23；目标Seize gate；只读红方19；ch15-retry-02）。",
+  "previous_stable_checkpoint": "saves/states/ch15_01_t1_start.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,13 +24,13 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "pos": [
-        6,
+        3,
         3
       ],
       "hp": 18,
       "max_hp": 18,
       "level": 1,
-      "exp": 11,
+      "exp": 0,
       "acted": false
     },
     {
@@ -50,13 +50,13 @@
       "character_id": "lowen",
       "name_zh": "罗文",
       "pos": [
-        2,
-        6
+        1,
+        4
       ],
       "hp": 30,
       "max_hp": 30,
       "level": 9,
-      "exp": 36,
+      "exp": 7,
       "acted": false
     },
     {
@@ -89,8 +89,8 @@
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "pos": [
-        5,
-        4
+        1,
+        3
       ],
       "hp": 20,
       "max_hp": 20,
@@ -102,59 +102,59 @@
       "character_id": "oswin",
       "name_zh": "奥森",
       "pos": [
-        6,
-        5
+        4,
+        3
       ],
       "hp": 28,
       "max_hp": 28,
       "level": 9,
-      "exp": 95,
+      "exp": 27,
       "acted": false
     },
     {
       "character_id": "serra",
       "name_zh": "塞拉",
       "pos": [
-        1,
+        2,
         5
       ],
-      "hp": 6,
+      "hp": 17,
       "max_hp": 17,
       "level": 1,
-      "exp": 84,
+      "exp": 82,
       "acted": false
     },
     {
       "character_id": "guy",
       "name_zh": "疾",
       "pos": [
-        5,
-        8
+        2,
+        4
       ],
       "hp": 22,
-      "max_hp": 23,
-      "level": 5,
-      "exp": 11,
+      "max_hp": 22,
+      "level": 4,
+      "exp": 45,
       "acted": false
     },
     {
       "character_id": "dorcas",
       "name_zh": "多尔克斯",
       "pos": [
-        5,
-        5
+        3,
+        4
       ],
-      "hp": 8,
+      "hp": 32,
       "max_hp": 32,
       "level": 7,
-      "exp": 38,
+      "exp": 20,
       "acted": false
     },
     {
       "character_id": "matthew",
       "name_zh": "马修",
       "pos": [
-        5,
+        4,
         4
       ],
       "hp": 18,
@@ -164,7 +164,7 @@
       "acted": false
     }
   ],
-  "enemies_remaining": 16,
+  "enemies_remaining": 19,
   "enemy_boss": null,
   "enemy_positions": [
     [
@@ -173,9 +173,9 @@
       31
     ],
     [
-      7,
-      3,
-      12
+      6,
+      15,
+      19
     ],
     [
       12,
@@ -183,14 +183,14 @@
       21
     ],
     [
-      10,
-      5,
+      14,
+      2,
       22
     ],
     [
       11,
-      2,
-      20
+      6,
+      21
     ],
     [
       14,
@@ -203,18 +203,18 @@
       19
     ],
     [
-      21,
-      13,
+      12,
+      4,
       17
     ],
     [
-      13,
-      9,
-      3
+      11,
+      16,
+      21
     ],
     [
-      9,
-      5,
+      10,
+      15,
       22
     ],
     [
@@ -228,9 +228,24 @@
       22
     ],
     [
-      5,
+      13,
+      10,
+      17
+    ],
+    [
+      23,
       6,
-      9
+      22
+    ],
+    [
+      23,
+      7,
+      22
+    ],
+    [
+      5,
+      14,
+      19
     ],
     [
       11,
@@ -249,31 +264,32 @@
     ]
   ],
   "next_actions_zh": [
-    "从 recovery_point 恢复（第15章 Turn6；全员11可行动；目标Seize gate；敌16）",
-    "Dorcas HP8在(5,5)、Serra HP6在(1,5)：必须立即保护；用Heal/药/救援或后撤，别让Dorcas再挨一下。",
-    "近敌(5,6)HP9可击杀（Guy5,8/奥斯温6,5/Oswin Javelin等）；(7,3)HP12威胁Eliwood；Guy5,8 HP22 EXP11可继续输出。",
-    "继续向东南/右上城堡推进，最终让Eliwood到Gate；遇阵亡按正式时间魔法规则记账。"
+    "从 ch15_02_t1_player.sav 恢复（Turn1起点；Lyn HP23/23；全员11存活；目标Seize gate；敌19；正式1/5）",
+    "改变策略：更激进向东南/右上推进，优先用Lowen/Marcus等机动单位向Lyn方向/城门突进，避免再拖到Turn6让Lyn HP8被围杀。",
+    "每回合确认绿色槽11–15的HP；Lyn HP降到危险值时优先救援/直接冲城门Seize。",
+    "遇阵亡按正式规则记账（第15章已用1/5，限5）。"
   ],
   "uncertainties": [
-    "Turn5：Guy(4,6)→(5,8)，Killing edge击杀(5,9)Lahus HP9；升级Lv4→Lv5，HP上限22→23，HP22/23、EXP11；红方17→16。",
-    "Turn5敌方阶段：敌(6,9)HP22→(5,6)攻击Dorcas：Dorcas HP16→8、EXP29→38；Dorcas反击13使敌HP22→9。",
-    "Turn5敌方阶段：敌槽1(8,1)HP22→(7,3)HP12，Eliwood HP18不变、EXP0→11（推断Eliwood被其攻击并反击10；未直接看到该场动画）。",
-    "Turn6起点：全员11存活；Dorcas HP8、Serra HP6危急；Guy Lv5 HP22/23 EXP11在(5,8)；Hector背Matthew；敌16（HUD未确认）；目标Seize gate；第15章正式时间魔法0/5，全局13。"
+    "旧线Turn6敌方阶段：绿色领主Lyn（槽11，21,14，HP8/23 Lv9）被敌击破→“Oh... But I have so much... Oh, Mark...”→GAME OVER；我方11人HP>0（Eliwood10、Dorcas8、Serra6等）。",
+    "重读玩家侧60槽：绿色槽11 HP0；槽12(19,15)HP22、槽13(20,14)HP22、槽14(4,5)HP17、槽15(22,13)HP23仍存活。败因为Lyn阵亡，非我方角色。",
+    "已正式回档至Turn1起点 ch15_02_t1_player.sav：全员11存活、Lyn HP23/23；敌19（HUD未确认）；新线 ch15-retry-02；第15章正式时间魔法1/5、全局14。",
+    "重排计划：从Turn1更激进向东南/右上推进，争取Turn6前保护Lyn或抢先Seize gate；旧线Turn1–6进度放弃。"
   ],
   "evidence": [
+    "saves/states/ch15_02_t1_player.sav",
     "saves/states/ch15_09_t6_start.sav",
-    "screenshots/observations/ch15_t5_guy_forecast.png",
-    "screenshots/observations/ch15_t6_start.png"
+    "screenshots/observations/ch15_t6_gameover.png",
+    "screenshots/observations/ch15_t6_lyn_death_dialogue.png"
   ],
   "notes": [
-    "2026-12-20 上午：第15章Turn5 Guy Killing edge击杀(5,9)Lahus HP9，升级Lv5 HP22/23 EXP11，敌17→16；敌方阶段Dorcas被(5,6)攻击HP16→8 EXP38（反击敌到9），Eliwood EXP0→11；全员11存活进入Turn6；新恢复点ch15_09_t6_start.sav；formal0/5（全局13）。",
+    "2026-12-20 上午：第15章旧线Turn6失败——绿色领主Lyn HP8被击杀→GAME OVER；正式回档至Turn1起点 ch15_02_t1_player.sav；第15章正式1/5（全局14）；新线ch15-retry-02；全员11存活、Lyn HP23/23；需激进重排。",
     "第14章已cleared；第15章进行中；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "bb3e707c0fff0354ee05ef85c0d2af093a0597f4caed653d7f793c83c9211a2b",
-  "enemy_scanned_count": 16,
-  "enemy_inferred_remaining": 16,
+  "recovery_point_sha256": "f846b79aa31f731e98fbff43d70d00b7c4853cbebdffa7a4b5ab6679194af5c5",
+  "enemy_scanned_count": 19,
+  "enemy_inferred_remaining": 19,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "只读扫描红方16名（Turn5击杀(5,9)Lahus后17→16；绿/其他槽79(7,0,HP138)等未计入）；HUD Left未确认。",
-  "recovery_timeline_id": "ch15-live",
-  "timeline_id": "ch15-live"
+  "enemy_count_note_zh": "Turn1起点只读扫描红方19名（同初始）；HUD Left未确认；绿色友军槽11–15另计（Lyn/琳槽11 HP23/23等）。",
+  "recovery_timeline_id": "ch15-retry-02",
+  "timeline_id": "ch15-retry-02"
 }

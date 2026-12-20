@@ -279,13 +279,26 @@
       "id": "ch15-live",
       "chapter_id": "ch15",
       "label_zh": "第15章 当前线（Noble Lady of Caelin 开场）",
-      "status": "active",
+      "status": "superseded",
       "parent_id": null,
       "trigger_event_id": null,
       "rollback_turn": null,
       "rollback_checkpoint": null,
-      "summary_zh": "第15章：Turn5 Guy Killing edge击杀(5,9)Lahus，升级Lv5 HP22/23 EXP11，敌17→16；敌方阶段(5,6)敌攻击Dorcas HP16→8（反击敌到9），Eliwood EXP11；全员11存活进入Turn6，敌16；检查点ch15_09_t6_start.sav；formal0/5。",
+      "summary_zh": "第15章旧线（Turn1–6）：推进至Turn6起点；Lyn绿色槽11 HP8/23，在Turn6敌方阶段被敌击破→GAME OVER；本条线放弃，改由 ch15-retry-02 从Turn1起点重排。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
+      "confidence": "high"
+    },
+    {
+      "id": "ch15-retry-02",
+      "chapter_id": "ch15",
+      "label_zh": "第15章 重排线2（从Turn1起点重战；争取保护Lyn/抢Seize）",
+      "status": "active",
+      "parent_id": "ch15-live",
+      "trigger_event_id": "tm-ch15-01",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "summary_zh": "第15章 retry-02：Turn6敌方阶段绿色领主Lyn HP8被击杀导致GAME OVER；正式回档至Turn1起点 ch15_02_t1_player.sav（Lyn HP23/23）。计划更激进向东南推进，争取在Turn6前保护Lyn或抢先Seize gate。第15章正式时间魔法1/5，全局14。",
+      "source": "实时游玩：正式回档与重排",
       "confidence": "high"
     }
   ]
