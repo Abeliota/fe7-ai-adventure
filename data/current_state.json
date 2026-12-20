@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T100721-ch15retry6t7",
-  "updated_at": "2026-12-20T10:07:21+08:00",
-  "observed_at": "2026-12-20T10:07:21+08:00",
+  "id": "state-2026-12-20T101727-ch15retry6t8",
+  "updated_at": "2026-12-20T10:17:27+08:00",
+  "observed_at": "2026-12-20T10:17:27+08:00",
   "mode": "paused",
-  "status_label": "游玩中 · 第15章 retry-06 Turn7 起点（Lyn HP3极限存活；Florina满18；全员11存活；敌16；正式5/5用尽）",
+  "status_label": "游玩中 · 第15章 retry-06 Turn8 起点（全员11存活；Lyn HP3；Serra HP6需自疗；Florina18；Lowen HP27 EXP87；敌16；正式5/5用尽）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch15",
   "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 7,
+  "turn": 8,
   "phase": "player_phase_start",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "retry-06 Turn6：Serra4,6 Heal Florina HP6→18/18（EXP4→15）；Matthew3,4 Iron sword击杀(3,5)HP2 Lahus（EXP40→78）；Oswin5,4 Iron lance击杀(5,5)HP16 Bandit（EXP57→81）；Lowen4,9 Wait（HP27 EXP87）；其余待命。End Turn敌方阶段：Bandit攻击Lyn（命中仅24）未中；Lahus攻击Lyn，Lyn HP8→3/23但存活！绿方其他人也存活：槽12 22/23、槽13 22/22、Florina18/18、槽15 23/23。我方全员11存活（Dorcas EXP51→52）；敌只读20→16（敌(21,13)17消失、(23,16)23等也不再；当前敌16：(21,3)31、(10,5)22、(7,6)9、(7,8)22、(9,5)22等）。Turn7起点：Lyn HP3/23 仍存活但极危急；当前无敌紧贴Lyn；目标Seize gate/救Lyn；正式5/5用尽，不能再回档。",
-  "recovery_point": "saves/states/ch15_28_t7_retry6.sav",
-  "recovery_point_description": "第15章重排线6 Turn7 起点（2026-12-20 10:07:00；全员11存活；Lyn HP3/23存活；Florina HP18/18；Lowen4,9 HP27 EXP87；Oswin5,4 HP28 EXP81；Serra4,6 Lv2 HP17/18 EXP15；Matthew3,4 HP18 EXP78；Dorcas5,6 HP25 EXP52；敌16只读；正式5/5用尽）。",
-  "previous_stable_checkpoint": "saves/states/ch15_27_t6_retry6.sav",
+  "progress_zh": "retry-06 Turn7：Serra4,6 Heal Dorcas HP25→32（Serra EXP15→26）；其余待命；End Turn敌方阶段Serra HP17→6/18（EXP26→27）、Dorcas EXP52→53；全员11存活；绿色Lyn HP3、Florina18/18、槽12 22/23、槽13 22/22、槽15 23/23均存活。敌只读16不变但位置变化：(10,9)22、(8,3)21、(4,7)22、(7,8)22等逼近，(14,4)3、(9,2)20等；HUD未确认。Turn8起点：全员可行动；Serra HP6需用Vulnerary或后撤；Lyn HP3仍极危急；目标Seize gate；正式5/5用尽。",
+  "recovery_point": "saves/states/ch15_29_t8_retry6.sav",
+  "recovery_point_description": "第15章重排线6 Turn8 起点（2026-12-20 10:17:10；全员11存活；Lyn HP3/23；Serra HP6/18 EXP27；Florina18/18；Lowen4,9 HP27 EXP87；Dorcas5,6 HP32 EXP53；Oswin5,4 HP28 EXP81；Matthew3,4 EXP78；敌16只读；正式5/5用尽）。",
+  "previous_stable_checkpoint": "saves/states/ch15_28_t7_retry6.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -118,10 +118,10 @@
         4,
         6
       ],
-      "hp": 17,
+      "hp": 6,
       "max_hp": 18,
       "level": 2,
-      "exp": 15,
+      "exp": 27,
       "acted": false
     },
     {
@@ -144,10 +144,10 @@
         5,
         6
       ],
-      "hp": 25,
+      "hp": 32,
       "max_hp": 32,
       "level": 7,
-      "exp": 52,
+      "exp": 53,
       "acted": false
     },
     {
@@ -174,7 +174,7 @@
     ],
     [
       10,
-      5,
+      9,
       22
     ],
     [
@@ -188,8 +188,8 @@
       9
     ],
     [
-      9,
-      2,
+      8,
+      3,
       21
     ],
     [
@@ -203,13 +203,13 @@
       19
     ],
     [
-      12,
-      6,
+      14,
+      4,
       3
     ],
     [
+      4,
       7,
-      8,
       22
     ],
     [
@@ -223,13 +223,13 @@
       22
     ],
     [
-      11,
+      9,
       2,
       20
     ],
     [
-      9,
-      5,
+      7,
+      8,
       22
     ],
     [
@@ -249,28 +249,28 @@
     ]
   ],
   "next_actions_zh": [
-    "从 ch15_28_t7_retry6.sav 恢复（Turn7起点；全员11可行动；Lyn HP3极危急；Florina18；敌16；正式5/5用尽）",
-    "必须继续保守：优先清掉威胁Lyn/逼近她的敌人；关注Lyn是否再被贴；不要冒险牺牲任何人。",
-    "Serra保持治疗（Heal 21? 当前已用3次）；Lowen HP27 EXP87、Oswin EXP81可以稳步推进。",
-    "目标仍是Seize gate；优先保证Lyn与全员存活。"
+    "从 ch15_29_t8_retry6.sav 恢复（Turn8；全员11可行动；Serra HP6；Lyn HP3；敌16；正式5/5用尽）",
+    "先用Serra的Vulnerary自疗或后撤保命；关注逼近的(4,7)22、(7,8)22、(10,9)22等敌人。",
+    "Lowen HP27 EXP87、Oswin EXP81、Dorcas满32可稳步清敌推进；目标Seize gate。",
+    "继续零阵亡：Lyn仅3血；任何角色阵亡都不可回档。"
   ],
   "uncertainties": [
-    "Turn6完成：Serra Heal Florina→18/18（EXP15）；Matthew击杀3,5HP2（EXP78）；Oswin击杀5,5HP16（EXP81）；Lowen Wait HP27 EXP87；End Turn后Lyn HP8→3存活（Bandit命中24未中，Lahus命中）；全员11存活；敌20→16只读。",
-    "Turn7起点：Lyn HP3/23极危急但当前无敌紧贴；Florina满18；正式5/5用尽不可回档；有效恢复点ch15_28_t7_retry6.sav。"
+    "Turn7：Serra Heal Dorcas 25→32（EXP15→26）；其余待命；End Turn后Serra HP17→6 EXP27、Dorcas EXP53；全员11、Lyn3、Florina18存活；敌16只读但位置变化。",
+    "Turn8起点：Serra HP6需自疗（Vulnerary）或后撤；Lyn3；正式5/5用尽；有效恢复点ch15_29_t8_retry6.sav。"
   ],
   "evidence": [
-    "saves/states/ch15_28_t7_retry6.sav",
-    "saves/states/ch15_27_t6_retry6.sav"
+    "saves/states/ch15_29_t8_retry6.sav",
+    "saves/states/ch15_28_t7_retry6.sav"
   ],
   "notes": [
-    "2026-12-20 上午：第15章retry-06 Turn6成功撑过！Lyn HP8→3极限存活；全员11存活、Florina18/18；敌20→16；Turn7起点ch15_28_t7_retry6.sav；正式5/5用尽。",
+    "2026-12-20 上午：第15章retry-06 Turn7完成：Serra Heal Dorcas满32；敌阶段Serra HP6存活、Dorcas EXP53；全员11、Lyn3、Florina18；敌16；Turn8起点ch15_29_t8_retry6.sav；正式5/5用尽。",
     "第14章已cleared；第15章进行中；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "3504d892f80ab071ebb95ab47d5582c6dc9a186e8bd9a6936eedb89fa56428d4",
+  "recovery_point_sha256": "36c319c6bc0da47271edd88ff86df52abbc73a064fcd1c13026aa60c912cf09f",
   "enemy_scanned_count": 16,
   "enemy_inferred_remaining": 16,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Turn7起点只读红方16名（Turn6敌方阶段20→16；敌(21,13)17等消失；HUD Left未确认）。",
+  "enemy_count_note_zh": "Turn8起点只读红方16名；位置较Turn7变化；HUD Left未确认。",
   "recovery_timeline_id": "ch15-retry-06",
   "timeline_id": "ch15-retry-06",
   "green_allies": {
@@ -323,5 +323,5 @@
       }
     ]
   },
-  "green_ally_note_zh": "⚠️Lyn槽11 HP3/23极限存活（Turn6敌阶段Bandit失手、Lahus打掉5）；Florina槽14 HP18/18满；槽12 22/23、槽13 22/22、槽15 23/23。"
+  "green_ally_note_zh": "Lyn槽11 HP3/23极危急；Florina槽14 HP18/18满；槽12 22/23、槽13 22/22、槽15 23/23。"
 }

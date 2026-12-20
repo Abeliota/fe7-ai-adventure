@@ -349,7 +349,7 @@
       "trigger_event_id": "tm-ch15-05",
       "rollback_turn": 4,
       "rollback_checkpoint": "saves/states/ch15_23_t4_retry6.sav",
-      "summary_zh": "第15章 retry-06：Turn6治愈Florina至18，清3,5与5,5；Bandit失手、Lahus打5，Lyn HP8→3极限存活；全员11、Florina18进入Turn7；敌20→16；正式5/5用尽；检查点ch15_28_t7_retry6.sav。",
+      "summary_zh": "第15章 retry-06：Turn7 Serra Heal Dorcas到32；敌方阶段Serra HP6存活；全员11、Lyn3、Florina18进入Turn8；敌16；正式5/5用尽；检查点ch15_29_t8_retry6.sav。",
       "source": "实时游玩：最后一次正式回档与重排",
       "confidence": "high"
     }

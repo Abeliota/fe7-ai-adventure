@@ -453,7 +453,7 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 7,
+    "turns": 8,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章retry-06 Turn7起点ch15_28_t7_retry6.sav（正式5/5用尽）。Turn6 Serra Heal Florina→18/18；Matthew击杀3,5HP2 EXP78；Oswin击杀5,5HP16 EXP81；Lowen Wait HP27 EXP87；End Turn：Bandit失手、Lahus打5，Lyn HP8→3极限存活；全员11存活；Florina满18；敌20→16只读；Lyn HP3极危急但当前无敌贴身。",
+    "notes": "2026-12-20：第15章retry-06 Turn8起点ch15_29_t8_retry6.sav（正式5/5用尽）。Turn7 Serra Heal Dorcas满32；敌方阶段Serra HP17→6存活、Dorcas EXP53；全员11、Lyn3、Florina18；敌16只读但位置变化；Serra HP6需自疗。",
     "number": "15"
   }
 ]
