@@ -1305,10 +1305,26 @@
       ],
       "biography_zh": "琳篇加入的修女，性格活泼；治疗是队伍的命脉。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-06 Turn5 起点：Lv1 HP17/17 EXP93，位于(3,5)，未行动；Turn4 Heal Florina HP4→16。",
+      "status_note_zh": "第15章 retry-06 Turn6起点：Lv2 HP17/18 EXP4，位于(4,6)，未行动；Turn5升级Lv2。",
       "ai_evaluation_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
       "development_zh": "Lv1 HP8/17 EXP71；Turn13旧线HP8阵亡→正式回档；重排使用Vulnerary自疗HP8→17，扛弓手一击后HP8进入Turn14。已三次/四次治疗队友（累计EXP）。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 6,
+          "label_zh": "第15章 retry-06 Turn6起点（Lv2 HP17/18 EXP4，4,6）",
+          "hp": 17,
+          "max_hp": 18,
+          "level": 2,
+          "exp": 4,
+          "pos": [
+            4,
+            6
+          ],
+          "source": "mGBA实时游玩：Turn6起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T09:59:19+08:00"
+        },
         {
           "chapter_id": "ch15",
           "turn": 4,

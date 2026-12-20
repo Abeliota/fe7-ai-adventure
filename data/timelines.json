@@ -349,7 +349,7 @@
       "trigger_event_id": "tm-ch15-05",
       "rollback_turn": 4,
       "rollback_checkpoint": "saves/states/ch15_23_t4_retry6.sav",
-      "summary_zh": "第15章 retry-06（最终重排，正式5/5用尽）：Turn4先Heal Florina到16、Dorcas击杀5,5；Lowen留4,9 HP27；全员11、Lyn8、Florina16进入Turn5；敌18只读；检查点ch15_25_t5_retry6.sav。",
+      "summary_zh": "第15章 retry-06：Turn5 Lowen击杀5,9 EXP87；Serra升级Lv2；Florina HP6、Lyn8存活；全员11进入Turn6；敌20且(21,13)17贴身Lyn；正式5/5用尽；暂停Turn6起点。",
       "source": "实时游玩：最后一次正式回档与重排",
       "confidence": "high"
     }
