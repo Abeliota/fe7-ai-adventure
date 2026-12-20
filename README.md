@@ -14,11 +14,11 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-20T08:18:49+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `暂停游玩 · 第15章 Turn4 起点（Turn3清2敌、敌17→16；Serra HP6/17 EXP84；Dorcas HP16/32 EXP29；全员11存活；Hector背Matthew）`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-20T08:26:24+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `暂停游玩 · 第15章 Turn5 起点（Lowen铁剑断裂仍击杀路线：Lahus HP21→5；Guy补刀击杀 EXP78；Oswin EXP95；Serra退1,5 HP6；全员11存活；敌17）`。
 
-- **当前**：卡琳的贵妇人（暂译） · 第 4 回合 · `player_phase_start`；恢复点 `saves/states/ch15_07_t4_start.sav`。
+- **当前**：卡琳的贵妇人（暂译） · 第 5 回合 · `player_phase_start`；恢复点 `saves/states/ch15_08_t5_start.sav`。
 - **已通关**：15 章（含序章）；进行中 1 章；最终线永久损失 **1**（塞拉（遥远的平原 · 第79回合））；正式时间魔法累计 **13** 次（每章上限 5）。
-- **数据规模**：38 位角色 · 118 条语义事件 · 16 条经验 · 138 张精选截图 · 1041 个存档索引 · 21 条时间线。
+- **数据规模**：38 位角色 · 120 条语义事件 · 16 条经验 · 138 张精选截图 · 1042 个存档索引 · 21 条时间线。
 - **在线入口**：[冒险档案馆首页](https://abeliota.github.io/fe7-ai-adventure/) · [战役卷宗](https://abeliota.github.io/fe7-ai-adventure/campaign.html) · [英雄名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [时间魔法](https://abeliota.github.io/fe7-ai-adventure/time-magic.html) · [经验库](https://abeliota.github.io/fe7-ai-adventure/experiences.html) · [AI 观察室](https://abeliota.github.io/fe7-ai-adventure/lab.html) · [截图画廊](https://abeliota.github.io/fe7-ai-adventure/gallery.html) · [存档档案](https://abeliota.github.io/fe7-ai-adventure/saves.html) · [角色名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [战地日记](https://abeliota.github.io/fe7-ai-adventure/journal/index.html)。
 - **文档**：[审计报告](docs/audit_report.md) · [2.1 升级计划](docs/upgrade_plan_2.1.md) · [2.1.1 修复补丁](docs/patch_2.1.1.md) · [数据字典](docs/data_schema.md) · [长期工作规范](docs/AGENT_WORKFLOW.md) · [中文译名表](memory/translation_glossary.md)。
 - **历史/恢复**：旧版手工长卷保留在 [archive/handcrafted_index_through_ch13.html](archive/handcrafted_index_through_ch13.html)；旧恢复手册归档在 [archive/session_resume_through_ch13.md](archive/session_resume_through_ch13.md)（旧命令勿执行）；现行恢复入口为 `tools/resume.py --check` 与 [memory/session_resume.md](memory/session_resume.md)；`memory/characters.md`、`game_progress.md` 为历史原文。

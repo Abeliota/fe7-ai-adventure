@@ -284,7 +284,7 @@
       "trigger_event_id": null,
       "rollback_turn": null,
       "rollback_checkpoint": null,
-      "summary_zh": "第15章：Turn1前出；Turn2 Oswin击杀Lahus；Turn3 Lowen/Oswin各击杀1名Lahus，Dorcas打残补刀，Hector背Matthew，Guy作盾；Serra先自疗后被(3,6)打至HP6；全员11存活进入Turn4，敌16（HUD未确认）；检查点ch15_07_t4_start.sav；formal0/5。",
+      "summary_zh": "第15章：Turn4 Lowen铁剑断裂仍将(3,6)Lahus打至5，Guy Killing edge补刀，Oswin将(7,6)Lahus打至9（EXP95）；Serra退(1,5)HP6；Turn4敌方阶段绿方Sain等参战、我方无伤；敌15→17（疑似增援）；全员11存活进入Turn5；检查点ch15_08_t5_start.sav；formal0/5。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }

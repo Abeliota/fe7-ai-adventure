@@ -453,7 +453,7 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 4,
+    "turns": 5,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": null,
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章 Turn4 起点，保存 ch15_07_t4_start.sav。Turn3：Lowen(2,6)Iron sword双击击杀(3,6)Lahus HP19（EXP7→28）；Serra用最后Vulnerary HP10→17；Dorcas(5,5)Steel axe打(5,6)Lahus HP19→4、自身HP32→16 EXP29；Oswin(6,5)Javelin击杀HP4（EXP62→86）；Hector Rescue实际背起Matthew；Guy(5,6)作盾。Turn3敌方阶段绿方Lyn参战，我方Serra被(3,6)HP21打至HP6 EXP84，未阵亡；其他HP不变；敌17→16（(8,0)/(9,0)HP22等新位置，增援未确认；HUD未确认）。Turn4全员11存活可行动；Hector背Matthew。目标Seize gate；正式时间魔法0/5，全局13。",
+    "notes": "2026-12-20：第15章 Turn5 起点，保存 ch15_08_t5_start.sav。Turn4 Lowen(2,6)Iron sword打断仍将(3,6)Lahus HP21→5（EXP28→36，铁剑断）；Guy(4,6)Killing edge补刀击杀HP5 Lahus（EXP45→78，敌16→15）；Serra退(1,5)HP6；Oswin(6,5)Javelin打(7,6)Lahus HP22→9（EXP86→95）；Dorcas留(5,5)HP16。Turn4敌方阶段绿方Sain等参战；我方无伤、全员11存活；敌只读15→17（(15,2)HP20/(15,4)HP22等新红方位置，疑似增援/调动；HUD未确认）。Turn5全员可行动；Hector背Matthew；目标Seize gate；正式时间魔法0/5，全局13。",
     "number": "15"
   }
 ]
