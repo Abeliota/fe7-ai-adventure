@@ -60,7 +60,9 @@
       "used": 5,
       "limit": 5,
       "remaining": 0,
-      "closed": false
+      "closed": false,
+      "restarts": 1,
+      "note_zh": "正式时间魔法5/5用尽（used5/remaining0），未重置；用户授权在GAME OVER后从本章Turn1起点重开重试线ch15-restart-01（不计正式，不增加可用回档）。"
     }
   ],
   "formal_events": [
@@ -453,54 +455,6 @@
         "data/characters.json"
       ],
       "confidence": "high"
-    },
-    {
-      "id": "loss-ch15-florina",
-      "chapter_id": "ch15",
-      "turn": 9,
-      "phase": "enemy_phase",
-      "character_id": "florina",
-      "cause_zh": "第15章 retry-06 Turn9敌方阶段，绿色友军 Florina HP3/18 在(4,5)被敌击破；此前已清掉(5,5)HP14与(4,6)HP18，具体最后一击来源未直接捕捉。由于本章正式时间魔法5/5已用尽，无法再回档，作为永久损失继续推进。",
-      "reloaded": false,
-      "counted_formal": false,
-      "later_note_zh": "第15章正式时间魔法5/5用尽（全局18）后阵亡；未用第6次回档。Florina槽14 HP0/18。",
-      "evidence": [
-        "screenshots/observations/ch15_retry6_t9_florina_death@4x.png",
-        "saves/states/ch15_33_t10_retry6.sav"
-      ],
-      "confidence": "high"
-    },
-    {
-      "id": "loss-ch15-rebecca",
-      "chapter_id": "ch15",
-      "turn": 11,
-      "phase": "enemy_phase",
-      "character_id": "rebecca",
-      "cause_zh": "第15章 retry-06 Turn11敌方阶段，Rebecca 在(3,2) HP17→7→0 被敌击破；死亡对白“Forgive me... Brother.”。此前 HP7 已在同一敌阶段被攻击一次；因本章正式时间魔法5/5已用尽，无法回档，作为永久损失继续推进。",
-      "reloaded": false,
-      "counted_formal": false,
-      "later_note_zh": "第15章正式时间魔法5/5用尽（全局18）后第二名永久损失；未用第6次回档。Rebecca槽3 HP0/17 flags0x05。",
-      "evidence": [
-        "saves/states/ch15_37_t12_retry6.sav",
-        "saves/states/ch15_36_t11_retry6_mid.sav"
-      ],
-      "confidence": "high"
-    },
-    {
-      "id": "loss-ch15-eliwood",
-      "chapter_id": "ch15",
-      "turn": 13,
-      "phase": "enemy_phase",
-      "character_id": "eliwood",
-      "cause_zh": "第15章 retry-06 Turn13敌方阶段，Eliwood 在(2,4) HP9 被敌(2,3)HP10（原(3,0)HP10的Lahus）攻击至HP0；死亡对白“Mother... Father. Please... forgive me..”，flags0x05；触发 GAME OVER（领主阵亡）。因本章正式时间魔法5/5已用尽（全局18），没有第6次回档，不能继续。",
-      "reloaded": false,
-      "counted_formal": false,
-      "later_note_zh": "第15章 retry-06 最终失败。正式时间魔法 5/5 已用尽；在此之后未再回档、未使用第6次正式时间魔法。GAME OVER 截图与存档为证。",
-      "evidence": [
-        "screenshots/observations/ch15_retry6_t13_gameover@4x.png",
-        "saves/states/ch15_41_t13_gameover.sav"
-      ],
-      "confidence": "high"
     }
   ],
   "ordinary_undo": {
@@ -697,6 +651,107 @@
       ],
       "confidence": "high",
       "timeline_id": "ch14-retry-02"
+    }
+  ],
+  "historical_failed_attempt_losses": [
+    {
+      "id": "loss-ch15-florina",
+      "chapter_id": "ch15",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "florina",
+      "cause_zh": "第15章 retry-06 Turn9敌方阶段，绿色友军 Florina HP3/18 在(4,5)被敌击破；此前已清掉(5,5)HP14与(4,6)HP18，具体最后一击来源未直接捕捉。由于本章正式时间魔法5/5已用尽，无法再回档，作为永久损失继续推进。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "第15章 retry-06 失败尝试中的阵亡；用户授权“如果时间魔法用尽，就从这一章的开始重试”后，从第15章 Turn1 起点重开，故不计入当前重试线的最终永久损失，仅保留为失败尝试历史记录。",
+      "evidence": [
+        "screenshots/observations/ch15_retry6_t9_florina_death@4x.png",
+        "saves/states/ch15_33_t10_retry6.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch15-retry-06",
+      "attempt_outcome": "failed_game_over",
+      "voided_by_restart": "restart-ch15-01"
+    },
+    {
+      "id": "loss-ch15-rebecca",
+      "chapter_id": "ch15",
+      "turn": 11,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "cause_zh": "第15章 retry-06 Turn11敌方阶段，Rebecca 在(3,2) HP17→7→0 被敌击破；死亡对白“Forgive me... Brother.”。此前 HP7 已在同一敌阶段被攻击一次；因本章正式时间魔法5/5已用尽，无法回档，作为永久损失继续推进。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "第15章 retry-06 失败尝试中的阵亡；用户授权“如果时间魔法用尽，就从这一章的开始重试”后，从第15章 Turn1 起点重开，故不计入当前重试线的最终永久损失，仅保留为失败尝试历史记录。",
+      "evidence": [
+        "saves/states/ch15_37_t12_retry6.sav",
+        "saves/states/ch15_36_t11_retry6_mid.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch15-retry-06",
+      "attempt_outcome": "failed_game_over",
+      "voided_by_restart": "restart-ch15-01"
+    },
+    {
+      "id": "loss-ch15-eliwood",
+      "chapter_id": "ch15",
+      "turn": 13,
+      "phase": "enemy_phase",
+      "character_id": "eliwood",
+      "cause_zh": "第15章 retry-06 Turn13敌方阶段，Eliwood 在(2,4) HP9 被敌(2,3)HP10（原(3,0)HP10的Lahus）攻击至HP0；死亡对白“Mother... Father. Please... forgive me..”，flags0x05；触发 GAME OVER（领主阵亡）。因本章正式时间魔法5/5已用尽（全局18），没有第6次回档，不能继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "第15章 retry-06 失败尝试中的阵亡；用户授权“如果时间魔法用尽，就从这一章的开始重试”后，从第15章 Turn1 起点重开，故不计入当前重试线的最终永久损失，仅保留为失败尝试历史记录。",
+      "evidence": [
+        "screenshots/observations/ch15_retry6_t13_gameover@4x.png",
+        "saves/states/ch15_41_t13_gameover.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch15-retry-06",
+      "attempt_outcome": "failed_game_over",
+      "voided_by_restart": "restart-ch15-01"
+    }
+  ],
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。",
+  "chapter_restarts": [
+    {
+      "id": "restart-ch15-01",
+      "chapter_id": "ch15",
+      "attempt_index": 1,
+      "authorized_by_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试”",
+      "reason_zh": "第15章 retry-06 在 Turn13 敌方阶段 GAME OVER（Eliwood 阵亡）；正式时间魔法 5/5 已用尽，按用户新授权从本章开始重开。",
+      "from_timeline_id": "ch15-retry-06",
+      "new_timeline_id": "ch15-restart-01",
+      "from_checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "new_checkpoint": "saves/states/ch15_42_t1_restart1.sav",
+      "restart_turn": 1,
+      "started_at": "2026-12-20T11:25:44+08:00",
+      "formal_counted": false,
+      "formal_total_after": 18,
+      "formal_rule_note_zh": "本次为整章从 Turn1 起点重开，不是阵亡后中途回档；未增加正式时间魔法次数。ch15 used仍5/5、remaining=0；重试线中途不再有正式回档可用。",
+      "failed_attempt_losses": [
+        {
+          "character_id": "florina",
+          "name_zh": "Florina",
+          "loss_id": "loss-ch15-florina"
+        },
+        {
+          "character_id": "rebecca",
+          "name_zh": "Rebecca",
+          "loss_id": "loss-ch15-rebecca"
+        },
+        {
+          "character_id": "eliwood",
+          "name_zh": "Eliwood",
+          "loss_id": "loss-ch15-eliwood"
+        }
+      ],
+      "evidence": [
+        "saves/states/ch15_42_t1_restart1.sav",
+        "saves/states/ch15_02_t1_player.sav",
+        "saves/states/ch15_41_t13_gameover.sav"
+      ],
+      "confidence": "high"
     }
   ]
 }

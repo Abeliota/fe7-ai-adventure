@@ -17,10 +17,26 @@
       ],
       "biography_zh": "费雷侯爵艾尔巴特之子，为寻找失踪的父亲踏上旅程；队伍的核心与压制点。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-06：Turn13敌方阶段HP9在(2,4)被敌(2,3)HP10击杀，触发GAME OVER；正式5/5用尽，永久损失。",
+      "status_note_zh": "第15章 restart-01 Turn1 起点：存活（从失败尝试 ch15-retry-06 重开重置）；Eliwood (3,3) HP18/18 EXP0 Lv1。",
       "ai_evaluation_zh": "低等级但必须保命；用细剑对骑兵/重甲特效创造补刀机会。",
       "development_zh": "还在成长期；与马库斯、罗文等老骑士的等级差明显，后续要让他多拿安全 EXP，不能只当移动的压制点。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 1,
+          "label_zh": "第15章 restart-01 Turn1起点（HP18/18，3,3，从失败尝试重开恢复）",
+          "hp": 18,
+          "max_hp": 18,
+          "level": 1,
+          "exp": 0,
+          "pos": [
+            3,
+            3
+          ],
+          "source": "mGBA实时游玩：载入第15章起始存档后只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T11:25:44+08:00"
+        },
         {
           "chapter_id": "ch15",
           "turn": 13,
@@ -432,7 +448,7 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-06 GAME OVER时：Lv10 HP27/31 EXP65，位于(4,5)。",
+      "status_note_zh": "第15章 restart-01 Turn1 起点：Lv9 HP30/30 EXP7，位于(1,4)，未行动。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
@@ -827,10 +843,26 @@
       ],
       "biography_zh": "费雷的年轻弓手；擅长两格安全输出，成长好但血薄。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-06：Turn11敌方阶段HP17→7→0在(3,2)阵亡（“Forgive me... Brother.”）；正式5/5用尽，无回档，永久损失。",
+      "status_note_zh": "第15章 restart-01 Turn1 起点：存活（从失败尝试 ch15-retry-06 重开重置）；Rebecca (1,1) HP17/17 EXP21 Lv1。",
       "ai_evaluation_zh": "低等级、需保护；Ch13 被疾追击阵亡后回档救回，靠 Rescue 才能活到通关。对高防 Boies 无输出，适合清弓/法/补刀。",
       "development_zh": "Lv1 EXP21；第14章要争取安全的两格攻击与补刀经验，不能再让她暴露在骑兵追击范围。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 1,
+          "label_zh": "第15章 restart-01 Turn1起点（HP17/17，1,1，从失败尝试重开恢复）",
+          "hp": 17,
+          "max_hp": 17,
+          "level": 1,
+          "exp": 21,
+          "pos": [
+            1,
+            1
+          ],
+          "source": "mGBA实时游玩：载入第15章起始存档后只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T11:25:44+08:00"
+        },
         {
           "chapter_id": "ch15",
           "turn": 11,
@@ -1217,7 +1249,7 @@
       ],
       "biography_zh": "奥斯迪亚的重甲骑士；本局 Lv9，高防御的前排。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-06 GAME OVER时：Lv10 HP28/29 EXP50，位于(3,3)。",
+      "status_note_zh": "第15章 restart-01 Turn1 起点：Lv9 HP28/28 EXP27，位于(4,3)，未行动。",
       "ai_evaluation_zh": "高等级重甲，适合卡位与吸收伤害；因 EXP 价值低，优先让低等级角色收头。",
       "development_zh": "第15章Turn1前出至(7,4)，敌方阶段遭Lahus Javelin攻击无伤（DMG0），反击命中13使Lahus HP22→9，EXP27→35。",
       "snapshots": [
@@ -1369,7 +1401,7 @@
       ],
       "biography_zh": "琳篇加入的修女，性格活泼；治疗是队伍的命脉。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-06 GAME OVER时：Lv2 HP5/18 EXP50，位于(0,6)。",
+      "status_note_zh": "第15章 restart-01 Turn1 起点：Lv1 HP17/17 EXP82，位于(2,5)，未行动。",
       "ai_evaluation_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
       "development_zh": "Lv1 HP8/17 EXP71；Turn13旧线HP8阵亡→正式回档；重排使用Vulnerary自疗HP8→17，扛弓手一击后HP8进入Turn14。已三次/四次治疗队友（累计EXP）。",
       "snapshots": [
@@ -1839,7 +1871,7 @@
       ],
       "biography_zh": "琳篇早期加入的战士；忠厚可靠，斧系输出。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-06 GAME OVER时：Lv8 HP27/33 EXP3，位于(3,5)；Turn13 Steel axe击杀(3,4)并升Lv8。",
+      "status_note_zh": "第15章 restart-01 Turn1 起点：Lv7 HP32/32 EXP20，位于(3,4)，未行动。",
       "ai_evaluation_zh": "Lv6，高 HP；Ch12 收掉最后的铁弓敌人，Ch13 多次清杂；是队伍稳定前排。",
       "development_zh": "Lv7 HP24/32 EXP11；已从Lv6升到Lv7（HP上限+1到32），是东侧近战主力。",
       "snapshots": [
@@ -1992,7 +2024,7 @@
       ],
       "biography_zh": "盗贼，琳篇加入；艾利乌德篇中由他负责侦察、开锁与说得。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-06 GAME OVER时：Lv3 HP18/18 EXP78，位于(0,4)，携带Guy。",
+      "status_note_zh": "第15章 restart-01 Turn1 起点：Lv3 HP18/18 EXP40，位于(4,4)，未行动。",
       "ai_evaluation_zh": "Ch13 T17 在(16,6) Talk 说得疾，是本章关键外交手；Lv3 但适合收尾与探索。",
       "development_zh": "保留给说得/开锁；不要让他顶骑兵。",
       "snapshots": [
@@ -2277,10 +2309,26 @@
       ],
       "biography_zh": "伊利耶的见习天马骑士；怕生但飞行机动无可替代。",
       "current_status": "standby",
-      "status_note_zh": "第15章 retry-06：Turn9敌方阶段HP3在(4,5)被击破HP0；正式时间魔法5/5用尽，无法回档，永久阵亡（permanent loss）。",
+      "status_note_zh": "第15章 restart-01 Turn1 起点：存活（从失败尝试 ch15-retry-06 重开重置）；Florina (4,5) HP17/17 Lv1。",
       "ai_evaluation_zh": "Ch9 背着肯特飞回安全区；多次在 Fort 回血。",
       "development_zh": "以前是“脆皮”，但学会用机动与地形保护她。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 1,
+          "label_zh": "第15章 restart-01 Turn1起点（HP17/17，4,5，从失败尝试重开恢复）",
+          "hp": 17,
+          "max_hp": 17,
+          "level": 1,
+          "exp": 0,
+          "pos": [
+            4,
+            5
+          ],
+          "source": "mGBA实时游玩：载入第15章起始存档后只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T11:25:44+08:00"
+        },
         {
           "chapter_id": "ch15",
           "turn": 9,

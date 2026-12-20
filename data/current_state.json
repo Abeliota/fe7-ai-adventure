@@ -1,25 +1,38 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T110726-ch15gameover",
-  "updated_at": "2026-12-20T11:07:26+08:00",
-  "observed_at": "2026-12-20T11:07:26+08:00",
-  "mode": "unknown",
-  "status_label": "GAME OVER · 第15章 retry-06 在 Turn13 敌方阶段失败：Eliwood HP9→0阵亡；正式时间魔法5/5用尽，未再回档；永久损失 Florina、Rebecca、Eliwood；蓝方存活9",
+  "id": "state-2026-12-20T112544-ch15restart1t1",
+  "updated_at": "2026-12-20T11:25:44+08:00",
+  "observed_at": "2026-12-20T11:25:44+08:00",
+  "mode": "paused",
+  "status_label": "游玩中 · 第15章 restart-01 Turn1 起点（用户授权：时间魔法用尽→从本章开始重试；蓝方11、绿方5全员存活；Lyn满23、Florina17；敌19；正式5/5仍用尽）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch15",
   "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 13,
-  "phase": "game_over",
+  "turn": 1,
+  "phase": "player_phase_start",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "retry-06 Turn13：Serra2,4→0,6 Wait；Oswin3,3 Javelin攻击(3,4)HP22未命中（EXP49→50）；Eliwood2,3→2,4 Rapier命中(3,4)HP22→12（HP18→9，EXP11→22）；Lowen5,7→4,5 Javelin未命中（EXP64→65）；Dorcas4,7→3,5 Steel axe击杀(3,4)HP12并升Lv8 HP27/33 EXP72→3；Hector1,1 Wolf Beil击杀(1,0)HP22（EXP61→96）；Bartre4,1→3,1 Iron axe打(3,0)HP22→10（HP22 EXP20→30）；Matthew1,3带Guy→0,4 Wait。End Turn敌方阶段：敌(3,0)HP10移动至(2,3)攻击(2,4)HP9的Eliwood→HP0阵亡（死亡对白“Mother... Father. Please... forgive me..”，flags0x05），**GAME OVER**。第15章正式时间魔法5/5用尽（全局18），无第6次回档；Eliwood记永久损失loss-ch15-eliwood。最终永久损失：Florina、Rebecca、Eliwood；蓝方存活9人：Marcus、Lowen、Bartre、Hector、Oswin、Serra、Guy、Dorcas、Matthew；Lyn HP3、槽12 22/23、槽13 22/22、槽15 23/23存活；敌12只读。",
-  "recovery_point": "saves/states/ch15_40_t13_retry6_mid.sav",
-  "recovery_point_description": "⚠️GAME OVER。这是Turn13中途检查点（2026-12-20 10:59左右，Eliwood尚未阵亡）；第15章正式时间魔法5/5已用尽、全局18，规则禁止再用第6次回档，故仅作过程证据，不用于重试。GAME OVER状态存于 saves/states/ch15_41_t13_gameover.sav。",
-  "previous_stable_checkpoint": "saves/states/ch15_39_t13_retry6.sav",
+  "progress_zh": "第15章 retry-06 在Turn13 GAME OVER（Eliwood HP9被(2,3)HP10击杀；Florina、Rebecca、Eliwood为失败尝试损失）且正式时间魔法5/5用尽。用户明确授权“如果时间魔法用尽，就从这一章的开始重试”；已读取第15章起始存档 ch15_02_t1_player.sav，从Turn1玩家回合重开新重试线 ch15-restart-01，并保存新起点 ch15_42_t1_restart1.sav。当前Turn1起点：蓝方11全员存活——Eliwood(3,3) HP18 EXP0、Marcus(0,5) HP33 EXP20、Lowen(1,4) Lv9 HP30/30 EXP7、Rebecca(1,1) HP17 EXP21、Bartre(2,2) HP30 EXP86、Hector(1,3) HP20 EXP89、Oswin(4,3) Lv9 HP28/28 EXP27、Serra(2,5) Lv1 HP17/17 EXP82、Guy(2,4) HP22 EXP45、Dorcas(3,4) Lv7 HP32/32 EXP20、Matthew(4,4) HP18 EXP40；绿方5全存活：Lyn(21,14) HP23/23、Florina(4,5) HP17/17、槽12(19,15) 23/23、槽13(20,14) 22/22、槽15(22,13) 23/23；敌只读19。正式时间魔法仍 used5/5（全局18）未重置；本章中途无回档可用，若再阵亡按用户规则只能再从本章开始重试。",
+  "recovery_point": "saves/states/ch15_42_t1_restart1.sav",
+  "recovery_point_description": "第15章 restart-01 Turn1 起点（2026-12-20 11:25 从ch15_02_t1_player.sav重开；用户授权：时间魔法用尽→从本章开始重试；蓝方11全员存活；绿方5全存活Lyn23/Florina17；敌19只读；正式5/5仍用尽未重置）。",
+  "previous_stable_checkpoint": "saves/states/ch15_02_t1_player.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
+    {
+      "character_id": "eliwood",
+      "name_zh": "艾利乌德",
+      "pos": [
+        3,
+        3
+      ],
+      "hp": 18,
+      "max_hp": 18,
+      "level": 1,
+      "exp": 0,
+      "acted": false
+    },
     {
       "character_id": "marcus",
       "name_zh": "马库斯",
@@ -37,26 +50,39 @@
       "character_id": "lowen",
       "name_zh": "罗文",
       "pos": [
-        4,
-        5
+        1,
+        4
       ],
-      "hp": 27,
-      "max_hp": 31,
-      "level": 10,
-      "exp": 65,
+      "hp": 30,
+      "max_hp": 30,
+      "level": 9,
+      "exp": 7,
+      "acted": false
+    },
+    {
+      "character_id": "rebecca",
+      "name_zh": "蕾贝卡",
+      "pos": [
+        1,
+        1
+      ],
+      "hp": 17,
+      "max_hp": 17,
+      "level": 1,
+      "exp": 21,
       "acted": false
     },
     {
       "character_id": "bartre",
       "name_zh": "巴特尔",
       "pos": [
-        3,
-        1
+        2,
+        2
       ],
-      "hp": 22,
-      "max_hp": 31,
-      "level": 4,
-      "exp": 30,
+      "hp": 30,
+      "max_hp": 30,
+      "level": 3,
+      "exp": 86,
       "acted": false
     },
     {
@@ -64,83 +90,81 @@
       "name_zh": "赫克托尔",
       "pos": [
         1,
-        1
+        3
       ],
       "hp": 20,
-      "max_hp": 21,
-      "level": 3,
-      "exp": 96,
+      "max_hp": 20,
+      "level": 2,
+      "exp": 89,
       "acted": false
     },
     {
       "character_id": "oswin",
       "name_zh": "奥森",
       "pos": [
-        3,
+        4,
         3
       ],
       "hp": 28,
-      "max_hp": 29,
-      "level": 10,
-      "exp": 50,
+      "max_hp": 28,
+      "level": 9,
+      "exp": 27,
       "acted": false
     },
     {
       "character_id": "serra",
       "name_zh": "塞拉",
       "pos": [
-        0,
-        6
+        2,
+        5
       ],
-      "hp": 5,
-      "max_hp": 18,
-      "level": 2,
-      "exp": 50,
+      "hp": 17,
+      "max_hp": 17,
+      "level": 1,
+      "exp": 82,
       "acted": false
     },
     {
       "character_id": "guy",
       "name_zh": "疾",
       "pos": [
-        0,
+        2,
         4
       ],
-      "hp": 4,
+      "hp": 22,
       "max_hp": 22,
       "level": 4,
-      "exp": 88,
-      "acted": false,
-      "rescued_by": "matthew"
+      "exp": 45,
+      "acted": false
     },
     {
       "character_id": "dorcas",
       "name_zh": "多尔克斯",
       "pos": [
         3,
-        5
+        4
       ],
-      "hp": 27,
-      "max_hp": 33,
-      "level": 8,
-      "exp": 3,
+      "hp": 32,
+      "max_hp": 32,
+      "level": 7,
+      "exp": 20,
       "acted": false
     },
     {
       "character_id": "matthew",
       "name_zh": "马修",
       "pos": [
-        0,
+        4,
         4
       ],
       "hp": 18,
       "max_hp": 18,
       "level": 3,
-      "exp": 78,
-      "acted": false,
-      "carrying": "guy"
+      "exp": 40,
+      "acted": false
     }
   ],
-  "enemies_remaining": 12,
+  "enemies_remaining": 19,
   "enemy_boss": null,
   "enemy_positions": [
     [
@@ -149,9 +173,9 @@
       31
     ],
     [
-      1,
-      12,
-      22
+      6,
+      15,
+      19
     ],
     [
       12,
@@ -159,9 +183,14 @@
       21
     ],
     [
+      14,
       2,
-      3,
-      10
+      22
+    ],
+    [
+      11,
+      6,
+      21
     ],
     [
       14,
@@ -174,9 +203,19 @@
       19
     ],
     [
-      7,
-      6,
-      19
+      12,
+      4,
+      17
+    ],
+    [
+      11,
+      16,
+      21
+    ],
+    [
+      10,
+      15,
+      22
     ],
     [
       13,
@@ -187,6 +226,26 @@
       17,
       6,
       22
+    ],
+    [
+      13,
+      10,
+      17
+    ],
+    [
+      23,
+      6,
+      22
+    ],
+    [
+      23,
+      7,
+      22
+    ],
+    [
+      5,
+      14,
+      19
     ],
     [
       11,
@@ -205,30 +264,30 @@
     ]
   ],
   "next_actions_zh": [
-    "GAME OVER：第15章 retry-06 失败；正式时间魔法5/5已用尽，不可再用第6次回档。",
-    "等待用户决定是否授权新的挑战/新局（不得擅自突破时间魔法限制）。",
-    "保留GAME OVER截图、存档、period/事件与永久损失记录。"
+    "从 ch15_42_t1_restart1.sav 恢复（第15章 restart-01 Turn1起点；全员11+绿方5存活；正式5/5用尽）",
+    "重新规划第15章保守路线：优先保证Lyn与全员存活，逐步向Seize gate推进；避免再陷入Turn13绝境。",
+    "不要在本重试线中途回档（正式5/5用尽）；若阵亡，按用户规则再次从本章开始重试。"
   ],
   "uncertainties": [
-    "GAME OVER：Turn13敌方阶段 Eliwood HP9在(2,4)被敌(2,3)HP10击杀（“Mother... Father. Please... forgive me..”，flags0x05）。",
-    "第15章正式时间魔法5/5用尽（全局18），未使用第6次回档。永久损失 Florina、Rebecca、Eliwood；蓝方9人存活；GAME OVER存档ch15_41_t13_gameover.sav。"
+    "用户授权重试：第15章 retry-06 在Turn13 GAME OVER且正式5/5用尽后，读取Turn1起点 ch15_02_t1_player.sav 重开 ch15-restart-01；蓝方11全员存活，绿方5全存活，敌19只读。",
+    "正式时间魔法未重置：ch15 used5/5、remaining0、全局18；本章中途无正式回档可用；若再阵亡，按用户规则再从本章开始重试。失败尝试的Florina/Rebecca/Eliwood损失保留为历史记录，不计本线最终损失。"
   ],
   "evidence": [
-    "saves/states/ch15_41_t13_gameover.sav",
-    "saves/states/ch15_40_t13_retry6_mid.sav",
-    "screenshots/observations/ch15_retry6_t13_gameover@4x.png"
+    "saves/states/ch15_42_t1_restart1.sav",
+    "saves/states/ch15_02_t1_player.sav",
+    "saves/states/ch15_41_t13_gameover.sav"
   ],
   "notes": [
-    "2026-12-20 上午：第15章retry-06 在Turn13敌方阶段GAME OVER（Eliwood HP9被(2,3)HP10击杀）；正式5/5用尽未再回档；永久损失 Florina、Rebecca、Eliwood；蓝方存活9；Lyn3；敌12只读。GAME OVER证据ch15_41_t13_gameover.sav。",
-    "第14章已cleared；第15章失败（missed）；未改ROM、未用金手指。"
+    "2026-12-20 上午：用户授权“如果时间魔法用尽，就从这一章的开始重试”。第15章retry-06 GAME OVER后，从Turn1起点重开 ch15-restart-01；新起点ch15_42_t1_restart1.sav；蓝方11、绿方5全员存活（Lyn23、Florina17）；敌19；正式5/5仍未重置；旧失败尝试损失Florina/Rebecca/Eliwood保留为历史，不计本线最终损失。",
+    "第14章已cleared；第15章重新进行中；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "5f9091b12d74ea2d7fb936d9796a6e864a072dab0af7f36c70f1b222b5ff8149",
-  "enemy_scanned_count": 12,
-  "enemy_inferred_remaining": 12,
+  "recovery_point_sha256": "d529dcf25a8eb0bc49f7c8b8316aadb9ff4697d28f58513ace71cc453a43fb78",
+  "enemy_scanned_count": 19,
+  "enemy_inferred_remaining": 19,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "GAME OVER时只读红方12名；HUD Left未确认。",
-  "recovery_timeline_id": "ch15-retry-06",
-  "timeline_id": "ch15-retry-06",
+  "enemy_count_note_zh": "第15章 restart-01 Turn1起点只读红方19名；HUD Left未确认。",
+  "recovery_timeline_id": "ch15-restart-01",
+  "timeline_id": "ch15-restart-01",
   "green_allies": {
     "lyn": {
       "slot": 11,
@@ -236,7 +295,7 @@
         21,
         14
       ],
-      "hp": 3,
+      "hp": 23,
       "max_hp": 23
     },
     "others": [
@@ -246,7 +305,7 @@
           19,
           15
         ],
-        "hp": 22,
+        "hp": 23,
         "max_hp": 23
       },
       {
@@ -265,9 +324,8 @@
           4,
           5
         ],
-        "hp": 0,
-        "max_hp": 18,
-        "status": "dead_permanent_loss"
+        "hp": 17,
+        "max_hp": 17
       },
       {
         "slot": 15,
@@ -280,10 +338,12 @@
       }
     ]
   },
-  "green_ally_note_zh": "Lyn HP3、槽12 22/23、槽13 22/22、槽15 23/23存活；Florina槽14 HP0永久损失。GAME OVER后状态。",
-  "permanent_losses": [
+  "green_ally_note_zh": "重试线 Turn1起点：Lyn HP23/23满、Florina HP17/17满、槽12 23/23、槽13 22/22、槽15 23/23均存活！",
+  "permanent_losses": [],
+  "failed_attempt_permanent_losses": [
     "florina",
     "rebecca",
     "eliwood"
-  ]
+  ],
+  "restart_of": "ch15-retry-06"
 }

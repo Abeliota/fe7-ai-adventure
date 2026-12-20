@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-20T07:40:59+08:00",
+  "updated_at": "2026-12-20T11:25:44+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -354,6 +354,22 @@
       "confidence": "high",
       "ended_at": "2026-12-20T11:07:26+08:00",
       "outcome_zh": "GAME OVER（Turn13敌方阶段 Eliwood HP9被(2,3)HP10敌击杀）；正式时间魔法5/5用尽，未再回档。"
+    },
+    {
+      "id": "ch15-restart-01",
+      "chapter_id": "ch15",
+      "label_zh": "第15章 重试线 restart-01（用户授权：时间魔法用尽→从本章开始重试；Turn1起点）",
+      "status": "active",
+      "parent_id": "ch15-retry-06",
+      "trigger_event_id": "ev-ch15-30",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
+      "started_at": "2026-12-20T11:25:44+08:00",
+      "summary_zh": "第15章 retry-06 因正式时间魔法5/5用尽且Turn13 GAME OVER告终；用户指示“如果时间魔法用尽，就从这一章的开始重试”，于是读取第15章 Turn1 起点 ch15_02_t1_player.sav 重开 ch15-restart-01。当前Turn1起点：蓝方11全员存活（Eliwood HP18、Lowen Lv9 HP30 EXP7、Oswin Lv9 HP28 EXP27、Serra Lv1 HP17 EXP82、Dorcas Lv7 HP32 EXP20、Matthew HP18 EXP40）；绿方5人全存活（Lyn HP23/23、Florina HP17/17、槽12 23/23、槽13 22/22、槽15 23/23）；敌19只读；正式时间魔法仍5/5用尽（未重置，不增加可用回档）。失败尝试的Florina/Rebecca/Eliwood损失仅保留为历史记录。",
+      "source": "用户授权 + 载入第15章起始存档 + mGBA只读单位/敌槽扫描",
+      "confidence": "high",
+      "restart_of": "ch15-retry-06",
+      "formal_time_magic_available": 0
     }
   ]
 }

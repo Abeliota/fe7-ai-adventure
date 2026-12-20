@@ -451,18 +451,14 @@
     "kind": "main",
     "title_zh": "卡琳的贵妇人（暂译）",
     "title_en": "Noble Lady of Caelin",
-    "status": "missed",
+    "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 13,
+    "turns": 1,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
     "party_total": 11,
-    "permanent_losses": [
-      "florina",
-      "rebecca",
-      "eliwood"
-    ],
+    "permanent_losses": [],
     "formal_time_magic_used": 5,
     "formal_time_magic_limit": 5,
     "formal_ledger_note": "5/5（用尽）：Turn6 Lyn→Turn1；Turn3 Serra→Turn3中途；Turn3 Florina→Turn3中途；Turn5 Florina→Turn5起点；Turn5 Lowen→Turn4起点。全局18。",
@@ -475,7 +471,25 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章 retry-06 在 Turn13 敌方阶段 GAME OVER失败（正式5/5用尽，未再回档）。Turn13 Dorcas4,7→3,5 Steel axe击杀3,4并升Lv8 HP27/33 EXP3；Hector杀1,0 EXP96；Bartre3,1打3,0→10；Oswin/Lowen失手；Eliwood2,4 HP9被敌(2,3)HP10击杀（“Mother... Father. Please... forgive me..”）；永久损失 Florina、Rebecca、Eliwood；蓝方存活9；正式时间魔法全局18；GAME OVER证据 ch15_41_t13_gameover.sav。",
-    "number": "15"
+    "notes": "2026-12-20：第15章 retry-06 在Turn13 GAME OVER失败后，用户授权“如果时间魔法用尽，就从这一章的开始重试”；按此从Turn1起点ch15_02_t1_player.sav重开重试线ch15-restart-01，当前Turn1玩家回合，全员蓝方11+绿方5存活，敌19只读，正式5/5用尽未重置（不增加可用回档）。旧失败尝试损失Florina/Rebecca/Eliwood仅保留为历史记录，不计入本重试线最终损失。",
+    "number": "15",
+    "failed_attempt_losses": [
+      {
+        "timeline_id": "ch15-retry-06",
+        "loss_id": "loss-ch15-florina",
+        "character_id": "florina"
+      },
+      {
+        "timeline_id": "ch15-retry-06",
+        "loss_id": "loss-ch15-rebecca",
+        "character_id": "rebecca"
+      },
+      {
+        "timeline_id": "ch15-retry-06",
+        "loss_id": "loss-ch15-eliwood",
+        "character_id": "eliwood"
+      }
+    ],
+    "restart_count": 1
   }
 ]
