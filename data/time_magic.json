@@ -4,7 +4,7 @@
   "rule_zh": "正式时间魔法只计算“发现角色已阵亡后回档”；每章上限 5 次。预防性回退、菜单纠正、攻击落空后读回、侦察读档、模拟器崩溃恢复等均记为普通悔棋，不计正式。",
   "legacy_rule_note_zh": "序章–第7章属于旧规则时期，没有完整的正式时间魔法账本；相关读档只作历史记载，不强行折算为正式次数。",
   "limit_per_chapter": 5,
-  "formal_total": 16,
+  "formal_total": 17,
   "chapters_summary": [
     {
       "chapter_id": "ch08",
@@ -57,9 +57,9 @@
     },
     {
       "chapter_id": "ch15",
-      "used": 3,
+      "used": 4,
       "limit": 5,
-      "remaining": 2,
+      "remaining": 1,
       "closed": false
     }
   ],
@@ -394,6 +394,27 @@
       "confidence": "high",
       "note_zh": "角色（绿色飞马Florina）阵亡后正式回档，计入第15章第3次、全局第16次正式时间魔法；新时间线 ch15-retry-04。",
       "timeline_id": "ch15-retry-04"
+    },
+    {
+      "id": "tm-ch15-04",
+      "chapter_id": "ch15",
+      "turn": 5,
+      "phase": "enemy_phase",
+      "character_id": "florina",
+      "fate": "reloaded",
+      "cause_zh": "重排线4 Turn5敌方阶段：从Turn5起点Florina HP4/17（绿色槽14，4,5）遭敌攻击，出现死亡对白“I'm... I'm always such trouble...”，战后只读槽14 HP0/18阵亡。",
+      "checkpoint": "saves/states/ch15_21_t5_retry5.sav",
+      "replan_zh": "读回Turn5起点（与ch15_20_t5_retry4.sav同状态，HP4 Florina、Lowen9,10 HP14、全员11存活、敌17）。拟重排：优先让Serra接近/治疗Florina（需先腾出路径/相邻格）或击杀威胁她的敌人；Lowen撤到9,12并装备Iron sword；避免再次阵亡。",
+      "outcome_zh": "已回档到Turn5起点；尚未完成新的Turn5重排。",
+      "counted_formal": true,
+      "evidence": [
+        "screenshots/observations/ch15_retry4_t5_florina_death@4x.png",
+        "saves/states/ch15_21_t5_retry5.sav"
+      ],
+      "source": "实时游玩：mGBA 输入 + 死亡对白/截图 + 只读绿色槽14 HP0",
+      "confidence": "high",
+      "note_zh": "Florina再次阵亡（第15章第4次、全局第17次正式时间魔法）；新时间线 ch15-retry-05；本章仅剩1次正式时间魔法。",
+      "timeline_id": "ch15-retry-05"
     }
   ],
   "permanent_losses": [

@@ -459,9 +459,9 @@
     "survivors": null,
     "party_total": 11,
     "permanent_losses": [],
-    "formal_time_magic_used": 3,
+    "formal_time_magic_used": 4,
     "formal_time_magic_limit": 5,
-    "formal_ledger_note": "3/5：Turn6 Lyn阵亡→Turn1（tm-ch15-01）；Turn3 Serra阵亡→Turn3中途（tm-ch15-02）；Turn3 Florina阵亡→Turn3中途（tm-ch15-03）。",
+    "formal_ledger_note": "4/5：Turn6 Lyn→Turn1；Turn3 Serra→Turn3中途；Turn3 Florina→Turn3中途；Turn5 Florina HP4→Turn5起点。",
     "report_html": null,
     "report_md": null,
     "highlights": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章retry-04 Turn5起点 ch15_20_t5_retry4.sav。Turn4普通重载一次（无死亡，不计正式）；最终Lowen→9,10、Oswin→5,4 Iron lance击杀(5,5)HP7（EXP56→80）；敌方阶段Lowen HP14/30 EXP75；全员11、Lyn8、Florina4存活；敌17只读。Turn5：Lowen9,10 HP14 EXP75；Oswin5,4 EXP80；Dorcas3,6 HP25 EXP21；Eliwood3,3 HP18；Serra0,3 HP17；目标Seize gate；正式3/5，全局16。",
+    "notes": "2026-12-20：第15章retry-05 Turn5起点（正式4/5，全局17，仅剩1次）。Turn4完成：Lowen9,10 HP14 EXP75；Oswin5,4 EXP80；全员11存活；敌17。Turn5首次尝试Lowen退9,12 HP6 Lv10 EXP34，但Florina HP4被击杀→正式回档Turn5起点 ch15_21_t5_retry5.sav。下一步必须优先治疗/保护Florina（Serra需腾路接近）并接应HP14 Lowen，同时救Lyn/冲门。",
     "number": "15"
   }
 ]

@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T092824-ch15retry4t5",
-  "updated_at": "2026-12-20T09:28:24+08:00",
-  "observed_at": "2026-12-20T09:28:24+08:00",
+  "id": "state-2026-12-20T093655-ch15retry5t5start",
+  "updated_at": "2026-12-20T09:36:55+08:00",
+  "observed_at": "2026-12-20T09:36:55+08:00",
   "mode": "paused",
-  "status_label": "游玩中 · 第15章重排线4 Turn5 起点（Lowen9,10 HP14 EXP75；Oswin5,4 EXP80；Lyn HP8、Florina HP4存活；全员11存活；敌17；正式3/5，全局16）",
+  "status_label": "游玩中 · 第15章重排线5 Turn5 起点（Florina HP4阵亡→正式回档；正式4/5仅剩1次；Lowen9,10 HP14 EXP75；Lyn8/Florina4存活；全员11存活；敌17）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch15",
@@ -13,10 +13,10 @@
   "turn": 5,
   "phase": "player_phase_start",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "重排线4 Turn4：Lowen(4,9)→(9,10)并Wait；先试Oswin Javelin/Eliwood近战均未命中（Eliwood曾HP9），故普通重载Turn4起点 ch15_18_t4_retry4.sav（无角色阵亡，不计正式时间魔法）重排；最终Oswin(4,4)→(5,4)以Iron lance击杀(5,5)HP7 Lahus（伤害14，EXP56→80，HP28/28），其余未动；End Turn。敌方阶段：Lowen在(9,10)连续受击/反击，HP30→27→24→14；EXP47→56→65→75；全员11存活；绿色Lyn HP8/23、Florina HP4/17存活；槽12 22/24、槽13 22/22、槽15 23/23。敌只读16→17（(15,2)20、(15,4)22、(7,0)22等出现/补充；HUD未确认）。Turn5起点：Eliwood(3,3)HP18 EXP0；Marcus(0,5)HP33；Lowen(9,10)HP14/30 EXP75；Rebecca(1,1)；Bartre(2,2)；Hector(1,3)；Oswin(5,4)HP28/28 EXP80；Serra(0,3)HP17；Guy(2,4)；Dorcas(3,6)HP25/32 EXP21；Matthew(3,5)；全员可行动；目标Seize gate/救Lyn/Florina。",
-  "recovery_point": "saves/states/ch15_20_t5_retry4.sav",
-  "recovery_point_description": "第15章重排线4 Turn5 起点（2026-12-20 09:28:06；全员11存活；Lowen9,10 HP14/30 EXP75；Oswin5,4 HP28/28 EXP80；Dorcas3,6 HP25/32 EXP21；Serra0,3 HP17；Lyn HP8、Florina HP4存活；敌17只读；正式3/5）。",
-  "previous_stable_checkpoint": "saves/states/ch15_19_t4_retry4_mid.sav",
+  "progress_zh": "Turn5第一次重排：Lowen装备Iron sword，从(9,10)撤到(9,12)并Wait；End Turn后Lowen连续受击HP14→10→6，升级Lv10 EXP6→34并存活；随后Florina（槽14，4,5，HP4/17）被敌击杀至HP0/18，死亡对白“I'm... I'm always such trouble...”（截图ch15_retry4_t5_florina_death）。正式回档Turn5起点 ch15_21_t5_retry5.sav（与ch15_20_t5_retry4.sav同状态）；第15章第4次、全局第17次正式时间魔法，本章仅剩1次；retry-04→superseded，新线retry-05。当前：全员11存活；Lowen9,10 HP14/30 EXP75；Oswin5,4 HP28 EXP80；Serra0,3 HP17；Lyn HP8、Florina HP4存活；敌17只读；Turn5可行动。下一步重排必须先让Serra接近/治疗Florina（需移动Guy/Matthew等腾路），或击杀威胁Florina的敌人，并接应Lowen HP14。",
+  "recovery_point": "saves/states/ch15_21_t5_retry5.sav",
+  "recovery_point_description": "第15章重排线5 Turn5 起点（2026-12-20 09:36:38；与ch15_20同状态：Lowen9,10 HP14/30 EXP75；Oswin5,4 EXP80；Lyn HP8、Florina HP4存活；全员11存活；敌17只读；正式4/5，全局17）。",
+  "previous_stable_checkpoint": "saves/states/ch15_20_t5_retry4.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -254,24 +254,24 @@
     ]
   ],
   "next_actions_zh": [
-    "从 ch15_20_t5_retry4.sav 恢复（Turn5；全员11可行动；Lowen HP14 EXP75在9,10；Lyn8、Florina4危急；敌17）",
-    "优先给Lowen治疗/撤离或让Oswin等接应；Lowen已到9,10，可向东南/南侧敌人施压但HP14很危险。",
-    "尽快让Eliwood/Oswin等向城门推进；每回合读绿色槽11–15 HP；正式3/5（仅剩2次）。"
+    "从 ch15_21_t5_retry5.sav 恢复（Turn5起点；全员11可行动；Lowen HP14@9,10；Florina HP4@4,5；Lyn HP8；敌17；正式4/5）",
+    "必须优先保住Florina：移动Guy/Matthew等腾出路径，让Serra靠近(3,5)/(4,4)/(4,6)等格治疗她，或击杀威胁(7,3)/(9,4)的敌。",
+    "Lowen HP14不可再孤军南撤；考虑向队友靠拢/用Iron sword+地形，或让Oswin等接应。",
+    "正式时间魔法仅剩1次；任何角色再阵亡将用完本章5次，之后不能再回档。"
   ],
   "uncertainties": [
-    "Turn4普通重载：两次攻击未命中导致Eliwood HP9后，重载Turn4起点 ch15_18_t4_retry4.sav 撤销；无角色阵亡，不计正式时间魔法（仅重试同一回合）。",
-    "Turn4最终：Lowen→9,10；Oswin→5,4 Iron lance击杀(5,5)HP7（EXP56→80）；End Turn后Lowen HP14/30 EXP75；全员11存活；绿色Lyn HP8、Florina HP4存活；敌17只读。",
-    "Turn5起点有效恢复点：saves/states/ch15_20_t5_retry4.sav（sha515e45f0...）；ch15_19_t4_retry4_mid.sav为Turn4中途。"
+    "Turn5首次重排：Lowen→9,12 Iron sword；End Turn后Lowen HP14→10→6、升级Lv10 EXP34；Florina HP4被击杀（槽14 HP0/18）→正式回档。",
+    "当前Turn5起点与ch15_20同状态：Lowen9,10 HP14 EXP75；Florina4,5 HP4；Lyn21,14 HP8；全员11存活；敌17只读；正式4/5。",
+    "新线ch15-retry-05；有效恢复点ch15_21_t5_retry5.sav；ch15_20_t5_retry4.sav同状态可作备份；正式只剩1次。"
   ],
   "evidence": [
+    "saves/states/ch15_21_t5_retry5.sav",
     "saves/states/ch15_20_t5_retry4.sav",
-    "saves/states/ch15_18_t4_retry4.sav",
-    "saves/states/ch15_19_t4_retry4_mid.sav",
-    "screenshots/observations/ch15_retry4_t4_oswin_iron_forecast.png",
-    "screenshots/observations/ch15_retry4_t4_lowen_range.png"
+    "screenshots/observations/ch15_retry4_t5_florina_death@4x.png",
+    "screenshots/observations/ch15_retry4_t5_lowen_selected@4x.png"
   ],
   "notes": [
-    "2026-12-20 上午：第15章retry-04 Turn4完成：普通重载一次（无死亡不计正式）；Lowen9,10 HP14 EXP75；Oswin5,4击杀(5,5) EXP80；全员11、Lyn8、Florina4存活进入Turn5；敌17只读；检查点ch15_20_t5_retry4.sav；正式3/5（全局16）。",
+    "2026-12-20 上午：第15章retry-04 Turn5尝试Lowen退9,12（HP6 Lv10 EXP34）但Florina HP4阵亡→正式回档Turn5起点（第15章4/5，全局17）；新线retry-05；检查点ch15_21_t5_retry5.sav；全员11存活，Lyn8/Florina4，敌17。",
     "第14章已cleared；第15章进行中；未改ROM、未用金手指。"
   ],
   "recovery_point_sha256": "515e45f0c40fdb188e5e3579f32ba9d42984eb8cc6be784feb92fdceedbdd46b",
@@ -279,8 +279,8 @@
   "enemy_inferred_remaining": 17,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "Turn5起点只读红方17名（Turn4敌方阶段16→17，有增援/位置变化；HUD Left未确认）。",
-  "recovery_timeline_id": "ch15-retry-04",
-  "timeline_id": "ch15-retry-04",
+  "recovery_timeline_id": "ch15-retry-05",
+  "timeline_id": "ch15-retry-05",
   "green_allies": {
     "lyn": {
       "slot": 11,

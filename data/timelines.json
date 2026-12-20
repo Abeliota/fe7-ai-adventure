@@ -318,12 +318,25 @@
       "id": "ch15-retry-04",
       "chapter_id": "ch15",
       "label_zh": "第15章 重排线4（救Serra+Florina；真正Turn4起点；救Lyn/冲门）",
-      "status": "active",
+      "status": "superseded",
       "parent_id": "ch15-retry-03",
       "trigger_event_id": "tm-ch15-03",
       "rollback_turn": 3,
       "rollback_checkpoint": "saves/states/ch15_14_t3_retry2_mid.sav",
-      "summary_zh": "第15章 retry-04：Turn3重排救Serra/Florina；Turn4普通重载一次后Lowen→9,10、Oswin Iron lance击杀(5,5) EXP80；敌方阶段Lowen HP14 EXP75；全员11、Lyn8、Florina4存活进入Turn5；敌17只读；检查点ch15_20_t5_retry4.sav；正式3/5（全局16）。",
+      "summary_zh": "第15章 retry-04：Turn5尝试Lowen退9,12后Florina HP4阵亡→正式回档Turn5起点；由ch15-retry-05接续。",
+      "source": "实时游玩：正式回档与重排",
+      "confidence": "high"
+    },
+    {
+      "id": "ch15-retry-05",
+      "chapter_id": "ch15",
+      "label_zh": "第15章 重排线5（Turn5起点；优先治疗保护Florina/Lyn/冲门）",
+      "status": "active",
+      "parent_id": "ch15-retry-04",
+      "trigger_event_id": "tm-ch15-04",
+      "rollback_turn": 5,
+      "rollback_checkpoint": "saves/states/ch15_21_t5_retry5.sav",
+      "summary_zh": "第15章 retry-05：Turn5 Florina HP4阵亡→正式回档Turn5起点（与ch15_20同状态）。需重排：优先让Serra治疗/保护Florina，Lowen HP14撤离/接应；LynHP8；全员11存活；敌17；正式第15章4/5，全局17。",
       "source": "实时游玩：正式回档与重排",
       "confidence": "high"
     }
