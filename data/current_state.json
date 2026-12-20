@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T103310-ch15retry6t10",
-  "updated_at": "2026-12-20T10:33:10+08:00",
-  "observed_at": "2026-12-20T10:33:10+08:00",
+  "id": "state-2026-12-20T104026-ch15retry6t11",
+  "updated_at": "2026-12-20T10:40:26+08:00",
+  "observed_at": "2026-12-20T10:40:26+08:00",
   "mode": "paused",
-  "status_label": "游玩中 · 第15章 retry-06 Turn10 起点（⚠️Florina永久阵亡：正式回档5/5用尽；蓝方10人存活；Lyn HP3；敌15；Lowen Lv10 HP27 EXP39；Dorcas HP14需练）",
+  "status_label": "游玩中 · 第15章 retry-06 Turn11 起点（Florina永久损失；蓝方10存活；Lyn3；Lowen EXP64；Oswin Lv10 EXP41；Dorcas HP27；敌14；顶部3敌逼近Rebecca）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch15",
   "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 10,
+  "turn": 11,
   "phase": "player_phase_start",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "retry-06 Turn9：Oswin(5,4) Iron lance击杀(5,5)HP14 Lahus并升级Lv10 HP28/29 EXP8→16；Dorcas5,7→4,7 Steel axe打(4,6)HP18→3（HP23→14，EXP63→72）；Lowen4,9→5,7 Javelin击杀(4,6)HP3（EXP14→39）；其余待命。End Turn敌方阶段：绿色Florina HP3/18在(4,5)被击破至HP0（“I'm... I'm always such trouble...”，槽14 HP0/18）；第15章正式时间魔法5/5用尽，无回档次数，记为永久损失；蓝方10人仍存活，Lyn HP3/23存活；槽12 22/23、槽13 22/22、槽15 23/23均存活。Turn10起点：敌只读15，含新近(5,5)3、(6,4)3等；Lowen5,7 HP27/31 Lv10 EXP39；Oswin5,4 HP28/29 Lv10 EXP16；Dorcas4,7 HP14/32 EXP72；Serra1,4 HP16/18 EXP27；Matthew3,4 HP18 EXP78；目标Seize gate；正式5/5用尽。",
-  "recovery_point": "saves/states/ch15_33_t10_retry6.sav",
-  "recovery_point_description": "第15章重排线6 Turn10 起点（2026-12-20 10:32:28；蓝方10人存活；Lyn HP3；Florina HP0永久损失；Lowen5,7 Lv10 HP27/31 EXP39；Oswin5,4 Lv10 HP28/29 EXP16；Dorcas4,7 HP14/32 EXP72；Serra1,4 HP16/18 EXP27；Matthew3,4 EXP78；敌15只读；正式5/5用尽）。",
-  "previous_stable_checkpoint": "saves/states/ch15_32_t9_retry6_mid.sav",
+  "progress_zh": "retry-06 Turn10：Lowen5,7 Javelin击杀(5,5)HP3 Lahus（EXP39→64）；Oswin5,4 Iron lance击杀(6,4)HP3 Lahus（EXP16→41）；Serra1,4→3,7，Heal Dorcas HP14→27（EXP27→38）；其余待命。End Turn敌方阶段：敌方Lahus攻击Rebecca（HP17→17，未受伤；EXP21→23）；蓝方10人、Lyn HP3、槽12 22/23、槽13 22/22、槽15 23/23均存活；Florina HP0永久损失；敌只读15→14。敌(0,1)22、(1,0)22、(3,0)22逼近左上Rebecca/Bartre/Hector；HUD未确认。Turn11起点：全员蓝方10可行动；Lowen5,7 HP27 EXP64；Oswin5,4 Lv10 HP28 EXP41；Dorcas4,7 HP27 EXP72；Serra3,7 HP16 EXP38；Rebecca1,1 HP17 EXP23；目标Seize gate；正式5/5用尽。",
+  "recovery_point": "saves/states/ch15_35_t11_retry6.sav",
+  "recovery_point_description": "第15章重排线6 Turn11 起点（2026-12-20 10:40:08；蓝方10人存活；Lyn HP3；Florina HP0永久损失；Lowen5,7 HP27/31 EXP64；Oswin5,4 Lv10 HP28/29 EXP41；Dorcas4,7 HP27/32 EXP72；Serra3,7 HP16/18 EXP38；Rebecca1,1 HP17 EXP23；Matthew3,4 EXP78；敌14只读；正式5/5用尽）。",
+  "previous_stable_checkpoint": "saves/states/ch15_34_t10_retry6_mid.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -56,7 +56,7 @@
       "hp": 27,
       "max_hp": 31,
       "level": 10,
-      "exp": 39,
+      "exp": 64,
       "acted": false
     },
     {
@@ -69,7 +69,7 @@
       "hp": 17,
       "max_hp": 17,
       "level": 1,
-      "exp": 21,
+      "exp": 23,
       "acted": false
     },
     {
@@ -108,20 +108,20 @@
       "hp": 28,
       "max_hp": 29,
       "level": 10,
-      "exp": 16,
+      "exp": 41,
       "acted": false
     },
     {
       "character_id": "serra",
       "name_zh": "塞拉",
       "pos": [
-        1,
-        4
+        3,
+        7
       ],
       "hp": 16,
       "max_hp": 18,
       "level": 2,
-      "exp": 27,
+      "exp": 38,
       "acted": false
     },
     {
@@ -144,7 +144,7 @@
         4,
         7
       ],
-      "hp": 14,
+      "hp": 27,
       "max_hp": 32,
       "level": 7,
       "exp": 72,
@@ -164,7 +164,7 @@
       "acted": false
     }
   ],
-  "enemies_remaining": 15,
+  "enemies_remaining": 14,
   "enemy_boss": null,
   "enemy_positions": [
     [
@@ -173,8 +173,8 @@
       31
     ],
     [
-      10,
-      15,
+      12,
+      14,
       22
     ],
     [
@@ -183,12 +183,12 @@
       21
     ],
     [
-      1,
       0,
+      1,
       22
     ],
     [
-      3,
+      1,
       0,
       22
     ],
@@ -203,9 +203,14 @@
       19
     ],
     [
+      3,
+      0,
+      22
+    ],
+    [
       15,
       4,
-      7
+      11
     ],
     [
       13,
@@ -216,16 +221,6 @@
       17,
       6,
       22
-    ],
-    [
-      6,
-      4,
-      3
-    ],
-    [
-      5,
-      5,
-      3
     ],
     [
       11,
@@ -244,29 +239,28 @@
     ]
   ],
   "next_actions_zh": [
-    "从 ch15_33_t10_retry6.sav 恢复（Turn10；蓝方10人存活；Florina永久阵亡；Lyn3；敌15；正式5/5用尽）",
-    "优先处理新出现的(5,5)3、(6,4)3等近敌；Dorcas HP14需Serra治疗/后撤；Lowen5,7 HP27 EXP39、Oswin5,4 Lv10 HP28 EXP16。",
-    "不要再用正式回档（已5/5）；任何蓝方再阵亡将成永久损失或GAME OVER。",
-    "目标仍是Seize gate；继续保守推进，保Lyn与剩余同伴。"
+    "从 ch15_35_t11_retry6.sav 恢复（Turn11；蓝方10可行动；Lyn3；Florina永久阵亡；敌14；正式5/5用尽）",
+    "优先处理左上逼近的(0,1)22、(1,0)22、(3,0)22——保护Rebecca(HP17)与Bartre/Hector；不要让其阵亡。",
+    "Lowen HP27 EXP64、Oswin Lv10 EXP41、Dorcas HP27 EXP72、Serra HP16@3,7可稳步推进；目标Seize gate。",
+    "继续零阵亡（蓝方）；Lyn HP3仍须关注。"
   ],
   "uncertainties": [
-    "Turn9：Oswin击杀5,5升Lv10 HP28/29 EXP16；Dorcas4,7打4,6→3 HP14 EXP72；Lowen5,7击杀4,6 EXP39；End Turn后Florina HP3被击破HP0——正式5/5用尽，永久损失。",
-    "Turn10起点：蓝方10人存活；Lyn HP3；敌15只读（含(5,5)3、(6,4)3等新敌人）；Dorcas HP14需保护/治疗。"
+    "Turn10：Lowen击杀5,5 EXP64；Oswin击杀6,4 EXP41；Serra3,7 Heal Dorcas HP14→27 EXP38；End Turn后Rebecca遭Lahus攻击但HP17不变、EXP23；蓝方10、Lyn3、其他绿方存活；Florina已永久阵亡；敌15→14。",
+    "Turn11起点：敌(0,1)22、(1,0)22、(3,0)22逼近左上Rebecca/Bartre/Hector；Lowen HP27 EXP64、Oswin Lv10 HP28 EXP41、Dorcas HP27 EXP72；正式5/5用尽。"
   ],
   "evidence": [
-    "saves/states/ch15_33_t10_retry6.sav",
-    "saves/states/ch15_32_t9_retry6_mid.sav",
-    "screenshots/observations/ch15_retry6_t9_florina_death@4x.png"
+    "saves/states/ch15_35_t11_retry6.sav",
+    "saves/states/ch15_34_t10_retry6_mid.sav"
   ],
   "notes": [
-    "2026-12-20 上午：第15章retry-06 Turn9完成，Florina HP3在4,5被击破HP0→永久损失（正式5/5用尽，无回档次数）；蓝方10人存活、Lyn3；Oswin Lv10 HP28 EXP16；Lowen5,7 HP27 EXP39；Dorcas4,7 HP14 EXP72；敌15；Turn10起点ch15_33_t10_retry6.sav。",
+    "2026-12-20 上午：第15章retry-06 Turn10完成：Lowen击杀5,5 EXP64；Oswin击杀6,4 EXP41；Serra Heal Dorcas至27 EXP38；Rebecca受击无伤EXP23；蓝方10、Lyn3存活；Florina永久损失；敌14；Turn11起点ch15_35_t11_retry6.sav。",
     "第14章已cleared；第15章进行中；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "1ed35ed1eece9514745f300311af8d737cb8ce8eada6132bec2c8e6ed6d31f96",
-  "enemy_scanned_count": 15,
-  "enemy_inferred_remaining": 15,
+  "recovery_point_sha256": "621876a1b56c5d53d93cd73d00d8c2a85d4bbeb4f72210206ba308d304f4ec7a",
+  "enemy_scanned_count": 14,
+  "enemy_inferred_remaining": 14,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Turn10起点只读红方15名；含新出现(5,5)3、(6,4)3等；HUD Left未确认。",
+  "enemy_count_note_zh": "Turn11起点只读红方14名；含(0,1)22、(1,0)22、(3,0)22等逼近左上；HUD Left未确认。",
   "recovery_timeline_id": "ch15-retry-06",
   "timeline_id": "ch15-retry-06",
   "green_allies": {
@@ -320,7 +314,7 @@
       }
     ]
   },
-  "green_ally_note_zh": "⚠️Florina槽14 HP0/18 永久阵亡（正式5/5用尽，无回档）；Lyn槽11 HP3/23存活；槽12 22/23、槽13 22/22、槽15 23/23。",
+  "green_ally_note_zh": "Florina槽14 HP0永久损失；Lyn槽11 HP3/23存活；槽12 22/23、槽13 22/22、槽15 23/23。",
   "permanent_losses": [
     "florina"
   ]

@@ -453,7 +453,7 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 10,
+    "turns": 11,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -473,7 +473,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章retry-06 Turn10起点ch15_33_t10_retry6.sav（正式5/5用尽，永久损失1：Florina）。Turn9 Oswin Iron lance击杀5,5HP14升Lv10 HP28/29 EXP16；Dorcas4,7 Steel axe打4,6HP18→3（HP14 EXP72）；Lowen5,7 Javelin击杀4,6HP3（HP27 EXP39）；End Turn后Florina HP3在4,5被击破HP0，无回档次数→permanent_losses记录；蓝方10存活、Lyn HP3；敌15（(5,5)3、(6,4)3等新敌人）。",
+    "notes": "2026-12-20：第15章retry-06 Turn11起点ch15_35_t11_retry6.sav（Florina永久损失；正式5/5用尽）。Turn10 Lowen击杀5,5 EXP64；Oswin击杀6,4 EXP41；Serra Heal Dorcas至27 EXP38；Rebecca受击无伤EXP23；蓝方10、Lyn3；敌14（(0,1)22/(1,0)22/(3,0)22逼近）。",
     "number": "15"
   }
 ]
