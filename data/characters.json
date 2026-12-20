@@ -416,7 +416,7 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-06 Turn4起点：Lv9 HP30/30 EXP47，位于(4,9)，未行动；曾在retry-05 Turn5 HP14退9,12阵亡→用尽最后一次正式回档救回；此后不能再阵亡。",
+      "status_note_zh": "第15章 retry-06 Turn5 起点：Lv9 HP27/30 EXP56，位于(4,9)，未行动；Turn4留后方只受轻伤。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
@@ -1305,7 +1305,7 @@
       ],
       "biography_zh": "琳篇加入的修女，性格活泼；治疗是队伍的命脉。",
       "current_status": "active",
-      "status_note_zh": "第15章重排线3 Turn4 起点：Lv1 HP17/17 EXP82，位于(1,5)，未行动；曾于旧重排Turn3 HP17阵亡→正式回档，重排提前退到1,5后生还。",
+      "status_note_zh": "第15章 retry-06 Turn5 起点：Lv1 HP17/17 EXP93，位于(3,5)，未行动；Turn4 Heal Florina HP4→16。",
       "ai_evaluation_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
       "development_zh": "Lv1 HP8/17 EXP71；Turn13旧线HP8阵亡→正式回档；重排使用Vulnerary自疗HP8→17，扛弓手一击后HP8进入Turn14。已三次/四次治疗队友（累计EXP）。",
       "snapshots": [
@@ -1727,7 +1727,7 @@
       ],
       "biography_zh": "琳篇早期加入的战士；忠厚可靠，斧系输出。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-04 Turn4起点：Lv7 HP25/32 EXP21，位于(3,6)，未行动；Turn3攻击(4,6)Lahus未中并受伤7。",
+      "status_note_zh": "第15章 retry-06 Turn5 起点：Lv7 HP25/32 EXP50，位于(5,6)，未行动；Turn4 Steel axe击杀(5,5)HP7 Lahus。",
       "ai_evaluation_zh": "Lv6，高 HP；Ch12 收掉最后的铁弓敌人，Ch13 多次清杂；是队伍稳定前排。",
       "development_zh": "Lv7 HP24/32 EXP11；已从Lv6升到Lv7（HP上限+1到32），是东侧近战主力。",
       "snapshots": [
