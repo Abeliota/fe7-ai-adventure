@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-20T11:50:06+08:00",
+  "updated_at": "2026-12-20T12:06:35+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -365,7 +365,7 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
       "started_at": "2026-12-20T11:25:44+08:00",
-      "summary_zh": "第15章 restart-01（用户授权时间魔法用尽后从章首重试；正式5/5仍用尽未重置）：Turn1全队东移，Turn2 Oswin打9,4；Turn3 Serra撤0,6、Guy+Matthew杀3,6、Oswin杀8,5、Marcus打5,8→2，Lyn23→15；Turn4 Rebecca杀0,7、Oswin+Lowen杀7,6；敌阶段无伤；全员存活进入Turn5，Lyn15、Florina17；敌16；检查点ch15_50_t5_restart1.sav。",
+      "summary_zh": "第15章 restart-01（正式5/5仍用尽未重置）：Turn1-4推进至Turn5；Turn5 Serra治愈Matthew、全队南移，Serra被敌打到HP2；Turn6 Marcus杀(3,7)救Serra、Serra用Vulnerary到12、Dorcas到6,8 HP22；敌阶段Bandit失手Lahus打5，Lyn15→10存活；全员11、绿方5全活进入Turn7；敌16；检查点ch15_53_t7_restart1.sav。",
       "source": "用户授权 + 载入第15章起始存档 + mGBA只读单位/敌槽扫描",
       "confidence": "high",
       "restart_of": "ch15-retry-06",

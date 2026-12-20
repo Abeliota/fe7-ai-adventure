@@ -453,7 +453,7 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 5,
+    "turns": 7,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章 restart-01（用户授权时间魔法用尽→从本章开始重试）已到Turn5起点ch15_50_t5_restart1.sav。Turn1-4：全队东移；Turn2 Serra17→10/Lowen30→26；Turn3 Serra撤0,6，Guy+Matthew杀3,6，Oswin杀8,5，Marcus打5,8→2，Lyn23→15；Turn4 Rebecca杀0,7，Oswin+Lowen杀7,6；敌方阶段无伤。Turn5起点全员存活：Eliwood18、Marcus30、Lowen26 EXP39、Rebecca17 EXP58、Bartre30、Hector20、Oswin28 EXP72、Serra10 EXP84、Guy18 EXP54、Dorcas32、Matthew12 EXP78；绿方Lyn15、Florina17、槽12 22/23、槽13 22/22、槽15 23/23；敌16只读。正式5/5用尽未重置。",
+    "notes": "2026-12-20：第15章 restart-01 到Turn7起点ch15_53_t7_restart1.sav。Turn5 Serra→3,6 Heal Matthew→18（EXP95），全队南移；敌阶段Serra HP10→2存活；Turn6 Marcus杀(3,7)救Serra，Serra用Vulnerary HP2→12，Dorcas→6,8 HP22；敌阶段Bandit失手、Lahus打5，Lyn15→10/24存活；全员11存活，绿方5全活；敌16只读。正式5/5用尽未重置。",
     "number": "15",
     "failed_attempt_losses": [
       {
