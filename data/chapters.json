@@ -451,16 +451,17 @@
     "kind": "main",
     "title_zh": "卡琳的贵妇人（暂译）",
     "title_en": "Noble Lady of Caelin",
-    "status": "in_progress",
+    "status": "missed",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 12,
+    "turns": 13,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
     "party_total": 11,
     "permanent_losses": [
       "florina",
-      "rebecca"
+      "rebecca",
+      "eliwood"
     ],
     "formal_time_magic_used": 5,
     "formal_time_magic_limit": 5,
@@ -474,7 +475,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章retry-06 Turn12起点ch15_37_t12_retry6.sav（正式5/5用尽，永久损失2：Florina、Rebecca）。Turn11 Rebecca1,1→3,2；Bartre3,1 Iron axe打3,0未中HP22 EXP87；Hector1,1 Wolf Beil击杀1,0升Lv3 HP20/21 EXP26；Guy0,2 Killing edge打0,1→15 HP13 EXP55；End Turn Rebecca HP17→7→0（“Forgive me... Brother.”）永久损失；蓝方9存活、Lyn3；敌15只读。",
+    "notes": "2026-12-20：第15章 retry-06 在 Turn13 敌方阶段 GAME OVER失败（正式5/5用尽，未再回档）。Turn13 Dorcas4,7→3,5 Steel axe击杀3,4并升Lv8 HP27/33 EXP3；Hector杀1,0 EXP96；Bartre3,1打3,0→10；Oswin/Lowen失手；Eliwood2,4 HP9被敌(2,3)HP10击杀（“Mother... Father. Please... forgive me..”）；永久损失 Florina、Rebecca、Eliwood；蓝方存活9；正式时间魔法全局18；GAME OVER证据 ch15_41_t13_gameover.sav。",
     "number": "15"
   }
 ]

@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="assets/archive.css">
 <script defer src="assets/archive.js"></script>
 </head><body>
-<div class="topline"><div class="wrap"><span><span class="dot"></span><b>FIELD LOG / 第15章</b> · 利基亚 · 2026.12</span><span>由 data/ 自动生成 · 非实时直播 · 最近观测 2026-12-20T10:48:50+08:00</span></div></div>
+<div class="topline"><div class="wrap"><span><span class="dot"></span><b>FIELD LOG / 第15章</b> · 利基亚 · 2026.12</span><span>由 data/ 自动生成 · 非实时直播 · 最近观测 2026-12-20T11:07:26+08:00</span></div></div>
 <div class="wrap">
 <nav class="nav"><a class="brand" href="index.html"><span class="seal">军师<br>手记</span><span><strong>烈火之剑 · 冒险档案馆</strong><small>Mark's Tactician Field Archive</small></span></a><div class="navlinks"><a class="" href="index.html">首页</a><a class="" href="campaign.html">战役卷宗</a><a class="" href="characters.html">英雄名册</a><a class="" href="chronicle.html">冒险编年史</a><a class="" href="time-magic.html">时间魔法</a><a class="on" href="experiences.html">经验库</a><a class="" href="lab.html">观察室</a><a class="" href="gallery.html">截图画廊</a><a class="" href="saves.html">存档档案</a><a class="" href="lore.html">剧情百科</a></div></nav>
 
@@ -18,5 +18,5 @@ python tools/experience_lookup.py --scene low_hp --log --returned EXP-005,EXP-01
 <div class="grid g2"><div class="card"><h3>场景 → 触发经验</h3><ul><li><b>回合开始 / 战前计划</b>：EXP-014, EXP-013, EXP-001</li><li><b>结束回合前</b>：EXP-005, EXP-006, EXP-007</li><li><b>攻击高防 Boss</b>：EXP-002, EXP-003, EXP-012</li><li><b>角色残血</b>：EXP-005, EXP-008, EXP-011</li><li><b>使用 Rescue / Drop</b>：EXP-004, EXP-015, EXP-009</li><li><b>招募（Talk）</b>：EXP-010, EXP-014</li><li><b>重要任务决策</b>：EXP-013, EXP-001, EXP-016</li></ul></div><div class="card"><h3>怎么记录闭环</h3><ol><li>检索：工具返回相关经验 ID；</li><li>适用：AI 判断哪条适用（可空）；</li><li>采用：记录是否按它行动（adopted / rejected / partial）；</li><li>结果：行动实际结果；</li><li>归因：若失败，选 knowledge_gap / retrieval_failure / judgment_error / observation_error / execution_error / uncontrollable_random；</li><li>写入 <code>data/experience_usage.jsonl</code>；用 violations/applications 更新经验本身。</li></ol></div></div>
 <p class="small">本页静态内容只是速查；完整场景映射与标签数据在 <code>data/experience_scenes.json</code> 与 <code>data/experiences.json</code>。检索工具不会自动移动角色、攻击或替 AI 做决定。</p>
 </div>
-<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-20T10:48:54+08:00<br><a href="reports/index.html">战报档案</a> · <a href="journal/index.html">战地日记</a> · <a href="README.md">README</a> · <a href="archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
+<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-20T11:07:35+08:00<br><a href="reports/index.html">战报档案</a> · <a href="journal/index.html">战地日记</a> · <a href="README.md">README</a> · <a href="archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
 </body></html>

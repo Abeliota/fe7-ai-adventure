@@ -1,38 +1,25 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T104850-ch15retry6t12",
-  "updated_at": "2026-12-20T10:48:50+08:00",
-  "observed_at": "2026-12-20T10:48:50+08:00",
-  "mode": "paused",
-  "status_label": "游玩中 · 第15章 retry-06 Turn12 起点（⚠️永久损失2：Florina、Rebecca；蓝方9人存活；Lyn HP3；Bartre HP22、Guy HP13；敌15；正式5/5用尽）",
+  "id": "state-2026-12-20T110726-ch15gameover",
+  "updated_at": "2026-12-20T11:07:26+08:00",
+  "observed_at": "2026-12-20T11:07:26+08:00",
+  "mode": "unknown",
+  "status_label": "GAME OVER · 第15章 retry-06 在 Turn13 敌方阶段失败：Eliwood HP9→0阵亡；正式时间魔法5/5用尽，未再回档；永久损失 Florina、Rebecca、Eliwood；蓝方存活9",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch15",
   "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 12,
-  "phase": "player_phase_start",
+  "turn": 13,
+  "phase": "game_over",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "retry-06 Turn11：Rebecca1,1→3,2 Wait；Bartre2,2→3,1 Iron axe攻击(3,0)HP22未命中（HP30→22，EXP86→87）；Hector1,3→1,1 Wolf Beil击杀(1,0)HP22 Lahus并升Lv3 HP20/21 EXP89→26；Guy2,4→0,2 Killing edge攻击(0,1)HP22→15（Guy HP22→13，EXP45→55）；其余待命。End Turn敌方阶段：Rebecca HP17→7→0阵亡（死亡对白“Forgive me... Brother.”，flags0x05）；Bartre HP22、Guy HP13、Hector HP20均存活；蓝方9人存活；Lyn HP3、槽12 22/23、槽13 22/22、槽15 23/23存活；Florina仍HP0永久损失。敌只读13→15（含(2,2)15、(4,2)22等）；Turn12起点：Rebecca已永久损失；正式5/5用尽。",
-  "recovery_point": "saves/states/ch15_37_t12_retry6.sav",
-  "recovery_point_description": "第15章重排线6 Turn12 起点（2026-12-20 10:48:31；蓝方9人存活；Lyn HP3；Florina与Rebecca永久损失；Bartre3,1 HP22/30 EXP87；Hector1,1 Lv3 HP20/21 EXP26；Guy0,2 HP13/22 EXP55；Lowen5,7 Lv10 HP27/31 EXP64；Oswin5,4 Lv10 HP28/29 EXP41；Dorcas4,7 HP27/32 EXP72；Serra3,7 HP16/18 EXP38；Matthew3,4 HP18 EXP78；敌15只读；正式5/5用尽）。",
-  "previous_stable_checkpoint": "saves/states/ch15_36_t11_retry6_mid.sav",
+  "progress_zh": "retry-06 Turn13：Serra2,4→0,6 Wait；Oswin3,3 Javelin攻击(3,4)HP22未命中（EXP49→50）；Eliwood2,3→2,4 Rapier命中(3,4)HP22→12（HP18→9，EXP11→22）；Lowen5,7→4,5 Javelin未命中（EXP64→65）；Dorcas4,7→3,5 Steel axe击杀(3,4)HP12并升Lv8 HP27/33 EXP72→3；Hector1,1 Wolf Beil击杀(1,0)HP22（EXP61→96）；Bartre4,1→3,1 Iron axe打(3,0)HP22→10（HP22 EXP20→30）；Matthew1,3带Guy→0,4 Wait。End Turn敌方阶段：敌(3,0)HP10移动至(2,3)攻击(2,4)HP9的Eliwood→HP0阵亡（死亡对白“Mother... Father. Please... forgive me..”，flags0x05），**GAME OVER**。第15章正式时间魔法5/5用尽（全局18），无第6次回档；Eliwood记永久损失loss-ch15-eliwood。最终永久损失：Florina、Rebecca、Eliwood；蓝方存活9人：Marcus、Lowen、Bartre、Hector、Oswin、Serra、Guy、Dorcas、Matthew；Lyn HP3、槽12 22/23、槽13 22/22、槽15 23/23存活；敌12只读。",
+  "recovery_point": "saves/states/ch15_40_t13_retry6_mid.sav",
+  "recovery_point_description": "⚠️GAME OVER。这是Turn13中途检查点（2026-12-20 10:59左右，Eliwood尚未阵亡）；第15章正式时间魔法5/5已用尽、全局18，规则禁止再用第6次回档，故仅作过程证据，不用于重试。GAME OVER状态存于 saves/states/ch15_41_t13_gameover.sav。",
+  "previous_stable_checkpoint": "saves/states/ch15_39_t13_retry6.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
-    {
-      "character_id": "eliwood",
-      "name_zh": "艾利乌德",
-      "pos": [
-        3,
-        3
-      ],
-      "hp": 18,
-      "max_hp": 18,
-      "level": 1,
-      "exp": 0,
-      "acted": false
-    },
     {
       "character_id": "marcus",
       "name_zh": "马库斯",
@@ -50,13 +37,13 @@
       "character_id": "lowen",
       "name_zh": "罗文",
       "pos": [
-        5,
-        7
+        4,
+        5
       ],
       "hp": 27,
       "max_hp": 31,
       "level": 10,
-      "exp": 64,
+      "exp": 65,
       "acted": false
     },
     {
@@ -67,9 +54,9 @@
         1
       ],
       "hp": 22,
-      "max_hp": 30,
-      "level": 3,
-      "exp": 87,
+      "max_hp": 31,
+      "level": 4,
+      "exp": 30,
       "acted": false
     },
     {
@@ -82,33 +69,33 @@
       "hp": 20,
       "max_hp": 21,
       "level": 3,
-      "exp": 26,
+      "exp": 96,
       "acted": false
     },
     {
       "character_id": "oswin",
       "name_zh": "奥森",
       "pos": [
-        5,
-        4
+        3,
+        3
       ],
       "hp": 28,
       "max_hp": 29,
       "level": 10,
-      "exp": 41,
+      "exp": 50,
       "acted": false
     },
     {
       "character_id": "serra",
       "name_zh": "塞拉",
       "pos": [
-        3,
-        7
+        0,
+        6
       ],
-      "hp": 16,
+      "hp": 5,
       "max_hp": 18,
       "level": 2,
-      "exp": 38,
+      "exp": 50,
       "acted": false
     },
     {
@@ -116,42 +103,44 @@
       "name_zh": "疾",
       "pos": [
         0,
-        2
+        4
       ],
-      "hp": 13,
+      "hp": 4,
       "max_hp": 22,
       "level": 4,
-      "exp": 55,
-      "acted": false
+      "exp": 88,
+      "acted": false,
+      "rescued_by": "matthew"
     },
     {
       "character_id": "dorcas",
       "name_zh": "多尔克斯",
       "pos": [
-        4,
-        7
+        3,
+        5
       ],
       "hp": 27,
-      "max_hp": 32,
-      "level": 7,
-      "exp": 72,
+      "max_hp": 33,
+      "level": 8,
+      "exp": 3,
       "acted": false
     },
     {
       "character_id": "matthew",
       "name_zh": "马修",
       "pos": [
-        3,
+        0,
         4
       ],
       "hp": 18,
       "max_hp": 18,
       "level": 3,
       "exp": 78,
-      "acted": false
+      "acted": false,
+      "carrying": "guy"
     }
   ],
-  "enemies_remaining": 15,
+  "enemies_remaining": 12,
   "enemy_boss": null,
   "enemy_positions": [
     [
@@ -160,8 +149,8 @@
       31
     ],
     [
-      9,
-      14,
+      1,
+      12,
       22
     ],
     [
@@ -171,13 +160,8 @@
     ],
     [
       2,
-      2,
-      15
-    ],
-    [
-      1,
-      0,
-      21
+      3,
+      10
     ],
     [
       14,
@@ -190,19 +174,9 @@
       19
     ],
     [
-      4,
-      2,
-      22
-    ],
-    [
-      15,
-      4,
-      15
-    ],
-    [
-      3,
-      0,
-      22
+      7,
+      6,
+      19
     ],
     [
       13,
@@ -231,27 +205,28 @@
     ]
   ],
   "next_actions_zh": [
-    "从 ch15_37_t12_retry6.sav 恢复（Turn12；蓝方9人可行动；Rebecca永久损失；Lyn3；敌15；正式5/5用尽）",
-    "优先处理逼近的(2,2)15、(4,2)22、(3,0)22等；Guy HP13、Bartre HP22危险，必要时Serra治疗/后撤。",
-    "不能再让蓝方阵亡（已永久损失2人）；继续保守推进Seize gate，保Lyn。"
+    "GAME OVER：第15章 retry-06 失败；正式时间魔法5/5已用尽，不可再用第6次回档。",
+    "等待用户决定是否授权新的挑战/新局（不得擅自突破时间魔法限制）。",
+    "保留GAME OVER截图、存档、period/事件与永久损失记录。"
   ],
   "uncertainties": [
-    "Turn11：Rebecca1,1→3,2；Bartre3,1打3,0未中HP22 EXP87；Hector1,1击杀1,0升Lv3 HP20/21 EXP26；Guy0,2打0,1→15 HP13 EXP55；End Turn Rebecca HP17→7→0阵亡（永久损失loss-ch15-rebecca）；蓝方9、Lyn3存活；敌13→15。",
-    "Turn12起点：Rebecca已永久损失，蓝方9人；Bartre HP22、Guy HP13；敌15只读含(2,2)15、(4,2)22、(3,0)22等；正式5/5用尽，绝不可再回档。"
+    "GAME OVER：Turn13敌方阶段 Eliwood HP9在(2,4)被敌(2,3)HP10击杀（“Mother... Father. Please... forgive me..”，flags0x05）。",
+    "第15章正式时间魔法5/5用尽（全局18），未使用第6次回档。永久损失 Florina、Rebecca、Eliwood；蓝方9人存活；GAME OVER存档ch15_41_t13_gameover.sav。"
   ],
   "evidence": [
-    "saves/states/ch15_37_t12_retry6.sav",
-    "saves/states/ch15_36_t11_retry6_mid.sav"
+    "saves/states/ch15_41_t13_gameover.sav",
+    "saves/states/ch15_40_t13_retry6_mid.sav",
+    "screenshots/observations/ch15_retry6_t13_gameover@4x.png"
   ],
   "notes": [
-    "2026-12-20 上午：第15章retry-06 Turn11完成，Rebecca HP17→7→0于敌方阶段阵亡（“Forgive me... Brother.”，flags0x05）→永久损失loss-ch15-rebecca（正式5/5用尽无回档）；蓝方9、Lyn3、槽12/13/15存活；Hector升Lv3 HP20/21 EXP26；Bartre HP22 EXP87；Guy HP13 EXP55；敌15；Turn12起点ch15_37_t12_retry6.sav。",
-    "第14章已cleared；第15章进行中；未改ROM、未用金手指。"
+    "2026-12-20 上午：第15章retry-06 在Turn13敌方阶段GAME OVER（Eliwood HP9被(2,3)HP10击杀）；正式5/5用尽未再回档；永久损失 Florina、Rebecca、Eliwood；蓝方存活9；Lyn3；敌12只读。GAME OVER证据ch15_41_t13_gameover.sav。",
+    "第14章已cleared；第15章失败（missed）；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "c41d2144512f99b66f0249acdaf26e26f46254202fb85659f99dc61bd28c0d57",
-  "enemy_scanned_count": 15,
-  "enemy_inferred_remaining": 15,
+  "recovery_point_sha256": "5f9091b12d74ea2d7fb936d9796a6e864a072dab0af7f36c70f1b222b5ff8149",
+  "enemy_scanned_count": 12,
+  "enemy_inferred_remaining": 12,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Turn12起点只读红方15名；含(2,2)15、(4,2)22、(3,0)22等逼近左上；HUD Left未确认。",
+  "enemy_count_note_zh": "GAME OVER时只读红方12名；HUD Left未确认。",
   "recovery_timeline_id": "ch15-retry-06",
   "timeline_id": "ch15-retry-06",
   "green_allies": {
@@ -305,9 +280,10 @@
       }
     ]
   },
-  "green_ally_note_zh": "Florina槽14 HP0永久损失；Lyn槽11 HP3/23存活；槽12 22/23、槽13 22/22、槽15 23/23。",
+  "green_ally_note_zh": "Lyn HP3、槽12 22/23、槽13 22/22、槽15 23/23存活；Florina槽14 HP0永久损失。GAME OVER后状态。",
   "permanent_losses": [
     "florina",
-    "rebecca"
+    "rebecca",
+    "eliwood"
   ]
 }

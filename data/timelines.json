@@ -344,14 +344,16 @@
       "id": "ch15-retry-06",
       "chapter_id": "ch15",
       "label_zh": "第15章 最终重排线6（Turn4起点；无正式回档可用；保全队/冲门）",
-      "status": "active",
+      "status": "failed",
       "parent_id": "ch15-retry-05",
       "trigger_event_id": "tm-ch15-05",
       "rollback_turn": 4,
       "rollback_checkpoint": "saves/states/ch15_23_t4_retry6.sav",
-      "summary_zh": "第15章 retry-06（最终重排，正式5/5用尽）：Turn11 Hector击杀1,0升Lv3、Guy打0,1→15、Bartre3,1未命中；敌方阶段Rebecca HP17→7→0阵亡→第二永久损失；蓝方9、Lyn3存活进入Turn12；敌15；检查点ch15_37_t12_retry6.sav。",
+      "summary_zh": "第15章 retry-06（最终重排，正式5/5用尽）：Turn13 Dorcas击杀3,4升Lv8、Hector杀1,0 EXP96、Bartre打3,0→10；敌方阶段(3,0)残敌移动至(2,3)击杀HP9的Eliwood→GAME OVER；正式回档用尽，未用第6次。永久损失：Florina、Rebecca、Eliwood。",
       "source": "实时游玩：最后一次正式回档与重排",
-      "confidence": "high"
+      "confidence": "high",
+      "ended_at": "2026-12-20T11:07:26+08:00",
+      "outcome_zh": "GAME OVER（Turn13敌方阶段 Eliwood HP9被(2,3)HP10敌击杀）；正式时间魔法5/5用尽，未再回档。"
     }
   ]
 }

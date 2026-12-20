@@ -485,6 +485,22 @@
         "saves/states/ch15_36_t11_retry6_mid.sav"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "loss-ch15-eliwood",
+      "chapter_id": "ch15",
+      "turn": 13,
+      "phase": "enemy_phase",
+      "character_id": "eliwood",
+      "cause_zh": "第15章 retry-06 Turn13敌方阶段，Eliwood 在(2,4) HP9 被敌(2,3)HP10（原(3,0)HP10的Lahus）攻击至HP0；死亡对白“Mother... Father. Please... forgive me..”，flags0x05；触发 GAME OVER（领主阵亡）。因本章正式时间魔法5/5已用尽（全局18），没有第6次回档，不能继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "第15章 retry-06 最终失败。正式时间魔法 5/5 已用尽；在此之后未再回档、未使用第6次正式时间魔法。GAME OVER 截图与存档为证。",
+      "evidence": [
+        "screenshots/observations/ch15_retry6_t13_gameover@4x.png",
+        "saves/states/ch15_41_t13_gameover.sav"
+      ],
+      "confidence": "high"
     }
   ],
   "ordinary_undo": {
