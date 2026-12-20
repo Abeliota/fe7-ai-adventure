@@ -292,12 +292,25 @@
       "id": "ch15-retry-02",
       "chapter_id": "ch15",
       "label_zh": "第15章 重排线2（从Turn1起点重战；争取保护Lyn/抢Seize）",
-      "status": "active",
+      "status": "superseded",
       "parent_id": "ch15-live",
       "trigger_event_id": "tm-ch15-01",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
-      "summary_zh": "第15章 retry-02：Turn2 Lowen到5,7打(7,7)Lahus到11（EXP15）；Turn3 Lowen到4,9并Javelin击杀(5,9)Lahus HP6（EXP47）；Lyn仍23/23满血；全员11存活；中途检查点ch15_14_t3_retry2_mid.sav；正式1/5（全局14）。",
+      "summary_zh": "第15章 retry-02：Turn3敌方阶段Serra HP17被击杀→正式回档到Turn3中途（ch15_14）；该线终止，由 ch15-retry-03 接续。",
+      "source": "实时游玩：正式回档与重排",
+      "confidence": "high"
+    },
+    {
+      "id": "ch15-retry-03",
+      "chapter_id": "ch15",
+      "label_zh": "第15章 重排线3（Serra回档后重排；救Lyn/冲门）",
+      "status": "active",
+      "parent_id": "ch15-retry-02",
+      "trigger_event_id": "tm-ch15-02",
+      "rollback_turn": 3,
+      "rollback_checkpoint": "saves/states/ch15_14_t3_retry2_mid.sav",
+      "summary_zh": "第15章 retry-03：Serra Turn3阵亡→正式回档Turn3中途；重排后Serra先撤(1,5)，Turn3敌方阶段Serra HP17存活、Lyn HP8存活；全员11存活进入Turn4（敌17只读）；检查点ch15_16_t4_retry3.sav。正式第15章2/5，全局15。",
       "source": "实时游玩：正式回档与重排",
       "confidence": "high"
     }

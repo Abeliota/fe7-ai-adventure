@@ -4,7 +4,7 @@
   "rule_zh": "正式时间魔法只计算“发现角色已阵亡后回档”；每章上限 5 次。预防性回退、菜单纠正、攻击落空后读回、侦察读档、模拟器崩溃恢复等均记为普通悔棋，不计正式。",
   "legacy_rule_note_zh": "序章–第7章属于旧规则时期，没有完整的正式时间魔法账本；相关读档只作历史记载，不强行折算为正式次数。",
   "limit_per_chapter": 5,
-  "formal_total": 14,
+  "formal_total": 15,
   "chapters_summary": [
     {
       "chapter_id": "ch08",
@@ -57,9 +57,9 @@
     },
     {
       "chapter_id": "ch15",
-      "used": 1,
+      "used": 2,
       "limit": 5,
-      "remaining": 4,
+      "remaining": 3,
       "closed": false
     }
   ],
@@ -350,6 +350,28 @@
       "confidence": "high",
       "note_zh": "角色（绿色领主Lyn）阵亡后正式回档，计入第15章第1次、全局第14次正式时间魔法；新时间线 ch15-retry-02。",
       "timeline_id": "ch15-retry-02"
+    },
+    {
+      "id": "tm-ch15-02",
+      "chapter_id": "ch15",
+      "turn": 3,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "fate": "reloaded",
+      "cause_zh": "重排线2 Turn3敌方阶段，塞拉HP17/17在(2,5)被敌方连续攻击阵亡（HP0/17、EXP83、flags0x05）；出现死亡对白“Ooh! Why me? This is so annoying!”。",
+      "checkpoint": "saves/states/ch15_14_t3_retry2_mid.sav",
+      "replan_zh": "读回Turn3中途 ch15_14_t3_retry2_mid.sav（Lowen已行动、击杀(5,9)且EXP47；Serra HP17、Lyn HP23）；先让Serra从(2,5)后撤到(1,5)并Wait，再结束回合；其余保持。",
+      "outcome_zh": "重排后Turn3敌方阶段Serra HP17/17存活；绿色Lyn HP8/23仍存活；全员11存活进入Turn4；敌只读17。",
+      "counted_formal": true,
+      "evidence": [
+        "saves/states/ch15_15_t4_retry2.sav",
+        "saves/states/ch15_14_t3_retry2_mid.sav",
+        "saves/states/ch15_16_t4_retry3.sav"
+      ],
+      "source": "实时游玩：mGBA 输入 + 死亡对白 + 只读单位槽（Serra HP0 flags0x05）",
+      "confidence": "high",
+      "note_zh": "角色阵亡后正式回档，计入第15章第2次、全局第15次正式时间魔法；新时间线 ch15-retry-03。",
+      "timeline_id": "ch15-retry-03"
     }
   ],
   "permanent_losses": [

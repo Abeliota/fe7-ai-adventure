@@ -453,15 +453,15 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 3,
+    "turns": 4,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
     "party_total": 11,
     "permanent_losses": [],
-    "formal_time_magic_used": 1,
+    "formal_time_magic_used": 2,
     "formal_time_magic_limit": 5,
-    "formal_ledger_note": "1/5：Turn6敌方阶段绿色领主Lyn HP8/23被敌击破→GAME OVER，正式回档至 ch15_02_t1_player.sav（Turn1起点；Lyn HP23/23）；ch15-live 线放弃，新线 ch15-retry-02。",
+    "formal_ledger_note": "2/5：Turn6 Lyn阵亡→回档Turn1（tm-ch15-01）；Turn3 Serra阵亡→回档Turn3中途（tm-ch15-02）。",
     "report_html": null,
     "report_md": null,
     "highlights": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章重排线2 Turn3 中途（ch15_14_t3_retry2_mid.sav）。Turn2 Lowen(5,7)Javelin打(7,7)Lahus HP21→11（EXP15）；Oswin(7,4)；敌方阶段无伤、Lowen EXP→23；Lyn仍23/23。Turn3 Lowen→(4,9)并Javelin击杀(5,9)Lahus HP6（EXP23→47）；红方仍19（新(8,0)HP22）；绿色Lyn23/23、槽12 22/23、槽13 22/22、槽14 13/17、槽15 23/23。全员11存活，其他10人仍未行动；目标Seize gate；正式1/5，全局14。",
+    "notes": "2026-12-20：第15章重排线3，Turn4起点 ch15_16_t4_retry3.sav。Turn3敌方阶段Serra在(2,5)HP17被击杀（“Ooh! Why me?...”，HP0/17 EXP83 flags0x05）；正式回档Turn3中途 ch15_14_t3_retry2_mid.sav（ch15-retry-02→superseded），第15章正式2/5（全局15）。重排：Serra(2,5)→(1,5)后撤；End Turn后Serra HP17存活，Lyn HP23→8仍存活，全员11存活进入Turn4；敌17只读（HUD未确认）。Turn4起点：Lowen(4,9)HP30 EXP47已行动状态重置为可行动；Oswin(7,4)HP28 EXP35、Eliwood(3,3)、Serra(1,5)HP17、其余原位。Lyn HP8危急；目标Seize gate/救Lyn；正式2/5，全局15。",
     "number": "15"
   }
 ]

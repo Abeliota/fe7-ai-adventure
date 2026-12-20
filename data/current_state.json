@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T090025-ch15retry2t3mid",
-  "updated_at": "2026-12-20T09:00:25+08:00",
-  "observed_at": "2026-12-20T09:00:25+08:00",
+  "id": "state-2026-12-20T090709-ch15retry3t4",
+  "updated_at": "2026-12-20T09:07:09+08:00",
+  "observed_at": "2026-12-20T09:07:09+08:00",
   "mode": "paused",
-  "status_label": "游玩中 · 第15章重排线2 Turn3 中途（Lowen到4,9，Javelin击杀(5,9)Lahus，EXP47；Lyn仍23/23；全员11存活；敌19）",
+  "status_label": "游玩中 · 第15章重排线3 Turn4 起点（Serra阵亡→正式回档；Serra HP17存活；Lyn HP8/23危急存活；全员11存活；敌17；正式2/5，全局15）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch15",
   "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 3,
-  "phase": "player_phase_mid_turn",
+  "turn": 4,
+  "phase": "player_phase_start",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "重排线2 Turn2：Lowen(2,6)→(5,7)并Javelin攻击(7,7)Lahus HP21：命中双击?/造伤10→HP11，EXP7→15；Oswin(4,3)→(7,4)Wait；End Turn敌方阶段后Lowen HP30、EXP15→23（获得经验8），绿色Lyn仍23/23、槽12 22/23、槽13 22/22、槽15 23/23，槽14 17/17（后来13/17）。Turn3：Lowen(5,7)→(4,9)；Javelin攻击相邻(5,9)Lahus（已只剩HP6）：命中造成13→HP0击杀，Lowen HP30/30、EXP23→47；红方仍只读19（出现新slot19(8,0)HP22；原(5,9)消失，数量未变）。绿色Lyn HP23/23仍满、槽12 22/23、槽13 22/22、槽14 13/17、槽15 23/23。Turn3中途：全员11存活可行动（Lowen已行动）；敌19（HUD未确认）：Boss(21,3)HP31、(12,2)21、(9,4)9、(5,9)11、(14,11)17、(18,15)3、(18,16)22、(20,12)17、(4,6)12、(8,0)22等；目标Seize gate；正式1/5（全局14）。",
-  "recovery_point": "saves/states/ch15_14_t3_retry2_mid.sav",
-  "recovery_point_description": "第15章重排线2 Turn3 中途（2026-12-20 09:00:08；Lowen HP30/30 EXP47在(4,9)已行动；Oswin HP28/28 EXP27在(7,4)；绿色Lyn HP23/23；全员11存活；敌19只读；ch15-retry-02；正式1/5）。",
-  "previous_stable_checkpoint": "saves/states/ch15_13_t3_retry2.sav",
+  "progress_zh": "重排线2 Turn3敌方阶段：Serra HP17/17在(2,5)被敌击杀（HP0/17 EXP83 flags0x05），死亡对白“Ooh! Why me? This is so annoying!”；正式回档Turn3中途 ch15_14_t3_retry2_mid.sav（第15章第2次，全局15），旧线 ch15-retry-02→superseded，新线 ch15-retry-03。重排：仅让Serra从(2,5)后撤到(1,5)并Wait；End Turn后Serra HP17/17存活；Lyn HP23→8/23仍存活（槽12 22/23、槽13 22/22、槽14 13/17、槽15 23/23）；全员11存活。红方只读19→17（HUD未确认）。Turn4起点：全员11可行动；Lowen(4,9)HP30/30 Lv9 EXP47（Turn3已击杀(5,9)HP6 Lahus）、Oswin(7,4)HP28/28 Lv9 EXP35、Eliwood(3,3)HP18、Serra(1,5)HP17、Hector(1,3)、Guy(2,4)、Dorcas(3,4)、Marcus(0,5)、Rebecca(1,1)、Bartre(2,2)、Matthew(4,4)；敌17只读；目标Seize gate/救Lyn；正式2/5（全局15）。",
+  "recovery_point": "saves/states/ch15_16_t4_retry3.sav",
+  "recovery_point_description": "第15章重排线3 Turn4 起点（2026-12-20 09:06:44；Serra HP17存活；Lyn HP8/23存活；全员11存活；Lowen HP30 EXP47在(4,9)可行动；Oswin7,4 EXP35；敌17只读；正式2/5）。",
+  "previous_stable_checkpoint": "saves/states/ch15_14_t3_retry2_mid.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -57,7 +57,7 @@
       "max_hp": 30,
       "level": 9,
       "exp": 47,
-      "acted": true
+      "acted": false
     },
     {
       "character_id": "rebecca",
@@ -108,14 +108,14 @@
       "hp": 28,
       "max_hp": 28,
       "level": 9,
-      "exp": 27,
+      "exp": 35,
       "acted": false
     },
     {
       "character_id": "serra",
       "name_zh": "塞拉",
       "pos": [
-        2,
+        1,
         5
       ],
       "hp": 17,
@@ -164,7 +164,7 @@
       "acted": false
     }
   ],
-  "enemies_remaining": 19,
+  "enemies_remaining": 17,
   "enemy_boss": null,
   "enemy_positions": [
     [
@@ -203,14 +203,9 @@
       17
     ],
     [
-      18,
       15,
+      14,
       3
-    ],
-    [
-      18,
-      16,
-      22
     ],
     [
       13,
@@ -223,11 +218,6 @@
       22
     ],
     [
-      20,
-      12,
-      17
-    ],
-    [
       12,
       4,
       22
@@ -238,7 +228,7 @@
       22
     ],
     [
-      4,
+      2,
       6,
       12
     ],
@@ -264,31 +254,32 @@
     ]
   ],
   "next_actions_zh": [
-    "从 ch15_14_t3_retry2_mid.sav 恢复（Turn3中途；Lowen已行动；其他10人未行动）",
-    "继续让Lowen向东南/南突进（Turn4-5争取到(20,13)一带击杀威胁Lyn的敌人），其他单位跟进/清路。",
-    "优先用其余人守住左侧/推进；每回合读绿色槽11–15 HP；Lyn危险时优先救援或冲门Seize。"
+    "从 ch15_16_t4_retry3.sav 恢复（Turn4；全员11存活可行动；Lyn HP8危急；敌17）",
+    "Lowen在(4,9)继续南下/东南，争取本回合/下回合靠近(20,12)/(21,13)敌人并击杀，救Lyn。",
+    "让Serra等后方单位确保安全（Serra已在1,5）；Eliwood/Oswin向前推进，争取冲门。",
+    "每回合读绿色槽11–15的HP；若Lyn再降/濒死按正式规则记账（已2/5）。"
   ],
   "uncertainties": [
-    "重排Turn2：Lowen→(5,7)，Javelin打(7,7)Lahus HP21→11（EXP7→15）；Oswin→(7,4)Wait；End Turn后Lowen EXP15→23、HP30；绿色Lyn仍23/23（槽12 22/23、槽14 17/17等）。",
-    "Turn3：Lowen(5,7)→(4,9)，Javelin击杀(5,9)Lahus HP6（EXP23→47，HP30）；红方仍19（新slot19(8,0)HP22）；绿色Lyn23/23、槽12 22/23、槽13 22/22、槽14 13/17、槽15 23/23。",
-    "Turn3中途：全员11存活；Lowen已行动；其他10人未行动；敌19只读（HUD未确认）；目标Seize gate；正式1/5（全局14）。"
+    "Turn3敌方阶段Serra HP17在(2,5)阵亡→正式回档Turn3中途ch15_14；重排让Serra退到(1,5)后生存HP17。",
+    "Turn4起点：Lyn HP8/23存活；槽12 22/23、槽13 22/22、槽14 13/17、槽15 23/23；我方全员11存活；敌17只读（HUD未确认）。",
+    "Lowen(4,9)HP30 EXP47；Oswin(7,4)HP28 EXP35；Eliwood3,3、Serra1,5 HP17；新线ch15-retry-03；正式2/5（全局15）。"
   ],
   "evidence": [
+    "saves/states/ch15_16_t4_retry3.sav",
     "saves/states/ch15_14_t3_retry2_mid.sav",
-    "screenshots/observations/ch15_retry2_t2_lowen_forecast.png",
-    "screenshots/observations/ch15_retry2_t3_lowen_forecast.png"
+    "saves/states/ch15_15_t4_retry2.sav"
   ],
   "notes": [
-    "2026-12-20 上午：第15章重排线2 Turn2 Lowen前出5,7并打(7,7)Lahus到11（EXP15）；Turn3 Lowen到4,9并Javelin击杀(5,9)Lahus HP6（EXP47），Lyn仍23/23；全员11存活；中途检查点ch15_14_t3_retry2_mid.sav；正式1/5（全局14）。",
+    "2026-12-20 上午：第15章重排线2 Turn3 Serra阵亡→正式回档Turn3中途（第15章2/5，全局15）；重排让Serra退1,5；敌方阶段Serra存活HP17、Lyn HP8存活；全员11存活进入Turn4；敌17只读；新线ch15-retry-03；检查点ch15_16_t4_retry3.sav。",
     "第14章已cleared；第15章进行中；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "0bd59975ac1fa264e1da87f9efc4b1bbb46ef72f71b35486d65a2b5d3b327acb",
-  "enemy_scanned_count": 19,
-  "enemy_inferred_remaining": 19,
+  "recovery_point_sha256": "da3704058798563716a487b9c3a08f2193faf22208a129856d3fa650b798583e",
+  "enemy_scanned_count": 17,
+  "enemy_inferred_remaining": 17,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Turn3中途只读红方19名（(5,9)被击杀后出现slot19(8,0)HP22等新位置；数量仍19；HUD Left未确认）。",
-  "recovery_timeline_id": "ch15-retry-02",
-  "timeline_id": "ch15-retry-02",
+  "enemy_count_note_zh": "Turn4起点只读红方17名（Turn3敌方阶段19→17；可能有绿方击杀/其他变化，未逐项确认）；HUD Left未确认。",
+  "recovery_timeline_id": "ch15-retry-03",
+  "timeline_id": "ch15-retry-03",
   "green_allies": {
     "lyn": {
       "slot": 11,
@@ -296,7 +287,7 @@
         21,
         14
       ],
-      "hp": 23,
+      "hp": 8,
       "max_hp": 23
     },
     "others": [
@@ -338,5 +329,5 @@
       }
     ]
   },
-  "green_ally_note_zh": "绿色领主Lyn槽11 HP23/23满血；其他绿色槽12 HP22/23、槽13 HP22/22、槽14 HP13/17、槽15 HP23/23。每回合监控，Lyn低于危险线即优先救/冲门。"
+  "green_ally_note_zh": "绿色领主Lyn槽11 HP8/23危急存活；槽12 HP22/23、槽13 HP22/22、槽14 HP13/17、槽15 HP23/23。Turn4必须优先杀(20,12)HP17等威胁，或冲门。"
 }
