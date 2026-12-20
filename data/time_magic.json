@@ -453,6 +453,22 @@
         "data/characters.json"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "loss-ch15-florina",
+      "chapter_id": "ch15",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "florina",
+      "cause_zh": "第15章 retry-06 Turn9敌方阶段，绿色友军 Florina HP3/18 在(4,5)被敌击破；此前已清掉(5,5)HP14与(4,6)HP18，具体最后一击来源未直接捕捉。由于本章正式时间魔法5/5已用尽，无法再回档，作为永久损失继续推进。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "第15章正式时间魔法5/5用尽（全局18）后阵亡；未用第6次回档。Florina槽14 HP0/18。",
+      "evidence": [
+        "screenshots/observations/ch15_retry6_t9_florina_death@4x.png",
+        "saves/states/ch15_33_t10_retry6.sav"
+      ],
+      "confidence": "high"
     }
   ],
   "ordinary_undo": {

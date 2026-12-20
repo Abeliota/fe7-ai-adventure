@@ -453,12 +453,14 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 9,
+    "turns": 10,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
     "party_total": 11,
-    "permanent_losses": [],
+    "permanent_losses": [
+      "florina"
+    ],
     "formal_time_magic_used": 5,
     "formal_time_magic_limit": 5,
     "formal_ledger_note": "5/5（用尽）：Turn6 Lyn→Turn1；Turn3 Serra→Turn3中途；Turn3 Florina→Turn3中途；Turn5 Florina→Turn5起点；Turn5 Lowen→Turn4起点。全局18。",
@@ -471,7 +473,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章retry-06 Turn9起点ch15_31_t9_retry6.sav（正式5/5用尽）。Turn8 Serra撤1,4+Vulnerary→16；Dorcas5,7打4,7→8（HP23 EXP62）；Lowen Javelin补刀击杀并升Lv10 HP27/31 EXP14；End Turn Florina HP3、Lyn3存活；全员11；敌15只读。",
+    "notes": "2026-12-20：第15章retry-06 Turn10起点ch15_33_t10_retry6.sav（正式5/5用尽，永久损失1：Florina）。Turn9 Oswin Iron lance击杀5,5HP14升Lv10 HP28/29 EXP16；Dorcas4,7 Steel axe打4,6HP18→3（HP14 EXP72）；Lowen5,7 Javelin击杀4,6HP3（HP27 EXP39）；End Turn后Florina HP3在4,5被击破HP0，无回档次数→permanent_losses记录；蓝方10存活、Lyn HP3；敌15（(5,5)3、(6,4)3等新敌人）。",
     "number": "15"
   }
 ]
