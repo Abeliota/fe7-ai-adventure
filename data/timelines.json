@@ -297,7 +297,7 @@
       "trigger_event_id": "tm-ch15-01",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
-      "summary_zh": "第15章 retry-02：Turn6敌方阶段绿色领主Lyn HP8被击杀导致GAME OVER；正式回档至Turn1起点 ch15_02_t1_player.sav（Lyn HP23/23）。计划更激进向东南推进，争取在Turn6前保护Lyn或抢先Seize gate。第15章正式时间魔法1/5，全局14。",
+      "summary_zh": "第15章 retry-02：Turn1仅Lowen→(2,6)；敌方阶段无伤；绿色Lyn等HP全满；全员11存活进入Turn2，敌19；检查点ch15_12_t2_retry2.sav；正式1/5（全局14）。",
       "source": "实时游玩：正式回档与重排",
       "confidence": "high"
     }

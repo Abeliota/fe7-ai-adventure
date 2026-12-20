@@ -453,7 +453,7 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 1,
+    "turns": 2,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章重排。旧线ch15-live推进至Turn6；Turn6敌方阶段绿色领主Lyn（绿色槽11，21,14，HP8/23 Lv9）被击破，出现“Oh... But I have so much... Oh, Mark...”并GAME OVER；重读确认我方11人HP>0。已按正式时间魔法读回 ch15_02_t1_player.sav（Turn1起点，Lyn HP23/23）；第15章正式时间魔法1/5，全局14；新线 ch15-retry-02 active。计划更激进向东南/右上推进，争取保护Lyn或抢先Seize gate。",
+    "notes": "2026-12-20：重排线2（ch15-retry-02，正式1/5全局14）。Turn1仅Lowen(1,4)→(2,6)并Wait，其余10人未动；敌方推进无伤；绿色友军Lyn等HP全满。Turn2起点全员11可行动；Lyn HP23/23；敌19只读；Lowen2,6 HP30 EXP7；目标Seize gate。",
     "number": "15"
   }
 ]

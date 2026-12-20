@@ -416,7 +416,7 @@
       ],
       "biography_zh": "费雷骑士；成长空间好，本局从 Lv3 成长为 Lv7，是队伍的中坚。",
       "current_status": "active",
-      "status_note_zh": "第15章 Turn5 起点：Lv9 HP30/30 EXP36，位于(2,6)，未行动；Turn4 Iron sword断裂（耐久0），只余Javelin(17)。",
+      "status_note_zh": "第15章 retry-02 Turn2 起点：Lv9 HP30/30 EXP7，位于(2,6)，未行动；Turn1前出。",
       "ai_evaluation_zh": "成长核心之一：Ch13 两升级；Rescue、抗线、击杀杂兵都可靠。对高防 Boss 的 0 伤害教训属于“用错人”，不是角色弱。",
       "development_zh": "Lv8 HP16/29 EXP2；Turn10敌方阶段升到Lv8（HP上限+1到29）并撑住；但仍背蕾贝卡并被敌人贴近，不能独自承伤。",
       "snapshots": [
