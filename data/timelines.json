@@ -284,7 +284,7 @@
       "trigger_event_id": null,
       "rollback_turn": null,
       "rollback_checkpoint": null,
-      "summary_zh": "第15章 Noble Lady of Caelin：Turn1玩家回合起点；全员11出击（Eliwood3,3/Marcus0,5/Lowen1,4等）；目标Seize gate；红方扫描19名；检查点ch15_02_t1_player.sav；正式时间魔法0/5。",
+      "summary_zh": "第15章：Turn1五人前出（Oswin7,4/Eliwood6,3/Hector5,4/Dorcas6,5/Serra3,5）；敌方推进，Lahus(9,4)攻击Oswin无伤并被反击HP22→9；全员11无伤进入Turn2，敌19；检查点ch15_03_t2_start.sav；formal 0/5。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }

@@ -17,7 +17,7 @@
       ],
       "biography_zh": "费雷侯爵艾尔巴特之子，为寻找失踪的父亲踏上旅程；队伍的核心与压制点。",
       "current_status": "active",
-      "status_note_zh": "第15章 Turn1 起点：Lv1 HP18/18 EXP0，位于(3,3)，未行动；目标Seize gate。",
+      "status_note_zh": "第15章 Turn2 起点：Lv1 HP18/18 EXP0，位于(6,3)，未行动；目标Seize gate。",
       "ai_evaluation_zh": "低等级但必须保命；用细剑对骑兵/重甲特效创造补刀机会。",
       "development_zh": "还在成长期；与马库斯、罗文等老骑士的等级差明显，后续要让他多拿安全 EXP，不能只当移动的压制点。",
       "snapshots": [
@@ -948,7 +948,7 @@
       ],
       "biography_zh": "奥斯迪亚侯爵之弟，艾利乌德的挚友；持专用斧沃夫拜尔（对重甲/骑兵特效）。",
       "current_status": "active",
-      "status_note_zh": "第14章通关：Lv2 HP20/20 EXP89；第15章开场位于(2,0)，可行动。",
+      "status_note_zh": "第15章 Turn2 起点：Lv2 HP20/20 EXP89，位于(5,4)，未行动。",
       "ai_evaluation_zh": "Ch13 的破局 MVP：在(2,11)用沃夫拜尔两次命中，把 HP27/Def13 的博伊斯打到 1；之后靠罗文 Rescue 活下来。",
       "development_zh": "低等级但关键；Lv2→3 近在眼前。需要养成先回血再上前、保留伤药的习惯。",
       "snapshots": [
@@ -1060,10 +1060,30 @@
       ],
       "biography_zh": "奥斯迪亚的重甲骑士；本局 Lv9，高防御的前排。",
       "current_status": "active",
-      "status_note_zh": "Turn8 中途：Lv9 HP28/28 EXP27，已从(20,1)移到(18,2)让路，等待塞拉治疗罗文后重新布防。",
+      "status_note_zh": "第15章 Turn2 起点：Lv9 HP28/28 EXP35，位于(7,4)，未行动；Turn1反击Lahus HP22→9。",
       "ai_evaluation_zh": "高等级重甲，适合卡位与吸收伤害；因 EXP 价值低，优先让低等级角色收头。",
-      "development_zh": "Lv9；对骑兵的枪兵有威胁，注意不要堵住低等级角色输出路径。",
+      "development_zh": "第15章Turn1前出至(7,4)，敌方阶段遭Lahus Javelin攻击无伤（DMG0），反击命中13使Lahus HP22→9，EXP27→35。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 2,
+          "label_zh": "第15章 Turn2 起点（HP28/28 EXP35，7,4前排）",
+          "hp": 28,
+          "max_hp": 28,
+          "level": 9,
+          "exp": 35,
+          "pos": [
+            7,
+            4
+          ],
+          "equipment": [
+            "Iron lance",
+            "Javelin"
+          ],
+          "source": "mGBA实时游玩：Turn2起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T08:03:40+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 1,
@@ -1119,7 +1139,7 @@
       ],
       "biography_zh": "琳篇加入的修女，性格活泼；治疗是队伍的命脉。",
       "current_status": "active",
-      "status_note_zh": "Turn16 起点：Lv1 HP17/17满血 EXP82，位于(14,3)，未行动；Turn15第二瓶Vulnerary自疗后满血。",
+      "status_note_zh": "第15章 Turn2 起点：Lv1 HP17/17 EXP82，位于(3,5)，未行动。",
       "ai_evaluation_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
       "development_zh": "Lv1 HP8/17 EXP71；Turn13旧线HP8阵亡→正式回档；重排使用Vulnerary自疗HP8→17，扛弓手一击后HP8进入Turn14。已三次/四次治疗队友（累计EXP）。",
       "snapshots": [
@@ -1445,7 +1465,7 @@
       ],
       "biography_zh": "琳篇早期加入的战士；忠厚可靠，斧系输出。",
       "current_status": "active",
-      "status_note_zh": "Turn12 中途：Lv7 HP14/32 EXP20，位于(22,6)，已行动；Steel axe 命中(21,6)海盗到HP4并受10伤。",
+      "status_note_zh": "第15章 Turn2 起点：Lv7 HP32/32 EXP20，位于(6,5)，未行动。",
       "ai_evaluation_zh": "Lv6，高 HP；Ch12 收掉最后的铁弓敌人，Ch13 多次清杂；是队伍稳定前排。",
       "development_zh": "Lv7 HP24/32 EXP11；已从Lv6升到Lv7（HP上限+1到32），是东侧近战主力。",
       "snapshots": [
