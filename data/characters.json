@@ -1060,10 +1060,29 @@
       ],
       "biography_zh": "奥斯迪亚的重甲骑士；本局 Lv9，高防御的前排。",
       "current_status": "active",
-      "status_note_zh": "第15章 Turn2 起点：Lv9 HP28/28 EXP35，位于(7,4)，未行动；Turn1反击Lahus HP22→9。",
+      "status_note_zh": "第15章 Turn3 起点：Lv9 HP28/28 EXP62，位于(7,4)，未行动；Turn2 Javelin击杀Lahus HP9。",
       "ai_evaluation_zh": "高等级重甲，适合卡位与吸收伤害；因 EXP 价值低，优先让低等级角色收头。",
       "development_zh": "第15章Turn1前出至(7,4)，敌方阶段遭Lahus Javelin攻击无伤（DMG0），反击命中13使Lahus HP22→9，EXP27→35。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 3,
+          "label_zh": "第15章 Turn3 起点（HP28/28 EXP62，击杀Lahus）",
+          "hp": 28,
+          "max_hp": 28,
+          "level": 9,
+          "exp": 62,
+          "pos": [
+            7,
+            4
+          ],
+          "equipment": [
+            "Javelin"
+          ],
+          "source": "mGBA实时游玩：Turn3起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T08:08:57+08:00"
+        },
         {
           "chapter_id": "ch15",
           "turn": 2,
@@ -1139,10 +1158,29 @@
       ],
       "biography_zh": "琳篇加入的修女，性格活泼；治疗是队伍的命脉。",
       "current_status": "active",
-      "status_note_zh": "第15章 Turn2 起点：Lv1 HP17/17 EXP82，位于(3,5)，未行动。",
+      "status_note_zh": "第15章 Turn3 起点：Lv1 HP10/17 EXP83，位于(3,5)，未行动；Turn2敌方阶段被(3,6)敌攻击损失7HP，未阵亡。",
       "ai_evaluation_zh": "低等级治疗者，Ch13 残血 HP8 仍然活着；要给她留安全格并让她多治疗。",
       "development_zh": "Lv1 HP8/17 EXP71；Turn13旧线HP8阵亡→正式回档；重排使用Vulnerary自疗HP8→17，扛弓手一击后HP8进入Turn14。已三次/四次治疗队友（累计EXP）。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 3,
+          "label_zh": "第15章 Turn3 起点（HP10/17 EXP83，被击伤）",
+          "hp": 10,
+          "max_hp": 17,
+          "level": 1,
+          "exp": 83,
+          "pos": [
+            3,
+            5
+          ],
+          "equipment": [
+            "Heal"
+          ],
+          "source": "mGBA实时游玩：Turn3起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T08:08:57+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 16,

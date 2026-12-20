@@ -284,7 +284,7 @@
       "trigger_event_id": null,
       "rollback_turn": null,
       "rollback_checkpoint": null,
-      "summary_zh": "第15章：Turn1五人前出（Oswin7,4/Eliwood6,3/Hector5,4/Dorcas6,5/Serra3,5）；敌方推进，Lahus(9,4)攻击Oswin无伤并被反击HP22→9；全员11无伤进入Turn2，敌19；检查点ch15_03_t2_start.sav；formal 0/5。",
+      "summary_zh": "第15章：Turn1前出；Turn2 Oswin Javelin击杀Lahus HP9（EXP62，敌19→18）；敌方阶段(3,6)攻击Serra HP17→10；全员11存活进入Turn3，敌18；检查点ch15_05_t3_start.sav；formal 0/5。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }

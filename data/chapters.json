@@ -453,7 +453,7 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 2,
+    "turns": 3,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": null,
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章 Turn2 起点，保存 ch15_03_t2_start.sav（有效地图态）。Turn1五人前出：Oswin7,4、Eliwood6,3、Hector5,4、Dorcas6,5、Serra3,5；其余6人留原位。Turn1敌方阶段敌19推进，Lahus(9,4)Javelin攻击Oswin无伤，被Oswin反击HP22→9，Oswin EXP27→35；全员11无伤进入Turn2。敌19（HUD Left未确认）：Boss槽0(21,3)HP31、Lahus(9,4)HP9，其他(7,7)HP21、(5,9)HP19等。目标Seize gate（光标侦察城门在右上城堡，约22,2待靠近确认）。第15章正式时间魔法0/5，全局13。",
+    "notes": "2026-12-20：第15章 Turn3 起点，保存 ch15_05_t3_start.sav。Turn2 Oswin(7,4)以Javelin击杀Lahus(9,4)HP9，HP28/28 EXP35→62，红方19→18；其余前压尝试未成取消；End Turn后敌推进，(3,6)HP19攻击Serra HP17→10、EXP82→83，无人阵亡。Turn3全员11存活可行动；敌18（HUD未确认）：Boss槽0(21,3)HP31、近敌(5,6)HP19/(5,8)HP21/(3,6)HP19/(10,4)HP19等。目标Seize gate（右上城堡区约22,2）；第15章正式时间魔法0/5，全局13。",
     "number": "15"
   }
 ]
