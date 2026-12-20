@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-20T23:26:08+08:00",
+  "updated_at": "2026-12-20T23:42:23+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -488,7 +488,7 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_001_t1_restart6.sav",
       "started_at": "2026-12-20T23:26:08+08:00",
-      "summary_zh": "第16章 Whereabouts Unknown（Eliwood Tale；Castle Caelin；胜利Seize throne；失败Eliwood/Hector/Lyn任一死亡）。2026-12-20 晚由第15章restart-06通关后准备画面按START Fight!进入；Merlinus Deploy选No；蓝11全员存活带入（Eliwood11,25 HP18 EXP11；Marcus8,26 HP33 EXP20；Lowen10,26 Lv11 HP31 EXP59；Rebecca11,26 HP17 EXP97；Bartre12,26 Lv4 HP31 EXP59；Hector14,26 Lv4 HP22 EXP30；Oswin7,27 Lv13 HP32 EXP59；Serra9,27 Lv4 HP19 EXP15；Guy11,27 Lv5 HP23 EXP68；Dorcas13,27 Lv9 HP34 EXP10；Matthew15,27 Lv3 HP18 EXP70）。绿色友军：Lyn Lv5 HP18/18 EXP255（槽11，15,26）及4名Caelin士兵（槽50-53：16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；至少1名NPC士兵存活解锁16x。红方只读25名（Boss Bernard 14,1 HP29 Lv1；其余24名）；Turn1起点ch16_001_t1_restart6.sav。正式时间魔法本章0/5未用（全局18）。",
+      "summary_zh": "第16章 Whereabouts Unknown（Eliwood Tale；Castle Caelin；胜利Seize throne；失败Eliwood/Hector/Lyn任一死亡）。2026-12-20 晚由第15章restart-06通关后准备画面按START Fight!进入；Merlinus Deploy选No；蓝11全员存活带入（Eliwood11,25 HP18 EXP11；Marcus8,26 HP33 EXP20；Lowen10,26 Lv11 HP31 EXP59；Rebecca11,26 HP17 EXP97；Bartre12,26 Lv4 HP31 EXP59；Hector14,26 Lv4 HP22 EXP30；Oswin7,27 Lv13 HP32 EXP59；Serra9,27 Lv4 HP19 EXP15；Guy11,27 Lv5 HP23 EXP68；Dorcas13,27 Lv9 HP34 EXP10；Matthew15,27 Lv3 HP18 EXP70）。绿色友军：Lyn Lv5 HP18/18 EXP255（槽11，15,26）及4名Caelin士兵（槽50-53：16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；至少1名NPC士兵存活解锁16x。红方只读25名（Boss Bernard 14,1 HP29 Lv1；其余24名）；Turn1起点ch16_001_t1_restart6.sav。正式时间魔法本章0/5未用（全局18）。 Turn1首次尝试：Lowen11,22 Iron sword打11,21HP19→9；Rebecca11,23射12,22→16（EXP97→Lv2 EXP9，HP17→8）后由Eliwood11,24 Rescue；敌阶段Eliwood被弓手击杀HP18→2→0 GAME OVER。正式回档tm-ch16-01→读取Turn1起点ch16_001_t1_restart6.sav重打（第16章1/5，全局19）。重打：仅Lowen10,26→11,22 Iron sword打11,21HP19→9（EXP59→67）；Eliwood11,25/Rebecca11,26保持原位；敌阶段Lowen被11,21反击HP31→28、反击击杀11,21（EXP67→91）；弓手攻击Eliwood HP18→11 EXP13；蓝11全员存活；红25→24（其余red位置见Turn2）；绿Lyn+4士兵存活；Turn2起点ch16_004_t2_restart6.sav（Eliwood11,25 HP11/18 EXP13；Marcus8,26 HP33/33 EXP20；Lowen11,22 Lv11 HP28/31 EXP91；Rebecca11,26 HP17/17 EXP97；Bartre12,26 Lv4 HP31/31 EXP59；Hector14,26 Lv4 HP22/22 EXP30；Oswin7,27 Lv13 HP32/32 EXP59；Serra9,27 Lv4 HP19/19 EXP15；Guy11,27 Lv5 HP23/23 EXP68；Dorcas13,27 Lv9 HP34/34 EXP10；Matthew15,27 Lv3 HP18/18 EXP70；绿Lyn15,26 Lv5 HP18/18 EXP255 +4士兵；红24；正式1/5，全局19）。",
       "source": "实时游玩：mGBA输入+只读单位/敌槽+截图；章节信息参考Fire Emblem Wiki/RPGClassics",
       "confidence": "high",
       "losses": []

@@ -4,7 +4,7 @@
   "rule_zh": "正式时间魔法只计算“发现角色已阵亡后回档”；每章上限 5 次。预防性回退、菜单纠正、攻击落空后读回、侦察读档、模拟器崩溃恢复等均记为普通悔棋，不计正式。",
   "legacy_rule_note_zh": "序章–第7章属于旧规则时期，没有完整的正式时间魔法账本；相关读档只作历史记载，不强行折算为正式次数。",
   "limit_per_chapter": 5,
-  "formal_total": 18,
+  "formal_total": 19,
   "chapters_summary": [
     {
       "chapter_id": "ch08",
@@ -63,6 +63,13 @@
       "closed": false,
       "restarts": 6,
       "note_zh": "正式时间魔法5/5用尽（used5/remaining0），未重置；用户授权从章首重开五次后，2026-12-20晚间又按用户指示“先查攻略再重新读档”从restart-05 Turn10起点重开restart-06（蓝11全员存活；Turn12三次读同一Turn12起点调整后方案D成功；Turn13起点敌14；绿色NPC Florina阵亡计当前线永久损失）。攻略reports/ch15_guide.md。"
+    },
+    {
+      "chapter_id": "ch16",
+      "used": 1,
+      "limit": 5,
+      "remaining": 4,
+      "closed": false
     }
   ],
   "formal_events": [
@@ -437,6 +444,29 @@
       "confidence": "high",
       "note_zh": "Lowen阵亡后最后一次正式回档（第15章第5次/上限5，全局第18次）；新线ch15-retry-06，回档Turn4起点。",
       "timeline_id": "ch15-retry-06"
+    },
+    {
+      "id": "tm-ch16-01",
+      "chapter_id": "ch16",
+      "turn": 1,
+      "phase": "enemy_phase",
+      "character_id": "eliwood",
+      "fate": "reloaded",
+      "cause_zh": "第16章Turn1首次尝试：Lowen11,22攻击11,21HP19→9；Rebecca11,23射12,22→16后Eliwood11,24 Rescue她。敌阶段Eliwood被Lahus Ironbow弓手连续攻击HP18→11→0（HP0 flags0x05，GAME OVER画面“FIRE EMBLEM Press START”）。",
+      "checkpoint": "saves/states/ch16_001_t1_restart6.sav",
+      "replan_zh": "读取Turn1起点重打：仅Lowen10,26→11,22 Iron sword攻击11,21；Eliwood/Rebecca保持原位(11,25)/(11,26)不进入敌弓手射程；End Turn1。",
+      "outcome_zh": "Turn2起点：Lowen(11,22) HP28/31 EXP91；Eliwood(11,25) HP11/18 EXP13；Rebecca(11,26) HP17/17 EXP97；蓝11全员存活；红25→24（Lowen反击击杀11,21）；绿Lyn+4士兵存活。",
+      "counted_formal": true,
+      "evidence": [
+        "screenshots/observations/ch16_t1_start@4x.png",
+        "saves/states/ch16_001_t1_restart6.sav",
+        "saves/states/ch16_003_t1_restart6_mid2.sav",
+        "saves/states/ch16_004_t2_restart6.sav"
+      ],
+      "source": "实时游玩：mGBA输入+战斗/死亡画面+只读单位槽",
+      "confidence": "high",
+      "note_zh": "第16章第1次、全局第19次正式时间魔法（发现Eliwood阵亡/GAME OVER后回档）；ch16-restart-06继续。",
+      "timeline_id": "ch16-restart-06"
     }
   ],
   "permanent_losses": [
@@ -1005,7 +1035,7 @@
       "later_note_zh": "按用户晚间指示先查攻略后重新读档到restart-06 Turn10起点；restart-05的Rebecca/Matthew损失作废，不计当前线永久损失。"
     }
   ],
-  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。",
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。",
   "chapter_restarts": [
     {
       "id": "restart-ch15-01",

@@ -573,15 +573,15 @@
     "title_en": "Whereabouts Unknown",
     "status": "in_progress",
     "objective_zh": "Seize throne（压制王座）",
-    "turns": 1,
+    "turns": 2,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
     "party_total": 11,
     "permanent_losses": [],
-    "formal_time_magic_used": 0,
+    "formal_time_magic_used": 1,
     "formal_time_magic_limit": 5,
-    "formal_ledger_note": "0/5：第16章起始，正式时间魔法未使用；全局仍18（第15章用了5/5）。",
+    "formal_ledger_note": "1/5：Turn1初次尝试Eliwood在敌阶段被Lahus Ironbow弓手击杀（HP18→11→0，GAME OVER）→读取Turn1起点ch16_001_t1_restart6.sav重打（正式回档tm-ch16-01）；重打仅Lowen攻击11,21，全员存活进Turn2（Eliwood HP11/18 EXP13；Lowen HP28/31 EXP91；红24）。全局正式时间魔法19。",
     "report_html": null,
     "report_md": null,
     "highlights": null,
@@ -591,7 +591,7 @@
     "biggest_mistake": null,
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20 晚：第16章 Whereabouts Unknown（Eliwood Tale，Castle Caelin，Seize throne）Turn1 起点。由第15章通关后准备画面按START Fight!进入；第15章restart-06队伍带入：蓝11全员存活（Eliwood Lv1 HP18 EXP11；Marcus Lv4 HP33 EXP20；Lowen Lv11 HP31 EXP59；Rebecca Lv1 HP17 EXP97；Bartre Lv4 HP31 EXP59；Hector Lv4 HP22 EXP30；Oswin Lv13 HP32 EXP59；Serra Lv4 HP19 EXP15；Guy Lv5 HP23 EXP68；Dorcas Lv9 HP34 EXP10；Matthew Lv3 HP18 EXP70）。Merlinus Deploy选择No（未部署）。绿色友军：Lyn Lv5 HP18/18 EXP255 (15,26) 及4名Caelin士兵（槽50-53：16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；至少1名NPC士兵存活可解锁16x。红方只读25名（Boss Bernard 14,1 HP29 Lv1；其余24名）。初始档saves/states/ch16_001_t1_restart6.sav。",
+    "notes": "2026-12-20 晚：第16章 Whereabouts Unknown（Eliwood Tale，Castle Caelin，Seize throne）Turn1 起点。由第15章通关后准备画面按START Fight!进入；第15章restart-06队伍带入：蓝11全员存活（Eliwood Lv1 HP18 EXP11；Marcus Lv4 HP33 EXP20；Lowen Lv11 HP31 EXP59；Rebecca Lv1 HP17 EXP97；Bartre Lv4 HP31 EXP59；Hector Lv4 HP22 EXP30；Oswin Lv13 HP32 EXP59；Serra Lv4 HP19 EXP15；Guy Lv5 HP23 EXP68；Dorcas Lv9 HP34 EXP10；Matthew Lv3 HP18 EXP70）。Merlinus Deploy选择No（未部署）。绿色友军：Lyn Lv5 HP18/18 EXP255 (15,26) 及4名Caelin士兵（槽50-53：16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；至少1名NPC士兵存活可解锁16x。红方只读25名（Boss Bernard 14,1 HP29 Lv1；其余24名）。初始档saves/states/ch16_001_t1_restart6.sav。 Turn1首次尝试（Lowen打11,21→9；Rebecca11,23射12,22→16后Eliwood11,24 Rescue她）：敌阶段Eliwood被弓手击杀HP0→GAME OVER；读Turn1起点ch16_001重打（正式时间魔法1/5，tm-ch16-01）。重打只让Lowen10,26→11,22 Iron sword攻击11,21HP19→9（EXP59→67）；敌阶段Lowen被11,21反击HP31→28、反击击杀11,21（EXP67→91）；Eliwood11,25被弓手打HP18→11 EXP13，存活；蓝11全员存活；红25→24；Turn2起点ch16_004_t2_restart6.sav。",
     "number": "16"
   }
 ]

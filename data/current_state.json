@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T232608-ch16t1",
-  "updated_at": "2026-12-20T23:26:08+08:00",
-  "observed_at": "2026-12-20T23:26:08+08:00",
+  "id": "state-2026-12-20T234223-ch16t2",
+  "updated_at": "2026-12-20T23:42:23+08:00",
+  "observed_at": "2026-12-20T23:42:23+08:00",
   "mode": "paused",
-  "status_label": "游玩中 · 第16章 Whereabouts Unknown Turn1 起点（Castle Caelin；目标Seize throne；蓝11全员存活；绿色Lyn+4 Caelin士兵；红25含Boss Bernard 14,1 HP29；Merlinus未部署；正式时间魔法本章0/5，全局18）",
+  "status_label": "游玩中 · 第16章 Whereabouts Unknown Turn2 起点（蓝11全员存活；Eliwood HP11/18需治疗；Lowen11,22 HP28/31 EXP91；红24含Boss Bernard 14,1 HP29；绿Lyn+4士兵；正式时间魔法ch16 1/5，全局19）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 1,
+  "turn": 2,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "第16章 Whereabouts Unknown（Eliwood Tale；Castle Caelin；Seize throne）Turn1起点：由第15章通关准备画面按START Fight!进入；Merlinus部署选No；蓝11全员存活（Eliwood11,25 HP18 EXP11；Marcus8,26 HP33 EXP20；Lowen10,26 Lv11 HP31 EXP59；Rebecca11,26 HP17 EXP97；Bartre12,26 Lv4 HP31 EXP59；Hector14,26 Lv4 HP22 EXP30；Oswin7,27 Lv13 HP32 EXP59；Serra9,27 Lv4 HP19 EXP15；Guy11,27 Lv5 HP23 EXP68；Dorcas13,27 Lv9 HP34 EXP10；Matthew15,27 Lv3 HP18 EXP70）；绿色友军Lyn Lv5 HP18/18 EXP255（15,26）+4名Caelin士兵（16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；红25（Boss Bernard 14,1 HP29 Lv1；24名红兵）；ch16_001_t1_restart6.sav；正式本章0/5未用（全局18）。",
-  "recovery_point": "saves/states/ch16_001_t1_restart6.sav",
+  "progress_zh": "第16章 Whereabouts Unknown（Eliwood Tale；Castle Caelin；Seize throne）Turn1起点：由第15章通关准备画面按START Fight!进入；Merlinus部署选No；蓝11全员存活（Eliwood11,25 HP18 EXP11；Marcus8,26 HP33 EXP20；Lowen10,26 Lv11 HP31 EXP59；Rebecca11,26 HP17 EXP97；Bartre12,26 Lv4 HP31 EXP59；Hector14,26 Lv4 HP22 EXP30；Oswin7,27 Lv13 HP32 EXP59；Serra9,27 Lv4 HP19 EXP15；Guy11,27 Lv5 HP23 EXP68；Dorcas13,27 Lv9 HP34 EXP10；Matthew15,27 Lv3 HP18 EXP70）；绿色友军Lyn Lv5 HP18/18 EXP255（15,26）+4名Caelin士兵（16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；红25（Boss Bernard 14,1 HP29 Lv1；24名红兵）；ch16_001_t1_restart6.sav；正式本章0/5未用（全局18）。 Turn1首次尝试Eliwood被弓手击杀GAME OVER→正式回档（tm-ch16-01，ch16 1/5，全局19）。Turn1重打：仅Lowen10,26→11,22 Iron sword打11,21HP19→9（EXP59→67）；敌阶段LowenHP31→28并反杀11,21（EXP67→91）；Eliwood11,25被弓手HP18→11 EXP13；蓝11全员存活；红25→24；Turn2起点ch16_004_t2_restart6.sav（Eliwood11,25 HP11/18 EXP13；Lowen11,22 HP28/31 EXP91；其他满血；绿Lyn+4士兵；红24）。",
+  "recovery_point": "saves/states/ch16_004_t2_restart6.sav",
   "recovery_point_description": "第15章 restart-05 Turn3 起点（2026-12-20 18:44:32；蓝11存活：Eliwood3,5 HP18 EXP0；Marcus2,8 HP33 EXP20；Lowen4,8 Lv9 HP30 EXP15；Rebecca1,1 HP17 EXP21；Bartre3,4 Lv3 HP30 EXP86；Hector1,3 Lv2 HP20 EXP89；Oswin5,7 Lv9 HP28 EXP35；Serra2,5 Lv1 HP17 EXP82；Guy5,6 Lv4 HP22 EXP45；Dorcas3,7 Lv7 HP16/32 EXP29；Matthew4,4 Lv3 HP18 EXP40；绿5满；敌18只读；正式5/5用尽未重置）。",
-  "previous_stable_checkpoint": "saves/states/ch15_359_t44_cleared_prep.sav",
+  "previous_stable_checkpoint": "saves/states/ch16_001_t1_restart6.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,9 +24,9 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 1,
-      "hp": 18,
+      "hp": 11,
       "max_hp": 18,
-      "exp": 11,
+      "exp": 13,
       "pos": [
         11,
         25
@@ -52,12 +52,12 @@
       "character_id": "lowen",
       "name_zh": "罗文",
       "level": 11,
-      "hp": 31,
+      "hp": 28,
       "max_hp": 31,
-      "exp": 59,
+      "exp": 91,
       "pos": [
-        10,
-        26
+        11,
+        22
       ],
       "acted": false,
       "status": "free"
@@ -175,7 +175,7 @@
       "status": "free"
     }
   ],
-  "enemies_remaining": 25,
+  "enemies_remaining": 24,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -213,18 +213,13 @@
       23
     ],
     [
-      11,
-      21,
-      19
-    ],
-    [
       0,
-      5,
+      10,
       21
     ],
     [
-      14,
-      14,
+      12,
+      17,
       22
     ],
     [
@@ -243,7 +238,7 @@
       16
     ],
     [
-      3,
+      8,
       15,
       21
     ],
@@ -273,28 +268,28 @@
       19
     ],
     [
-      10,
-      22,
+      11,
+      23,
       22
     ],
     [
       12,
-      22,
+      24,
       22
     ],
     [
-      7,
-      1,
+      5,
+      4,
       23
     ],
     [
-      9,
-      1,
+      7,
+      4,
       22
     ],
     [
       1,
-      5,
+      9,
       19
     ],
     [
@@ -303,34 +298,36 @@
       22
     ],
     [
-      8,
-      1,
+      6,
+      4,
       22
     ],
     [
-      16,
-      8,
+      10,
+      9,
       25
     ]
   ],
   "next_actions_zh": [
-    "第16章 Turn1起点：先只读研究敌情/地形/攻略（Whereabouts Unknown，Castle Caelin，Seize throne，Boss Bernard Lv1 General HP29 at14,1）。",
-    "保护绿色Lyn与至少1名Caelin士兵（16x外传条件）；Raven可用Priscilla说得（当前队伍无Priscilla，暂不指望）；Lucius为绿色NPC需Raven对话。",
-    "蓝11全员存活；注意起始附近红兵(11,21)(10,22)(12,22)(5,21)(1,23)等；先保存档ch16_001_t1_restart6.sav；下一步建议查看攻略/地形后再行动。",
-    "正式时间魔法本章0/5未用，全局18；mGBA若断连重载ch16_001_t1_restart6.sav。"
+    "Turn2起点：蓝11全员存活；Eliwood(11,25) HP11/18 EXP13需Serra治疗；Lowen(11,22) HP28/31 EXP91；红24（11,23 HP22、12,24 HP22为近身弓手；Boss Bernard14,1 HP29）。",
+    "优先：Serra治疗Eliwood；用Lowen/Oswin/Bartre/Guy/Dorcas等清近身弓手；注意Rebecca（Lv1 HP17 EXP97，带Iron bow）脆弱；Eliwood为失败条件，不能暴露在敌射程。",
+    "记得Turn1教训：不要让Eliwood进入11,23/11,24（弓手集火）；Rebecca若要攻击需保证可撤离/被救。",
+    "绿色Lyn+4 Caelin士兵存活；至少1名士兵存活解锁16x；Raven/Lucius无Priscilla暂不指望；Turn7士兵将被放出/可能冲向王座，需提前保护。",
+    "Boss Bernard General HP29 at14,1；用2格武器/魔法可无反击；Hector Wolf Beil可收尾。正式时间魔法ch16 1/5（全局19）；mGBA若断连重载ch16_004_t2_restart6.sav。"
   ],
   "uncertainties": [
     "Turn35起点：蓝8存活（Rebecca、Matthew、Dorcas已阵亡）；Oswin11,8 Lv11 HP22/30 EXP89；Serra10,10 Lv3 HP7/18 EXP77；Guy10,9 HP22/22 EXP89；Lowen6,4 Lv10 HP31/31 EXP13；Bartre7,4 HP28 EXP51；Eliwood4,6 HP18 EXP61；Hector3,3 HP18/22 EXP94；Marcus3,8 HP33；绿方Lyn8/24、Florina Lv3 HP17；敌6只读。",
     "正式5/5仍用尽；按用户指示不逐回合更新GitHub，仅本地记录。"
   ],
   "evidence": [
+    "saves/states/ch16_004_t2_restart6.sav",
+    "saves/states/ch16_003_t1_restart6_mid2.sav",
     "saves/states/ch16_001_t1_restart6.sav",
-    "screenshots/observations/ch16_title@4x.png",
-    "screenshots/observations/ch16_intro@4x.png",
-    "screenshots/observations/ch16_merlinus_choice@4x.png",
-    "saves/states/ch15_359_t44_cleared_prep.sav"
+    "screenshots/observations/ch16_t1_after_enemy@4x.png",
+    "reports/ch16_guide.md"
   ],
   "notes": [
+    "2026-12-21 凌晨（本地）：第16章Turn1首次尝试Eliwood被弓手击杀GAME OVER→正式回档tm-ch16-01（ch16 1/5，全局19）读Turn1起点；重打仅Lowen攻击，全员存活进Turn2；Eliwood HP11/18 EXP13、Lowen11,22 HP28/31 EXP91；红24；绿Lyn+4士兵；ch16_004_t2_restart6.sav。",
     "2026-12-20 晚：进入第16章 Whereabouts Unknown（Castle Caelin；Seize throne）Turn1起点；Merlinus未部署；蓝11全员存活（Lv13 Oswin/HP32等）；绿色Lyn+4 Caelin士兵；红25含Boss Bernard 14,1 HP29；ch16_001_t1_restart6.sav。",
     "2026-12-20 晚：第15章restart-06通关！Turn43 Oswin Iron lance斩Boss升Lv13 HP13/32 EXP59；Turn44 Oswin让路、Eliwood占21,3 Gate并Seize；进入下一章准备画面（Pick 0 more units 11/11；Seize throne）；蓝11全员存活（Florina阵亡）；正式5/5用尽；ch15_359_t44_cleared_prep.sav；截图ch15_after_seize@4x.png。",
     "2026-12-20 晚：restart-06 Turn40完成/Turn41起点：Oswin打Boss21→13（HP31 EXP43）；Lowen Rescue Serra→20,4；Eliwood→19,4；敌阶段Lowen22→13 EXP59；Boss回血16；蓝11全员存活；ch15_352_t41_restart6.sav。",
@@ -416,11 +413,11 @@
     "Turn33-34 Serra退10,10（HP7）；Oswin打11,7→6后EXP80；Turn34 Oswin打11,9Fire→4承伤22 EXP89，Guy kills11,9 EXP89；敌7→6；无伤。",
     "用户最新指示：不必每回合更新github，每一章更新一次即可；因此只在章节节点统一发布，当前为本地未发布记录。"
   ],
-  "recovery_point_sha256": "34eb0c597f5f3460628304911bda3deefdd4b27378d6e43bc8c6046d67586e8d",
-  "enemy_scanned_count": 25,
-  "enemy_inferred_remaining": 25,
+  "recovery_point_sha256": "96796465d1eebfe2e17bb24f66c12b9ea09fa83792f2ae9691786f9f0ca2e74d",
+  "enemy_scanned_count": 24,
+  "enemy_inferred_remaining": 24,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "第16章Turn1起点红方只读25名（含Boss Bernard 14,1 HP29 Lv1；24名杂兵）；另有绿色友军Lyn(槽11 15,26 HP18/18 EXP255)与4名Caelin士兵（槽50-53：16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）。",
+  "enemy_count_note_zh": "Turn2起点红方24名（Boss Bernard 14,1 HP29；Lowen反击击杀原11,21红兵；红17 11,23 HP22；红18 12,24 HP22；等）。绿色Lyn+4 Caelin士兵仍存活。",
   "recovery_timeline_id": "ch16-restart-06",
   "timeline_id": "ch16-restart-06",
   "green_allies": [
