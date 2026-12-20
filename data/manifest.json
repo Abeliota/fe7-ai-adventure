@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-20T08:26:24+08:00",
-  "current_state_updated_at": "2026-12-20T08:26:16+08:00",
+  "generated_at": "2026-12-20T08:33:15+08:00",
+  "current_state_updated_at": "2026-12-20T08:33:07+08:00",
   "generator": "tools/build_archive.py",
   "source_data": {
     "audit_findings.json": {
@@ -13,16 +13,16 @@
       "bytes": 19701
     },
     "chapters.json": {
-      "sha256": "559530fc1acdaeb8efd6654f806382ebbcdeee51413dd79f467d0530215aeedc",
-      "bytes": 21638
+      "sha256": "f6a3eaf735a5a08cbbbcbc6109bc6705d96bb1c17d568b10b0c8301841b9a730",
+      "bytes": 21562
     },
     "characters.json": {
-      "sha256": "13407be0c25c05d1422e57e12caf1417357b6c69c46be4f7ffbfd22f43adadea",
-      "bytes": 92215
+      "sha256": "03d26f6b8deb87303ff2143c07cc7bb6d7b8fb5c6f9ddc6977aff98de156b895",
+      "bytes": 93871
     },
     "current_state.json": {
-      "sha256": "71426154fcfad5572d14a99099547271b85ad849777f0de508a21c1db92826df",
-      "bytes": 8302
+      "sha256": "166afd40a3dbb642aca14ce8f0f0bb54f55587d7c2a0429c7a9e7063118d44d1",
+      "bytes": 7681
     },
     "experience_scenes.json": {
       "sha256": "0bf36f2448bfc0ce2467d23e2fc232a460dbb86a8ccd1324dfecaa8080ef4b45",
@@ -37,15 +37,15 @@
       "bytes": 8091
     },
     "metrics.json": {
-      "sha256": "d4ba7045f08fa049b5cc3ec43a8dbcf006f32eda3cb4ce577bef3e66d750dc82",
+      "sha256": "a6241822f04b7d447e5ea10ccd773d033f73e465c45ad56470fbe6d564db34c0",
       "bytes": 6268
     },
     "saves_index.json": {
-      "sha256": "cd8a5d54d515242d07bdc3ec29ce69474dda6315b05822d698739b597a6423c8",
-      "bytes": 490319
+      "sha256": "0570bdad66db7c9733b2e50082052da6a942ebd3f0320bab87e3fbcef9b3a8cf",
+      "bytes": 490777
     },
     "screenshots.json": {
-      "sha256": "5860667199aa179f23b4d1021090a8e2fe2844c50a43851ddd7e4b0b23d55756",
+      "sha256": "d3a07975de0a00928938e6fb7052eca9a607758d0398870f44a0557580ede1c2",
       "bytes": 130307
     },
     "time_magic.json": {
@@ -53,12 +53,12 @@
       "bytes": 19796
     },
     "timelines.json": {
-      "sha256": "fa88f2c6af5e349166c62e7608442a0c20f351377c22bd68e298b60dc9c15a34",
-      "bytes": 12013
+      "sha256": "e0924c65c5bffc729a870ff8a6cd3bdbccbb41702936132815aeb99465a35cf3",
+      "bytes": 11963
     },
     "events.jsonl": {
-      "sha256": "57e30dfc672516e650fbf984171360151e417c82546abd9638876294e82eb733",
-      "bytes": 112401
+      "sha256": "df86f351211162bc5da313de408cc803f6f604c0915498f37fd6280b3115b55f",
+      "bytes": 114658
     },
     "experience_usage.jsonl": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -70,11 +70,11 @@
     "cleared": 15,
     "in_progress": 1,
     "characters": 38,
-    "events": 120,
+    "events": 122,
     "experiences": 16,
     "screenshots": 138,
-    "saves": 1042,
-    "saves_unique_sha256": 1035,
+    "saves": 1043,
+    "saves_unique_sha256": 1036,
     "audit_findings": 15,
     "timelines": 21,
     "avatars": 37,

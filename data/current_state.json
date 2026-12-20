@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T082616-ch15t5start",
-  "updated_at": "2026-12-20T08:26:16+08:00",
-  "observed_at": "2026-12-20T08:26:16+08:00",
+  "id": "state-2026-12-20T083307-ch15t6start",
+  "updated_at": "2026-12-20T08:33:07+08:00",
+  "observed_at": "2026-12-20T08:33:07+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · 第15章 Turn5 起点（Lowen铁剑断裂仍击杀路线：Lahus HP21→5；Guy补刀击杀 EXP78；Oswin EXP95；Serra退1,5 HP6；全员11存活；敌17）",
+  "status_label": "暂停游玩 · 第15章 Turn6 起点（Guy Killing edge击杀(5,9)Lahus→Lv5 HP22/23 EXP11；敌17→16；Dorcas HP8/32 EXP38；Eliwood EXP11；全员11存活）",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch15_08_t5_start.sav",
+  "source": "mGBA live observation + saves/states/ch15_09_t6_start.sav",
   "chapter_id": "ch15",
   "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 5,
+  "turn": 6,
   "phase": "player_phase_start",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "Turn4玩家阶段：Lowen(2,6)以Iron sword双击(3,6)Lahus HP21，造成16→HP5；战斗中“An Iron sword broke!”铁剑断裂（耐久0）；敌方反击未造成伤害，Lowen HP30/30、EXP28→36；Guy(5,6)→(4,6)以Killing edge攻击HP5的Lahus：命中击杀（HP5→0），HP22/22、EXP45→78；红方16→15。Serra(3,5)→(1,5)后撤Wait，HP6/17 EXP84；Oswin(6,5)以Javelin攻击(7,6)Lahus HP22：命中造成13，敌HP22→9，Oswin HP28/28、EXP86→95（敌Iron lance无法反击）。Dorcas尝试移动到(6,6)未成取消，仍在(5,5)HP16。End Turn。Turn4敌方阶段：绿方Sain等参战（Sain vs Lahus战斗动画等）；我方无伤、全员11存活；HP与Turn4起点相同（Serra6、Dorcas16等）。敌只读扫描15→17，出现新红方位置如(15,2)HP20、(15,4)HP22、以及(5,9)HP9、(6,9)HP22等（疑似增援/调动；HUD Left未确认）。Turn5起点：全员11可行动（Hector背Matthew）；敌17（HUD未确认）：Boss槽0(21,3)HP31、(3,6)已清、(7,6)HP9已移至(5,9)等；目标Seize gate；正式时间魔法0/5，全局13。",
-  "recovery_point": "saves/states/ch15_08_t5_start.sav",
-  "recovery_point_description": "第15章 Turn5 起点保存的 mGBA 检查点（2026-12-20 08:25:54；Turn4后全员11存活无伤；Serra HP6 EXP84在(1,5)；Dorcas HP16 EXP29在(5,5)；Lowen HP30 Lv9 EXP36在(2,6)铁剑已断；Guy HP22 EXP78在(4,6)；Oswin HP28 EXP95在(6,5)；Hector背Matthew于(5,4)；敌17只读；目标Seize gate）。",
-  "previous_stable_checkpoint": "saves/states/ch15_07_t4_start.sav",
+  "progress_zh": "Turn5：Guy(4,6)→(5,8)，以Killing edge攻击(5,9)Lahus HP9：预测Guy HP22/Mt8x2/Hit74/Crit36 vs Lahus HP9/Mt9/Hit76；命中击杀（HP9→0），Guy升级 Lv4→Lv5，HP上限22→23，当前HP22/23、EXP11；红方17→16。Serra仍HP6在(1,5)；Dorcas HP16(5,5)；未再移动其他单位。End Turn。Turn5敌方阶段：敌(6,9)HP22→(5,6)攻击Dorcas：Dorcas HP16→8/32、EXP29→38；Dorcas反击命中造成13，敌HP22→9。另有敌槽1(8,1)HP22→(7,3)HP12；Eliwood HP18/18不变、EXP0→11（推断遭其攻击并反击10，未亲眼见该场动画，仅以结果记录）。其他己方HP不变；全员11存活。Turn6起点：全员11可行动（Hector背Matthew）；敌16（HUD Left未确认）：Boss槽0(21,3)HP31、近敌(5,6)HP9、(7,3)HP12、(10,5)HP22、(9,5)HP22、(10,4)HP19等。Dorcas HP8、Serra HP6危急；目标Seize gate；正式时间魔法0/5，全局13。",
+  "recovery_point": "saves/states/ch15_09_t6_start.sav",
+  "recovery_point_description": "第15章 Turn6 起点保存的 mGBA 检查点（2026-12-20 08:32:51；Turn5后全员11存活；Guy Lv5 HP22/23 EXP11在(5,8)；Dorcas HP8/32 EXP38在(5,5)；Eliwood HP18/18 EXP11；Serra HP6在(1,5)；Hector背Matthew；敌16只读；目标Seize gate）。",
+  "previous_stable_checkpoint": "saves/states/ch15_08_t5_start.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -30,7 +30,7 @@
       "hp": 18,
       "max_hp": 18,
       "level": 1,
-      "exp": 0,
+      "exp": 11,
       "acted": false
     },
     {
@@ -128,13 +128,13 @@
       "character_id": "guy",
       "name_zh": "疾",
       "pos": [
-        4,
-        6
+        5,
+        8
       ],
       "hp": 22,
-      "max_hp": 22,
-      "level": 4,
-      "exp": 78,
+      "max_hp": 23,
+      "level": 5,
+      "exp": 11,
       "acted": false
     },
     {
@@ -144,10 +144,10 @@
         5,
         5
       ],
-      "hp": 16,
+      "hp": 8,
       "max_hp": 32,
       "level": 7,
-      "exp": 29,
+      "exp": 38,
       "acted": false
     },
     {
@@ -164,7 +164,7 @@
       "acted": false
     }
   ],
-  "enemies_remaining": 17,
+  "enemies_remaining": 16,
   "enemy_boss": null,
   "enemy_positions": [
     [
@@ -173,9 +173,9 @@
       31
     ],
     [
-      8,
-      1,
-      22
+      7,
+      3,
+      12
     ],
     [
       12,
@@ -183,12 +183,12 @@
       21
     ],
     [
-      11,
-      1,
+      10,
+      5,
       22
     ],
     [
-      15,
+      11,
       2,
       20
     ],
@@ -203,18 +203,18 @@
       19
     ],
     [
-      18,
-      15,
+      21,
+      13,
       17
     ],
     [
-      15,
-      11,
+      13,
+      9,
       3
     ],
     [
-      15,
-      4,
+      9,
+      5,
       22
     ],
     [
@@ -229,13 +229,8 @@
     ],
     [
       5,
-      9,
-      9
-    ],
-    [
       6,
-      9,
-      22
+      9
     ],
     [
       11,
@@ -254,33 +249,31 @@
     ]
   ],
   "next_actions_zh": [
-    "从 recovery_point 恢复（第15章 Turn5；全员11可行动；目标Seize gate；敌17）",
-    "先治疗Serra HP6、Dorcas HP16；Hector可先Drop Matthew再行动；别再让残血单位暴露。",
-    "Lowen铁剑已断只剩Javelin(17)；Guy EXP78/22血(4,6)、Oswin EXP95(6,5)可继续输出；处理(5,9)HP9、(6,9)HP22等。",
-    "继续向东南/右上城堡Push，最终让Eliwood到Gate；遇阵亡按正式时间魔法规则记账。"
+    "从 recovery_point 恢复（第15章 Turn6；全员11可行动；目标Seize gate；敌16）",
+    "Dorcas HP8在(5,5)、Serra HP6在(1,5)：必须立即保护；用Heal/药/救援或后撤，别让Dorcas再挨一下。",
+    "近敌(5,6)HP9可击杀（Guy5,8/奥斯温6,5/Oswin Javelin等）；(7,3)HP12威胁Eliwood；Guy5,8 HP22 EXP11可继续输出。",
+    "继续向东南/右上城堡推进，最终让Eliwood到Gate；遇阵亡按正式时间魔法规则记账。"
   ],
   "uncertainties": [
-    "Turn4：Lowen(2,6)Iron sword攻击(3,6)Lahus HP21→5（16伤），Iron sword断裂（耐久0）；Lowen HP30/30不变、EXP28→36。Guy(4,6)Killing edge击杀HP5 Lahus，HP22 EXP45→78。Oswin(6,5)Javelin攻击(7,6)Lahus HP22→9，HP28 EXP86→95（无反击）。",
-    "Serra退到(1,5)HP6 EXP84；Dorcas尝试到(6,6)未成取消，仍在(5,5)HP16；Hector背Matthew。",
-    "Turn4敌方阶段：绿方Sain等参战；我方无伤、全员11存活；敌扫描15→17，出现新红方位置（(15,2)HP20、(15,4)HP22等）疑似增援/调动；HUD未确认。",
-    "Turn5起点：Lowen仅剩Javelin（17发）；Serra HP6、Dorcas HP16；Hector背Matthew；目标Seize gate；第15章正式时间魔法0/5，全局13。"
+    "Turn5：Guy(4,6)→(5,8)，Killing edge击杀(5,9)Lahus HP9；升级Lv4→Lv5，HP上限22→23，HP22/23、EXP11；红方17→16。",
+    "Turn5敌方阶段：敌(6,9)HP22→(5,6)攻击Dorcas：Dorcas HP16→8、EXP29→38；Dorcas反击13使敌HP22→9。",
+    "Turn5敌方阶段：敌槽1(8,1)HP22→(7,3)HP12，Eliwood HP18不变、EXP0→11（推断Eliwood被其攻击并反击10；未直接看到该场动画）。",
+    "Turn6起点：全员11存活；Dorcas HP8、Serra HP6危急；Guy Lv5 HP22/23 EXP11在(5,8)；Hector背Matthew；敌16（HUD未确认）；目标Seize gate；第15章正式时间魔法0/5，全局13。"
   ],
   "evidence": [
-    "saves/states/ch15_08_t5_start.sav",
-    "screenshots/observations/ch15_t4_lowen_forecast.png",
-    "screenshots/observations/ch15_t4_guy_forecast.png",
-    "screenshots/observations/ch15_t4_oswin_forecast.png",
-    "screenshots/observations/ch15_t5_start.png"
+    "saves/states/ch15_09_t6_start.sav",
+    "screenshots/observations/ch15_t5_guy_forecast.png",
+    "screenshots/observations/ch15_t6_start.png"
   ],
   "notes": [
-    "2026-12-20 上午：第15章Turn4 Lowen铁剑打断但仍打残(3,6)Lahus；Guy Killing edge补刀击杀（EXP45→78）；Oswin Javelin打(7,6)Lahus到9（EXP86→95）；Serra退(1,5)HP6；敌方阶段绿方Sain等参战、我方无伤；敌15→17（疑似增援）；全员11存活进入Turn5；新恢复点ch15_08_t5_start.sav；formal0/5（全局13）。",
+    "2026-12-20 上午：第15章Turn5 Guy Killing edge击杀(5,9)Lahus HP9，升级Lv5 HP22/23 EXP11，敌17→16；敌方阶段Dorcas被(5,6)攻击HP16→8 EXP38（反击敌到9），Eliwood EXP0→11；全员11存活进入Turn6；新恢复点ch15_09_t6_start.sav；formal0/5（全局13）。",
     "第14章已cleared；第15章进行中；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "686d643618f876db64f2802d2e993b4651ee634c77f32d0cae099db7d27c19f7",
-  "enemy_scanned_count": 17,
-  "enemy_inferred_remaining": 17,
+  "recovery_point_sha256": "bb3e707c0fff0354ee05ef85c0d2af093a0597f4caed653d7f793c83c9211a2b",
+  "enemy_scanned_count": 16,
+  "enemy_inferred_remaining": 16,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "只读扫描红方17名（Turn4我方击杀1后15，敌方阶段后17；出现(15,2)HP20、(15,4)HP22等新红方位置，疑似增援/调动；HUD Left未确认；槽83不计）。",
+  "enemy_count_note_zh": "只读扫描红方16名（Turn5击杀(5,9)Lahus后17→16；绿/其他槽79(7,0,HP138)等未计入）；HUD Left未确认。",
   "recovery_timeline_id": "ch15-live",
   "timeline_id": "ch15-live"
 }

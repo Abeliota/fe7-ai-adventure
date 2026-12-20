@@ -284,7 +284,7 @@
       "trigger_event_id": null,
       "rollback_turn": null,
       "rollback_checkpoint": null,
-      "summary_zh": "第15章：Turn4 Lowen铁剑断裂仍将(3,6)Lahus打至5，Guy Killing edge补刀，Oswin将(7,6)Lahus打至9（EXP95）；Serra退(1,5)HP6；Turn4敌方阶段绿方Sain等参战、我方无伤；敌15→17（疑似增援）；全员11存活进入Turn5；检查点ch15_08_t5_start.sav；formal0/5。",
+      "summary_zh": "第15章：Turn5 Guy Killing edge击杀(5,9)Lahus，升级Lv5 HP22/23 EXP11，敌17→16；敌方阶段(5,6)敌攻击Dorcas HP16→8（反击敌到9），Eliwood EXP11；全员11存活进入Turn6，敌16；检查点ch15_09_t6_start.sav；formal0/5。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }

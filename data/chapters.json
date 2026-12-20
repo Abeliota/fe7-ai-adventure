@@ -453,7 +453,7 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 5,
+    "turns": 6,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": null,
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章 Turn5 起点，保存 ch15_08_t5_start.sav。Turn4 Lowen(2,6)Iron sword打断仍将(3,6)Lahus HP21→5（EXP28→36，铁剑断）；Guy(4,6)Killing edge补刀击杀HP5 Lahus（EXP45→78，敌16→15）；Serra退(1,5)HP6；Oswin(6,5)Javelin打(7,6)Lahus HP22→9（EXP86→95）；Dorcas留(5,5)HP16。Turn4敌方阶段绿方Sain等参战；我方无伤、全员11存活；敌只读15→17（(15,2)HP20/(15,4)HP22等新红方位置，疑似增援/调动；HUD未确认）。Turn5全员可行动；Hector背Matthew；目标Seize gate；正式时间魔法0/5，全局13。",
+    "notes": "2026-12-20：第15章 Turn6 起点，保存 ch15_09_t6_start.sav。Turn5 Guy(5,8)Killing edge击杀(5,9)Lahus HP9，升级Lv5 HP22/23 EXP11，敌17→16；Turn5敌方阶段敌(5,6)HP9攻击Dorcas HP16→8 EXP38（反击13使敌HP22→9）；敌(7,3)HP12，Eliwood EXP0→11（推断反击10）。全员11存活进入Turn6；Dorcas HP8、Serra HP6危急；Hector背Matthew；敌16只读（HUD未确认）：Boss(21,3)31、(5,6)9、(7,3)12、(10,5)22、(9,5)22等。目标Seize gate；正式时间魔法0/5，全局13。",
     "number": "15"
   }
 ]

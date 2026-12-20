@@ -17,10 +17,29 @@
       ],
       "biography_zh": "费雷侯爵艾尔巴特之子，为寻找失踪的父亲踏上旅程；队伍的核心与压制点。",
       "current_status": "active",
-      "status_note_zh": "第15章 Turn2 起点：Lv1 HP18/18 EXP0，位于(6,3)，未行动；目标Seize gate。",
+      "status_note_zh": "第15章 Turn6 起点：Lv1 HP18/18 EXP11，位于(6,3)，未行动；Turn5敌方阶段EXP0→11（HP未损）。",
       "ai_evaluation_zh": "低等级但必须保命；用细剑对骑兵/重甲特效创造补刀机会。",
       "development_zh": "还在成长期；与马库斯、罗文等老骑士的等级差明显，后续要让他多拿安全 EXP，不能只当移动的压制点。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 6,
+          "label_zh": "第15章 Turn6 起点（HP18/18 EXP11）",
+          "hp": 18,
+          "max_hp": 18,
+          "level": 1,
+          "exp": 11,
+          "pos": [
+            6,
+            3
+          ],
+          "equipment": [
+            "Rapier"
+          ],
+          "source": "mGBA实时游玩：Turn6起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T08:33:07+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 13,
@@ -1447,10 +1466,29 @@
       ],
       "biography_zh": "被马修说得（Talk）后加入的剑士；持必杀之剑，Lv3。",
       "current_status": "active",
-      "status_note_zh": "第15章 Turn5 起点：Lv4 HP22/22 EXP78，位于(4,6)，未行动；Turn4 Killing edge击杀HP5 Lahus。",
+      "status_note_zh": "第15章 Turn6 起点：Lv5 HP22/23 EXP11，位于(5,8)，未行动；Turn5 Killing edge击杀Lahus并升级Lv4→Lv5。",
       "ai_evaluation_zh": "Ch13 T17 加入；对博伊斯必杀之剑 Mt0，说明高防重甲不是他的猎场；对一般敌人则可用必杀与速度。",
       "development_zh": "Lv4 HP16/22 EXP12；必杀之剑高爆发但 HP22 上限偏脆；Turn2 曾 HP13→6，Turn3 用伤药后回到16；先与口袋阵/治疗配合。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 6,
+          "label_zh": "第15章 Turn6 起点（Lv5 HP22/23 EXP11）",
+          "hp": 22,
+          "max_hp": 23,
+          "level": 5,
+          "exp": 11,
+          "pos": [
+            5,
+            8
+          ],
+          "equipment": [
+            "Killing edge"
+          ],
+          "source": "mGBA实时游玩：Turn6起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T08:33:07+08:00"
+        },
         {
           "chapter_id": "ch15",
           "turn": 5,
@@ -1598,10 +1636,29 @@
       ],
       "biography_zh": "琳篇早期加入的战士；忠厚可靠，斧系输出。",
       "current_status": "active",
-      "status_note_zh": "第15章 Turn5 起点：Lv7 HP16/32 EXP29，位于(5,5)，未行动。",
+      "status_note_zh": "第15章 Turn6 起点：Lv7 HP8/32 EXP38，位于(5,5)，未行动；Turn5被(5,6)敌打至8血，危急。",
       "ai_evaluation_zh": "Lv6，高 HP；Ch12 收掉最后的铁弓敌人，Ch13 多次清杂；是队伍稳定前排。",
       "development_zh": "Lv7 HP24/32 EXP11；已从Lv6升到Lv7（HP上限+1到32），是东侧近战主力。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 6,
+          "label_zh": "第15章 Turn6 起点（HP8/32 EXP38，危急）",
+          "hp": 8,
+          "max_hp": 32,
+          "level": 7,
+          "exp": 38,
+          "pos": [
+            5,
+            5
+          ],
+          "equipment": [
+            "Steel axe"
+          ],
+          "source": "mGBA实时游玩：Turn6起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T08:33:07+08:00"
+        },
         {
           "chapter_id": "ch15",
           "turn": 4,
