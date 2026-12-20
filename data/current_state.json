@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T080857-ch15t3start",
-  "updated_at": "2026-12-20T08:08:57+08:00",
-  "observed_at": "2026-12-20T08:08:57+08:00",
+  "id": "state-2026-12-20T081840-ch15t4start",
+  "updated_at": "2026-12-20T08:18:40+08:00",
+  "observed_at": "2026-12-20T08:18:40+08:00",
   "mode": "paused",
-  "status_label": "暂停游玩 · 第15章 Turn3 起点（Oswin Javelin击杀Lahus EXP62；敌18；Serra被击HP10/17；全员11存活；目标Seize gate）",
+  "status_label": "暂停游玩 · 第15章 Turn4 起点（Turn3清2敌、敌17→16；Serra HP6/17 EXP84；Dorcas HP16/32 EXP29；全员11存活；Hector背Matthew）",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch15_05_t3_start.sav",
+  "source": "mGBA live observation + saves/states/ch15_07_t4_start.sav",
   "chapter_id": "ch15",
   "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 3,
+  "turn": 4,
   "phase": "player_phase_start",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "Turn2：奥斯温(7,4)HP28/28以Javelin攻击(9,4)的Lahus HP9（Mt13/Hit76/Crit4，敌Mt0/Hit58）；命中造成13，Lahus HP9→0被击杀；奥斯温HP28/28、EXP35→62。红方19→18。随后其余单位尝试前压/攻击未成功，取消；End Turn。Turn2敌方阶段：敌18继续推进/调整（如(5,6)HP19、(5,8)HP21、(3,6)HP19等）。Serra HP17→10/17、EXP82→83（遭敌(3,6)HP19攻击，无阵亡）；其余己方HP不变。进入Turn3：全员11存活可行动；敌18（HUD Left未确认）：Boss槽0(21,3)HP31、近敌(5,6)HP19、(5,8)HP21、(3,6)HP19、(7,?已移)等。Oswin HP28/28 EXP62在(7,4)，Serra HP10/17 EXP83在(3,5)；Eliwood6,3、Hector5,4、Dorcas6,5等前排保持。目标Seize gate；第15章正式时间魔法0/5，全局13。",
-  "recovery_point": "saves/states/ch15_05_t3_start.sav",
-  "recovery_point_description": "第15章 Turn3 起点保存的 mGBA 检查点（2026-12-20 08:08:40；Turn2敌方阶段后全员11存活；Serra HP10/17 EXP83；Oswin HP28/28 EXP62在(7,4)；敌18（只读，HUD未确认）；目标Seize gate）。",
-  "previous_stable_checkpoint": "saves/states/ch15_04_t2_lahuskill.sav",
+  "progress_zh": "Turn3玩家阶段：Lowen(1,4)→(2,6)以Iron sword双击击杀(3,6)Lahus HP19，HP30/30、EXP7→28；Serra在(3,5)用最后1瓶Vulnerary，HP10→17/17（道具剩0）；Dorcas(6,5)→(5,5)以Steel axe攻击(5,6)Lahus HP19：命中15→HP4，敌反击8x2=16→Dorcas HP32→16、EXP20→29；Oswin(7,4)→(6,5)以Javelin击杀(5,6)Lahus HP4，HP28/28、EXP62→86；Hector(5,4)对邻接单位使用Rescue，实际背起的是Matthew（Matthew(4,4)→(5,4) flags0x21；Hector flags0x10，Aid12）；Guy(2,4)→(5,6)并Wait，站到Dorcas与(5,8)敌人之间作盾；其余未动，End Turn。Turn3敌方阶段：绿方Lyn等参战（Lyn vs Lahus等战斗动画），敌18→17→Turn4起点16（期间(8,0)/(9,0)HP22等红方新位置出现，是否增援未确认）；我方Serra遭(3,6)HP21 Iron lance攻击，HP17→6/17、EXP83→84，未阵亡；其他己方HP不变。Turn4起点：全员11存活可行动（Hector背Matthew；Matthew被背）；敌16（HUD Left未确认）：Boss槽0(21,3)HP31、近敌(3,6)HP21/(7,6)HP22/(8,6)HP22、(10,4)HP19等。目标Seize gate；正式时间魔法第15章0/5，全局13。",
+  "recovery_point": "saves/states/ch15_07_t4_start.sav",
+  "recovery_point_description": "第15章 Turn4 起点保存的 mGBA 检查点（2026-12-20 08:18:16；Turn3后全员11存活；Serra HP6/17 EXP84；Dorcas HP16/32 EXP29；Oswin HP28/28 EXP86在(6,5)；Lowen HP30 EXP28在(2,6)；Guy(5,6)；Hector背Matthew于(5,4)；敌16只读；目标Seize gate）。",
+  "previous_stable_checkpoint": "saves/states/ch15_06_t3_mid.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -50,13 +50,13 @@
       "character_id": "lowen",
       "name_zh": "罗文",
       "pos": [
-        1,
-        4
+        2,
+        6
       ],
       "hp": 30,
       "max_hp": 30,
       "level": 9,
-      "exp": 7,
+      "exp": 28,
       "acted": false
     },
     {
@@ -102,13 +102,13 @@
       "character_id": "oswin",
       "name_zh": "奥森",
       "pos": [
-        7,
-        4
+        6,
+        5
       ],
       "hp": 28,
       "max_hp": 28,
       "level": 9,
-      "exp": 62,
+      "exp": 86,
       "acted": false
     },
     {
@@ -118,18 +118,18 @@
         3,
         5
       ],
-      "hp": 10,
+      "hp": 6,
       "max_hp": 17,
       "level": 1,
-      "exp": 83,
+      "exp": 84,
       "acted": false
     },
     {
       "character_id": "guy",
       "name_zh": "疾",
       "pos": [
-        2,
-        4
+        5,
+        6
       ],
       "hp": 22,
       "max_hp": 22,
@@ -141,20 +141,20 @@
       "character_id": "dorcas",
       "name_zh": "多尔克斯",
       "pos": [
-        6,
+        5,
         5
       ],
-      "hp": 32,
+      "hp": 16,
       "max_hp": 32,
       "level": 7,
-      "exp": 20,
+      "exp": 29,
       "acted": false
     },
     {
       "character_id": "matthew",
       "name_zh": "马修",
       "pos": [
-        4,
+        5,
         4
       ],
       "hp": 18,
@@ -164,7 +164,7 @@
       "acted": false
     }
   ],
-  "enemies_remaining": 18,
+  "enemies_remaining": 16,
   "enemy_boss": null,
   "enemy_positions": [
     [
@@ -173,9 +173,9 @@
       31
     ],
     [
-      5,
-      6,
-      19
+      8,
+      0,
+      22
     ],
     [
       12,
@@ -183,8 +183,13 @@
       21
     ],
     [
-      5,
-      8,
+      9,
+      0,
+      22
+    ],
+    [
+      3,
+      6,
       21
     ],
     [
@@ -199,18 +204,13 @@
     ],
     [
       14,
-      7,
+      15,
       17
     ],
     [
-      18,
       15,
+      14,
       3
-    ],
-    [
-      18,
-      16,
-      22
     ],
     [
       13,
@@ -223,24 +223,14 @@
       22
     ],
     [
-      20,
-      12,
-      17
-    ],
-    [
-      12,
-      4,
-      22
-    ],
-    [
-      13,
-      4,
-      22
-    ],
-    [
-      3,
+      7,
       6,
-      19
+      22
+    ],
+    [
+      8,
+      6,
+      22
     ],
     [
       11,
@@ -259,32 +249,34 @@
     ]
   ],
   "next_actions_zh": [
-    "从 recovery_point 恢复（第15章 Turn3；全员11可行动；目标Seize gate；敌18）",
-    "先处理贴到(3,6)HP19的敌人（威胁Serra）与(5,6)HP19/(5,8)HP21；让塞拉后撤/治疗自己，避免阵亡。",
-    "Oswin(7,4)HP28 EXP62、Hector(5,4)、Dorcas(6,5)、Eliwood(6,3)稳住前排；马库斯/罗文/疾等跟进，逐步向东南城门推进。",
-    "城门在右上城堡区；目标让艾利乌德到Gate，遇阵亡按正式时间魔法规则记账。"
+    "从 recovery_point 恢复（第15章 Turn4；全员11可行动；目标Seize gate；敌16）",
+    "先治疗Serra HP6与Dorcas HP16：让Serra用Heal自疗/或后撤，Guy/Oswin/Hector顶在前；别让残血单位暴露。",
+    "处理近敌(3,6)HP21、(7,6)HP22、(8,6)HP22；Oswin(6,5)EXP86、Lowen(2,6)EXP28可继续输出。",
+    "Hector可先Drop Matthew到安全格再行动；继续保护Eliwood向城门推进。"
   ],
   "uncertainties": [
-    "Turn2：Oswin(7,4)以Javelin击杀Lahus(9,4)HP9（预测Mt13/Hit76/Crit4 vs Lahus HP9/Mt0/Hit58），命中；Oswin HP28/28、EXP35→62；红方19→18。",
-    "Turn2余下尝试前压未成功、取消；End Turn后敌方推进，敌(3,6)HP19攻击Serra：Serra HP17→10、EXP82→83；其余己方HP不变；全员11存活。",
-    "Turn3起点：敌18（HUD未确认）；Boss槽0(21,3)HP31；近敌(5,6)HP19、(5,8)HP21、(3,6)HP19、(10,4)HP19等；曾出现(18,15)HP3等变化。",
-    "目标Seize gate：城门在右上城堡区（约22,2，待靠近确认）；第15章正式时间魔法0/5，全局13。"
+    "Turn3：Lowen击杀(3,6)Lahus HP19（EXP7→28）；Serra用最后Vulnerary HP10→17；Dorcas Steel axe命中(5,6)Lahus HP19→4，敌反击8x2→Dorcas HP32→16、EXP20→29；Oswin(6,5)Javelin击杀(5,6)Lahus HP4（EXP62→86）。",
+    "Turn3：Hector对邻接使用Rescue，实际背起Matthew（Matthew至(5,4)flags0x21；Hector flags0x10）；Guy移到(5,6)Wait作盾；其余未动。",
+    "Turn3敌方阶段：绿方Lyn参战；敌(3,6)HP21 Iron lance攻击Serra HP17→6、EXP83→84，未阵亡；其他己方HP不变；敌17→16（期间(8,0)/(9,0)HP22红方位置出现，是否增援未确认；HUD未确认）。",
+    "Turn4起点：全员11存活；Serra HP6、Dorcas HP16残血；Hector背Matthew；目标Seize gate；第15章正式时间魔法0/5，全局13。"
   ],
   "evidence": [
-    "saves/states/ch15_05_t3_start.sav",
-    "screenshots/observations/ch15_t2_oswin_forecast.png",
-    "screenshots/observations/ch15_t2_after_lahus.png",
-    "screenshots/observations/ch15_t3_start.png"
+    "saves/states/ch15_07_t4_start.sav",
+    "saves/states/ch15_06_t3_mid.sav",
+    "screenshots/observations/ch15_t3_lowen_forecast.png",
+    "screenshots/observations/ch15_t3_dorcas_forecast.png",
+    "screenshots/observations/ch15_t3_oswin_finish_forecast2.png",
+    "screenshots/observations/ch15_t4_start.png"
   ],
   "notes": [
-    "2026-12-20 清晨：第15章Turn2 Oswin Javelin击杀Lahus(9,4)HP9，EXP35→62，敌19→18；余下前压未成取消；敌方阶段(3,6)HP19攻击Serra HP17→10 EXP82→83；全员11存活进入Turn3；新恢复点ch15_05_t3_start.sav。第15章正式时间魔法0/5（全局13）。",
+    "2026-12-20 清晨：第15章Turn3清掉2名Lahus（(3,6)、(5,6)），Red18→16（有红方新位置）；Serra自疗后又被(3,6)打到HP6；Dorcas HP16；全员11存活进入Turn4；Hector背Matthew；新恢复点ch15_07_t4_start.sav；formal0/5（全局13）。",
     "第14章已cleared；第15章进行中；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "346bd0d65ba34aa6acd80dc68ef740fc07b2571562a6925e8ef52c2f18a737e7",
-  "enemy_scanned_count": 18,
-  "enemy_inferred_remaining": 18,
+  "recovery_point_sha256": "b2307103e8df9e0b84eb91735e5211743baef08f46e2a3911c399a70ba9d18f5",
+  "enemy_scanned_count": 16,
+  "enemy_inferred_remaining": 16,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "只读扫描红方18名（Turn2击杀Lahus后19→18）；HUD Left未确认；槽83(0,0,HP137)不计。",
+  "enemy_count_note_zh": "只读扫描红方16名（Turn3我方击杀2名后17，敌方阶段后16；期间(8,0)/(9,0)HP22红方位置变化，是否增援未确认）；HUD Left未确认。",
   "recovery_timeline_id": "ch15-live",
   "timeline_id": "ch15-live"
 }

@@ -284,7 +284,7 @@
       "trigger_event_id": null,
       "rollback_turn": null,
       "rollback_checkpoint": null,
-      "summary_zh": "第15章：Turn1前出；Turn2 Oswin Javelin击杀Lahus HP9（EXP62，敌19→18）；敌方阶段(3,6)攻击Serra HP17→10；全员11存活进入Turn3，敌18；检查点ch15_05_t3_start.sav；formal 0/5。",
+      "summary_zh": "第15章：Turn1前出；Turn2 Oswin击杀Lahus；Turn3 Lowen/Oswin各击杀1名Lahus，Dorcas打残补刀，Hector背Matthew，Guy作盾；Serra先自疗后被(3,6)打至HP6；全员11存活进入Turn4，敌16（HUD未确认）；检查点ch15_07_t4_start.sav；formal0/5。",
       "source": "实时游玩：mGBA 输入 + 只读单位槽扫描 + 截图",
       "confidence": "high"
     }
