@@ -4,7 +4,7 @@
   "rule_zh": "正式时间魔法只计算“发现角色已阵亡后回档”；每章上限 5 次。预防性回退、菜单纠正、攻击落空后读回、侦察读档、模拟器崩溃恢复等均记为普通悔棋，不计正式。",
   "legacy_rule_note_zh": "序章–第7章属于旧规则时期，没有完整的正式时间魔法账本；相关读档只作历史记载，不强行折算为正式次数。",
   "limit_per_chapter": 5,
-  "formal_total": 19,
+  "formal_total": 21,
   "chapters_summary": [
     {
       "chapter_id": "ch08",
@@ -66,9 +66,9 @@
     },
     {
       "chapter_id": "ch16",
-      "used": 1,
+      "used": 3,
       "limit": 5,
-      "remaining": 4,
+      "remaining": 2,
       "closed": false
     }
   ],
@@ -466,6 +466,48 @@
       "source": "实时游玩：mGBA输入+战斗/死亡画面+只读单位槽",
       "confidence": "high",
       "note_zh": "第16章第1次、全局第19次正式时间魔法（发现Eliwood阵亡/GAME OVER后回档）；ch16-restart-06继续。",
+      "timeline_id": "ch16-restart-06"
+    },
+    {
+      "id": "tm-ch16-02",
+      "chapter_id": "ch16",
+      "turn": 2,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "fate": "reloaded",
+      "cause_zh": "第16章Turn2首次尝试：Serra10,25 Heal Eliwood HP11→18（EXP26）；Lowen误按Wait（Iron sword已损坏，无Attack）；Bartre12,25攻击12,24未中（EXP60）；随后误触地图菜单End Turn2。敌阶段Serra(10,25 HP19→9?→0)被Lahus Ironbow弓手击杀HP0/19（flags0x05）；LowenHP27 EXP92。",
+      "checkpoint": "saves/states/ch16_004_t2_restart6.sav",
+      "replan_zh": "读取Turn2起点重打：Serra10,25 Heal Eliwood→18；Eliwood11,24 Rapier打11,23红17 HP22→13；Bartre12,25打12,24未中；End Turn2。",
+      "outcome_zh": "Turn3起点：Eliwood11,24 HP11 EXP26；Serra10,25 HP9 EXP27；Lowen11,22 HP27 EXP92；Bartre12,25 HP31 EXP60；蓝11存活；红24；ch16_007_t3_restart6.sav。",
+      "counted_formal": true,
+      "evidence": [
+        "saves/states/ch16_004_t2_restart6.sav",
+        "saves/states/ch16_010_t4_restart6.sav"
+      ],
+      "source": "实时游玩：mGBA输入+对白/死亡画面+只读单位槽",
+      "confidence": "high",
+      "note_zh": "第16章第2次、全局第20次正式时间魔法；ch16-restart-06继续。",
+      "timeline_id": "ch16-restart-06"
+    },
+    {
+      "id": "tm-ch16-03",
+      "chapter_id": "ch16",
+      "turn": 3,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "fate": "reloaded",
+      "cause_zh": "第16章Turn3首次尝试：Serra11,25 Heal Eliwood HP11→18（EXP38）；Eliwood10,24 Rapier打10,23红17 HP13→4（EXP38）；Bartre12,24 Iron axe打12,23红18 HP22→9（EXP71）；End Turn3后敌阶段红17移至11,23射击Serra HP9→0阵亡（flags0x05；“Ooh! Why me? This is SO annoying!”）。",
+      "checkpoint": "saves/states/ch16_007_t3_restart6.sav",
+      "replan_zh": "读取Turn3起点重打：同上Serra Heal/Eliwood攻击/Bartre攻击；改由Rebecca11,26→10,25 Iron bow射杀红17 HP4→0（EXP44）；Guy11,27→11,26 Rescue Serra HP9保护；End Turn3。",
+      "outcome_zh": "Turn4起点：Eliwood10,24 HP11 EXP39；Lowen11,22 HP27 EXP92；Rebecca10,25 HP10/18 EXP55；Bartre12,24 HP31 EXP71；Serra11,26 HP9 EXP38被Guy携带；Guy11,26 HP23 EXP68携Serra；蓝11全员存活；红23；ch16_010_t4_restart6.sav。",
+      "counted_formal": true,
+      "evidence": [
+        "saves/states/ch16_007_t3_restart6.sav",
+        "saves/states/ch16_010_t4_restart6.sav"
+      ],
+      "source": "实时游玩：mGBA输入+对白/死亡画面+只读单位槽",
+      "confidence": "high",
+      "note_zh": "第16章第3次、全局第21次正式时间魔法；ch16-restart-06继续。",
       "timeline_id": "ch16-restart-06"
     }
   ],
@@ -1035,7 +1077,7 @@
       "later_note_zh": "按用户晚间指示先查攻略后重新读档到restart-06 Turn10起点；restart-05的Rebecca/Matthew损失作废，不计当前线永久损失。"
     }
   ],
-  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。",
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。",
   "chapter_restarts": [
     {
       "id": "restart-ch15-01",

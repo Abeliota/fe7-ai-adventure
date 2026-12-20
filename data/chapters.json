@@ -573,15 +573,15 @@
     "title_en": "Whereabouts Unknown",
     "status": "in_progress",
     "objective_zh": "Seize throne（压制王座）",
-    "turns": 2,
+    "turns": 4,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
     "party_total": 11,
     "permanent_losses": [],
-    "formal_time_magic_used": 1,
+    "formal_time_magic_used": 3,
     "formal_time_magic_limit": 5,
-    "formal_ledger_note": "1/5：Turn1初次尝试Eliwood在敌阶段被Lahus Ironbow弓手击杀（HP18→11→0，GAME OVER）→读取Turn1起点ch16_001_t1_restart6.sav重打（正式回档tm-ch16-01）；重打仅Lowen攻击11,21，全员存活进Turn2（Eliwood HP11/18 EXP13；Lowen HP28/31 EXP91；红24）。全局正式时间魔法19。",
+    "formal_ledger_note": "3/5：Turn1 Eliwood阵亡GAME OVER→读Turn1起点（tm-ch16-01）；Turn2误触End Turn致Serra阵亡→读Turn2起点（tm-ch16-02）；Turn3 Serra HP9被红17弓手击杀→读Turn3起点（tm-ch16-03）。Turn3重打以Rebecca射杀红17、Guy Rescue Serra成功；蓝11全员存活进Turn4。全局正式时间魔法21。",
     "report_html": null,
     "report_md": null,
     "highlights": null,
@@ -591,7 +591,7 @@
     "biggest_mistake": null,
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20 晚：第16章 Whereabouts Unknown（Eliwood Tale，Castle Caelin，Seize throne）Turn1 起点。由第15章通关后准备画面按START Fight!进入；第15章restart-06队伍带入：蓝11全员存活（Eliwood Lv1 HP18 EXP11；Marcus Lv4 HP33 EXP20；Lowen Lv11 HP31 EXP59；Rebecca Lv1 HP17 EXP97；Bartre Lv4 HP31 EXP59；Hector Lv4 HP22 EXP30；Oswin Lv13 HP32 EXP59；Serra Lv4 HP19 EXP15；Guy Lv5 HP23 EXP68；Dorcas Lv9 HP34 EXP10；Matthew Lv3 HP18 EXP70）。Merlinus Deploy选择No（未部署）。绿色友军：Lyn Lv5 HP18/18 EXP255 (15,26) 及4名Caelin士兵（槽50-53：16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；至少1名NPC士兵存活可解锁16x。红方只读25名（Boss Bernard 14,1 HP29 Lv1；其余24名）。初始档saves/states/ch16_001_t1_restart6.sav。 Turn1首次尝试（Lowen打11,21→9；Rebecca11,23射12,22→16后Eliwood11,24 Rescue她）：敌阶段Eliwood被弓手击杀HP0→GAME OVER；读Turn1起点ch16_001重打（正式时间魔法1/5，tm-ch16-01）。重打只让Lowen10,26→11,22 Iron sword攻击11,21HP19→9（EXP59→67）；敌阶段Lowen被11,21反击HP31→28、反击击杀11,21（EXP67→91）；Eliwood11,25被弓手打HP18→11 EXP13，存活；蓝11全员存活；红25→24；Turn2起点ch16_004_t2_restart6.sav。",
+    "notes": "2026-12-20 晚：第16章 Whereabouts Unknown（Eliwood Tale，Castle Caelin，Seize throne）Turn1 起点。由第15章通关后准备画面按START Fight!进入；第15章restart-06队伍带入：蓝11全员存活（Eliwood Lv1 HP18 EXP11；Marcus Lv4 HP33 EXP20；Lowen Lv11 HP31 EXP59；Rebecca Lv1 HP17 EXP97；Bartre Lv4 HP31 EXP59；Hector Lv4 HP22 EXP30；Oswin Lv13 HP32 EXP59；Serra Lv4 HP19 EXP15；Guy Lv5 HP23 EXP68；Dorcas Lv9 HP34 EXP10；Matthew Lv3 HP18 EXP70）。Merlinus Deploy选择No（未部署）。绿色友军：Lyn Lv5 HP18/18 EXP255 (15,26) 及4名Caelin士兵（槽50-53：16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；至少1名NPC士兵存活可解锁16x。红方只读25名（Boss Bernard 14,1 HP29 Lv1；其余24名）。初始档saves/states/ch16_001_t1_restart6.sav。 Turn1首次尝试（Lowen打11,21→9；Rebecca11,23射12,22→16后Eliwood11,24 Rescue她）：敌阶段Eliwood被弓手击杀HP0→GAME OVER；读Turn1起点ch16_001重打（正式时间魔法1/5，tm-ch16-01）。重打只让Lowen10,26→11,22 Iron sword攻击11,21HP19→9（EXP59→67）；敌阶段Lowen被11,21反击HP31→28、反击击杀11,21（EXP67→91）；Eliwood11,25被弓手打HP18→11 EXP13，存活；蓝11全员存活；红25→24；Turn2起点ch16_004_t2_restart6.sav。 Turn2首次尝试（Serra治Eliwood→18；Lowen误Wait；Bartre打12,24未中；误触End Turn2）→敌阶段Serra在10,25被弓手击杀HP0→正式回档tm-ch16-02（ch16 2/5，全局20）读ch16_004。Turn2重打：Serra10,25 Heal Eliwood11→18（EXP26）；Eliwood11,24 Rapier打11,23红17HP22→13（EXP25）；Bartre12,25打12,24未中（EXP60）；敌阶段红17→10,23 HP13、红18→12,23 HP22；Serra HP9 EXP27、Eliwood HP11 EXP26、Lowen HP27 EXP92；全员存活；Turn3起点ch16_007。Turn3首次：Serra→11,25 Heal Eliwood→18（EXP38）；Eliwood→10,24 Rapier打红17→HP4（EXP38）；Bartre→12,24打红18→HP9（EXP71）；敌阶段红17→11,23射击Serra HP9→0阵亡→正式回档tm-ch16-03（ch16 3/5，全局21）读ch16_007。Turn3重打：同上Serra/ Eliwood/Bartre；加Rebecca→10,25 Iron bow射杀红17HP4→0（EXP44）；Guy11,27→11,26 Rescue Serra（HP9）；敌阶段Eliwood HP18→11 EXP39、Rebecca HP17→10 EXP55、红18→11,23 HP9、红7→10,22 HP22、红11→10,23 HP13；蓝11全员存活；绿Lyn+4士兵存活；红24→23；Turn4起点ch16_010_t4_restart6.sav。",
     "number": "16"
   }
 ]
