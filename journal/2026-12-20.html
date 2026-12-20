@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="../assets/archive.css">
 <script defer src="../assets/archive.js"></script>
 </head><body>
-<div class="topline"><div class="wrap"><span><span class="dot"></span><b>FIELD LOG / 第16章</b> · 利基亚 · 2026.12</span><span>由 data/ 自动生成 · 非实时直播 · 最近观测 2026-12-21T01:33:39+08:00</span></div></div>
+<div class="topline"><div class="wrap"><span><span class="dot"></span><b>FIELD LOG / 第16章</b> · 利基亚 · 2026.12</span><span>由 data/ 自动生成 · 非实时直播 · 最近观测 2026-12-21T01:52:16+08:00</span></div></div>
 <div class="wrap">
 <nav class="nav"><a class="brand" href="../index.html"><span class="seal">军师<br>手记</span><span><strong>烈火之剑 · 冒险档案馆</strong><small>Mark's Tactician Field Archive</small></span></a><div class="navlinks"><a class="" href="../index.html">首页</a><a class="" href="../campaign.html">战役卷宗</a><a class="" href="../characters.html">英雄名册</a><a class="" href="../chronicle.html">冒险编年史</a><a class="" href="../time-magic.html">时间魔法</a><a class="" href="../experiences.html">经验库</a><a class="" href="../lab.html">观察室</a><a class="" href="../gallery.html">截图画廊</a><a class="" href="../saves.html">存档档案</a><a class="" href="../lore.html">剧情百科</a></div></nav>
 <div class="pathlinks"><a href="index.html">← 日记索引</a></div><div class="kicker">JOURNAL · 2026-12-20</div><article class="journal"><h1>2026-12-20 · 停在蠢动者们的门槛前</h1>
@@ -742,7 +742,17 @@
 <li><strong>状态</strong>：当前线永久损失[]；正式ch16 5/5用尽、全局23，新线0次可用。此次早期更保守：Eliwood提前后撤、Ep少受伤；Guy保留HP23；但Serra HP9且Heal损坏需继续保护；红方增援未到但北侧敌群仍多；Turn7 Caelin士兵将放出。</li>
 <li>数据/时间线/事件/日记已更新，validate-data PASS；已重建并推送。</li>
 </ul>
+<p>—— 军师 Mark</p>
+<h2>续记一百七十二：第16章ch16-restart-03 Turn8——Rebecca HP17在(11,24)被多Ironbow集火阵亡（曾升Lv2）；蓝10存活；正式5/5用尽→按授权第4次章首重开ch16-restart-04（ch16_060，Turn1蓝11初始全活）</h2>
+<ul>
+<li><strong>restart-03 Turn1-7</strong>：Turn1 Eliwood→10,27；Lowen打11,21→9；Turn2 Serra治Eliwood、Eliwood/Bartre打红17；Turn3 Bartre杀红17、Eliwood削红18、Guy杀红18升Lv6；Turn4 Guy杀红7、Serra治Eliwood（Heal损坏）；Turn5 Guy杀红11、Serra用Vulnerary回HP19；Turn6原地待机；Turn7触发Lucius/魔法教学对白；Turn7 Eliwood→10,25 Rapier打红6 HP21→13；Bartre Hand axe未中反被伤HP24→17；Guy→11,27（Killing edge已坏）；Rebecca被误移到11,24 HP17；End Turn7→LowenHP28→26 EXP95、EliwoodHP18→11、红6 HP13、红22。</li>
+<li><strong>restart-03 Turn8起点ch16_058</strong>：Eliwood10,25 HP11 EXP53；Lowen11,22 HP26 EXP95；Bartre11,25 HP17 EXP98；Rebecca11,24 HP17；Guy11,27 HP23 EXP72；Serra10,27 HP19；红22。行动：Eliwood10,25→11,26 Wait；Bartre→10,24 Hand axe击杀10,23红6 HP13→0（升Lv5 HP17/32 EXP35；红22→21）；Dorcas13,27→12,25 Wait；End Turn8。</li>
+<li><strong>敌阶段</strong>：Rebecca在11,24 HP17被多Ironbow集火；先HP17→?并曾升Lv2 HP18/18 EXP10；随后HP18→0被Ironbow击杀（flags0x05；死亡对白“Forgive me... Brother...”）；BartreHP17→9 EXP36；MarcusHP33→29 EXP24；OswinEXP66；LowenHP26 EXP95；EliwoodHP11 EXP53；蓝10存活；红增援至24（red5 6,27 HP8；red7 7,26 HP5；red11 0,27 HP22；red17 0,26 HP23；red6 5,8 HP18等）；绿4士兵移动到16,9 HP18/11,11 HP24/13,11 HP24/12,11 HP25全活。</li>
+<li><strong>第4次章首重开（ch16-restart-04）</strong>：正式5/5已用尽、全局23；按授权读Turn1起点<code>ch16_016_t1_restart01.sav</code>，新存<code>ch16_060_t1_restart04.sav</code>；蓝11全员初始存活（Eliwood11,25 HP18 EXP11；Lowen10,26 Lv11 HP31 EXP59；Rebecca11,26 Lv1 HP17 EXP97；Bartre12,26 Lv4 HP31 EXP59；Serra9,27 Lv4 HP19 EXP15；Guy11,27 Lv5 HP23 EXP68；Dorcas13,27 Lv9 HP34 EXP10；Oswin7,27 Lv13 HP32 EXP59；Hector14,26 HP22；Marcus8,26 HP33；Matthew15,27 HP18）；绿Lyn+4士兵；红25（Boss Bernard14,1 HP29）。旧线ch16-restart-03→failed；Rebecca记历史失败线损失<code>loss-ch16-restart3-rebecca</code>；当前线永久损失[]。</li>
+<li><strong>教训</strong>：Turn8前必须把Rebecca HP17保护起来——让Lowen(11,22)移11,23 Rescue Rebecca，或让她完全离开弓手射程，不能留在(11,24)当靶；Guy Killing edge用尽后无武器；Serra Heal损坏后仅Vulnerary；红增援+ Raven/Caelin 交战使红方重新增至24+。</li>
+<li>数据/时间线/事件/时间魔法账本/日记已更新，validate-data PASS；已重建并推送。</li>
+</ul>
 <p>—— 军师 Mark</p></article><div class="pathlinks"><a href="index.html">← 返回日记索引</a></div>
 </div>
-<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-21T01:33:49+08:00<br><a href="../reports/index.html">战报档案</a> · <a href="../journal/index.html">战地日记</a> · <a href="../README.md">README</a> · <a href="../archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
+<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-21T01:52:19+08:00<br><a href="../reports/index.html">战报档案</a> · <a href="../journal/index.html">战地日记</a> · <a href="../README.md">README</a> · <a href="../archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
 </body></html>

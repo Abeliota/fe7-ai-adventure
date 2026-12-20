@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-21T013339-ch16restart03t5",
-  "updated_at": "2026-12-21T01:33:39+08:00",
-  "observed_at": "2026-12-21T01:33:39+08:00",
+  "id": "state-2026-12-21T015216-ch16restart04t1",
+  "updated_at": "2026-12-21T01:52:16+08:00",
+  "observed_at": "2026-12-21T01:52:16+08:00",
   "mode": "paused",
-  "status_label": "游玩中 · 第16章 Whereabouts Unknown 新线ch16-restart-03 Turn5 起点（蓝11全员存活；Eliwood10,26 HP18 EXP39；Guy10,25 Lv6 HP23 EXP40；Lowen11,22 HP28 EXP93；Bartre12,26 HP24 EXP97；Rebecca11,26 HP17；Serra10,27 HP9（Heal损坏）；红21含Boss Bernard14,1 HP29；绿Lyn+4士兵；正式5/5用尽，全局23，新线0次可用）",
+  "status_label": "游玩中 · 第16章 Whereabouts Unknown 新线ch16-restart-04 Turn1 起点（正式5/5用尽后第4次章首重开；蓝11全员初始存活；红25含Boss Bernard14,1 HP29；绿Lyn+4士兵；正式ch16 5/5用尽，全局23，新线0次可用）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 5,
+  "turn": 1,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "【新线ch16-restart-03】第16章 Whereabouts Unknown（Castle Caelin；Seize throne）Turn1起点：ch16-restart-02（第2次章首重试）在Turn9敌阶段Guy/Serra/Dorcas三人HP0阵亡（另2名Caelin士兵阵亡），正式5/5已用尽、全局23；按用户授权第3次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_043_t1_restart03.sav。蓝11全员初始存活（Eliwood11,25 Lv1 HP18/18 EXP11；Marcus8,26 Lv4 HP33/33 EXP20；Lowen10,26 Lv11 HP31/31 EXP59；Rebecca11,26 Lv1 HP17/17 EXP97；Bartre12,26 Lv4 HP31/31 EXP59；Hector14,26 Lv4 HP22/22 EXP30；Oswin7,27 Lv13 HP32/32 EXP59；Serra9,27 Lv4 HP19/19 EXP15；Guy11,27 Lv5 HP23/23 EXP68；Dorcas13,27 Lv9 HP34/34 EXP10；Matthew15,27 Lv3 HP18/18 EXP70）；绿色Lyn15,26+4士兵；红25含Boss Bernard14,1 HP29；Merlinus未部署；正式ch16 5/5用尽、全局23，新线0次可用；旧线ch16-restart-02 failed，Guy/Serra/Dorcas记历史失败线损失（不计当前线永久损失）。 【新线ch16-restart-03 Turn1-4】Turn1：Eliwood→10,27；Lowen打11,21→9；End Turn1→EliwoodHP11 EXP12，LowenHP28 EXP91，SerraHP19 EXP16；红17→10,26 HP22、红18→10,25 HP22；Turn2 ch16_046。Turn2：Serra治Eliwood11→18；Bartre Hand axe未中（HP31→24 EXP60）；Eliwood→10,26 Rapier红17→13（EXP24）；End Turn2→Lowen28 EXP92、Serra9 EXP28、Eliwood18 EXP25；Turn3 ch16_048（红17 HP13、红18 HP22、红24）。Turn3：Bartre Hand axe杀红17（EXP97）；Eliwood打红18→14（EXP37）；Guy杀红18升Lv6 EXP1（红24→22）；Serra Wait HP9；End Turn3→Eliwood11 EXP38、Lowen28 EXP93；红7→10,24 HP22；红11→11,20 HP21；Turn4 ch16_050。Turn4：Guy杀红7（EXP40；红22→21）；Serra治Eliwood→18（EXP39；Heal损坏）；End Turn4→EliwoodHP18 EXP39；全员存活；Turn5 ch16_052（Eliwood10,26 HP18 EXP39；Guy10,25 HP23 EXP40；Lowen11,22 HP28 EXP93；Bartre12,26 HP24 EXP97；Rebecca11,26 HP17；Serra10,27 HP9 EXP39；红21；绿Lyn+4士兵；正式5/5用尽、全局23）。",
-  "recovery_point": "saves/states/ch16_052_t5_restart03.sav",
+  "progress_zh": "【新线ch16-restart-04】第16章 Whereabouts Unknown（Castle Caelin；Seize throne）Turn1起点：ch16-restart-03（第3次章首重试）在Turn8敌阶段Rebecca HP17在(11,24)被多Ironbow集火HP0阵亡（曾升Lv2 HP18/18 EXP10；死亡对白“Forgive me... Brother...”），蓝10存活；正式5/5已用尽、全局23；按用户授权第4次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_060_t1_restart04.sav。蓝11全员初始存活（Eliwood11,25 Lv1 HP18/18 EXP11；Marcus8,26 Lv4 HP33/33 EXP20；Lowen10,26 Lv11 HP31/31 EXP59；Rebecca11,26 Lv1 HP17/17 EXP97；Bartre12,26 Lv4 HP31/31 EXP59；Hector14,26 Lv4 HP22/22 EXP30；Oswin7,27 Lv13 HP32/32 EXP59；Serra9,27 Lv4 HP19/19 EXP15；Guy11,27 Lv5 HP23/23 EXP68；Dorcas13,27 Lv9 HP34/34 EXP10；Matthew15,27 Lv3 HP18/18 EXP70）；绿色Lyn15,26+4士兵；红25含Boss Bernard14,1 HP29；正式ch16 5/5用尽、全局23，新线0次可用；旧线ch16-restart-03 failed，Rebecca记历史失败线损失loss-ch16-restart3-rebecca（不计当前线永久损失）。",
+  "recovery_point": "saves/states/ch16_060_t1_restart04.sav",
   "recovery_point_description": "第15章 restart-05 Turn3 起点（2026-12-20 18:44:32；蓝11存活：Eliwood3,5 HP18 EXP0；Marcus2,8 HP33 EXP20；Lowen4,8 Lv9 HP30 EXP15；Rebecca1,1 HP17 EXP21；Bartre3,4 Lv3 HP30 EXP86；Hector1,3 Lv2 HP20 EXP89；Oswin5,7 Lv9 HP28 EXP35；Serra2,5 Lv1 HP17 EXP82；Guy5,6 Lv4 HP22 EXP45；Dorcas3,7 Lv7 HP16/32 EXP29；Matthew4,4 Lv3 HP18 EXP40；绿5满；敌18只读；正式5/5用尽未重置）。",
-  "previous_stable_checkpoint": "saves/states/ch16_050_t4_restart03.sav",
+  "previous_stable_checkpoint": "saves/states/ch16_016_t1_restart01.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -26,10 +26,10 @@
       "level": 1,
       "hp": 18,
       "max_hp": 18,
-      "exp": 39,
+      "exp": 11,
       "pos": [
-        10,
-        26
+        11,
+        25
       ],
       "acted": false,
       "status": "free"
@@ -52,12 +52,12 @@
       "character_id": "lowen",
       "name_zh": "罗文",
       "level": 11,
-      "hp": 28,
+      "hp": 31,
       "max_hp": 31,
-      "exp": 93,
+      "exp": 59,
       "pos": [
-        11,
-        22
+        10,
+        26
       ],
       "acted": false,
       "status": "free"
@@ -80,9 +80,9 @@
       "character_id": "bartre",
       "name_zh": "巴特尔",
       "level": 4,
-      "hp": 24,
+      "hp": 31,
       "max_hp": 31,
-      "exp": 97,
+      "exp": 59,
       "pos": [
         12,
         26
@@ -122,11 +122,11 @@
       "character_id": "serra",
       "name_zh": "塞拉",
       "level": 4,
-      "hp": 9,
+      "hp": 19,
       "max_hp": 19,
-      "exp": 39,
+      "exp": 15,
       "pos": [
-        10,
+        9,
         27
       ],
       "acted": false,
@@ -135,13 +135,13 @@
     {
       "character_id": "guy",
       "name_zh": "疾",
-      "level": 6,
+      "level": 5,
       "hp": 23,
       "max_hp": 23,
-      "exp": 40,
+      "exp": 68,
       "pos": [
-        10,
-        25
+        11,
+        27
       ],
       "acted": false,
       "status": "free"
@@ -175,7 +175,7 @@
       "status": "free"
     }
   ],
-  "enemies_remaining": 21,
+  "enemies_remaining": 25,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -213,9 +213,19 @@
       23
     ],
     [
-      10,
-      15,
+      11,
+      21,
+      19
+    ],
+    [
+      0,
+      5,
       21
+    ],
+    [
+      14,
+      14,
+      22
     ],
     [
       8,
@@ -233,8 +243,8 @@
       16
     ],
     [
-      10,
-      24,
+      3,
+      15,
       21
     ],
     [
@@ -263,18 +273,18 @@
       19
     ],
     [
-      2,
-      14,
+      7,
+      1,
       23
     ],
     [
+      9,
       1,
-      13,
       22
     ],
     [
-      7,
-      15,
+      1,
+      5,
       19
     ],
     [
@@ -283,35 +293,36 @@
       22
     ],
     [
+      8,
       1,
-      14,
       22
     ],
     [
-      10,
-      9,
+      16,
+      8,
       25
     ]
   ],
   "next_actions_zh": [
-    "Turn5起点ch16_052：蓝11全员存活；Eliwood10,26 HP18/18 EXP39；Guy10,25 Lv6 HP23/23 EXP40；Lowen11,22 HP28/31 EXP93；Bartre12,26 HP24/31 EXP97；Rebecca11,26 HP17；Serra10,27 HP9/19 EXP39（Heal已损坏）；红21。",
-    "近身：红11 10,24 HP21（弓手）、红13 5,21 HP19、红2 1,20 HP23、红10 1,23 HP16；Boss Bernard14,1 HP29；其余分布在北侧（红11 10,18?待只读）。",
-    "绝对保守：Serra HP9必须躲在后方/被携带；Guy Killing edge耐久有限；Eliwood HP18安全；Lowen/Bartre顶前但注意HP24-28。可让Oswin/Hector/Marcus/Matthew前压清敌；不要冒进贪击杀。",
-    "Turn7 Caelin士兵将放出（4人仍原位）；Turn8–10西南2骑兵、Turn9–12楼梯Shaman；至少保1名Caelin士兵→16x；红方可能再由Raven/增援变动。",
-    "正式ch16 5/5用尽、全局23，新线0次可用；每回合先保存Turn起点；PLAYER PHASE真正出现后再判定；mGBA断连重载ch16_052_t5_restart03.sav。"
+    "新线ch16-restart-04 Turn1起点（第5次章首尝试）：正式5/5用尽、全局23，无正式余量；任何死亡只能继续从章首重开。",
+    "重开战术要点：①Turn1 Eliwood先退10,27；②Turn2 Serra Heal Eliwood；③Turn3 Bartre/Guy杀红17/红18；④Turn4 Guy杀红7、Serra治Eliwood（Heal后损坏）；⑤Turn5 Guy击杀红11，Serra用Vulnerary回HP19；⑥Turn6原地待机，Turn7触发Lucius/魔法教学内容；",
+    "核心教训：Turn8前必须把Rebecca HP17保护起来——让Lowen(11,22)移11,23 Rescue Rebecca或让她完全远离弓手射程，不能留在11,24当靶；Guy的Killing edge耐久有限（此线Turn5后约损坏）；Serra Heal损坏后仅剩Vulnerary；红增援(Turn8-10)与Raven/Caelin交战会使红方重新增至24+；低HP单位必须携带/后撤。",
+    "旧线losses：restart6 Rebecca、restart1 Rebecca、restart2 Guy/Serra/Dorcas、restart3 Rebecca，均记历史失败线损失，不计当前线永久损失；目标仍是第16章通关（Seize throne，Boss Bernard14,1 HP29）。",
+    "每回合先保存Turn起点；PLAYER PHASE真正出现后再判定；mGBA断连重载ch16_060_t1_restart04.sav。"
   ],
   "uncertainties": [
     "Turn35起点：蓝8存活（Rebecca、Matthew、Dorcas已阵亡）；Oswin11,8 Lv11 HP22/30 EXP89；Serra10,10 Lv3 HP7/18 EXP77；Guy10,9 HP22/22 EXP89；Lowen6,4 Lv10 HP31/31 EXP13；Bartre7,4 HP28 EXP51；Eliwood4,6 HP18 EXP61；Hector3,3 HP18/22 EXP94；Marcus3,8 HP33；绿方Lyn8/24、Florina Lv3 HP17；敌6只读。",
     "正式5/5仍用尽；按用户指示不逐回合更新GitHub，仅本地记录。"
   ],
   "evidence": [
-    "saves/states/ch16_052_t5_restart03.sav",
-    "saves/states/ch16_051_t4_restart03_mid.sav",
-    "saves/states/ch16_050_t4_restart03.sav",
-    "saves/states/ch16_048_t3_restart03.sav",
+    "saves/states/ch16_060_t1_restart04.sav",
+    "saves/states/ch16_016_t1_restart01.sav",
+    "saves/states/ch16_058_t8_restart03.sav",
+    "saves/states/ch16_059_t8_restart03_mid.sav",
     "reports/ch16_guide.md"
   ],
   "notes": [
+    "2026-12-21 凌晨：第16章ch16-restart-03 Turn8敌阶段Rebecca HP17在(11,24)被多Ironbow集火HP0阵亡（曾升Lv2 HP18/18 EXP10；死亡对白“Forgive me... Brother...”）；蓝10存活；正式5/5已用尽、全局23，按授权第4次从第16章Turn1重开：读ch16_016_t1_restart01.sav并保存ch16_060_t1_restart04.sav，新线ch16-restart-04 Turn1起点；蓝11全员初始存活、红25、绿Lyn+4士兵；Rebecca记历史失败线损失loss-ch16-restart3-rebecca，当前线永久损失[]。",
     "2026-12-21 凌晨：第16章新线ch16-restart-03（第4次章首尝试）推进到Turn5起点ch16_052；蓝11全员存活：Eliwood10,26 HP18 EXP39；Guy10,25 Lv6 HP23 EXP40；Lowen11,22 HP28 EXP93；Bartre12,26 HP24 EXP97；RebeccaHP17；Serra10,27 HP9 EXP39（Heal损坏）；红21；Guy击杀红17/红18?（实际Bartre杀红17、Guy杀红18/红7）；正式5/5用尽、全局23；当前线永久损失[]。",
     "2026-12-21 凌晨：第16章ch16-restart-02 Turn9敌阶段Guy HP1→0、Serra HP9→0、Dorcas HP26→0，另2 Caelin士兵阵亡；正式5/5已用尽、全局23，按用户授权第3次从第16章Turn1重开：读ch16_016_t1_restart01.sav并保存ch16_043_t1_restart03.sav，新线ch16-restart-03 Turn1起点；蓝11全员初始存活、红25、绿Lyn+4士兵；Guy/Serra/Dorcas记历史失败线损失，当前线永久损失[]。",
     "2026-12-21 凌晨：新线ch16-restart-02推进到Turn9起点ch16_040；蓝11全员存活但伤重（Guy HP1、Bartre HP11、Lowen24、Dorcas26、Marcus30、Oswin32）；红25；绿Caelin士兵4人移动到16,9/11,11/13,11/12,11全活；正式5/5用尽、全局23；无当前线永久损失。",
@@ -406,13 +417,13 @@
     "Turn33-34 Serra退10,10（HP7）；Oswin打11,7→6后EXP80；Turn34 Oswin打11,9Fire→4承伤22 EXP89，Guy kills11,9 EXP89；敌7→6；无伤。",
     "用户最新指示：不必每回合更新github，每一章更新一次即可；因此只在章节节点统一发布，当前为本地未发布记录。"
   ],
-  "recovery_point_sha256": "cb237bab2632619f6f65ca9188e66cedf71539a5361601c2948cc44e84fda130",
-  "enemy_scanned_count": 21,
-  "enemy_inferred_remaining": 21,
+  "recovery_point_sha256": "f0e030efe37571cceff075469cc2a040f8dd2f888da45ce7be7b5a4e14f4932c",
+  "enemy_scanned_count": 25,
+  "enemy_inferred_remaining": 25,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Turn5起点红方21名（Boss Bernard14,1 HP29；红11 10,24 HP21；红6 10,15 HP21；红9 15,15 HP21；红13 5,21 HP19；红2 1,20 HP23；红10 1,23 HP16；红19 2,14 HP23；红20 1,13 HP22；红21 7,15 HP19；红23 1,14 HP22；红24 10,9 HP25；等）。红17/红18/红7已清（红24→21）。绿色Lyn+4 Caelin士兵存活。",
-  "recovery_timeline_id": "ch16-restart-03",
-  "timeline_id": "ch16-restart-03",
+  "enemy_count_note_zh": "新线ch16-restart-04 Turn1起点红方25名（Boss Bernard14,1 HP29；其余24名同初始）；绿色Lyn+4 Caelin士兵存活。",
+  "recovery_timeline_id": "ch16-restart-04",
+  "timeline_id": "ch16-restart-04",
   "green_allies": [
     {
       "slot": 11,
@@ -471,7 +482,7 @@
       "level": 7
     }
   ],
-  "green_ally_note_zh": "新线ch16-restart-03 Turn1起点：绿色Lyn15,26 HP18；4名Caelin士兵（16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）全存活；至少1名士兵存活解锁16x。",
+  "green_ally_note_zh": "新线ch16-restart-04 Turn1起点：绿色Lyn15,26 HP18；4名Caelin士兵（16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）全存活；至少1名士兵存活解锁16x。",
   "permanent_losses": [],
   "failed_attempt_permanent_losses": [
     "florina",
@@ -482,7 +493,7 @@
     "guy",
     "serra"
   ],
-  "restart_of": "ch16-restart-02",
+  "restart_of": "ch16-restart-03",
   "green_losses": [],
   "failures_zh": null
 }
