@@ -1,0 +1,12 @@
+{
+  "chapter": "Chapter 15: Noble Lady of Caelin — CLEAR",
+  "result": "Turn 44 Seize gate; 11/11 blue alive (Florina green NPC lost earlier); formal time magic Ch15 5/5 used (global 18)",
+  "source": "real mGBA screenshot",
+  "images": [
+    {
+      "file": "ch15_01_eliwood_seize_clear.png",
+      "turn": 44,
+      "caption": "Turn 44：Eliwood 占 Gate (21,3) 并 Seize 后，进入下一章准备画面（Pick 0 more units 11/11；Seize throne；START Fight!）。"
+    }
+  ]
+}
