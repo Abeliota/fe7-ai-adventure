@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-21T00:27:21+08:00",
+  "updated_at": "2026-12-21T00:45:09+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -518,7 +518,7 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_023_t1_restart02.sav",
       "started_at": "2026-12-21T00:27:21+08:00",
-      "summary_zh": "第16章 Whereabouts Unknown 第3次章首尝试：ch16-restart-01 Turn3 Rebecca HP17被多个弓手击杀HP0，正式时间魔法已用尽5/5（全局23）；按用户授权再次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_023_t1_restart02.sav；正式不重置，新线0次可用。Turn1起点蓝11全员初始存活（Eliwood11,25 HP18/18 EXP11；Marcus8,26 Lv4 HP33/33 EXP20；Lowen10,26 Lv11 HP31/31 EXP59；Rebecca11,26 Lv1 HP17/17 EXP97；Bartre12,26 Lv4 HP31/31 EXP59；Hector14,26 Lv4 HP22/22 EXP30；Oswin7,27 Lv13 HP32/32 EXP59；Serra9,27 Lv4 HP19/19 EXP15；Guy11,27 Lv5 HP23/23 EXP68；Dorcas13,27 Lv9 HP34/34 EXP10；Matthew15,27 Lv3 HP18/18 EXP70）；绿色Lyn15,26 HP18+4士兵（16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；红25（Boss Bernard14,1 HP29）。失败线ch16-restart-01损失Rebecca记历史，不计当前线永久损失。",
+      "summary_zh": "第16章 Whereabouts Unknown 第3次章首尝试：ch16-restart-01 Turn3 Rebecca HP17被多个弓手击杀HP0，正式时间魔法已用尽5/5（全局23）；按用户授权再次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_023_t1_restart02.sav；正式不重置，新线0次可用。Turn1起点蓝11全员初始存活（Eliwood11,25 HP18/18 EXP11；Marcus8,26 Lv4 HP33/33 EXP20；Lowen10,26 Lv11 HP31/31 EXP59；Rebecca11,26 Lv1 HP17/17 EXP97；Bartre12,26 Lv4 HP31/31 EXP59；Hector14,26 Lv4 HP22/22 EXP30；Oswin7,27 Lv13 HP32/32 EXP59；Serra9,27 Lv4 HP19/19 EXP15；Guy11,27 Lv5 HP23/23 EXP68；Dorcas13,27 Lv9 HP34/34 EXP10；Matthew15,27 Lv3 HP18/18 EXP70）；绿色Lyn15,26 HP18+4士兵（16,9 HP18；14,9 HP24；15,8 HP24；15,9 HP25）；红25（Boss Bernard14,1 HP29）。失败线ch16-restart-01损失Rebecca记历史，不计当前线永久损失。 【实际进展】Turn1：Lowen10,26→11,22 Iron sword打11,21→9（EXP67）；End Turn1→蓝11存活；Turn2起点ch16_025。Turn2：Eliwood11,25→12,25用Vulnerary HP11→18；Bartre12,26原地Rescue Eliwood（Aid12，默认目标Eliwood）携；Lowen11,22→10,26 Rescue Rebecca（Aid15≥Con5）携；End Turn2（中途ch16_026）→敌阶段：GuyHP23→16 EXP69、BartreHP31→24 EXP60；LowenHP28、RebeccaHP17（携）、EliwoodHP18（携）、SerraHP19；蓝11全员存活；红24（红17→11,25 HP22；红18→12,24 HP22；红7→12,22 HP22）；Turn3起点ch16_027。Turn3：Guy→11,26 Killing edge杀11,25红17 HP22→0（13×2 hit95；升Lv6 HP16/24 EXP1；红24→23）；Serra→11,27 Heal Guy16→23（EXP15→26）；Bartre→12,25 Iron axe打12,24红18 HP22→9（hit71；EXP60→71）；End Turn3（中途ch16_028）→敌阶段：SerraHP19→9 EXP27、GuyHP23→16 EXP3；蓝11全员存活；红23（红18→11,24 HP9；红7→11,25 HP22；红11→10,23 HP21）；Turn4起点ch16_029_t4_restart02.sav（Eliwood12,25 HP18被Bartre携；Bartre12,25 HP24 EXP71；Lowen10,26 HP28携Rebecca；Rebecca10,26 HP17；Serra11,27 HP9 EXP27；Guy11,26 Lv6 HP16 EXP3；其他满；绿Lyn+4士兵；正式5/5用尽、全局23）。",
       "source": "实时游玩：mGBA输入+死亡对白+只读单位槽；授权依据用户“时间魔法用尽从章首重试”",
       "confidence": "high",
       "losses": []
