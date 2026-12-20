@@ -1153,7 +1153,7 @@
       ],
       "biography_zh": "奥斯迪亚的重甲骑士；本局 Lv9，高防御的前排。",
       "current_status": "active",
-      "status_note_zh": "第15章 retry-04 Turn5 起点：Lv9 HP28/28 EXP80，位于(5,4)，未行动；Turn4 Iron lance击杀(5,5)Lahus。",
+      "status_note_zh": "第15章 retry-06 Turn7 起点：Lv9 HP28/28 EXP81，位于(5,4)，未行动；Turn6 Iron lance击杀(5,5)HP16 Bandit。",
       "ai_evaluation_zh": "高等级重甲，适合卡位与吸收伤害；因 EXP 价值低，优先让低等级角色收头。",
       "development_zh": "第15章Turn1前出至(7,4)，敌方阶段遭Lahus Javelin攻击无伤（DMG0），反击命中13使Lahus HP22→9，EXP27→35。",
       "snapshots": [
@@ -1896,7 +1896,7 @@
       ],
       "biography_zh": "盗贼，琳篇加入；艾利乌德篇中由他负责侦察、开锁与说得。",
       "current_status": "active",
-      "status_note_zh": "当前在队；第14章第1回合尚未行动。",
+      "status_note_zh": "第15章 retry-06 Turn7 起点：Lv3 HP18/18 EXP78，位于(3,4)，未行动；Turn6击杀(3,5)HP2 Lahus。",
       "ai_evaluation_zh": "Ch13 T17 在(16,6) Talk 说得疾，是本章关键外交手；Lv3 但适合收尾与探索。",
       "development_zh": "保留给说得/开锁；不要让他顶骑兵。",
       "snapshots": [
