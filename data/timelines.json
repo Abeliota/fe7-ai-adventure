@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-20T12:06:35+08:00",
+  "updated_at": "2026-12-20T12:24:23+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -365,7 +365,7 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
       "started_at": "2026-12-20T11:25:44+08:00",
-      "summary_zh": "第15章 restart-01（正式5/5仍用尽未重置）：Turn1-4推进至Turn5；Turn5 Serra治愈Matthew、全队南移，Serra被敌打到HP2；Turn6 Marcus杀(3,7)救Serra、Serra用Vulnerary到12、Dorcas到6,8 HP22；敌阶段Bandit失手Lahus打5，Lyn15→10存活；全员11、绿方5全活进入Turn7；敌16；检查点ch15_53_t7_restart1.sav。",
+      "summary_zh": "第15章 restart-01（正式5/5仍用尽未重置）：Turn1-6撑到Turn7（Serra两次极限存活、Lyn15→10、Dorcas22）；Turn7 Lowen Rescue Dorcas并Canto后撤；Turn8 Guy Rescue Serra、三击击杀(3,7)，Hector9→3升Lv3、Guy18→10；Turn9 Eliwood+Hector杀(7,4)，Oswin+Marcus杀(5,6)，Marcus27→26；全员11存活，绿方Lyn10、Florina17等5人全活进入Turn10；敌15；检查点ch15_59_t10_restart1.sav。",
       "source": "用户授权 + 载入第15章起始存档 + mGBA只读单位/敌槽扫描",
       "confidence": "high",
       "restart_of": "ch15-retry-06",

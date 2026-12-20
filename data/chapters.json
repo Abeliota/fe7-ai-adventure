@@ -453,7 +453,7 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 7,
+    "turns": 10,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章 restart-01 到Turn7起点ch15_53_t7_restart1.sav。Turn5 Serra→3,6 Heal Matthew→18（EXP95），全队南移；敌阶段Serra HP10→2存活；Turn6 Marcus杀(3,7)救Serra，Serra用Vulnerary HP2→12，Dorcas→6,8 HP22；敌阶段Bandit失手、Lahus打5，Lyn15→10/24存活；全员11存活，绿方5全活；敌16只读。正式5/5用尽未重置。",
+    "notes": "2026-12-20：第15章 restart-01 到Turn10起点ch15_59_t10_restart1.sav。Turn7 Lowen救起Dorcas并Canto到3,5；Serra12→1、Hector20→9存活；Turn8 Guy救起Serra、Lowen+Rebecca+Marcus击杀3,7；敌阶段Hector9→3升Lv3、Guy18→10；Turn9 Eliwood+Hector杀7,4、Oswin+Marcus杀5,6；Marcus27→26；全员11存活，Lyn10、Florina17等绿方5全活；敌15只读。正式5/5用尽未重置。",
     "number": "15",
     "failed_attempt_losses": [
       {
