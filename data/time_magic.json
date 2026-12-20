@@ -469,6 +469,22 @@
         "saves/states/ch15_33_t10_retry6.sav"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "loss-ch15-rebecca",
+      "chapter_id": "ch15",
+      "turn": 11,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "cause_zh": "第15章 retry-06 Turn11敌方阶段，Rebecca 在(3,2) HP17→7→0 被敌击破；死亡对白“Forgive me... Brother.”。此前 HP7 已在同一敌阶段被攻击一次；因本章正式时间魔法5/5已用尽，无法回档，作为永久损失继续推进。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "第15章正式时间魔法5/5用尽（全局18）后第二名永久损失；未用第6次回档。Rebecca槽3 HP0/17 flags0x05。",
+      "evidence": [
+        "saves/states/ch15_37_t12_retry6.sav",
+        "saves/states/ch15_36_t11_retry6_mid.sav"
+      ],
+      "confidence": "high"
     }
   ],
   "ordinary_undo": {

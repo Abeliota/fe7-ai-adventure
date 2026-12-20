@@ -811,10 +811,26 @@
       ],
       "biography_zh": "费雷的年轻弓手；擅长两格安全输出，成长好但血薄。",
       "current_status": "active",
-      "status_note_zh": "Turn13 中途：Lv1 HP17/17 EXP21，被罗文背着位于(16,4)；罗文已行动。",
+      "status_note_zh": "第15章 retry-06：Turn11敌方阶段HP17→7→0在(3,2)阵亡（“Forgive me... Brother.”）；正式5/5用尽，无回档，永久损失。",
       "ai_evaluation_zh": "低等级、需保护；Ch13 被疾追击阵亡后回档救回，靠 Rescue 才能活到通关。对高防 Boies 无输出，适合清弓/法/补刀。",
       "development_zh": "Lv1 EXP21；第14章要争取安全的两格攻击与补刀经验，不能再让她暴露在骑兵追击范围。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 11,
+          "label_zh": "第15章 retry-06 Turn11（HP0/17，永久损失）",
+          "hp": 0,
+          "max_hp": 17,
+          "level": 1,
+          "exp": 24,
+          "pos": [
+            3,
+            2
+          ],
+          "source": "mGBA实时游玩：Turn12起点只读槽3 HP0 flags0x05",
+          "confidence": "high",
+          "observed_at": "2026-12-20T10:48:50+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 1,
@@ -883,7 +899,7 @@
       ],
       "biography_zh": "费雷的豪爽战士；斧系高伤，Lv3，血厚。",
       "current_status": "active",
-      "status_note_zh": "Turn16 起点：Lv3 HP6/30 EXP86，位于(21,7)，未行动；无伤药，Turn15仅Wait。",
+      "status_note_zh": "第15章 retry-06 Turn12 起点：Lv3 HP22/30 EXP87，位于(3,1)，未行动；Turn11 Steel/Iron axe打(3,0)未命中。",
       "ai_evaluation_zh": "Ch12 因站位过深阵亡回档，被罗文 Rescue 救回；斧系输出在 Ch14 的骑兵/枪兵面前有相克价值。",
       "development_zh": "Lv3 HP6/30 EXP51；Turn11敌方阶段被两海盗重创（HP24→6）。虽然EXP增到51，但必须避免继续在前线单独承伤。",
       "snapshots": [
@@ -1057,10 +1073,26 @@
       ],
       "biography_zh": "奥斯迪亚侯爵之弟，艾利乌德的挚友；持专用斧沃夫拜尔（对重甲/骑兵特效）。",
       "current_status": "active",
-      "status_note_zh": "第15章 Turn4 起点：Lv2 HP20/20 EXP89，位于(5,4)，未行动；正背Matthew（flags0x10）。",
+      "status_note_zh": "第15章 retry-06 Turn12 起点：Lv3 HP20/21 EXP26，位于(1,1)，未行动；Turn11击杀(1,0)后升级。",
       "ai_evaluation_zh": "Ch13 的破局 MVP：在(2,11)用沃夫拜尔两次命中，把 HP27/Def13 的博伊斯打到 1；之后靠罗文 Rescue 活下来。",
       "development_zh": "低等级但关键；Lv2→3 近在眼前。需要养成先回血再上前、保留伤药的习惯。",
       "snapshots": [
+        {
+          "chapter_id": "ch15",
+          "turn": 12,
+          "label_zh": "第15章 retry-06 Turn12起点（Lv3 HP20/21 EXP26，1,1）",
+          "hp": 20,
+          "max_hp": 21,
+          "level": 3,
+          "exp": 26,
+          "pos": [
+            1,
+            1
+          ],
+          "source": "mGBA实时游玩：Turn12起点只读单位槽",
+          "confidence": "high",
+          "observed_at": "2026-12-20T10:48:50+08:00"
+        },
         {
           "chapter_id": "ch14",
           "turn": 17,
@@ -1621,7 +1653,7 @@
       ],
       "biography_zh": "被马修说得（Talk）后加入的剑士；持必杀之剑，Lv3。",
       "current_status": "active",
-      "status_note_zh": "第15章 Turn6 起点：Lv5 HP22/23 EXP11，位于(5,8)，未行动；Turn5 Killing edge击杀Lahus并升级Lv4→Lv5。",
+      "status_note_zh": "第15章 retry-06 Turn12 起点：Lv4 HP13/22 EXP55，位于(0,2)，未行动；Turn11 Killing edge打(0,1)后被打到13。",
       "ai_evaluation_zh": "Ch13 T17 加入；对博伊斯必杀之剑 Mt0，说明高防重甲不是他的猎场；对一般敌人则可用必杀与速度。",
       "development_zh": "Lv4 HP16/22 EXP12；必杀之剑高爆发但 HP22 上限偏脆；Turn2 曾 HP13→6，Turn3 用伤药后回到16；先与口袋阵/治疗配合。",
       "snapshots": [

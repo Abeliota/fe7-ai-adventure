@@ -349,7 +349,7 @@
       "trigger_event_id": "tm-ch15-05",
       "rollback_turn": 4,
       "rollback_checkpoint": "saves/states/ch15_23_t4_retry6.sav",
-      "summary_zh": "第15章 retry-06：Turn10 Lowen/Oswin清5,5与6,4；Serra治疗Dorcas至27；Rebecca受击无伤；蓝方10、Lyn3存活进入Turn11；Florina永久损失；敌14；正式5/5用尽；检查点ch15_35_t11_retry6.sav。",
+      "summary_zh": "第15章 retry-06（最终重排，正式5/5用尽）：Turn11 Hector击杀1,0升Lv3、Guy打0,1→15、Bartre3,1未命中；敌方阶段Rebecca HP17→7→0阵亡→第二永久损失；蓝方9、Lyn3存活进入Turn12；敌15；检查点ch15_37_t12_retry6.sav。",
       "source": "实时游玩：最后一次正式回档与重排",
       "confidence": "high"
     }
