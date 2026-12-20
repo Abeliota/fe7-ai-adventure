@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-20T112544-ch15restart1t1",
-  "updated_at": "2026-12-20T11:25:44+08:00",
-  "observed_at": "2026-12-20T11:25:44+08:00",
+  "id": "state-2026-12-20T115006-ch15restart1t5",
+  "updated_at": "2026-12-20T11:50:06+08:00",
+  "observed_at": "2026-12-20T11:50:06+08:00",
   "mode": "paused",
-  "status_label": "游玩中 · 第15章 restart-01 Turn1 起点（用户授权：时间魔法用尽→从本章开始重试；蓝方11、绿方5全员存活；Lyn满23、Florina17；敌19；正式5/5仍用尽）",
+  "status_label": "游玩中 · 第15章 restart-01 Turn5 起点（全员11存活；Lyn HP15、Florina17；Serra HP10、Guy18、Matthew12；敌16；正式5/5仍用尽）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch15",
   "chapter_title_zh": "第15章 Noble Lady of Caelin",
   "story": "艾利乌德篇",
-  "turn": 1,
+  "turn": 5,
   "phase": "player_phase_start",
   "objective_zh": "Seize gate（压制城门）",
-  "progress_zh": "第15章 retry-06 在Turn13 GAME OVER（Eliwood HP9被(2,3)HP10击杀；Florina、Rebecca、Eliwood为失败尝试损失）且正式时间魔法5/5用尽。用户明确授权“如果时间魔法用尽，就从这一章的开始重试”；已读取第15章起始存档 ch15_02_t1_player.sav，从Turn1玩家回合重开新重试线 ch15-restart-01，并保存新起点 ch15_42_t1_restart1.sav。当前Turn1起点：蓝方11全员存活——Eliwood(3,3) HP18 EXP0、Marcus(0,5) HP33 EXP20、Lowen(1,4) Lv9 HP30/30 EXP7、Rebecca(1,1) HP17 EXP21、Bartre(2,2) HP30 EXP86、Hector(1,3) HP20 EXP89、Oswin(4,3) Lv9 HP28/28 EXP27、Serra(2,5) Lv1 HP17/17 EXP82、Guy(2,4) HP22 EXP45、Dorcas(3,4) Lv7 HP32/32 EXP20、Matthew(4,4) HP18 EXP40；绿方5全存活：Lyn(21,14) HP23/23、Florina(4,5) HP17/17、槽12(19,15) 23/23、槽13(20,14) 22/22、槽15(22,13) 23/23；敌只读19。正式时间魔法仍 used5/5（全局18）未重置；本章中途无回档可用，若再阵亡按用户规则只能再从本章开始重试。",
-  "recovery_point": "saves/states/ch15_42_t1_restart1.sav",
-  "recovery_point_description": "第15章 restart-01 Turn1 起点（2026-12-20 11:25 从ch15_02_t1_player.sav重开；用户授权：时间魔法用尽→从本章开始重试；蓝方11全员存活；绿方5全存活Lyn23/Florina17；敌19只读；正式5/5仍用尽未重置）。",
-  "previous_stable_checkpoint": "saves/states/ch15_02_t1_player.sav",
+  "progress_zh": "第15章 restart-01（用户授权“时间魔法用尽，就从这一章的开始重试”）Turn1-4：Turn1全队东移成前排（Lowen6,5/Marcus5,6/Oswin7,4/Dorcas5,5/Hector5,4/Eliwood6,3等），敌阶段无伤；Turn2 Oswin7,4 Javelin打(9,4)22→9（EXP27→36），敌阶段Serra17→10（EXP83）、Lowen30→26（EXP8）、Marcus EXP23，全员存活；Turn3 Serra3,5→0,6；Guy3,4→3,5 Killing edge打(3,6)19→8（HP22→18 EXP54）；Matthew4,4→4,6 Iron sword击杀(3,6)（HP18→12 EXP78）；Oswin7,4 Javelin击杀(8,5)9（EXP36→63）；Marcus5,6→5,7 Steel sword打(5,8)21→2（HP33→30 EXP26）；敌阶段Lyn23→15，Serra EXP84，敌(5,8)HP2移到(0,7)；敌18→16。Turn4 Rebecca2,2→0,5 Iron bow杀(0,7)2（EXP21→58）；Oswin7,4 Javelin打(7,6)22→9（EXP63→72）；Lowen6,5 Javelin杀(7,6)9（EXP8→39）；敌阶段无伤；全员存活进入Turn5。当前Turn5起点：全员11存活——Eliwood(6,3) HP18、Marcus(5,7) HP30 EXP26、Lowen(6,5) HP26 EXP39、Rebecca(0,5) HP17 EXP58、Bartre(3,3) HP30、Hector(6,4) HP20、Oswin(7,4) HP28 EXP72、Serra(0,6) HP10 EXP84、Guy(3,5) HP18 EXP54、Dorcas(5,5) HP32、Matthew(4,6) HP12 EXP78；绿方Lyn(21,14) HP15/23、Florina(4,5) HP17/17、槽12 22/23、槽13 22/22、槽15 23/23；敌只读16（含(6,9)22、(15,4)22等）。正式时间魔法仍5/5用尽未重置。",
+  "recovery_point": "saves/states/ch15_50_t5_restart1.sav",
+  "recovery_point_description": "第15章 restart-01 Turn5 起点（2026-12-20 11:49:42；全员蓝方11存活；Lyn HP15/23、Florina HP17/17；Serra HP10/17 EXP84；Guy HP18 EXP54；Matthew HP12 EXP78；Lowen6,5 HP26 EXP39；Oswin7,4 HP28 EXP72；Rebecca0,5 HP17 EXP58；Marcus5,7 HP30 EXP26；敌16只读；正式5/5仍用尽未重置）。",
+  "previous_stable_checkpoint": "saves/states/ch15_49_t4_restart1_mid.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,7 +24,7 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "pos": [
-        3,
+        6,
         3
       ],
       "hp": 18,
@@ -37,47 +37,47 @@
       "character_id": "marcus",
       "name_zh": "马库斯",
       "pos": [
-        0,
-        5
+        5,
+        7
       ],
-      "hp": 33,
+      "hp": 30,
       "max_hp": 33,
       "level": 4,
-      "exp": 20,
+      "exp": 26,
       "acted": false
     },
     {
       "character_id": "lowen",
       "name_zh": "罗文",
       "pos": [
-        1,
-        4
+        6,
+        5
       ],
-      "hp": 30,
+      "hp": 26,
       "max_hp": 30,
       "level": 9,
-      "exp": 7,
+      "exp": 39,
       "acted": false
     },
     {
       "character_id": "rebecca",
       "name_zh": "蕾贝卡",
       "pos": [
-        1,
-        1
+        0,
+        5
       ],
       "hp": 17,
       "max_hp": 17,
       "level": 1,
-      "exp": 21,
+      "exp": 58,
       "acted": false
     },
     {
       "character_id": "bartre",
       "name_zh": "巴特尔",
       "pos": [
-        2,
-        2
+        3,
+        3
       ],
       "hp": 30,
       "max_hp": 30,
@@ -89,8 +89,8 @@
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "pos": [
-        1,
-        3
+        6,
+        4
       ],
       "hp": 20,
       "max_hp": 20,
@@ -102,47 +102,47 @@
       "character_id": "oswin",
       "name_zh": "奥森",
       "pos": [
-        4,
-        3
+        7,
+        4
       ],
       "hp": 28,
       "max_hp": 28,
       "level": 9,
-      "exp": 27,
+      "exp": 72,
       "acted": false
     },
     {
       "character_id": "serra",
       "name_zh": "塞拉",
       "pos": [
-        2,
-        5
+        0,
+        6
       ],
-      "hp": 17,
+      "hp": 10,
       "max_hp": 17,
       "level": 1,
-      "exp": 82,
+      "exp": 84,
       "acted": false
     },
     {
       "character_id": "guy",
       "name_zh": "疾",
       "pos": [
-        2,
-        4
+        3,
+        5
       ],
-      "hp": 22,
+      "hp": 18,
       "max_hp": 22,
       "level": 4,
-      "exp": 45,
+      "exp": 54,
       "acted": false
     },
     {
       "character_id": "dorcas",
       "name_zh": "多尔克斯",
       "pos": [
-        3,
-        4
+        5,
+        5
       ],
       "hp": 32,
       "max_hp": 32,
@@ -155,16 +155,16 @@
       "name_zh": "马修",
       "pos": [
         4,
-        4
+        6
       ],
-      "hp": 18,
+      "hp": 12,
       "max_hp": 18,
       "level": 3,
-      "exp": 40,
+      "exp": 78,
       "acted": false
     }
   ],
-  "enemies_remaining": 19,
+  "enemies_remaining": 16,
   "enemy_boss": null,
   "enemy_positions": [
     [
@@ -173,9 +173,9 @@
       31
     ],
     [
-      6,
-      15,
-      19
+      11,
+      1,
+      22
     ],
     [
       12,
@@ -183,14 +183,14 @@
       21
     ],
     [
-      14,
-      2,
-      22
+      9,
+      0,
+      21
     ],
     [
-      11,
-      6,
-      21
+      15,
+      2,
+      20
     ],
     [
       14,
@@ -203,18 +203,18 @@
       19
     ],
     [
-      12,
-      4,
+      18,
+      15,
       17
     ],
     [
+      15,
       11,
-      16,
-      21
+      3
     ],
     [
-      10,
       15,
+      4,
       22
     ],
     [
@@ -228,24 +228,9 @@
       22
     ],
     [
-      13,
-      10,
-      17
-    ],
-    [
-      23,
       6,
+      9,
       22
-    ],
-    [
-      23,
-      7,
-      22
-    ],
-    [
-      5,
-      14,
-      19
     ],
     [
       11,
@@ -264,28 +249,28 @@
     ]
   ],
   "next_actions_zh": [
-    "从 ch15_42_t1_restart1.sav 恢复（第15章 restart-01 Turn1起点；全员11+绿方5存活；正式5/5用尽）",
-    "重新规划第15章保守路线：优先保证Lyn与全员存活，逐步向Seize gate推进；避免再陷入Turn13绝境。",
-    "不要在本重试线中途回档（正式5/5用尽）；若阵亡，按用户规则再次从本章开始重试。"
+    "从 ch15_50_t5_restart1.sav 恢复（restart-01 Turn5；全员11存活；Lyn15、Florina17；敌16；正式5/5用尽）",
+    "优先处理左翼(6,9)22与前线(10,4)19/(13,6)20/(14,8)21；给Serra HP10、Matthew HP12、Lowen HP26治疗/保护。",
+    "继续向东南/城门方向推进，尽快接近Lyn并减少她被磨血；不可冒险让任何蓝方阵亡（否则按用户规则再从章首重来）。"
   ],
   "uncertainties": [
-    "用户授权重试：第15章 retry-06 在Turn13 GAME OVER且正式5/5用尽后，读取Turn1起点 ch15_02_t1_player.sav 重开 ch15-restart-01；蓝方11全员存活，绿方5全存活，敌19只读。",
-    "正式时间魔法未重置：ch15 used5/5、remaining0、全局18；本章中途无正式回档可用；若再阵亡，按用户规则再从本章开始重试。失败尝试的Florina/Rebecca/Eliwood损失保留为历史记录，不计本线最终损失。"
+    "ch15-restart-01 Turn1-4完成：全员11存活；Serra HP10、Guy HP18、Matthew HP12、Lowen HP26、Marcus HP30；Lyn HP15、Florina HP17、槽12 22/23、槽13 22/22、槽15 23/23；敌16只读。",
+    "正式时间魔法ch15仍5/5用尽（全局18）未重置；本章中途无回档；用户授权时间魔法用尽后从本章开始重试。"
   ],
   "evidence": [
-    "saves/states/ch15_42_t1_restart1.sav",
-    "saves/states/ch15_02_t1_player.sav",
-    "saves/states/ch15_41_t13_gameover.sav"
+    "saves/states/ch15_50_t5_restart1.sav",
+    "saves/states/ch15_48_t4_restart1.sav",
+    "saves/states/ch15_49_t4_restart1_mid.sav"
   ],
   "notes": [
-    "2026-12-20 上午：用户授权“如果时间魔法用尽，就从这一章的开始重试”。第15章retry-06 GAME OVER后，从Turn1起点重开 ch15-restart-01；新起点ch15_42_t1_restart1.sav；蓝方11、绿方5全员存活（Lyn23、Florina17）；敌19；正式5/5仍未重置；旧失败尝试损失Florina/Rebecca/Eliwood保留为历史，不计本线最终损失。",
+    "2026-12-20 中午：第15章 restart-01 Turn1-4推进到Turn5起点ch15_50_t5_restart1.sav；全员11存活；Lyn15、Florina17；Serra10、Guy18、Matthew12；Oswin EXP72、Lowen EXP39、Rebecca EXP58、Marcus EXP26；敌16只读；正式5/5仍未重置。",
     "第14章已cleared；第15章重新进行中；未改ROM、未用金手指。"
   ],
-  "recovery_point_sha256": "d529dcf25a8eb0bc49f7c8b8316aadb9ff4697d28f58513ace71cc453a43fb78",
-  "enemy_scanned_count": 19,
-  "enemy_inferred_remaining": 19,
+  "recovery_point_sha256": "d88ee857b3e321f2a3ed6c39b5fe3185676c2966f400292f35dbe679ba1243af",
+  "enemy_scanned_count": 16,
+  "enemy_inferred_remaining": 16,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "第15章 restart-01 Turn1起点只读红方19名；HUD Left未确认。",
+  "enemy_count_note_zh": "restart-01 Turn5起点只读红方16名；含(6,9)22逼近左翼、Lyn附近(18,15)17等；HUD Left未确认。",
   "recovery_timeline_id": "ch15-restart-01",
   "timeline_id": "ch15-restart-01",
   "green_allies": {
@@ -295,7 +280,7 @@
         21,
         14
       ],
-      "hp": 23,
+      "hp": 15,
       "max_hp": 23
     },
     "others": [
@@ -305,7 +290,7 @@
           19,
           15
         ],
-        "hp": 23,
+        "hp": 22,
         "max_hp": 23
       },
       {
@@ -338,7 +323,7 @@
       }
     ]
   },
-  "green_ally_note_zh": "重试线 Turn1起点：Lyn HP23/23满、Florina HP17/17满、槽12 23/23、槽13 22/22、槽15 23/23均存活！",
+  "green_ally_note_zh": "Lyn槽11 HP15/23（Turn3被打掉8）；Florina槽14 HP17/17满；槽12 22/23、槽13 22/22、槽15 23/23。5人全存活。",
   "permanent_losses": [],
   "failed_attempt_permanent_losses": [
     "florina",

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-20T11:25:44+08:00",
+  "updated_at": "2026-12-20T11:50:06+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -365,7 +365,7 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch15_02_t1_player.sav",
       "started_at": "2026-12-20T11:25:44+08:00",
-      "summary_zh": "第15章 retry-06 因正式时间魔法5/5用尽且Turn13 GAME OVER告终；用户指示“如果时间魔法用尽，就从这一章的开始重试”，于是读取第15章 Turn1 起点 ch15_02_t1_player.sav 重开 ch15-restart-01。当前Turn1起点：蓝方11全员存活（Eliwood HP18、Lowen Lv9 HP30 EXP7、Oswin Lv9 HP28 EXP27、Serra Lv1 HP17 EXP82、Dorcas Lv7 HP32 EXP20、Matthew HP18 EXP40）；绿方5人全存活（Lyn HP23/23、Florina HP17/17、槽12 23/23、槽13 22/22、槽15 23/23）；敌19只读；正式时间魔法仍5/5用尽（未重置，不增加可用回档）。失败尝试的Florina/Rebecca/Eliwood损失仅保留为历史记录。",
+      "summary_zh": "第15章 restart-01（用户授权时间魔法用尽后从章首重试；正式5/5仍用尽未重置）：Turn1全队东移，Turn2 Oswin打9,4；Turn3 Serra撤0,6、Guy+Matthew杀3,6、Oswin杀8,5、Marcus打5,8→2，Lyn23→15；Turn4 Rebecca杀0,7、Oswin+Lowen杀7,6；敌阶段无伤；全员存活进入Turn5，Lyn15、Florina17；敌16；检查点ch15_50_t5_restart1.sav。",
       "source": "用户授权 + 载入第15章起始存档 + mGBA只读单位/敌槽扫描",
       "confidence": "high",
       "restart_of": "ch15-retry-06",
