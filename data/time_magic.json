@@ -4,7 +4,7 @@
   "rule_zh": "正式时间魔法只计算“发现角色已阵亡后回档”；每章上限 5 次。预防性回退、菜单纠正、攻击落空后读回、侦察读档、模拟器崩溃恢复等均记为普通悔棋，不计正式。",
   "legacy_rule_note_zh": "序章–第7章属于旧规则时期，没有完整的正式时间魔法账本；相关读档只作历史记载，不强行折算为正式次数。",
   "limit_per_chapter": 5,
-  "formal_total": 17,
+  "formal_total": 18,
   "chapters_summary": [
     {
       "chapter_id": "ch08",
@@ -57,9 +57,9 @@
     },
     {
       "chapter_id": "ch15",
-      "used": 4,
+      "used": 5,
       "limit": 5,
-      "remaining": 1,
+      "remaining": 0,
       "closed": false
     }
   ],
@@ -415,6 +415,26 @@
       "confidence": "high",
       "note_zh": "Florina再次阵亡（第15章第4次、全局第17次正式时间魔法）；新时间线 ch15-retry-05；本章仅剩1次正式时间魔法。",
       "timeline_id": "ch15-retry-05"
+    },
+    {
+      "id": "tm-ch15-05",
+      "chapter_id": "ch15",
+      "turn": 5,
+      "phase": "enemy_phase",
+      "character_id": "lowen",
+      "fate": "reloaded",
+      "cause_zh": "重排线5 Turn5敌方阶段：罗文（Lowen，9,12，Lv9 HP14→6→0，EXP93，flags0x05）被敌方继续攻击击杀；读出时HP0/30。对白“A knight of Pherae. I must...”为其临终对白（已无法挽回）。",
+      "checkpoint": "saves/states/ch15_23_t4_retry6.sav",
+      "replan_zh": "用尽本章最后一次正式时间魔法，读回更早的Turn4起点 ch15_18_t4_retry4.sav（Lowen HP30/30 EXP47在4,9、Serra0,3、Florina HP4、全员11存活、敌16）。计划：Turn4先让Serra（需马修让位）治疗Florina；Lowen不再孤军深入，随队或稳妥推进；不重复Turn4的9,10冒险与Turn5的9,12死守。",
+      "outcome_zh": "已回档至Turn4起点；全员11存活（Lowen HP30、Florina HP4、Lyn HP8）；尚未完成新重排。第15章正式时间魔法已用尽5/5；全局18；此后任何角色再阵亡将不能回档。",
+      "counted_formal": true,
+      "evidence": [
+        "saves/states/ch15_22_t6_retry5.sav"
+      ],
+      "source": "实时游玩：mGBA 输入 + 死亡对白/只读单位槽（Lowen HP0 flags0x05）",
+      "confidence": "high",
+      "note_zh": "Lowen阵亡后最后一次正式回档（第15章第5次/上限5，全局第18次）；新线ch15-retry-06，回档Turn4起点。",
+      "timeline_id": "ch15-retry-06"
     }
   ],
   "permanent_losses": [

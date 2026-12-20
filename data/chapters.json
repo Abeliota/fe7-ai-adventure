@@ -453,15 +453,15 @@
     "title_en": "Noble Lady of Caelin",
     "status": "in_progress",
     "objective_zh": "Seize gate（压制城门）",
-    "turns": 5,
+    "turns": 4,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
     "party_total": 11,
     "permanent_losses": [],
-    "formal_time_magic_used": 4,
+    "formal_time_magic_used": 5,
     "formal_time_magic_limit": 5,
-    "formal_ledger_note": "4/5：Turn6 Lyn→Turn1；Turn3 Serra→Turn3中途；Turn3 Florina→Turn3中途；Turn5 Florina HP4→Turn5起点。",
+    "formal_ledger_note": "5/5（用尽）：Turn6 Lyn→Turn1；Turn3 Serra→Turn3中途；Turn3 Florina→Turn3中途；Turn5 Florina→Turn5起点；Turn5 Lowen→Turn4起点。全局18。",
     "report_html": null,
     "report_md": null,
     "highlights": null,
@@ -471,7 +471,7 @@
     "biggest_mistake": "旧线Turn1–5过于谨慎、未及时向东南推进/接近绿色领主Lyn；Turn6 Lyn HP8被(21,13)敌击杀触发GAME OVER，被迫正式回档至Turn1起点（第15章第1次）。",
     "luckiest": null,
     "next_chapter": null,
-    "notes": "2026-12-20：第15章retry-05 Turn5起点（正式4/5，全局17，仅剩1次）。Turn4完成：Lowen9,10 HP14 EXP75；Oswin5,4 EXP80；全员11存活；敌17。Turn5首次尝试Lowen退9,12 HP6 Lv10 EXP34，但Florina HP4被击杀→正式回档Turn5起点 ch15_21_t5_retry5.sav。下一步必须优先治疗/保护Florina（Serra需腾路接近）并接应HP14 Lowen，同时救Lyn/冲门。",
+    "notes": "2026-12-20：第15章retry-06 Turn4起点（正式5/5用尽，全局18）。Turn5重排Serra Heal Florina HP4→16成功、Dorcas肉盾5,5，但Lowen退9,12 HP14→6→0阵亡；用尽最后一次正式回档读回Turn4起点 ch15_23_t4_retry6.sav（Lowen HP30 EXP47@4,9；Oswin4,4 EXP56；Serra0,3；Florina4；Lyn8；全员11；敌16只读）。此后不能再正式回档；Turn4需先Heal Florina、Lowen随队稳妥推进。",
     "number": "15"
   }
 ]
