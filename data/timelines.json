@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-21T03:14:00+08:00",
+  "updated_at": "2026-12-21T03:49:17+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -572,14 +572,29 @@
       "id": "ch16-restart-07",
       "chapter_id": "ch16",
       "label_zh": "第16章 第7次章首尝试（无正式魔法；Turn1起点；蓝11初始存活）",
-      "status": "active",
+      "status": "failed",
       "parent_id": "ch16-restart-05",
       "trigger_event_id": "ev-ch16-020",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_097_t1_restart07.sav",
       "started_at": "2026-12-21T03:14:00+08:00",
-      "summary_zh": "第16章 Whereabouts Unknown 第7次章首尝试：ch16-restart-05 Turn9敌阶段Eliwood HP18在(11,27)被红21 Ironlance及多Ironbow集火HP18→0阵亡（GAME OVER，“Mother...Father... Please forgive me...”），另1名Caelin士兵阵亡；蓝10存活；正式5/5已用尽（全局23）；按用户授权第6次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_097_t1_restart07.sav；正式不重置，新线0次可用。Turn1起点蓝11全员初始存活；绿Lyn+4士兵；红25（Boss Bernard14,1 HP29）；失败线Eliwood记历史损失loss-ch16-restart5-eliwood，不计当前线永久损失。关键教训：①Turn8 Guy撤至12,27正确，成功避免Guy阵亡；②Turn9 Eliwood HP18也不要留在11,27前排——红21 Ironlance+多Ironbow可在同一敌阶段打空HP18；应把Eliwood移到14,27等绝对后方（或由人携带/救援保护）再结束回合；③Lowen携Rebecca在11,26 HP24撑住了Turn9，Rebecca安全。",
+      "summary_zh": "第16章 Whereabouts Unknown 第7次章首尝试：ch16-restart-05 Turn9敌阶段Eliwood HP18在(11,27)被红21 Ironlance及多Ironbow集火HP18→0阵亡（GAME OVER，“Mother...Father... Please forgive me...”），另1名Caelin士兵阵亡；蓝10存活；正式5/5已用尽（全局23）；按用户授权第6次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_097_t1_restart07.sav；正式不重置，新线0次可用。Turn1起点蓝11全员初始存活；绿Lyn+4士兵；红25（Boss Bernard14,1 HP29）；失败线Eliwood记历史损失loss-ch16-restart5-eliwood，不计当前线永久损失。关键教训：①Turn8 Guy撤至12,27正确，成功避免Guy阵亡；②Turn9 Eliwood HP18也不要留在11,27前排——红21 Ironlance+多Ironbow可在同一敌阶段打空HP18；应把Eliwood移到14,27等绝对后方（或由人携带/救援保护）再结束回合；③Lowen携Rebecca在11,26 HP24撑住了Turn9，Rebecca安全。 【Turn9失败】Turn8同restart-05：Guy→12,27后方；Lowen11,25 Rescue Rebecca并Wait；Turn8敌阶段LowenHP24携Rebecca HP17；EliwoodHP11；SerraHP8；GuyHP23未伤；红25；绿4士兵y11全活；Turn9 ch16_114。Turn9新方案：Eliwood11,27→14,27后方Wait；Serra10,27 HP8→13,26 Wait；Lowen11,25→11,26携Rebecca Wait；Bartre12,26 Hand axe打10,26红21 HP19→5（升Lv5 HP24/32 EXP7）；Dorcas13,27→10,27 Steel axe杀红21 HP5→0（EXP10→37；红25→24）；Oswin7,27 Iron lance杀7,26红7 HP6→0（EXP66→89）；Marcus8,26→6,26杀6,27红5 HP8→0（EXP24→28）；End Turn9→敌阶段：Raven/Caelin交战，绿Caelin士兵槽51、52阵亡（仅50 16,9 HP18；53 11,10 HP25存活）；Serra在13,26 HP8被Ironbow dmg10→0阵亡（flags0x05；“Ooh! Why me? This is SO annoying!”）；DorcasHP34→14 EXP39；BartreHP24→17 EXP18；OswinEXP96；MarcusHP27/33 EXP32；Eliwood14,27 HP11存活；Guy12,27 HP23；Lowen11,26 HP24携Rebecca HP17；红24；蓝10存活（Serra阵亡）；正式5/5用尽→第7次章首重开ch16-restart-08；旧线失败损失Serra记历史loss-ch16-restart7-serra（不计当前线永久损失）。教训：Turn9 Eliwood→14,27成功使其存活、红21被Dorcas击杀成功；但Serra HP8即使到13,26仍会被Ironbow（dmg10）一击击杀——必须把她放到弓手绝对打不到的位置（如更深的角落/由人携带），或先回复血量。",
       "source": "实时游玩：mGBA输入+死亡对白+GAME OVER+只读单位槽；授权依据用户“时间魔法用尽从章首重试”",
+      "confidence": "high",
+      "losses": []
+    },
+    {
+      "id": "ch16-restart-08",
+      "chapter_id": "ch16",
+      "label_zh": "第16章 第8次章首尝试（无正式魔法；Turn1起点；蓝11初始存活）",
+      "status": "active",
+      "parent_id": "ch16-restart-07",
+      "trigger_event_id": "ev-ch16-021",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch16_117_t1_restart08.sav",
+      "started_at": "2026-12-21T03:49:17+08:00",
+      "summary_zh": "第16章 Whereabouts Unknown 第8次章首尝试：ch16-restart-07 Turn9敌阶段Serra HP8在(13,26)被Ironbow dmg10→HP0阵亡，另2名Caelin士兵阵亡；蓝10存活；正式5/5已用尽（全局23）；按用户授权第7次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_117_t1_restart08.sav；正式不重置，新线0次可用。Turn1起点蓝11全员初始存活；绿Lyn+4士兵；红25（Boss Bernard14,1 HP29）；失败线Serra记历史损失loss-ch16-restart7-serra，不计当前线永久损失。进展：Turn9新方案成功使Eliwood→14,27存活、红21被Dorcas击杀；但Serra HP8在13,26仍被Ironbow一击击杀。下一步须把Serra放到绝对远离弓手/由人携带或回复至更高HP的位置。",
+      "source": "实时游玩：mGBA输入+死亡对白+只读单位槽；授权依据用户“时间魔法用尽从章首重试”",
       "confidence": "high",
       "losses": []
     }
