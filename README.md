@@ -14,7 +14,7 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-21T01:52:19+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第16章 Whereabouts Unknown 新线ch16-restart-04 Turn1 起点（正式5/5用尽后第4次章首重开；蓝11全员初始存活；红25含Boss Bernard14,1 HP29；绿Lyn+4士兵；正式ch16 5/5用尽，全局23，新线0次可用）`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-21T01:52:33+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第16章 Whereabouts Unknown 新线ch16-restart-04 Turn1 起点（正式5/5用尽后第4次章首重开；蓝11全员初始存活；红25含Boss Bernard14,1 HP29；绿Lyn+4士兵；正式ch16 5/5用尽，全局23，新线0次可用）`。
 
 - **当前**：行踪不明（暂译） · 第 1 回合 · `player_phase_start`；恢复点 `saves/states/ch16_060_t1_restart04.sav`。
 - **已通关**：16 章（含序章）；进行中 1 章；最终线永久损失 **2**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合））；正式时间魔法累计 **23** 次（每章上限 5）。
