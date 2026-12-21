@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-21T10:39:46+08:00",
+  "updated_at": "2026-12-21T10:44:40+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -587,13 +587,13 @@
       "id": "ch16-restart-08",
       "chapter_id": "ch16",
       "label_zh": "第16章 第8次章首尝试（无正式魔法；Turn1起点；蓝11初始存活）",
-      "status": "active",
+      "status": "failed",
       "parent_id": "ch16-restart-07",
       "trigger_event_id": "ev-ch16-021",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_117_t1_restart08.sav",
       "started_at": "2026-12-21T03:49:17+08:00",
-      "summary_zh": "第16章 Whereabouts Unknown 第9次章首尝试（ch16-restart-08；用户授权：依旧失败就接受必要牺牲；每次章首重试刷新时间魔法可用次数→本尝试5次、Turn24用1次剩余4）。Turn1-8重走有效路线；Turn9 Serra阵亡、Turn10 Dorcas阵亡按新授权接受（当前线永久损失）；Turn11杀红20/红19/红6，Turn12清楼梯；Turn13-21以Hector/Lowen/Rebecca/Eliwood/Guy/Matthew向左侧楼梯推进，消灭红9、红12、红1、红13等（Eliwood升Lv2、Hector升Lv5、Matthew EXP86、Rebecca救回前已Lv2）；Turn22 Hector2,14、Lowen2,15就位；Turn23 Hector2,14→2,11登左侧楼梯成功，但Lowen2,15→3,11携Rebecca被Steelbow集火Lowen HP7→0阵亡（“A knight of Pherae... must never falter...”），Rebecca落至3,11 HP8；Turn24 Rebecca Iron bow攻红22 HP2被Flux反击HP8→0（“Forgive me... Brother...”）。遂按用户新规使用本尝试5次可用时间魔法中的1次，读回Turn23起点ch16_162重做：Hector2,14→2,11（HP20/23 EXP62）；Lowen2,15→8,15携Rebecca避开Steelbow射程；Turn23敌阶段Hector被Ironbow打HP22→20，Lowen/Rebecca存活；Turn24起点ch16_166（蓝9：Eliwood12,21 Lv2 HP18 EXP43；Hector2,11 HP20/23 EXP62；Lowen8,15 HP7携Rebecca17；Guy12,18 HP23；Matthew12,20 HP2；Oswin7,27 HP32；Marcus6,26 HP18；Bartre11,26 HP9；Serra/Dorcas阵亡；红13：Boss14,1 HP29等；绿Lyn+Lucius(16,9)，Caelin士兵51/52/53全阵亡→16x不满足）。Turn24重做已执行：Hector2,11→7,11。当前尝试时间魔法已用1/5、剩余4；历史全局23保留。",
+      "summary_zh": "第16章 Whereabouts Unknown 第9次章首尝试（ch16-restart-08；用户授权：依旧失败就接受必要牺牲；每次章首重试刷新时间魔法可用次数→本尝试5次、Turn24用1次剩余4）。Turn1-8重走有效路线；Turn9 Serra阵亡、Turn10 Dorcas阵亡按新授权接受（当前线永久损失）；Turn11杀红20/红19/红6，Turn12清楼梯；Turn13-21以Hector/Lowen/Rebecca/Eliwood/Guy/Matthew向左侧楼梯推进，消灭红9、红12、红1、红13等（Eliwood升Lv2、Hector升Lv5、Matthew EXP86、Rebecca救回前已Lv2）；Turn22 Hector2,14、Lowen2,15就位；Turn23 Hector2,14→2,11登左侧楼梯成功，但Lowen2,15→3,11携Rebecca被Steelbow集火Lowen HP7→0阵亡（“A knight of Pherae... must never falter...”），Rebecca落至3,11 HP8；Turn24 Rebecca Iron bow攻红22 HP2被Flux反击HP8→0（“Forgive me... Brother...”）。遂按用户新规使用本尝试5次可用时间魔法中的1次，读回Turn23起点ch16_162重做：Hector2,14→2,11（HP20/23 EXP62）；Lowen2,15→8,15携Rebecca避开Steelbow射程；Turn23敌阶段Hector被Ironbow打HP22→20，Lowen/Rebecca存活；Turn24起点ch16_166（蓝9：Eliwood12,21 Lv2 HP18 EXP43；Hector2,11 HP20/23 EXP62；Lowen8,15 HP7携Rebecca17；Guy12,18 HP23；Matthew12,20 HP2；Oswin7,27 HP32；Marcus6,26 HP18；Bartre11,26 HP9；Serra/Dorcas阵亡；红13：Boss14,1 HP29等；绿Lyn+Lucius(16,9)，Caelin士兵51/52/53全阵亡→16x不满足）。Turn24重做已执行：Hector2,11→7,11。当前尝试时间魔法已用1/5、剩余4；历史全局23保留。 【用户指示查攻略后重启→中止】restart-08实际推进至Turn25起点（Hector7,11；Lowen/Rebecca经rtm-ch16-01回Turn23救回；Serra/Dorcas为当前线损失）；因未通关，用户2026-12-21指示记经验、上网查攻略并重启本章，故restart-08→failed（非GAME OVER；用户指示中止），当前线损失/时间魔法使用随旧线作废；新线ch16-restart-09从Turn1起点开始，时间魔法刷新为5/5可用。实战经验与外部攻略整理于reports/ch16_guide.md。",
       "source": "实时游玩：mGBA输入+死亡对白+只读单位槽；授权依据用户“时间魔法用尽从章首重试”",
       "confidence": "high",
       "losses": [
@@ -612,10 +612,28 @@
           "note_zh": "Turn10敌阶段HP14在8,27被Ironbow等集火→0；按用户“接受必要牺牲”继续，不重开。"
         }
       ],
-      "latest_checkpoint": "saves/states/ch16_166_t24_restart08_redo.sav",
-      "latest_turn": 24,
-      "turns": 24,
+      "latest_checkpoint": "saves/states/ch16_168_t25_restart08.sav",
+      "latest_turn": 25,
+      "turns": 25,
       "checkpoint": "saves/states/ch16_166_t24_restart08_redo.sav"
+    },
+    {
+      "id": "ch16-restart-09",
+      "chapter_id": "ch16",
+      "label_zh": "第16章 第10次章首尝试/第9次章首重试（查攻略后重启；时间魔法刷新5/5；Turn1起点；蓝11全活）",
+      "status": "active",
+      "parent_id": "ch16-restart-08",
+      "trigger_event_id": "ev-ch16-024",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch16_169_t1_restart09.sav",
+      "started_at": "2026-12-21T10:44:40+08:00",
+      "latest_checkpoint": "saves/states/ch16_169_t1_restart09.sav",
+      "latest_turn": 1,
+      "turns": 1,
+      "summary_zh": "第16章 Whereabouts Unknown 新尝试ch16-restart-09（第10次章首尝试）：按用户2026-12-21指示，先整理8次失败+第9次实战经验（reports/ch16_guide.md），查阅外部攻略（RPGClassics/IGN/FireEmblemWiki：初始8Knight+13Archer+1Fighter+1Shaman+Raven；Turn8-10西南Cavalry增援、Turn9-12西北Shaman增援、击败Boss停止；Caelin士兵Turn7解放，至少1名存活解锁16x；带2格射程；Boss用2格射程消耗/Hector Wolf Beil），然后重启第16章Turn1并刷新时间魔法可用次数为5/5。新线Turn1：蓝11全员初始存活（Eliwood11,25 HP18；Marcus8,26 HP33；Lowen10,26 HP31；Rebecca11,26 HP17；Bartre12,26 HP31；Hector14,26 HP22；Oswin7,27 HP32；Serra9,27 HP19；Guy11,27 HP23；Dorcas13,27 HP34；Matthew15,27 HP18）；红25（Boss Bernard14,1 HP29）；绿Lyn15,26+Lucius16,9+3 Caelin士兵（14,9；15,8；15,9）。当前线永久损失[]；时间魔法本尝试5/5可用（used0/remaining5）；历史全局23保留。计划：复用Turn1-8有效路线；Turn9 Eliwood→14,27、Dorcas→10,27杀红21；Turn10起尽早向左路楼梯推进，Lowen/Rebecca远离3,11射程；保留Eliwood Vulnerary；用2格射程消耗Boss后Eliwood Seize。",
+      "source": "实时游玩+用户2026-12-21指示+外部攻略（reports/ch16_guide.md）",
+      "confidence": "high",
+      "losses": []
     }
   ]
 }

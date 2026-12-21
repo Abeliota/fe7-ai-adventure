@@ -1,40 +1,76 @@
-# 第16章 Whereabouts Unknown（行踪不明）攻略要点（外部资料整理）
+# 第16章 Whereabouts Unknown（行踪不明）攻略与本线实战经验
 
-> 仅作为游玩前策略参考；实际敌情/地形以游戏内只读内存、截图与当回合观察为准。不预知未来信息，不改 ROM，不用金手指。
+> 外部资料仅作策略参考；实际敌情/地形以游戏内只读内存、截图与当回合观察为准。不改 ROM、不用金手指、不预知未来信息。
 
-## 章节信息
+## 1. 章节信息
 
-- 章节：**Whereabouts Unknown**（Eliwood Tale 第16章 / Hector Tale 第17章；日文「謎の行方」）
-- 地点：**Castle Caelin**
-- 胜利条件：**Seize throne（压制王座）**
-- 失败条件：**Eliwood / Hector / Lyn 任一死亡**
-- 敌我：我方11+2（本线实际可出击/场上：蓝11全存活带入；绿色Lyn + 4名Caelin士兵）；红方初始24+10（Normal）；Boss **Bernard**（General Lv1，HP约29–33，Steel Lance；本线只读 HP29 at (14,1)）
-- 新角色：Raven（敌方 Mercenary，可用 Priscilla 说得；当前队伍无Priscilla）；Lucius（绿色NPC，需Raven对话）；Merlinus（若之前未解锁13x则加入；本线选择**不部署**其帐篷）
-- 外传条件：**至少1名绿色 Caelin 士兵存活** → 解锁 **The Port of Badon（16x）**
+- 章节：**Whereabouts Unknown**（Eliwood Tale 第16章；Castle Caelin）
+- 胜利条件：**Seize throne（Eliwood 压制王座 (14,1)）**
+- 失败条件：**Eliwood / Hector / Lyn 任一死亡**（蓝方/NPC阵亡会触发GAME OVER；绿色Caelin士兵阵亡不触发本关失败）
+- Boss：**Bernard**，General Lv1，HP29，Steel Lance，位于王座 (14,1)；用2格射程武器可无反击消耗，Hector Wolf Beil / 高攻单位可收尾
+- 我方：本线蓝11（Eliwood、Marcus、Lowen、Rebecca、Bartre、Hector、Oswin、Serra、Guy、Dorcas、Matthew），无Priscilla；绿色NPC **Lyn（槽11，15,26 HP18）**、**Lucius（槽50，16,9 HP18）**、Caelin士兵×3（槽51-53：14,9；15,8；15,9）。**注意：槽50是Lucius，不是Caelin士兵。**
+- 外传条件：**至少1名Caelin士兵存活**→解锁The Port of Badon（16x）。本线3名士兵于Turn9-10阵亡，已不满足。
+- Raven：敌方Mercenary（Steel Sword，HP25），无Priscilla不能说得；他会攻击Caelin士兵/我军。
 
-## 增援
+## 2. 外部攻略要点与来源
 
-- **Turn 8–10**：地图左下角（西南）出现 2 名 Cavalier（Lv5，Iron Sword + Iron Lance）
-- **Turn 9–12**：西北楼梯出现 1 名 Shaman（Lv5，Flux，Normal）
-- **击败 Boss 后停止增援**（Boss 在 throne 上，先清增援/保NPC再斩首是通常思路）
+- 初始敌军：8 Knight、13 Archer、1 Fighter(Hammer)、1 Shaman(Flux)、1 Mercenary(Raven)；Boss Bernard(General, Steel Lance)。
+- 增援（RPGClassics）：敌方第7回合后左下角2 Cavalier；第8回合后2 Cavalier+中央楼梯1 Shaman；第9回合后2 Cavalier+1 Shaman；第10回合后1 Shaman；第11回合后1 Shaman。IGN概述为 Turn8-10西南角Cavalier×2；Turn9-12西北楼梯Shaman；**击败Boss后停止增援**。
+- RPGClassics建议：
+  - **主力向北推进，带1-2把2格射程武器（Javelin/Hand axe/Spear）**；
+  - **留1-2名强单位在后保护 Merlinus，防西南增援骑兵**；
+  - **Caelin士兵在第7回合被解放**，要快速推进或让Lyn组对话；士兵很弱，最好Rescue至少1名；
+  - **必须带Priscilla才能说得Raven/Lucius**；本线无Priscilla，不强求；
+  - 打Boss最好用2格射程武器（Boss不能反击）或Hector Wolf Beil收尾。
+- IGN：Caelin士兵要在城堡内保护；至少1名存活解锁16x；Lucius/士兵的门在第7回合打开。
+- 来源：
+  - RPGClassics Chapter 16: http://shrines.rpgclassics.com/gba/fe7/ch16_e.shtml
+  - IGN Chapter 16: https://www.ign.com/wikis/fire-emblem/Chapter_16:_Whereabouts_Unknown
+  - Fire Emblem Wiki: https://fireemblemwiki.org/wiki/Whereabouts_Unknown
+  - Fire Emblem Fandom: https://fireemblem.fandom.com/wiki/Whereabouts_Unknown
 
-## 地形/目标
+## 3. 本线实战经验（ch16-restart-06…08：8次章首尝试+本次第9次）
 
-- 室内城堡；我方从南侧台阶进入，北侧王座区为Boss Bernard (14,1)。大量门/墙/楼梯；宝箱在左右侧房间。
-- 绿色 Lyn（槽11，15,26）与4名Caelin士兵（槽50-53：16,9；14,9；15,8；15,9）在城堡内/北侧；至少保1名士兵存活（外传）。
-- 初始红兵靠近南侧入口：(11,21)、(10,22)、(12,22)、(5,21)、(1,23) 等；不要冒进。
+### 3.1 已经稳定复现的 Turn1–Turn8 路线
 
-## 参考来源
+- Turn1：Eliwood 11,25→10,27 Wait；Lowen 10,26→11,22 Iron sword 攻11,21红（HP→9，EXP67）；End→长Raven/Lucius剧情；敌阶段Lowen被Lahus Iron lance打HP31→28；Serra HP19→9；Eliwood HP18→11；红24。
+- Turn2：Serra 9,27 Heal Eliwood（HP11→18，EXP27）；Bartre 12,26 Hand axe 打10,26红17（未中，HP31→24，EXP60）；Eliwood 10,27 Rapier 打10,26红17（HP22→13，EXP24）；End→Serra HP9 EXP28；Eliwood HP18 EXP25；红24。
+- Turn3：Bartre 12,26 Hand axe 杀10,26红17 HP13（EXP60→97）；Eliwood 10,27→10,26 Rapier 打10,25红18 HP22→14（EXP37）；Guy 11,27→11,25 Killing edge 杀10,25红18（升Lv6 HP23 EXP1；红24→22）；**Serra 9,27 Item→Vulnerary→Use HP9→19**（EXP28；Vulnerary耗尽）；End→Eliwood HP18→11 EXP38；Lowen HP28 EXP93；红22。
+- Turn4：Guy 10,25 Killing edge 杀10,24红7（EXP1→40；红22→21）；Serra 9,27→10,27 Heal Eliwood（HP11→18，EXP28→39；**Heal杖损坏**）；End→Eliwood被Shortbow打HP18（EXP39）；红21。
+- Turn5：Guy 10,25 Killing edge 杀10,24红11（EXP40→72；红21→20）；End→无敌方战斗。
+- Turn6：原地待机；End→敌阶段Eliwood被Ironbow打HP18；长魔法教学（约160s）；Turn7。
+- Turn7：Eliwood 10,26→11,24 Rapier 打10,24红6 HP21→13（EXP52）；End→Lowen HP28 EXP95；Eliwood HP18→11 EXP53；红22。
+- Turn8：**Guy 10,25→12,27绝对后方Wait；Eliwood 11,24→11,27 Wait；Lowen 11,22→11,25 Rescue Rebecca并Wait（携Rebecca）**；Bartre12,26 HP24；Dorcas13,27 HP34留位；End→敌阶段Serra HP19→8 EXP41；Lowen HP28→24 EXP97（携Rebecca17）；Marcus HP33→30 EXP24；Oswin HP32 EXP66；Eliwood HP18→11 EXP53；Guy12,27 HP23未受伤；红增援至25；绿4（Lyn+Lucius+3士兵）全活。**Turn9起点**：Eliwood11,27 HP11；Lowen11,25 HP24携Rebecca；Bartre12,26 HP24；Guy12,27 HP23；Serra10,27 HP8；Dorcas13,27 HP34；Oswin7,27 HP32；Marcus8,26 HP30；Hector14,26 HP22；Matthew15,27 HP18；红25（Boss14,1；红21=Ironlance骑兵10,26 HP19；红6 10,25；红19 10,24；红20 11,23；红23 11,24；红5 6,27；红7 7,26；等）。
 
-- Fire Emblem Wiki: https://fireemblemwiki.org/wiki/Whereabouts_Unknown
-- RPGClassics Chapter 16: http://shrines.rpgclassics.com/gba/fe7/ch16_e.shtml
-- Neoseeker FE7 walkthrough: https://www.neoseeker.com/fire-emblem-7/faqs/71723-e.html
-- TriangleAttack: https://fe7.triangleattack.com/chapters/whereabouts_unknown
+### 3.2 Turn9关键结论
 
-## 本线计划（待后续更新）
+- Eliwood必须离开11,27：**Eliwood11,27→14,27** 可存活（restart-07/08验证）；Guy12,27 HP23安全（restart-05/07/08验证）；Lowen携Rebecca→11,26 HP24可撑住（验证）。
+- **红21是Ironlance骑兵，不是弓手**：Bartre12,26 Hand axe先打红21 HP19→5（升Lv5 HP24/32 EXP7；7x2? dmg14），然后**Dorcas13,27→10,27 Steel axe击杀红21 HP5→0**（EXP10→37）是成功组合；Oswin杀7,26红7；Marcus→6,26杀6,27红5。
+- Serra HP8：放13,26会被Ironbow dmg10一击杀（restart-07/08均阵亡）；放10,27留原地会被红21骑兵+弓集火；她没有Vulnerary余量（Turn3用掉）、Heal已坏。**无解则按用户授权接受Serra牺牲**；若要保她，需把她放到弓手绝对打不到处/由人携带（未验证可行位置）。
+- 若Turn9零阵亡失败，restart-08经验：Turn9 Serra阵亡后接受，Turn10 Dorcas HP14在8,27被Ironbow集火阵亡（HP14→0，死前“I'm sorry, Natalie...”）；此后战线仍可推进，但慢性失血。
 
-1. 先只读保全图敌情/增援位置/地形；优先保住绿色士兵与蓝11。
-2. 稳扎稳打、利用狭口/门；让Oswin（Lv13 HP32）、Lowen、Hector、Guy等顶前；Serra治疗；Rebecca/Matthew输出/开锁。
-3. 至少保1名Caelin士兵；若可救则尽量全保；Raven不强求（无Priscilla）。
-4. 注意Turn8–10西南骑兵与Turn9–12楼梯Shaman；斩首Boss后停止增援，再让Eliwood占王座。
-5. 正式时间魔法本章0/5未用（全局18）；当前线永久损失仅Florina（第15章）。
+### 3.3 地图与北进路线（最重要教训）
+
+- **中央楼梯x12不是通往王座的完整路线**：x12从y27→26→25→24→23→22→…→15都可走；但**y13–12在x7–15是一整排墙**（x12/x13/x14/x11/x10等均Wall）；北侧通道只有**左侧楼梯**。
+- **正确路线**：底层沿 y14/y15 向左走到 x0–3；**在x2,x14→x2,x13→x2,x12（Brace/Stairs）上楼到x2,x11**；上层y11是横向走廊，可向右走到x8–11；**x9–11,y10–9为继续向北的开口**（x12–14,y10是墙）；之后向Boss(14,1)推进。
+- 左侧楼梯附近：红2 (2,17) HP23 Steelbow在Turn24仍威协；红5 (3,9) HP18、红11 (3,8) HP17、红17 (4,9) HP18（Ironbow/ar弓）在左上区域；红22 (1,10) HP22 Flux（会反击射程2）；红13初始在5,21附近，后为Ironbow弓手。
+- **Lowen/Rebecca在Turn23被放到(3,11)是致命错误**：那里正处Steelbow/弓手射程；Lowen HP7被集火阵亡，Rebecca被放下后HP8再被Flux反击阵亡。正确做法：Lowen HP7应留在8,15/后方（或远离弓手的位置），直到有把握清掉红2/红5/红11/红17；不要带Rebecca进入3,11。
+- 其余低HP/无武器：Guy（Killing edge Turn5后损坏，此后无武器）、Matthew（被Ironbow打至HP2）、Bartre HP9、Serra/Dorcas已亡；没有治疗/回复，靠Eliwood的Vulnerary（Turn10/18用掉2瓶，Turn20最后1瓶也耗尽）。**新尝试要保留至少1瓶Vulnerary或早用治疗，不要浪费Eliwood行动去误触Support对话**（Turn14误触Support消耗Eliwood行动，少一次回血）。
+- 增援：Turn8–10西南Cavalier（原红5/红7/红21等）在Turn9大量出现；Turn9–12西北Shaman（Flux）出现在楼梯附近；本线红9/红12/红13/红1/红22等即这些增援/初始弓手。**击败Boss后增援停止**，所以尽快斩首Boss是正道，而非清光所有增援。
+
+### 3.4 操作/菜单教训
+
+- x2,y13是**Brace/Stairs**；Hector从6,14直走2,13不可达（mov5且3,14需绕/距离），但**2,14→2,11**可达（上楼梯3格）。
+- 菜单常在“Item/Trade/Wait”或“Support/Item/Trade/Wait”间变化：Hector和Lowen相邻时Eliwood会多出Support；**按A前必读OCR菜单**，不要连按A；按错Select/Unit List用B退出。
+- 读到死亡后若使用时间魔法：当前尝试ch16-restart-08按新规5次可用，用了1次回Turn23起点（`rtm-ch16-01`），剩余4；**章首重试会刷新为5次**。
+- 0阵亡严格约束下，8次尝试全部失败；用户2026-12-21新授权：第9次尝试起**接受必要牺牲**，且每次从章首重试刷新时间魔法可用次数（5次）。新尝试（restart-09）目标：完成第16章（不要求16x，因为Caelin士兵已全灭的历史经验；实际仍可顺其自然）。
+
+## 4. 新尝试（ch16-restart-09）计划
+
+1. **Turn1–8**：照3.1可靠路线；Guy撤12,27、Lowen Rescue Rebecca；不浪费Eliwood的Vulnerary/行动。
+2. **Turn9**：Eliwood→14,27；Guy留12,27；Lowen→11,26携Rebecca；Bartre+**Dorcas(10,27)杀红21**；Oswin杀红7；Marcus杀红5；Serra可接受牺牲（或尝试放更安全位置由携带保护）。
+3. **Turn10起尽早向左路楼梯推进**：不要像restart-08那样在右下缠斗到Turn22；Turn10–12用Hector/Lowen/Eliwood/Oswin/Marcus为主力沿y14–15向左；注意红2 Steelbow(2,17)与左上弓手群；Lowen/Rebecca必须远离3,11等射程格。
+4. **Lowen HP7/Rebecca**：不要带进(3,11)；等Hector/主力清掉或压制弓手后再上楼；若危险可让Lowen留后排/救援。
+5. **Boss**：用2格射程消耗（Bartre Hand axe、Rebecca Iron bow、Marcus/Oswin Javelin若有、Hector Wolf Beil仅1格），最后由Hector/主力收尾；Eliwood必须活着到 (14,1) Seize。
+6. **时间魔法**：restart-09新尝试刷新5次可用；如关键角色阵亡可回档最近检查点；若真失败可按授权再评估是否章首重试。
+7. **资源**：Turn1–9尽量保留Eliwood Vulnerary（不要误触其他菜单）；若Serra存活，Turn3 Vulnerary后She无回复；Heal Turn4损坏。可考虑让Eliwood的Vulnerary留给Eliwood自保，或转给关键角色。
