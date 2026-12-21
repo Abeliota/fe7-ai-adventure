@@ -71,13 +71,13 @@
       "remaining": 0,
       "closed": false,
       "restarts": 8,
-      "note_zh": "历史正式时间魔法5/5用尽（used5、全局23，作为历史记录保留）；用户授权章首重试，并按2026-12-21新指示：每次章首重试刷新可用次数为5。当前第9次尝试ch16-restart-08（Turn13起点）：当前尝试可用5次（已用0/剩余5）；前8次章首重试亦各记5次可用额度（均未用）。",
+      "note_zh": "历史正式时间魔法5/5用尽（used5、全局23，作为历史记录保留）；用户授权章首重试，并按2026-12-21新指示：每次章首重试刷新可用次数为5。当前第9次尝试ch16-restart-08（Turn24起点）：当前尝试可用5次、已用1、剩余4（第1次：Turn24回Turn23起点救Lowen/Rebecca）；前8次章首重试亦各记5次可用额度（均未用）。",
       "current_attempt_time_magic": {
         "timeline_id": "ch16-restart-08",
         "limit": 5,
-        "used": 0,
-        "remaining": 5,
-        "note_zh": "按用户2026-12-21指示，章首重试刷新可用次数为5；历史used5/formal_total23保留。"
+        "used": 1,
+        "remaining": 4,
+        "note_zh": "按用户2026-12-21指示，章首重试刷新可用次数为5；本尝试Turn24用1次回Turn23救回Lowen/Rebecca，剩余4；历史used5/formal_total23保留。"
       }
     }
   ],
@@ -1341,7 +1341,7 @@
       "later_note_zh": "正式5/5用尽后按用户授权第7次从第16章Turn1重开ch16-restart-08；该损失作废，不计当前线永久损失。"
     }
   ],
-  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。 第16章追加：ch16-restart-05 Turn9 Eliwood阵亡GAME OVER后，按授权第6次从章首重开ch16-restart-07（正式5/5不重置，全局23）。 第16章追加：ch16-restart-07 Turn9 Serra阵亡后，按授权第7次从章首重开ch16-restart-08（正式5/5不重置，全局23）。 用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。",
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。 第16章追加：ch16-restart-05 Turn9 Eliwood阵亡GAME OVER后，按授权第6次从章首重开ch16-restart-07（正式5/5不重置，全局23）。 第16章追加：ch16-restart-07 Turn9 Serra阵亡后，按授权第7次从章首重开ch16-restart-08（正式5/5不重置，全局23）。 用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。 用户2026-12-21指示：“每次从章首重试时，更新时间魔法的可用次数。”本尝试ch16-restart-08恢复可用5次；Turn23敌阶段Lowen阵亡、Turn24 Rebecca攻击红22时被Flux反击阵亡后，使用其中1次正式时间魔法读回Turn23起点ch16_162重做（Lowen/Rebecca均存活）；当前尝试已用1/5、剩余4。",
   "chapter_restarts": [
     {
       "id": "restart-ch15-01",
@@ -1852,8 +1852,8 @@
       "confidence": "high",
       "time_magic_refill": {
         "limit": 5,
-        "used": 0,
-        "remaining": 5,
+        "used": 1,
+        "remaining": 4,
         "policy_zh": "用户2026-12-21：每次从章首重试时更新时间魔法可用次数；本重试恢复5次可用。"
       }
     }
@@ -1945,8 +1945,33 @@
     "chapter_id": "ch16",
     "timeline_id": "ch16-restart-08",
     "limit": 5,
-    "used": 0,
-    "remaining": 5,
-    "policy_zh": "用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。"
-  }
+    "used": 1,
+    "remaining": 4,
+    "policy_zh": "用户2026-12-21指示：“每次从章首重试时，更新时间魔法的可用次数。”本尝试ch16-restart-08恢复可用5次；Turn23敌阶段Lowen阵亡、Turn24 Rebecca攻击红22时被Flux反击阵亡后，使用其中1次正式时间魔法读回Turn23起点ch16_162重做（Lowen/Rebecca均存活）；当前尝试已用1/5、剩余4。"
+  },
+  "retry_formal_uses": [
+    {
+      "id": "rtm-ch16-01",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-08",
+      "attempt_index": 9,
+      "reward_pool": 5,
+      "used_before": 0,
+      "used_after": 1,
+      "remaining_after": 4,
+      "turn_discovered": 24,
+      "character_ids": [
+        "lowen",
+        "rebecca"
+      ],
+      "cause_zh": "Turn23敌阶段Lowen在(3,11) HP7被Steelbow集火HP0阵亡；Turn24 Rebecca在(3,11) HP8用Iron bow攻击红22 HP2时被Flux反击HP0阵亡。",
+      "rewind_to_checkpoint": "saves/states/ch16_162_t23_restart08.sav",
+      "rewind_to_turn": 23,
+      "replan_zh": "Hector2,14→2,11登左侧楼梯；Lowen2,15→8,15携Rebecca，避开Steelbow弓手红2(2,17)射程，不把Lowen/Rebecca放到3,11；重做Turn23后Lowen/Rebecca均存活（Hector2,11 HP20/23 EXP62；Lowen8,15 HP7携Rebecca HP17）。",
+      "outcome_zh": "Turn24起点ch16_166：蓝9存活（Lowen/Rebecca救回；Serra/Dorcas仍为已接受永久损失）；Lowen/Rebecca未再阵亡。",
+      "counted_formal": true,
+      "note_zh": "按用户“每次从章首重试时，更新时间魔法的可用次数”新规：本尝试恢复5次可用；此为本尝试第1次使用；为避免与历史formal_total/章节历史5次冲突，记在retry_formal_uses，不改formal_total(23)与chapters_summary历史used(5)。"
+    }
+  ],
+  "history_note_retry_rewind_zh": "ch16-restart-08按重试刷新规则获得5次可用；Turn24用1次回到Turn23起点ch16_162重做；当前剩余4。历史formal_total23保留（含ch16初始5次正式回档）。"
 }

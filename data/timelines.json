@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-21T09:46:09+08:00",
+  "updated_at": "2026-12-21T10:39:46+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -593,7 +593,7 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_117_t1_restart08.sav",
       "started_at": "2026-12-21T03:49:17+08:00",
-      "summary_zh": "第16章 Whereabouts Unknown 第9次章首尝试（ch16-restart-08；用户授权：依旧失败就接受必要牺牲；每次章首重试刷新时间魔法可用次数）。Turn1-8重走有效路线（Guy撤12,27；Lowen Rescue Rebecca）；Turn9新方案：Eliwood→14,27、Dorcas→10,27杀红21、Oswin杀红7、Marcus杀红5，成功保住Eliwood与Guy；但Serra HP8在13,26被Ironbow dmg10→0阵亡——按新授权接受，不重开；绿Caelin士兵51、52阵亡。Turn10：Eliwood Vulnerary HP11→18；Guy13,27；Lowen11,27携Rebecca；Bartre Hand axe杀12,24红23 HP10（EXP55）；Dorcas→8,27；Oswin杀6,27红17（升Lv14 EXP19）；Marcus→6,26杀5,26红18 HP5；敌阶段Dorcas在8,27 HP14被集火HP0阵亡（“I'm sorry, Natalie...”）——按新授权接受；绿53阵亡；蓝9存活；红20；Turn11：Bartre杀10,26红20（升Lv6 HP9/33 EXP6）；Oswin打红19→6；Marcus杀红19；Hector→10,26 Wolf Beil杀10,27红6；敌阶段MarcusHP23→18，红7/红21被清除；红17；Turn12：Bartre→11,26清出中央楼梯；Eliwood→12,24；Hector→12,23；Guy留13,27；End Turn12无战斗；Turn13起点ch16_142（蓝9存活；红17；绿Lyn15,26 HP18 + Caelin士兵50 16,9 HP18）。当前尝试按新规则时间魔法可用5次（0/5 used，剩余5）；历史全局23保留；Serra、Dorcas为当前线永久损失。",
+      "summary_zh": "第16章 Whereabouts Unknown 第9次章首尝试（ch16-restart-08；用户授权：依旧失败就接受必要牺牲；每次章首重试刷新时间魔法可用次数→本尝试5次、Turn24用1次剩余4）。Turn1-8重走有效路线；Turn9 Serra阵亡、Turn10 Dorcas阵亡按新授权接受（当前线永久损失）；Turn11杀红20/红19/红6，Turn12清楼梯；Turn13-21以Hector/Lowen/Rebecca/Eliwood/Guy/Matthew向左侧楼梯推进，消灭红9、红12、红1、红13等（Eliwood升Lv2、Hector升Lv5、Matthew EXP86、Rebecca救回前已Lv2）；Turn22 Hector2,14、Lowen2,15就位；Turn23 Hector2,14→2,11登左侧楼梯成功，但Lowen2,15→3,11携Rebecca被Steelbow集火Lowen HP7→0阵亡（“A knight of Pherae... must never falter...”），Rebecca落至3,11 HP8；Turn24 Rebecca Iron bow攻红22 HP2被Flux反击HP8→0（“Forgive me... Brother...”）。遂按用户新规使用本尝试5次可用时间魔法中的1次，读回Turn23起点ch16_162重做：Hector2,14→2,11（HP20/23 EXP62）；Lowen2,15→8,15携Rebecca避开Steelbow射程；Turn23敌阶段Hector被Ironbow打HP22→20，Lowen/Rebecca存活；Turn24起点ch16_166（蓝9：Eliwood12,21 Lv2 HP18 EXP43；Hector2,11 HP20/23 EXP62；Lowen8,15 HP7携Rebecca17；Guy12,18 HP23；Matthew12,20 HP2；Oswin7,27 HP32；Marcus6,26 HP18；Bartre11,26 HP9；Serra/Dorcas阵亡；红13：Boss14,1 HP29等；绿Lyn+Lucius(16,9)，Caelin士兵51/52/53全阵亡→16x不满足）。Turn24重做已执行：Hector2,11→7,11。当前尝试时间魔法已用1/5、剩余4；历史全局23保留。",
       "source": "实时游玩：mGBA输入+死亡对白+只读单位槽；授权依据用户“时间魔法用尽从章首重试”",
       "confidence": "high",
       "losses": [
@@ -612,10 +612,10 @@
           "note_zh": "Turn10敌阶段HP14在8,27被Ironbow等集火→0；按用户“接受必要牺牲”继续，不重开。"
         }
       ],
-      "latest_checkpoint": "saves/states/ch16_142_t13_restart08.sav",
-      "latest_turn": 13,
-      "turns": 13,
-      "checkpoint": "saves/states/ch16_142_t13_restart08.sav"
+      "latest_checkpoint": "saves/states/ch16_166_t24_restart08_redo.sav",
+      "latest_turn": 24,
+      "turns": 24,
+      "checkpoint": "saves/states/ch16_166_t24_restart08_redo.sav"
     }
   ]
 }

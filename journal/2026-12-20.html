@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="../assets/archive.css">
 <script defer src="../assets/archive.js"></script>
 </head><body>
-<div class="topline"><div class="wrap"><span><span class="dot"></span><b>FIELD LOG / 第16章</b> · 利基亚 · 2026.12</span><span>由 data/ 自动生成 · 非实时直播 · 最近观测 2026-12-21T09:46:09+08:00</span></div></div>
+<div class="topline"><div class="wrap"><span><span class="dot"></span><b>FIELD LOG / 第16章</b> · 利基亚 · 2026.12</span><span>由 data/ 自动生成 · 非实时直播 · 最近观测 2026-12-21T10:39:46+08:00</span></div></div>
 <div class="wrap">
 <nav class="nav"><a class="brand" href="../index.html"><span class="seal">军师<br>手记</span><span><strong>烈火之剑 · 冒险档案馆</strong><small>Mark's Tactician Field Archive</small></span></a><div class="navlinks"><a class="" href="../index.html">首页</a><a class="" href="../campaign.html">战役卷宗</a><a class="" href="../characters.html">英雄名册</a><a class="" href="../chronicle.html">冒险编年史</a><a class="" href="../time-magic.html">时间魔法</a><a class="" href="../experiences.html">经验库</a><a class="" href="../lab.html">观察室</a><a class="" href="../gallery.html">截图画廊</a><a class="" href="../saves.html">存档档案</a><a class="" href="../lore.html">剧情百科</a></div></nav>
 <div class="pathlinks"><a href="index.html">← 日记索引</a></div><div class="kicker">JOURNAL · 2026-12-20</div><article class="journal"><h1>2026-12-20 · 停在蠢动者们的门槛前</h1>
@@ -813,7 +813,18 @@
 <li><strong>Turn12（清中央楼梯推进）</strong>：Bartre12,26→11,26清出楼梯口（HP9）；Eliwood14,27→12,24（经13,27/12,27/12,26/12,25；mov5）；Hector10,26→12,23；Guy留13,27；其余原地；End Turn12→无敌方战斗；<strong>Turn13起点<code>ch16_142_t13_restart08.sav</code></strong>。蓝9存活：Eliwood12,24 Lv1 HP18/18 EXP53；Marcus6,26 Lv4 HP18/33 EXP61；Lowen11,27 Lv11 HP24/31 EXP97携Rebecca HP17；Bartre11,26 Lv6 HP9/33 EXP6；Hector12,23 Lv4 HP22/22 EXP67；Oswin7,27 Lv14 HP32/33 EXP34；Guy13,27 Lv6 HP23/23 EXP72；Matthew15,27 Lv3 HP18/18 EXP70；Serra、Dorcas HP0 flags05。红17：Boss Bernard14,1 HP29等；绿Lyn15,26 HP18 + 仅1名Caelin士兵50(16,9)HP18。</li>
 <li><strong>数据/规则</strong>：<code>chapters.json</code> ch16 turns13、permanent_losses [serra,dorcas]；<code>time_magic.json</code> permanent_losses新增loss-ch16-restart8-serra、loss-ch16-restart8-dorcas，新增retry_refill_policy_zh/retry_refills（ch16-restart-01…08各5次）、current_attempt_time_magic（5可用）、rule_addendum；<code>timelines.json</code> restart-08 active checkpoint ch16_142、losses；<code>events.jsonl</code> ev-ch16-022；<code>current_state.json</code> Turn13（蓝9、红17、绿Lyn+1士兵、permanent_losses [serra,dorcas]、本尝试时间魔法0/5 used剩余5）；validate-data PASS；重建并推送。</li>
 </ul>
+<p>—— 军师 Mark</p>
+<h2>续记一百七十九：ch16-restart-08 第9次尝试——Turn11-22推进至左侧楼梯；Turn23-24 Lowen/Rebecca阵亡后，按用户新规使用本尝试第1次正式时间魔法（剩余4）读回Turn23起点重做，二人救回；Turn24重做后Hector已至上层7,11</h2>
+<ul>
+<li><strong>用户新规（2026-12-21）</strong>：“每次从章首重试时，更新时间魔法的可用次数。”→本尝试ch16-restart-08恢复5次可用；此前历史ch16 5次/全局23保留为历史记录。</li>
+<li><strong>Turn11–Turn22</strong>：按“接受必要牺牲”继续；Turn9 Serra、Turn10 Dorcas为当前线永久损失。Turn11 Bartre Hand axe杀红20（升Lv6 HP9/33 EXP6）、Oswin/Marcus清红19、Hector Wolf Beil杀红6；Turn12 Bartre→11,26清x12楼梯口、Eliwood→12,24、Hector→12,23；Turn13-18经x12北进至y14-19，发现北侧通道需走<strong>左侧楼梯</strong>；期间Hector杀红12(7,15)、红1(6,15→2,14→6,14?)、Hector升Lv5 HP22/23；Eliwood用2瓶Vulnerary（剩0）；Matthew被Ironbow打至HP2、升?EXP86；Turn19-22清红13（Eliwood Rapier追击，EXP43、升Lv2），Hector6,14→2,14、Lowen→2,15；Turn22敌阶段Lowen HP7仍在；红13剩13名。</li>
+<li><strong>Turn23（第一次）</strong>：Hector2,14→2,11登左侧楼梯成功（Brace/Stairs通道）；Lowen2,15→3,11携Rebecca——敌阶段Steelbow集火Lowen HP7→0阵亡（“A knight of Pherae... must never falter...”）；Rebecca落至3,11 HP8（Lv2 HP8 EXP9）。</li>
+<li><strong>Turn24（第一次）</strong>：Hector2,11 Wolf Beil打红22 HP16→2；Rebecca Iron bow攻红22 HP2，被Flux反击HP8→0阵亡（“Forgive me... Brother...”）。若继续接受将连失2名主力；按新规本尝试有5次可用，遂<strong>使用1次正式时间魔法</strong>（<code>rtm-ch16-01</code>）读回<strong>Turn23起点ch16_162</strong>重做（不是章首重试；历史全局23不变；当前尝试已用1/5、剩余4）。</li>
+<li><strong>重做Turn23</strong>：Hector2,14→2,11（HP20/23 EXP62）；Lowen2,15→8,15携Rebecca，避开红2 Steelbow(2,17)射程；敌阶段仅Hector被Ironbow打HP22→20；Lowen/Rebecca存活。<strong>Turn24起点<code>ch16_166_t24_restart08_redo.sav</code></strong>：蓝9（Eliwood12,21 Lv2 HP18 EXP43；Hector2,11 Lv5 HP20/23 EXP62；Lowen8,15 HP7/32 EXP2携Rebecca17；Guy12,18 HP23；Matthew12,20 HP2；Oswin7,27 HP32；Marcus6,26 HP18；Bartre11,26 HP9；Serra/Dorcas阵亡）；红13（Boss Bernard14,1 HP29；红2 2,17 HP23；红5 3,9；红11 3,8；红17 4,9；红22 1,10 HP22等）；绿Lyn+Lucius(16,9)，Caelin士兵51/52/53全阵亡→16x不满足（并更正：槽50是Lucius，不是Caelin士兵）。</li>
+<li><strong>Turn24重做已执行</strong>：Hector2,11→7,11沿上层走廊向右推进Wait（HP20/23 EXP62）。当前尝试时间魔法剩4；当前线永久损失仍Serra、Dorcas。</li>
+<li>数据/事件/时间线/日记已更新（events ev-ch16-023；retry_formal_uses rtm-ch16-01；current attempt used1/remaining4）；validate-data PASS；重建并推送。</li>
+</ul>
 <p>—— 军师 Mark</p></article><div class="pathlinks"><a href="index.html">← 返回日记索引</a></div>
 </div>
-<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-21T09:46:11+08:00<br><a href="../reports/index.html">战报档案</a> · <a href="../journal/index.html">战地日记</a> · <a href="../README.md">README</a> · <a href="../archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
+<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-21T10:39:48+08:00<br><a href="../reports/index.html">战报档案</a> · <a href="../journal/index.html">战地日记</a> · <a href="../README.md">README</a> · <a href="../archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
 </body></html>
