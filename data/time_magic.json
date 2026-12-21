@@ -75,9 +75,9 @@
       "current_attempt_time_magic": {
         "timeline_id": "ch16-restart-10",
         "limit": 5,
-        "used": 2,
-        "remaining": 3,
-        "note_zh": "restart-10刷新5次：rtm-ch16-10-01读回Turn4中盘救Rebecca（未果）；-02读回Turn4起点重排成功；已用2/5、剩3。"
+        "used": 3,
+        "remaining": 2,
+        "note_zh": "restart-10刷新5次：-01 Turn4救Rebecca(未果)、-02 Turn4起点重排成功、-03 Turn6起点救Serra成功；已用3/5、剩2。"
       }
     }
   ],
@@ -2111,8 +2111,8 @@
       "timeline_id": "ch16-restart-10",
       "attempt_index": 11,
       "granted": 5,
-      "used_in_attempt": 2,
-      "remaining": 3,
+      "used_in_attempt": 3,
+      "remaining": 2,
       "note_zh": "restart-09残阵无法收尾，主动章首重试restart-10；按用户规则刷新正式时间魔法可用次数为5（历史formal_total=23不重置）。"
     }
   ],
@@ -2120,9 +2120,9 @@
     "chapter_id": "ch16",
     "timeline_id": "ch16-restart-10",
     "limit": 5,
-    "used": 2,
-    "remaining": 3,
-    "policy_zh": "restart-10刷新5次：rtm-ch16-10-01读回Turn4中盘ch16_287救Rebecca（但治疗HP18后仍被红11 Silver Bow杀）；rtm-ch16-10-02读回Turn4起点ch16_286重排（Rebecca移到12,27；Guy杀红7）；现Turn5起点，已用2/5、剩3。"
+    "used": 3,
+    "remaining": 2,
+    "policy_zh": "restart-10刷新5次：rtm-ch16-10-01读回Turn4中盘救Rebecca（未果）；-02读回Turn4起点重排成功；-03读回Turn6起点救Serra（不把Serra移到11,23）成功；现Turn7起点，已用3/5、剩2。"
   },
   "retry_formal_uses": [
     {
@@ -2295,7 +2295,28 @@
       "outcome_zh": "Turn5起点ch16_292_t5_restart10_redo2.sav：蓝11全活（Rebecca12,27 HP17；Guy11,24 HP18 EXP2；Lowen12,23 HP27）；红21（红7死）；时间魔法restart-10已用2/5剩3。",
       "counted_formal": true,
       "note_zh": "restart-10第2次时间魔法。"
+    },
+    {
+      "id": "rtm-ch16-10-03",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-10",
+      "attempt_index": 11,
+      "reward_pool": 5,
+      "used_before": 2,
+      "used_after": 3,
+      "remaining_after": 2,
+      "turn_discovered": 6,
+      "character_ids": [
+        "serra"
+      ],
+      "cause_zh": "Turn6第一次：Guy→12,19打红6 HP21→9；Serra10,27→11,23 Heal Lowen HP27→31；End红6(12,18→11,20 HP9) Ironbow射Serra HP9→0阵亡（“Ooh! Why me? This is SO annoying!”）。",
+      "rewind_to_checkpoint": "saves/states/ch16_294_t6_restart10.sav",
+      "rewind_to_turn": 6,
+      "replan_zh": "读回Turn6起点ch16_294重做：Guy同样→12,19攻红6 HP21→9（EXP44）；**Serra留在10,27不移动/不治疗Lowen**；End红6→11,20 Ironbow射Guy(18→11)、红21→11,19 Ironlance射Guy(11→11存活)；Serra存活；长剧情后Turn7起点ch16_298。",
+      "outcome_zh": "Turn7起点ch16_298_t7_restart10_redo.sav：蓝11全活（Serra10,27 HP9 EXP28；Guy12,19 HP11 EXP47；Lowen12,23 HP27）；红20（红6 11,20 HP9；红21 11,19 HP19；红9 12,17；红19 12,14；红20 10,14；红23 11,14）；时间魔法restart-10已用3/5剩2。",
+      "counted_formal": true,
+      "note_zh": "restart-10第3次时间魔法：读回Turn6起点救Serra；此前rtm-ch16-10-01/-02为Turn4救Rebecca。"
     }
   ],
-  "history_note_retry_rewind_zh": "restart-09刷新5次已全部用完（rtm-ch16-09-01~05）；Turn47残阵6人+时间魔法0无法收尾→主动章首重试restart-10，刷新5次（已用0、剩5）；历史formal_total23保留。 restart-10：rtm-ch16-10-01/-02用于Turn4救Rebecca；已用2/5、剩3。"
+  "history_note_retry_rewind_zh": "restart-09刷新5次已全部用完（rtm-ch16-09-01~05）；Turn47残阵6人+时间魔法0无法收尾→主动章首重试restart-10，刷新5次（已用0、剩5）；历史formal_total23保留。 restart-10：rtm-ch16-10-01/-02用于Turn4救Rebecca；已用2/5、剩3。 restart-10：-03用于Turn6救Serra；已用3/5、剩2。"
 }
