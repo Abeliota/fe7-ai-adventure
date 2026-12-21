@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-22T052753-ch17t2",
-  "updated_at": "2026-12-22T05:27:53+08:00",
-  "observed_at": "2026-12-22T05:27:53+08:00",
+  "id": "state-2026-12-22T054730-ch17t3",
+  "updated_at": "2026-12-22T05:47:30+08:00",
+  "observed_at": "2026-12-22T05:47:30+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第17章 Pirate Ship Turn2（Survive 2/11；5人满血；红18逼近；曾直接End致Eliwood阵亡GAME OVER→回载T2）",
+  "status_label": "游玩中 · 第17章 Pirate Ship Turn3（Survive 3/11；Eliwood9,3 HP8；Hector11,4 HP25；Oswin8,5 HP35；Lyn8,4 HP25；红17）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 2,
+  "turn": 3,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "Ch17 Turn2起点ch17_004_t2：Turn1直接End后敌18推进；Turn2首次直接End导致Eliwood被Black Fang Iron sword/Flux围攻HP19→0阵亡→GAME OVER；回载Turn2起点（5人满血）重试。我方：Eliwood9,3 HP19；Hector8,2 HP25；Oswin11,2 HP35；Lyn7,3 HP25；Merlinus9,1 HP18。红18：0 1,17 28；1 2,14 18；2 16,6 22；3 15,10 21；4 17,7 21；5 1,13 19；6 8,6 18；7 5,10 19；8 14,6 21；9 6,11 18；10 17,6 23；11 11,6 23；12 12,10 22；13 7,9 19；14 12,9 22；15 2,13 19；16 11,5 22；17 7,8 19。目标Survive Turn2/11。",
-  "recovery_point": "saves/states/ch17_004_t2.sav",
+  "progress_zh": "Ch17 Turn3起点ch17_006_t3：换防守楼梯成功。Eliwood9,3 HP8/19（Turn2 EP被BlackFang打掉11，但存活）；Hector11,4 HP25/25；Oswin8,5 HP35/35；Lyn8,4 HP25/25；Merlinus9,1 HP18；红17（0 1,17 28；1 3,10 18；2 12,6 22；3 12,8 21；4 14,6 21；5 1,13 19；6 18,10 20；7 7,7 19；8 11,5 7；9 8,8 18；10 13,6 23；11 18,5 18；12 11,6 22；13 11,7 19；14 10,6 22；15 4,10 19；17 9,5 19）。",
+  "recovery_point": "saves/states/ch17_006_t3.sav",
   "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
-  "previous_stable_checkpoint": "saves/states/ch17_003_t1.sav",
+  "previous_stable_checkpoint": "saves/states/ch17_005_t2b.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,7 +24,7 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 2,
-      "hp": 19,
+      "hp": 8,
       "max_hp": 19,
       "exp": 36,
       "pos": [
@@ -32,7 +32,7 @@
         3
       ],
       "acted": false,
-      "status": "free"
+      "status": "wounded"
     },
     {
       "character_id": "hector",
@@ -40,10 +40,10 @@
       "level": 7,
       "hp": 25,
       "max_hp": 25,
-      "exp": 4,
+      "exp": 52,
       "pos": [
-        8,
-        2
+        11,
+        4
       ],
       "acted": false,
       "status": "free"
@@ -54,10 +54,10 @@
       "level": 16,
       "hp": 35,
       "max_hp": 35,
-      "exp": 39,
+      "exp": 53,
       "pos": [
-        11,
-        2
+        8,
+        5
       ],
       "acted": false,
       "status": "free"
@@ -70,14 +70,14 @@
       "max_hp": 25,
       "exp": 40,
       "pos": [
-        7,
-        3
+        8,
+        4
       ],
       "acted": false,
       "status": "free"
     }
   ],
-  "enemies_remaining": 18,
+  "enemies_remaining": 17,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -95,23 +95,23 @@
       28
     ],
     [
-      2,
-      14,
+      3,
+      10,
       18
     ],
     [
-      16,
+      12,
       6,
       22
     ],
     [
-      15,
-      10,
+      12,
+      8,
       21
     ],
     [
-      17,
-      7,
+      14,
+      6,
       21
     ],
     [
@@ -120,73 +120,67 @@
       19
     ],
     [
-      8,
-      6,
-      18
-    ],
-    [
-      5,
+      18,
       10,
-      19
-    ],
-    [
-      14,
-      6,
-      21
-    ],
-    [
-      6,
-      11,
-      18
-    ],
-    [
-      17,
-      6,
-      23
-    ],
-    [
-      11,
-      6,
-      23
-    ],
-    [
-      12,
-      10,
-      22
+      20
     ],
     [
       7,
-      9,
+      7,
       19
     ],
     [
-      12,
-      9,
-      22
+      11,
+      5,
+      7
     ],
     [
-      2,
+      8,
+      8,
+      18
+    ],
+    [
       13,
-      19
+      6,
+      23
+    ],
+    [
+      18,
+      5,
+      18
     ],
     [
       11,
-      5,
+      6,
       22
     ],
     [
+      11,
       7,
-      8,
+      19
+    ],
+    [
+      10,
+      6,
+      22
+    ],
+    [
+      4,
+      10,
+      19
+    ],
+    [
+      9,
+      5,
       19
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Turn2（Survive 2/11）：5人满血；Eliwood9,3 HP19；Hector8,2 HP25；Oswin11,2 HP35；Lyn7,3 HP25；Merlinus9,1 HP18。",
-    "已确认：Lyn从7,3向左/下不可走，仅Right→8,3可走；队伍需通过上方通道/楼梯汇合到船中。",
-    "近敌：red6 8,6 HP18；red17 7,8 HP19；red13 7,9 HP19；red7 5,10 HP19；red9 6,11 HP18；red16 11,5 HP22；red11 11,6 HP23；red14 12,9 HP22；red12 12,10 HP22。",
-    "策略：Oswin/Hector前排堵楼梯/通道，Lyn高输出，Eliwood靠后（HP19，被2-3下即死）；不能让Eliwood/Hector/Lyn任一死。可先让Oswin/Hector清red16/red6，Lyn清理近敌。",
-    "Turn2直接End导致Eliwood阵亡GAME OVER；已回载T2。",
-    "尚未commit本轮T2状态。"
+    "Ch17 Turn3（Survive 3/11）：Eliwood9,3 HP8（极危险，后方）；Hector11,4 HP25；Oswin8,5 HP35；Lyn8,4 HP25；Merlinus9,1 HP18。",
+    "近敌：red17 9,5 HP19（Eliwood正下方2格）；red8 11,5 HP7（Hector下方）；red14 10,6 HP22；red12 11,6 HP22；red13 11,7 HP19；red7 7,7 HP19；red9 8,8 HP18；red10 13,6 HP23；red3 12,8 HP21。",
+    "优先：Hector击杀red8 HP7（11,5）；Lyn/Oswin/其他人清red17 9,5 HP19（对Eliwood威胁）；Eliwood HP8应后撤/用Vulnerary（若有）并远离敌人；万不可让Eliwood/Hector/Lyn死。",
+    "可考虑让Eliwood退到10,1/9,2或10,2；守楼梯阵型有效（Turn2两坦无伤）。",
+    "尚未commit本轮T3状态。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -199,11 +193,11 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Turn2起点ch17_004_t2：Survive 2/11；5人满血；红18；Turn2直接End致Eliwood阵亡GAME OVER后回载。"
+    "Ch17 Turn3起点ch17_006_t3：Eliwood9,3 HP8；Hector11,4 HP25；Oswin8,5 HP35；Lyn8,4 HP25；红17；守楼梯成功，Eliwood HP8存活。"
   ],
-  "recovery_point_sha256": "19d72249f5c8dbe538db4293ad9782796ea0562daccc0f9a8cdebeca4db0cd3c",
-  "enemy_scanned_count": 18,
-  "enemy_inferred_remaining": 18,
+  "recovery_point_sha256": "1e55b2cfc44c1f360f4583ff66e467bc240c068fe30acc750d118b79a84523c9",
+  "enemy_scanned_count": 17,
+  "enemy_inferred_remaining": 17,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "restart-12 Turn1起点红25：Boss14,1 HP29；red1 2,11 HP22；red2 1,20 HP23；red3 3,2 HP20；red4 0,6 HP23；red5 11,21 HP19；red6 0,5 HP21；red7 14,14 HP22；red8 8,2 HP18；red9 15,15 HP21；red10 1,23 HP16；red11 3,15 HP21；red12 4,14 HP20；red13 5,21 HP19；red14 13,2 HP20；red15 15,2 HP19；red16 14,4 HP19；red17 10,22 HP22；red18 12,22 HP22；red19 7,1 HP23；red20 9,1 HP22；red21 1,5 HP19；red22 1,6 HP22；red23 8,1 HP22；red24 16,8 HP25。",
   "recovery_timeline_id": "ch16-restart-12",
