@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-22T052124-ch17t1",
-  "updated_at": "2026-12-22T05:21:24+08:00",
-  "observed_at": "2026-12-22T05:21:24+08:00",
+  "id": "state-2026-12-22T052753-ch17t2",
+  "updated_at": "2026-12-22T05:27:53+08:00",
+  "observed_at": "2026-12-22T05:27:53+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第17章 Pirate Ship Turn1（Survive 1/11；Eliwood9,3 HP19；Hector8,2 HP25；Oswin11,2 HP35；Lyn7,3 HP25；Merlinus9,1 HP18；红18）",
+  "status_label": "游玩中 · 第17章 Pirate Ship Turn2（Survive 2/11；5人满血；红18逼近；曾直接End致Eliwood阵亡GAME OVER→回载T2）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 1,
+  "turn": 2,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "Ch.17 Pirate Ship Turn1起点ch17_003_t1：16x已通关→Ch17开始；Preparations后进入地图，目标 **Survive 11回合**（Turn1/11）。我方4主力满血：Eliwood(9,3)HP19/19 Lv2；Hector(8,2)HP25/25 Lv7；Oswin(11,2)HP35/35 Lv16；Lyn(7,3)HP25/25 Lv11；Merlinus(9,1)HP18 Lv5。红18人分布船内（1,17 28；0,17 18；18,9 22；17,13 21；18,11 21；1,13 19；7,10 18；0,10 19；17,8 21；2,12 18；18,4 23；12,10 23；17,10 22；9,12 19；10,12 22；2,18 19；15,6 22；5,11 19）。",
-  "recovery_point": "saves/states/ch17_003_t1.sav",
+  "progress_zh": "Ch17 Turn2起点ch17_004_t2：Turn1直接End后敌18推进；Turn2首次直接End导致Eliwood被Black Fang Iron sword/Flux围攻HP19→0阵亡→GAME OVER；回载Turn2起点（5人满血）重试。我方：Eliwood9,3 HP19；Hector8,2 HP25；Oswin11,2 HP35；Lyn7,3 HP25；Merlinus9,1 HP18。红18：0 1,17 28；1 2,14 18；2 16,6 22；3 15,10 21；4 17,7 21；5 1,13 19；6 8,6 18；7 5,10 19；8 14,6 21；9 6,11 18；10 17,6 23；11 11,6 23；12 12,10 22；13 7,9 19；14 12,9 22；15 2,13 19；16 11,5 22；17 7,8 19。目标Survive Turn2/11。",
+  "recovery_point": "saves/states/ch17_004_t2.sav",
   "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
-  "previous_stable_checkpoint": "saves/states/ch17_001_intro.sav",
+  "previous_stable_checkpoint": "saves/states/ch17_003_t1.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -95,23 +95,23 @@
       28
     ],
     [
-      0,
-      17,
+      2,
+      14,
       18
     ],
     [
-      18,
-      9,
+      16,
+      6,
       22
     ],
     [
-      17,
-      13,
+      15,
+      10,
       21
     ],
     [
-      18,
-      11,
+      17,
+      7,
       21
     ],
     [
@@ -120,73 +120,73 @@
       19
     ],
     [
-      7,
-      10,
-      18
-    ],
-    [
-      0,
-      10,
-      19
-    ],
-    [
-      17,
       8,
-      21
-    ],
-    [
-      2,
-      12,
-      18
-    ],
-    [
-      18,
-      4,
-      23
-    ],
-    [
-      12,
-      10,
-      23
-    ],
-    [
-      17,
-      10,
-      22
-    ],
-    [
-      9,
-      12,
-      19
-    ],
-    [
-      10,
-      12,
-      22
-    ],
-    [
-      2,
-      18,
-      19
-    ],
-    [
-      15,
       6,
-      22
+      18
     ],
     [
       5,
+      10,
+      19
+    ],
+    [
+      14,
+      6,
+      21
+    ],
+    [
+      6,
       11,
+      18
+    ],
+    [
+      17,
+      6,
+      23
+    ],
+    [
+      11,
+      6,
+      23
+    ],
+    [
+      12,
+      10,
+      22
+    ],
+    [
+      7,
+      9,
+      19
+    ],
+    [
+      12,
+      9,
+      22
+    ],
+    [
+      2,
+      13,
+      19
+    ],
+    [
+      11,
+      5,
+      22
+    ],
+    [
+      7,
+      8,
       19
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Pirate Ship Turn1：目标 **Survive 11回合**（Turn1/11）；4主力+Merlinus满血。",
-    "Eliwood9,3 HP19；Hector8,2 HP25；Oswin11,2 HP35；Lyn7,3 HP25；Merlinus9,1 HP18。",
-    "红18：近处red6 7,10 HP18；red13 9,12 HP19；red14 10,12 HP22；red17 5,11 HP19；两翼远处红；船战会不断来援，坚持11回合即可。",
-    "策略：4人抱团守住要道，利用Oswin/Hector前排、Lyn高速输出、Eliwood辅助；Lyn/Hector/Eliwood领主不可死；Merlinus商品/运输。",
-    "Ch17新章时间魔法计数待查。",
-    "尚未commit本轮Ch17 T1状态。"
+    "Ch17 Turn2（Survive 2/11）：5人满血；Eliwood9,3 HP19；Hector8,2 HP25；Oswin11,2 HP35；Lyn7,3 HP25；Merlinus9,1 HP18。",
+    "已确认：Lyn从7,3向左/下不可走，仅Right→8,3可走；队伍需通过上方通道/楼梯汇合到船中。",
+    "近敌：red6 8,6 HP18；red17 7,8 HP19；red13 7,9 HP19；red7 5,10 HP19；red9 6,11 HP18；red16 11,5 HP22；red11 11,6 HP23；red14 12,9 HP22；red12 12,10 HP22。",
+    "策略：Oswin/Hector前排堵楼梯/通道，Lyn高输出，Eliwood靠后（HP19，被2-3下即死）；不能让Eliwood/Hector/Lyn任一死。可先让Oswin/Hector清red16/red6，Lyn清理近敌。",
+    "Turn2直接End导致Eliwood阵亡GAME OVER；已回载T2。",
+    "尚未commit本轮T2状态。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -199,9 +199,9 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Pirate Ship Turn1起点ch17_003_t1：Survive 1/11；4主力+Merlinus满血；红18；16x阵亡者Ch17内存显示满血待命（待确认是否永久）。"
+    "Ch17 Turn2起点ch17_004_t2：Survive 2/11；5人满血；红18；Turn2直接End致Eliwood阵亡GAME OVER后回载。"
   ],
-  "recovery_point_sha256": "eafd2b3a28dca76aba24971917412ca5fb72aae3784248af8b434de00e08ebc3",
+  "recovery_point_sha256": "19d72249f5c8dbe538db4293ad9782796ea0562daccc0f9a8cdebeca4db0cd3c",
   "enemy_scanned_count": 18,
   "enemy_inferred_remaining": 18,
   "enemy_hud_left_ocr": null,
