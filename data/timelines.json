@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-21T12:12:13+08:00",
+  "updated_at": "2026-12-21T12:24:12+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -627,10 +627,10 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_169_t1_restart09.sav",
       "started_at": "2026-12-21T10:44:40+08:00",
-      "latest_checkpoint": "saves/states/ch16_210_t19_restart09.sav",
-      "latest_turn": 19,
-      "turns": 19,
-      "summary_zh": "第16章 Whereabouts Unknown 第10次章首尝试（ch16-restart-09，查攻略后重启；时间魔法刷新5/5，已用1剩4）。Turn1-8按已验证路线（Guy→12,27、Lowen Rescue Rebecca）；Turn9 Eliwood→14,27、Serra→13,26（HP8被Ironbow一击杀，接受）、Lowen→11,26携Rebecca、Bartre打红21→5、Dorcas→10,27杀红21、Oswin杀红7、Marcus杀红5；绿士兵51/52阵亡但53存活、Raven被反击杀；红24。Turn10 Bartre杀红23（EXP55）、Hector→11,25 Wolf Beil杀红6（EXP67）、Dorcas→13,27、Eliwood用Vulnerary HP11→18；End后Dorcas HP4、BartreHP9、Oswin升Lv14、绿53 HP14、红21。Turn11第一次：Dorcas→14,26；Bartre在12,26被Ironbow集火HP9→0阵亡；→使用本尝试第1次时间魔法rtm-ch16-09-01读回Turn11起点ch16_190重做：Eliwood→12,24、Dorcas→14,27、Bartre→14,26；End→Eliwood被两弓射至HP2；Turn12起点ch16_194。Turn12：Eliwood用Vulnerary→12；Hector→11,24 Wolf Beil杀11,23红20 HP10（升Lv5 HP22/23 EXP10）；End→红19射杀14,27 Dorcas HP4（接受，当前线永久损失）；绿53阵亡（仅Lucius50存活→16x不满足）；红19；Turn13起点ch16_196：蓝9存活（Eliwood12,24 HP12/18 EXP55；Hector11,24 Lv5 HP22/23 EXP10；Lowen11,26 HP24携Rebecca17；Bartre14,26 HP9；Guy12,27 HP23；Matthew15,27 HP18；Oswin7,27 Lv14 HP32/33 EXP19；Marcus6,26 HP23/33 EXP52；Serra/Dorcas阵亡）；红19（Boss14,1 HP29；红19 13,26 HP23等）；绿仅Lucius16,9 HP18。时间魔法本尝试已用1/5剩4；历史全局23保留。 Turn13-19：Turn13 Bartre Iron axe红19→10、Hector→12,26 Wolf Beil杀红19（EXP50）；Eliwood→12,19被红9射HP11→5；Turn14 Eliwood Vulnerary HP5→15；Turn15 Marcus→12,20 Steel lance杀红9 HP21（EXP56，红17）；Eliwood→12,14 HP8；Turn16第一次Eliwood→9,14 HP8被红12（4,14重甲Steel lance）→8,14攻击HP0阵亡→GAME OVER；用rtm-ch16-09-02读回Turn16起点ch16_202重做：Eliwood→14,15避开、Lowen留12,16、Guy→10,16、Matthew→9,15、Marcus→11,15、Hector→11,17、Oswin→11,21、Bartre→12,19；红12未动，Turn17起点ch16_206。Turn17：Eliwood→11,15；Hector→8,15；Guy→7,15；Matthew→9,15；Marcus4,15；Lowen→10,17；Oswin→11,19；Bartre→12,16；End→红12→7,14攻击Guy（Guy EXP73）；Turn18：Hector对红12预测dmg6/hit47/enemy dmg19→取消；Eliwood→14,15；End→红12→9,14攻击Matthew HP18→3（EXP71）；Turn19起点ch16_210：蓝9（Eliwood14,15 HP8；Hector8,15 HP22；Lowen10,17携Rebecca17；Bartre12,16 HP9；Guy7,15 HP23；Matthew9,15 HP3；Oswin11,19；Marcus4,15；Serra/Dorcas亡）；红17（Boss14,1 HP29；红12 9,14 HP20重甲）；绿仅Lucius(50)16,9；本尝试时间魔法已用2/5、剩余3；当前线永久损失Serra/Dorcas。",
+      "latest_checkpoint": "saves/states/ch16_215_t21_restart09_mid.sav",
+      "latest_turn": 21,
+      "turns": 21,
+      "summary_zh": "第16章 Whereabouts Unknown 第10次章首尝试（ch16-restart-09，查攻略后重启；时间魔法刷新5/5，已用1剩4）。Turn1-8按已验证路线（Guy→12,27、Lowen Rescue Rebecca）；Turn9 Eliwood→14,27、Serra→13,26（HP8被Ironbow一击杀，接受）、Lowen→11,26携Rebecca、Bartre打红21→5、Dorcas→10,27杀红21、Oswin杀红7、Marcus杀红5；绿士兵51/52阵亡但53存活、Raven被反击杀；红24。Turn10 Bartre杀红23（EXP55）、Hector→11,25 Wolf Beil杀红6（EXP67）、Dorcas→13,27、Eliwood用Vulnerary HP11→18；End后Dorcas HP4、BartreHP9、Oswin升Lv14、绿53 HP14、红21。Turn11第一次：Dorcas→14,26；Bartre在12,26被Ironbow集火HP9→0阵亡；→使用本尝试第1次时间魔法rtm-ch16-09-01读回Turn11起点ch16_190重做：Eliwood→12,24、Dorcas→14,27、Bartre→14,26；End→Eliwood被两弓射至HP2；Turn12起点ch16_194。Turn12：Eliwood用Vulnerary→12；Hector→11,24 Wolf Beil杀11,23红20 HP10（升Lv5 HP22/23 EXP10）；End→红19射杀14,27 Dorcas HP4（接受，当前线永久损失）；绿53阵亡（仅Lucius50存活→16x不满足）；红19；Turn13起点ch16_196：蓝9存活（Eliwood12,24 HP12/18 EXP55；Hector11,24 Lv5 HP22/23 EXP10；Lowen11,26 HP24携Rebecca17；Bartre14,26 HP9；Guy12,27 HP23；Matthew15,27 HP18；Oswin7,27 Lv14 HP32/33 EXP19；Marcus6,26 HP23/33 EXP52；Serra/Dorcas阵亡）；红19（Boss14,1 HP29；红19 13,26 HP23等）；绿仅Lucius16,9 HP18。时间魔法本尝试已用1/5剩4；历史全局23保留。 Turn13-19：Turn13 Bartre Iron axe红19→10、Hector→12,26 Wolf Beil杀红19（EXP50）；Eliwood→12,19被红9射HP11→5；Turn14 Eliwood Vulnerary HP5→15；Turn15 Marcus→12,20 Steel lance杀红9 HP21（EXP56，红17）；Eliwood→12,14 HP8；Turn16第一次Eliwood→9,14 HP8被红12（4,14重甲Steel lance）→8,14攻击HP0阵亡→GAME OVER；用rtm-ch16-09-02读回Turn16起点ch16_202重做：Eliwood→14,15避开、Lowen留12,16、Guy→10,16、Matthew→9,15、Marcus→11,15、Hector→11,17、Oswin→11,21、Bartre→12,19；红12未动，Turn17起点ch16_206。Turn17：Eliwood→11,15；Hector→8,15；Guy→7,15；Matthew→9,15；Marcus4,15；Lowen→10,17；Oswin→11,19；Bartre→12,16；End→红12→7,14攻击Guy（Guy EXP73）；Turn18：Hector对红12预测dmg6/hit47/enemy dmg19→取消；Eliwood→14,15；End→红12→9,14攻击Matthew HP18→3（EXP71）；Turn19起点ch16_210：蓝9（Eliwood14,15 HP8；Hector8,15 HP22；Lowen10,17携Rebecca17；Bartre12,16 HP9；Guy7,15 HP23；Matthew9,15 HP3；Oswin11,19；Marcus4,15；Serra/Dorcas亡）；红17（Boss14,1 HP29；红12 9,14 HP20重甲）；绿仅Lucius(50)16,9；本尝试时间魔法已用2/5、剩余3；当前线永久损失Serra/Dorcas。 Turn19-21：Turn19撤Eliwood→12,18、Matthew→11,18、Lowen→12,17、Bartre→12,19；Guy仍7,15；Hector8,15；Marcus4,15。End→红12 9,14→7,14攻击Guy HP23→11（EXP74）；红1 2,11→1,14；红2→2,17。Turn20：Guy7,15→10,17；Hector8,15→11,17；Marcus4,15→2,15；End→红1 1,14 Steelbow攻Marcus（Marcus EXP58）；Turn21起点ch16_214：蓝9（Eliwood12,18 HP8；Hector11,17 HP22；Lowen12,17携Rebecca；Bartre12,19 HP9；Guy10,17 HP11；Matthew11,18 HP3；Oswin11,19；Marcus2,15 HP23；Serra/Dorcas亡）；红17（红1 1,14 HP22 Steelbow；红2 2,17 HP23 Steelbow；红12 7,14 HP20重甲；红13 5,21；红10 1,23等；Boss14,1 HP29）。Turn21：Marcus→1,15换Silver lance击杀1,14红1 HP22（EXP71；红16）；保存Turn21中盘ch16_215（Marcus已动，其余未动）；红2 2,17 Steelbow HP23；红12 7,14 HP20重甲；时间魔法已用2/5、剩余3。",
       "source": "实时游玩+用户2026-12-21指示+外部攻略（reports/ch16_guide.md）",
       "confidence": "high",
       "losses": [
@@ -649,7 +649,7 @@
           "note_zh": "Turn12敌阶段HP4在14,27被红19 Ironbow射杀；接受"
         }
       ],
-      "checkpoint": "saves/states/ch16_210_t19_restart09.sav"
+      "checkpoint": "saves/states/ch16_215_t21_restart09_mid.sav"
     }
   ]
 }
