@@ -594,6 +594,23 @@
         "reports/ch15_guide.md"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "loss-ch16-restart11-bartre",
+      "chapter_id": "ch16",
+      "turn": 7,
+      "phase": "enemy_phase",
+      "character_id": "bartre",
+      "cause_zh": "restart-11 Turn7敌方阶段：Bartre(11,22)HP18（Hand axe打红6未命中，HP24→18）被红21 Ironlance等围攻及红6/红9 Ironbow射击，HP→0阵亡（flags05；EXP51；“Errgh.. I am done for...”）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "未使用时间魔法回档；用户授权接受必要蓝方阵亡。Guy本次被Lowen救下存活（HP21）。restart-11当前永久损失：Bartre（1人）。",
+      "evidence": [
+        "saves/states/ch16_323_t7_restart11_mid.sav",
+        "saves/states/ch16_324_t8_restart11.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-11"
     }
   ],
   "ordinary_undo": {
