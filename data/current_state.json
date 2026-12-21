@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-22T055433-ch17t4",
-  "updated_at": "2026-12-22T05:54:33+08:00",
-  "observed_at": "2026-12-22T05:54:33+08:00",
+  "id": "state-2026-12-22T060829-ch17t5",
+  "updated_at": "2026-12-22T06:08:29+08:00",
+  "observed_at": "2026-12-22T06:08:29+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第17章 Pirate Ship Turn4（Survive 4/11；Eliwood10,2 HP8；Hector11,4 HP25/26 Lv8；Oswin8,5 HP30/36 Lv17；Lyn8,4 HP25；红15）",
+  "status_label": "游玩中 · 第17章 Pirate Ship Turn5（Survive 5/11；Hector11,4 HP1极危；Eliwood10,1 HP8；Oswin8,5 HP25/36；Lyn8,4 HP25；红15）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 4,
+  "turn": 5,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "Ch17 Turn4起点ch17_007_t4：Hector Lv8 HP25/26（杀red8）；Oswin Lv17 HP30/36（杀red17）；Eliwood10,2 HP8/19；Lyn8,4 HP25/25；Merlinus9,1 HP18；红15（0 1,17 28；1 7,9 18；2 8,6 3；3 11,5 4；4 9,6 21；5 1,13 19；6 17,6 20；7 8,7 19；9 10,6 18；10 9,5 4；11 15,6 18；12 10,5 22；13 12,6 19；14 11,6 22；15 7,8 19）。",
-  "recovery_point": "saves/states/ch17_007_t4.sav",
+  "progress_zh": "Ch17 Turn5起点ch17_008_t5：Eliwood10,1 HP8/19；Hector11,4 HP1/26；Oswin8,5 HP25/36；Lyn8,4 HP25/25；Merlinus9,1 HP18；红15（0 1,17 28；1 7,7 18；2 11,5 3；3 1,9 18；4 9,6 21；5 1,13 19；6 13,6 20；7 11,6 19；8 1,10 18；9 10,5 18；11 11,7 18；12 9,5 3；13 8,7 19；14 8,6 3；15 10,6 19）。两次尝试（Hector退11,1救HP）分别导致Eliwood/ Hector被GAME OVER；已回载Turn5起点重试。",
+  "recovery_point": "saves/states/ch17_008_t5.sav",
   "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
-  "previous_stable_checkpoint": "saves/states/ch17_006_t3.sav",
+  "previous_stable_checkpoint": "saves/states/ch17_007_t4.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -29,7 +29,7 @@
       "exp": 36,
       "pos": [
         10,
-        2
+        1
       ],
       "acted": false,
       "status": "wounded"
@@ -38,29 +38,29 @@
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 8,
-      "hp": 25,
+      "hp": 1,
       "max_hp": 26,
-      "exp": 0,
+      "exp": 41,
       "pos": [
         11,
         4
       ],
       "acted": false,
-      "status": "free"
+      "status": "critical"
     },
     {
       "character_id": "oswin",
       "name_zh": "奥森",
       "level": 17,
-      "hp": 30,
+      "hp": 25,
       "max_hp": 36,
-      "exp": 4,
+      "exp": 78,
       "pos": [
         8,
         5
       ],
       "acted": false,
-      "status": "free"
+      "status": "wounded"
     },
     {
       "character_id": "lyn",
@@ -96,18 +96,18 @@
     ],
     [
       7,
-      9,
+      7,
       18
-    ],
-    [
-      8,
-      6,
-      3
     ],
     [
       11,
       5,
-      4
+      3
+    ],
+    [
+      1,
+      9,
+      18
     ],
     [
       9,
@@ -120,57 +120,58 @@
       19
     ],
     [
-      17,
+      13,
       6,
       20
     ],
     [
-      8,
-      7,
+      11,
+      6,
       19
     ],
     [
+      1,
       10,
-      6,
+      18
+    ],
+    [
+      10,
+      5,
+      18
+    ],
+    [
+      11,
+      7,
       18
     ],
     [
       9,
       5,
-      4
+      3
     ],
     [
-      15,
-      6,
-      18
-    ],
-    [
-      10,
-      5,
-      22
-    ],
-    [
-      12,
-      6,
+      8,
+      7,
       19
     ],
     [
-      11,
+      8,
       6,
-      22
+      3
     ],
     [
-      7,
-      8,
+      10,
+      6,
       19
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Turn4（Survive 4/11）：Eliwood10,2 HP8；Hector11,4 HP25/26 Lv8；Oswin8,5 HP30/36 Lv17；Lyn8,4 HP25；Merlinus9,1 HP18。",
-    "近敌残血可收：red2 8,6 HP3；red3 11,5 HP4；red10 9,5 HP4；满血red4 9,6 HP21；red7 8,7 HP19；red9 10,6 HP18；red14 11,6 HP22；red12 10,5 HP22；red13 12,6 HP19；red15 7,8 HP19；red1 7,9 HP18。",
-    "优先：Hector/Oswin/Lyn收割残血（red2 8,6、red3 11,5、red10 9,5）；继续保护HP8的Eliwood（退路10,2/9,1等）；守楼梯到Turn11。",
-    "两坦已承伤但存活（Oswin30/36、Hector25/26）；无治疗可依赖，尽量减少承伤。",
-    "尚未commit本轮T4状态。"
+    "Ch17 Turn5（Survive 5/11）：Eliwood10,1 HP8；Hector11,4 HP1（极危，Wolf Beil已坏，无武器?）；Oswin8,5 HP25/36；Lyn8,4 HP25；Merlinus9,1 HP18；红15。",
+    "关键：red2 (11,5) HP3 是Steelbow弓手，Turn5若Hector退11,1会被其射杀；需杀掉red2或让Hector远离/有人挡枪。",
+    "尝试过：Hector→11,1后仍被Steelbow击杀→GAME OVER；回载Turn5。另试Hector退11,1保留HP25但Turn4 Eliwood被Steel sword杀→GAME OVER。",
+    "近敌残血：red2 11,5 HP3；red12 9,5 HP3；red14 8,6 HP3；red13 8,7 HP19；red9 10,5 HP18；red4 9,6 HP21；red7 11,6 HP19；red15 10,6 HP19；red1 7,7 HP18；red3 1,9 18；red8 1,10 18。",
+    "请下轮尝试：Oswin先杀red14/red12；让Lyn绕到可击杀red2的位置（或先杀red2）；Hector找安全格/被救援；Eliwood远离。",
+    "尚未commit本轮T5状态。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -183,9 +184,9 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Turn4起点ch17_007_t4：Eliwood10,2 HP8；Hector Lv8 HP25/26；Oswin Lv17 HP30/36；Lyn8,4 HP25；红15。"
+    "Ch17 Turn5起点ch17_008_t5：Eliwood10,1 HP8；Hector11,4 HP1；Oswin8,5 HP25；Lyn8,4 HP25；红15；两次尝试GAME OVER后回载T5。"
   ],
-  "recovery_point_sha256": "dbb6b310dbf5e280b2746a1627f2d3aa285049633265285a217200972c714ffd",
+  "recovery_point_sha256": "a355764fb4bdaec33b052b716d3bb76f54bf8a5b61561496a0da589cdc80c0c8",
   "enemy_scanned_count": 15,
   "enemy_inferred_remaining": 15,
   "enemy_hud_left_ocr": null,
