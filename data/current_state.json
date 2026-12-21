@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T07:25:29+08:00",
-  "observed_at": "2026-12-22T07:25:29+08:00",
+  "updated_at": "2026-12-22T07:38:25+08:00",
+  "observed_at": "2026-12-22T07:38:25+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第17章 Pirate Ship Turn6最佳（Survive 6/11；Eliwood10,1 HP19；Hector11,4 HP22；Oswin8,5 HP3；Lyn8,3 HP25；红10）",
+  "status_label": "游玩中 · 第17章 Pirate Ship Turn8（Survive 8/11；Oswin已阵亡；Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 6,
+  "turn": 8,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "Ch17最佳Turn6 ch17_015_t6：Eliwood10,1 HP19/19；Hector11,4 HP22/25；Oswin8,5 HP3/37 Lv18；Lyn8,3 HP25/25；Merlinus9,1 HP18；红10（0 1,17 28；2 11,5 7；3 5,10 18；4 10,5 21 Steelbow；5 1,13 19；6 9,5 2；7 9,6 19；8 6,10 18；9 8,7 18；16 11,6 18）。",
-  "recovery_point": "saves/states/ch17_015_t6.sav",
+  "progress_zh": "Ch17首次到Turn8 ch17_017_t8：Oswin在T6 EP阵亡（可用ch17_015_t6回滚撤销）。Eliwood10,1 HP19/19；Hector11,2 HP8/25；Lyn8,3 HP5/26 Lv12；Merlinus9,1 HP18；红10（0 1,17 28；1 9,13 22；2 10,13 21；3 8,5 18；4 10,3 21；5 1,13 19；6 9,15 18；7 10,15 19；9 11,4 18；16 11,3 18）。T8尝试Eliwood打残Steelbow red4后Lyn被围杀→回载T8。",
+  "recovery_point": "saves/states/ch17_017_t8.sav",
   "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
-  "previous_stable_checkpoint": "saves/states/ch17_014_t5.sav",
+  "previous_stable_checkpoint": "saves/states/ch17_016_t7.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -38,26 +38,12 @@
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 8,
-      "hp": 22,
+      "hp": 8,
       "max_hp": 25,
-      "exp": 54,
+      "exp": 58,
       "pos": [
         11,
-        4
-      ],
-      "acted": false,
-      "status": "wounded"
-    },
-    {
-      "character_id": "oswin",
-      "name_zh": "奥森",
-      "level": 18,
-      "hp": 3,
-      "max_hp": 37,
-      "exp": 56,
-      "pos": [
-        8,
-        5
+        2
       ],
       "acted": false,
       "status": "critical"
@@ -65,16 +51,16 @@
     {
       "character_id": "lyn",
       "name_zh": "琳",
-      "level": 11,
-      "hp": 25,
-      "max_hp": 25,
-      "exp": 42,
+      "level": 12,
+      "hp": 5,
+      "max_hp": 26,
+      "exp": 5,
       "pos": [
         8,
         3
       ],
       "acted": false,
-      "status": "free"
+      "status": "critical"
     }
   ],
   "enemies_remaining": 10,
@@ -95,18 +81,23 @@
       28
     ],
     [
-      11,
-      5,
-      7
+      9,
+      13,
+      22
     ],
     [
-      5,
       10,
+      13,
+      21
+    ],
+    [
+      8,
+      5,
       18
     ],
     [
       10,
-      5,
+      3,
       21
     ],
     [
@@ -116,36 +107,31 @@
     ],
     [
       9,
-      5,
-      2
-    ],
-    [
-      9,
-      6,
-      19
-    ],
-    [
-      6,
-      10,
+      15,
       18
     ],
     [
-      8,
-      7,
+      10,
+      15,
+      19
+    ],
+    [
+      11,
+      4,
       18
     ],
     [
       11,
-      6,
+      3,
       18
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Turn6最佳ch17_015_t6：Eliwood10,1 HP19；Hector11,4 HP22；Oswin8,5 HP3；Lyn8,3 HP25；红10。",
-    "已试失败：A) Oswin退9,3；Lyn8,6杀Flux→Lyn被围杀；B) 仅Oswin退9,3、Lyn留8,3→Lyn被Iron sword/Longsword/Armorslayer围杀。均GAME OVER已回载。",
-    "关键：T6 Lyn HP25很宝贵，不可放8,6或孤单8,3；Oswin HP3不可承伤。也许需要让Eliwood/Hector与Lyn抱团、互相挡伤害，或让Lyn退到最上排8,1/9,2之类；Oswin在不被打到的位置。",
-    "红10：red6 9,5 HP2；red7 9,6 19 Flux；red9 8,7 18；red4 10,5 21 Steelbow；red2 11,5 7；red16 11,6 18；red3 5,10 18；red8 6,10 18；red5 1,13 19；red0 1,17 28。",
-    "尚未commit本轮T6最佳状态（即将commit）。"
+    "Ch17 Turn8起点ch17_017_t8（Oswin已阵亡，可用ch17_015_t6回滚）：Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10。",
+    "近敌：red4 10,3 HP21 Steelbow；red16 11,3 18；red9 11,4 18；red3 8,5 18；远处增援red1 9,13 22；red2 10,13 21；red6 9,15 18；red7 10,15 19。",
+    "已试T8失败：Eliwood10,2 Rapier攻击red4 9x2→HP3；Hector11,1；Lyn8,2→EP Lyn被围杀GAME OVER；回载T8。",
+    "下轮：或许先保HP5的Lyn（移到更远安全处/让Hector或Eliwood挡），Eliwood可继续打Steelbow；或如果Oswin阵亡线不可行，回ch17_015_t6另找T6方案（例如不让Oswin退9,3被打）：Lyn8,1+Oswin9,3线已到T8，已是目前最远进度。",
+    "尚未commit本轮T8状态（即将commit）。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -158,10 +144,10 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Turn6最佳ch17_015_t6：Eliwood19/Hector22/Oswin3/Lyn25；红10；T5 EP击杀4名敌人。",
-    "T6失败：Lyn8,6前出杀Flux后被围杀；Oswin退9,3、Lyn留8,3仍被围杀。已回载T6。"
+    "Ch17首次到Turn8 ch17_017_t8：Oswin阵亡；Eliwood19/Hector8/Lyn5；红10；T8尝试Lyn阵亡回载。",
+    "T7：Hector→11,2；Lyn→8,3杀Flux red7；EP后Lyn Lv12 HP5，Hector8。"
   ],
-  "recovery_point_sha256": "e7e359cc19b77815b0858396fcd916b71992bc8387b008dffde41f4171bcc465",
+  "recovery_point_sha256": "89b7d500c3ebc1a8144d42d9561404b98ebcafa60e3223e8e2941df7bbd42804",
   "enemy_scanned_count": 10,
   "enemy_inferred_remaining": 10,
   "enemy_hud_left_ocr": null,
@@ -214,5 +200,6 @@
     "serra",
     "guy",
     "matthew"
-  ]
+  ],
+  "fallback_checkpoint": "saves/states/ch17_015_t6.sav"
 }
