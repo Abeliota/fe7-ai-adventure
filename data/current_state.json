@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-22T021417-ch16xstart",
-  "updated_at": "2026-12-22T02:14:17+08:00",
-  "observed_at": "2026-12-22T02:14:17+08:00",
+  "id": "state-2026-12-22T022019-ch16xt1map",
+  "updated_at": "2026-12-22T02:20:19+08:00",
+  "observed_at": "2026-12-22T02:20:19+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第16x章 The Port of Badon 开场/起点（第16章已通关；蓝方Eliwood/Rebecca/Hector/Oswin可操作；Caelin53/Lucius存活；16x解锁）",
+  "status_label": "游玩中 · 第16x The Port of Badon Turn1（实际地图；蓝10：Eliwood/Lowen/Rebecca/Hector/Oswin/Lyn/Sain/Kent/Wil/Merlinus；红14；目标ReachFargus）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
   "turn": 1,
-  "phase": "intro_dialogue",
+  "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "**第16章 Whereabouts Unknown 已通关**：Turn38 Eliwood14,4→14,1 Seize；结算对话后 Accept side quest→进入 **16x The Port of Badon**。通关蓝方5人：Eliwood Lv2 HP4、Lowen Lv12 HP21携Caelin53 HP10、Rebecca Lv2 HP2、Hector Lv6 HP1、Oswin Lv16 HP8/35；永久损失Dorcas/Matthew/Marcus/Bartre/Serra/Guy。16x开场对话中已存ch16x_001_t1_restart13；可操作：Eliwood21,6 HP19 EXP25；Rebecca22,10 HP17；Hector21,6 HP24；Oswin20,9 HP35；绿50 21,6 HP10；其余槽255待命。",
-  "recovery_point": "saves/states/ch16x_001_t1_restart13.sav",
-  "recovery_point_description": "ch16-restart-13 Turn26 mid ch16_498：红7（Boss14,1 HP29）；Oswin11,4 Lv15 HP28/34 已击败red14（已行动）；Eliwood8,23 HP14已Wait；Lowen1,14 HP21携Caelin53 HP10未动；Rebecca5,14 HP2未动；Hector10,21 HP1未动；TM用尽",
-  "previous_stable_checkpoint": "saves/states/ch16_528_t38_restart13.sav",
+  "progress_zh": "**第16章已通关（Turn38 Seize）**；进入 **16x The Port of Badon** 实际地图Turn1 ch16x_002_t1_map。可操作10人：Eliwood21,9 HP19 Lv2；Lowen20,7 HP31 Lv12；Rebecca19,8 HP17 Lv2；Hector19,10 HP24 Lv6；Oswin22,10 HP35 Lv16；Lyn22,8 HP24 Lv10；Sain20,9 HP23 Lv8；Kent20,10 HP22 Lv6；Wil21,10 HP23 Lv5；Merlinus21,13 HP18 Lv5；待命槽255：Marcus/Dorcas/Bartre/Serra/Guy/Matthew。红14：slot0(2,8)HP58；slot1(5,11)34；2(9,8)28；3(9,7)27；4(8,8)23；5(12,0)22；6(6,2)21；7(18,0)21；8(8,7)28；9(11,13)27；10(22,3)22；11(9,6)23；12(9,9)22；13(12,14)26。目标ReachFargus（勿攻击Fargus）；16x为支线，不影响主线第17章；本章存ch16x_002_t1_map。",
+  "recovery_point": "saves/states/ch16x_002_t1_map.sav",
+  "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
+  "previous_stable_checkpoint": "saves/states/ch16x_001_t1_restart13.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -29,7 +29,21 @@
       "exp": 25,
       "pos": [
         21,
-        6
+        9
+      ],
+      "acted": false,
+      "status": "free"
+    },
+    {
+      "character_id": "lowen",
+      "name_zh": "罗文",
+      "level": 12,
+      "hp": 31,
+      "max_hp": 31,
+      "exp": 0,
+      "pos": [
+        20,
+        7
       ],
       "acted": false,
       "status": "free"
@@ -42,8 +56,8 @@
       "max_hp": 17,
       "exp": 80,
       "pos": [
-        22,
-        10
+        19,
+        8
       ],
       "acted": false,
       "status": "free"
@@ -56,8 +70,8 @@
       "max_hp": 24,
       "exp": 23,
       "pos": [
-        21,
-        6
+        19,
+        10
       ],
       "acted": false,
       "status": "free"
@@ -70,14 +84,70 @@
       "max_hp": 35,
       "exp": 32,
       "pos": [
+        22,
+        10
+      ],
+      "acted": false,
+      "status": "free"
+    },
+    {
+      "character_id": "lyn",
+      "name_zh": "琳",
+      "level": 10,
+      "hp": 24,
+      "max_hp": 24,
+      "exp": 0,
+      "pos": [
+        22,
+        8
+      ],
+      "acted": false,
+      "status": "free"
+    },
+    {
+      "character_id": "sain",
+      "name_zh": "赛因",
+      "level": 8,
+      "hp": 23,
+      "max_hp": 23,
+      "exp": 0,
+      "pos": [
         20,
         9
       ],
       "acted": false,
       "status": "free"
+    },
+    {
+      "character_id": "kent",
+      "name_zh": "肯特",
+      "level": 6,
+      "hp": 22,
+      "max_hp": 22,
+      "exp": 0,
+      "pos": [
+        20,
+        10
+      ],
+      "acted": false,
+      "status": "free"
+    },
+    {
+      "character_id": "wil",
+      "name_zh": "威尔",
+      "level": 5,
+      "hp": 23,
+      "max_hp": 23,
+      "exp": 0,
+      "pos": [
+        21,
+        10
+      ],
+      "acted": false,
+      "status": "free"
     }
   ],
-  "enemies_remaining": null,
+  "enemies_remaining": 14,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -88,13 +158,84 @@
     ],
     "hp": 29
   },
-  "enemy_positions": [],
+  "enemy_positions": [
+    [
+      2,
+      8,
+      58
+    ],
+    [
+      5,
+      11,
+      34
+    ],
+    [
+      9,
+      8,
+      28
+    ],
+    [
+      9,
+      7,
+      27
+    ],
+    [
+      8,
+      8,
+      23
+    ],
+    [
+      12,
+      0,
+      22
+    ],
+    [
+      6,
+      2,
+      21
+    ],
+    [
+      18,
+      0,
+      21
+    ],
+    [
+      8,
+      7,
+      28
+    ],
+    [
+      11,
+      13,
+      27
+    ],
+    [
+      22,
+      3,
+      22
+    ],
+    [
+      9,
+      6,
+      23
+    ],
+    [
+      9,
+      9,
+      22
+    ],
+    [
+      12,
+      14,
+      26
+    ]
+  ],
   "next_actions_zh": [
-    "16x The Port of Badon 已开始（开场对话中），当前存档ch16x_001_t1_restart13。",
-    "先按A推进开场对话至实际地图，读取敌人与增援（16x是支线，目标是到达港口/招募海盗，注意Fargus与海盗）。",
-    "可操作：Eliwood21,6 HP19；Rebecca22,10 HP17；Hector21,6 HP24；Oswin20,9 HP35；其余槽位255待命；绿50 21,6 HP10。",
-    "16x已解锁因Caelin53存活；本章存活5+绿Lucius/53。",
-    "需build/site/commit/push。"
+    "16x The Port of Badon Turn1：目标ReachFargus（勿攻击Fargus/队长；到码头/船边与他对话/到达）。",
+    "红14海盗：slot0(2,8)HP58强敌；1(5,11)34；2(9,8)28；3(9,7)27；4(8,8)23；8(8,7)28；11(9,6)23；12(9,9)22；13(12,14)26；5(12,0)22；6(6,2)21；7(18,0)21；10(22,3)22。",
+    "我方10人满血：Eliwood21,9；Lowen20,7；Rebecca19,8；Hector19,10；Oswin22,10；Lyn22,8；Sain20,9；Kent20,10；Wil21,10；Merlinus21,13。",
+    "本支线不影响主线；可保守推进/拿宝箱/招募海盗；若时间不足可从16x地图直接继续主线第17章。",
+    "尚未commit本轮16x状态（前一次第16章通关已push 608d48f）。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -107,28 +248,17 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "第16章已通关（Turn38 Seize）；16x开始；ch16x_001_t1_restart13已存；restart-13 final/cleared；当前state ch16x。"
+    "第16章已通关；16x实际地图Turn1已存ch16x_002_t1_map；蓝10 active+6 reserve；红14；目标ReachFargus。"
   ],
-  "recovery_point_sha256": "a1286a717c6e81b1d41ddcdb159ccf2b97a4413b0439ff74a9b77f0e929853a8",
-  "enemy_scanned_count": 0,
-  "enemy_inferred_remaining": null,
+  "recovery_point_sha256": "12dccab27d1e96870a769148f4eff9ab333a086606e6f08a3eb9ba9deadefd2a",
+  "enemy_scanned_count": 14,
+  "enemy_inferred_remaining": 14,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "restart-12 Turn1起点红25：Boss14,1 HP29；red1 2,11 HP22；red2 1,20 HP23；red3 3,2 HP20；red4 0,6 HP23；red5 11,21 HP19；red6 0,5 HP21；red7 14,14 HP22；red8 8,2 HP18；red9 15,15 HP21；red10 1,23 HP16；red11 3,15 HP21；red12 4,14 HP20；red13 5,21 HP19；red14 13,2 HP20；red15 15,2 HP19；red16 14,4 HP19；red17 10,22 HP22；red18 12,22 HP22；red19 7,1 HP23；red20 9,1 HP22；red21 1,5 HP19；red22 1,6 HP22；red23 8,1 HP22；red24 16,8 HP25。",
   "recovery_timeline_id": "ch16-restart-12",
   "timeline_id": "ch16-restart-13",
-  "green_allies": [
-    {
-      "slot": 50,
-      "name_zh": "绿方单位50",
-      "pos": [
-        21,
-        6
-      ],
-      "hp": 10,
-      "max_hp": 10
-    }
-  ],
-  "green_ally_note_zh": "restart-13 Turn17起点：Lucius16,9 HP18；Caelin53 HP25由Lowen携带存活（16x关键）；51/52死；Raven死。",
+  "green_allies": [],
+  "green_ally_note_zh": "16x实际地图无绿方单位（槽50-59 HP0）。",
   "permanent_losses": [
     "dorcas",
     "matthew",
@@ -154,18 +284,19 @@
   "failures_zh": null,
   "formal_time_magic_current_attempt": {
     "limit": 5,
-    "used": 5,
-    "remaining": 0,
-    "use_ids": [
-      "rtm-ch16-12-01",
-      "rtm-ch16-12-02",
-      "rtm-ch16-13-01",
-      "rtm-ch16-13-02",
-      "rtm-ch16-13-03"
-    ],
-    "note_zh": "restart-13已用5/5、剩0（rtm-01/02沿用+Turn18三次回档rtm-13-01~03）。"
+    "used": 0,
+    "remaining": 5,
+    "note_zh": "16x支线开始（新章节）；时间魔法计数待确认（可能重置5/5）。"
   },
   "recon_zh": "Turn27起点侦察（未行动）：y11走廊从x2向东延伸到x16均Floor；东侧**x14,y10为Floor开口**（x12/13/15/16,y10多为Wall）；从14,10向上可到14,9/14,8/14,7/14,5等；14,4红16 HP19；13,2红14 HP20；15,2红15 HP19；14,1 Boss HP29；16,8/16,9(Lucius)等通路。西侧宝箱房红5(3,9 Flux HP7)、红6(7,7 HP18)、红7(6,7 HP18)、红11(7,8 Flux HP17)、红8(9,5 HP18)拥堵；Eliwood切不可在红5存活时停6,11（Flux dmg12）。下一步走东侧路线绕开。",
   "remaining_time_magic_note": "时间魔法5/5用尽、剩0；不能再回档。",
-  "status": "in_progress"
+  "status": "in_progress",
+  "reserve_units": [
+    "marcus",
+    "dorcas",
+    "bartre",
+    "serra",
+    "guy",
+    "matthew"
+  ]
 }
