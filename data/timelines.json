@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-21T03:49:17+08:00",
+  "updated_at": "2026-12-21T09:46:09+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -593,10 +593,29 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_117_t1_restart08.sav",
       "started_at": "2026-12-21T03:49:17+08:00",
-      "summary_zh": "第16章 Whereabouts Unknown 第8次章首尝试：ch16-restart-07 Turn9敌阶段Serra HP8在(13,26)被Ironbow dmg10→HP0阵亡，另2名Caelin士兵阵亡；蓝10存活；正式5/5已用尽（全局23）；按用户授权第7次从第16章Turn1起点ch16_016_t1_restart01.sav重开，新存ch16_117_t1_restart08.sav；正式不重置，新线0次可用。Turn1起点蓝11全员初始存活；绿Lyn+4士兵；红25（Boss Bernard14,1 HP29）；失败线Serra记历史损失loss-ch16-restart7-serra，不计当前线永久损失。进展：Turn9新方案成功使Eliwood→14,27存活、红21被Dorcas击杀；但Serra HP8在13,26仍被Ironbow一击击杀。下一步须把Serra放到绝对远离弓手/由人携带或回复至更高HP的位置。",
+      "summary_zh": "第16章 Whereabouts Unknown 第9次章首尝试（ch16-restart-08；用户授权：依旧失败就接受必要牺牲；每次章首重试刷新时间魔法可用次数）。Turn1-8重走有效路线（Guy撤12,27；Lowen Rescue Rebecca）；Turn9新方案：Eliwood→14,27、Dorcas→10,27杀红21、Oswin杀红7、Marcus杀红5，成功保住Eliwood与Guy；但Serra HP8在13,26被Ironbow dmg10→0阵亡——按新授权接受，不重开；绿Caelin士兵51、52阵亡。Turn10：Eliwood Vulnerary HP11→18；Guy13,27；Lowen11,27携Rebecca；Bartre Hand axe杀12,24红23 HP10（EXP55）；Dorcas→8,27；Oswin杀6,27红17（升Lv14 EXP19）；Marcus→6,26杀5,26红18 HP5；敌阶段Dorcas在8,27 HP14被集火HP0阵亡（“I'm sorry, Natalie...”）——按新授权接受；绿53阵亡；蓝9存活；红20；Turn11：Bartre杀10,26红20（升Lv6 HP9/33 EXP6）；Oswin打红19→6；Marcus杀红19；Hector→10,26 Wolf Beil杀10,27红6；敌阶段MarcusHP23→18，红7/红21被清除；红17；Turn12：Bartre→11,26清出中央楼梯；Eliwood→12,24；Hector→12,23；Guy留13,27；End Turn12无战斗；Turn13起点ch16_142（蓝9存活；红17；绿Lyn15,26 HP18 + Caelin士兵50 16,9 HP18）。当前尝试按新规则时间魔法可用5次（0/5 used，剩余5）；历史全局23保留；Serra、Dorcas为当前线永久损失。",
       "source": "实时游玩：mGBA输入+死亡对白+只读单位槽；授权依据用户“时间魔法用尽从章首重试”",
       "confidence": "high",
-      "losses": []
+      "losses": [
+        {
+          "character_id": "serra",
+          "name_zh": "塞拉",
+          "turn": 9,
+          "accepted_sacrifice": true,
+          "note_zh": "Turn9敌阶段HP8在13,26被Ironbow dmg10→0；按用户“接受必要牺牲”继续，不重开。"
+        },
+        {
+          "character_id": "dorcas",
+          "name_zh": "多尔克斯",
+          "turn": 10,
+          "accepted_sacrifice": true,
+          "note_zh": "Turn10敌阶段HP14在8,27被Ironbow等集火→0；按用户“接受必要牺牲”继续，不重开。"
+        }
+      ],
+      "latest_checkpoint": "saves/states/ch16_142_t13_restart08.sav",
+      "latest_turn": 13,
+      "turns": 13,
+      "checkpoint": "saves/states/ch16_142_t13_restart08.sav"
     }
   ]
 }

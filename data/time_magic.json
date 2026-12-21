@@ -70,8 +70,15 @@
       "limit": 5,
       "remaining": 0,
       "closed": false,
-      "restarts": 1,
-      "note_zh": "正式时间魔法5/5用尽（used5/remaining0）；Turn1/2/3/Turn4两次死亡回档用尽后，按用户授权从第16章Turn1起点重开新线ch16-restart-01（正式不重置）。"
+      "restarts": 8,
+      "note_zh": "历史正式时间魔法5/5用尽（used5、全局23，作为历史记录保留）；用户授权章首重试，并按2026-12-21新指示：每次章首重试刷新可用次数为5。当前第9次尝试ch16-restart-08（Turn13起点）：当前尝试可用5次（已用0/剩余5）；前8次章首重试亦各记5次可用额度（均未用）。",
+      "current_attempt_time_magic": {
+        "timeline_id": "ch16-restart-08",
+        "limit": 5,
+        "used": 0,
+        "remaining": 5,
+        "note_zh": "按用户2026-12-21指示，章首重试刷新可用次数为5；历史used5/formal_total23保留。"
+      }
     }
   ],
   "formal_events": [
@@ -585,6 +592,40 @@
       "evidence": [
         "saves/states/ch15_291_t13_restart6.sav",
         "reports/ch15_guide.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "loss-ch16-restart8-serra",
+      "chapter_id": "ch16",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "cause_zh": "第16章ch16-restart-08（第9次章首尝试）Turn9敌阶段，Serra在(13,26) HP8被Ironbow dmg10→HP0阵亡（flags0x05；“Ooh! Why me? This is SO annoying!”）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "用户2026-12-21授权：“第9次章首尝试，依旧失败就接受必要牺牲。”故作为当前线ch16-restart-08的永久损失继续，不重开、不作废。",
+      "evidence": [
+        "saves/states/ch16_136_t10_restart08.sav",
+        "saves/states/ch16_138_t11_restart08.sav",
+        "saves/states/ch16_142_t13_restart08.sav"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "loss-ch16-restart8-dorcas",
+      "chapter_id": "ch16",
+      "turn": 10,
+      "phase": "enemy_phase",
+      "character_id": "dorcas",
+      "cause_zh": "第16章ch16-restart-08 Turn10敌阶段，Dorcas在(8,27) HP14被Ironbow等集火HP14→0阵亡（flags0x05；死亡对白“I'm sorry, Natalie... I swore I'd help you...and now, I've broken my oath.”）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "用户2026-12-21授权：“第9次章首尝试，依旧失败就接受必要牺牲。”故作为当前线ch16-restart-08的永久损失继续，不重开、不作废。",
+      "evidence": [
+        "saves/states/ch16_136_t10_restart08.sav",
+        "saves/states/ch16_138_t11_restart08.sav",
+        "saves/states/ch16_142_t13_restart08.sav"
       ],
       "confidence": "high"
     }
@@ -1300,7 +1341,7 @@
       "later_note_zh": "正式5/5用尽后按用户授权第7次从第16章Turn1重开ch16-restart-08；该损失作废，不计当前线永久损失。"
     }
   ],
-  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。 第16章追加：ch16-restart-05 Turn9 Eliwood阵亡GAME OVER后，按授权第6次从章首重开ch16-restart-07（正式5/5不重置，全局23）。 第16章追加：ch16-restart-07 Turn9 Serra阵亡后，按授权第7次从章首重开ch16-restart-08（正式5/5不重置，全局23）。",
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。 第16章追加：ch16-restart-05 Turn9 Eliwood阵亡GAME OVER后，按授权第6次从章首重开ch16-restart-07（正式5/5不重置，全局23）。 第16章追加：ch16-restart-07 Turn9 Serra阵亡后，按授权第7次从章首重开ch16-restart-08（正式5/5不重置，全局23）。 用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。",
   "chapter_restarts": [
     {
       "id": "restart-ch15-01",
@@ -1560,7 +1601,13 @@
         "saves/states/ch16_011_t4_restart6.sav",
         "screenshots/observations/ch16_t5_dialogue@4x.png"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "time_magic_refill": {
+        "limit": 5,
+        "used": 0,
+        "remaining": 5,
+        "policy_zh": "用户2026-12-21：每次从章首重试时更新时间魔法可用次数；本重试恢复5次可用。"
+      }
     },
     {
       "id": "restart-ch16-02",
@@ -1589,7 +1636,13 @@
         "saves/states/ch16_016_t1_restart01.sav",
         "saves/states/ch16_022_t4_restart01.sav"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "time_magic_refill": {
+        "limit": 5,
+        "used": 0,
+        "remaining": 5,
+        "policy_zh": "用户2026-12-21：每次从章首重试时更新时间魔法可用次数；本重试恢复5次可用。"
+      }
     },
     {
       "id": "restart-ch16-03",
@@ -1628,7 +1681,13 @@
         "saves/states/ch16_040_t9_restart02.sav",
         "saves/states/ch16_041_t9_restart02_mid.sav"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "time_magic_refill": {
+        "limit": 5,
+        "used": 0,
+        "remaining": 5,
+        "policy_zh": "用户2026-12-21：每次从章首重试时更新时间魔法可用次数；本重试恢复5次可用。"
+      }
     },
     {
       "id": "restart-ch16-04",
@@ -1657,7 +1716,13 @@
         "saves/states/ch16_058_t8_restart03.sav",
         "saves/states/ch16_059_t8_restart03_mid.sav"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "time_magic_refill": {
+        "limit": 5,
+        "used": 0,
+        "remaining": 5,
+        "policy_zh": "用户2026-12-21：每次从章首重试时更新时间魔法可用次数；本重试恢复5次可用。"
+      }
     },
     {
       "id": "restart-ch16-05",
@@ -1693,7 +1758,13 @@
         "saves/states/ch16_076_t9_restart04.sav",
         "saves/states/ch16_077_t9_restart04_mid.sav"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "time_magic_refill": {
+        "limit": 5,
+        "used": 0,
+        "remaining": 5,
+        "policy_zh": "用户2026-12-21：每次从章首重试时更新时间魔法可用次数；本重试恢复5次可用。"
+      }
     },
     {
       "id": "restart-ch16-06",
@@ -1730,7 +1801,13 @@
         "saves/states/ch16_095_t9_restart05_mid.sav",
         "saves/states/ch16_096_t10_restart05.sav"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "time_magic_refill": {
+        "limit": 5,
+        "used": 0,
+        "remaining": 5,
+        "policy_zh": "用户2026-12-21：每次从章首重试时更新时间魔法可用次数；本重试恢复5次可用。"
+      }
     },
     {
       "id": "restart-ch16-07",
@@ -1772,7 +1849,104 @@
         "saves/states/ch16_115_t9_restart07_mid.sav",
         "saves/states/ch16_116_t10_restart07.sav"
       ],
-      "confidence": "high"
+      "confidence": "high",
+      "time_magic_refill": {
+        "limit": 5,
+        "used": 0,
+        "remaining": 5,
+        "policy_zh": "用户2026-12-21：每次从章首重试时更新时间魔法可用次数；本重试恢复5次可用。"
+      }
     }
-  ]
+  ],
+  "retry_refill_policy_zh": "用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。",
+  "retry_refills": [
+    {
+      "id": "refill-ch16-restart-01",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-01",
+      "attempt_index": 2,
+      "granted": 5,
+      "used_in_attempt": 0,
+      "remaining": 5,
+      "note_zh": "章首重试恢复正式时间魔法可用额度5次；历史formal_total不因此重置。"
+    },
+    {
+      "id": "refill-ch16-restart-02",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-02",
+      "attempt_index": 3,
+      "granted": 5,
+      "used_in_attempt": 0,
+      "remaining": 5,
+      "note_zh": "章首重试恢复正式时间魔法可用额度5次；历史formal_total不因此重置。"
+    },
+    {
+      "id": "refill-ch16-restart-03",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-03",
+      "attempt_index": 4,
+      "granted": 5,
+      "used_in_attempt": 0,
+      "remaining": 5,
+      "note_zh": "章首重试恢复正式时间魔法可用额度5次；历史formal_total不因此重置。"
+    },
+    {
+      "id": "refill-ch16-restart-04",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-04",
+      "attempt_index": 5,
+      "granted": 5,
+      "used_in_attempt": 0,
+      "remaining": 5,
+      "note_zh": "章首重试恢复正式时间魔法可用额度5次；历史formal_total不因此重置。"
+    },
+    {
+      "id": "refill-ch16-restart-05",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-05",
+      "attempt_index": 6,
+      "granted": 5,
+      "used_in_attempt": 0,
+      "remaining": 5,
+      "note_zh": "章首重试恢复正式时间魔法可用额度5次；历史formal_total不因此重置。"
+    },
+    {
+      "id": "refill-ch16-restart-06",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-06",
+      "attempt_index": 7,
+      "granted": 5,
+      "used_in_attempt": 0,
+      "remaining": 5,
+      "note_zh": "章首重试恢复正式时间魔法可用额度5次；历史formal_total不因此重置。"
+    },
+    {
+      "id": "refill-ch16-restart-07",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-07",
+      "attempt_index": 8,
+      "granted": 5,
+      "used_in_attempt": 0,
+      "remaining": 5,
+      "note_zh": "章首重试恢复正式时间魔法可用额度5次；历史formal_total不因此重置。"
+    },
+    {
+      "id": "refill-ch16-restart-08",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-08",
+      "attempt_index": 9,
+      "granted": 5,
+      "used_in_attempt": 0,
+      "remaining": 5,
+      "note_zh": "章首重试恢复正式时间魔法可用额度5次；历史formal_total不因此重置。"
+    }
+  ],
+  "current_attempt_time_magic": {
+    "chapter_id": "ch16",
+    "timeline_id": "ch16-restart-08",
+    "limit": 5,
+    "used": 0,
+    "remaining": 5,
+    "policy_zh": "用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。"
+  }
 }
