@@ -661,6 +661,23 @@
       ],
       "confidence": "high",
       "timeline_id": "ch16-restart-09"
+    },
+    {
+      "id": "loss-ch16-restart9-matthew",
+      "chapter_id": "ch16",
+      "turn": 45,
+      "phase": "enemy_phase",
+      "character_id": "matthew",
+      "cause_zh": "ch16-restart-09 Turn45敌方阶段：Matthew(10,18)HP3/18被红13(6,21→? Ironbow, 终位8,18 HP19)射杀（HP0 flags05；对白“Leila....”；EXP71）。此前Turn45前无时间魔法剩余（5/5用尽），按用户必要牺牲授权接受。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "Matthew为蓝方盗贼，HP3长期在10,18；红13 Ironbow从6,21→8,18(?)射杀；当前线永久损失：Serra、Dorcas、Rebecca、Lowen、Matthew（5人）。",
+      "evidence": [
+        "saves/states/ch16_274_t45_restart09.sav",
+        "saves/states/ch16_276_t46_restart09.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-09"
     }
   ],
   "ordinary_undo": {

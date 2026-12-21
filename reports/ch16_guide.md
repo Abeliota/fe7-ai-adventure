@@ -123,3 +123,15 @@
 - **重做Turn39**：全队原地不动，End→无人被攻击，进入**Turn40起点ch16_264_t40_restart09.sav**：蓝7（Eliwood1,14 HP8；Hector1,12 HP11；Oswin1,13 HP29；Guy1,11 HP11；Marcus13,11 HP14；Bartre11,19 HP9；Matthew10,18 HP3；Lowen/Rebecca/Serra/Dorcas亡）；红11（红7 3,9 HP18 Flux；红11 3,8 HP17 Flux；红8 9,5 HP18；红2 3,17 HP17；Boss14,1 HP29；红14 14,5 HP20；红16 14,4 HP19；红15 15,2 HP19等）。
 - **Turn40**：无时间魔法可用；x1列单行道：Guy1,11→Hector1,12→Oswin1,13→Eliwood1,14；Oswin Thunder需站3,11打3,9红7（dist2），但Guy/Hector挡路，需谨慎换位/绕行；务必按“敌方移动+射程”算安全位，不能再丢Hector/Eliwood。
 
+## 11. Turn40-47：Guy HP1反复幸存；Oswin不能用Thunder；Bartre被红13打至HP3；Matthew阵亡（永久损失第5人）；Turn47起点ch16_278（蓝6红11，时间魔法0）
+
+- **关键纠正**：Oswin虽携带Thunder35，但到3,11面对红7(3,9)时**菜单没有Attack**——Oswin（重甲）**不能使用魔法**，Thunder是不可用物品。此前把Oswin当Thunder法师的计划无效！Hector只有Wolf Beil13+Vulnerary（可自疗）；Bartre有Iron axe32+Hand axe12（唯一可用远程）。
+- **Turn40-41**：Guy1,11→2,11；Hector1,12→1,11；Oswin1,13→1,12；Hector→1,10；Guy→3,11作诱饵。End：红7 Flux打Guy HP11→1（幸存）。
+- **Turn42**：Guy3,11→4,11(HP1)；Oswin1,12→3,11（无Attack）。End：红7攻Guy HP1仍未死(EXP76)；红11攻Oswin HP29→24；红7→4,9、红11→3,9。
+- **Turn43**：Eliwood1,14→2,11（安全，x1列腾空）；End：Guy HP1幸存(EXP77)、Oswin→19(EXP43)。
+- **Turn44**：Bartre误按Down从11,19→8,21（原意8,17），Wait；End：Guy HP1幸存(EXP78)、Oswin→14(EXP44)；红13 Ironbow射Bartre HP9→3。
+- **Turn45**：Bartre8,21→11,19(HP3)；End：红13射杀**Matthew(10,18 HP3→0，对白“Leila....”)**；Oswin→9(EXP45)；Guy HP1(EXP79)。
+- **Turn46**：Eliwood2,11→1,11；Oswin3,11→2,11(HP9)；Bartre11,19→12,22(HP3，距红13 8格安全)；End：Guy HP1又幸存(EXP80)。
+- **Turn47起点ch16_278_t47_restart09.sav**：蓝6：Eliwood1,11 HP8；Hector1,10 HP11；Oswin2,11 HP9；Guy4,11 HP1；Marcus13,11 HP14；Bartre12,22 HP3；**Matthew、Lowen、Rebecca、Serra、Dorcas阵亡**。红11：Boss14,1 HP29；红2 3,17 HP17；红3 3,2 HP20；红7 4,9 HP18 Flux；红8 9,5 HP18；红10 1,23 HP16；红11 3,9 HP17 Flux；红13 8,18 HP19 Ironbow；红14 14,5 HP20；红15 15,2 HP19；红16 14,4 HP19。
+- **Turn47注意**：Guy4,11 HP1在红7射程2内；x1列1,11 Eliwood、2,11 Oswin、3,11空、4,11 Guy；Hector1,10 HP11可用Vulnerary自疗；Bartre12,22 HP3需再调向x1（红13 8,18 Ironbow威胁大）；时间魔法已5/5用尽。
+
