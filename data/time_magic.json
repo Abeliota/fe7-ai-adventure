@@ -594,6 +594,23 @@
         "reports/ch15_guide.md"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "loss-ch16-restart10-guy",
+      "chapter_id": "ch16",
+      "turn": 7,
+      "phase": "enemy_phase",
+      "character_id": "guy",
+      "cause_zh": "restart-10 Turn7敌方阶段：Guy(12,22)HP21（刚用Vulnerary从11→21；Killing edge已损坏/用尽，无武器，仅Vulnerary×2）被红21(11,19→12,21 HP19 Ironlance)打HP21→13，随后红6(11,20→12,20 HP9 Ironbow)与红9(12,17→11,21 HP21 Ironbow?)射击，HP→0阵亡（对白“I will be...the best swordsman in all of Sacae...”）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "Guy的Killing edge在Turn6攻击红6后损坏（Turn7物品栏仅Vulnerary×2、菜单无Attack）。Turn7曾考虑撤回，Guy移到12,22并用Vulnerary HP11→21，仍被3个敌人集火阵亡；用户授权“接受必要蓝方阵亡”，未用时间魔法回档，接受此损失。当前线永久损失：Guy（1人）。",
+      "evidence": [
+        "saves/states/ch16_298_t7_restart10_redo.sav",
+        "saves/states/ch16_300_t8_restart10.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-10"
     }
   ],
   "ordinary_undo": {
