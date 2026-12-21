@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-22T060829-ch17t5",
-  "updated_at": "2026-12-22T06:16:00+08:00",
-  "observed_at": "2026-12-22T06:08:29+08:00",
+  "id": "state-2026-12-22T064234-ch17t6",
+  "updated_at": "2026-12-22T06:42:34+08:00",
+  "observed_at": "2026-12-22T06:42:34+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第17章 Pirate Ship Turn5（Survive 5/11；Hector11,4 HP1极危；Eliwood10,1 HP8；Oswin8,5 HP25/36；Lyn8,4 HP25；红15）",
+  "status_label": "游玩中 · 第17章 Pirate Ship Turn6（Survive 6/11；Eliwood10,1 HP19满；Hector11,4 HP16；Oswin8,5 HP10；Lyn8,3 HP16；红13）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 5,
+  "turn": 6,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "Ch17 Turn5起点ch17_008_t5：Eliwood10,1 HP8/19；Hector11,4 HP1/26；Oswin8,5 HP25/36；Lyn8,4 HP25/25；Merlinus9,1 HP18；红15（0 1,17 28；1 7,7 18；2 11,5 3；3 1,9 18；4 9,6 21；5 1,13 19；6 13,6 20；7 11,6 19；8 1,10 18；9 10,5 18；11 11,7 18；12 9,5 3；13 8,7 19；14 8,6 3；15 10,6 19）。两次尝试（Hector退11,1救HP）分别导致Eliwood/ Hector被GAME OVER；已回载Turn5起点重试。",
-  "recovery_point": "saves/states/ch17_008_t5.sav",
+  "progress_zh": "Ch17新路线Turn6起点ch17_012_t6：从T2重打让Eliwood提前退10,2保HP19满；T3杀red8/red11；T4杀red3/red10；T5杀red14；T6全员存活：Eliwood10,1 HP19/19 Lv2 EXP36；Hector11,4 HP16/25 Lv8 EXP45（无武器/Purewater）；Oswin8,5 HP10/36 Lv17 EXP97；Lyn8,3 HP16/25 Lv11 EXP43；Merlinus9,1 HP18。红13（0 1,17 28；1 7,7 18；2 5,10 19；3 6,10 18；4 10,5 21；5 1,13 19；6 9,5 2；7 9,6 19；9 8,7 18；12 11,5 22；13 10,6 19；15 9,7 19；16 11,6 18）。",
+  "recovery_point": "saves/states/ch17_012_t6.sav",
   "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
-  "previous_stable_checkpoint": "saves/states/ch17_007_t4.sav",
+  "previous_stable_checkpoint": "saves/states/ch17_011_t5.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,7 +24,7 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 2,
-      "hp": 8,
+      "hp": 19,
       "max_hp": 19,
       "exp": 36,
       "pos": [
@@ -32,29 +32,29 @@
         1
       ],
       "acted": false,
-      "status": "wounded"
+      "status": "free"
     },
     {
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 8,
-      "hp": 1,
-      "max_hp": 26,
-      "exp": 41,
+      "hp": 16,
+      "max_hp": 25,
+      "exp": 45,
       "pos": [
         11,
         4
       ],
       "acted": false,
-      "status": "critical"
+      "status": "wounded"
     },
     {
       "character_id": "oswin",
       "name_zh": "奥森",
       "level": 17,
-      "hp": 25,
+      "hp": 10,
       "max_hp": 36,
-      "exp": 78,
+      "exp": 97,
       "pos": [
         8,
         5
@@ -66,18 +66,18 @@
       "character_id": "lyn",
       "name_zh": "琳",
       "level": 11,
-      "hp": 25,
+      "hp": 16,
       "max_hp": 25,
-      "exp": 40,
+      "exp": 43,
       "pos": [
         8,
-        4
+        3
       ],
       "acted": false,
-      "status": "free"
+      "status": "wounded"
     }
   ],
-  "enemies_remaining": 15,
+  "enemies_remaining": 13,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -100,18 +100,18 @@
       18
     ],
     [
-      11,
       5,
-      3
+      10,
+      19
     ],
     [
-      1,
-      9,
+      6,
+      10,
       18
     ],
     [
-      9,
-      6,
+      10,
+      5,
       21
     ],
     [
@@ -120,56 +120,47 @@
       19
     ],
     [
-      13,
-      6,
-      20
-    ],
-    [
-      11,
-      6,
-      19
-    ],
-    [
-      1,
-      10,
-      18
-    ],
-    [
-      10,
+      9,
       5,
-      18
-    ],
-    [
-      11,
-      7,
-      18
+      2
     ],
     [
       9,
-      5,
-      3
-    ],
-    [
-      8,
-      7,
+      6,
       19
     ],
     [
       8,
-      6,
-      3
+      7,
+      18
+    ],
+    [
+      11,
+      5,
+      22
     ],
     [
       10,
       6,
       19
+    ],
+    [
+      9,
+      7,
+      19
+    ],
+    [
+      11,
+      6,
+      18
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Turn5瓶颈：Hector HP1仅Purewater无武器；Turn5 EP Steelbow来自red4(9,6 HP21)，它会移到11,3射杀11,1的Hector；red2(11,5 HP3)为Longsword。",
-    "Hector可退11,1但仍被Steelbow射杀；11,0/12,1/13,1不可达；Lyn/ Oswin无法解围；需从Turn4重排（如设法处理red4 Steelbow或让Hector不落单/不让HP掉到1）。",
-    "Turn4方案线索：先Oswin Down切换目标杀red2 8,6 HP3(Longsword)已成功；red4 9,6 HP21(Steelbow)无法直接触及。",
-    "回载ch17_008_t5；尚未commit本轮研究。"
+    "Ch17 Turn6（Survive 6/11）：Eliwood10,1 HP19满；Hector11,4 HP16/25（无武器）；Oswin8,5 HP10/36；Lyn8,3 HP16/25；Merlinus9,1 HP18；红13。",
+    "近敌：red6 9,5 HP2；red7 9,6 HP19；red9 8,7 HP18；red15 9,7 HP19；red4 10,5 HP21(Steelbow)；red12 11,5 HP22；red13 10,6 HP19；red16 11,6 HP18；red1 7,7 HP18；red2/3 5,10/6,10；red5 1,13；red0 1,17 28。",
+    "优先：Oswin或Eliwood收red6 9,5 HP2；低HP的Oswin(10)/Hector(16)/Lyn(16)需谨慎；看能否让Eliwood(满HP19)承担输出/击杀Steelbow red4(10,5 HP21)。",
+    "曾有方案：T5 Lyn9,5击杀Steelbow red4后得Redgem但被围杀→GAME OVER；已回载。",
+    "尚未commit本轮T6状态（即将commit）。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -182,13 +173,11 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Turn5起点ch17_008_t5：Eliwood10,1 HP8；Hector11,4 HP1（仅Purewater x3，无武器）；Oswin8,5 HP25；Lyn8,4 HP25；红15。",
-    "Turn4目标切换：Down可在Iron sword(red10 9,5 HP4)与Longsword(red2 8,6 HP3)间切换；red2是Longsword剑士；red4(9,6 HP21)是Steelbow弓手（Turn5 EP上移11,3射杀Hector11,1）。",
-    "Hector Turn5从11,4仅能退到11,1；11,0/12,1/13,1均不可达（移动尝试失败）。11,1仍在red4 Steelbow威胁内。"
+    "Ch17 Turn6新路线ch17_012_t6：Eliwood10,1 HP19满；Hector11,4 HP16；Oswin8,5 HP10；Lyn8,3 HP16；红13；全员存活到Turn6。"
   ],
-  "recovery_point_sha256": "a355764fb4bdaec33b052b716d3bb76f54bf8a5b61561496a0da589cdc80c0c8",
-  "enemy_scanned_count": 15,
-  "enemy_inferred_remaining": 15,
+  "recovery_point_sha256": "626f21da62402715d15c5c1d722a2b68e5622976ed09cf1aeb934effed26e42c",
+  "enemy_scanned_count": 13,
+  "enemy_inferred_remaining": 13,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "restart-12 Turn1起点红25：Boss14,1 HP29；red1 2,11 HP22；red2 1,20 HP23；red3 3,2 HP20；red4 0,6 HP23；red5 11,21 HP19；red6 0,5 HP21；red7 14,14 HP22；red8 8,2 HP18；red9 15,15 HP21；red10 1,23 HP16；red11 3,15 HP21；red12 4,14 HP20；red13 5,21 HP19；red14 13,2 HP20；red15 15,2 HP19；red16 14,4 HP19；red17 10,22 HP22；red18 12,22 HP22；red19 7,1 HP23；red20 9,1 HP22；red21 1,5 HP19；red22 1,6 HP22；red23 8,1 HP22；red24 16,8 HP25。",
   "recovery_timeline_id": "ch16-restart-12",
