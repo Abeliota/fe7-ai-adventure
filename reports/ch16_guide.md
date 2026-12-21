@@ -74,3 +74,12 @@
 5. **Boss**：用2格射程消耗（Bartre Hand axe、Rebecca Iron bow、Marcus/Oswin Javelin若有、Hector Wolf Beil仅1格），最后由Hector/主力收尾；Eliwood必须活着到 (14,1) Seize。
 6. **时间魔法**：restart-09新尝试刷新5次可用；如关键角色阵亡可回档最近检查点；若真失败可按授权再评估是否章首重试。
 7. **资源**：Turn1–9尽量保留Eliwood Vulnerary（不要误触其他菜单）；若Serra存活，Turn3 Vulnerary后She无回复；Heal Turn4损坏。可考虑让Eliwood的Vulnerary留给Eliwood自保，或转给关键角色。
+
+## 5. 本线新增侦察（2026-12-21 Turn27起点，ch16-restart-09）
+
+- **L/R键可把光标跳到下一/上一名我方单位**（定位用；OCR常把Marcus识成Morcus，可按HP20/33或位置识别）。
+- 左侧楼梯x2–3,y13(Brace) → y11上层走廊；走廊y11从x2一直向东延伸到x16（实测x9–16,y11均Floor）。
+- 西侧“宝箱房”（x3–7,y7–9，内有宝箱、红5/6/7/11等）被墙包围：y10在x3/x6/x7/x8/x9?/x12/x13/x15/x16多为墙；入口/出口主要在x9–11,y9–8（实测9,8/9,9/10,9/11,9 Floor；9,6/10,6/11,6墙；8,7/8,9墙）以及房间内的Stairs(3,8/3,9/5,8等)。**不要贸然让Eliwood进6,11**：红5(3,9,Flux,HP7)可移动到6,9用Flux打6,11(dmg12)。
+- **东侧新通路（重要）**：y11走廊向东到**14,11**；**x14,y10为Floor**（x12,10/x13,10/x15,10/x16,10为Wall）；从14,10向上可探到14,9/14,8/14,7/14,6?/14,5 Floor；14,4为红16(HP19)，14,3/13,3 Floor；13,2为红14(HP20)，15,2红15(HP19)，14,1 Boss Bernard HP29；15,4/14,5/15,5/16,5/16,8/16,9(Lucius)等也有通路。东侧路线可绕开红5/6/7/11/8的正面堵口，直达王座区（需处理红16/红14/红15/Boss等）。
+- 当前Turn27起点：Eliwood2,11；Marcus9,7 HP20 EXP88；Hector4,14；Lowen8,15携Rebecca；Guy7,15 HP11；Oswin10,16；Matthew10,18 HP3；Bartre11,19 HP9；红13。下一步优先走东侧14,11→14,10→北侧路线；Lowen可携带Rebecca到东侧后Drop，用Iron bow打Boss（2格射程）；Hector需跟进作肉盾/收尾。
+

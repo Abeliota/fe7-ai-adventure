@@ -1,12 +1,12 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-21T13:02:27+08:00",
+  "generated_at": "2026-12-21T13:15:05+08:00",
   "current_recovery": "saves/states/ch16_232_t27_restart09_redo.sav",
   "summary": {
     "total_files": 1619,
     "total_bytes": 231870999,
-    "tracked_files": 1611,
-    "tracked_bytes": 230923978,
+    "tracked_files": 1619,
+    "tracked_bytes": 231870999,
     "unique_sha256": 1610,
     "duplicate_groups": 9,
     "duplicate_wasted_bytes": 753154,
@@ -15475,7 +15475,7 @@
       "timeline_id": "main",
       "purpose": "turn_start",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-21T12:47:52.249723+08:00"
     },
     {
@@ -15489,7 +15489,7 @@
       "timeline_id": "main",
       "purpose": "turn_start",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-21T12:48:45.958172+08:00"
     },
     {
@@ -15503,7 +15503,7 @@
       "timeline_id": "main",
       "purpose": "turn_start",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-21T12:51:42.614515+08:00"
     },
     {
@@ -15517,7 +15517,7 @@
       "timeline_id": "main",
       "purpose": "turn_start",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-21T12:52:07.628695+08:00"
     },
     {
@@ -15531,7 +15531,7 @@
       "timeline_id": "main",
       "purpose": "turn_start",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-21T12:54:43.726336+08:00"
     },
     {
@@ -15545,7 +15545,7 @@
       "timeline_id": "main",
       "purpose": "turn_start",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-21T12:57:17.690685+08:00"
     },
     {
@@ -15559,7 +15559,7 @@
       "timeline_id": "main",
       "purpose": "turn_start",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-21T12:58:49.387280+08:00"
     },
     {
@@ -15573,7 +15573,7 @@
       "timeline_id": "ch16-restart-09",
       "purpose": "current_recovery",
       "status": "current",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-21T12:59:34.280530+08:00"
     },
     {

@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-21T130226-ch16restart09t27",
-  "updated_at": "2026-12-21T13:02:26+08:00",
-  "observed_at": "2026-12-21T13:02:26+08:00",
+  "updated_at": "2026-12-21T13:15:04+08:00",
+  "observed_at": "2026-12-21T13:15:04+08:00",
   "mode": "paused",
   "status_label": "游玩中 · 第16章 ch16-restart-09 Turn27起点（本尝试时间魔法已用3/5剩2）——蓝9（Eliwood2,11 HP8成功上楼；Marcus9,7 HP20 EXP88；Hector4,14 HP22；Lowen8,15携Rebecca；Guy7,15 HP11；Oswin10,16；Matthew10,18 HP3；Bartre11,19 HP9；Serra/Dorcas亡）；红13（Boss14,1 HP29；红2 2,17 Steelbow HP23；红5 3,9 HP7 Flux；红6 7,7 HP18 Javelin；红7 6,7 HP18；红8 9,5 HP18；红11 7,8 HP17 Flux）；绿仅Lucius",
   "is_live": false,
@@ -254,6 +254,7 @@
     ]
   ],
   "next_actions_zh": [
+    "【Turn27侦察补充】y11走廊向东到x14,11→x14,10(Floor开口)→向北14,9/14,8/14,7/14,5；再14,4红16(HP19)/13,2红14(HP20)/15,2红15(HP19)/14,1 Boss等。东侧路线可绕开红5(3,9 Flux)/红6/7/11/8堵口。建议Turn27：Lowen携Rebecca沿走廊东进（如到12,11/13,11），Hector/其他跟上，Eliwood可先留在2,11；待接近后Drop Rebecca用Iron bow(2格射程)打Boss，Hector Wolf Beil收尾。",
     "当前实时为Turn27起点ch16_232_redo（蓝9全未动；本尝试时间魔法已用3/5、剩余2）。Eliwood(2,11) HP8安全；Marcus(9,7) HP20 EXP88；Hector(4,14) HP22；Lowen(8,15)携Rebecca17；Guy(7,15) HP11；Oswin(10,16) HP32；Matthew(10,18) HP3；Bartre(11,19) HP9。",
     "**红5 (3,9) HP7 Flux 是关键**：它曾从3,9→6,9用Flux杀Eliwood；同时3,9是楼梯（疑似上王座的楼梯）。需先处理红5或避开它；Eliwood暂留2,11（红5路径到不了）；不要再去6,11直到红5死。",
     "红6(7,7) HP18 Javelin、红7(6,7) HP18、红11(7,8) HP17 Flux、红8(9,5) HP18在7-9一带抱团；Marcus(9,7)尝试到8,7/8,8/9,6均不可达（可能墙/无路）。可探测用Rebecca弓/Bartre Hand axe（需Lowen先Drop Rebecca或移动）或绕路；也许从x3,y8-9楼梯或另侧楼梯进入王座区。",
@@ -271,6 +272,7 @@
     "reports/ch16_guide.md"
   ],
   "notes": [
+    "2026-12-21 13:15–13:30：Turn27起点侦察（未行动）：发现y11走廊东延至x16；x14,y10为开口，从14,10可上到14,5并直达王座区（14,4红16、13,2红14、15,2红15、14,1 Boss）；东侧新路线绕开西侧红5/6/7/11/8堵口。L/R键跳光标。",
     "2026-12-21 13:05–13:20：ch16-restart-09 Turn24-27：L键定位后Eliwood→2,14→2,11上楼；Hector→4,14；红4被Marcus反杀；Turn26 Eliwood6,11被红5 Flux杀→GAME OVER→用第3次时间魔法rtm-ch16-09-03回Turn26起点重做，Eliwood留2,11、Marcus→9,7；红6/7/11攻Marcus HP23→20 EXP88；Turn27起点ch16_232_redo蓝9红13；时间魔法已用3/5剩2；当前线永久损失Serra/Dorcas。",
     "2026-12-21 13:05–13:35：ch16-restart-09 Turn21-24：Oswin在10,16诱敌并反击击杀红12重甲（EXP19→40）；Turn22-23 Eliwood→10,15→5,15；Marcus→2,15→2,11上楼；Turn24 Marcus1,11 Silver lance杀1,10红22（EXP83；红14）；Eliwood5,15→2,13两次不可达；误触Unit List已B退出；保存Turn24中盘ch16_223；时间魔法2/5剩3；当前线永久损失Serra/Dorcas。",
     "2026-12-21 12:25–13:00：ch16-restart-09 Turn19-21：撤离避红12重甲；Guy HP23→11 EXP74；Turn20 Guy→10,17、Hector→11,17、Marcus→2,15；Turn21 Marcus→1,15换Silver lance击杀1,14红1 HP22（EXP71；红16）；保存Turn21中盘ch16_215（Marcus已动其余未动）；红2 2,17 Steelbow HP23、红12 7,14 HP20重甲；时间魔法已用2/5剩3；当前线永久损失Serra/Dorcas。",
@@ -431,5 +433,6 @@
       "rtm-ch16-09-02",
       "rtm-ch16-09-03"
     ]
-  }
+  },
+  "recon_zh": "Turn27起点侦察（未行动）：y11走廊从x2向东延伸到x16均Floor；东侧**x14,y10为Floor开口**（x12/13/15/16,y10多为Wall）；从14,10向上可到14,9/14,8/14,7/14,5等；14,4红16 HP19；13,2红14 HP20；15,2红15 HP19；14,1 Boss HP29；16,8/16,9(Lucius)等通路。西侧宝箱房红5(3,9 Flux HP7)、红6(7,7 HP18)、红7(6,7 HP18)、红11(7,8 Flux HP17)、红8(9,5 HP18)拥堵；Eliwood切不可在红5存活时停6,11（Flux dmg12）。下一步走东侧路线绕开。"
 }
