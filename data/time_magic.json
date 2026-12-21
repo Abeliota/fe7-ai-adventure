@@ -762,6 +762,22 @@
         "saves/states/ch16x_014_t13.sav"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "loss-ch16x-rebecca",
+      "chapter_id": "ch16",
+      "turn": 14,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "timeline_id": "ch16-restart-13",
+      "cause_zh": "16x Turn14敌方阶段：Rebecca(19,9)HP17被Killerbow击杀HP0（“Forgive me... Brother...”）；永久损失。",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16x_016_t15.sav",
+        "saves/states/ch16x_021_t19.sav"
+      ],
+      "confidence": "high"
     }
   ],
   "ordinary_undo": {

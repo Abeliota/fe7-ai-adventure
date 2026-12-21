@@ -588,7 +588,8 @@
       "lowen",
       "kent",
       "wil",
-      "sain"
+      "sain",
+      "rebecca"
     ],
     "formal_time_magic_used": 5,
     "formal_time_magic_limit": 5,
@@ -602,7 +603,7 @@
     "biggest_mistake": "此前多次Game Over/重开；Turn29曾让Eliwood在5,19 HP3被red2 Steelbow击杀；紧急回Turn29重试后改让Eliwood留10,15再沿y15/x1路线推进才成功。",
     "luckiest": "Turn29 Oswin HP8对Boss HP10的攻击命中并先手击杀（命中79%，否则会被Boss反击10伤害击杀）；Eliwood多次被打到HP1/HP3仍存活并升级。",
     "next_chapter": "ch16x",
-    "notes": "2026-12-22 凌晨通关：Turn38 Eliwood(14,4)→(14,1) Seize成功！蓝方存活5：Eliwood Lv2 HP4、Lowen Lv12 HP21（携Caelin53 HP10）、Rebecca Lv2 HP2、Hector Lv6 HP1、Oswin Lv16 HP8/35；永久损失Dorcas/Matthew/Marcus/Bartre/Serra/Guy。Caelin士兵53与Lucius存活，解锁并进入16x The Port of Badon。 【16x】Lowen在16x Turn4敌阶段阵亡（HP10被海盗围攻；永久损失）。 【16x】Kent在Turn9敌阶段HP9被海盗Hammer击杀（永久损失）。 【16x】Turn11曾因Hector HP5被Killer bow击杀GAME OVER，回Turn11起点重试并撤Hector到21,10；随后Wil、Sain先后阵亡。",
+    "notes": "2026-12-22 凌晨通关：Turn38 Eliwood(14,4)→(14,1) Seize成功！蓝方存活5：Eliwood Lv2 HP4、Lowen Lv12 HP21（携Caelin53 HP10）、Rebecca Lv2 HP2、Hector Lv6 HP1、Oswin Lv16 HP8/35；永久损失Dorcas/Matthew/Marcus/Bartre/Serra/Guy。Caelin士兵53与Lucius存活，解锁并进入16x The Port of Badon。 【16x】Lowen在16x Turn4敌阶段阵亡（HP10被海盗围攻；永久损失）。 【16x】Kent在Turn9敌阶段HP9被海盗Hammer击杀（永久损失）。 【16x】Turn11曾因Hector HP5被Killer bow击杀GAME OVER，回Turn11起点重试并撤Hector到21,10；随后Wil、Sain先后阵亡。 【16x】Turn14 Rebecca被Killerbow击杀、Merlinus阵亡；Turn16重试Lyn击杀red4（此前Turn17 Lyn阵亡GAME OVER已回档）。",
     "number": "16",
     "formal_time_magic_current_attempt": {
       "timeline_id": "ch16-restart-13",
