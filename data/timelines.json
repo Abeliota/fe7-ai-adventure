@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-21T10:44:40+08:00",
+  "updated_at": "2026-12-21T10:49:14+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -627,13 +627,14 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_169_t1_restart09.sav",
       "started_at": "2026-12-21T10:44:40+08:00",
-      "latest_checkpoint": "saves/states/ch16_169_t1_restart09.sav",
-      "latest_turn": 1,
-      "turns": 1,
+      "latest_checkpoint": "saves/states/ch16_171_t2_restart09.sav",
+      "latest_turn": 2,
+      "turns": 2,
       "summary_zh": "第16章 Whereabouts Unknown 新尝试ch16-restart-09（第10次章首尝试）：按用户2026-12-21指示，先整理8次失败+第9次实战经验（reports/ch16_guide.md），查阅外部攻略（RPGClassics/IGN/FireEmblemWiki：初始8Knight+13Archer+1Fighter+1Shaman+Raven；Turn8-10西南Cavalry增援、Turn9-12西北Shaman增援、击败Boss停止；Caelin士兵Turn7解放，至少1名存活解锁16x；带2格射程；Boss用2格射程消耗/Hector Wolf Beil），然后重启第16章Turn1并刷新时间魔法可用次数为5/5。新线Turn1：蓝11全员初始存活（Eliwood11,25 HP18；Marcus8,26 HP33；Lowen10,26 HP31；Rebecca11,26 HP17；Bartre12,26 HP31；Hector14,26 HP22；Oswin7,27 HP32；Serra9,27 HP19；Guy11,27 HP23；Dorcas13,27 HP34；Matthew15,27 HP18）；红25（Boss Bernard14,1 HP29）；绿Lyn15,26+Lucius16,9+3 Caelin士兵（14,9；15,8；15,9）。当前线永久损失[]；时间魔法本尝试5/5可用（used0/remaining5）；历史全局23保留。计划：复用Turn1-8有效路线；Turn9 Eliwood→14,27、Dorcas→10,27杀红21；Turn10起尽早向左路楼梯推进，Lowen/Rebecca远离3,11射程；保留Eliwood Vulnerary；用2格射程消耗Boss后Eliwood Seize。",
       "source": "实时游玩+用户2026-12-21指示+外部攻略（reports/ch16_guide.md）",
       "confidence": "high",
-      "losses": []
+      "losses": [],
+      "checkpoint": "saves/states/ch16_171_t2_restart09.sav"
     }
   ]
 }
