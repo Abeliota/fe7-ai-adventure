@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-22T042859-ch16xt10",
-  "updated_at": "2026-12-22T04:28:59+08:00",
-  "observed_at": "2026-12-22T04:28:59+08:00",
+  "id": "state-2026-12-22T043712-ch16xt13",
+  "updated_at": "2026-12-22T04:37:12+08:00",
+  "observed_at": "2026-12-22T04:37:12+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第16x Turn10（Eliwood19,3 HP11；Hector19,7 HP17；Sain19,8 HP5；red10；Kent已阵亡；目标ReachFargus）",
+  "status_label": "游玩中 · 第16x Turn13（Eliwood17,0 HP11；Hector21,10 HP5；Rebecca19,9 HP17；Oswin/Lyn满血；Wil/Sain已阵亡；红10；目标ReachFargus）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 10,
+  "turn": 13,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "16x Turn10起点ch16x_011_t10：Turn8-9击杀red3、red6（Wil射+Kent补刀）；Eliwood19,5→19,4→19,3（北侧）；敌阶段Kent17,7 HP9被Hammer击杀（永久损失）；Hector HP21→17；red4→17,7 HP23；red8→16,7 HP28。Turn10：Eliwood19,3 HP11/19；Rebecca19,9 HP17/18；Hector19,7 HP17/25；Oswin22,10 HP35；Lyn22,8 HP24；Sain19,8 HP5；Wil18,7 HP23/24；Merlinus21,13 HP18；红10（2,8 HP58；5,11 34；17,7 23；16,7 28；11,13 27；12,14 26；8,13 34；9,14 27；7,14 17；8,14 28）。",
-  "recovery_point": "saves/states/ch16x_011_t10.sav",
+  "progress_zh": "16x Turn13起点ch16x_014_t13：Eliwood17,0 HP11沿北侧向西；Hector21,10 HP5存活（曾Turn11 HP5被Killer bow击杀GAME OVER，回Turn11起点重试后撤至21,10）；Wil、Sain先后阵亡；Rebecca19,9 HP17/18；Oswin22,10 HP35；Lyn22,8 HP24；Merlinus21,13 HP18；红10（2,8 HP58；5,11 34；18,7 23；19,7 28；11,13 27；12,14 26；8,13 34；9,14 27；7,14 17；8,14 28）。",
+  "recovery_point": "saves/states/ch16x_014_t13.sav",
   "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
-  "previous_stable_checkpoint": "saves/states/ch16x_008_t7.sav",
+  "previous_stable_checkpoint": "saves/states/ch16x_012_t11.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,8 +28,8 @@
       "max_hp": 19,
       "exp": 25,
       "pos": [
-        19,
-        3
+        17,
+        0
       ],
       "acted": false,
       "status": "free"
@@ -52,12 +52,12 @@
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 7,
-      "hp": 17,
+      "hp": 5,
       "max_hp": 25,
       "exp": 23,
       "pos": [
-        19,
-        7
+        21,
+        10
       ],
       "acted": false,
       "status": "free"
@@ -89,34 +89,6 @@
       ],
       "acted": false,
       "status": "free"
-    },
-    {
-      "character_id": "sain",
-      "name_zh": "赛因",
-      "level": 8,
-      "hp": 5,
-      "max_hp": 23,
-      "exp": 0,
-      "pos": [
-        19,
-        8
-      ],
-      "acted": false,
-      "status": "free"
-    },
-    {
-      "character_id": "wil",
-      "name_zh": "威尔",
-      "level": 6,
-      "hp": 23,
-      "max_hp": 24,
-      "exp": 0,
-      "pos": [
-        18,
-        7
-      ],
-      "acted": false,
-      "status": "free"
     }
   ],
   "enemies_remaining": 10,
@@ -142,12 +114,12 @@
       34
     ],
     [
-      17,
+      18,
       7,
       23
     ],
     [
-      16,
+      19,
       7,
       28
     ],
@@ -183,11 +155,12 @@
     ]
   ],
   "next_actions_zh": [
-    "16x Turn10：Eliwood19,3 HP11（北侧路径19,4→19,3，西进受阻待探）；Hector19,7 HP17；Wil18,7 HP23/24；Rebecca19,9 HP17；Sain19,8 HP5；Oswin22,10 HP35；Lyn22,8 HP24；Merlinus21,13 HP18。",
-    "前线：red4 17,7 HP23；red8 16,7 HP28；后red1 5,11 HP34；Black Fang 8,13/9,14/7,14/8,14；Fargus? 2,8 HP58勿攻击。",
-    "优先：Wil射/Hector近战处理red4/red8；Sain HP5后撤；Eliwood寻找西进路线（y3/y4上方疑似被房屋阻挡，需继续探Up/绕行）；红方仅10。",
-    "Kent阵亡：永久损失新增kent；Lowen之前已阵亡。",
-    "尚未commit本轮Turn10状态。"
+    "16x Turn13：Eliwood17,0 HP11（北侧森林向西；18,0→17,0可行，但Left5曾失败，疑似16,0或15,0阻挡；需探Left1→16,0或Down绕行）。",
+    "Hector21,10 HP5（已撤离Killer bow射程）；Rebecca19,9 HP17；Oswin22,10 HP35；Lyn22,8 HP24；Merlinus21,13 HP18。",
+    "红10：red4 18,7 HP23；red8 19,7 HP28 已贴近Rebecca/Hector/Oswin；red1 5,11 HP34；Black Fang 8,13/9,14/7,14/8,14。",
+    "优先让Eliwood尽快沿北侧/绕行接近Fargus(2,8 HP58勿攻击)；其余单位保命/牵制，勿再让Hector死。",
+    "本轮已回档Turn11一次（救Hector）；永久损失新增wil、sain。",
+    "尚未commit本轮Turn13状态。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -200,9 +173,9 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "16x Turn10起点ch16x_011_t10：Kent阵亡；red10；Eliwood19,3 HP11；Hector19,7 HP17；Sain19,8 HP5；Wil18,7 HP23/24。"
+    "16x Turn13起点ch16x_014_t13：Eliwood17,0 HP11；Hector21,10 HP5；Rebecca19,9 HP17；红10；Wil/Sain阵亡；曾因Hector死GAME OVER回T11重试。"
   ],
-  "recovery_point_sha256": "5f42634ee9f052557f9e11c681a159485175eb385467ecb75011c8a75839fd96",
+  "recovery_point_sha256": "9bcb4ae791b5ce634287dd8a5e796d5603cbecb440d6ab92c3e27c93483dfb25",
   "enemy_scanned_count": 10,
   "enemy_inferred_remaining": 10,
   "enemy_hud_left_ocr": null,
@@ -219,7 +192,9 @@
     "serra",
     "guy",
     "lowen",
-    "kent"
+    "kent",
+    "wil",
+    "sain"
   ],
   "failed_attempt_permanent_losses": [],
   "restart_of": "ch16-restart-11",

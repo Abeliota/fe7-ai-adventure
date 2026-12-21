@@ -730,6 +730,38 @@
         "saves/states/ch16x_011_t10.sav"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "loss-ch16x-wil",
+      "chapter_id": "ch16",
+      "turn": 11,
+      "phase": "enemy_phase",
+      "character_id": "wil",
+      "timeline_id": "ch16-restart-13",
+      "cause_zh": "16x Turn11重试敌阶段：Wil(18,7)HP23被海盗Killer bow/Iron bow击杀HP0（“That’s it. I’m finished..”）；永久损失。",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16x_012_t11.sav",
+        "saves/states/ch16x_014_t13.sav"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "loss-ch16x-sain",
+      "chapter_id": "ch16",
+      "turn": 12,
+      "phase": "enemy_phase",
+      "character_id": "sain",
+      "timeline_id": "ch16-restart-13",
+      "cause_zh": "16x Turn12敌阶段：Sain(19,8)HP5被Hammer/Killer bow击杀HP0（“Lady Lyndis.. I..wa...ohappy....”）；永久损失。",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16x_012_t11.sav",
+        "saves/states/ch16x_014_t13.sav"
+      ],
+      "confidence": "high"
     }
   ],
   "ordinary_undo": {
