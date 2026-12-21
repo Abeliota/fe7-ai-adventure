@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T06:56:46+08:00",
-  "observed_at": "2026-12-22T06:42:34+08:00",
+  "updated_at": "2026-12-22T07:13:30+08:00",
+  "observed_at": "2026-12-22T07:13:30+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第17章 Pirate Ship Turn6（Survive 6/11；Eliwood10,1 HP19满；Hector11,4 HP16；Oswin8,5 HP10；Lyn8,3 HP16；红13）",
+  "status_label": "游玩中 · 第17章 Pirate Ship Turn5最佳（Survive 5/11；Eliwood10,2 HP19；Hector11,4 HP22；Oswin8,5 HP22；Lyn8,4 HP25；红14）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 6,
+  "turn": 5,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "Ch17新路线Turn6起点ch17_012_t6：从T2重打让Eliwood提前退10,2保HP19满；T3杀red8/red11；T4杀red3/red10；T5杀red14；T6全员存活：Eliwood10,1 HP19/19 Lv2 EXP36；Hector11,4 HP16/25 Lv8 EXP45（无武器/Purewater）；Oswin8,5 HP10/36 Lv17 EXP97；Lyn8,3 HP16/25 Lv11 EXP43；Merlinus9,1 HP18。红13（0 1,17 28；1 7,7 18；2 5,10 19；3 6,10 18；4 10,5 21；5 1,13 19；6 9,5 2；7 9,6 19；9 8,7 18；12 11,5 22；13 10,6 19；15 9,7 19；16 11,6 18）。",
-  "recovery_point": "saves/states/ch17_012_t6.sav",
+  "progress_zh": "Ch17新最佳Turn5起点ch17_014_t5：T3改杀Flux red17→Oswin T4 HP35→T5仍有HP22。Eliwood10,2 HP19/19 EXP36；Hector11,4 HP22/25 EXP53（无武器）；Oswin8,5 HP22/36 EXP69；Lyn8,4 HP25/25 EXP42；Merlinus9,1 HP18；红14（0 1,17 28；1 8,6 18；2 11,5 7；3 1,9 18；4 10,5 21 Steelbow；5 1,13 19；6 13,6 20；7 9,6 19；8 1,10 18；9 8,7 18；13 10,6 19；14 9,5 4；15 7,7 19；16 11,6 18）。",
+  "recovery_point": "saves/states/ch17_014_t5.sav",
   "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
-  "previous_stable_checkpoint": "saves/states/ch17_011_t5.sav",
+  "previous_stable_checkpoint": "saves/states/ch17_013_t4.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -29,7 +29,7 @@
       "exp": 36,
       "pos": [
         10,
-        1
+        2
       ],
       "acted": false,
       "status": "free"
@@ -38,9 +38,9 @@
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 8,
-      "hp": 16,
+      "hp": 22,
       "max_hp": 25,
-      "exp": 45,
+      "exp": 53,
       "pos": [
         11,
         4
@@ -52,9 +52,9 @@
       "character_id": "oswin",
       "name_zh": "奥森",
       "level": 17,
-      "hp": 10,
+      "hp": 22,
       "max_hp": 36,
-      "exp": 97,
+      "exp": 69,
       "pos": [
         8,
         5
@@ -66,18 +66,18 @@
       "character_id": "lyn",
       "name_zh": "琳",
       "level": 11,
-      "hp": 16,
+      "hp": 25,
       "max_hp": 25,
-      "exp": 43,
+      "exp": 42,
       "pos": [
         8,
-        3
+        4
       ],
       "acted": false,
-      "status": "wounded"
+      "status": "free"
     }
   ],
-  "enemies_remaining": 13,
+  "enemies_remaining": 14,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -95,18 +95,18 @@
       28
     ],
     [
-      7,
-      7,
+      8,
+      6,
       18
     ],
     [
+      11,
       5,
-      10,
-      19
+      7
     ],
     [
-      6,
-      10,
+      1,
+      9,
       18
     ],
     [
@@ -120,9 +120,9 @@
       19
     ],
     [
-      9,
-      5,
-      2
+      13,
+      6,
+      20
     ],
     [
       9,
@@ -130,14 +130,14 @@
       19
     ],
     [
-      8,
-      7,
+      1,
+      10,
       18
     ],
     [
-      11,
-      5,
-      22
+      8,
+      7,
+      18
     ],
     [
       10,
@@ -146,6 +146,11 @@
     ],
     [
       9,
+      5,
+      4
+    ],
+    [
+      7,
       7,
       19
     ],
@@ -156,10 +161,11 @@
     ]
   ],
   "next_actions_zh": [
-    "Turn6起点ch17_012_t6：Eliwood10,1 HP19；Hector11,4 HP16；Oswin8,5 HP10；Lyn8,3 HP16；红13。",
-    "已试都失败：Lyn前出8,6杀red7→被围杀；Oswin留8,5→HP10阵亡；全员退守9,3/11,2/8,2→Oswin仍阵亡、Hector4。",
-    "下一轮需从Turn4/T5重排，目标是让Oswin在Turn6前HP>20（少承伤）或削减Turn6攻击源；注意Steelbow red4(10,5 HP21)、red12 11,5 HP22、red13 10,6 19、red16 11,6 18、red7 9,6 19、red9 8,7 18、red15 9,7 19等。",
-    "尚未commit本轮研究（即将commit）。"
+    "Ch17 Turn5最佳状态ch17_014_t5：Eliwood10,2 HP19；Hector11,4 HP22；Oswin8,5 HP22；Lyn8,4 HP25；红14。",
+    "已试失败：A) Oswin杀red14后Lyn→9,5杀Steelbow red4，Lyn被Armorslayer/Flux围杀；B)全员退守(9,3/11,2/8,2) Lyn8,2被Flux围杀。已回载。",
+    "下轮思路：T5需保Lyn HP25——也许不要让她去9,5，也不要孤立在8,2；可考虑让她和Eliwood/Hector/Oswin抱团、由Eliwood(HP19)或Oswin承伤；或T4让Lyn更高HP/多杀；Steelbow red4(10,5 HP21)可用其他方式处理。",
+    "红14：red14 9,5 HP4最弱；red1 8,6 18；red9 8,7 18；red7 9,6 19；Steelbow red4 10,5 21；red2 11,5 7；red16 11,6 18；red13 10,6 19；red15 7,7 19；red6 13,6 20；red3/8/5/0 后方。",
+    "尚未commit本轮T5最佳状态（即将commit）。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -172,13 +178,12 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Turn6起点ch17_012_t6：Eliwood10,1 HP19；Hector11,4 HP16；Oswin8,5 HP10；Lyn8,3 HP16；红13。",
-    "Turn6尝试均失败：1)Lyn→8,6杀red7后EP被围杀；2)Oswin杀red6后留8,5 EP阵亡；3)全员退守(9,3/11,2/8,2) Oswin仍HP1→0阵亡、Hector4。已回载T6。",
-    "结论：需从Turn4/T5让Oswin保留更高HP，或Turn6主动清更多敌人；不能让Oswin HP10进T6。"
+    "Ch17 Turn5最佳ch17_014_t5：Eliwood19/Hector22/Oswin22/Lyn25；红14；T3改杀Flux后Oswin血量改善。",
+    "T5失败尝试：Lyn9,5杀Steelbow后阵亡；全员退守Lyn8,2阵亡。已回载。"
   ],
-  "recovery_point_sha256": "626f21da62402715d15c5c1d722a2b68e5622976ed09cf1aeb934effed26e42c",
-  "enemy_scanned_count": 13,
-  "enemy_inferred_remaining": 13,
+  "recovery_point_sha256": "90c60e2ebf6d4d98c9a93871139f5131e230fb977f58607fe674402251dc82d0",
+  "enemy_scanned_count": 14,
+  "enemy_inferred_remaining": 14,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "restart-12 Turn1起点红25：Boss14,1 HP29；red1 2,11 HP22；red2 1,20 HP23；red3 3,2 HP20；red4 0,6 HP23；red5 11,21 HP19；red6 0,5 HP21；red7 14,14 HP22；red8 8,2 HP18；red9 15,15 HP21；red10 1,23 HP16；red11 3,15 HP21；red12 4,14 HP20；red13 5,21 HP19；red14 13,2 HP20；red15 15,2 HP19；red16 14,4 HP19；red17 10,22 HP22；red18 12,22 HP22；red19 7,1 HP23；red20 9,1 HP22；red21 1,5 HP19；red22 1,6 HP22；red23 8,1 HP22；red24 16,8 HP25。",
   "recovery_timeline_id": "ch16-restart-12",
