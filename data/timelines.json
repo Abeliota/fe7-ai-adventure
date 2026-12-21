@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-21T10:49:14+08:00",
+  "updated_at": "2026-12-21T11:33:02+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -627,14 +627,29 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_169_t1_restart09.sav",
       "started_at": "2026-12-21T10:44:40+08:00",
-      "latest_checkpoint": "saves/states/ch16_171_t2_restart09.sav",
-      "latest_turn": 2,
-      "turns": 2,
-      "summary_zh": "第16章 Whereabouts Unknown 新尝试ch16-restart-09（第10次章首尝试）：按用户2026-12-21指示，先整理8次失败+第9次实战经验（reports/ch16_guide.md），查阅外部攻略（RPGClassics/IGN/FireEmblemWiki：初始8Knight+13Archer+1Fighter+1Shaman+Raven；Turn8-10西南Cavalry增援、Turn9-12西北Shaman增援、击败Boss停止；Caelin士兵Turn7解放，至少1名存活解锁16x；带2格射程；Boss用2格射程消耗/Hector Wolf Beil），然后重启第16章Turn1并刷新时间魔法可用次数为5/5。新线Turn1：蓝11全员初始存活（Eliwood11,25 HP18；Marcus8,26 HP33；Lowen10,26 HP31；Rebecca11,26 HP17；Bartre12,26 HP31；Hector14,26 HP22；Oswin7,27 HP32；Serra9,27 HP19；Guy11,27 HP23；Dorcas13,27 HP34；Matthew15,27 HP18）；红25（Boss Bernard14,1 HP29）；绿Lyn15,26+Lucius16,9+3 Caelin士兵（14,9；15,8；15,9）。当前线永久损失[]；时间魔法本尝试5/5可用（used0/remaining5）；历史全局23保留。计划：复用Turn1-8有效路线；Turn9 Eliwood→14,27、Dorcas→10,27杀红21；Turn10起尽早向左路楼梯推进，Lowen/Rebecca远离3,11射程；保留Eliwood Vulnerary；用2格射程消耗Boss后Eliwood Seize。",
+      "latest_checkpoint": "saves/states/ch16_196_t13_restart09_redo.sav",
+      "latest_turn": 13,
+      "turns": 13,
+      "summary_zh": "第16章 Whereabouts Unknown 第10次章首尝试（ch16-restart-09，查攻略后重启；时间魔法刷新5/5，已用1剩4）。Turn1-8按已验证路线（Guy→12,27、Lowen Rescue Rebecca）；Turn9 Eliwood→14,27、Serra→13,26（HP8被Ironbow一击杀，接受）、Lowen→11,26携Rebecca、Bartre打红21→5、Dorcas→10,27杀红21、Oswin杀红7、Marcus杀红5；绿士兵51/52阵亡但53存活、Raven被反击杀；红24。Turn10 Bartre杀红23（EXP55）、Hector→11,25 Wolf Beil杀红6（EXP67）、Dorcas→13,27、Eliwood用Vulnerary HP11→18；End后Dorcas HP4、BartreHP9、Oswin升Lv14、绿53 HP14、红21。Turn11第一次：Dorcas→14,26；Bartre在12,26被Ironbow集火HP9→0阵亡；→使用本尝试第1次时间魔法rtm-ch16-09-01读回Turn11起点ch16_190重做：Eliwood→12,24、Dorcas→14,27、Bartre→14,26；End→Eliwood被两弓射至HP2；Turn12起点ch16_194。Turn12：Eliwood用Vulnerary→12；Hector→11,24 Wolf Beil杀11,23红20 HP10（升Lv5 HP22/23 EXP10）；End→红19射杀14,27 Dorcas HP4（接受，当前线永久损失）；绿53阵亡（仅Lucius50存活→16x不满足）；红19；Turn13起点ch16_196：蓝9存活（Eliwood12,24 HP12/18 EXP55；Hector11,24 Lv5 HP22/23 EXP10；Lowen11,26 HP24携Rebecca17；Bartre14,26 HP9；Guy12,27 HP23；Matthew15,27 HP18；Oswin7,27 Lv14 HP32/33 EXP19；Marcus6,26 HP23/33 EXP52；Serra/Dorcas阵亡）；红19（Boss14,1 HP29；红19 13,26 HP23等）；绿仅Lucius16,9 HP18。时间魔法本尝试已用1/5剩4；历史全局23保留。",
       "source": "实时游玩+用户2026-12-21指示+外部攻略（reports/ch16_guide.md）",
       "confidence": "high",
-      "losses": [],
-      "checkpoint": "saves/states/ch16_171_t2_restart09.sav"
+      "losses": [
+        {
+          "character_id": "serra",
+          "name_zh": "塞拉",
+          "turn": 9,
+          "accepted_sacrifice": true,
+          "note_zh": "Turn9敌阶段HP8在13,26被Ironbow dmg10→0；接受"
+        },
+        {
+          "character_id": "dorcas",
+          "name_zh": "多尔克斯",
+          "turn": 12,
+          "accepted_sacrifice": true,
+          "note_zh": "Turn12敌阶段HP4在14,27被红19 Ironbow射杀；接受"
+        }
+      ],
+      "checkpoint": "saves/states/ch16_196_t13_restart09_redo.sav"
     }
   ]
 }
