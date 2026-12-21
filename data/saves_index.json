@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-21T15:52:45+08:00",
-  "current_recovery": "saves/states/ch16_300_t8_restart10.sav",
+  "generated_at": "2026-12-21T15:52:54+08:00",
+  "current_recovery": "saves/states/ch16_302_t9_restart10.sav",
   "summary": {
     "total_files": 1688,
     "total_bytes": 239916706,
@@ -16517,9 +16517,9 @@
       "bytes": 125620,
       "chapter_id": "ch16",
       "turn": 8,
-      "timeline_id": "ch16-restart-10",
-      "purpose": "current_recovery",
-      "status": "current",
+      "timeline_id": "main",
+      "purpose": "turn_start",
+      "status": "historical",
       "tracked": true,
       "observed_mtime": "2026-12-21T15:35:27.103145+08:00"
     },
@@ -16545,9 +16545,9 @@
       "bytes": 125616,
       "chapter_id": "ch16",
       "turn": 9,
-      "timeline_id": "main",
-      "purpose": "turn_start",
-      "status": "historical",
+      "timeline_id": "ch16-restart-10",
+      "purpose": "current_recovery",
+      "status": "current",
       "tracked": true,
       "observed_mtime": "2026-12-21T15:51:53.672629+08:00"
     },

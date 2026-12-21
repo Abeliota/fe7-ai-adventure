@@ -75,9 +75,9 @@
       "current_attempt_time_magic": {
         "timeline_id": "ch16-restart-10",
         "limit": 5,
-        "used": 3,
-        "remaining": 2,
-        "note_zh": "restart-10刷新5次：-01 Turn4救Rebecca(未果)、-02 Turn4起点重排成功、-03 Turn6起点救Serra成功；已用3/5、剩2。"
+        "used": 4,
+        "remaining": 1,
+        "note_zh": "restart-10刷新5次：-01/-02 Turn4救Rebecca、-03 Turn6救Serra、-04 Turn8误操作重来；已用4/5、剩1。"
       }
     }
   ],
@@ -608,6 +608,23 @@
       "evidence": [
         "saves/states/ch16_298_t7_restart10_redo.sav",
         "saves/states/ch16_300_t8_restart10.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-10"
+    },
+    {
+      "id": "loss-ch16-restart10-bartre",
+      "chapter_id": "ch16",
+      "turn": 8,
+      "phase": "enemy_phase",
+      "character_id": "bartre",
+      "cause_zh": "restart-10 Turn8敌方阶段：Bartre(10,22)HP18（Hand axe打红9后）被红21/红6/红19/红23等围攻，HP→0阵亡（flags05；EXP38；玩家对话“Errgh.. I’m done for. I’ll be back, though! Once I’ve healed, I’ll be back!”后离场/阵亡）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "未再回档；用户授权接受必要蓝方阵亡。restart-10当前永久损失：Guy、Bartre（2人）。",
+      "evidence": [
+        "saves/states/ch16_301_t8_restart10_redo_mid.sav",
+        "saves/states/ch16_302_t9_restart10.sav"
       ],
       "confidence": "high",
       "timeline_id": "ch16-restart-10"
@@ -2128,8 +2145,8 @@
       "timeline_id": "ch16-restart-10",
       "attempt_index": 11,
       "granted": 5,
-      "used_in_attempt": 3,
-      "remaining": 2,
+      "used_in_attempt": 4,
+      "remaining": 1,
       "note_zh": "restart-09残阵无法收尾，主动章首重试restart-10；按用户规则刷新正式时间魔法可用次数为5（历史formal_total=23不重置）。"
     }
   ],
@@ -2137,9 +2154,9 @@
     "chapter_id": "ch16",
     "timeline_id": "ch16-restart-10",
     "limit": 5,
-    "used": 3,
-    "remaining": 2,
-    "policy_zh": "restart-10刷新5次：rtm-ch16-10-01读回Turn4中盘救Rebecca（未果）；-02读回Turn4起点重排成功；-03读回Turn6起点救Serra（不把Serra移到11,23）成功；现Turn7起点，已用3/5、剩2。"
+    "used": 4,
+    "remaining": 1,
+    "policy_zh": "restart-10刷新5次：-01 Turn4中盘救Rebecca(未果)；-02 Turn4起点重排成功；-03 Turn6起点救Serra成功；-04 Turn8起点重做（误救Hector并移动Lowen后重来；Rebecca正确被Lowen救下；击杀红9；End后Bartre阵亡）；现Turn9起点，已用4/5、剩1。"
   },
   "retry_formal_uses": [
     {
@@ -2333,7 +2350,30 @@
       "outcome_zh": "Turn7起点ch16_298_t7_restart10_redo.sav：蓝11全活（Serra10,27 HP9 EXP28；Guy12,19 HP11 EXP47；Lowen12,23 HP27）；红20（红6 11,20 HP9；红21 11,19 HP19；红9 12,17；红19 12,14；红20 10,14；红23 11,14）；时间魔法restart-10已用3/5剩2。",
       "counted_formal": true,
       "note_zh": "restart-10第3次时间魔法：读回Turn6起点救Serra；此前rtm-ch16-10-01/-02为Turn4救Rebecca。"
+    },
+    {
+      "id": "rtm-ch16-10-04",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-10",
+      "attempt_index": 11,
+      "reward_pool": 5,
+      "used_before": 3,
+      "used_after": 4,
+      "remaining_after": 1,
+      "turn_discovered": 8,
+      "character_ids": [
+        "rebecca",
+        "lowen",
+        "hector"
+      ],
+      "cause_zh": "Turn8第一次严重误操作：Lowen Rescue选择目标时误触上键选成Hector（不是Rebecca），Lowen将Hector救走并误移到10,22；Rebecca HP8仍暴露在12,22。",
+      "rewind_to_checkpoint": "saves/states/ch16_300_t8_restart10.sav",
+      "rewind_to_turn": 8,
+      "replan_zh": "读回Turn8起点ch16_300重做：Rebecca12,27→12,22射红9（仍miss；HP17→8）；Lowen12,23 Rescue Rebecca（默认目标就是Rebecca，不可多按方向）；Bartre11,22→10,22 Hand axe红9 HP21→8；Hector12,24→11,22 Wolf Beil杀红9(HP8)得EXP63；End。",
+      "outcome_zh": "重做Turn8成功救下Rebecca（Lowen12,23携Rebecca，HP27），杀红9；但End后Bartre(10,22 HP18)被敌围攻HP0阵亡（接受，未再回档）；Turn9起点ch16_302：蓝9（Guy、Bartre亡），红24；时间魔法restart-10已用4/5剩1。",
+      "counted_formal": true,
+      "note_zh": "restart-10第4次时间魔法：Turn8误操作重来。"
     }
   ],
-  "history_note_retry_rewind_zh": "restart-09刷新5次已全部用完（rtm-ch16-09-01~05）；Turn47残阵6人+时间魔法0无法收尾→主动章首重试restart-10，刷新5次（已用0、剩5）；历史formal_total23保留。 restart-10：rtm-ch16-10-01/-02用于Turn4救Rebecca；已用2/5、剩3。 restart-10：-03用于Turn6救Serra；已用3/5、剩2。"
+  "history_note_retry_rewind_zh": "restart-09刷新5次已全部用完（rtm-ch16-09-01~05）；Turn47残阵6人+时间魔法0无法收尾→主动章首重试restart-10，刷新5次（已用0、剩5）；历史formal_total23保留。 restart-10：rtm-ch16-10-01/-02用于Turn4救Rebecca；已用2/5、剩3。 restart-10：-03用于Turn6救Serra；已用3/5、剩2。 restart-10：-04用于Turn8误操作重来；已用4/5、剩1。"
 }
