@@ -14,11 +14,11 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-21T13:45:36+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第16章 ch16-restart-09 Turn33起点（时间魔法已用3/5剩2）——蓝9：Eliwood2,11 HP8；Rebecca1,11 HP4；Hector1,12 HP22；Lowen1,13 HP19；Marcus12,11 HP17；Guy4,15 HP11；Oswin10,16 HP32；Matthew10,18 HP3；Bartre11,19 HP9；红13（Boss14,1 HP29；红2 2,17 Steelbow HP17；红5 3,9 Flux HP7；红6 4,9；红7 3,8；红8 9,5；红11 4,8 Flux HP17；红14 14,5 HP20；红16 14,4；等）`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-21T13:54:53+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第16章 ch16-restart-09 Turn35起点（时间魔法已用3/5剩2）——蓝8（Rebecca阵亡）：Eliwood2,11 HP8；Marcus14,9 HP17；Lowen5,11 HP19；Hector4,11 HP22；Bartre11,19 HP9；Oswin10,16 HP32；Guy4,15 HP11；Matthew10,18 HP3；红11（红5、红6死；红7 6,9 HP18 Flux；红11 5,9 HP17 Flux；Boss14,1 HP29；红2 2,17 HP17；红14 14,5 HP20；红16 14,4等）`。
 
-- **当前**：行踪不明（暂译） · 第 33 回合 · `player_phase_start`；恢复点 `saves/states/ch16_246_t33_restart09.sav`。
-- **已通关**：16 章（含序章）；进行中 1 章；最终线永久损失 **4**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、塞拉（行踪不明（暂译） · 第9回合）、多尔克斯（行踪不明（暂译） · 第12回合））；正式时间魔法累计 **23** 次（每章上限 5）。
-- **数据规模**：38 位角色 · 307 条语义事件 · 16 条经验 · 140 张精选截图 · 1632 个存档索引 · 41 条时间线。
+- **当前**：行踪不明（暂译） · 第 35 回合 · `player_phase_start`；恢复点 `saves/states/ch16_250_t35_restart09.sav`。
+- **已通关**：16 章（含序章）；进行中 1 章；最终线永久损失 **5**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、塞拉（行踪不明（暂译） · 第9回合）、多尔克斯（行踪不明（暂译） · 第12回合）、蕾贝卡（行踪不明（暂译） · 第34回合））；正式时间魔法累计 **23** 次（每章上限 5）。
+- **数据规模**：38 位角色 · 308 条语义事件 · 16 条经验 · 140 张精选截图 · 1636 个存档索引 · 41 条时间线。
 - **在线入口**：[冒险档案馆首页](https://abeliota.github.io/fe7-ai-adventure/) · [战役卷宗](https://abeliota.github.io/fe7-ai-adventure/campaign.html) · [英雄名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [时间魔法](https://abeliota.github.io/fe7-ai-adventure/time-magic.html) · [经验库](https://abeliota.github.io/fe7-ai-adventure/experiences.html) · [AI 观察室](https://abeliota.github.io/fe7-ai-adventure/lab.html) · [截图画廊](https://abeliota.github.io/fe7-ai-adventure/gallery.html) · [存档档案](https://abeliota.github.io/fe7-ai-adventure/saves.html) · [角色名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [战地日记](https://abeliota.github.io/fe7-ai-adventure/journal/index.html)。
 - **文档**：[审计报告](docs/audit_report.md) · [2.1 升级计划](docs/upgrade_plan_2.1.md) · [2.1.1 修复补丁](docs/patch_2.1.1.md) · [数据字典](docs/data_schema.md) · [长期工作规范](docs/AGENT_WORKFLOW.md) · [中文译名表](memory/translation_glossary.md)。
 - **历史/恢复**：旧版手工长卷保留在 [archive/handcrafted_index_through_ch13.html](archive/handcrafted_index_through_ch13.html)；旧恢复手册归档在 [archive/session_resume_through_ch13.md](archive/session_resume_through_ch13.md)（旧命令勿执行）；现行恢复入口为 `tools/resume.py --check` 与 [memory/session_resume.md](memory/session_resume.md)；`memory/characters.md`、`game_progress.md` 为历史原文。

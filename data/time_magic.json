@@ -626,6 +626,24 @@
         "saves/states/ch16_196_t13_restart09_redo.sav"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "loss-ch16-restart9-rebecca",
+      "chapter_id": "ch16",
+      "turn": 34,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "cause_zh": "ch16-restart-09 Turn34敌方阶段：Rebecca(6,11)HP4用Iron bow击杀红5(6,9 HP7 Flux)后停在6,11；敌红7(3,8→6,9 HP18 Flux)等对其实施Flux攻击，HP4→0阵亡（死亡对白“Forgive me... Brother...”）。按用户“必要牺牲”授权接受，不回档。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "Rebecca为本章蓝方可操作单位（Lv2 HP4 EXP89）；其阵亡同时促成红5 Flux（杀Eliwood威胁）与红6的清除；当前线永久损失：Serra、Dorcas、Rebecca。",
+      "evidence": [
+        "saves/states/ch16_248_t34_restart09.sav",
+        "saves/states/ch16_250_t35_restart09.sav",
+        "screenshots/observations/ch16_t34_rebecca_forecast.png"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-09"
     }
   ],
   "ordinary_undo": {

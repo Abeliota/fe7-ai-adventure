@@ -90,3 +90,10 @@
 - Lowen“不能上楼”不是携带问题：携带Rebecca时也是尝试2,13失败；Drop Rebecca后走x1列同样可行（Rebecca1,14→1,12→1,11；Hector2,14→1,13→1,12；Lowen2,15→2,14→1,13）。
 - Turn33起点列队：Eliwood2,11；Rebecca1,11(HP4)；Hector1,12(HP22)；Lowen1,13(HP19)；Marcus12,11(HP17)。红2 2,17 Steelbow HP17持续射Lowen；红14 14,5 HP20 Javelin在东北；红5 3,9 HP7 Flux、红6 4,9、红7 3,8、红11 4,8 Flux、红8 9,5仍堵西侧。
 
+## 7. Turn34-35：Rebecca 射杀红5 Flux 但阵亡；红方剩11
+
+- **Turn34**：Lowen6,11→5,11；**Rebecca (1,11→6,11) 用 Iron bow 攻击红5 (6,9 HP7 Flux)**：预报 Hit 66%/97%（界面数值因显示不同）；实际命中，伤害10/11，**击杀红5**（EXP9→49，红方12）。Hector1,12→4,11（无Attack选项：Hector无手斧，无法2格攻击）。
+- **敌方阶段**：红7 (3,8→6,9 HP18 Flux) 对Rebecca (6,11 HP4) 施Flux → **Rebecca阵亡（HP0 EXP89 flags05）**；Lowen (5,11 HP19) 被Flux攻击存活（EXP1）；红6 (3,9 HP18) 也死亡。**红方11**（红5、红6死；红7 6,9 HP18 Flux；红11 5,9 HP17 Flux；红8 9,5 HP18；红14 14,5 HP20；红16 14,4 HP19；红15 15,2 HP19；Boss14,1 HP29；红2 2,17 Steelbow HP17）。
+- **Turn35起点ch16_250**：蓝8：Eliwood2,11 HP8 EXP57；Marcus14,9 HP17 EXP90；Lowen5,11 Lv12 HP19 EXP1；Hector4,11 HP22 EXP51；Bartre11,19 HP9；Oswin10,16 HP32；Guy4,15 HP11；Matthew10,18 HP3；**Rebecca、Serra、Dorcas阵亡**。时间魔法3/5、剩余2。
+- **注意**：红7/红11 Flux仍堵走廊（5,11/6,11在射程）；Lowen无武器仅Wait，Hector无手斧；Rebecca已死，Boss远程消耗需靠Bartre Hand axe/Oswin/低HP角色；若需挽回Rebecca可考虑用剩余时间魔法回Turn34起点ch16_248，但会复活红5/红6，目前按必要牺牲授权继续。
+
