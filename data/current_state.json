@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T07:38:25+08:00",
+  "updated_at": "2026-12-22T07:44:49+08:00",
   "observed_at": "2026-12-22T07:38:25+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Turn8（Survive 8/11；Oswin已阵亡；Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10）",
@@ -127,11 +127,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Turn8起点ch17_017_t8（Oswin已阵亡，可用ch17_015_t6回滚）：Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10。",
-    "近敌：red4 10,3 HP21 Steelbow；red16 11,3 18；red9 11,4 18；red3 8,5 18；远处增援red1 9,13 22；red2 10,13 21；red6 9,15 18；red7 10,15 19。",
-    "已试T8失败：Eliwood10,2 Rapier攻击red4 9x2→HP3；Hector11,1；Lyn8,2→EP Lyn被围杀GAME OVER；回载T8。",
-    "下轮：或许先保HP5的Lyn（移到更远安全处/让Hector或Eliwood挡），Eliwood可继续打Steelbow；或如果Oswin阵亡线不可行，回ch17_015_t6另找T6方案（例如不让Oswin退9,3被打）：Lyn8,1+Oswin9,3线已到T8，已是目前最远进度。",
-    "尚未commit本轮T8状态（即将commit）。"
+    "Ch17 Turn8 ch17_017_t8：Oswin已阵亡；Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10。",
+    "T8尝试都失败：Eliwood10,2 Rapier打残Steelbow red4→HP3；Hector11,1；Lyn8,2或8,1均被Armorslayer/Flux围杀GAME OVER。",
+    "下轮：可能让Lyn彻底远离（如7,0/7,1/6,2?）或让Eliwood/Hector挡住追兵；或回滚ch17_015_t6另寻不失Oswin的T6方案（T6 Oswin退9,3+Lyn8,1线已到T8，Oswin阵亡）。",
+    "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -144,8 +143,9 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17首次到Turn8 ch17_017_t8：Oswin阵亡；Eliwood19/Hector8/Lyn5；红10；T8尝试Lyn阵亡回载。",
-    "T7：Hector→11,2；Lyn→8,3杀Flux red7；EP后Lyn Lv12 HP5，Hector8。"
+    "Ch17 Turn8 ch17_017_t8：Oswin阵亡；Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10。",
+    "T8尝试1：Eliwood10,2打残red4→HP3，Hector11,1，Lyn8,2→EP Lyn阵亡；尝试2 Lyn→8,1→EP被Armorslayer杀；均回载T8。",
+    "回滚点ch17_015_t6：Turn6、Oswin仍活、Eliwood19/Hector22/Oswin3/Lyn25、红10。"
   ],
   "recovery_point_sha256": "89b7d500c3ebc1a8144d42d9561404b98ebcafa60e3223e8e2941df7bbd42804",
   "enemy_scanned_count": 10,
