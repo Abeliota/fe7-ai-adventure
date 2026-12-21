@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-22T04:09:39+08:00",
-  "current_state_updated_at": "2026-12-22T04:09:35+08:00",
+  "generated_at": "2026-12-22T04:18:44+08:00",
+  "current_state_updated_at": "2026-12-22T04:18:39+08:00",
   "generator": "tools/build_archive.py",
   "source_data": {
     "audit_findings.json": {
@@ -21,8 +21,8 @@
       "bytes": 103840
     },
     "current_state.json": {
-      "sha256": "f8a80858c1b0697dec63d8adaf76ea595751779fd78a0d99709e427d4ac81d46",
-      "bytes": 8164
+      "sha256": "9c9479198fba86f7f1d64b304c2b614a7a5d2a38d321d1af19ac1ed9934d5041",
+      "bytes": 8088
     },
     "experience_scenes.json": {
       "sha256": "0bf36f2448bfc0ce2467d23e2fc232a460dbb86a8ccd1324dfecaa8080ef4b45",
@@ -37,12 +37,12 @@
       "bytes": 8091
     },
     "metrics.json": {
-      "sha256": "4bfeee12ea5a6fd0355123743fed68c76fd0dd3b254e3840aaeb702b1c7d65ef",
+      "sha256": "d4ab7b83b284aa7d2426c35dfae4ea43addfd4d5e039bd8bd6fd144d10d95273",
       "bytes": 6494
     },
     "saves_index.json": {
-      "sha256": "26147919e65d1f77499345f1899221501603101ebc50069239ed71eb6804e9c2",
-      "bytes": 870078
+      "sha256": "4a7c1d30111db52bc60b129c0fef51143a1361c5bb8b9944ca51c781111b0dd0",
+      "bytes": 870531
     },
     "screenshots.json": {
       "sha256": "aaa8ecfc18dfe1caa5e1bdd8b33aa3e1746506cb407f220b5d7b00e37b787300",
@@ -57,8 +57,8 @@
       "bytes": 126009
     },
     "events.jsonl": {
-      "sha256": "dafd19df9c64cc925106700381f8472d21a04a7995d1fe98d9c2859b0d19c9f7",
-      "bytes": 611478
+      "sha256": "247a3d92961ad1c80c79a96e7422eda7fc1e149b6da61d39eceb030ac312eaa3",
+      "bytes": 612945
     },
     "experience_usage.jsonl": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -70,11 +70,11 @@
     "cleared": 17,
     "in_progress": 0,
     "characters": 38,
-    "events": 358,
+    "events": 359,
     "experiences": 16,
     "screenshots": 140,
-    "saves": 1856,
-    "saves_unique_sha256": 1845,
+    "saves": 1857,
+    "saves_unique_sha256": 1846,
     "audit_findings": 15,
     "timelines": 45,
     "avatars": 37,
