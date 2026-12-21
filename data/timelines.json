@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-21T16:30:31+08:00",
+  "updated_at": "2026-12-21T16:34:25+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -683,13 +683,13 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch16_309_t1_restart11.sav",
       "started_at": "2026-12-21T16:22:36+08:00",
-      "latest_checkpoint": "saves/states/ch16_314_t3_restart11.sav",
-      "latest_turn": 3,
-      "turns": 3,
-      "summary_zh": "第16章 Whereabouts Unknown 第12次章首尝试（ch16-restart-11）。restart-10于Turn10敌阶段Eliwood阵亡GAME OVER，且本线5次时间魔法全部用尽（-01/-02 Turn4救Rebecca、-03 Turn6救Serra、-04 Turn8误操作重来、-05 Turn10 GAME OVER后重来仍失败）；按用户“每次章首重试更新时间魔法可用次数”规则章首重试restart-11：读取Turn1起点ch16_279_t1_restart10.sav另存ch16_309_t1_restart11.sav（蓝11全活全满；红25；刷新5次时间魔法0用5剩）；restart-10的Guy/Bartre损失移入历史失败尝试。教训：①别让Eliwood停在敌弓/枪集火区（HP13也不安全）；②红17 Ironlance会移动攻击，不是纯靶子；③Turn10敌阶段大量增援；④时间魔法前4次使用要更谨慎；⑤Guy Killing edge在Turn6后用尽，不要让无武器Guy停留前排；⑥Rescue默认目标不要乱按方向；⑦Serra HP低别放10,27/11,23等。 Turn1：Eliwood11,25→10,27；Lowen10,26→11,22 Iron sword攻11,21红5 HP19→9(5x2 EXP67)；End长剧情→敌阶段Lowen31→28(EXP91反杀红5；红24)、Serra EXP16、Eliwood18→11(EXP12)；红6→0,10、红7→12,17、红11→8,15、红17→10,26、红18→10,25；Turn2起点ch16_312。Turn2：Serra Heal Eliwood HP11→18(EXP27)；Eliwood Rapier打10,26红17 HP22→13(EXP24)；Bartre Hand axe击杀红17(EXP59→96；红23)；End红18 Ironbow射Lowen HP28→27、Serra HP19→9；红7→11,20、红11→10,18、红6→1,14、红21→1,13等；Turn3起点ch16_314：蓝11（Eliwood10,27 HP18 EXP24；Lowen11,22 HP27 EXP92；Serra9,27 HP9 EXP28；Bartre12,26 HP31 EXP96；Rebecca11,26；Hector14,26 HP22；Oswin7,27；Guy11,27；Dorcas13,27；Matthew15,27；Marcus8,26）；红23；时间魔法0/5用剩5。",
+      "latest_checkpoint": "saves/states/ch16_316_t4_restart11.sav",
+      "latest_turn": 4,
+      "turns": 4,
+      "summary_zh": "第16章 Whereabouts Unknown 第12次章首尝试（ch16-restart-11）。restart-10于Turn10敌阶段Eliwood阵亡GAME OVER，且本线5次时间魔法全部用尽（-01/-02 Turn4救Rebecca、-03 Turn6救Serra、-04 Turn8误操作重来、-05 Turn10 GAME OVER后重来仍失败）；按用户“每次章首重试更新时间魔法可用次数”规则章首重试restart-11：读取Turn1起点ch16_279_t1_restart10.sav另存ch16_309_t1_restart11.sav（蓝11全活全满；红25；刷新5次时间魔法0用5剩）；restart-10的Guy/Bartre损失移入历史失败尝试。教训：①别让Eliwood停在敌弓/枪集火区（HP13也不安全）；②红17 Ironlance会移动攻击，不是纯靶子；③Turn10敌阶段大量增援；④时间魔法前4次使用要更谨慎；⑤Guy Killing edge在Turn6后用尽，不要让无武器Guy停留前排；⑥Rescue默认目标不要乱按方向；⑦Serra HP低别放10,27/11,23等。 Turn1：Eliwood11,25→10,27；Lowen10,26→11,22 Iron sword攻11,21红5 HP19→9(5x2 EXP67)；End长剧情→敌阶段Lowen31→28(EXP91反杀红5；红24)、Serra EXP16、Eliwood18→11(EXP12)；红6→0,10、红7→12,17、红11→8,15、红17→10,26、红18→10,25；Turn2起点ch16_312。Turn2：Serra Heal Eliwood HP11→18(EXP27)；Eliwood Rapier打10,26红17 HP22→13(EXP24)；Bartre Hand axe击杀红17(EXP59→96；红23)；End红18 Ironbow射Lowen HP28→27、Serra HP19→9；红7→11,20、红11→10,18、红6→1,14、红21→1,13等；Turn3起点ch16_314：蓝11（Eliwood10,27 HP18 EXP24；Lowen11,22 HP27 EXP92；Serra9,27 HP9 EXP28；Bartre12,26 HP31 EXP96；Rebecca11,26；Hector14,26 HP22；Oswin7,27；Guy11,27；Dorcas13,27；Matthew15,27；Marcus8,26）；红23；时间魔法0/5用剩5。 Turn3：Eliwood Rapier红18 HP22→14(EXP36)；Bartre Hand axe红18 HP14→2(HP31→24；EXP96→7升Lv5)；Rebecca11,26→11,25 Iron bow杀红18(EXP97→44→Lv2 HP17/18→EXP55；红22)；Guy→11,26；End红7(Shortbow→11,23 HP16)射Lowen、红11(→11,20 HP21)射Rebecca均存活；红6→6,14、红21→3,15、红19→1,10、红20→1,8、红23→1,9；Turn4起点ch16_316：蓝11（Eliwood10,27 HP18 EXP36；Lowen11,22 HP27 EXP93；Rebecca11,25 Lv2 HP17 EXP55；Bartre12,26 Lv5 HP24/32 EXP7；Guy11,26 HP23；Hector14,26 HP22；Oswin7,27 HP32；Serra9,27 HP9；Dorcas13,27；Matthew15,27；Marcus8,26）；红22；时间魔法0/5用剩5。",
       "source": "user_authorized_chapter_restart_after_gameover_tm_exhausted",
       "confidence": "high",
-      "checkpoint": "saves/states/ch16_314_t3_restart11.sav"
+      "checkpoint": "saves/states/ch16_316_t4_restart11.sav"
     }
   ]
 }
