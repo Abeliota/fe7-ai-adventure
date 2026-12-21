@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T06:42:34+08:00",
+  "updated_at": "2026-12-22T06:56:46+08:00",
   "observed_at": "2026-12-22T06:42:34+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Turn6（Survive 6/11；Eliwood10,1 HP19满；Hector11,4 HP16；Oswin8,5 HP10；Lyn8,3 HP16；红13）",
@@ -156,11 +156,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Turn6（Survive 6/11）：Eliwood10,1 HP19满；Hector11,4 HP16/25（无武器）；Oswin8,5 HP10/36；Lyn8,3 HP16/25；Merlinus9,1 HP18；红13。",
-    "近敌：red6 9,5 HP2；red7 9,6 HP19；red9 8,7 HP18；red15 9,7 HP19；red4 10,5 HP21(Steelbow)；red12 11,5 HP22；red13 10,6 HP19；red16 11,6 HP18；red1 7,7 HP18；red2/3 5,10/6,10；red5 1,13；red0 1,17 28。",
-    "优先：Oswin或Eliwood收red6 9,5 HP2；低HP的Oswin(10)/Hector(16)/Lyn(16)需谨慎；看能否让Eliwood(满HP19)承担输出/击杀Steelbow red4(10,5 HP21)。",
-    "曾有方案：T5 Lyn9,5击杀Steelbow red4后得Redgem但被围杀→GAME OVER；已回载。",
-    "尚未commit本轮T6状态（即将commit）。"
+    "Turn6起点ch17_012_t6：Eliwood10,1 HP19；Hector11,4 HP16；Oswin8,5 HP10；Lyn8,3 HP16；红13。",
+    "已试都失败：Lyn前出8,6杀red7→被围杀；Oswin留8,5→HP10阵亡；全员退守9,3/11,2/8,2→Oswin仍阵亡、Hector4。",
+    "下一轮需从Turn4/T5重排，目标是让Oswin在Turn6前HP>20（少承伤）或削减Turn6攻击源；注意Steelbow red4(10,5 HP21)、red12 11,5 HP22、red13 10,6 19、red16 11,6 18、red7 9,6 19、red9 8,7 18、red15 9,7 19等。",
+    "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -173,7 +172,9 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Turn6新路线ch17_012_t6：Eliwood10,1 HP19满；Hector11,4 HP16；Oswin8,5 HP10；Lyn8,3 HP16；红13；全员存活到Turn6。"
+    "Ch17 Turn6起点ch17_012_t6：Eliwood10,1 HP19；Hector11,4 HP16；Oswin8,5 HP10；Lyn8,3 HP16；红13。",
+    "Turn6尝试均失败：1)Lyn→8,6杀red7后EP被围杀；2)Oswin杀red6后留8,5 EP阵亡；3)全员退守(9,3/11,2/8,2) Oswin仍HP1→0阵亡、Hector4。已回载T6。",
+    "结论：需从Turn4/T5让Oswin保留更高HP，或Turn6主动清更多敌人；不能让Oswin HP10进T6。"
   ],
   "recovery_point_sha256": "626f21da62402715d15c5c1d722a2b68e5622976ed09cf1aeb934effed26e42c",
   "enemy_scanned_count": 13,
