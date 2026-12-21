@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T060829-ch17t5",
-  "updated_at": "2026-12-22T06:11:49+08:00",
+  "updated_at": "2026-12-22T06:16:00+08:00",
   "observed_at": "2026-12-22T06:08:29+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Turn5（Survive 5/11；Hector11,4 HP1极危；Eliwood10,1 HP8；Oswin8,5 HP25/36；Lyn8,4 HP25；红15）",
@@ -166,9 +166,10 @@
     ]
   ],
   "next_actions_zh": [
-    "研究结论：Turn5起点Hector无武器（仅Purewater）+HP1；red2 11,5 HP3 Steelbow威胁；Lyn无法Rescue，Oswin被围；直接走11,1已被证实会GAME OVER。",
-    "建议下轮从Turn4 ch17_007_t4重排：Turn4让Hector更早移动/保留HP，或优先击杀red2(8,6 HP3 Steelbow) / 阻止其跟进；Turn5再收尾。",
-    "或者研究让Hector携Purewater躲到安全格/被Oswin救援的走位。"
+    "Ch17 Turn5瓶颈：Hector HP1仅Purewater无武器；Turn5 EP Steelbow来自red4(9,6 HP21)，它会移到11,3射杀11,1的Hector；red2(11,5 HP3)为Longsword。",
+    "Hector可退11,1但仍被Steelbow射杀；11,0/12,1/13,1不可达；Lyn/ Oswin无法解围；需从Turn4重排（如设法处理red4 Steelbow或让Hector不落单/不让HP掉到1）。",
+    "Turn4方案线索：先Oswin Down切换目标杀red2 8,6 HP3(Longsword)已成功；red4 9,6 HP21(Steelbow)无法直接触及。",
+    "回载ch17_008_t5；尚未commit本轮研究。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -181,8 +182,9 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Turn5起点ch17_008_t5：Eliwood10,1 HP8；Hector11,4 HP1（仅Purewater x3，无武器/Wolf Beil坏）；Oswin8,5 HP25；Lyn8,4 HP25；红15。",
-    "Turn5研究：Hector退11,1会被red2 Steelbow射杀；Lyn无法到达red2攻击位/无法Rescue Hector；Oswin被围无法绕后。须改从Turn4或更早重排。"
+    "Ch17 Turn5起点ch17_008_t5：Eliwood10,1 HP8；Hector11,4 HP1（仅Purewater x3，无武器）；Oswin8,5 HP25；Lyn8,4 HP25；红15。",
+    "Turn4目标切换：Down可在Iron sword(red10 9,5 HP4)与Longsword(red2 8,6 HP3)间切换；red2是Longsword剑士；red4(9,6 HP21)是Steelbow弓手（Turn5 EP上移11,3射杀Hector11,1）。",
+    "Hector Turn5从11,4仅能退到11,1；11,0/12,1/13,1均不可达（移动尝试失败）。11,1仍在red4 Steelbow威胁内。"
   ],
   "recovery_point_sha256": "a355764fb4bdaec33b052b716d3bb76f54bf8a5b61561496a0da589cdc80c0c8",
   "enemy_scanned_count": 15,
