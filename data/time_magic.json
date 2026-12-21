@@ -70,14 +70,14 @@
       "limit": 5,
       "remaining": 0,
       "closed": false,
-      "restarts": 9,
-      "note_zh": "历史正式时间魔法5/5用尽（used5、全局23，作为历史记录保留）；restart-10于Turn10 GAME OVER且5/5用尽；按用户规则章首重试restart-11刷新5次（0/5已用、剩5）；restart-10的Guy/Bartre两条损失移至历史失败尝试。",
+      "restarts": 10,
+      "note_zh": "历史正式时间魔法5/5用尽（used5、全局23，作为历史记录保留）；restart-10于Turn10 GAME OVER且5/5用尽；按用户规则章首重试restart-11刷新5次（0/5已用、剩5）；restart-10的Guy/Bartre两条损失移至历史失败尝试。 restart-11后续Boss已死未Seize；用户批评后按指示重开restart-12刷新5/5。",
       "current_attempt_time_magic": {
-        "timeline_id": "ch16-restart-11",
+        "timeline_id": "ch16-restart-13",
         "limit": 5,
-        "used": 0,
-        "remaining": 5,
-        "note_zh": "restart-11章首重试刷新5/5（已用0、剩5）；restart-10的5次已用尽并封存；历史used5/global23保留。"
+        "used": 5,
+        "remaining": 0,
+        "note_zh": "restart-13已用5/5、剩0（rtm-01/02沿用+rtm-13-01~03 Turn18回档）。"
       }
     }
   ],
@@ -596,21 +596,108 @@
       "confidence": "high"
     },
     {
-      "id": "loss-ch16-restart11-bartre",
+      "id": "loss-ch16-restart12-dorcas",
       "chapter_id": "ch16",
-      "turn": 7,
+      "turn": 12,
       "phase": "enemy_phase",
-      "character_id": "bartre",
-      "cause_zh": "restart-11 Turn7敌方阶段：Bartre(11,22)HP18（Hand axe打红6未命中，HP24→18）被红21 Ironlance等围攻及红6/红9 Ironbow射击，HP→0阵亡（flags05；EXP51；“Errgh.. I am done for...”）。",
+      "character_id": "dorcas",
+      "cause_zh": "restart-12 Turn12敌阶段：Dorcas(12,16)HP6被敌方Iron sword（red? 9,20→? / 10,18?）攻击→HP0阵亡（“I’m sorry, Natalie... I swore I’d help you... now I’ve broken my oath.”）。此前Turn6已用rtm-ch16-12-02救过一次；Turn12 HP6在12,16暴露，未再回档，按用户必要牺牲授权接受。",
       "reloaded": false,
       "counted_formal": false,
-      "later_note_zh": "未使用时间魔法回档；用户授权接受必要蓝方阵亡。Guy本次被Lowen救下存活（HP21）。restart-11当前永久损失：Bartre（1人）。",
+      "later_note_zh": "当前线restart-12永久损失；Turn6重做后仍于Turn12阵亡；接受必要牺牲继续推进。",
       "evidence": [
-        "saves/states/ch16_323_t7_restart11_mid.sav",
-        "saves/states/ch16_324_t8_restart11.sav"
+        "saves/states/ch16_436_t12_restart12.sav",
+        "saves/states/ch16_438_t13_restart12.sav"
       ],
       "confidence": "high",
-      "timeline_id": "ch16-restart-11"
+      "timeline_id": "ch16-restart-12"
+    },
+    {
+      "id": "loss-ch16-restart12-matthew",
+      "chapter_id": "ch16",
+      "turn": 12,
+      "phase": "enemy_phase",
+      "character_id": "matthew",
+      "cause_zh": "restart-12 Turn12敌阶段：Matthew(9,20)HP10被敌方Ironlance（red? 10,19→? Iron lance）攻击→HP0阵亡（“Leila...”）。未再回档，按用户必要牺牲授权接受。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "当前线restart-12永久损失；Turn6重做后仍于Turn12阵亡；接受必要牺牲继续推进。",
+      "evidence": [
+        "saves/states/ch16_436_t12_restart12.sav",
+        "saves/states/ch16_438_t13_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12"
+    },
+    {
+      "id": "loss-ch16-restart12-bartre",
+      "chapter_id": "ch16",
+      "turn": 13,
+      "phase": "enemy_phase",
+      "character_id": "bartre",
+      "cause_zh": "restart-12第三次Turn13敌阶段：Bartre(9,19)HP8被Ironlance（red?）攻击→HP0阵亡（“Errgh.. I’m done for…”）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "当前线restart-12永久损失；接受必要牺牲继续推进。",
+      "evidence": [
+        "saves/states/ch16_438_t13_restart12.sav",
+        "saves/states/ch16_446_t14_restart12.sav",
+        "saves/states/ch16_448_t14mid_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12"
+    },
+    {
+      "id": "loss-ch16-restart12-marcus",
+      "chapter_id": "ch16",
+      "turn": 13,
+      "phase": "enemy_phase",
+      "character_id": "marcus",
+      "cause_zh": "restart-12第三次Turn13敌阶段：Marcus(1,15)HP7携Caelin53被Steelbow/Ironbow等攻击→HP0阵亡（“Urgh.. No...”/“Marcus? MARCUS!”）；阵亡后Caelin53掉到1,14存活HP25。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "当前线restart-12永久损失；接受必要牺牲继续推进。",
+      "evidence": [
+        "saves/states/ch16_438_t13_restart12.sav",
+        "saves/states/ch16_446_t14_restart12.sav",
+        "saves/states/ch16_448_t14mid_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12"
+    },
+    {
+      "id": "loss-ch16-restart12-guy",
+      "chapter_id": "ch16",
+      "turn": 14,
+      "phase": "enemy_phase",
+      "character_id": "guy",
+      "cause_zh": "restart-12 Turn14重试2敌阶段：Guy(7,22)HP10被Iron sword/Iron lance杀→HP0（“I will be... the best swordsman in all of Sacae...”）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "当前线restart-12永久损失；时间魔法已用尽，接受并继续。",
+      "evidence": [
+        "saves/states/ch16_446_t14_restart12.sav",
+        "saves/states/ch16_452_t15_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12"
+    },
+    {
+      "id": "loss-ch16-restart12-serra",
+      "chapter_id": "ch16",
+      "turn": 14,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "cause_zh": "restart-12 Turn14重试2敌阶段：Serra(7,23)HP9被Iron lance杀→HP0（“Ooh! Why me? This is SO annoying!”）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "当前线restart-12永久损失；时间魔法已用尽，接受并继续。",
+      "evidence": [
+        "saves/states/ch16_446_t14_restart12.sav",
+        "saves/states/ch16_452_t15_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12"
     }
   ],
   "ordinary_undo": {
@@ -1492,9 +1579,167 @@
       "timeline_id": "ch16-restart-10",
       "voided_by": "restart-ch16-11",
       "attempt_outcome": "game_over_restart"
+    },
+    {
+      "id": "loss-ch16-restart11-bartre",
+      "chapter_id": "ch16",
+      "turn": 7,
+      "phase": "enemy_phase",
+      "character_id": "bartre",
+      "cause_zh": "ch16-restart-11 Turn7敌方阶段：Bartre(11,22 HP18)被红21 Ironlance等围攻及红6/红9 Ironbow射击→HP0阵亡（EXP51；flags05；“Errgh.. I’m done for...”）；按用户必要牺牲授权接受。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "restart-11于Turn47 Boss已死未Seize；用户批评队伍/要求重开restart-12，该损失不计入当前线，仅保留历史。",
+      "evidence": [
+        "saves/states/ch16_324_t8_restart11_redo.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-11",
+      "voided_by": "restart-ch16-12",
+      "attempt_outcome": "superseded_restart"
+    },
+    {
+      "id": "loss-ch16-restart12-t13try-serra",
+      "chapter_id": "ch16",
+      "turn": 13,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "cause_zh": "restart-12第一次Turn13：第一次Turn13敌阶段被Iron sword/Iron lance杀。",
+      "reloaded": true,
+      "counted_formal": true,
+      "formal_use_id": "rtm-ch16-12-03",
+      "later_note_zh": "由rtm-ch16-12-03回Turn13起点作废，不计当前线永久损失。",
+      "evidence": [
+        "saves/states/ch16_438_t13_restart12.sav",
+        "saves/states/ch16_440_t14_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12",
+      "voided_by": "rtm-ch16-12-03",
+      "attempt_outcome": "rewound_time_magic"
+    },
+    {
+      "id": "loss-ch16-restart12-t13try-bartre",
+      "chapter_id": "ch16",
+      "turn": 13,
+      "phase": "enemy_phase",
+      "character_id": "bartre",
+      "cause_zh": "restart-12第一次Turn13：第一次Turn13敌阶段被Ironlance杀。",
+      "reloaded": true,
+      "counted_formal": true,
+      "formal_use_id": "rtm-ch16-12-03",
+      "later_note_zh": "由rtm-ch16-12-03回Turn13起点作废，不计当前线永久损失。",
+      "evidence": [
+        "saves/states/ch16_438_t13_restart12.sav",
+        "saves/states/ch16_440_t14_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12",
+      "voided_by": "rtm-ch16-12-03",
+      "attempt_outcome": "rewound_time_magic"
+    },
+    {
+      "id": "loss-ch16-restart12-t13try-eliwood",
+      "chapter_id": "ch16",
+      "turn": 13,
+      "phase": "enemy_phase",
+      "character_id": "eliwood",
+      "cause_zh": "restart-12第一次Turn13：第一次Turn13敌阶段在8,23被Iron sword/Flux杀→GAME OVER。",
+      "reloaded": true,
+      "counted_formal": true,
+      "formal_use_id": "rtm-ch16-12-03",
+      "later_note_zh": "由rtm-ch16-12-03回Turn13起点作废，不计当前线永久损失。",
+      "evidence": [
+        "saves/states/ch16_438_t13_restart12.sav",
+        "saves/states/ch16_440_t14_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12",
+      "voided_by": "rtm-ch16-12-03",
+      "attempt_outcome": "rewound_time_magic"
+    },
+    {
+      "id": "loss-ch16-restart12-t13try2-eliwood",
+      "chapter_id": "ch16",
+      "turn": 13,
+      "phase": "enemy_phase",
+      "character_id": "eliwood",
+      "cause_zh": "第二次Turn13：Eliwood6,23 HP8未用Vulnerary，被Ironlance杀→GAME OVER",
+      "reloaded": true,
+      "counted_formal": true,
+      "formal_use_id": "rtm-ch16-12-04",
+      "later_note_zh": "由rtm-04回Turn13起点作废，不计当前线永久损失。",
+      "evidence": [
+        "saves/states/ch16_438_t13_restart12.sav",
+        "saves/states/ch16_444_t14_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12",
+      "voided_by": "rtm-ch16-12-04",
+      "attempt_outcome": "rewound_time_magic"
+    },
+    {
+      "id": "loss-ch16-restart12-t14try-guy",
+      "chapter_id": "ch16",
+      "turn": 14,
+      "phase": "enemy_phase",
+      "character_id": "guy",
+      "cause_zh": "restart-12 Turn14第一次：guy在敌阶段阵亡（Eliwood在6,21被Iron sword/Ironlance/Flux围攻；Guy/Serra在7,22/7,23被围）→GAME OVER。",
+      "reloaded": true,
+      "counted_formal": true,
+      "formal_use_id": "rtm-ch16-12-05",
+      "later_note_zh": "由rtm-ch16-12-05回Turn14作废，不计当前线永久损失。",
+      "evidence": [
+        "saves/states/ch16_448_t14mid_restart12.sav",
+        "saves/states/ch16_450_t15_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12",
+      "voided_by": "rtm-ch16-12-05",
+      "attempt_outcome": "rewound_time_magic"
+    },
+    {
+      "id": "loss-ch16-restart12-t14try-serra",
+      "chapter_id": "ch16",
+      "turn": 14,
+      "phase": "enemy_phase",
+      "character_id": "serra",
+      "cause_zh": "restart-12 Turn14第一次：serra在敌阶段阵亡（Eliwood在6,21被Iron sword/Ironlance/Flux围攻；Guy/Serra在7,22/7,23被围）→GAME OVER。",
+      "reloaded": true,
+      "counted_formal": true,
+      "formal_use_id": "rtm-ch16-12-05",
+      "later_note_zh": "由rtm-ch16-12-05回Turn14作废，不计当前线永久损失。",
+      "evidence": [
+        "saves/states/ch16_448_t14mid_restart12.sav",
+        "saves/states/ch16_450_t15_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12",
+      "voided_by": "rtm-ch16-12-05",
+      "attempt_outcome": "rewound_time_magic"
+    },
+    {
+      "id": "loss-ch16-restart12-t14try-eliwood",
+      "chapter_id": "ch16",
+      "turn": 14,
+      "phase": "enemy_phase",
+      "character_id": "eliwood",
+      "cause_zh": "restart-12 Turn14第一次：eliwood在敌阶段阵亡（Eliwood在6,21被Iron sword/Ironlance/Flux围攻；Guy/Serra在7,22/7,23被围）→GAME OVER。",
+      "reloaded": true,
+      "counted_formal": true,
+      "formal_use_id": "rtm-ch16-12-05",
+      "later_note_zh": "由rtm-ch16-12-05回Turn14作废，不计当前线永久损失。",
+      "evidence": [
+        "saves/states/ch16_448_t14mid_restart12.sav",
+        "saves/states/ch16_450_t15_restart12.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-12",
+      "voided_by": "rtm-ch16-12-05",
+      "attempt_outcome": "rewound_time_magic"
     }
   ],
-  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。 第16章追加：ch16-restart-05 Turn9 Eliwood阵亡GAME OVER后，按授权第6次从章首重开ch16-restart-07（正式5/5不重置，全局23）。 第16章追加：ch16-restart-07 Turn9 Serra阵亡后，按授权第7次从章首重开ch16-restart-08（正式5/5不重置，全局23）。 用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。 用户2026-12-21指示：“每次从章首重试时，更新时间魔法的可用次数。”本尝试ch16-restart-08恢复可用5次；Turn23敌阶段Lowen阵亡、Turn24 Rebecca攻击红22时被Flux反击阵亡后，使用其中1次正式时间魔法读回Turn23起点ch16_162重做（Lowen/Rebecca均存活）；当前尝试已用1/5、剩余4。 用户2026-12-21进一步指示：“你记住你现在这一关卡的经验，然后上网查一查这一关的攻略，然后重启这一章，刷新时间魔法的次数，尝试完成这一章。”→已整理实战经验并查阅外部攻略（reports/ch16_guide.md；RPGClassics/IGN/FireEmblemWiki等），从第16章Turn1起点开启新尝试ch16-restart-09（第10次章首尝试/第9次章首重试）；按新规刷新本尝试正式时间魔法可用次数为5（used0/remaining5）；历史全局23不抹去。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”新线ch16-restart-09刷新5次；Turn11首次尝试中Bartre阵亡后，使用本尝试第1次时间魔法（rtm-ch16-09-01）读回Turn11起点ch16_190重做，保住Bartre；当前尝试已用1/5、剩余4。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”restart-09刷新5次；rtm-ch16-09-01回Turn11救Bartre（用1）；Turn16第一次Eliwood在9,14阵亡→GAME OVER，用rtm-ch16-09-02读回Turn16起点ch16_202重做（用2）；当前尝试已用2/5、剩余3。 用户2026-12-21新规：每次章首重试刷新正式时间魔法可用次数为5。restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre（用1）；rtm-ch16-09-02回Turn16救Eliwood（用2）；Turn26 Eliwood在6,11被红5 Flux击杀→GAME OVER，用rtm-ch16-09-03读回Turn26起点ch16_228重做（用3）；当前已用3/5、剩余2。 ch16-restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre；rtm-ch16-09-02回Turn16救Eliwood；rtm-ch16-09-03回Turn26救Eliwood（红5 Flux）；rtm-ch16-09-04回Turn38救Hector（红7 Flux，Hector阵亡→GAME OVER）；当前已用4/5、剩余1；历史全局23保留。 ch16-restart-09刷新5次已全部用完：rtm-ch16-09-01回Turn11救Bartre；-02回Turn16救Eliwood；-03回Turn26救Eliwood（红5 Flux）；-04回Turn38救Hector（红7 Flux GAME OVER）；-05回Turn39救Eliwood（红2 Steelbow GAME OVER）；当前已用5/5、剩余0；正式全局23保留。 restart-10：第11次章首尝试，因restart-09 Turn47残阵6人无远程+时间魔法耗尽无法收尾而重启；按用户“每次章首重试刷新时间魔法可用次数”规则刷新5次（0用5剩）；restart-09已用5次封存，历史全局23不重置。 restart-11：restart-10 GAME OVER且5/5用尽后章首重试；按用户规则刷新5次（0用5剩）；历史全局23不重置。",
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。 第16章追加：ch16-restart-05 Turn9 Eliwood阵亡GAME OVER后，按授权第6次从章首重开ch16-restart-07（正式5/5不重置，全局23）。 第16章追加：ch16-restart-07 Turn9 Serra阵亡后，按授权第7次从章首重开ch16-restart-08（正式5/5不重置，全局23）。 用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。 用户2026-12-21指示：“每次从章首重试时，更新时间魔法的可用次数。”本尝试ch16-restart-08恢复可用5次；Turn23敌阶段Lowen阵亡、Turn24 Rebecca攻击红22时被Flux反击阵亡后，使用其中1次正式时间魔法读回Turn23起点ch16_162重做（Lowen/Rebecca均存活）；当前尝试已用1/5、剩余4。 用户2026-12-21进一步指示：“你记住你现在这一关卡的经验，然后上网查一查这一关的攻略，然后重启这一章，刷新时间魔法的次数，尝试完成这一章。”→已整理实战经验并查阅外部攻略（reports/ch16_guide.md；RPGClassics/IGN/FireEmblemWiki等），从第16章Turn1起点开启新尝试ch16-restart-09（第10次章首尝试/第9次章首重试）；按新规刷新本尝试正式时间魔法可用次数为5（used0/remaining5）；历史全局23不抹去。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”新线ch16-restart-09刷新5次；Turn11首次尝试中Bartre阵亡后，使用本尝试第1次时间魔法（rtm-ch16-09-01）读回Turn11起点ch16_190重做，保住Bartre；当前尝试已用1/5、剩余4。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”restart-09刷新5次；rtm-ch16-09-01回Turn11救Bartre（用1）；Turn16第一次Eliwood在9,14阵亡→GAME OVER，用rtm-ch16-09-02读回Turn16起点ch16_202重做（用2）；当前尝试已用2/5、剩余3。 用户2026-12-21新规：每次章首重试刷新正式时间魔法可用次数为5。restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre（用1）；rtm-ch16-09-02回Turn16救Eliwood（用2）；Turn26 Eliwood在6,11被红5 Flux击杀→GAME OVER，用rtm-ch16-09-03读回Turn26起点ch16_228重做（用3）；当前已用3/5、剩余2。 ch16-restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre；rtm-ch16-09-02回Turn16救Eliwood；rtm-ch16-09-03回Turn26救Eliwood（红5 Flux）；rtm-ch16-09-04回Turn38救Hector（红7 Flux，Hector阵亡→GAME OVER）；当前已用4/5、剩余1；历史全局23保留。 ch16-restart-09刷新5次已全部用完：rtm-ch16-09-01回Turn11救Bartre；-02回Turn16救Eliwood；-03回Turn26救Eliwood（红5 Flux）；-04回Turn38救Hector（红7 Flux GAME OVER）；-05回Turn39救Eliwood（红2 Steelbow GAME OVER）；当前已用5/5、剩余0；正式全局23保留。 restart-10：第11次章首尝试，因restart-09 Turn47残阵6人无远程+时间魔法耗尽无法收尾而重启；按用户“每次章首重试刷新时间魔法可用次数”规则刷新5次（0用5剩）；restart-09已用5次封存，历史全局23不重置。 restart-11：restart-10 GAME OVER且5/5用尽后章首重试；按用户规则刷新5次（0用5剩）；历史全局23不重置。 restart-11：rtm-ch16-11-01（Turn11重做；误以为Serra有Heal staff结果她只剩Vulnerary）；当前已用1/5、剩4；历史全局23保留。",
   "chapter_restarts": [
     {
       "id": "restart-ch15-01",
@@ -2066,6 +2311,42 @@
         "saves/states/ch16_169_t1_restart09.sav"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "restart-ch16-12",
+      "chapter_id": "ch16",
+      "attempt_index": 13,
+      "authorized_by_zh": "用户2026-12-21晚：“你记住自己学到的经验，刷新时间魔法，读档重开这一章吧”",
+      "reason_zh": "restart-11推进至Turn47，Boss已被Marcus Hammer击杀；但用户发现Lowen/Rebecca/Oswin/Serra/Guy/Dorcas/Matthew七人长期停在初始点未动，批评队伍未统一升级、拉得太长、未用全员。按用户指示重开本章。",
+      "from_timeline_id": "ch16-restart-11",
+      "new_timeline_id": "ch16-restart-12",
+      "from_checkpoint": "saves/states/ch16_309_t1_restart11.sav",
+      "new_checkpoint": "saves/states/ch16_408_t1_restart12.sav",
+      "restart_turn": 1,
+      "started_at": "2026-12-21T20:52:28+08:00",
+      "formal_counted": false,
+      "formal_total_after": 23,
+      "formal_rule_note_zh": "历史全局23保留；按用户指示本次章首重试刷新正式时间魔法可用次数为5。",
+      "learnings_zh": [
+        "全员必须每回合有任务；禁止连续两回合原地无任务",
+        "先读开场/第7回合等对话与攻略机制，再定路线",
+        "先功能（治疗/救出/开箱/访问/说得）后战斗；弱单位收尾、强单位削血顶线",
+        "队形短、每2-3回合整队；EXP轮转；所有出场单位至少1次实质EXP/功能贡献",
+        "第16章特殊机制：第7回合Caelin士兵越狱；Lucius获Vulnerary+光魔法书；≥1士兵存活解锁16x；Raven需Priscilla/Lucius需Raven；增援6 Cavalier+4 Shaman（Boss死后停）；宝箱Silver Sword/Knight Crest/Unlock/Hero Crest；钥匙由Matthew/专人携带"
+      ],
+      "time_magic_refill": {
+        "limit": 5,
+        "used": 0,
+        "remaining": 5,
+        "policy_zh": "每次章首重试刷新5次可用。"
+      },
+      "evidence": [
+        "reports/ch16_guide.md",
+        "docs/TEAM_ACTION_DOCTRINE.md",
+        "saves/states/ch16_406_t47_restart11_victoryprep.sav",
+        "saves/states/ch16_408_t1_restart12.sav"
+      ],
+      "confidence": "high"
     }
   ],
   "retry_refill_policy_zh": "用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。",
@@ -2176,18 +2457,35 @@
       "timeline_id": "ch16-restart-11",
       "attempt_index": 12,
       "granted": 5,
-      "used_in_attempt": 0,
-      "remaining": 5,
+      "used_in_attempt": 1,
+      "remaining": 4,
       "note_zh": "restart-10 GAME OVER且5/5用尽，章首重试restart-11；按用户规则刷新正式时间魔法可用次数为5（历史formal_total=23不重置）。"
+    },
+    {
+      "id": "refill-ch16-restart-12",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-12",
+      "attempt_index": 13,
+      "granted": 5,
+      "used_in_attempt": 5,
+      "remaining": 0,
+      "note_zh": "用户批评restart-11只操控少数角色、7人停在初始点；要求记住经验、刷新时间魔法、读档重开本章。restart-12刷新5/5。"
     }
   ],
   "current_attempt_time_magic": {
     "chapter_id": "ch16",
-    "timeline_id": "ch16-restart-11",
+    "timeline_id": "ch16-restart-13",
     "limit": 5,
-    "used": 0,
-    "remaining": 5,
-    "policy_zh": "restart-11刷新5次：已用0/5、剩余5；历史全局23保留；restart-10的-01~-05封存。"
+    "used": 5,
+    "remaining": 0,
+    "use_ids": [
+      "rtm-ch16-12-01",
+      "rtm-ch16-12-02",
+      "rtm-ch16-13-01",
+      "rtm-ch16-13-02",
+      "rtm-ch16-13-03"
+    ],
+    "policy_zh": "restart-13：沿用ch16_438存档已用2/5（rtm-01/02）；Turn18三次回档用rtm-ch16-13-01~03（Hector死亡GAME OVER×3，调整Hector位置/Rescue目标）；共5/5用尽、剩0。"
   },
   "retry_formal_uses": [
     {
@@ -2425,7 +2723,227 @@
       "outcome_zh": "重做仍GAME OVER（Eliwood HP0 EXP94）；时间魔法restart-10已用5/5、剩0；章首重试restart-11刷新5/5；restart-10损失Guy/Bartre移入历史失败尝试。",
       "counted_formal": true,
       "note_zh": "restart-10第5次（最后一次）时间魔法；失败后按章首重试刷新restart-11。"
+    },
+    {
+      "id": "rtm-ch16-11-01",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-11",
+      "attempt_index": 12,
+      "reward_pool": 5,
+      "used_before": 0,
+      "used_after": 1,
+      "remaining_after": 4,
+      "turn_discovered": 11,
+      "character_ids": [
+        "dorcas",
+        "rebecca",
+        "serra"
+      ],
+      "cause_zh": "Turn11第一次：Hector用Vulnerary HP13→22；Marcus→11,25 Silver lance杀红9 EXP42→46；计划让Dorcas13,26→13,27、Serra14,27→13,27治疗Dorcas HP7；但Serra的Heal staff已耗尽（只剩Vulnerary），误操作成Serra自用Vulnerary HP9→19，Dorcas HP7留在13,27未被治疗/未脱险，红17(12,26 HP4)等可杀。",
+      "rewind_to_checkpoint": "saves/states/ch16_330_t11_restart11.sav",
+      "rewind_to_turn": 11,
+      "replan_zh": "读回Turn11起点ch16_330重做：Hector Vulnerary HP13→22；Marcus→11,25 Silver lance杀红9（EXP46）；Serra14,27→13,27用Vulnerary HP9→19并作肉盾（无Staff）；Dorcas13,26→14,27（携Rebecca）；Lowen14,26 Wait；Oswin7,27杀红18(7,26 HP7)→EXP54；Matthew15,27待机；End→Serra HP19被红17 Ironlance击中伤害0；Hector HP22→15；Marcus HP29→28；无人阵亡；Turn12起点ch16_332。",
+      "outcome_zh": "重做成功：Turn12起点ch16_332_t12_restart11.sav，蓝10无人阵亡；Dorcas HP7携Rebecca存活，Serra HP19，Hector HP15携Eliwood；红20；restart-11时间魔法已用1/5、剩余4。",
+      "counted_formal": true,
+      "note_zh": "restart-11第1次时间魔法：读回Turn11起点重做；教训：Serra Heal staff已耗尽（只剩Vulnerary），不能治疗；珍视她仅剩的19 HP和Vulnerary。"
+    },
+    {
+      "id": "rtm-ch16-12-01",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-12",
+      "attempt_index": 13,
+      "reward_pool": 5,
+      "used_before": 0,
+      "used_after": 1,
+      "remaining_after": 4,
+      "turn_discovered": 2,
+      "character_ids": [
+        "rebecca"
+      ],
+      "cause_zh": "restart-12第一次Turn1敌阶段：Rebecca(12,24)HP8被red17(10,22→12,21?) Ironbow射击→HP0（“Forgive me... Brother...”）。Rebecca为关键远程，读回Turn1。",
+      "rewind_to_checkpoint": "saves/states/ch16_408_t1_restart12.sav",
+      "rewind_to_turn": 1,
+      "used_at": "2026-12-21T21:18:59+08:00",
+      "note_zh": "重做Turn1：Rebecca改到11,27后撤，不攻击red18；Guy Killing edge击杀red18；全员11人行动；重做后无阵亡，Turn2起点红23（red5/red18死，red17 HP9）。"
+    },
+    {
+      "id": "rtm-ch16-12-02",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-12",
+      "attempt_index": 13,
+      "reward_pool": 5,
+      "used_before": 1,
+      "used_after": 2,
+      "remaining_after": 3,
+      "turn_discovered": 7,
+      "character_ids": [
+        "dorcas"
+      ],
+      "cause_zh": "restart-12第一次Turn6敌阶段：Dorcas(12,15)HP16被多支Ironbow集火→HP0阵亡（“I’m sorry, Natalie.”等）。Dorcas为Lv9主力斧手，读回Turn6。",
+      "rewind_to_checkpoint": "saves/states/ch16_420_t6_restart12.sav",
+      "rewind_to_turn": 6,
+      "used_at": "2026-12-21T22:44:57+08:00",
+      "note_zh": "重做Turn6：Dorcas改撤12,17（R2 D3），无人阵亡；Turn7-8推进至Turn8 mid（ch16_428）；Dorcas HP6存活；Marcus HP11；Bartre携Serra；红14；绿4全活。"
+    },
+    {
+      "id": "rtm-ch16-12-03",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-12",
+      "attempt_index": 13,
+      "reward_pool": 5,
+      "used_before": 2,
+      "used_after": 3,
+      "remaining_after": 2,
+      "turn_discovered": 14,
+      "character_ids": [
+        "serra",
+        "bartre",
+        "eliwood"
+      ],
+      "cause_zh": "restart-12第一次Turn13敌阶段：Serra被Iron sword/Iron lance杀；Bartre被Ironlance杀；Eliwood在8,23被Iron sword/Flux杀→GAME OVER。三人都无法继续，读回Turn13起点。",
+      "rewind_to_checkpoint": "saves/states/ch16_438_t13_restart12.sav",
+      "rewind_to_turn": 13,
+      "used_at": "2026-12-21T23:24:35+08:00",
+      "note_zh": "回Turn13重做：Eliwood改撤6,23（HP8）；其余尚未行动；存mid ch16_442；之前Turn12永久损失Dorcas/Matthew保留；绿53 HP25仍由Marcus携带存活；TM3/5用剩2。"
+    },
+    {
+      "id": "rtm-ch16-12-04",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-12",
+      "attempt_index": 13,
+      "reward_pool": 5,
+      "used_before": 3,
+      "used_after": 4,
+      "remaining_after": 1,
+      "turn_discovered": 14,
+      "character_ids": [
+        "eliwood"
+      ],
+      "cause_zh": "第二次Turn13：Eliwood6,23 HP8（其自带Vulnerary×3未使用）被Ironlance杀→GAME OVER；读回Turn13起点。",
+      "rewind_to_checkpoint": "saves/states/ch16_438_t13_restart12.sav",
+      "rewind_to_turn": 13,
+      "used_at": "2026-12-21T23:41:59+08:00",
+      "note_zh": "第三次Turn13：Eliwood使用Vulnerary HP8→18后存活；但Bartre、Marcus阵亡；Turn14 mid ch16_448；Lowen已Rescue Caelin53；TM4/5用剩1。"
+    },
+    {
+      "id": "rtm-ch16-12-05",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-12",
+      "attempt_index": 13,
+      "reward_pool": 5,
+      "used_before": 4,
+      "used_after": 5,
+      "remaining_after": 0,
+      "turn_discovered": 15,
+      "character_ids": [
+        "eliwood",
+        "guy",
+        "serra"
+      ],
+      "cause_zh": "restart-12 Turn14第一次：Eliwood6,21 HP18被Iron sword/Ironlance/Flux围攻阵亡；Guy、Serra亦阵亡→GAME OVER。",
+      "rewind_to_checkpoint": "saves/states/ch16_448_t14mid_restart12.sav",
+      "rewind_to_turn": 14,
+      "used_at": "2026-12-21T23:52:31+08:00",
+      "note_zh": "用最后一次时间魔法回Turn14；重载ch16_446重做Lowen Rescue Caelin53；当前逻辑状态同ch16_448_t14mid：Lowen2,14 HP21携Caelin53 HP25、Eliwood6,23 HP18、Rebecca/Oswin/Hector/Serra/Guy未行动；TM5/5用尽。"
+    },
+    {
+      "id": "rtm-ch16-13-01",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-13",
+      "attempt_index": 18,
+      "reward_pool": 5,
+      "turn_discovered": 19,
+      "character_ids": [
+        "hector"
+      ],
+      "cause_zh": "Turn18第一次：Hector在5,18 HP11被Steelbow/Flux杀→GAME OVER（Hector也是领主，死亡即GAME OVER）",
+      "rewind_to_checkpoint": "saves/states/ch16_472_t18_restart13.sav",
+      "rewind_to_turn": 18,
+      "used_at": "2026-12-22T00:56:54+08:00",
+      "note_zh": "回Turn18起点ch16_472；Hector改走5,18/治疗；Lowen误Rescue Oswin（目标默认Oswin，需Down选Caelin）。"
+    },
+    {
+      "id": "rtm-ch16-13-02",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-13",
+      "attempt_index": 18,
+      "reward_pool": 5,
+      "turn_discovered": 19,
+      "character_ids": [
+        "hector"
+      ],
+      "cause_zh": "Turn18第二次：Hector5,18 HP11仍被Steelbow+Flux杀→GAME OVER",
+      "rewind_to_checkpoint": "saves/states/ch16_472_t18_restart13.sav",
+      "rewind_to_turn": 18,
+      "used_at": "2026-12-22T00:56:54+08:00",
+      "note_zh": "回Turn18起点；Hector改7,18 HP11用Vulnerary；Lowen正确Rescue Caelin53。"
+    },
+    {
+      "id": "rtm-ch16-13-03",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-13",
+      "attempt_index": 18,
+      "reward_pool": 5,
+      "turn_discovered": 19,
+      "character_ids": [
+        "hector"
+      ],
+      "cause_zh": "Turn18第三次：Hector7,18 HP11仍被Flux杀→GAME OVER；Caelin53已由Lowen携带",
+      "rewind_to_checkpoint": "saves/states/ch16_472_t18_restart13.sav",
+      "rewind_to_turn": 18,
+      "used_at": "2026-12-22T00:56:54+08:00",
+      "note_zh": "回Turn18起点；Hector改8,18 HP11用Vulnerary；Lowen正确Rescue Caelin53；敌阶段Hector被Flux打到HP1存活。"
     }
   ],
-  "history_note_retry_rewind_zh": "restart-09刷新5次已全部用完（rtm-ch16-09-01~05）；Turn47残阵6人+时间魔法0无法收尾→主动章首重试restart-10，刷新5次（已用0、剩5）；历史formal_total23保留。 restart-10：rtm-ch16-10-01/-02用于Turn4救Rebecca；已用2/5、剩3。 restart-10：-03用于Turn6救Serra；已用3/5、剩2。 restart-10：-04用于Turn8误操作重来；已用4/5、剩1。 restart-10：-05后GAME OVER，5/5用尽→章首重试restart-11刷新5次（0用5剩）；历史formal_total23保留。"
+  "history_note_retry_rewind_zh": "restart-09刷新5次已全部用完（rtm-ch16-09-01~05）；Turn47残阵6人+时间魔法0无法收尾→主动章首重试restart-10，刷新5次（已用0、剩5）；历史formal_total23保留。 restart-10：rtm-ch16-10-01/-02用于Turn4救Rebecca；已用2/5、剩3。 restart-10：-03用于Turn6救Serra；已用3/5、剩2。 restart-10：-04用于Turn8误操作重来；已用4/5、剩1。 restart-10：-05后GAME OVER，5/5用尽→章首重试restart-11刷新5次（0用5剩）；历史formal_total23保留。 restart-11：rtm-ch16-11-01用于Turn11重做（Serra Heal staff已耗尽误判）；已用1/5、剩4；历史formal_total23保留。",
+  "attempt_outcomes": [
+    {
+      "id": "attempt-ch16-restart-12-outcome",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-12",
+      "outcome": "failed_game_over",
+      "turn": 15,
+      "time_magic_used": 5,
+      "time_magic_remaining": 0,
+      "summary_zh": "ch16-restart-12：Turn1→15；两次Turn13 GAME OVER+Turn14 GAME OVER+Turn15 GAME OVER；TM5/5用尽；最终Turn15敌阶段Eliwood5,22 HP11被Iron sword/Ironlance击杀→GAME OVER（Rebecca升Lv3 HP2存活；Lowen HP21携Caelin53 HP13；Hector20；Oswin32）；本章未通关。",
+      "evidence": [
+        "saves/states/ch16_456_t16_restart12.sav",
+        "saves/states/ch16_454_t16_restart12.sav",
+        "saves/states/ch16_452_t15_restart12.sav"
+      ],
+      "recorded_at": "2026-12-22T00:10:27+08:00"
+    },
+    {
+      "id": "attempt-ch16-restart-13-start",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-13",
+      "outcome": "cleared",
+      "turn": 13,
+      "time_magic_used": 2,
+      "time_magic_remaining": 3,
+      "summary_zh": "restart-13：因restart-12在Turn15 GAME OVER且TM耗尽，载入Turn13起点ch16_438重新尝试；进度到Turn17（蓝5+绿53；红11）；TM沿用存档计数已用2余3；learned lessons: Eliwood用Vulnerary；不站敌群；低血单位慎入；Lowen保53。",
+      "evidence": [
+        "saves/states/ch16_438_t13_restart12.sav",
+        "saves/states/ch16_468_t17_restart13.sav"
+      ],
+      "recorded_at": "2026-12-22T00:32:56+08:00",
+      "outcome_turn": 38,
+      "note_zh": "restart-13最终通关：Turn38 Eliwood Seize 14,1；蓝5+绿Caelin53存活；Oswin MVP击杀Boss Bernard；TM已用尽（含紧急回档）。"
+    },
+    {
+      "id": "attempt-ch16-restart-13-cleared",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-13",
+      "outcome": "cleared",
+      "turn": 38,
+      "time_magic_used": 5,
+      "time_magic_remaining": 0,
+      "summary_zh": "ch16-restart-13（T13起点挽救线）通关：Turn38 Eliwood14,4→14,1 Seize；存活Eliwood/Lowen/Rebecca/Hector/Oswin + Caelin53 HP10及Lucius；永久损失Dorcas/Matthew/Marcus/Bartre/Serra/Guy；Oswin Lv16击杀Boss Bernard/red8/red14/red15/red16；16x解锁并进入。",
+      "evidence": [
+        "saves/states/ch16_528_t38_restart13.sav",
+        "saves/states/ch16x_001_t1_restart13.sav"
+      ],
+      "recorded_at": "2026-12-22T02:14:17+08:00"
+    }
+  ]
 }
