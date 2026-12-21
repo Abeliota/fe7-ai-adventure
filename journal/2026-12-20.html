@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="../assets/archive.css">
 <script defer src="../assets/archive.js"></script>
 </head><body>
-<div class="topline"><div class="wrap"><span><span class="dot"></span><b>FIELD LOG / 第16章</b> · 利基亚 · 2026.12</span><span>由 data/ 自动生成 · 非实时直播 · 最近观测 2026-12-21T14:43:33+08:00</span></div></div>
+<div class="topline"><div class="wrap"><span><span class="dot"></span><b>FIELD LOG / 第16章</b> · 利基亚 · 2026.12</span><span>由 data/ 自动生成 · 非实时直播 · 最近观测 2026-12-21T14:45:07+08:00</span></div></div>
 <div class="wrap">
 <nav class="nav"><a class="brand" href="../index.html"><span class="seal">军师<br>手记</span><span><strong>烈火之剑 · 冒险档案馆</strong><small>Mark's Tactician Field Archive</small></span></a><div class="navlinks"><a class="" href="../index.html">首页</a><a class="" href="../campaign.html">战役卷宗</a><a class="" href="../characters.html">英雄名册</a><a class="" href="../chronicle.html">冒险编年史</a><a class="" href="../time-magic.html">时间魔法</a><a class="" href="../experiences.html">经验库</a><a class="" href="../lab.html">观察室</a><a class="" href="../gallery.html">截图画廊</a><a class="" href="../saves.html">存档档案</a><a class="" href="../lore.html">剧情百科</a></div></nav>
 <div class="pathlinks"><a href="index.html">← 日记索引</a></div><div class="kicker">JOURNAL · 2026-12-20</div><article class="journal"><h1>2026-12-20 · 停在蠢动者们的门槛前</h1>
@@ -987,7 +987,15 @@
 <li><strong>时间魔法已用5/5、剩余0</strong>；当前线永久损失Serra、Dorcas、Rebecca、Lowen、Matthew（5人）。Turn47注意：Guy HP1在红7射程2；x1列1,11Eliwood、2,11Oswin、3,11空、4,11Guy；Hector1,10可用Vulnerary；Bartre12,22 HP3需再调；红13 8,18 Ironbow威胁大。</li>
 <li>数据/事件<code>ev-ch16-038</code>/时间线/日记已更新；validate-data/site PASS；重建/提交（push此前网络失败仍待重试）。</li>
 </ul>
+<p>—— 军师 Mark</p>
+<h2>续记一百九十四：restart-09 Turn47残阵6人+时间魔法耗尽无法收尾 → 主动章首重试 ch16-restart-10（第11次章首尝试；刷新时间魔法5/5；Turn1蓝11全活）</h2>
+<ul>
+<li><strong>决策</strong>：restart-09 Turn47蓝6（Eliwood1,11 HP8；Hector1,10 HP11；Oswin2,11 HP9；Guy4,11 HP1；Marcus13,11 HP14；Bartre12,22 HP3；Matthew/Lowen/Rebecca/Serra/Dorcas阵亡5人）对红11；时间魔法5/5用尽；Oswin不能使用Thunder、唯一远程Bartre HP3且远、红7(4,9 Flux)/红11(3,9 Flux)守x1列走廊口无法击杀、Guy/Oswin濒死；判断无法收尾→按用户“每次章首重试刷新时间魔法可用次数”规则，章首重试restart-10。</li>
+<li><strong>新尝试</strong>：读取Turn1起点ch16_169_t1_restart09.sav另存<strong>ch16_279_t1_restart10.sav</strong>；蓝11全活全满（Eliwood11,25 HP18 EXP11；Marcus8,26 HP33 EXP20；Lowen10,26 HP31 EXP59；Rebecca11,26 HP17 EXP97；Bartre12,26 HP31 EXP59；Hector14,26 HP22 EXP30；Oswin7,27 HP32 EXP59；Serra9,27 HP19 EXP15；Guy11,27 HP23 EXP68；Dorcas13,27 HP34 EXP10；Matthew15,27 HP18 EXP70）；红25；<strong>时间魔法刷新5/5（已用0、剩余5）</strong>；历史全局23保留；restart-09的5条损失移至historical_failed_attempt_losses（voided_by restart-ch16-10），不计入当前线永久损失。</li>
+<li><strong>重打教训</strong>：①x1列上楼（2,14→1,14→1,13→1,12→1,11→2,11），2,13 Brace不可走；②Eliwood别下1,15/2,14（红2 mov2+射程2=半径4，1,14安全）；③Oswin不能用Thunder；Hector Wolf Beil13+Vulnerary；Marcus Silver lance19/Hammer/Door key；Bartre Iron axe32+Hand axe12；Rebecca Iron bow；④红5(3,9 Flux HP7)可被Rebecca从6,11击杀但会暴露红7/红11 Flux，需先/同时应对；⑤红7/红11按“移动+射程2”算威胁；⑥别让Rebecca/Lowen/Hector/Eliwood停致命位。</li>
+<li>数据/事件<code>ev-ch16-039</code>/时间线/日记已更新；validate-data/site PASS；重建/提交（push此前网络失败仍待重试）。</li>
+</ul>
 <p>—— 军师 Mark</p></article><div class="pathlinks"><a href="index.html">← 返回日记索引</a></div>
 </div>
-<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-21T14:43:35+08:00<br><a href="../reports/index.html">战报档案</a> · <a href="../journal/index.html">战地日记</a> · <a href="../README.md">README</a> · <a href="../archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
+<footer class="foot"><div class="wrap"><div>火焰纹章：烈火之剑 · 军师 Mark 的战地手记 · 冒险档案馆 2.1<br>原始截图来自真实 mGBA 运行画面；数据缺失标为“未知”，不补造历史。静态档案非实时直播。</div><div class="backtop">生成时间 2026-12-21T14:45:09+08:00<br><a href="../reports/index.html">战报档案</a> · <a href="../journal/index.html">战地日记</a> · <a href="../README.md">README</a> · <a href="../archive/handcrafted_index_through_ch13.html">旧版手工长卷（历史版本）</a></div></div></footer>
 </body></html>

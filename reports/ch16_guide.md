@@ -135,3 +135,15 @@
 - **Turn47起点ch16_278_t47_restart09.sav**：蓝6：Eliwood1,11 HP8；Hector1,10 HP11；Oswin2,11 HP9；Guy4,11 HP1；Marcus13,11 HP14；Bartre12,22 HP3；**Matthew、Lowen、Rebecca、Serra、Dorcas阵亡**。红11：Boss14,1 HP29；红2 3,17 HP17；红3 3,2 HP20；红7 4,9 HP18 Flux；红8 9,5 HP18；红10 1,23 HP16；红11 3,9 HP17 Flux；红13 8,18 HP19 Ironbow；红14 14,5 HP20；红15 15,2 HP19；红16 14,4 HP19。
 - **Turn47注意**：Guy4,11 HP1在红7射程2内；x1列1,11 Eliwood、2,11 Oswin、3,11空、4,11 Guy；Hector1,10 HP11可用Vulnerary自疗；Bartre12,22 HP3需再调向x1（红13 8,18 Ironbow威胁大）；时间魔法已5/5用尽。
 
+## 12. restart-10 章首重试启动（第11次章首尝试；Turn1起点，蓝11全活，时间魔法刷新5/5）
+
+- **原因**：restart-09到Turn47为蓝6残阵（Eliwood1,11 HP8；Hector1,10 HP11；Oswin2,11 HP9；Guy4,11 HP1；Marcus13,11 HP14；Bartre12,22 HP3；Matthew/Lowen/Rebecca/Serra/Dorcas阵亡5人）对红11，时间魔法5/5已用尽；Oswin不能使用Thunder（到3,11菜单无Attack），唯一远程Bartre HP3且远，红7(4,9 Flux)/红11(3,9 Flux)守走廊口无法杀，Guy/Oswin濒死；判断无法收尾→按用户“每次章首重试刷新时间魔法可用次数”规则主动章首重试restart-10。
+- **新尝试**：读取Turn1起点ch16_169_t1_restart09.sav另存ch16_279_t1_restart10.sav；蓝11全活全满；红25；**时间魔法刷新5/5（已用0、剩5）**；历史formal_total=23保留；restart-09的5条永久损失移入historical_failed_attempt_losses(voided_by restart-ch16-10)，不计入当前线最终损失。
+- **重打要点（血泪教训）**：
+  1. 左侧上楼走 **x1列** (2,14→1,14→1,13→1,12→1,11→2,11)；2,13 Brace不可走。
+  2. **Eliwood别下到1,15/2,14**：红2(3,17) Steelbow mov2+射程2=威胁半径4；1,14安全（距5）。
+  3. **Oswin不能使用Thunder**（Thunder是其不可用物品）；Hector只有Wolf Beil13+Vulnerary；Marcus Silver lance19/Steel lance/Hammer/Door key；Bartre Iron axe32+Hand axe12；Rebecca Iron bow+可能有Vulnerary。
+  4. 红5(3,9 Flux HP7)可被Rebecca从6,11 Iron bow击杀但会暴露给红7/红11 Flux；需先/同时处理Flux或用Vulnerary/肉盾保护。
+  5. 红7/红11 Flux按“移动+射程2”算威胁；别把HP11放3,11/4,11/5,11/6,11/7,11；x1列相对安全。
+  6. 别让Lowen停7,11被红11杀；别让Hector停4,11被红7 Flux杀；别让Rebecca停6,11后挨Flux死（她死导致没弓）。
+
