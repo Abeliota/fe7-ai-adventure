@@ -714,6 +714,22 @@
         "saves/states/ch16x_006_t5.sav"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "loss-ch16x-kent",
+      "chapter_id": "ch16",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "kent",
+      "timeline_id": "ch16-restart-13",
+      "cause_zh": "16x The Port of Badon Turn9敌方阶段：Kent(17,7)HP9被海盗Hammer击杀HP0（“Lady Lyndis. Travel safely.”）；接受牺牲继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16x_008_t7.sav",
+        "saves/states/ch16x_011_t10.sav"
+      ],
+      "confidence": "high"
     }
   ],
   "ordinary_undo": {
