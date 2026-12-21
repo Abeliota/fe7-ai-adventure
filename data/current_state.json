@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-21T150148-ch16restart10t4",
-  "updated_at": "2026-12-21T15:01:48+08:00",
-  "observed_at": "2026-12-21T15:01:48+08:00",
+  "id": "state-2026-12-21T151347-ch16restart10t5",
+  "updated_at": "2026-12-21T15:13:47+08:00",
+  "observed_at": "2026-12-21T15:13:47+08:00",
   "mode": "paused",
-  "status_label": "游玩中 · 第16章 ch16-restart-10 Turn4起点（时间魔法0/5已用、剩5）——蓝11：Eliwood10,27 HP18 EXP36；Lowen11,22 HP27 EXP93；Rebecca11,25 Lv2 HP17/18 EXP55；Bartre12,26 Lv5 HP24/32 EXP7；Guy11,26 HP23；Hector14,26 HP22；Oswin7,27 HP32；Serra9,27 HP9；Dorcas13,27；Matthew15,27；Marcus8,26；红22（红5/17/18已死；红7 11,23 HP16 Shortbow；红11 11,20 HP21；红6 6,14）",
+  "status_label": "游玩中 · 第16章 ch16-restart-10 Turn5起点（时间魔法已用2/5、剩3）——蓝11：Eliwood10,27 HP18 EXP36；Lowen12,23 HP27 EXP93；Rebecca12,27 Lv2 HP17/18 EXP55；Bartre12,26 Lv5 HP24/32 EXP7；Guy11,24 Lv6 HP18/23 EXP2；Hector14,26 HP22；Oswin7,27 HP32；Serra9,27 HP9 EXP28；Dorcas13,27；Matthew15,27；Marcus8,26；红21（红5/7/17/18已死；红11 11,22 HP21；红6 11,14 HP21；红19 2,14；红20 1,13；红21 7,15；红23 1,14）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 4,
+  "turn": 5,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "【ch16-restart-10 Turn4起点ch16_286（时间魔法0/5已用、剩5；蓝11；红22）】Turn3：Eliwood10,27 Rapier打10,26红18 HP22→14(EXP36)；Bartre12,26 Hand axe红18 HP14→2(HP31→24；EXP96→7升Lv5 HP24/32)；Rebecca11,26→11,25 Iron bow杀红18(EXP97→44→Lv2 HP17/18→EXP55；红23→22)；Guy11,27→11,26 Wait；End红11(→11,20 HP21)射Rebecca、红7(→11,23 HP16 Shortbow)射Lowen均存活；红6→6,14、红21→3,15、红19→1,10、红20→1,8、红23→1,9；Turn4起点ch16_286：蓝11（Eliwood10,27 HP18 EXP36；Marcus8,26 HP33 EXP20；Lowen11,22 HP27 EXP93；Rebecca11,25 Lv2 HP17/18 EXP55；Bartre12,26 Lv5 HP24/32 EXP7；Hector14,26 HP22；Oswin7,27 HP32；Serra9,27 HP9 EXP28；Guy11,26 HP23 EXP68；Dorcas13,27 HP34 EXP10；Matthew15,27 HP18 EXP70）；红22：Boss14,1 HP29；红1 2,11 HP22；红2 1,20 HP23；红3 3,2 HP20；红4 0,6 HP23；红6 6,14 HP21；红7 11,23 HP16 Shortbow；红8 8,2 HP18；红9 15,15 HP21；红10 1,23 HP16；红11 11,20 HP21；红12 4,14 HP20；红13 5,21 HP19；红14 13,2 HP20；红15 15,2 HP19；红16 14,4 HP19；红19 1,10 HP23；红20 1,8 HP22；红21 3,15 HP19；红22 1,6 HP22；红23 1,9 HP22；红24 10,9 HP25。绿50 Lucius16,9 HP18+51 14,9 HP24+52 15,8 HP24+53 15,9 HP25；时间魔法0/5已用、剩5；历史全局23保留。",
-  "recovery_point": "saves/states/ch16_286_t4_restart10.sav",
+  "progress_zh": "【ch16-restart-10 Turn5起点ch16_292_redo2（时间魔法已用2/5、剩3；蓝11；红21）】Turn4第一次：Rebecca射红7(HP16→10；HP17→8)、Guy Killing edge杀红7(EXP68→1升Lv6)；End红11(11,20→11,23 HP21 Shortbow/Silver Bow)射Rebecca HP8→0阵亡；用rtm-ch16-10-01读回Turn4中盘ch16_287；Serra→11,26 Heal Rebecca HP8→18(EXP39)；End红11仍杀Rebecca HP18→0阵亡；用rtm-ch16-10-02读回Turn4起点ch16_286重排：Rebecca11,25→12,27（远避）；Guy11,26→11,24 Killing edge杀红7 HP16→0（12x2；EXP1升Lv6 HP23/24；红22→21）；Lowen11,22→12,23；End红11(11,20→11,22 HP21)射Guy11,24 HP23→18(EXP2)，Rebecca存活；红6→11,14；红19→2,14；红20→1,13；红21→7,15；红23→1,14；Turn5起点ch16_292_redo2。蓝11：Eliwood10,27 Lv1 HP18/18 EXP36；Marcus8,26 Lv4 HP33 EXP20；Lowen12,23 Lv11 HP27/31 EXP93；Rebecca12,27 Lv2 HP17/18 EXP55；Bartre12,26 Lv5 HP24/32 EXP7；Hector14,26 Lv4 HP22/22 EXP30；Oswin7,27 Lv13 HP32 EXP59；Serra9,27 Lv4 HP9/19 EXP28；Guy11,24 Lv6 HP18/23 EXP2；Dorcas13,27 Lv9 HP34 EXP10；Matthew15,27 Lv3 HP18 EXP70。红21：Boss14,1 HP29；红1 2,11 HP22；红2 1,20 HP23；红3 3,2 HP20；红4 0,6 HP23；红6 11,14 HP21；红8 8,2 HP18；红9 15,15 HP21；红10 1,23 HP16；红11 11,22 HP21；红12 4,14 HP20；红13 5,21 HP19；红14 13,2 HP20；红15 15,2 HP19；红16 14,4 HP19；红19 2,14 HP23；红20 1,13 HP22；红21 7,15 HP19；红22 1,6 HP22；红23 1,14 HP22；红24 10,9 HP25。绿50 Lucius16,9 HP18+51 14,9 HP24+52 15,8 HP24+53 15,9 HP25；时间魔法restart-10 2/5已用、剩3；历史全局23保留。",
+  "recovery_point": "saves/states/ch16_292_t5_restart10_redo2.sav",
   "recovery_point_description": "第15章 restart-05 Turn3 起点（2026-12-20 18:44:32；蓝11存活：Eliwood3,5 HP18 EXP0；Marcus2,8 HP33 EXP20；Lowen4,8 Lv9 HP30 EXP15；Rebecca1,1 HP17 EXP21；Bartre3,4 Lv3 HP30 EXP86；Hector1,3 Lv2 HP20 EXP89；Oswin5,7 Lv9 HP28 EXP35；Serra2,5 Lv1 HP17 EXP82；Guy5,6 Lv4 HP22 EXP45；Dorcas3,7 Lv7 HP16/32 EXP29；Matthew4,4 Lv3 HP18 EXP40；绿5满；敌18只读；正式5/5用尽未重置）。",
-  "previous_stable_checkpoint": "saves/states/ch16_284_t3_restart10.sav",
+  "previous_stable_checkpoint": "saves/states/ch16_286_t4_restart10.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -56,8 +56,8 @@
       "max_hp": 31,
       "exp": 93,
       "pos": [
-        11,
-        22
+        12,
+        23
       ],
       "acted": false,
       "status": "free"
@@ -70,8 +70,8 @@
       "max_hp": 18,
       "exp": 55,
       "pos": [
-        11,
-        25
+        12,
+        27
       ],
       "acted": false,
       "status": "free"
@@ -135,13 +135,13 @@
     {
       "character_id": "guy",
       "name_zh": "疾",
-      "level": 5,
-      "hp": 23,
+      "level": 6,
+      "hp": 18,
       "max_hp": 23,
-      "exp": 68,
+      "exp": 2,
       "pos": [
         11,
-        26
+        24
       ],
       "acted": false,
       "status": "free"
@@ -175,7 +175,7 @@
       "status": "free"
     }
   ],
-  "enemies_remaining": 22,
+  "enemies_remaining": 21,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -213,14 +213,9 @@
       23
     ],
     [
-      6,
+      11,
       14,
       21
-    ],
-    [
-      11,
-      23,
-      16
     ],
     [
       8,
@@ -239,7 +234,7 @@
     ],
     [
       11,
-      20,
+      22,
       21
     ],
     [
@@ -268,17 +263,17 @@
       19
     ],
     [
-      1,
-      10,
+      2,
+      14,
       23
     ],
     [
       1,
-      8,
+      13,
       22
     ],
     [
-      3,
+      7,
       15,
       19
     ],
@@ -289,7 +284,7 @@
     ],
     [
       1,
-      9,
+      14,
       22
     ],
     [
@@ -299,20 +294,22 @@
     ]
   ],
   "next_actions_zh": [
-    "当前实时Turn4起点ch16_286（蓝11；红22；时间魔法0/5已用、剩5）。Eliwood10,27 HP18 EXP36；Lowen11,22 HP27 EXP93；Rebecca11,25 Lv2 HP17/18 EXP55；Bartre12,26 Lv5 HP24/32 EXP7；Guy11,26 HP23；Hector14,26 HP22；Oswin7,27 HP32；Serra9,27 HP9；Dorcas13,27；Matthew15,27；Marcus8,26 HP33。红7 11,23 HP16 Shortbow；红11 11,20 HP21；红6 6,14 HP21；红21 3,15 HP19。",
-    "Turn4重点：红7 Shortbow(11,23 HP16)与红11(11,20 HP21)靠近Lowen11,22/Rebecca11,25；红7刚射Lowen，红11射Rebecca。需优先清这些弓/Flux；可参考restart-09/06已验证路线继续打（Turn4-8）；保持Serra HP9安全（远离红弓）；Rebecca HP17可扛；注意别让Rebecca冲到6,11等Flux杀。",
-    "继续按经验：左侧上楼走x1列；Oswin不能Thunder；Hector Wolf Beil+Vulnerary；Bartre Hand axe；Rebecca Iron bow；时间魔法5次未用，可用于救关键（如Rebecca/Lowen）或保领主。避免restart-09的错误：Eliwood别下1,15/2,14；不把HP11送3,11/4,11等Flux射程；Hector别4,11。",
-    "数据/事件ev-ch16-041已更新；每个Turn前存档。"
+    "当前实时Turn5起点ch16_292_redo2（蓝11；红21；时间魔法restart-10已用2/5、剩3）。Eliwood10,27 HP18 EXP36；Marcus8,26 HP33；Lowen12,23 HP27 EXP93；Rebecca12,27 Lv2 HP17/18 EXP55；Bartre12,26 Lv5 HP24/32 EXP7；Hector14,26 HP22；Oswin7,27 HP32；Serra9,27 HP9 EXP28；Guy11,24 Lv6 HP18/23 EXP2；Dorcas13,27 HP34；Matthew15,27 HP18。红21（红5/7/17/18死）：红11 11,22 HP21；红6 11,14 HP21；红19 2,14 HP23；红20 1,13 HP22；红21 7,15 HP19；红23 1,14 HP22；Boss14,1 HP29等。",
+    "教训：红11 Silver/Shortbow在11,20会移动射11,23等；Rebecca别停11,25（HP18也会被一箭杀18?）；已让Rebecca→12,27安全。红11现在11,22 HP21；可让Guy11,24、Lowen12,23、Rebecca12,27等配合击杀（Rebecca Iron bow从12,27射11,22? dist |1|+5=6 no；需靠近/引）。",
+    "Serra HP9需保护；Guy HP18可战；Lowen无武器仅Wait（不能攻击，只能挡/撤）。Bartre Hand axe、Rebecca Iron bow是远程主力；Hector Wolf Beil+Vulnerary。",
+    "继续按x1列上楼路线；Oswin不能Thunder；别让Eliwood下1,15/2,14；时间魔法剩3次用于关键保命。每步存。"
   ],
   "uncertainties": [
     "Turn35起点：蓝8存活（Rebecca、Matthew、Dorcas已阵亡）；Oswin11,8 Lv11 HP22/30 EXP89；Serra10,10 Lv3 HP7/18 EXP77；Guy10,9 HP22/22 EXP89；Lowen6,4 Lv10 HP31/31 EXP13；Bartre7,4 HP28 EXP51；Eliwood4,6 HP18 EXP61；Hector3,3 HP18/22 EXP94；Marcus3,8 HP33；绿方Lyn8/24、Florina Lv3 HP17；敌6只读。",
     "正式5/5仍用尽；按用户指示不逐回合更新GitHub，仅本地记录。"
   ],
   "evidence": [
-    "saves/states/ch16_284_t3_restart10.sav",
-    "saves/states/ch16_286_t4_restart10.sav"
+    "saves/states/ch16_286_t4_restart10.sav",
+    "saves/states/ch16_291_t4_restart10_redo2_mid.sav",
+    "saves/states/ch16_292_t5_restart10_redo2.sav"
   ],
   "notes": [
+    "2026-12-21 22:30–23:50：restart-10 Turn4重做：Rebecca两次被红11弓杀→用2次时间魔法回Turn4中盘/起点；重排：Rebecca→12,27安全；Guy Killing edge杀红7；Lowen→12,23；End红11射Guy(HP23→18)；Turn5起点ch16_292_redo2蓝11红21；时间魔法restart-10已用2/5剩3。",
     "2026-12-21 21:30–22:10：restart-10 Turn3-4：Eliwood+Bartre+Rebecca集火击杀红18（红22）；Guy→11,26；End红11射Rebecca、红7 Shortbow射Lowen均存活；Turn4起点ch16_286；时间魔法0/5用、5剩。",
     "2026-12-21 20:30–21:10：restart-10 Turn1-2：复现已验证开局；红5、红17已死（红23）；Eliwood10,27 HP18 EXP24；Lowen11,22 HP27 EXP92；Serra9,27 HP9 EXP28；Bartre12,26 HP31 EXP96；Turn3起点ch16_284蓝11红23；时间魔法0/5用、5剩。",
     "2026-12-21 20:00–20:20：restart-09 Turn47残阵6人+时间魔法耗尽无法收尾→主动章首重试ch16-restart-10（第11次章首尝试/第10次重试）：加载Turn1起点ch16_279_t1_restart10.sav，蓝11全活全满、红25、时间魔法刷新5/5已用0剩5；restart-09五条损失移入历史失败尝试。",
@@ -434,11 +431,11 @@
     "Turn33-34 Serra退10,10（HP7）；Oswin打11,7→6后EXP80；Turn34 Oswin打11,9Fire→4承伤22 EXP89，Guy kills11,9 EXP89；敌7→6；无伤。",
     "用户最新指示：不必每回合更新github，每一章更新一次即可；因此只在章节节点统一发布，当前为本地未发布记录。"
   ],
-  "recovery_point_sha256": "010dc8e5ba827116e0a540c1bf08d935d240ec2b9f213199df045f93caa13e16",
-  "enemy_scanned_count": 22,
-  "enemy_inferred_remaining": 22,
+  "recovery_point_sha256": "1107bb3596a41539113f42b38f1178780ec934ba9dde53747307287f4c5953f4",
+  "enemy_scanned_count": 21,
+  "enemy_inferred_remaining": 21,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Turn4起点ch16_286红22：Boss14,1 HP29；红1 2,11 HP22；红2 1,20 HP23；红3 3,2 HP20；红4 0,6 HP23；红6 6,14 HP21；红7 11,23 HP16 Shortbow；红8 8,2 HP18；红9 15,15 HP21；红10 1,23 HP16；红11 11,20 HP21；红12 4,14 HP20；红13 5,21 HP19；红14 13,2 HP20；红15 15,2 HP19；红16 14,4 HP19；红19 1,10 HP23；红20 1,8 HP22；红21 3,15 HP19；红22 1,6 HP22；红23 1,9 HP22；红24 10,9 HP25。红5、红17、红18已死。",
+  "enemy_count_note_zh": "Turn5起点ch16_292_redo2红21：Boss14,1 HP29；红1 2,11 HP22；红2 1,20 HP23；红3 3,2 HP20；红4 0,6 HP23；红6 11,14 HP21；红8 8,2 HP18；红9 15,15 HP21；红10 1,23 HP16；红11 11,22 HP21；红12 4,14 HP20；红13 5,21 HP19；红14 13,2 HP20；红15 15,2 HP19；红16 14,4 HP19；红19 2,14 HP23；红20 1,13 HP22；红21 7,15 HP19；红22 1,6 HP22；红23 1,14 HP22；红24 10,9 HP25。红5、红7、红17、红18已死。",
   "recovery_timeline_id": "ch16-restart-10",
   "timeline_id": "ch16-restart-10",
   "green_allies": [
@@ -492,9 +489,12 @@
   "failures_zh": null,
   "formal_time_magic_current_attempt": {
     "limit": 5,
-    "used": 0,
-    "remaining": 5,
-    "use_ids": []
+    "used": 2,
+    "remaining": 3,
+    "use_ids": [
+      "rtm-ch16-10-01",
+      "rtm-ch16-10-02"
+    ]
   },
   "recon_zh": "Turn27起点侦察（未行动）：y11走廊从x2向东延伸到x16均Floor；东侧**x14,y10为Floor开口**（x12/13/15/16,y10多为Wall）；从14,10向上可到14,9/14,8/14,7/14,5等；14,4红16 HP19；13,2红14 HP20；15,2红15 HP19；14,1 Boss HP29；16,8/16,9(Lucius)等通路。西侧宝箱房红5(3,9 Flux HP7)、红6(7,7 HP18)、红7(6,7 HP18)、红11(7,8 Flux HP17)、红8(9,5 HP18)拥堵；Eliwood切不可在红5存活时停6,11（Flux dmg12）。下一步走东侧路线绕开。"
 }
