@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T07:44:49+08:00",
+  "updated_at": "2026-12-22T07:47:37+08:00",
   "observed_at": "2026-12-22T07:38:25+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Turn8（Survive 8/11；Oswin已阵亡；Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10）",
@@ -128,8 +128,8 @@
   ],
   "next_actions_zh": [
     "Ch17 Turn8 ch17_017_t8：Oswin已阵亡；Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10。",
-    "T8尝试都失败：Eliwood10,2 Rapier打残Steelbow red4→HP3；Hector11,1；Lyn8,2或8,1均被Armorslayer/Flux围杀GAME OVER。",
-    "下轮：可能让Lyn彻底远离（如7,0/7,1/6,2?）或让Eliwood/Hector挡住追兵；或回滚ch17_015_t6另寻不失Oswin的T6方案（T6 Oswin退9,3+Lyn8,1线已到T8，Oswin阵亡）。",
+    "Lyn可达范围有限（8,2/8,1附近），无法逃到左上角（4,1/5,2/7,1不可达）；HP5被追必死。",
+    "下轮思路：用Eliwood/Hector身位堵路保护Lyn（例如Eliwood→8,2挡在Lyn前，Hector→8,3/8,2等），或优先击杀Armorslayer/Flux；也可回ch17_015_t6另寻不失Oswin的T6方案。",
     "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
@@ -144,7 +144,7 @@
   ],
   "notes": [
     "Ch17 Turn8 ch17_017_t8：Oswin阵亡；Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10。",
-    "T8尝试1：Eliwood10,2打残red4→HP3，Hector11,1，Lyn8,2→EP Lyn阵亡；尝试2 Lyn→8,1→EP被Armorslayer杀；均回载T8。",
+    "T8研究：Lyn从8,3仅可达8,2/8,1；4,1/5,2/7,1不可达；HP5无法靠退远保命。",
     "回滚点ch17_015_t6：Turn6、Oswin仍活、Eliwood19/Hector22/Oswin3/Lyn25、红10。"
   ],
   "recovery_point_sha256": "89b7d500c3ebc1a8144d42d9561404b98ebcafa60e3223e8e2941df7bbd42804",
