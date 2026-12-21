@@ -97,3 +97,12 @@
 - **Turn35起点ch16_250**：蓝8：Eliwood2,11 HP8 EXP57；Marcus14,9 HP17 EXP90；Lowen5,11 Lv12 HP19 EXP1；Hector4,11 HP22 EXP51；Bartre11,19 HP9；Oswin10,16 HP32；Guy4,15 HP11；Matthew10,18 HP3；**Rebecca、Serra、Dorcas阵亡**。时间魔法3/5、剩余2。
 - **注意**：红7/红11 Flux仍堵走廊（5,11/6,11在射程）；Lowen无武器仅Wait，Hector无手斧；Rebecca已死，Boss远程消耗需靠Bartre Hand axe/Oswin/低HP角色；若需挽回Rebecca可考虑用剩余时间魔法回Turn34起点ch16_248，但会复活红5/红6，目前按必要牺牲授权继续。
 
+## 8. Turn35-38：Lowen 阵亡；Oswin 有 Thunder、Marcus 有 Hammer/Door key（重要）
+
+- **Turn35**：Marcus14,9→14,7；**Oswin10,16→7,15**，查看物品：Iron lance33、**Thunder35（射程1-2魔法！）**；Marcus物品：Silver lance19、Steel lance、Secret book、**Door key**、**Hammer20（对重甲特效，Boss General可用）**；Guy4,15→2,14。End：Marcus HP14 EXP91；Hector HP22 EXP52；Lowen HP11；红7→4,9、红11→5,9。
+- **Turn36**：Lowen5,11→6,11；Oswin7,15→3,15；Guy2,14→1,11。End：Oswin HP29 EXP41（红2 Steelbow）；Lowen HP3 EXP3、Hector HP11 EXP53（Flux）；红7→6,9、红11→4,9。
+- **Turn37**：Lowen6,11→7,11；Hector4,11→5,11；Guy1,11→3,11；Oswin3,15→1,13；Marcus14,7→13,11。End：**红11(4,9→7,9 HP17 Flux)击杀Lowen(7,11 HP3)→Lowen阵亡（EXP3，对白“A knight of Pherae... must never falter..”）**；Hector HP11 EXP54；红7→5,9、红11→7,9。
+- **Turn38起点ch16_256**：蓝7：Eliwood2,11 HP8 EXP57；Marcus13,11 HP14 EXP92；Hector5,11 HP11 EXP54；Oswin1,13 HP29 EXP41；Guy3,11 HP11 EXP74；Bartre11,19 HP9；Matthew10,18 HP3；**Lowen、Rebecca、Serra、Dorcas阵亡**。红11：Boss14,1 HP29；红2 3,17 HP17；红3 3,2 HP20；红7 5,9 HP18；红8 9,5 HP18；红10 1,23 HP16；红11 7,9 HP17；红13 5,21 HP19；红14 14,5 HP20；红15 15,2 HP19；红16 14,4 HP19。
+- **Turn38注意**：Hector5,11 HP11在红7(5,9)Flux射程2内（会死）；应挪到4,11/3,11/2,11或更远。Oswin Thunder可从5,11/6,11打5,9/6,9/7,9；Oswin1,13→1,12→1,11→2,11→3,11→4,11→5,11（mov4，2回合）。Marcus Hammer可用于Boss重甲；但14,5红14 Javelin挡路。
+- **选择**：本尝试剩余2次时间魔法；可考虑回Turn34起点ch16_248（复活Lowen/Rebecca及红5/红6）或继续用剩余人手收尾。
+

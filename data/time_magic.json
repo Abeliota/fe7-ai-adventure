@@ -644,6 +644,23 @@
       ],
       "confidence": "high",
       "timeline_id": "ch16-restart-09"
+    },
+    {
+      "id": "loss-ch16-restart9-lowen",
+      "chapter_id": "ch16",
+      "turn": 37,
+      "phase": "enemy_phase",
+      "character_id": "lowen",
+      "cause_zh": "ch16-restart-09 Turn37敌方阶段：Lowen(7,11)HP3/31被红11(4,9→7,9 HP17 Flux)施Flux击杀（HP0 flags05；死亡对白“A knight of Pherae... must never falter..”；EXP3）。此前Turn35-36已多次被Flux攻击HP19→11→3，撤退位7,11仍落入红11移动后射程。按用户必要牺牲授权接受。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "Lowen（Lv12 Cavalier，HP3/31 EXP3）在Turn34击杀红5后的一系列Flux交战中阵亡；当前线永久损失：Serra、Dorcas、Rebecca、Lowen。",
+      "evidence": [
+        "saves/states/ch16_254_t37_restart09.sav",
+        "saves/states/ch16_256_t38_restart09.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch16-restart-09"
     }
   ],
   "ordinary_undo": {
