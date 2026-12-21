@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-22T045740-ch16xt19",
-  "updated_at": "2026-12-22T04:57:40+08:00",
-  "observed_at": "2026-12-22T04:57:40+08:00",
+  "id": "state-2026-12-22T051539-ch17intro",
+  "updated_at": "2026-12-22T05:15:39+08:00",
+  "observed_at": "2026-12-22T05:15:39+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第16x Turn19（Eliwood5,0 HP11；Hector22,10 HP5；Oswin20,10 HP35；Lyn19,10 HP24/25；红8；目标ReachFargus）",
+  "status_label": "游玩中 · 第17章 Pirate Ship 开场对话（16x已通关；存活Eliwood/Hector/Oswin/Lyn；16x阵亡Lowen/Kent/Wil/Sain/Rebecca）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 19,
-  "phase": "player_phase_start",
+  "turn": 1,
+  "phase": "intro_dialogue",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "16x Turn19起点ch16x_021_t19：Eliwood5,0 HP11沿北侧森林向西；Hector22,10 HP5；Oswin20,10 HP35；Lyn19,10 HP24/25 Lv11；Rebecca/Merlinus阵亡；曾Turn17因Lyn阵亡GAME OVER回Turn16重试，Lyn先杀red4后存活；red4/red8均已死；红8（2,8 HP58；5,11 34；11,13 27；12,14 26；8,13 34；9,14 27；7,14 17；8,14 28）；目标ReachFargus。",
-  "recovery_point": "saves/states/ch16x_021_t19.sav",
+  "progress_zh": "**16x The Port of Badon 已通关**（Turn28 Eliwood3,8 Talk Fargus；红8未清，Talk触发）。→ **Ch.17: Pirate Ship** 开始，开场对话进行中（存ch17_001_intro）。16x存活：Eliwood Lv2 HP11/19；Hector Lv7 HP5/25；Oswin Lv16 HP35/35；Lyn Lv11 HP24/25。16x永久损失：Lowen、Kent、Wil、Sain、Rebecca（及Merlinus HP0）；红8未清但章节结束。Ch17尚未进入准备/地图。",
+  "recovery_point": "saves/states/ch17_001_intro.sav",
   "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
-  "previous_stable_checkpoint": "saves/states/ch16x_017_t16.sav",
+  "previous_stable_checkpoint": "saves/states/ch16x_030_t28.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -26,10 +26,10 @@
       "level": 2,
       "hp": 11,
       "max_hp": 19,
-      "exp": 25,
+      "exp": 36,
       "pos": [
-        5,
-        0
+        3,
+        8
       ],
       "acted": false,
       "status": "free"
@@ -40,7 +40,7 @@
       "level": 7,
       "hp": 5,
       "max_hp": 25,
-      "exp": 23,
+      "exp": 4,
       "pos": [
         22,
         10
@@ -54,7 +54,7 @@
       "level": 16,
       "hp": 35,
       "max_hp": 35,
-      "exp": 32,
+      "exp": 39,
       "pos": [
         20,
         10
@@ -68,7 +68,7 @@
       "level": 11,
       "hp": 24,
       "max_hp": 25,
-      "exp": 0,
+      "exp": 40,
       "pos": [
         19,
         10
@@ -131,12 +131,10 @@
     ]
   ],
   "next_actions_zh": [
-    "16x Turn19：Eliwood5,0 HP11（北侧森林已到x5；下一步可尝试Left→3,0/2,0，然后Down沿x2或x3向Fargus(2,8)下降）。",
-    "Hector22,10 HP5；Oswin20,10 HP35；Lyn19,10 HP24/25（Lyn是领主，绝不可死）。",
-    "红8：Fargus? 2,8 HP58勿攻击；red1 5,11 HP34（离Eliwood路线近！注意5,0往下可能遇到）；red9 11,13 27；red13 12,14 26；Black Fang 8,13/9,14/7,14/8,14。",
-    "Eliwood HP11需避开red1 5,11（HP34）或让Oswin/Lyn处理；目标ReachFargus。",
-    "本轮两次GAME OVER回档（Turn11救Hector、Turn16救Lyn）；永久损失新增rebecca、merlinus。",
-    "尚未commit本轮Turn19状态。"
+    "16x已通关；当前Ch.17 Pirate Ship开场对话中，存ch17_001_intro。",
+    "继续按A推进Ch17开场对话→准备画面/地图；注意Ch17船上战：Eliwood/Hector/Oswin/Lyn等；Lyn是领主不可死。",
+    "16x存活4人：Eliwood HP11/19；Hector HP5/25；Oswin HP35/35；Lyn HP24/25。",
+    "本章时长/时间魔法状态待确认；尚未build/commit本轮数据。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -149,9 +147,9 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "16x Turn19起点ch16x_021_t19：Eliwood5,0 HP11；Hector22,10 HP5；Oswin20,10 HP35；Lyn19,10 HP24/25；红8；Rebecca/Merlinus阵亡；曾回T11救Hector、回T16救Lyn。"
+    "16x已通关（Turn28 Talk Fargus）；Ch17 Pirate Ship开场对话中；存ch17_001_intro；16x存活4人；尚未commit。"
   ],
-  "recovery_point_sha256": "9fee9458babb5ba2fd111c275998e9aa1d2e69e7a2ef78647695c5602673c35f",
+  "recovery_point_sha256": "4f0b471958c0536a719786b416b8376032a72578c91602c96a8275ead6420efd",
   "enemy_scanned_count": 8,
   "enemy_inferred_remaining": 8,
   "enemy_hud_left_ocr": null,

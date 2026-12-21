@@ -3024,6 +3024,19 @@
         "saves/states/ch16x_001_t1_restart13.sav"
       ],
       "recorded_at": "2026-12-22T02:14:17+08:00"
+    },
+    {
+      "id": "attempt-ch16x-cleared",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-13",
+      "outcome": "cleared",
+      "turn": 28,
+      "summary_zh": "16x The Port of Badon 通关（Turn28 Eliwood3,8 Talk Fargus）。最终存活 Eliwood/Hector/Oswin/Lyn；16x阵亡 Lowen/Kent/Wil/Sain/Rebecca（及Merlinus）；红8未清，Talk触发通关。→Ch.17 Pirate Ship开始。",
+      "evidence": [
+        "saves/states/ch16x_030_t28.sav",
+        "saves/states/ch17_001_intro.sav"
+      ],
+      "recorded_at": "2026-12-22T05:15:39+08:00"
     }
   ]
 }
