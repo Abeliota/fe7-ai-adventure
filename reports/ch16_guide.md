@@ -83,3 +83,10 @@
 - **东侧新通路（重要）**：y11走廊向东到**14,11**；**x14,y10为Floor**（x12,10/x13,10/x15,10/x16,10为Wall）；从14,10向上可探到14,9/14,8/14,7/14,6?/14,5 Floor；14,4为红16(HP19)，14,3/13,3 Floor；13,2为红14(HP20)，15,2红15(HP19)，14,1 Boss Bernard HP29；15,4/14,5/15,5/16,5/16,8/16,9(Lucius)等也有通路。东侧路线可绕开红5/6/7/11/8的正面堵口，直达王座区（需处理红16/红14/红15/Boss等）。
 - 当前Turn27起点：Eliwood2,11；Marcus9,7 HP20 EXP88；Hector4,14；Lowen8,15携Rebecca；Guy7,15 HP11；Oswin10,16；Matthew10,18 HP3；Bartre11,19 HP9；红13。下一步优先走东侧14,11→14,10→北侧路线；Lowen可携带Rebecca到东侧后Drop，用Iron bow打Boss（2格射程）；Hector需跟进作肉盾/收尾。
 
+## 6. 路线重要更正（2026-12-21 Turn31-33实测）
+
+- **2,13的“Brace/Stairs”格不可作为落脚/通行**（Hector/Lowen多次尝试向上都失败）。
+- 从左侧楼梯下(2,14)上到y11走廊，正确走法是**x1列**：**(2,14)→(1,14)→(1,13)→(1,12)→(1,11)→(2,11)**（Eliwood、Hector均实测成功）。
+- Lowen“不能上楼”不是携带问题：携带Rebecca时也是尝试2,13失败；Drop Rebecca后走x1列同样可行（Rebecca1,14→1,12→1,11；Hector2,14→1,13→1,12；Lowen2,15→2,14→1,13）。
+- Turn33起点列队：Eliwood2,11；Rebecca1,11(HP4)；Hector1,12(HP22)；Lowen1,13(HP19)；Marcus12,11(HP17)。红2 2,17 Steelbow HP17持续射Lowen；红14 14,5 HP20 Javelin在东北；红5 3,9 HP7 Flux、红6 4,9、红7 3,8、红11 4,8 Flux、红8 9,5仍堵西侧。
+
