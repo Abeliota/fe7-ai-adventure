@@ -14,7 +14,7 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-21T15:52:31+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第16章 ch16-restart-10 Turn8起点（时间魔法已用3/5、剩2）——蓝10：Eliwood10,26 HP18 EXP36；Bartre11,22 HP18 EXP8；Hector12,24 HP22；Lowen12,23 HP27；Rebecca12,27 HP17；Oswin7,27 HP32；Serra10,27 HP9；Dorcas13,27；Matthew15,27；Marcus8,26；**Guy阵亡**；红22（红6 12,20 HP9；红9 11,21 HP21；红21 12,21 HP19；红19 12,19；红20 10,19；红23 10,18；红5/7增援0,27/0,26；Boss14,1）`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-21T15:52:45+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第16章 ch16-restart-10 Turn8起点（时间魔法已用3/5、剩2）——蓝10：Eliwood10,26 HP18 EXP36；Bartre11,22 HP18 EXP8；Hector12,24 HP22；Lowen12,23 HP27；Rebecca12,27 HP17；Oswin7,27 HP32；Serra10,27 HP9；Dorcas13,27；Matthew15,27；Marcus8,26；**Guy阵亡**；红22（红6 12,20 HP9；红9 11,21 HP21；红21 12,21 HP19；红19 12,19；红20 10,19；红23 10,18；红5/7增援0,27/0,26；Boss14,1）`。
 
 - **当前**：行踪不明（暂译） · 第 8 回合 · `player_phase_start`；恢复点 `saves/states/ch16_300_t8_restart10.sav`。
 - **已通关**：16 章（含序章）；进行中 1 章；最终线永久损失 **3**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、疾（行踪不明（暂译） · 第7回合））；正式时间魔法累计 **23** 次（每章上限 5）。

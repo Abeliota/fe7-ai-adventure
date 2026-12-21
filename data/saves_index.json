@@ -1,12 +1,12 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-21T15:52:31+08:00",
+  "generated_at": "2026-12-21T15:52:45+08:00",
   "current_recovery": "saves/states/ch16_300_t8_restart10.sav",
   "summary": {
     "total_files": 1688,
     "total_bytes": 239916706,
-    "tracked_files": 1686,
-    "tracked_bytes": 239665833,
+    "tracked_files": 1688,
+    "tracked_bytes": 239916706,
     "unique_sha256": 1678,
     "duplicate_groups": 10,
     "duplicate_wasted_bytes": 878163,
@@ -16534,7 +16534,7 @@
       "timeline_id": "main",
       "purpose": "turn_start",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-21T15:49:50.705010+08:00"
     },
     {
@@ -16548,7 +16548,7 @@
       "timeline_id": "main",
       "purpose": "turn_start",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-21T15:51:53.672629+08:00"
     },
     {
