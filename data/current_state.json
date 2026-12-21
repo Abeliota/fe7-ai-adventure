@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-22T022748-ch16xt2mid",
-  "updated_at": "2026-12-22T02:27:48+08:00",
-  "observed_at": "2026-12-22T02:27:48+08:00",
+  "id": "state-2026-12-22T035004-ch16xt3",
+  "updated_at": "2026-12-22T03:50:04+08:00",
+  "observed_at": "2026-12-22T03:50:04+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第16x The Port of Badon Turn2 mid（Eliwood20,7 HP19已Wait；Lowen13,7 HP10未动被围；其余8人满血；红14；目标ReachFargus）",
+  "status_label": "游玩中 · 第16x The Port of Badon Turn3（Eliwood20,7 HP19；Lowen14,7 HP10；Rebecca19,8 HP7；红18含Black Fang增援；目标ReachFargus）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 2,
-  "phase": "player_phase_mid",
+  "turn": 3,
+  "phase": "player_phase_start",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "16x Turn2 mid ch16x_004_t2mid：Eliwood21,6→20,7（Down1 Left1；21,6向左/上/右均不可达）；Eliwood20,7 HP19 flags0x42已Wait；Lowen13,7 HP10 flags0未动（被海盗合围）；其余8人满血未动：Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18；红14（slot0 2,8 HP58；1 5,11 34；2 12,7 28；3 13,8 27；4 11,7 23；5 16,0 22；6 6,6 21；7 19,3 21；8 12,8 28；9 11,13 27；10 19,5 22；11 11,8 23；12 12,9 22；13 12,14 26）；目标ReachFargus。",
-  "recovery_point": "saves/states/ch16x_004_t2mid.sav",
+  "progress_zh": "16x Turn3起点ch16x_005_t3：Turn2 Lowen13,7→14,7（HP10），其余待机；敌阶段Lowen HP10被海盗Killer axe/Killer bow围攻但存活；Rebecca HP17→7存活；Black Fang增援4人出现（red14-17：8,13 HP34；9,14 HP27；7,14 HP17；8,14 HP28）；Turn3：Eliwood20,7 HP19；Lowen14,7 HP10；Rebecca19,8 HP7；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18；红18（slot0 2,8 HP58；1 5,11 34；2 13,7 28；3 13,6 27；4 12,7 23；5 19,1 22；6 10,7 21；7 19,6 13；8 13,8 28；9 11,13 27；10 19,7 22；11 13,5 23；12 12,6 22；13 12,14 26；14 8,13 34；15 9,14 27；16 7,14 17；17 8,14 28）；目标ReachFargus。",
+  "recovery_point": "saves/states/ch16x_005_t3.sav",
   "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
-  "previous_stable_checkpoint": "saves/states/ch16x_003_t2.sav",
+  "previous_stable_checkpoint": "saves/states/ch16x_004_t2mid.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -42,7 +42,7 @@
       "max_hp": 31,
       "exp": 0,
       "pos": [
-        13,
+        14,
         7
       ],
       "acted": false,
@@ -52,7 +52,7 @@
       "character_id": "rebecca",
       "name_zh": "蕾贝卡",
       "level": 2,
-      "hp": 17,
+      "hp": 7,
       "max_hp": 17,
       "exp": 80,
       "pos": [
@@ -147,7 +147,7 @@
       "status": "free"
     }
   ],
-  "enemies_remaining": 14,
+  "enemies_remaining": 18,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -170,37 +170,37 @@
       34
     ],
     [
-      12,
+      13,
       7,
       28
     ],
     [
       13,
-      8,
+      6,
       27
     ],
     [
-      11,
+      12,
       7,
       23
     ],
     [
-      16,
-      0,
+      19,
+      1,
       22
     ],
     [
-      6,
-      6,
+      10,
+      7,
       21
     ],
     [
       19,
-      3,
-      21
+      6,
+      13
     ],
     [
-      12,
+      13,
       8,
       28
     ],
@@ -211,31 +211,51 @@
     ],
     [
       19,
+      7,
+      22
+    ],
+    [
+      13,
       5,
-      22
-    ],
-    [
-      11,
-      8,
       23
     ],
     [
       12,
-      9,
+      6,
       22
     ],
     [
       12,
       14,
       26
+    ],
+    [
+      8,
+      13,
+      34
+    ],
+    [
+      9,
+      14,
+      27
+    ],
+    [
+      7,
+      14,
+      17
+    ],
+    [
+      8,
+      14,
+      28
     ]
   ],
   "next_actions_zh": [
-    "16x Turn2 mid：Eliwood20,7 HP19已Wait；Lowen13,7 HP10未动（被red2 12,7/red3 13,8/red4 11,7/red8 12,8/red11 11,8/red12 12,9合围，极危险）；其余8人满血未动。",
-    "可让Lyn/Oswin/Sain/Kent/Wil等接应或牺牲Lowen；Eliwood已到20,7，下一步继续向西/西北：从20,7→15,7?→…向Fargus(2,8 HP58非攻击目标)前进。",
-    "Rebecca/Hector/Oswin/Lyn/Sain/Kent/Wil/Merlinus均满血；红14；目标ReachFargus；勿攻击Fargus。",
-    "16x支线；主线第17章待进入。",
-    "尚未commit本轮mid状态。"
+    "16x Turn3：Eliwood20,7 HP19；Lowen14,7 HP10；Rebecca19,8 HP7；红18（red10 19,7 HP22紧贴Eliwood/Rebecca；red7 19,6 HP13；Black Fang增援从南/西压来）。",
+    "优先：保Eliwood；Rebecca HP7快撤/治疗（有Vulnerary×3）；Lowen HP10可弃或让Lyn/Oswin/Sain/Kent接应；强敌Fargus(2,8)勿攻击；目标ReachFargus。",
+    "可让Lyn/Oswin/Sain/Kent/Wil等满血主力向西推进开路，Eliwood沿20,7→15,7?→…向Fargus；Black Fang增援含强敌。",
+    "16x支线后主线第17章。",
+    "尚未commit本轮Turn3状态。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -248,11 +268,11 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "16x Turn2 mid ch16x_004_t2mid：Eliwood20,7 HP19已Wait；Lowen13,7 HP10未动；其余满血未动；红14；目标ReachFargus。"
+    "16x Turn3起点ch16x_005_t3：Eliwood20,7 HP19；Lowen14,7 HP10；Rebecca19,8 HP7；红18（含Black Fang增援4）；目标ReachFargus；尚未commit。"
   ],
-  "recovery_point_sha256": "935de702409a14fef8e1da694517b5cc259456fe6e88d2f0394479b2c89133ac",
-  "enemy_scanned_count": 14,
-  "enemy_inferred_remaining": 14,
+  "recovery_point_sha256": "a92194b835093a10c59d608996c555df1a6da31e6a96c2656885fb2322276490",
+  "enemy_scanned_count": 18,
+  "enemy_inferred_remaining": 18,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "restart-12 Turn1起点红25：Boss14,1 HP29；red1 2,11 HP22；red2 1,20 HP23；red3 3,2 HP20；red4 0,6 HP23；red5 11,21 HP19；red6 0,5 HP21；red7 14,14 HP22；red8 8,2 HP18；red9 15,15 HP21；red10 1,23 HP16；red11 3,15 HP21；red12 4,14 HP20；red13 5,21 HP19；red14 13,2 HP20；red15 15,2 HP19；red16 14,4 HP19；red17 10,22 HP22；red18 12,22 HP22；red19 7,1 HP23；red20 9,1 HP22；red21 1,5 HP19；red22 1,6 HP22；red23 8,1 HP22；red24 16,8 HP25。",
   "recovery_timeline_id": "ch16-restart-12",
