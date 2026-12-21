@@ -115,3 +115,11 @@
 - **Turn39起点ch16_260_t39_restart09_redo.sav**：蓝7：Eliwood1,14 HP8 EXP57；Hector1,12 HP11 EXP54；Oswin1,13 HP29 EXP41；Guy1,11 HP11 EXP74；Marcus13,11 HP14 EXP92（Hammer/Door key）；Bartre11,19 HP9；Matthew10,18 HP3；Lowen/Rebecca/Serra/Dorcas阵亡。红11：Boss14,1 HP29；红2 3,17 HP17；红3 3,2 HP20；红7 3,9 HP18；红8 9,5 HP18；红10 1,23 HP16；红11 3,8 HP17；红13 5,21 HP19；红14 14,5 HP20；红15 15,2 HP19；红16 14,4 HP19。
 - **Turn39紧急**：红7 3,9/红11 3,8已逼近；它们移动+射程2覆盖x1列上端(1,11~7,11)。Hector1,12、Guy1,11 HP11都在危险区；Oswin Thunder被困在1,13（Guy/Hector/Eliwood在x1单行道堵住，足系不能穿盟友）；需立刻安排后撤/换位，不能再丢领主。
 
+## 10. Turn39 第一次 Eliwood 下移1格至1,15 → 被红2 Steelbow杀 GAME OVER；用最后第5次时间魔法回Turn39；Turn40起点（时间魔法5/5已用完，剩0）
+
+- **失败经过**：Turn39第一次只把Eliwood1,14→1,15、Oswin1,13→1,14；End→红2(3,17→1,17 HP17 Steelbow)射Eliwood1,15，dmg8→HP0（对白“Mother...Father. Please...forgive me..”）→**Eliwood领主阵亡→GAME OVER**。
+- **教训**：**Eliwood1,14本来安全，别乱动！** 红2(3,17)是 **mov2+射程2=威胁半径4**：1,14距离5安全；1,15距离4、2,14距离4、2,15距离3都会被红2移动后射击。红7(3,9)/红11(3,8)威胁不到x1列（墙阻隔），别把HP11角色送到3,11/4,11/5,11/6,11/7,11。
+- **回档**：用本尝试第5次（最后）时间魔法`rtm-ch16-09-05`回Turn39起点ch16_260（**已用5/5、剩余0**；历史全局23保留）。GAME OVER后的ch16_262_t40无效，勿用。
+- **重做Turn39**：全队原地不动，End→无人被攻击，进入**Turn40起点ch16_264_t40_restart09.sav**：蓝7（Eliwood1,14 HP8；Hector1,12 HP11；Oswin1,13 HP29；Guy1,11 HP11；Marcus13,11 HP14；Bartre11,19 HP9；Matthew10,18 HP3；Lowen/Rebecca/Serra/Dorcas亡）；红11（红7 3,9 HP18 Flux；红11 3,8 HP17 Flux；红8 9,5 HP18；红2 3,17 HP17；Boss14,1 HP29；红14 14,5 HP20；红16 14,4 HP19；红15 15,2 HP19等）。
+- **Turn40**：无时间魔法可用；x1列单行道：Guy1,11→Hector1,12→Oswin1,13→Eliwood1,14；Oswin Thunder需站3,11打3,9红7（dist2），但Guy/Hector挡路，需谨慎换位/绕行；务必按“敌方移动+射程”算安全位，不能再丢Hector/Eliwood。
+
