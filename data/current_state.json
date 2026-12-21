@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-22T022541-ch16xt2",
-  "updated_at": "2026-12-22T02:25:41+08:00",
-  "observed_at": "2026-12-22T02:25:41+08:00",
+  "id": "state-2026-12-22T022748-ch16xt2mid",
+  "updated_at": "2026-12-22T02:27:48+08:00",
+  "observed_at": "2026-12-22T02:27:48+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第16x The Port of Badon Turn2（Eliwood21,6 HP19；Lowen13,7 HP10被海盗围攻；其余8人满血；红14；目标ReachFargus）",
+  "status_label": "游玩中 · 第16x The Port of Badon Turn2 mid（Eliwood20,7 HP19已Wait；Lowen13,7 HP10未动被围；其余8人满血；红14；目标ReachFargus）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
   "turn": 2,
-  "phase": "player_phase_start",
+  "phase": "player_phase_mid",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "16x Turn2起点ch16x_003_t2：Turn1 Eliwood21,9→21,6；Lowen20,7→13,7；敌阶段Lowen被Killer axe/Killer bow/Silver axe围攻HP31→10存活；Turn2：Eliwood21,6 HP19；Lowen13,7 HP10/31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18；红14（slot0 2,8 HP58；1 5,11 34；2 12,7 28；3 13,8 27；4 11,7 23；5 16,0 22；6 6,6 21；7 19,3 21；8 12,8 28；9 11,13 27；10 19,5 22；11 11,8 23；12 12,9 22；13 12,14 26）；目标ReachFargus。",
-  "recovery_point": "saves/states/ch16x_003_t2.sav",
+  "progress_zh": "16x Turn2 mid ch16x_004_t2mid：Eliwood21,6→20,7（Down1 Left1；21,6向左/上/右均不可达）；Eliwood20,7 HP19 flags0x42已Wait；Lowen13,7 HP10 flags0未动（被海盗合围）；其余8人满血未动：Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18；红14（slot0 2,8 HP58；1 5,11 34；2 12,7 28；3 13,8 27；4 11,7 23；5 16,0 22；6 6,6 21；7 19,3 21；8 12,8 28；9 11,13 27；10 19,5 22；11 11,8 23；12 12,9 22；13 12,14 26）；目标ReachFargus。",
+  "recovery_point": "saves/states/ch16x_004_t2mid.sav",
   "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
-  "previous_stable_checkpoint": "saves/states/ch16x_002_t1_map.sav",
+  "previous_stable_checkpoint": "saves/states/ch16x_003_t2.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,10 +28,10 @@
       "max_hp": 19,
       "exp": 25,
       "pos": [
-        21,
-        6
+        20,
+        7
       ],
-      "acted": false,
+      "acted": true,
       "status": "free"
     },
     {
@@ -231,11 +231,11 @@
     ]
   ],
   "next_actions_zh": [
-    "16x Turn2：Eliwood21,6 HP19；Lowen13,7 HP10被red2 12,7/red3 13,8/red4 11,7/red8 12,8/red11 11,8/red12 12,9等围攻，极危险；可尝试让Lowen撤退/让Lyn/Oswin/Sain/Kent/Wil接应，或牺牲Lowen（非领主；但注意16x无损奖励条件）。",
-    "Eliwood向北/西绕行（21,6→16,6?→…）直冲Fargus(2,8 HP58非攻击目标)；不要攻击Fargus。",
-    "其他满血主力：Lyn22,8；Oswin22,10；Hector19,10；Sain20,9；Kent20,10；Wil21,10；Rebecca19,8。",
-    "16x支线可选；主线第17章待进入。",
-    "尚未commit本轮16x T2状态。"
+    "16x Turn2 mid：Eliwood20,7 HP19已Wait；Lowen13,7 HP10未动（被red2 12,7/red3 13,8/red4 11,7/red8 12,8/red11 11,8/red12 12,9合围，极危险）；其余8人满血未动。",
+    "可让Lyn/Oswin/Sain/Kent/Wil等接应或牺牲Lowen；Eliwood已到20,7，下一步继续向西/西北：从20,7→15,7?→…向Fargus(2,8 HP58非攻击目标)前进。",
+    "Rebecca/Hector/Oswin/Lyn/Sain/Kent/Wil/Merlinus均满血；红14；目标ReachFargus；勿攻击Fargus。",
+    "16x支线；主线第17章待进入。",
+    "尚未commit本轮mid状态。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -248,9 +248,9 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "16x Turn2起点ch16x_003_t2：Eliwood21,6 HP19；Lowen13,7 HP10；其余满血；红14；目标ReachFargus；尚未commit。"
+    "16x Turn2 mid ch16x_004_t2mid：Eliwood20,7 HP19已Wait；Lowen13,7 HP10未动；其余满血未动；红14；目标ReachFargus。"
   ],
-  "recovery_point_sha256": "dc02799cad1ab7a8765a6954b2a8d3b60ae368da27322f29416d8c5c76d87fc4",
+  "recovery_point_sha256": "935de702409a14fef8e1da694517b5cc259456fe6e88d2f0394479b2c89133ac",
   "enemy_scanned_count": 14,
   "enemy_inferred_remaining": 14,
   "enemy_hud_left_ocr": null,
