@@ -698,6 +698,22 @@
       ],
       "confidence": "high",
       "timeline_id": "ch16-restart-12"
+    },
+    {
+      "id": "loss-ch16x-lowen",
+      "chapter_id": "ch16",
+      "turn": 4,
+      "phase": "enemy_phase",
+      "character_id": "lowen",
+      "timeline_id": "ch16-restart-13",
+      "cause_zh": "16x The Port of Badon Turn4敌方阶段：Lowen(14,7)HP10被海盗Killer axe/Killer bow等围攻至HP0阵亡（“A knight of Pherae... must never falter...”）；接受必要牺牲继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16x_005_t3.sav",
+        "saves/states/ch16x_006_t5.sav"
+      ],
+      "confidence": "high"
     }
   ],
   "ordinary_undo": {
