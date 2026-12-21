@@ -106,3 +106,12 @@
 - **Turn38注意**：Hector5,11 HP11在红7(5,9)Flux射程2内（会死）；应挪到4,11/3,11/2,11或更远。Oswin Thunder可从5,11/6,11打5,9/6,9/7,9；Oswin1,13→1,12→1,11→2,11→3,11→4,11→5,11（mov4，2回合）。Marcus Hammer可用于Boss重甲；但14,5红14 Javelin挡路。
 - **选择**：本尝试剩余2次时间魔法；可考虑回Turn34起点ch16_248（复活Lowen/Rebecca及红5/红6）或继续用剩余人手收尾。
 
+## 9. Turn38 第一次 Hector 阵亡 GAME OVER → 第4次时间魔法回Turn38重做 → Turn39起点（时间魔法已用4/5、剩1）
+
+- **失败经过**：Turn38第一次：Hector5,11→4,11；Eliwood2,11→0,11；Oswin→2,11；End→红7(5,9→4,9 HP18 Flux)对Hector(4,11 HP11)施Flux dmg11→HP0；死亡对白“No! Not here! Not now. Forgive me, Eliwood. Tell my brother...” → Hector为领主，**GAME OVER**。
+- **教训**：算安全必须按 **敌方移动后+射程2**；红7/红11是Flux Shaman，可移1-2格再施法。Hector4,11看似离红7(5,9)距离3安全，但红7移到4,9后距离2即命中；Hector HP11被dmg11秒杀。
+- **回档**：用本尝试第4次正式时间魔法`rtm-ch16-09-04`读回Turn38起点ch16_256（已用4/5、剩1；历史全局23保留）。GAME OVER后的ch16_258_t39存档无效，勿用。
+- **重做Turn38**：Hector5,11→**1,12**（x1列上端，离红7≥7格）；Eliwood2,11→**1,14**；Guy3,11→**1,11**；Oswin1,13不动。End→红7 5,9→**3,9 HP18**；红11 7,9→**3,8 HP17**；无敌方攻击、无人阵亡。
+- **Turn39起点ch16_260_t39_restart09_redo.sav**：蓝7：Eliwood1,14 HP8 EXP57；Hector1,12 HP11 EXP54；Oswin1,13 HP29 EXP41；Guy1,11 HP11 EXP74；Marcus13,11 HP14 EXP92（Hammer/Door key）；Bartre11,19 HP9；Matthew10,18 HP3；Lowen/Rebecca/Serra/Dorcas阵亡。红11：Boss14,1 HP29；红2 3,17 HP17；红3 3,2 HP20；红7 3,9 HP18；红8 9,5 HP18；红10 1,23 HP16；红11 3,8 HP17；红13 5,21 HP19；红14 14,5 HP20；红15 15,2 HP19；红16 14,4 HP19。
+- **Turn39紧急**：红7 3,9/红11 3,8已逼近；它们移动+射程2覆盖x1列上端(1,11~7,11)。Hector1,12、Guy1,11 HP11都在危险区；Oswin Thunder被困在1,13（Guy/Hector/Eliwood在x1单行道堵住，足系不能穿盟友）；需立刻安排后撤/换位，不能再丢领主。
+

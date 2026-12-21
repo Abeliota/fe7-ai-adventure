@@ -71,13 +71,13 @@
       "remaining": 0,
       "closed": false,
       "restarts": 9,
-      "note_zh": "历史正式时间魔法5/5用尽（used5、全局23，作为历史记录保留）；用户授权章首重试，并按2026-12-21新规每章首重试刷新5次可用。当前第10次章首尝试ch16-restart-09 Turn27：当前尝试已用3/5、剩余2（rtm-ch16-09-01回Turn11救Bartre；rtm-ch16-09-02回Turn16救Eliwood；rtm-ch16-09-03回Turn26救Eliwood）；当前线永久损失Serra、Dorcas。",
+      "note_zh": "历史正式时间魔法5/5用尽（used5、全局23，作为历史记录保留）；按用户新规每章首重试刷新5次。当前第10次章首尝试ch16-restart-09 Turn39：当前尝试已用4/5、剩余1（rtm-ch16-09-01回Turn11救Bartre；-02回Turn16救Eliwood；-03回Turn26救Eliwood；-04回Turn38救Hector）；当前线永久损失Serra、Dorcas、Rebecca、Lowen。",
       "current_attempt_time_magic": {
         "timeline_id": "ch16-restart-09",
         "limit": 5,
-        "used": 3,
-        "remaining": 2,
-        "note_zh": "按用户新规章首重试刷新5次；rtm-ch16-09-01回Turn11救Bartre、rtm-ch16-09-02回Turn16救Eliwood、rtm-ch16-09-03回Turn26救Eliwood（红5 Flux）；已用3/5、剩余2；历史used5/global23保留。"
+        "used": 4,
+        "remaining": 1,
+        "note_zh": "rtm-ch16-09-01回Turn11救Bartre、rtm-ch16-09-02回Turn16救Eliwood、rtm-ch16-09-03回Turn26救Eliwood（红5 Flux）、rtm-ch16-09-04回Turn38救Hector（红7 Flux GAME OVER）；已用4/5、剩余1；历史used5/global23保留。"
       }
     }
   ],
@@ -1412,7 +1412,7 @@
       "voided_by_restart": "restart-ch16-08"
     }
   ],
-  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。 第16章追加：ch16-restart-05 Turn9 Eliwood阵亡GAME OVER后，按授权第6次从章首重开ch16-restart-07（正式5/5不重置，全局23）。 第16章追加：ch16-restart-07 Turn9 Serra阵亡后，按授权第7次从章首重开ch16-restart-08（正式5/5不重置，全局23）。 用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。 用户2026-12-21指示：“每次从章首重试时，更新时间魔法的可用次数。”本尝试ch16-restart-08恢复可用5次；Turn23敌阶段Lowen阵亡、Turn24 Rebecca攻击红22时被Flux反击阵亡后，使用其中1次正式时间魔法读回Turn23起点ch16_162重做（Lowen/Rebecca均存活）；当前尝试已用1/5、剩余4。 用户2026-12-21进一步指示：“你记住你现在这一关卡的经验，然后上网查一查这一关的攻略，然后重启这一章，刷新时间魔法的次数，尝试完成这一章。”→已整理实战经验并查阅外部攻略（reports/ch16_guide.md；RPGClassics/IGN/FireEmblemWiki等），从第16章Turn1起点开启新尝试ch16-restart-09（第10次章首尝试/第9次章首重试）；按新规刷新本尝试正式时间魔法可用次数为5（used0/remaining5）；历史全局23不抹去。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”新线ch16-restart-09刷新5次；Turn11首次尝试中Bartre阵亡后，使用本尝试第1次时间魔法（rtm-ch16-09-01）读回Turn11起点ch16_190重做，保住Bartre；当前尝试已用1/5、剩余4。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”restart-09刷新5次；rtm-ch16-09-01回Turn11救Bartre（用1）；Turn16第一次Eliwood在9,14阵亡→GAME OVER，用rtm-ch16-09-02读回Turn16起点ch16_202重做（用2）；当前尝试已用2/5、剩余3。 用户2026-12-21新规：每次章首重试刷新正式时间魔法可用次数为5。restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre（用1）；rtm-ch16-09-02回Turn16救Eliwood（用2）；Turn26 Eliwood在6,11被红5 Flux击杀→GAME OVER，用rtm-ch16-09-03读回Turn26起点ch16_228重做（用3）；当前已用3/5、剩余2。",
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。 第16章追加：ch16-restart-05 Turn9 Eliwood阵亡GAME OVER后，按授权第6次从章首重开ch16-restart-07（正式5/5不重置，全局23）。 第16章追加：ch16-restart-07 Turn9 Serra阵亡后，按授权第7次从章首重开ch16-restart-08（正式5/5不重置，全局23）。 用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。 用户2026-12-21指示：“每次从章首重试时，更新时间魔法的可用次数。”本尝试ch16-restart-08恢复可用5次；Turn23敌阶段Lowen阵亡、Turn24 Rebecca攻击红22时被Flux反击阵亡后，使用其中1次正式时间魔法读回Turn23起点ch16_162重做（Lowen/Rebecca均存活）；当前尝试已用1/5、剩余4。 用户2026-12-21进一步指示：“你记住你现在这一关卡的经验，然后上网查一查这一关的攻略，然后重启这一章，刷新时间魔法的次数，尝试完成这一章。”→已整理实战经验并查阅外部攻略（reports/ch16_guide.md；RPGClassics/IGN/FireEmblemWiki等），从第16章Turn1起点开启新尝试ch16-restart-09（第10次章首尝试/第9次章首重试）；按新规刷新本尝试正式时间魔法可用次数为5（used0/remaining5）；历史全局23不抹去。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”新线ch16-restart-09刷新5次；Turn11首次尝试中Bartre阵亡后，使用本尝试第1次时间魔法（rtm-ch16-09-01）读回Turn11起点ch16_190重做，保住Bartre；当前尝试已用1/5、剩余4。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”restart-09刷新5次；rtm-ch16-09-01回Turn11救Bartre（用1）；Turn16第一次Eliwood在9,14阵亡→GAME OVER，用rtm-ch16-09-02读回Turn16起点ch16_202重做（用2）；当前尝试已用2/5、剩余3。 用户2026-12-21新规：每次章首重试刷新正式时间魔法可用次数为5。restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre（用1）；rtm-ch16-09-02回Turn16救Eliwood（用2）；Turn26 Eliwood在6,11被红5 Flux击杀→GAME OVER，用rtm-ch16-09-03读回Turn26起点ch16_228重做（用3）；当前已用3/5、剩余2。 ch16-restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre；rtm-ch16-09-02回Turn16救Eliwood；rtm-ch16-09-03回Turn26救Eliwood（红5 Flux）；rtm-ch16-09-04回Turn38救Hector（红7 Flux，Hector阵亡→GAME OVER）；当前已用4/5、剩余1；历史全局23保留。",
   "chapter_restarts": [
     {
       "id": "restart-ch15-01",
@@ -2074,8 +2074,8 @@
       "timeline_id": "ch16-restart-09",
       "attempt_index": 10,
       "granted": 5,
-      "used_in_attempt": 3,
-      "remaining": 2,
+      "used_in_attempt": 4,
+      "remaining": 1,
       "note_zh": "用户指示查攻略后重启；刷新可用次数为5。"
     }
   ],
@@ -2083,9 +2083,9 @@
     "chapter_id": "ch16",
     "timeline_id": "ch16-restart-09",
     "limit": 5,
-    "used": 3,
-    "remaining": 2,
-    "policy_zh": "用户2026-12-21新规：每次章首重试刷新正式时间魔法可用次数为5。restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre（用1）；rtm-ch16-09-02回Turn16救Eliwood（用2）；Turn26 Eliwood在6,11被红5 Flux击杀→GAME OVER，用rtm-ch16-09-03读回Turn26起点ch16_228重做（用3）；当前已用3/5、剩余2。"
+    "used": 4,
+    "remaining": 1,
+    "policy_zh": "ch16-restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre；rtm-ch16-09-02回Turn16救Eliwood；rtm-ch16-09-03回Turn26救Eliwood（红5 Flux）；rtm-ch16-09-04回Turn38救Hector（红7 Flux，Hector阵亡→GAME OVER）；当前已用4/5、剩余1；历史全局23保留。"
   },
   "retry_formal_uses": [
     {
@@ -2174,7 +2174,28 @@
       "outcome_zh": "Turn27起点ch16_232_redo：蓝9（Eliwood2,11 HP8；Marcus9,7 HP20 EXP88）；红13；本尝试剩余2次可用。",
       "counted_formal": true,
       "note_zh": "第3次使用本尝试刷新后的时间魔法；不改历史全局23。"
+    },
+    {
+      "id": "rtm-ch16-09-04",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16-restart-09",
+      "attempt_index": 10,
+      "reward_pool": 5,
+      "used_before": 3,
+      "used_after": 4,
+      "remaining_after": 1,
+      "turn_discovered": 38,
+      "character_ids": [
+        "hector"
+      ],
+      "cause_zh": "Turn38第一次：Hector(4,11)HP11被红7(5,9→4,9 HP18 Flux)施Flux dmg11→HP0阵亡（对白“No! Not here! Not now. Forgive me, Eliwood. Tell my brother...”）；Hector为领主→GAME OVER。",
+      "rewind_to_checkpoint": "saves/states/ch16_256_t38_restart09.sav",
+      "rewind_to_turn": 38,
+      "replan_zh": "重做Turn38：Hector5,11→1,12（x1列上端安全位，避红7射程）；Eliwood2,11→1,14；Guy3,11→1,11；Oswin1,13不动。End红7→3,9、红11→3,8，无人攻击/阵亡；Turn39起点ch16_260_redo。",
+      "outcome_zh": "Turn39起点ch16_260_t39_restart09_redo.sav：蓝7（Eliwood1,14 HP8；Marcus13,11 HP14；Hector1,12 HP11；Oswin1,13 HP29；Guy1,11 HP11；Bartre11,19 HP9；Matthew10,18 HP3；Lowen/Rebecca/Serra/Dorcas亡）；红11（红7 3,9 HP18；红11 3,8 HP17）；本尝试剩余1次可用。",
+      "counted_formal": true,
+      "note_zh": "第4次使用本尝试刷新后的时间魔法；不改历史全局23。"
     }
   ],
-  "history_note_retry_rewind_zh": "ch16-restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre；rtm-ch16-09-02回Turn16救Eliwood；rtm-ch16-09-03回Turn26救Eliwood（红5 Flux）；当前已用3/5、剩余2；历史formal_total23保留。"
+  "history_note_retry_rewind_zh": "ch16-restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre；rtm-ch16-09-02回Turn16救Eliwood；rtm-ch16-09-03回Turn26救Eliwood（红5 Flux）；rtm-ch16-09-04回Turn38救Hector（红7 Flux，Hector阵亡GAME OVER）；当前已用4/5、剩余1；历史formal_total23保留。"
 }
