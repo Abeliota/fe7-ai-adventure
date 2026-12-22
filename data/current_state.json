@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T20:35:26+08:00",
-  "observed_at": "2026-12-22T20:35:26+08:00",
+  "updated_at": "2026-12-22T20:42:35+08:00",
+  "observed_at": "2026-12-22T20:42:35+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 The Dragon's Gate Turn3（回档恢复点：Eliwood6,13 Lv8 HP14/23 EXP41；Hector5,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24；目标Seize throne）",
   "is_live": false,
@@ -194,8 +194,7 @@
     "已保存ch19_003_t3b（及T2b）；新增T3b截图shot-ch19-3b。"
   ],
   "uncertainties": [
-    "Eliwood/Hector HP仍低（14/20），且仅3名可用单位；需极谨慎走位。",
-    "T4及更早多次尝试被Cameron/远程集火导致Game Over；正式线回退到T3b。"
+    "Eliwood/Hector HP仍低；T3b多条路线失败，仍需新思路（可能需更早T1/T2重打优化或完全避战路线）。"
   ],
   "evidence": {
     "ch19_t3b_screenshot": "screenshots/highlights/ch19/ch19_t3b.png",
@@ -203,10 +202,9 @@
     "ch19_t1_screenshot": "screenshots/highlights/ch19/ch19_t1.png"
   },
   "notes": [
-    "Ch19 T3b（回档恢复点）：E6,13 Lv8 HP14/23 EXP41；H5,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24。",
-    "T4实验：E→7,11击杀Steelbow（16×2）→EP E14→4、H20→11；T4 E再杀HP2 Iron lance→Lv9 HP4/24 EXP30，H Rescue E后H被Cameron Halberd击杀→Game Over；回载T3b。",
-    "T3b敌对：red9 4,15 HP23；red2 8,14 HP24；red10 7,12 HP20 Steelbow；red7 7,10 HP24 Armorslayer；red11 6,9 HP20；red6 5,19 HP28；Cameron red1 10,7 HP31；Boss red0 12,2 HP34。",
-    "T3b截图shot-ch19-3b：screenshots/highlights/ch19/ch19_t3b.png。"
+    "Ch19 T3b（正式恢复点）：E6,13 Lv8 HP14/23 EXP41；H5,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24。",
+    "Round131另路尝试：E6,12杀Steelbow后EP被Cameron/群敌击杀（E曾升Lv9后被Silverbow杀）；T4击杀HP2敌/Rescue均Game Over；实验档已清理。",
+    "确认：Prep Pick Units上限3/3，仅E/H/Lyn；部署Merlinus也无法地图操作/Supply；无回复药。保留T3b。"
   ],
   "recovery_point_sha256": "e4f7abac23e3042b10d442ba0abfdfaf956e60e6591c9f3fe8cc6b2003a1f785",
   "enemy_scanned_count": 24,
