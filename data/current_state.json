@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T14:33:57+08:00",
-  "observed_at": "2026-12-22T14:33:57+08:00",
+  "updated_at": "2026-12-22T14:39:46+08:00",
+  "observed_at": "2026-12-22T14:39:46+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn10 新纪录（Eliwood4,5 HP13；Hector2,6 Forest HP2；Lyn7,8 Lv15 HP14；红15）",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn11 新纪录（Eliwood2,4 HP13；Hector2,6 Forest HP2；Lyn7,8 Lv15 HP14；红15）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 10,
+  "turn": 11,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn10新纪录（ch18_010_t10.sav）：从T9（E4,6 HP13；H5,6 HP3；Lyn7,8 HP14；红16）出发：Eliwood4,6→4,5（Up1）仅Wait保HP13并让开西侧；Hector5,6→2,6（Left3，Forest）撤离；Lyn7,8攻击red2 Longbow HP20（Mani Katti 19x2）击杀，EXP→26并升Lv15（HP29 max），获得Longbow；EP：Hector2,6 Forest HP3→2存活（EXP76→80），Eliwood4,5 HP13未受伤，Lyn7,8 HP14保持；红16→15（red17/red22/red3等追击）。Turn10起点：Eliwood4,5 HP13/20 Lv3 EXP55；Hector2,6 Forest HP2/25 Lv8 EXP80；Lyn7,8 Lv15 HP14/29 EXP26；红15（Boss Uhai 13,22 HP33；red22 1,6 HP23；red3 3,6 HP23；red17 2,7 HP23；red9 4,6 HP19；red15 3,11 HP15；red4 14,9 HP19；red5 10,13 HP24；red10 16,10 HP23等）。",
-  "recovery_point": "saves/states/ch18_010_t10.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn10新纪录：Eliwood4,5 HP13/20 EXP55；Hector2,6 Forest HP2/25 EXP80；Lyn7,8 Lv15 HP14/29 EXP26；红15；Boss Uhai 13,22 HP33",
-  "previous_stable_checkpoint": "saves/states/ch18_009_t9.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn11新纪录（ch18_011_t11.sav）：从T10（E4,5 HP13；H2,6 Forest HP2；Lyn7,8 Lv15 HP14；红15）出发：Eliwood4,5→2,4（Left2 Up1）作北侧肉盾；Hector2,6 Forest原地；Lyn7,8原地Wait；EP：Hector2,6 Forest HP2未受伤（EXP80→85，多次0伤害/回避），Eliwood2,4 HP13免疫/未受伤，Lyn7,8 HP14保持；红15不变。Turn11起点：Eliwood2,4 HP13/20 Lv3 EXP55；Hector2,6 Forest HP2/25 Lv8 EXP85；Lyn7,8 Lv15 HP14/29 EXP26；红15（Boss Uhai 13,22 HP33；red3 2,5 HP23；red17 2,7 HP23；red22 1,6 HP23；red15 3,6 HP19；red9 0,6 HP19；red4 14,9 HP19；red5 10,13 HP24；red10 16,10 HP23等）。",
+  "recovery_point": "saves/states/ch18_011_t11.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn11新纪录：Eliwood2,4 HP13/20 EXP55；Hector2,6 Forest HP2/25 EXP85；Lyn7,8 Lv15 HP14/29 EXP26；红15；Boss Uhai 13,22 HP33",
+  "previous_stable_checkpoint": "saves/states/ch18_010_t10.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,8 +28,8 @@
       "max_hp": 20,
       "exp": 55,
       "pos": [
-        4,
-        5
+        2,
+        4
       ],
       "acted": false,
       "status": "wounded"
@@ -40,7 +40,7 @@
       "level": 8,
       "hp": 2,
       "max_hp": 25,
-      "exp": 80,
+      "exp": 85,
       "pos": [
         2,
         6
@@ -95,8 +95,8 @@
       33
     ],
     [
-      3,
-      6,
+      2,
+      5,
       23
     ],
     [
@@ -105,12 +105,7 @@
       19
     ],
     [
-      2,
-      7,
-      23
-    ],
-    [
-      4,
+      0,
       6,
       19
     ],
@@ -141,8 +136,13 @@
     ],
     [
       3,
-      11,
-      15
+      6,
+      19
+    ],
+    [
+      2,
+      7,
+      23
     ],
     [
       9,
@@ -166,10 +166,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn10新纪录（红15；Boss Uhai 13,22 HP33）：Eliwood4,5 HP13/20 EXP55；Hector2,6 Forest HP2/25 EXP80；Lyn7,8 Lv15 HP14/29 EXP26；Oswin待机。",
-    "Hector2,6邻：W red22(1,6)23、E red3(3,6)23、S red17(2,7)23、N (2,5)空！HP2可尝试向北撤离；Eliwood4,5 HP13可行动。",
-    "近敌：red9(4,6)19、red15(3,11)15；red4 14,9 19；red5 10,13 24；red10 16,10 23；red18 9,20 24；red19 12,22 19；red20 13,21 19。",
-    "已保存ch18_010_t10；新增T10截图shot-ch18-10；screenshots/highlights/ch18/ch18_t10.png。"
+    "Ch18 The Dread Isle Turn11新纪录（红15；Boss Uhai 13,22 HP33）：Eliwood2,4 HP13/20 EXP55；Hector2,6 Forest HP2/25 EXP85；Lyn7,8 Lv15 HP14/29 EXP26；Oswin待机。",
+    "Hector2,6再次四面被围：N red3(2,5)23、S red17(2,7)23、W red22(1,6)23、E red15(3,6)19；Forest地形上次EP让他全部0伤/回避！",
+    "Eliwood2,4 HP13可行动：可攻击red3(2,5)（下方相邻）或移动；Lyn7,8 HP14可行动。",
+    "已保存ch18_011_t11；新增T11截图shot-ch18-11；screenshots/highlights/ch18/ch18_t11.png。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -182,11 +182,11 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn10新纪录：Eliwood4,5 HP13/20 EXP55；Hector2,6 Forest HP2/25 EXP80；Lyn7,8 Lv15 HP14/29 EXP26；红15；Boss Uhai 13,22 HP33。",
-    "T9：E→4,5让路；H→2,6 Forest撤离；Lyn7,8击杀red2 Longbow升Lv15；EP H3→2、E13、Lyn14；红16→15；首次Turn10三人全活。",
-    "T10截图shot-ch18-10：screenshots/highlights/ch18/ch18_t10.png。"
+    "Ch18 Turn11新纪录：Eliwood2,4 HP13/20 EXP55；Hector2,6 Forest HP2/25 EXP85；Lyn7,8 Lv15 HP14/29 EXP26；红15；Boss Uhai 13,22 HP33。",
+    "T10：E→2,4肉盾；H留2,6 Forest；Lyn7,8 Wait；EP三人全活，红15不变；首次Turn11。",
+    "T11截图shot-ch18-11：screenshots/highlights/ch18/ch18_t11.png。"
   ],
-  "recovery_point_sha256": "30692e19786e78752e829453646d9fbd5575b49d2dffcce62cd3a257ae3fe6b4",
+  "recovery_point_sha256": "d8e548cc40639c4f4ed048ae8e82fe97196075929159ae26ffbef21e61de8569",
   "enemy_scanned_count": 15,
   "enemy_inferred_remaining": 15,
   "enemy_hud_left_ocr": null,
