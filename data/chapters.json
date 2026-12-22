@@ -574,22 +574,17 @@
     "status": "cleared",
     "objective_zh": "Seize throne（压制王座）",
     "turns": 38,
-    "turns_source": "observed",
+    "turns_source": "main line only; 16x restart-01 T1-T9 (0 deaths) recorded in ev-ch16x-019 and timeline ch16x-restart-01",
     "play_time": null,
-    "survivors": 5,
-    "party_total": 5,
+    "survivors": 10,
+    "party_total": 10,
     "permanent_losses": [
       "dorcas",
       "matthew",
       "marcus",
       "bartre",
       "serra",
-      "guy",
-      "lowen",
-      "kent",
-      "wil",
-      "sain",
-      "rebecca"
+      "guy"
     ],
     "formal_time_magic_used": 5,
     "formal_time_magic_limit": 5,
@@ -603,7 +598,7 @@
     "biggest_mistake": "此前多次Game Over/重开；Turn29曾让Eliwood在5,19 HP3被red2 Steelbow击杀；紧急回Turn29重试后改让Eliwood留10,15再沿y15/x1路线推进才成功。",
     "luckiest": "Turn29 Oswin HP8对Boss HP10的攻击命中并先手击杀（命中79%，否则会被Boss反击10伤害击杀）；Eliwood多次被打到HP1/HP3仍存活并升级。",
     "next_chapter": "ch17",
-    "notes": "2026-12-22 凌晨通关：Turn38 Eliwood(14,4)→(14,1) Seize成功！蓝方存活5：Eliwood Lv2 HP4、Lowen Lv12 HP21（携Caelin53 HP10）、Rebecca Lv2 HP2、Hector Lv6 HP1、Oswin Lv16 HP8/35；永久损失Dorcas/Matthew/Marcus/Bartre/Serra/Guy。Caelin士兵53与Lucius存活，解锁并进入16x The Port of Badon。 【16x】Lowen在16x Turn4敌阶段阵亡（HP10被海盗围攻；永久损失）。 【16x】Kent在Turn9敌阶段HP9被海盗Hammer击杀（永久损失）。 【16x】Turn11曾因Hector HP5被Killer bow击杀GAME OVER，回Turn11起点重试并撤Hector到21,10；随后Wil、Sain先后阵亡。 【16x】Turn14 Rebecca被Killerbow击杀、Merlinus阵亡；Turn16重试Lyn击杀red4（此前Turn17 Lyn阵亡GAME OVER已回档）。 【16x通关】Turn28 Eliwood3,8 Talk Fargus→16x The Port of Badon cleared；→Ch.17 Pirate Ship开始。16x存活Eliwood/Hector/Oswin/Lyn；16x阵亡Lowen/Kent/Wil/Sain/Rebecca（及Merlinus）。",
+    "notes": "Ch16 main cleared at T38. Ch16x replayed via ch16x-restart-01 T1-T9 with ZERO deaths (user rule: >2 permanent deaths => reload/restart). Saved Lowen/Kent/Wil/Sain/Rebecca (+Merlinus); all 9 named 16x units + Merlinus survived and entered Ch17 at full HP. Remaining permanent losses from Ch16 main line: Dorcas, Matthew, Marcus, Bartre, Serra, Guy.",
     "number": "16",
     "formal_time_magic_current_attempt": {
       "timeline_id": "ch16-restart-13",
@@ -611,7 +606,7 @@
       "used": 5,
       "remaining": 0
     },
-    "notes_zh": "restart-13在Turn29敌阶段失败：Oswin击杀Boss Bernard（红5），但Eliwood5,19 HP3被red2 Steelbow击杀→GAME OVER；TM用尽；本章未通关。"
+    "notes_zh": "Ch16主线restart-13 T38 Seize通关；随后Ch16x重打线restart-01（用户新规>2阵亡即读档重开）以0阵亡通关：T1-T9走北侧/上方路线，Lowen沿顶行到3,8对Fargus Talk；Hector反击杀red7/red10并升Lv7、全程携带Rebecca。原旧16x线阵亡的Lowen/Kent/Wil/Sain/Rebecca与Merlinus全部救回；16x最终10人存活（9角色+Merlinus，全HP满）。Ch16主线累计仍永久损失6人：Dorcas/Matthew/Marcus/Bartre/Serra/Guy。"
   },
   {
     "id": "ch17",

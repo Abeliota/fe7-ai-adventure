@@ -698,86 +698,6 @@
       ],
       "confidence": "high",
       "timeline_id": "ch16-restart-12"
-    },
-    {
-      "id": "loss-ch16x-lowen",
-      "chapter_id": "ch16",
-      "turn": 4,
-      "phase": "enemy_phase",
-      "character_id": "lowen",
-      "timeline_id": "ch16-restart-13",
-      "cause_zh": "16x The Port of Badon Turn4敌方阶段：Lowen(14,7)HP10被海盗Killer axe/Killer bow等围攻至HP0阵亡（“A knight of Pherae... must never falter...”）；接受必要牺牲继续。",
-      "reloaded": false,
-      "counted_formal": false,
-      "evidence": [
-        "saves/states/ch16x_005_t3.sav",
-        "saves/states/ch16x_006_t5.sav"
-      ],
-      "confidence": "high"
-    },
-    {
-      "id": "loss-ch16x-kent",
-      "chapter_id": "ch16",
-      "turn": 9,
-      "phase": "enemy_phase",
-      "character_id": "kent",
-      "timeline_id": "ch16-restart-13",
-      "cause_zh": "16x The Port of Badon Turn9敌方阶段：Kent(17,7)HP9被海盗Hammer击杀HP0（“Lady Lyndis. Travel safely.”）；接受牺牲继续。",
-      "reloaded": false,
-      "counted_formal": false,
-      "evidence": [
-        "saves/states/ch16x_008_t7.sav",
-        "saves/states/ch16x_011_t10.sav"
-      ],
-      "confidence": "high"
-    },
-    {
-      "id": "loss-ch16x-wil",
-      "chapter_id": "ch16",
-      "turn": 11,
-      "phase": "enemy_phase",
-      "character_id": "wil",
-      "timeline_id": "ch16-restart-13",
-      "cause_zh": "16x Turn11重试敌阶段：Wil(18,7)HP23被海盗Killer bow/Iron bow击杀HP0（“That’s it. I’m finished..”）；永久损失。",
-      "reloaded": false,
-      "counted_formal": false,
-      "evidence": [
-        "saves/states/ch16x_012_t11.sav",
-        "saves/states/ch16x_014_t13.sav"
-      ],
-      "confidence": "high"
-    },
-    {
-      "id": "loss-ch16x-sain",
-      "chapter_id": "ch16",
-      "turn": 12,
-      "phase": "enemy_phase",
-      "character_id": "sain",
-      "timeline_id": "ch16-restart-13",
-      "cause_zh": "16x Turn12敌阶段：Sain(19,8)HP5被Hammer/Killer bow击杀HP0（“Lady Lyndis.. I..wa...ohappy....”）；永久损失。",
-      "reloaded": false,
-      "counted_formal": false,
-      "evidence": [
-        "saves/states/ch16x_012_t11.sav",
-        "saves/states/ch16x_014_t13.sav"
-      ],
-      "confidence": "high"
-    },
-    {
-      "id": "loss-ch16x-rebecca",
-      "chapter_id": "ch16",
-      "turn": 14,
-      "phase": "enemy_phase",
-      "character_id": "rebecca",
-      "timeline_id": "ch16-restart-13",
-      "cause_zh": "16x Turn14敌方阶段：Rebecca(19,9)HP17被Killerbow击杀HP0（“Forgive me... Brother...”）；永久损失。",
-      "reloaded": false,
-      "counted_formal": false,
-      "evidence": [
-        "saves/states/ch16x_016_t15.sav",
-        "saves/states/ch16x_021_t19.sav"
-      ],
-      "confidence": "high"
     }
   ],
   "ordinary_undo": {
@@ -1817,6 +1737,106 @@
       "timeline_id": "ch16-restart-12",
       "voided_by": "rtm-ch16-12-05",
       "attempt_outcome": "rewound_time_magic"
+    },
+    {
+      "id": "loss-ch16x-lowen",
+      "chapter_id": "ch16",
+      "turn": 4,
+      "phase": "enemy_phase",
+      "character_id": "lowen",
+      "timeline_id": "ch16-restart-13",
+      "cause_zh": "16x The Port of Badon Turn4敌方阶段：Lowen(14,7)HP10被海盗Killer axe/Killer bow等围攻至HP0阵亡（“A knight of Pherae... must never falter...”）；接受必要牺牲继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16x_005_t3.sav",
+        "saves/states/ch16x_006_t5.sav"
+      ],
+      "confidence": "high",
+      "later_note_zh": "旧Ch16x线（ch16-restart-13）中的阵亡；用户Round140指示回滚到16x T1重打并要求>2阵亡即读档重开；新线ch16x-restart-01以0阵亡通关并救回该角色，故此损失仅作历史失败尝试记录，不计入当前最终永久损失。",
+      "attempt_outcome": "superseded_by_restart",
+      "voided_by_restart": "ch16x-restart-01",
+      "voided_at": "2026-12-23T00:34:49+08:00"
+    },
+    {
+      "id": "loss-ch16x-kent",
+      "chapter_id": "ch16",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "kent",
+      "timeline_id": "ch16-restart-13",
+      "cause_zh": "16x The Port of Badon Turn9敌方阶段：Kent(17,7)HP9被海盗Hammer击杀HP0（“Lady Lyndis. Travel safely.”）；接受牺牲继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16x_008_t7.sav",
+        "saves/states/ch16x_011_t10.sav"
+      ],
+      "confidence": "high",
+      "later_note_zh": "旧Ch16x线（ch16-restart-13）中的阵亡；用户Round140指示回滚到16x T1重打并要求>2阵亡即读档重开；新线ch16x-restart-01以0阵亡通关并救回该角色，故此损失仅作历史失败尝试记录，不计入当前最终永久损失。",
+      "attempt_outcome": "superseded_by_restart",
+      "voided_by_restart": "ch16x-restart-01",
+      "voided_at": "2026-12-23T00:34:49+08:00"
+    },
+    {
+      "id": "loss-ch16x-wil",
+      "chapter_id": "ch16",
+      "turn": 11,
+      "phase": "enemy_phase",
+      "character_id": "wil",
+      "timeline_id": "ch16-restart-13",
+      "cause_zh": "16x Turn11重试敌阶段：Wil(18,7)HP23被海盗Killer bow/Iron bow击杀HP0（“That’s it. I’m finished..”）；永久损失。",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16x_012_t11.sav",
+        "saves/states/ch16x_014_t13.sav"
+      ],
+      "confidence": "high",
+      "later_note_zh": "旧Ch16x线（ch16-restart-13）中的阵亡；用户Round140指示回滚到16x T1重打并要求>2阵亡即读档重开；新线ch16x-restart-01以0阵亡通关并救回该角色，故此损失仅作历史失败尝试记录，不计入当前最终永久损失。",
+      "attempt_outcome": "superseded_by_restart",
+      "voided_by_restart": "ch16x-restart-01",
+      "voided_at": "2026-12-23T00:34:49+08:00"
+    },
+    {
+      "id": "loss-ch16x-sain",
+      "chapter_id": "ch16",
+      "turn": 12,
+      "phase": "enemy_phase",
+      "character_id": "sain",
+      "timeline_id": "ch16-restart-13",
+      "cause_zh": "16x Turn12敌阶段：Sain(19,8)HP5被Hammer/Killer bow击杀HP0（“Lady Lyndis.. I..wa...ohappy....”）；永久损失。",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16x_012_t11.sav",
+        "saves/states/ch16x_014_t13.sav"
+      ],
+      "confidence": "high",
+      "later_note_zh": "旧Ch16x线（ch16-restart-13）中的阵亡；用户Round140指示回滚到16x T1重打并要求>2阵亡即读档重开；新线ch16x-restart-01以0阵亡通关并救回该角色，故此损失仅作历史失败尝试记录，不计入当前最终永久损失。",
+      "attempt_outcome": "superseded_by_restart",
+      "voided_by_restart": "ch16x-restart-01",
+      "voided_at": "2026-12-23T00:34:49+08:00"
+    },
+    {
+      "id": "loss-ch16x-rebecca",
+      "chapter_id": "ch16",
+      "turn": 14,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "timeline_id": "ch16-restart-13",
+      "cause_zh": "16x Turn14敌方阶段：Rebecca(19,9)HP17被Killerbow击杀HP0（“Forgive me... Brother...”）；永久损失。",
+      "reloaded": false,
+      "counted_formal": false,
+      "evidence": [
+        "saves/states/ch16x_016_t15.sav",
+        "saves/states/ch16x_021_t19.sav"
+      ],
+      "confidence": "high",
+      "later_note_zh": "旧Ch16x线（ch16-restart-13）中的阵亡；用户Round140指示回滚到16x T1重打并要求>2阵亡即读档重开；新线ch16x-restart-01以0阵亡通关并救回该角色，故此损失仅作历史失败尝试记录，不计入当前最终永久损失。",
+      "attempt_outcome": "superseded_by_restart",
+      "voided_by_restart": "ch16x-restart-01",
+      "voided_at": "2026-12-23T00:34:49+08:00"
     }
   ],
   "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。 第16章追加：ch16-restart-05 Turn9 Eliwood阵亡GAME OVER后，按授权第6次从章首重开ch16-restart-07（正式5/5不重置，全局23）。 第16章追加：ch16-restart-07 Turn9 Serra阵亡后，按授权第7次从章首重开ch16-restart-08（正式5/5不重置，全局23）。 用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。 用户2026-12-21指示：“每次从章首重试时，更新时间魔法的可用次数。”本尝试ch16-restart-08恢复可用5次；Turn23敌阶段Lowen阵亡、Turn24 Rebecca攻击红22时被Flux反击阵亡后，使用其中1次正式时间魔法读回Turn23起点ch16_162重做（Lowen/Rebecca均存活）；当前尝试已用1/5、剩余4。 用户2026-12-21进一步指示：“你记住你现在这一关卡的经验，然后上网查一查这一关的攻略，然后重启这一章，刷新时间魔法的次数，尝试完成这一章。”→已整理实战经验并查阅外部攻略（reports/ch16_guide.md；RPGClassics/IGN/FireEmblemWiki等），从第16章Turn1起点开启新尝试ch16-restart-09（第10次章首尝试/第9次章首重试）；按新规刷新本尝试正式时间魔法可用次数为5（used0/remaining5）；历史全局23不抹去。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”新线ch16-restart-09刷新5次；Turn11首次尝试中Bartre阵亡后，使用本尝试第1次时间魔法（rtm-ch16-09-01）读回Turn11起点ch16_190重做，保住Bartre；当前尝试已用1/5、剩余4。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”restart-09刷新5次；rtm-ch16-09-01回Turn11救Bartre（用1）；Turn16第一次Eliwood在9,14阵亡→GAME OVER，用rtm-ch16-09-02读回Turn16起点ch16_202重做（用2）；当前尝试已用2/5、剩余3。 用户2026-12-21新规：每次章首重试刷新正式时间魔法可用次数为5。restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre（用1）；rtm-ch16-09-02回Turn16救Eliwood（用2）；Turn26 Eliwood在6,11被红5 Flux击杀→GAME OVER，用rtm-ch16-09-03读回Turn26起点ch16_228重做（用3）；当前已用3/5、剩余2。 ch16-restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre；rtm-ch16-09-02回Turn16救Eliwood；rtm-ch16-09-03回Turn26救Eliwood（红5 Flux）；rtm-ch16-09-04回Turn38救Hector（红7 Flux，Hector阵亡→GAME OVER）；当前已用4/5、剩余1；历史全局23保留。 ch16-restart-09刷新5次已全部用完：rtm-ch16-09-01回Turn11救Bartre；-02回Turn16救Eliwood；-03回Turn26救Eliwood（红5 Flux）；-04回Turn38救Hector（红7 Flux GAME OVER）；-05回Turn39救Eliwood（红2 Steelbow GAME OVER）；当前已用5/5、剩余0；正式全局23保留。 restart-10：第11次章首尝试，因restart-09 Turn47残阵6人无远程+时间魔法耗尽无法收尾而重启；按用户“每次章首重试刷新时间魔法可用次数”规则刷新5次（0用5剩）；restart-09已用5次封存，历史全局23不重置。 restart-11：restart-10 GAME OVER且5/5用尽后章首重试；按用户规则刷新5次（0用5剩）；历史全局23不重置。 restart-11：rtm-ch16-11-01（Turn11重做；误以为Serra有Heal staff结果她只剩Vulnerary）；当前已用1/5、剩4；历史全局23保留。",
@@ -3037,6 +3057,23 @@
         "saves/states/ch17_001_intro.sav"
       ],
       "recorded_at": "2026-12-22T05:15:39+08:00"
+    },
+    {
+      "id": "attempt-ch16x-restart-01-outcome",
+      "chapter_id": "ch16",
+      "timeline_id": "ch16x-restart-01",
+      "outcome": "cleared",
+      "turn": 9,
+      "time_magic_used": 0,
+      "time_magic_remaining": 0,
+      "losses": [],
+      "summary_zh": "Ch16x重打线restart-01（用户Round140新规：永久阵亡>2即读档重开）：T1→T9，0阵亡通关！Lowen沿顶行到3,8对Fargus Talk；救回旧16x线阵亡的Lowen/Kent/Wil/Sain/Rebecca与Merlinus；10人全活入Ch17。",
+      "evidence": [
+        "saves/states/ch16x_r2_010_cleared_t9.sav",
+        "screenshots/highlights/ch16/ch16x_r2_cleared.png"
+      ],
+      "recorded_at": "2026-12-23T00:34:49+08:00"
     }
-  ]
+  ],
+  "updated_at": "2026-12-23T00:34:49+08:00"
 }

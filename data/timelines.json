@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T00:16:22+08:00",
+  "updated_at": "2026-12-23T00:34:22+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -749,7 +749,7 @@
       "id": "ch18-main-1",
       "chapter_id": "ch18",
       "label_zh": "第18章 The Dread Isle（首次进入）",
-      "status": "final",
+      "status": "superseded",
       "started_at": "2026-12-22T10:56:56+08:00",
       "latest_checkpoint": "saves/states/ch18_123_t123.sav",
       "latest_turn": 123,
@@ -760,7 +760,7 @@
       "id": "ch19-main-1",
       "chapter_id": "ch19",
       "label_zh": "第19章 The Dragon's Gate（首次进入）",
-      "status": "failed",
+      "status": "superseded",
       "started_at": "2026-12-22T19:55:01+08:00",
       "latest_checkpoint": "saves/states/ch19_009_t9.sav",
       "latest_turn": 9,
@@ -771,7 +771,7 @@
       "id": "ch19-restart-01",
       "chapter_id": "ch19",
       "label_zh": "第19章 The Dragon's Gate 重开线 restart-01（用户指示重开：Rapier耗尽+E阵亡→从Prep重开）",
-      "status": "active",
+      "status": "superseded",
       "started_at": "2026-12-22T21:45:46+08:00",
       "latest_checkpoint": "saves/states/ch19_r2_004_t4.sav",
       "latest_turn": 4,
@@ -781,13 +781,29 @@
     {
       "id": "ch16x-restart-01",
       "chapter_id": "ch16",
-      "label_zh": "第16x章 The Port of Badon 重打线 restart-01（用户要求回滚拯救Lowen/Kent/Wil/Sain/Rebecca；新规：阵亡>2即读档重开；T1起点10人全活）",
-      "status": "active",
+      "label_zh": "第16x章 The Port of Badon 重打线 restart-01（0阵亡通关！T1-T9；救回Lowen/Kent/Wil/Sain/Rebecca）",
+      "status": "final",
       "started_at": "2026-12-22T22:16:12+08:00",
-      "latest_checkpoint": "saves/states/ch16x_r2_007_t7.sav",
-      "latest_turn": 7,
-      "turns": 6,
-      "summary_zh": "16x重打 T7：0阵亡；Hector19,5击杀red10并升Lv7（HP13/25）且携带Rebecca HP7；Eli16,7 HP19；Lowen7,0 HP26/31（red5 8,0、red6 7,1夹击）；Oswin21,6 HP35；Lyn21,8 HP24；Sain18,7 HP18；Kent17,7 HP22；Wil21,7 HP23；Merlinus21,13；红16（Fargus2,8 HP58勿杀）。目标Reach Fargus。"
+      "latest_checkpoint": "saves/states/ch16x_r2_010_cleared_t9.sav",
+      "latest_turn": 9,
+      "turns": 8,
+      "summary_zh": "★16x重打线restart-01 0阵亡通关★ T1-T7 北侧/上方推进：T1全队北移（仅Rebecca HP17→7）→T2 Hector Rescue携带Rebecca→T4/T6 Hector反击杀red7、red10并升Lv7→Lowen沿顶行：T4 15,0→T5 11,0→T6 7,0→T7 5,2→T8 2,4→T9 2,4→3,8 Talk Fargus通关。T7曾试Lowen→6,4，T8 HP7被围判断无法生还，回载T7改走5,2→2,4→3,8。最终10人全活：Eliwood Lv2 HP19/19；Lowen Lv12 HP31/31；Rebecca Lv2 HP17/17；Hector Lv7 HP25/25；Oswin Lv16 HP35/35；Lyn Lv10 HP24/24；Sain Lv8 HP23/23；Kent Lv6 HP22/22；Wil Lv5 HP23/23；Merlinus Lv6 HP19/19。阵亡：0（救回原旧16x阵亡的Lowen/Kent/Wil/Sain/Rebecca与Merlinus）。T9菜单选Talk→Fargus对话→Save Ch.16x→Ch17开场。",
+      "outcome": "cleared",
+      "outcome_turn": 9,
+      "losses": [],
+      "completed_at": "2026-12-23T00:34:22+08:00",
+      "mvp": "Hector（反击杀red7/red10并升Lv7；全程携带Rebecca保命）与Lowen（无武器肉盾+沿顶行到3,8 Talk Fargus）"
+    },
+    {
+      "id": "ch17-restart-01",
+      "chapter_id": "ch17",
+      "label_zh": "第17章 海盗船 重打线 restart-01（16x重打0阵亡通关后接续；10人全活）",
+      "status": "active",
+      "started_at": "2026-12-23T00:34:22+08:00",
+      "latest_checkpoint": "saves/states/ch17_r2_001_intro.sav",
+      "latest_turn": 1,
+      "turns": 0,
+      "summary_zh": "Ch17重打线restart-01 T1开场剧情：16x重打线0阵亡通关后接续；Eliwood、Hector、Lyn、Lowen、Rebecca、Oswin、Sain、Kent、Wil、Merlinus全员存活；Hector Lv7 HP25/25；Rebecca HP17/17；全队HP已回复。"
     }
   ]
 }
