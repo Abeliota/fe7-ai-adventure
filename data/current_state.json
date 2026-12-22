@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T09:21:56+08:00",
+  "updated_at": "2026-12-22T09:32:06+08:00",
   "observed_at": "2026-12-22T08:53:04+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Last Turn（Survive 11/11；Eliwood8,4 HP6；Hector12,3 HP8；Lyn10,0 HP5；红14）",
@@ -148,8 +148,9 @@
   ],
   "next_actions_zh": [
     "Ch17 Last Turn ch17_022_t11（只差最后EP）：Eliwood8,4 HP6；Hector12,3 HP8；Lyn10,0 HP5；红14。",
-    "Eliwood Rescue Lyn（Lyn→8,3）失败：Eliwood8,4带Lyn被Slim sword杀。",
-    "Hector11,3 Rescue Eliwood可扛最后EP但Lyn被Flux杀。Lyn8,3打red9预测：敌Mt8 Hit43，Lyn14x2 Hit100 Crit26；若敌反击MISS（57%）或Lyn暴击可杀red9，但风险高。",
+    "已确认Lyn8,3可杀red9（需赌敌MISS/暴击~68%；成功后红13，LynHP5 EXP81）。",
+    "杀red9后三组合：H11,3带E+H8,3→Lyn被Slim sword杀；H9,3带L+H11,2→E被Iron sword+Slim lance杀；E8,4带L+H9,3→E被Slim sword杀。",
+    "下轮可试：杀red9后让E/H/L其他组合（如H9,3带Lyn + E去12,3/10,3?）；或保存red9已死的中段检查点继续研究。",
     "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
@@ -164,8 +165,8 @@
   ],
   "notes": [
     "Ch17 Last Turn ch17_022_t11：Eliwood8,4 HP6；Hector12,3 HP8；Lyn10,0 HP5；红14；只差最后EP。",
-    "Hector11,3 Rescue Eliwood可扛最后EP但Lyn在10,0/11,1/9,0被Flux杀；Lyn→8,3可达，Eliwood8,4可Rescue Lyn，但Eliwood8,4带Lyn被Slim sword杀。",
-    "Lyn8,3打red9(9,3 HP18)：敌Mt8 Hit43；Lyn Mt14x2 Hit100 Crit26；反击命中43%则Lyn死（不稳）。"
+    "Lyn→8,3攻击red9可成功击杀（三试均成功；敌MISS/暴击；Lyn HP5 EXP81；红13），但后续：H11,3 Rescue E→Lyn被Slim sword杀；H9,3 Rescue Lyn→E11,2死；E8,4 Rescue Lyn→E8,4死。",
+    "Hector11,3带Eliwood/9,3带Lyn均能扛物理（0伤）；但另一名领主会被围杀。"
   ],
   "recovery_point_sha256": "7fbb5e47c7ba41712934e17d3efb178fec8134795dfe2b378b1dbbabc1e21fec",
   "enemy_scanned_count": 14,
