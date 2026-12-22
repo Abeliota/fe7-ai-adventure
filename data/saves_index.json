@@ -1,17 +1,17 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-22T08:44:44+08:00",
-  "current_recovery": "saves/states/ch17_021_t10.sav",
+  "generated_at": "2026-12-22T08:53:06+08:00",
+  "current_recovery": "saves/states/ch17_022_t11.sav",
   "summary": {
-    "total_files": 1901,
-    "total_bytes": 266533452,
-    "tracked_files": 1900,
-    "tracked_bytes": 266401791,
-    "unique_sha256": 1890,
+    "total_files": 1902,
+    "total_bytes": 266663474,
+    "tracked_files": 1901,
+    "tracked_bytes": 266533452,
+    "unique_sha256": 1891,
     "duplicate_groups": 10,
     "duplicate_wasted_bytes": 1003172,
     "by_chapter": {
-      "unknown": 54,
+      "unknown": 55,
       "ch10": 310,
       "ch11": 56,
       "ch12": 43,
@@ -19528,11 +19528,25 @@
       "bytes": 131661,
       "chapter_id": null,
       "turn": 10,
+      "timeline_id": "main",
+      "purpose": "checkpoint",
+      "status": "historical",
+      "tracked": true,
+      "observed_mtime": "2026-12-22T08:41:57.064365+08:00"
+    },
+    {
+      "id": "save-9fab3457ea42",
+      "path": "saves/states/ch17_022_t11.sav",
+      "kind": "state",
+      "sha256": "7fbb5e47c7ba41712934e17d3efb178fec8134795dfe2b378b1dbbabc1e21fec",
+      "bytes": 130022,
+      "chapter_id": null,
+      "turn": 11,
       "timeline_id": "ch16-restart-12",
       "purpose": "current_recovery",
       "status": "current",
       "tracked": false,
-      "observed_mtime": "2026-12-22T08:41:57.064365+08:00"
+      "observed_mtime": "2026-12-22T08:48:05.579268+08:00"
     },
     {
       "id": "save-7fa356f1a955",
@@ -26468,7 +26482,7 @@
       "id": "save-26819ae4d0c8",
       "path": "saves/gba/FE7.sav",
       "kind": "gba_save",
-      "sha256": "66248fcf8591fc3f7252de5bc29516644cc256ddb04fd1ba05eb7a7a728414c1",
+      "sha256": "a65b10de4e51d6c4c9ec11de657ab47de1092377342fe63afcee33ff4b576af5",
       "bytes": 32768,
       "chapter_id": null,
       "turn": null,
@@ -26476,7 +26490,7 @@
       "purpose": "checkpoint",
       "status": "historical",
       "tracked": true,
-      "observed_mtime": "2026-12-22T08:43:15.785000+08:00"
+      "observed_mtime": "2026-12-22T08:52:16.609000+08:00"
     },
     {
       "id": "save-1af20c5bafc7",
