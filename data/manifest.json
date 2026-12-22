@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-23T01:22:10+08:00",
-  "current_state_updated_at": "2026-12-23T01:22:08+08:00",
+  "generated_at": "2026-12-23T02:21:45+08:00",
+  "current_state_updated_at": "2026-12-23T02:21:42+08:00",
   "generator": "tools/build_archive.py",
   "source_data": {
     "audit_findings.json": {
@@ -21,8 +21,8 @@
       "bytes": 103840
     },
     "current_state.json": {
-      "sha256": "d1231ee16814e10b9958e05ed0b9477e12e0fa2fc7b4e31f1acb88ac7057fcb5",
-      "bytes": 13705
+      "sha256": "fe9dc4cba436c632b063d7a017bbf1286feeebb0a2712aaf46602123c9f16eed",
+      "bytes": 14875
     },
     "experience_scenes.json": {
       "sha256": "0bf36f2448bfc0ce2467d23e2fc232a460dbb86a8ccd1324dfecaa8080ef4b45",
@@ -41,24 +41,24 @@
       "bytes": 7205
     },
     "saves_index.json": {
-      "sha256": "d3ac5d257294d1df0f34ca0657e6dfce0484830ddb0d38453b82bb5e9840e1ac",
-      "bytes": 967046
+      "sha256": "b0bcc59d75c57d345f6fbdc8f800b045c960f0b72eae9850b1a50eadb8ce063e",
+      "bytes": 967957
     },
     "screenshots.json": {
-      "sha256": "3fb9844d7e52f4962786346e711b08e05507c17fe12aba5ed4616be1ddefb47f",
-      "bytes": 191036
+      "sha256": "40558cd9fec61d29db8756d07e654bf7da61478236a257e97f42c4cab0191ad6",
+      "bytes": 192574
     },
     "time_magic.json": {
       "sha256": "f3043212fb80e35a9e8d3e86b837bb3db8f262982600955b125b7ff5ab5ec9a6",
       "bytes": 151855
     },
     "timelines.json": {
-      "sha256": "1b6d7ea05c9eefe9fbd21d11cf56db023d0cbdf14e32fd31bd324d04446a9961",
-      "bytes": 130040
+      "sha256": "9da7220584b97e0e35b46710c5b41a63d2618bbbe43d5353dfa17ef7c7509912",
+      "bytes": 130073
     },
     "events.jsonl": {
-      "sha256": "41855a0167b5bcaafa9578cb9d60ec15d1ec530b1cc0a640f8a8de8321af7811",
-      "bytes": 831110
+      "sha256": "438e8656883d2b5b1032118578438a38f9187eeff55c6d3085cf32db87304190",
+      "bytes": 832445
     },
     "experience_usage.jsonl": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -70,11 +70,11 @@
     "cleared": 19,
     "in_progress": 1,
     "characters": 38,
-    "events": 491,
+    "events": 492,
     "experiences": 16,
-    "screenshots": 199,
-    "saves": 2069,
-    "saves_unique_sha256": 2058,
+    "screenshots": 200,
+    "saves": 2071,
+    "saves_unique_sha256": 2060,
     "audit_findings": 15,
     "timelines": 50,
     "avatars": 37,
