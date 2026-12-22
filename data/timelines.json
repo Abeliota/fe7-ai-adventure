@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T05:42:58+08:00",
+  "updated_at": "2026-12-23T05:49:14+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -811,10 +811,10 @@
       "label_zh": "第18章 恐怖之岛 The Dread Isle 重打线restart-01（Ch17 0阵亡通关后接续；10人全活满血）",
       "status": "active",
       "started_at": "2026-12-23T03:29:50+08:00",
-      "latest_checkpoint": "saves/states/ch18_r2_016_t8.sav",
-      "latest_turn": 8,
-      "turns": 7,
-      "summary_zh": "Ch18 The Dread Isle T8：0阵亡；红14；Uhai=E0 13,22 HP33 Lv7；发现蓝方Dart（槽20，HP34 Lv8）并列入队伍。T7经多次回载后：Rebecca→7,10撤离保命；Dart→7,6；Eli救Wil；Oswin救Sain；Lyn4,6 ManiKatti杀E7；EP Lowen23→12；Fiora杀E17；0阵亡→T8。T8：Eli4,8 HP19背Wil8；Lowen10,3 HP12/31被E1/E3/E6/E9围；Rebecca7,10 HP7；Hector3,4 HP22；Oswin4,7 HP38背Sain5；Lyn4,6 HP24；Kent3,9 HP22；Dart7,6 HP34；Fiora绿1,8 HP11。"
+      "latest_checkpoint": "saves/states/ch18_r2_018_t9.sav",
+      "latest_turn": 9,
+      "turns": 8,
+      "summary_zh": "Ch18 The Dread Isle T9：0阵亡；红13；Uhai=E0 13,22 HP33。T8：Dart9,4 Steel axe杀E9(路径打开)；Lowen→6,3撤离；EP全员存活：Lowen12、Dart7、Rebecca7；E3 HP4/E6 HP3残血；E1 7,3 HP23贴Lowen→T9。T9：Eli4,8 HP19背Wil8；Lowen6,3 HP12；Rebecca7,10 HP7；Hector3,4 HP22；Oswin4,7 HP38背Sain5；Lyn4,6 HP24；Kent3,9 HP22；Dart9,4 HP7/34；Fiora绿3,3 HP11。"
     }
   ]
 }
