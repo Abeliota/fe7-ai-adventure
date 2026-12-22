@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T11:26:06+08:00",
-  "observed_at": "2026-12-22T11:26:06+08:00",
+  "updated_at": "2026-12-22T12:00:52+08:00",
+  "observed_at": "2026-12-22T12:00:52+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn4（Defeat Uhai；Eliwood5,8 HP13；Hector10,3 HP25；Lyn6,8 Lv13 HP26/27；红23）",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn5（Defeat Uhai；Eliwood6,5 HP6；Hector10,3 HP23；Lyn6,8 HP26/27；红23；Dart阵亡）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 4,
+  "turn": 5,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn4玩家阶段开始（ch18_004_t4.sav）：Turn3：Eliwood4,9→5,8，用Vulnerary HP13→20；Lyn7,6→6,8（Forest）；End→EP：Eliwood5,8被Longbow打HP20→13存活；Fiora（绿）在EP中被击杀；红方21→23（增援red6 14,0 HP23、red17 2,0 HP23等）。Turn4起点：Eliwood5,8 HP13/20 Lv3 EXP14；Hector10,3 HP25/25 Lv8 EXP60；Lyn6,8 Lv13 HP26/27 EXP8；Merlinus退出；Oswin待机。红23（Boss Uhai 13,22 HP33；red1 3,10 HP10；red2 6,10 HP20；red7 4,10 HP23；red9 4,9 HP19；red15 10,10 HP23；red5 10,13 HP24等）。",
-  "recovery_point": "saves/states/ch18_004_t4.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn4 玩家阶段起点：Eliwood5,8 HP13/20 EXP14；Hector10,3 HP25；Lyn6,8 Lv13 HP26/27 EXP8；红23（增援red6 14,0、red17 2,0等）；Boss Uhai 13,22 HP33；Merlinus退出",
-  "previous_stable_checkpoint": "saves/states/ch18_003_t3.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn5玩家阶段开始（ch18_005_t5.sav）：Turn4采用“Eliwood退到6,5+用Vulnerary回20”方案：Eliwood5,8→6,5并用Vulnerary HP13→20；Dart8,6→7,8；Lyn6,8 Forest原地；End→EP：Eliwood6,5扛Iron axe/Ironbow等从HP20→6存活（EXP56）；Hector10,3 HP25→23；Lyn6,8未受伤HP26/27；Dart7,8被Longbow等打至0阵亡；红方23（Turn4中击杀数被增援抵消）。Turn5起点：Eliwood6,5 HP6/20 Lv3 EXP56；Hector10,3 HP23/25 Lv8 EXP61；Lyn6,8 Lv13 HP26/27 EXP8；Merlinus退出；Dart阵亡；Oswin待机。红23（Boss Uhai 13,22 HP33；red9 6,7 19；red15 7,9 3；red16 5,6 19；red7 7,7 6；red8 4,10 24；red2 6,10 20；red1 6,9 10；red4 14,9 19；red5 10,13 24；red3 14,0 23；red17 2,0 22等）。",
+  "recovery_point": "saves/states/ch18_005_t5.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn5 玩家阶段起点：Eliwood6,5 HP6/20 EXP56；Hector10,3 HP23/25；Lyn6,8 Lv13 HP26/27 EXP8；红23（增援red3 14,0、red17 2,0等）；Dart阵亡；Boss Uhai 13,22 HP33",
+  "previous_stable_checkpoint": "saves/states/ch18_004_t4.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,23 +24,23 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 3,
-      "hp": 13,
+      "hp": 6,
       "max_hp": 20,
-      "exp": 14,
+      "exp": 56,
       "pos": [
-        5,
-        8
+        6,
+        5
       ],
       "acted": false,
-      "status": "wounded"
+      "status": "critical"
     },
     {
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 8,
-      "hp": 25,
+      "hp": 23,
       "max_hp": 25,
-      "exp": 60,
+      "exp": 61,
       "pos": [
         10,
         3
@@ -95,8 +95,8 @@
       33
     ],
     [
-      3,
-      10,
+      6,
+      9,
       10
     ],
     [
@@ -105,9 +105,9 @@
       20
     ],
     [
-      15,
-      17,
-      18
+      14,
+      0,
+      23
     ],
     [
       14,
@@ -120,23 +120,23 @@
       24
     ],
     [
-      13,
-      2,
+      11,
+      3,
       23
+    ],
+    [
+      7,
+      7,
+      6
     ],
     [
       4,
       10,
-      23
-    ],
-    [
-      3,
-      15,
       24
     ],
     [
-      4,
-      9,
+      6,
+      7,
       19
     ],
     [
@@ -165,19 +165,19 @@
       24
     ],
     [
-      10,
-      10,
-      23
+      7,
+      9,
+      3
     ],
     [
-      4,
-      11,
+      5,
+      6,
       19
     ],
     [
       2,
-      4,
-      23
+      0,
+      22
     ],
     [
       9,
@@ -195,21 +195,21 @@
       19
     ],
     [
-      14,
-      0,
+      13,
+      2,
       23
     ],
     [
+      4,
       2,
-      0,
       23
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn4（红23；Boss Uhai 13,22 HP33）：Eliwood5,8 HP13/20 EXP14；Hector10,3 HP25；Lyn6,8 Lv13 HP26/27 EXP8；Merlinus退出；Oswin待机。",
-    "近敌：red9(4,9) HP19、red1(3,10) HP10、red2(6,10) HP20、red7(4,10) HP23、red15(10,10) HP23、red5(10,13) HP24；顶部增援red6(14,0)HP23、red17(2,0)HP23。",
-    "Turn4：Eliwood HP13需再治/避开；Lyn6,8在Forest附近；Hector无武器。目标Defeat Uhai。",
-    "主页已加Ch18 T1-T4真实截图；图片已注册screenshots.json。"
+    "Ch18 The Dread Isle Turn5（红23；Boss Uhai 13,22 HP33）：Eliwood6,5 HP6/20 EXP56（危急）；Hector10,3 HP23/25；Lyn6,8 Lv13 HP26/27 EXP8；Dart阵亡；Merlinus退出；Oswin待机。",
+    "极近敌：red9(6,7) HP19、red15(7,9) HP3、red16(5,6) HP19、red7(7,7) HP6、red1(6,9) HP10、red2(6,10) HP20 Longbow；Eliwood四周都有敌人，HP6必须立即脱离/治疗或让Lyn清掉近敌。",
+    "Turn4方案F成功撑到Turn5，但Eliwood仅6HP；下一轮先看治疗/撤退/救援方案。",
+    "已为主页新增Ch18 T5截图（shot-ch18-05）并复制到已发布目录。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -222,11 +222,11 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn4开始：Eliwood5,8 HP13/20 EXP14；Hector10,3 HP25/25；Lyn6,8 Lv13 HP26/27 EXP8；Merlinus退出；红23；Boss Uhai 13,22 HP33。",
-    "T3：Eliwood5,8用Vulnerary HP13→20；EP被Longbow打至13；绿方Fiora阵亡；红21→23增援red6(14,0)/red17(2,0) HP23。",
-    "已为主页/画廊注册Ch18 T1-T4及Ch17通关截图（data/screenshots.json新增6图）。"
+    "Ch18 Turn5开始：Eliwood6,5 HP6/20 EXP56；Hector10,3 HP23/25；Lyn6,8 Lv13 HP26/27 EXP8；Dart阵亡（HP0）；Merlinus退出；红23；Boss Uhai 13,22 HP33。",
+    "Turn4方案F：Eliwood5,8→6,5 + Vulnerary HP13→20；Dart8,6→7,8；Lyn6,8原地；EP E扛到HP6、H23、Lyn26、Dart0。",
+    "Ch18 T5截图已加入screenshots.json并在screenshots/highlights/ch18/ch18_t5.png发布。"
   ],
-  "recovery_point_sha256": "43655dbefa18102899afa74cfda0edcd3f6c7ed74d58204a11eb87ca3ee2b7ee",
+  "recovery_point_sha256": "86a3967c21fd0e1230f381ec0d8ed803ab2efc9441016f595f04b7f421f05504",
   "enemy_scanned_count": 23,
   "enemy_inferred_remaining": 23,
   "enemy_hud_left_ocr": null,
