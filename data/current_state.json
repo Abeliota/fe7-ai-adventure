@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T18:22:09+08:00",
-  "observed_at": "2026-12-22T18:22:09+08:00",
+  "updated_at": "2026-12-22T18:30:41+08:00",
+  "observed_at": "2026-12-22T18:30:41+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn68 重大进展：Eliwood11,18 Lv5 HP10/21 EXP14（击杀red13法师！红3）；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器；仅剩Boss Uhai+red4+red10",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn75 新纪录（Eliwood4,11 Fort Lv5 HP21/21满血！EXP14；红3：Boss Uhai13,22 33、red4 14,9 19、red10 16,10 23；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 68,
+  "turn": 75,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn68重大进展（ch18_068_t68.sav）：从T63满血（E4,11 Fort HP20/20 EXP80；红4）出发：Eliwood先后4,11→4,15→4,18→7,18→10,18（Forest，全程满血）；T66 EP red13 Lightning法师从13,18移动到12,18攻击E，E HP20→15（EXP80→81）；T67 E10,18→11,18（Right1）Attack red13(12,18 HP20)：Eliwood以Rapier造成致命一击/暴击将其击杀，升级Lv5（HP上限21），E HP10/21、EXP14；红4→3！EP无敌方行动；进入Turn68。Turn68起点：Eliwood11,18 Plain Lv5 HP10/21 EXP14（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23）。",
-  "recovery_point": "saves/states/ch18_068_t68.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn68重大进展：Eliwood11,18 Plain Lv5 HP10/21 EXP14（击杀red13法师！红4→3，已升级Lv5）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23）",
-  "previous_stable_checkpoint": "saves/states/ch18_063_t63.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn75新纪录（ch18_075_t75.sav）：T67击杀red13法师后（红4→3；E Lv5 HP10/21），Eliwood从11,18→8,19→7,18→6,15→4,13→4,11 Fort安全撤退回血；Lyn9,20、Hector2,6 Forest始终原地，EP无敌追击；T73 HP10→14；T74 HP14→18；T75 HP18→21/21满血。Turn75起点：Eliwood4,11 Fort Lv5 HP21/21 EXP14（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23）。",
+  "recovery_point": "saves/states/ch18_075_t75.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn75新纪录：Eliwood4,11 Fort Lv5 HP21/21 EXP14（回满！持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23）",
+  "previous_stable_checkpoint": "saves/states/ch18_068_t68.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,15 +24,15 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 5,
-      "hp": 10,
+      "hp": 21,
       "max_hp": 21,
       "exp": 14,
       "pos": [
-        11,
-        18
+        4,
+        11
       ],
       "acted": false,
-      "status": "wounded"
+      "status": "full_hp_fort"
     },
     {
       "character_id": "hector",
@@ -106,10 +106,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn68重大进展（红3）：Eliwood11,18 Plain Lv5 HP10/21 EXP14（Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
-    "red13法师已击杀（红4→3），red14已击杀；现仅剩Boss Uhai(13,22 HP33，Longbow射程3)、red4(14,9 HP19)、red10(16,10 HP23)。",
-    "E HP10/21；建议先回Fort4,11回血（HP10→14→18→20/21）或视情况直接处理red4/red10；Boss可用Rapier骑兵特效。",
-    "已保存ch18_068_t68（及T64-T67途中存档）；新增T68截图shot-ch18-68；screenshots/highlights/ch18/ch18_t68.png。"
+    "Ch18 The Dread Isle Turn75新纪录（红3）：Eliwood4,11 Fort Lv5 HP21/21 EXP14（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
+    "仅剩3敌：Boss Uhai(13,22 HP33，Longbow射程3，骑乘吃Rapier特效)；red4(14,9 HP19)；red10(16,10 HP23)。",
+    "Eliwood已满血21；下一步满血再南下，可直取Boss或先清red4/red10。注意Boss攻击范围/反击伤害，先看战斗预测。",
+    "已保存ch18_075_t75（及T69-T74途中存档）；新增T75截图shot-ch18-75；screenshots/highlights/ch18/ch18_t75.png。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -122,11 +122,11 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn68重大进展：Eliwood11,18 Plain Lv5 HP10/21 EXP14（击杀red13法师！红4→3）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 19；red10 16,10 23）。",
-    "T63→T66：E4,11→4,15→4,18→7,18→10,18；T66 EP mage攻击E→HP15 EXP81；T67 E→11,18暴击/击杀red13法师，升级Lv5 HP21 max，E HP10 EXP14；红4→3；首次Turn68。",
-    "T68截图shot-ch18-68：screenshots/highlights/ch18/ch18_t68.png。"
+    "Ch18 Turn75新纪录：Eliwood4,11 Fort Lv5 HP21/21 EXP14（满血）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 19；red10 16,10 23）。",
+    "T68-T74：E11,18→8,19→7,18→6,15→4,13→4,11 Fort；T73 HP10→14，T74→18，T75→21满血；EP无战；首次Turn75。",
+    "T75截图shot-ch18-75：screenshots/highlights/ch18/ch18_t75.png。"
   ],
-  "recovery_point_sha256": "09d59321d62caba9e6aab7046bc2a531e4d150630b2c373a571f49aeb99aa91b",
+  "recovery_point_sha256": "5e96f8f97d10d3d99fe016cf14d1c5d1cf97ec4d785934b009130d9e5583dbb3",
   "enemy_scanned_count": 3,
   "enemy_inferred_remaining": 3,
   "enemy_hud_left_ocr": null,
