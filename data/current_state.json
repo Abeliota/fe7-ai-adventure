@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T16:23:14+08:00",
-  "observed_at": "2026-12-22T16:23:14+08:00",
+  "updated_at": "2026-12-22T16:26:56+08:00",
+  "observed_at": "2026-12-22T16:26:56+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn27 新纪录（Eliwood8,20 Forest HP8持Rapier；Hector2,6 Forest HP2；Lyn9,20 Lv17 HP4无可用武器；红5）",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn28 新纪录（Eliwood6,20 Forest HP8持Rapier；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器；红5）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 27,
+  "turn": 28,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn27新纪录（ch18_027_t27.sav）：T24击杀red20后进入T25；T25→T26（ch18_025_t25）；T26测试交易：Lyn9,20与Eliwood8,20交易，把Eliwood的Rapier25交给Lyn，但Lyn按Equip显示“You can’t equip”（领主专武，Lyn无法使用），遂用Trade把Rapier还给Eliwood（Eliwood重新持Rapier25，Lyn物品：Horseslayer16/Redgem15/Torch5/Longbow20，无可用武器）；T26无战斗（E/H原地），EP后进入Turn27。Turn27起点：Eliwood8,20 Forest Lv4 HP8/20 EXP8（Rapier25已收回）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23；red13 14,16 HP20；red14 15,19 HP24）。",
-  "recovery_point": "saves/states/ch18_027_t27.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn27新纪录：Eliwood8,20 Forest Lv4 HP8/20 EXP8（Rapier25已收回）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33",
-  "previous_stable_checkpoint": "saves/states/ch18_025_t25.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn28新纪录（ch18_028_t28.sav）：从T27（E8,20 Forest HP8；H2,6 Forest HP2；Lyn9,20 Forest HP4；红5）出发：Eliwood8,20→6,20（Left2，Forest）开始回撤，计划返回Fort4,11回血；Lyn9,20、Hector2,6 Forest原地Wait；EP无敌军接近；红5不变，进入Turn28。Turn28起点：Eliwood6,20 Forest Lv4 HP8/20 EXP8（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23；red13 14,16 HP20；red14 15,19 HP24）。另：地图无商店/军备店（据攻略），Lyn无剑可换；Eliwood的Rapier对骑兵有效（Boss Uhai为Nomadic Trooper骑乘）。",
+  "recovery_point": "saves/states/ch18_028_t28.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn28新纪录：Eliwood6,20 Forest Lv4 HP8/20 EXP8（Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33",
+  "previous_stable_checkpoint": "saves/states/ch18_027_t27.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,7 +28,7 @@
       "max_hp": 20,
       "exp": 8,
       "pos": [
-        8,
+        6,
         20
       ],
       "acted": false,
@@ -116,10 +116,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn27新纪录（红5；Boss Uhai 13,22 HP33）：Eliwood8,20 Forest Lv4 HP8/20 EXP8（Rapier已收回）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
-    "关键发现：Lyn无法装备Rapier（“You can’t equip”），Mani Katti折断后她当前无武器；Rapier已还给Eliwood。",
-    "剩余敌：Boss Uhai 13,22 33；red14 15,19 24；red13 14,16 20；red4 14,9 19；red10 16,10 23。",
-    "已保存ch18_027_t27；新增T27截图shot-ch18-27；screenshots/highlights/ch18/ch18_t27.png。"
+    "Ch18 The Dread Isle Turn28新纪录（红5；Boss Uhai 13,22 HP33）：Eliwood6,20 Forest Lv4 HP8/20 EXP8（Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
+    "计划：Eliwood沿西侧回Fort4,11回血（堡垒每回合恢复HP），再回南线；Lyn/Hector留在Forest安全处。",
+    "剩余敌：Boss Uhai 13,22 33（Nomadic Trooper，Rapier特效）；red14 15,19 24；red13 14,16 20；red4 14,9 19；red10 16,10 23。",
+    "已保存ch18_028_t28；新增T28截图shot-ch18-28；screenshots/highlights/ch18/ch18_t28.png。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -132,11 +132,11 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn27新纪录：Eliwood8,20 Forest Lv4 HP8/20 EXP8（Rapier25）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33。",
-    "T26：Rapier交易给Lyn测试→Equip显示“You can’t equip”→Trade还回Eliwood；无战斗；EP后Turn27。",
-    "T27截图shot-ch18-27：screenshots/highlights/ch18/ch18_t27.png。"
+    "Ch18 Turn28新纪录：Eliwood6,20 Forest Lv4 HP8/20 EXP8；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33。",
+    "T27：E8,20→6,20 Forest回撤；Lyn/H原地；EP无敌军接近；首次Turn28。",
+    "T28截图shot-ch18-28：screenshots/highlights/ch18/ch18_t28.png。"
   ],
-  "recovery_point_sha256": "75fb71069fa0fc75f3d2d04515dfc30f3bf369dcdb0af7c1877c367ab8b4da7b",
+  "recovery_point_sha256": "e5140199b455a17475716b759451fc83bd5cb8009bbf0c737396f29a347d3398",
   "enemy_scanned_count": 5,
   "enemy_inferred_remaining": 5,
   "enemy_hud_left_ocr": null,
