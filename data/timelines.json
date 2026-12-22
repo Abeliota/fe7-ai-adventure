@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T03:29:50+08:00",
+  "updated_at": "2026-12-23T03:43:37+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -811,10 +811,10 @@
       "label_zh": "第18章 恐怖之岛 The Dread Isle 重打线restart-01（Ch17 0阵亡通关后接续；10人全活满血）",
       "status": "active",
       "started_at": "2026-12-23T03:29:50+08:00",
-      "latest_checkpoint": "saves/states/ch18_r2_001_intro.sav",
-      "latest_turn": 0,
+      "latest_checkpoint": "saves/states/ch18_r2_003_t1.sav",
+      "latest_turn": 1,
       "turns": 0,
-      "summary_zh": "Ch18 The Dread Isle 开场（Ch18标题剧情）；承接Ch17 0阵亡通关，10人满血：Eliwood Lv2 HP19、Lowen Lv12 HP31、Rebecca Lv3 HP18、Hector Lv8 HP26、Oswin Lv19 HP38、Lyn Lv10 HP24、Sain Lv8 HP23、Kent Lv6 HP22、Wil Lv6 HP24、Merlinus Lv7 HP20。目标：Defeat Uhai。"
+      "summary_zh": "Ch18 The Dread Isle Turn1开局：目标Defeat Uhai；10人满血（Eliwood3,6 HP19；Lowen7,3 HP31；Rebecca7,4 HP18；Hector1,5 HP26；Oswin3,5 HP38；Lyn6,5 HP24；Sain4,6 HP23；Kent6,6 HP22；Wil3,7 HP24；Merlinus1,9 HP20）。敌21（内存扫描）；Uhai大概率E14 15,19 HP23 Lv12。已过开场剧情/Prep。"
     }
   ]
 }
