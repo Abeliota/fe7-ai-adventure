@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T02:54:17+08:00",
+  "updated_at": "2026-12-23T03:29:50+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -798,12 +798,23 @@
       "id": "ch17-restart-01",
       "chapter_id": "ch17",
       "label_zh": "第17章 海盗船 重打线 restart-01（16x重打0阵亡通关后接续；10人全活）",
-      "status": "active",
+      "status": "final",
       "started_at": "2026-12-23T00:34:22+08:00",
-      "latest_checkpoint": "saves/states/ch17_r2_010_t9.sav",
-      "latest_turn": 9,
-      "turns": 8,
-      "summary_zh": "Ch17重打线restart-01 T9：Survive 9/11；0阵亡；红16（多批增援）。T8重排：Lowen→10,3；Kent→11,3堵E1；Sain→12,2；Lyn→9,2；Oswin用最后Vulnerary HP16→EP后3；0阵亡→T9。T9全员：Eliwood8,2 HP19背Wil5；Lowen10,3 HP28；Rebecca12,2 HP17被Sain背；Hector11,1 HP2 Lv8 Longsword18；Oswin8,5 HP3/37 Lv18 EXP80；Lyn9,2 HP4；Sain12,2 HP1背Rebecca；Kent11,3 HP12；Merlinus9,1 HP19。"
+      "latest_checkpoint": "saves/states/ch17_r2_013_cleared.sav",
+      "latest_turn": 11,
+      "turns": 10,
+      "summary_zh": "Ch17海盗船重打线restart-01通关！Survive 11/11，0永久阵亡，10人全活满血。T9→T10：Oswin用Pure water（Flux 0伤）、Iron lance杀E2升Lv19；Kent Steel sword杀E4；Lowen→8,3、Lyn→10,1。T10→T11 Last Turn：E3 Slim sword与Flux群围打Oswin0伤；Kent HP2存活；T11 Sain移10,2后最终EP无人阵亡（先前T11曾Sain阵亡已回载救回）。剧情后已存Ch.17:Pirate Ship；进入Ch18。"
+    },
+    {
+      "id": "ch18-restart-01",
+      "chapter_id": "ch18",
+      "label_zh": "第18章 恐怖之岛 The Dread Isle 重打线restart-01（Ch17 0阵亡通关后接续；10人全活满血）",
+      "status": "active",
+      "started_at": "2026-12-23T03:29:50+08:00",
+      "latest_checkpoint": "saves/states/ch18_r2_001_intro.sav",
+      "latest_turn": 0,
+      "turns": 0,
+      "summary_zh": "Ch18 The Dread Isle 开场（Ch18标题剧情）；承接Ch17 0阵亡通关，10人满血：Eliwood Lv2 HP19、Lowen Lv12 HP31、Rebecca Lv3 HP18、Hector Lv8 HP26、Oswin Lv19 HP38、Lyn Lv10 HP24、Sain Lv8 HP23、Kent Lv6 HP22、Wil Lv6 HP24、Merlinus Lv7 HP20。目标：Defeat Uhai。"
     }
   ]
 }
