@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T08:38:18+08:00",
+  "updated_at": "2026-12-22T08:39:34+08:00",
   "observed_at": "2026-12-22T08:35:39+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Turn9中段（Lyn10,0 HP5已杀Steelbow red4；Eliwood8,4 HP9；Hector7,2 HP8；红12）",
@@ -137,9 +137,9 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Turn9中段ch17_020_t9b：Eliwood8,4 HP9未动；Hector7,2 HP8未动；Lyn10,0 HP5已动；红12。",
-    "已确认：直接End→Hector7,2被Flux杀；Hector从7,2向左上5,1/5,2/6,2/7,1不可达（只能向右/下）。",
-    "下轮：可试Hector→8,2/8,3/9,3等向右走，看是否能与Eliwood配合/让red9攻击别人；或回滚ch17_015_t6重排。只剩Turn9/10/11三个EP。",
+    "Ch17 Turn9中段ch17_020_t9b：Eliwood8,4 HP9；Hector7,2 HP8；Lyn10,0 HP5已动；红12。",
+    "已试：直接End→Hector7,2被Flux杀；Hector左/上不可达；Eliwood→7,2不可达。",
+    "下轮：试Hector→8,2/8,3/9,3/10,3等向右走（可能仍被red9 Flux打），或让Eliwood移动/攻击其他目标；或回ch17_015_t6重排。",
     "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
@@ -153,8 +153,8 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Turn9中段ch17_020_t9b：Lyn10,0 HP5已杀Steelbow red4；Eliwood8,4 HP9未动；Hector7,2 HP8未动；红12。",
-    "从t9b直接End会让Hector7,2被red1/2 Flux杀；Hector7,2向左/上（5,1/5,2/6,2/7,1）均不可达，只能向右下；需另寻保Hector路线或更早回滚。"
+    "Ch17 Turn9中段ch17_020_t9b：Lyn10,0 HP5已动；Eliwood8,4 HP9未动；Hector7,2 HP8未动；红12。",
+    "Hector从7,2向左/上不可达；Eliwood8,4→7,2也不可达（无法交换）；需另寻Turn9解法或回滚更早。"
   ],
   "recovery_point_sha256": "0f7b1ecaa662c234c5f6e60e200f4eafd91f77198ec01181f909a566c91ec2f2",
   "enemy_scanned_count": 12,
