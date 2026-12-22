@@ -1,52 +1,52 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T19:56:34+08:00",
-  "observed_at": "2026-12-22T19:56:34+08:00",
+  "updated_at": "2026-12-22T20:08:12+08:00",
+  "observed_at": "2026-12-22T20:08:12+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第19章 The Dragon's Gate Turn1 起点（Eliwood6,19 Forest Lv7 HP22/22 EXP57；Hector6,17 HP25/25；Lyn8,17 HP31/31；红25；目标Seize throne）",
+  "status_label": "游玩中 · 第19章 The Dragon's Gate Turn3（Eliwood6,13 Lv8 HP14/23 EXP41；Hector6,15 HP20/25；Lyn8,17 HP31/31；红24；目标Seize throne）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 1,
+  "turn": 3,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "Ch19 The Dragon's Gate Turn1（ch19_001_t1.sav）：Ch18通关后进入Ch19准备画面，选择不部署Merlinus，出战3/3（Eliwood/Hector/Lyn），按START→Fight开始。Turn1起点：Eliwood6,19 Forest Lv7 HP22/22 EXP57（Rapier14/Mine1/Nosferatu20/Orion's Bolt1）；Hector6,17 HP25/25 Lv8 EXP86；Lyn8,17 HP31/31 Lv17 EXP22；红25初始位置已读取（敌方BOSS/首领待侦察）。目标 Seize throne。",
-  "recovery_point": "saves/states/ch19_001_t1.sav",
-  "recovery_point_description": "Ch19 The Dragon's Gate Turn1起点：Eliwood6,19 Forest Lv7 HP22/22 EXP57；Hector6,17 HP25/25 Lv8 EXP86；Lyn8,17 HP31/31 Lv17 EXP22；红25（初始位置已扫描）。目标Seize throne。",
-  "previous_stable_checkpoint": "saves/states/ch19_000_prep.sav",
+  "progress_zh": "Ch19 The Dragon's Gate T1→T3（ch19_003_t3.sav）：T1 E6,19→6,16攻击Iron lance兵（Rapier 7×2，命中100；敌Iron lance 8伤74命中但miss）敌HP23→9；EP敌攻击E，E反击两次击杀→E升Lv8（HP23+1、Def9+1、Luck10+1；EXP57→?，当前EXP0），同时Longbow敌打Lyn miss（EXP23）；T2 E6,16→6,13攻击Iron sword兵（Rapier 13伤，命中100；敌3伤66命中miss）敌HP25→12，EXP0→39；H6,17→6,15；Lyn8,17原地；EP：Steel lance敌打H，H HP25→20（EXP86→87）；Longbow与Steelbow打E均miss/被反击，E EXP39→41；Iron sword兵被E反击击杀（红25→24）。T3起点：E6,13 Lv8 HP14/23 EXP41；H6,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24（red2 8,14；red9 5,15；red10 7,12；red6 5,19等逼近）。",
+  "recovery_point": "saves/states/ch19_003_t3.sav",
+  "recovery_point_description": "Ch19 The Dragon's Gate Turn3：Eliwood6,13 Lv8 HP14/23 EXP41；Hector6,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24（敌人向起点压迫）。目标Seize throne。",
+  "previous_stable_checkpoint": "saves/states/ch19_001_t1.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
     {
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
-      "level": 7,
-      "hp": 22,
-      "max_hp": 22,
-      "exp": 57,
+      "level": 8,
+      "hp": 14,
+      "max_hp": 23,
+      "exp": 41,
       "pos": [
         6,
-        19
+        13
       ],
       "acted": false,
-      "status": "full_hp"
+      "status": "wounded"
     },
     {
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 8,
-      "hp": 25,
+      "hp": 20,
       "max_hp": 25,
-      "exp": 86,
+      "exp": 87,
       "pos": [
         6,
-        17
+        15
       ],
       "acted": false,
-      "status": "full_hp"
+      "status": "wounded"
     },
     {
       "character_id": "lyn",
@@ -54,7 +54,7 @@
       "level": 17,
       "hp": 31,
       "max_hp": 31,
-      "exp": 22,
+      "exp": 23,
       "pos": [
         8,
         17
@@ -63,8 +63,8 @@
       "status": "full_hp"
     }
   ],
-  "enemies_remaining": 25,
-  "enemy_boss": null,
+  "enemies_remaining": 24,
+  "enemy_boss": "Darin（推测，General，12,2 HP34）",
   "enemy_positions": [
     [
       12,
@@ -77,8 +77,8 @@
       31
     ],
     [
-      11,
-      12,
+      8,
+      14,
       24
     ],
     [
@@ -87,8 +87,8 @@
       22
     ],
     [
-      17,
-      14,
+      12,
+      7,
       25
     ],
     [
@@ -97,13 +97,13 @@
       22
     ],
     [
-      2,
-      18,
+      5,
+      19,
       28
     ],
     [
-      16,
-      8,
+      7,
+      10,
       24
     ],
     [
@@ -112,13 +112,13 @@
       21
     ],
     [
-      0,
-      13,
+      5,
+      15,
       23
     ],
     [
-      11,
-      8,
+      7,
+      12,
       20
     ],
     [
@@ -132,14 +132,9 @@
       24
     ],
     [
-      9,
-      8,
-      25
-    ],
-    [
       6,
-      15,
-      23
+      1,
+      26
     ],
     [
       2,
@@ -157,13 +152,13 @@
       20
     ],
     [
-      15,
-      16,
+      14,
+      9,
       20
     ],
     [
-      18,
-      16,
+      13,
+      9,
       19
     ],
     [
@@ -182,8 +177,8 @@
       19
     ],
     [
-      17,
-      15,
+      13,
+      7,
       24
     ],
     [
@@ -193,30 +188,30 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch19 The Dragon's Gate Turn1（ch19_001_t1.sav）：E6,19 Forest Lv7 HP22/22 EXP57；H6,17 HP25/25 Lv8 EXP86；Lyn8,17 HP31/31 Lv17 EXP22；红25。目标Seize throne。",
-    "第一步：侦察地图/敌军类型与Boss/王座位置，确认推进路线与需保护单位；利用Hector与Lyn（现已Lv17满血，有Longbow?无法装备仍待查）等。",
-    "本作Lv20可转职；Lyn Lv17接近转职但无转职道具；目前只能靠Eliwood Rapier/Mine等。",
-    "已保存ch19_001_t1.sav；新增T1截图shot-ch19-1。"
+    "Ch19 T3（ch19_003_t3.sav）：Eliwood6,13 Lv8 HP14/23 EXP41；Hector6,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24；目标Seize throne。",
+    "E HP14/23偏低且无恢复药；H/Lyn高HP可作肉盾/诱饵；E的Rapier对Iron lance/Iron sword敌输出/回避良好（7×2/13伤，命中100）。",
+    "敌人red2 8,14、red9 5,15、red10 7,12、red6 5,19等逼近；T3需谨慎：可继续用H/Lyn挡位让E反击/先手击杀，或后撤至森林。",
+    "已保存ch19_003_t3.sav；新增T3截图shot-ch19-3。"
   ],
   "uncertainties": [
-    "Ch19敌方兵种/Boss/王座位置尚未侦察；25名敌人初始位置已读取。",
-    "Hector/Lyn武器可用性待确认（Lyn的Longbow此前显示不可装备；Hector物品栏仅Wait）。"
+    "Ch19敌人兵种未完全识别；red0(12,2 HP34)可能为Boss Darin（Gen）；王座位置待确认。",
+    "Eliwood HP14无Vulnerary，需避免被多名敌人集火。"
   ],
   "evidence": {
-    "ch19_t1_screenshot": "screenshots/highlights/ch19/ch19_t1.png",
-    "ch19_t1_save": "saves/states/ch19_001_t1.sav",
-    "ch18_victory_screenshot": "screenshots/highlights/ch18/ch18_victory_save.png"
+    "ch19_t3_screenshot": "screenshots/highlights/ch19/ch19_t3.png",
+    "ch19_t3_save": "saves/states/ch19_003_t3.sav",
+    "ch19_t1_screenshot": "screenshots/highlights/ch19/ch19_t1.png"
   },
   "notes": [
-    "Ch19 The Dragon's Gate Turn1起点：E6,19 Forest Lv7 HP22/22 EXP57；H6,17 HP25/25 Lv8 EXP86；Lyn8,17 HP31/31 Lv17 EXP22；红25（初始位置已扫描）。目标Seize throne。",
-    "Ch19准备画面Pick units 3/3=Eliwood/Hector/Lyn；未部署Merlinus。",
-    "T1截图shot-ch19-1：screenshots/highlights/ch19/ch19_t1.png。"
+    "Ch19 T3：E6,13 Lv8 HP14/23 EXP41；H6,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24；目标Seize throne。",
+    "T1 E调至6,16击杀Iron lance兵并升Lv8（HP23/Def9/Luck10）；T2 E→6,13重创Iron sword兵；H6,17→6,15；EP Steel lance打H(-5)，Longbow/Steelbow打E均miss；Iron sword兵被E反击击杀（红25→24）。",
+    "T3截图shot-ch19-3：screenshots/highlights/ch19/ch19_t3.png。"
   ],
-  "recovery_point_sha256": "eb21fbf25733129329fbd31497894a71a725fe184fd62c1e466ccd167aac9abf",
-  "enemy_scanned_count": 25,
-  "enemy_inferred_remaining": 25,
-  "enemy_hud_left_ocr": 25,
-  "enemy_count_note_zh": "Ch19 Turn1内存敌方25名（已扫描实际位置）；BOSS待识别。",
+  "recovery_point_sha256": "c9ca5543d744fcd5c1a4e2630f61e27ecaf6d3131fdf70cda2701546bfa55f45",
+  "enemy_scanned_count": 24,
+  "enemy_inferred_remaining": 24,
+  "enemy_hud_left_ocr": 24,
+  "enemy_count_note_zh": "Ch19 T3内存红24（已扫描实际位置）；较T1红25减少1。",
   "recovery_timeline_id": "ch19-main-1",
   "timeline_id": "ch19-main-1",
   "green_allies": [],
