@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T23:56:24+08:00",
-  "observed_at": "2026-12-22T23:56:24+08:00",
+  "updated_at": "2026-12-23T00:04:13+08:00",
+  "observed_at": "2026-12-23T00:04:13+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第16x章 港町巴顿 重打线restart-01 Turn4（0阵亡；Hector携带Rebecca HP7；Eli20,7 HP19；Lowen19,0 HP28；Oswin21,6 HP35；Lyn21,8 HP24；Sain19,6 HP18；Kent19,7 HP22；Wil21,7 HP23；Merlinus21,13；红18；目标Reach Fargus）",
+  "status_label": "游玩中 · 第16x章 港町巴顿 重打线restart-01 Turn5（0阵亡；Hector携带Rebecca HP7；Eli16,7 HP19；Lowen15,0 HP28；Oswin21,6 HP35；Lyn21,8 HP24；Sain18,7 HP18；Kent17,7 HP22；Wil21,7 HP23；Merlinus21,13；红17；目标Reach Fargus）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "第16x章 港町巴顿（The Port of Badon）",
   "story": "艾利乌德篇",
-  "turn": 4,
+  "turn": 5,
   "phase": "player_phase_start",
   "objective_zh": "Reach Fargus（与Fargus对话/到达Fargus旁）",
-  "progress_zh": "用户指示（Round140）：无法接受Ch16x阵亡Lowen/Kent/Wil/Sain/Rebecca，要求“重新回到16x章节”，并立新规：若死亡人数超过2，就重新读档重开。已回载ch16x_002_t1_map.sav（T1实际地图起点，10人全活）并建立新线ch16x-restart-01；旧ch16-restart-13标superseded（其中Ch16/16x已完成但16x阵亡5人+Merlinus）。攻略要点：16x目标Reach Fargus（与Fargus对话/靠近），不必清敌；走北侧/上方路线（敌人分散）；不要杀Fargus（2,8 HP58）或Dart（22,3 HP22，Ch18自动加入）；可访问村庄招Canas；第2-3回合Damian+骑兵/修女增援。当前T1起点10人：Eliwood21,9 Lv2 HP19 EXP25；Lowen20,7 Lv12 HP31；Rebecca19,8 Lv2 HP17 EXP80；Hector19,10 Lv6 HP24 EXP23；Oswin22,10 Lv16 HP35 EXP32；Lyn22,8 Lv10 HP24 EXP62；Sain20,9 Lv8 HP23 EXP65；Kent20,10 Lv6 HP22 EXP40；Wil21,10 Lv5 HP23 EXP32；Merlinus21,13 Lv5 HP18。红14位置见enemy_positions。 【T1→T2重打】T1全队向北机动：E21,9→21,6；Lowen20,7→19,2；Rebecca19,8→19,5；Hector19,10→19,6；Oswin22,10→22,7；Lyn留22,8；Sain20,9→20,7；Kent20,10→20,8；Wil21,10→21,7；Merlinus留21,13。EP仅Rebecca19,5 HP17→7（其余无伤），0阵亡；T2：Eli21,6 HP19；Lowen19,2 HP31；Rebecca19,5 HP7；Hector19,6 HP24；Oswin22,7 HP35；Lyn22,8 HP24；Sain20,7 HP23；Kent20,8 HP22；Wil21,7 HP23；Merlinus21,13 HP18；红14（red7 18,1 HP21；red10 19,4 HP22贴Rebecca；Fargus 2,8 HP58勿杀）。 【T2→T3】T2：Hector19,6对Rebecca19,5(HP7)使用Rescue成功（Aid12≥Con5），Rebecca被携带；其余E/Lowen/Oswin/Lyn/Sain/Kent/Wil原地Wait。EP：Pirate攻击Lowen但Lowen仍HP31存活；黑牙增援出现（red14 8,13 HP34；red15 9,14 HP26；red16 7,14 HP17；red17 8,14 HP27）；原red10移动至19,3 HP22贴近Lowen；0阵亡→T3：E21,6 HP19；Lowen19,2 HP31；Rebecca19,6 HP7（携带）；Hector19,6 HP24（携带）；Oswin22,7 HP35；Lyn22,8 HP24；Sain20,7 HP23；Kent20,8 HP22；Wil21,7 HP23；Merlinus21,13 HP18；红18。 【T3→T4】T3：Lowen19,2→19,0（避red10）；Hector19,6→19,5携带Rebecca；E21,6→20,7；Sain20,7→19,6；Oswin22,7→21,6；Lyn22,8→21,8；Kent20,8→19,7；Wil原地Wait。EP：Pirate攻击Lowen（HP31→28）与Sain（HP23→18）但0阵亡；red7 18,1→19,4 HP21；red10 19,3→19,1 HP22；其余敌未动；→T4（ch16x_r2_004_t4.sav）：E20,7 HP19；Lowen19,0 HP28/31；Rebecca19,5 HP7（携带）；Hector19,5 HP24（携带）；Oswin21,6 HP35；Lyn21,8 HP24；Sain19,6 HP18/23；Kent19,7 HP22；Wil21,7 HP23；Merlinus21,13 HP18；红18。",
-  "recovery_point": "saves/states/ch16x_r2_004_t4.sav",
-  "recovery_point_description": "Ch16x The Port of Badon 重打线restart-01 Turn4：0阵亡；Hector(19,5)携带Rebecca(HP7)；Eli20,7 HP19；Lowen19,0 HP28/31；Oswin21,6 HP35；Lyn21,8 HP24；Sain19,6 HP18/23；Kent19,7 HP22；Wil21,7 HP23；Merlinus21,13 HP18；红18（red10 19,1 HP22在Lowen下方；red7 19,4 HP21在Hector上方；red14-17增援左下）。目标Reach Fargus。",
-  "previous_stable_checkpoint": "saves/states/ch16x_r2_003_t3.sav",
+  "progress_zh": "用户指示（Round140）：无法接受Ch16x阵亡Lowen/Kent/Wil/Sain/Rebecca，要求“重新回到16x章节”，并立新规：若死亡人数超过2，就重新读档重开。已回载ch16x_002_t1_map.sav（T1实际地图起点，10人全活）并建立新线ch16x-restart-01；旧ch16-restart-13标superseded（其中Ch16/16x已完成但16x阵亡5人+Merlinus）。攻略要点：16x目标Reach Fargus（与Fargus对话/靠近），不必清敌；走北侧/上方路线（敌人分散）；不要杀Fargus（2,8 HP58）或Dart（22,3 HP22，Ch18自动加入）；可访问村庄招Canas；第2-3回合Damian+骑兵/修女增援。当前T1起点10人：Eliwood21,9 Lv2 HP19 EXP25；Lowen20,7 Lv12 HP31；Rebecca19,8 Lv2 HP17 EXP80；Hector19,10 Lv6 HP24 EXP23；Oswin22,10 Lv16 HP35 EXP32；Lyn22,8 Lv10 HP24 EXP62；Sain20,9 Lv8 HP23 EXP65；Kent20,10 Lv6 HP22 EXP40；Wil21,10 Lv5 HP23 EXP32；Merlinus21,13 Lv5 HP18。红14位置见enemy_positions。 【T1→T2重打】T1全队向北机动：E21,9→21,6；Lowen20,7→19,2；Rebecca19,8→19,5；Hector19,10→19,6；Oswin22,10→22,7；Lyn留22,8；Sain20,9→20,7；Kent20,10→20,8；Wil21,10→21,7；Merlinus留21,13。EP仅Rebecca19,5 HP17→7（其余无伤），0阵亡；T2：Eli21,6 HP19；Lowen19,2 HP31；Rebecca19,5 HP7；Hector19,6 HP24；Oswin22,7 HP35；Lyn22,8 HP24；Sain20,7 HP23；Kent20,8 HP22；Wil21,7 HP23；Merlinus21,13 HP18；红14（red7 18,1 HP21；red10 19,4 HP22贴Rebecca；Fargus 2,8 HP58勿杀）。 【T2→T3】T2：Hector19,6对Rebecca19,5(HP7)使用Rescue成功（Aid12≥Con5），Rebecca被携带；其余E/Lowen/Oswin/Lyn/Sain/Kent/Wil原地Wait。EP：Pirate攻击Lowen但Lowen仍HP31存活；黑牙增援出现（red14 8,13 HP34；red15 9,14 HP26；red16 7,14 HP17；red17 8,14 HP27）；原red10移动至19,3 HP22贴近Lowen；0阵亡→T3：E21,6 HP19；Lowen19,2 HP31；Rebecca19,6 HP7（携带）；Hector19,6 HP24（携带）；Oswin22,7 HP35；Lyn22,8 HP24；Sain20,7 HP23；Kent20,8 HP22；Wil21,7 HP23；Merlinus21,13 HP18；红18。 【T3→T4】T3：Lowen19,2→19,0（避red10）；Hector19,6→19,5携带Rebecca；E21,6→20,7；Sain20,7→19,6；Oswin22,7→21,6；Lyn22,8→21,8；Kent20,8→19,7；Wil原地Wait。EP：Pirate攻击Lowen（HP31→28）与Sain（HP23→18）但0阵亡；red7 18,1→19,4 HP21；red10 19,3→19,1 HP22；其余敌未动；→T4（ch16x_r2_004_t4.sav）：E20,7 HP19；Lowen19,0 HP28/31；Rebecca19,5 HP7（携带）；Hector19,5 HP24（携带）；Oswin21,6 HP35；Lyn21,8 HP24；Sain19,6 HP18/23；Kent19,7 HP22；Wil21,7 HP23；Merlinus21,13 HP18；红18。 【T4→T5】T4：Hector(19,5)Wolf Beil攻击red7(19,4 HP21)→5（命中，Hector HP24→23，EXP32；敌Handaxe仅1dmg）；EP red7再攻Hector被反击击杀；Lowen19,0→15,0；Eli20,7→16,7；Sain19,6→18,7；Kent19,7→17,7；Oswin/Lyn/Wil原地Wait；EP Lowen被Pirate打仍HP28；red5 12,0→15,1 HP22、red10 19,1→19,3 HP22；0阵亡→T5（red7死，红17）：E16,7 HP19；Lowen15,0 HP28/31；Rebecca19,5 HP7（携带）；Hector19,5 HP22/24（携带，EXP32）；Oswin21,6 HP35；Lyn21,8 HP24；Sain18,7 HP18/23；Kent17,7 HP22；Wil21,7 HP23；Merlinus21,13 HP18。",
+  "recovery_point": "saves/states/ch16x_r2_005_t5.sav",
+  "recovery_point_description": "Ch16x The Port of Badon 重打线restart-01 Turn5：0阵亡；Hector(19,5)携带Rebecca(HP7)；Eli16,7 HP19；Lowen15,0 HP28/31；Oswin21,6 HP35；Lyn21,8 HP24；Sain18,7 HP18/23；Kent17,7 HP22；Wil21,7 HP23；Merlinus21,13 HP18；红17（red5 15,1 HP22贴Lowen；red10 19,3 HP22；Fargus2,8 HP58勿杀；red7已死）。目标Reach Fargus。",
+  "previous_stable_checkpoint": "saves/states/ch16x_r2_004_t4.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,7 +28,7 @@
       "max_hp": 19,
       "exp": 25,
       "pos": [
-        20,
+        16,
         7
       ],
       "acted": false,
@@ -42,7 +42,7 @@
       "max_hp": 31,
       "exp": 0,
       "pos": [
-        19,
+        15,
         0
       ],
       "acted": false,
@@ -66,9 +66,9 @@
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 6,
-      "hp": 24,
+      "hp": 22,
       "max_hp": 24,
-      "exp": 23,
+      "exp": 32,
       "pos": [
         19,
         5
@@ -112,8 +112,8 @@
       "max_hp": 23,
       "exp": 65,
       "pos": [
-        19,
-        6
+        18,
+        7
       ],
       "acted": false,
       "status": "normal"
@@ -126,7 +126,7 @@
       "max_hp": 22,
       "exp": 40,
       "pos": [
-        19,
+        17,
         7
       ],
       "acted": false,
@@ -147,7 +147,7 @@
       "status": "normal"
     }
   ],
-  "enemies_remaining": 18,
+  "enemies_remaining": 17,
   "enemy_boss": "Fargus（2,8 HP58，对话目标，勿攻击）；Damian（增援）",
   "enemy_positions": [
     [
@@ -176,18 +176,13 @@
       23
     ],
     [
-      12,
-      0,
+      15,
+      1,
       22
     ],
     [
       6,
       2,
-      21
-    ],
-    [
-      19,
-      4,
       21
     ],
     [
@@ -202,7 +197,7 @@
     ],
     [
       19,
-      1,
+      3,
       22
     ],
     [
@@ -242,19 +237,19 @@
     ]
   ],
   "next_actions_zh": [
-    "16x重打T4（ch16x_r2_004_t4.sav）：0阵亡；红18；red10 19,1 HP22紧贴Lowen(19,0 HP28)下方；red7 19,4 HP21紧贴Hector(19,5)上方；Hector携带Rebecca HP7。",
-    "优先保护Lowen与Hector/Rebecca：可让Lowen沿顶行向右/上撤（其无武器）；Hector可向后撤/让其他人清red7四围。red10 HP22预计高攻（勿贸然让Hector攻击；forecast显示敌方Mt32/命中73，攻击可能送命）。",
-    "继续往上/左上方Fargus(2,8)推进；只需Talk Fargus或到其旁即通关；别杀Dart/Fargus；可访问村庄招Canas。",
+    "16x重打T5（ch16x_r2_005_t5.sav）：0阵亡；红17；red7已死；red5 15,1 HP22紧贴Lowen(15,0 HP28)下方；red10 19,3 HP22；Fargus2,8 HP58勿杀。",
+    "T5重点：Lowen(15,0)与Eliwood(16,7)可继续向左/上推进；Hector(19,5)携带Rebecca可跟Kent/Sain向左；red10 19,3堵住x19走廊，或可从Eli左路绕上；注意保护Lowen（可让他继续沿顶行向左走，或让Eli等掩护）。",
+    "继续往Fargus(2,8)推进；只需Talk Fargus/到其旁即通关；别杀Dart/Fargus；可访问村庄招Canas。",
     "新规：阵亡>2立即读档重开；当前0阵亡。"
   ],
   "uncertainties": [
-    "T4：red10(19,1 HP22)紧贴Lowen(19,0 HP28)；red7(19,4 HP21)紧贴Hector(19,5)；需撤离/保护，避免阵亡。",
-    "红18（含增援red14-17）仍在场；走上方路线继续。"
+    "T5：red5(15,1 HP22)紧贴Lowen(15,0)；red10(19,3 HP22)在x19走廊；需避免Lowen/Hector/Rebecca阵亡。",
+    "红17（含增援red14-17）；继续走上方/左路。"
   ],
   "evidence": {
-    "ch16x_r2_t4_screenshot": "screenshots/highlights/ch16/ch16x_r2_t4.png",
-    "ch16x_r2_t4_save": "saves/states/ch16x_r2_004_t4.sav",
-    "ch16x_r2_t3_save": "saves/states/ch16x_r2_003_t3.sav"
+    "ch16x_r2_t5_screenshot": "screenshots/highlights/ch16/ch16x_r2_t5.png",
+    "ch16x_r2_t5_save": "saves/states/ch16x_r2_005_t5.sav",
+    "ch16x_r2_t4_save": "saves/states/ch16x_r2_004_t4.sav"
   },
   "notes": [
     "【16x重打线restart-01 T1】10人全活：Eliwood21,9 Lv2 HP19 EXP25；Lowen20,7 Lv12 HP31；Rebecca19,8 Lv2 HP17 EXP80；Hector19,10 Lv6 HP24 EXP23；Oswin22,10 Lv16 HP35 EXP32；Lyn22,8 Lv10 HP24 EXP62；Sain20,9 Lv8 HP23 EXP65；Kent20,10 Lv6 HP22 EXP40；Wil21,10 Lv5 HP23 EXP32；Merlinus21,13 Lv5 HP18。",
@@ -263,11 +258,12 @@
     "旧16x线损失：Lowen(T4-5)、Kent(T8-10)、Wil/Sain(T10-13)、Rebecca(T14-19)+Merlinus；本次立规≤2阵亡否则重读档。",
     "16x重打T1→T2：全队北移后EP仅Rebecca HP17→7，0阵亡；T2 ch16x_r2_002_t2.sav。",
     "16x重打T2→T3：Hector Rescue Rebecca成功；EP Lowen被Pirate打仍HP31存活；黑牙增援red14-17出现；0阵亡；T3红18。",
-    "16x重打T3→T4：0阵亡；Lowen HP28、Sain HP18；red7→19,4、red10→19,1；其余敌未动；T4。"
+    "16x重打T3→T4：0阵亡；Lowen HP28、Sain HP18；red7→19,4、red10→19,1；其余敌未动；T4。",
+    "16x重打T4→T5：Hector杀red7（反击）；Lowen到15,0；Eli16,7；Sain18,7；Kent17,7；0阵亡；红17；T5。"
   ],
-  "recovery_point_sha256": "8735390978727b0b92044b2a7dc8e87716b8435b126842c58297fe3302216e6b",
-  "enemy_scanned_count": 18,
-  "enemy_inferred_remaining": 18,
+  "recovery_point_sha256": "7277058e4fe3658976bc11c47bac43d4eed2b8f58d34351bb5ff8c7aa11b9af7",
+  "enemy_scanned_count": 17,
+  "enemy_inferred_remaining": 17,
   "enemy_hud_left_ocr": 14,
   "enemy_count_note_zh": "16x重打T1：HUD红14（含Fargus 2,8 HP58/对话目标与Dart 22,3 HP22/勿杀）。",
   "recovery_timeline_id": "ch16x-restart-01",
