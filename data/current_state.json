@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T10:01:31+08:00",
+  "updated_at": "2026-12-22T10:02:20+08:00",
   "observed_at": "2026-12-22T09:36:13+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Last Turn中段（red9已死；Lyn8,3 HP5已动；Eliwood8,4 HP6；Hector12,3 HP8；红13）",
@@ -143,8 +143,8 @@
   ],
   "next_actions_zh": [
     "Ch17 Last Turn中段ch17_023_t11b（只差最后EP！red9死；红13）：Lyn8,3 HP5 EXP81已动；Eliwood8,4 HP6未动；Hector12,3 HP8未动。",
-    "固定H8,4+Lyn8,3：物理可扛（Lyn升Lv13 HP27）。E9,2/8,2→Flux磨杀Lyn；E10,2→Flux杀H；E11,2/11,3/11,4→Iron/Slim lance杀E；E8,2带Lyn→Steel lance杀E。",
-    "下轮：或试E→8,3?/7,3?/9,4?等；或让H8,4带Lyn；或回到Turn10重排。",
+    "E9,4不可达；E8,4可到11,2/11,3/11,4/10,2/9,2/8,2等，均试过失败。",
+    "下轮可试：从Turn10让Lyn先把Vulnerary Trade给Hector/Eliwood（治疗）或改变进入Last Turn的站位/HP。",
     "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
@@ -159,8 +159,7 @@
   ],
   "notes": [
     "Ch17 Last Turn中段ch17_023_t11b：Lyn8,3 HP5 EXP81已动（red9死）；Eliwood8,4 HP6；Hector12,3 HP8；红13。",
-    "H8,4+Lyn8,3组合物理可扛，Lyn升Lv13 HP27；E9,2/8,2→Flux磨杀Lyn；E10,2→Flux杀H；E11,x→Iron/Slim lance杀E；E8,2带Lyn→Steel lance杀E。",
-    "还需找让Flux目标换/减少Flux次数或E安全位置。"
+    "H8,4+Lyn8,3物理可扛（Lyn升Lv13 HP27）；E11,x→Iron/Slim lance杀E；E9,2/8,2→Flux杀Lyn；E10,2→Flux杀H；E8,2带Lyn→Steel lance杀E；E9,4不可达。"
   ],
   "recovery_point_sha256": "9c78592a5b76706c0d47762c321b9f4bd7cec62e78b42f2375d07cef32cb014c",
   "enemy_scanned_count": 13,
