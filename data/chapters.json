@@ -650,12 +650,14 @@
     "play_time": null,
     "survivors": null,
     "party_total": 10,
-    "permanent_losses": [],
+    "permanent_losses": [
+      "dart"
+    ],
     "report_html": null,
     "report_md": null,
     "highlights": null,
     "next_chapter": "ch19",
-    "notes_zh": "Ch18 The Dread Isle 新重打线ch18-restart-01：承接Ch17 0阵亡通关；10人全活满血（Eliwood Lv2 HP19, Lowen Lv12 HP31, Rebecca Lv3 HP18, Hector Lv8 HP26, Oswin Lv19 HP38, Lyn Lv10 HP24, Sain Lv8 HP23, Kent Lv6 HP22, Wil Lv6 HP24, Merlinus Lv7 HP20）。已到Ch18标题；旧ch18-main-1通关（3人）标superseded。",
+    "notes_zh": "Ch18 The Dread Isle 新重打线ch18-restart-01：承接Ch17 0阵亡通关；10人全活满血（Eliwood Lv2 HP19, Lowen Lv12 HP31, Rebecca Lv3 HP18, Hector Lv8 HP26, Oswin Lv19 HP38, Lyn Lv10 HP24, Sain Lv8 HP23, Kent Lv6 HP22, Wil Lv6 HP24, Merlinus Lv7 HP20）。已到Ch18标题；旧ch18-main-1通关（3人）标superseded。 T9：Dart(9,4 HP7)攻击E6 Miss，被E3 Iron axe反击阵亡→永久损失1（已接受，≤2允许）；Fiora绿军阵亡（非永久）；Lowen HP12存活；T10红12。",
     "mvp": null,
     "mvp_basis": null,
     "best_decision": null,

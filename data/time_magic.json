@@ -698,6 +698,24 @@
       ],
       "confidence": "high",
       "timeline_id": "ch16-restart-12"
+    },
+    {
+      "id": "loss-ch18-dart-t9",
+      "chapter_id": "ch18",
+      "turn": 9,
+      "phase": "player_phase",
+      "character_id": "dart",
+      "cause_zh": "第18章 T9 玩家阶段：Dart(9,4) HP7/34 攻击E6(9,5 HP3) Miss，被E3(9,3 HP4 Iron axe)反击命中（Dmg9）→HP0阵亡（“Forgive me, Captain...”）。T9曾多次回载试图救Dart：直接打E3(66%命中)Miss；按RL重排后打E6(72%命中)仍Miss；随后接受1名永久损失继续（≤2允许）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "新重打线（Ch17/18 restart-01）第1名永久阵亡；Dart于T7发现为蓝方槽20。",
+      "evidence": [
+        "saves/states/ch18_r2_018_t9.sav",
+        "saves/states/ch18_r2_019_t9_afterdart.sav",
+        "saves/states/ch18_r2_020_t10.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch18-restart-01"
     }
   ],
   "ordinary_undo": {
@@ -3075,5 +3093,5 @@
       "recorded_at": "2026-12-23T00:34:49+08:00"
     }
   ],
-  "updated_at": "2026-12-23T00:34:49+08:00"
+  "updated_at": "2026-12-23T06:00:27+08:00"
 }
