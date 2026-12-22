@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T11:11:00+08:00",
-  "observed_at": "2026-12-22T11:11:00+08:00",
+  "updated_at": "2026-12-22T11:15:42+08:00",
+  "observed_at": "2026-12-22T11:15:42+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn2（Defeat Uhai；Eliwood5,8 HP20；Hector10,3 HP25；Lyn8,4 Lv13 HP26/27；红20）",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn3（Defeat Uhai；Eliwood4,9 HP13；Hector10,3 HP25；Lyn7,6 Lv13 HP26/27；红21）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 2,
+  "turn": 3,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn2玩家阶段开始（ch18_002_t2.sav）：Turn1行动：Hector7,3→10,3；Lyn7,4→8,4；Eliwood3,6→5,8；End。敌阶段：red6(11,3)=Steel axe攻击Lyn8,4被Mani Katti反杀（红21→20）；Lyn升级Lv13 HP27(max) EXP8；Merlinus1,9 HP19→13；Eliwood/Hector未受伤。当前：Eliwood5,8 HP20/20 Lv3 EXP1；Hector10,3 HP25/25 Lv8 EXP60；Lyn8,4 Lv13 HP26/27 EXP8；Merlinus1,9 HP13/19 Lv6；Oswin待机。红20（Boss Uhai 13,22 HP33；red3 15,7 HP18；red4 14,9 19；red5 10,13 24；red15 11,10 23；red17 3,9 22等）。",
-  "recovery_point": "saves/states/ch18_002_t2.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn2 玩家阶段起点：Eliwood5,8 HP20；Hector10,3 HP25；Lyn8,4 Lv13 HP26/27 EXP8；Merlinus1,9 HP13；红20；Boss Uhai 13,22 HP33",
-  "previous_stable_checkpoint": "saves/states/ch18_001_t1.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn3玩家阶段开始（ch18_003_t3.sav）：T2：Eliwood5,8→4,9攻击red17 Ironbow（Rapier 10x2，HP22→2；E EXP1→12，HP20满）；Lyn8,4→7,6（Wait）；Hector10,3留。End→EP：Merlinus1,9被攻击HP13→0退出（“That does it! I’m leaving...”）；Eliwood4,9被Ironbow打HP20→13存活；红方新增/变为21（red6 14,0 HP23、red17 2,0 HP23等，疑似增援）；Fiora（绿）出现在战场与BlackFang战斗。Turn3起点：E4,9 HP13/20 Lv3 EXP13；H10,3 HP25/25 Lv8 EXP60；Lyn7,6 Lv13 HP26/27 EXP8；Merlinus退出；Oswin待机。红21（Boss Uhai 13,22 HP33；red1 2,8 20；red9 4,11 19；red16 6,13 19；red15 10,10 23；red5 10,13 24等）。",
+  "recovery_point": "saves/states/ch18_003_t3.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn3 玩家阶段起点：Eliwood4,9 HP13；Hector10,3 HP25；Lyn7,6 Lv13 HP26/27；Merlinus退出（HP0）；红21；Boss Uhai 13,22 HP33",
+  "previous_stable_checkpoint": "saves/states/ch18_002_t2.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,15 +24,15 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 3,
-      "hp": 20,
+      "hp": 13,
       "max_hp": 20,
-      "exp": 1,
+      "exp": 13,
       "pos": [
-        5,
-        8
+        4,
+        9
       ],
       "acted": false,
-      "status": "ok"
+      "status": "wounded"
     },
     {
       "character_id": "hector",
@@ -56,8 +56,8 @@
       "max_hp": 27,
       "exp": 8,
       "pos": [
-        8,
-        4
+        7,
+        6
       ],
       "acted": false,
       "status": "ok"
@@ -77,7 +77,7 @@
       "status": "reserve"
     }
   ],
-  "enemies_remaining": 20,
+  "enemies_remaining": 21,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -95,8 +95,8 @@
       33
     ],
     [
-      4,
-      11,
+      2,
+      8,
       20
     ],
     [
@@ -106,7 +106,7 @@
     ],
     [
       15,
-      7,
+      12,
       18
     ],
     [
@@ -120,18 +120,23 @@
       24
     ],
     [
-      9,
-      16,
+      14,
+      0,
       23
     ],
     [
-      10,
-      20,
+      3,
+      15,
+      23
+    ],
+    [
+      9,
+      16,
       24
     ],
     [
-      5,
-      14,
+      4,
+      11,
       19
     ],
     [
@@ -160,19 +165,19 @@
       24
     ],
     [
-      11,
+      10,
       10,
       23
     ],
     [
-      9,
-      17,
+      6,
+      13,
       19
     ],
     [
-      3,
-      9,
-      22
+      2,
+      0,
+      23
     ],
     [
       9,
@@ -191,10 +196,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn2（Defeat Uhai；红20；Boss Uhai=13,22 HP33）：Eliwood5,8 HP20；Hector10,3 HP25；Lyn8,4 Lv13 HP26/27 EXP8；Merlinus1,9 HP13；Oswin待机。",
-    "附近：red17(3,9) HP22、red1(4,11) HP20逼近Merlinus/Eliwood；red3(15,7) HP18、red4(14,9) HP19；red15(11,10) HP23；red5(10,13) HP24。",
-    "Turn2先保Merlinus/Eliwood，处理red17/red1，或让Lyn/Hector推进。注意Hector无武器（菜单只有Wait），靠Lyn/Eliwood输出。",
-    "已保存ch18_001_t1与ch18_002_t2；主页/章节页/状态已更新。"
+    "Ch18 The Dread Isle Turn3（红21；Boss Uhai=13,22 HP33）：Eliwood4,9 HP13/20 EXP13；Hector10,3 HP25；Lyn7,6 Lv13 HP26/27 EXP8；Merlinus退出（HP0）；Oswin待机。",
+    "近敌：red9(4,11) HP19、red1(2,8) HP20、red16(6,13) HP19、red15(10,10) HP23、red5(10,13) HP24；红6/17增援在顶部。",
+    "Turn3：先保Eliwood HP13（可用Vulnerary? 他还有?）；Lyn7,6可向E靠拢/输出；Hector无武器只能挡；目标Defeat Uhai。",
+    "已保存ch18_003_t3；主页/状态需更新。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -207,12 +212,12 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn2开始：Eliwood5,8 HP20；Hector10,3 HP25；Lyn8,4 Lv13 HP26/27 EXP8；Merlinus1,9 HP13；Oswin待机；红20；Boss Uhai 13,22 HP33。",
-    "Turn1 EP：red6(11,3) Steel axe攻Lyn被反杀（红21→20）；Lyn升Lv13 HP27；Merlinus HP19→13。"
+    "Ch18 Turn3开始：E4,9 HP13/20 EXP13；H10,3 HP25；Lyn7,6 Lv13 HP26/27 EXP8；Merlinus退出；红21；Boss Uhai 13,22 HP33。",
+    "T2：E攻击red17 Ironbow HP22→2；EP Merlinus被攻击退出；E HP20→13；red6/17增援出现（14,0/2,0 HP23）；Fiora绿方出现。"
   ],
-  "recovery_point_sha256": "c6238eccfdea2e32d0e1fce2a21f014cf83bfa4a6b24828896e3d36ee64f959b",
-  "enemy_scanned_count": 20,
-  "enemy_inferred_remaining": 20,
+  "recovery_point_sha256": "42fa3158db92e926f6d80fc7da0b903d3edb7ead705b6678395b6c0a76ae3f66",
+  "enemy_scanned_count": 21,
+  "enemy_inferred_remaining": 21,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "restart-12 Turn1起点红25：Boss14,1 HP29；red1 2,11 HP22；red2 1,20 HP23；red3 3,2 HP20；red4 0,6 HP23；red5 11,21 HP19；red6 0,5 HP21；red7 14,14 HP22；red8 8,2 HP18；red9 15,15 HP21；red10 1,23 HP16；red11 3,15 HP21；red12 4,14 HP20；red13 5,21 HP19；red14 13,2 HP20；red15 15,2 HP19；red16 14,4 HP19；red17 10,22 HP22；red18 12,22 HP22；red19 7,1 HP23；red20 9,1 HP22；red21 1,5 HP19；red22 1,6 HP22；red23 8,1 HP22；red24 16,8 HP25。",
   "recovery_timeline_id": "ch18-main-1",
