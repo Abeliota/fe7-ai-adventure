@@ -14,7 +14,7 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-22T11:26:40+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第18章 The Dread Isle Turn4（Defeat Uhai；Eliwood5,8 HP13；Hector10,3 HP25；Lyn6,8 Lv13 HP26/27；红23）`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-22T11:43:32+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第18章 The Dread Isle Turn4（Defeat Uhai；Eliwood5,8 HP13；Hector10,3 HP25；Lyn6,8 Lv13 HP26/27；红23）`。
 
 - **当前**：恐怖之岛（暂译） · 第 4 回合 · `player_phase_start`；恢复点 `saves/states/ch18_004_t4.sav`。
 - **已通关**：18 章（含序章）；进行中 1 章；最终线永久损失 **13**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、多尔克斯（行踪不明（暂译） · 第12回合）、马修（行踪不明（暂译） · 第12回合）、巴特尔（行踪不明（暂译） · 第13回合）、马库斯（行踪不明（暂译） · 第13回合）、疾（行踪不明（暂译） · 第14回合）、塞拉（行踪不明（暂译） · 第14回合）、罗文（行踪不明（暂译） · 第4回合）、肯特（行踪不明（暂译） · 第9回合）、威尔（行踪不明（暂译） · 第11回合）、赛因（行踪不明（暂译） · 第12回合）、蕾贝卡（行踪不明（暂译） · 第14回合））；正式时间魔法累计 **23** 次（每章上限 5）。

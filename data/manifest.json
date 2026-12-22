@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-22T11:26:40+08:00",
+  "generated_at": "2026-12-22T11:43:32+08:00",
   "current_state_updated_at": "2026-12-22T11:26:06+08:00",
   "generator": "tools/build_archive.py",
   "source_data": {
@@ -45,8 +45,8 @@
       "bytes": 894619
     },
     "screenshots.json": {
-      "sha256": "9205033e323012b0f7c3dea5b49a82d8a21966f952563460bb19d9520937cdeb",
-      "bytes": 136527
+      "sha256": "78cf0ad4bb445f5dc5a95fe845df145ce9794cca10d8c0d0b2008235a78a0168",
+      "bytes": 136550
     },
     "time_magic.json": {
       "sha256": "dff07bc2d40326ada7fa4b80eeda143ba9220797c090eb1d87a2d1814e797c85",
