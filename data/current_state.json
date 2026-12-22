@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T08:07:03+08:00",
+  "updated_at": "2026-12-22T08:08:37+08:00",
   "observed_at": "2026-12-22T07:38:25+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Turn8（Survive 8/11；Oswin已阵亡；Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10）",
@@ -128,8 +128,8 @@
   ],
   "next_actions_zh": [
     "Ch17 Turn8 ch17_017_t8：Oswin亡；Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10。",
-    "已确认：Eliwood→8,2 Rescue Lyn可保Lyn；EP Eliwood HP3存活。但Hector HP8在9,2/7,2/8,1/11,1均会被Flux杀。",
-    "下轮：必须先处理Flux（如Eliwood不救Lyn而击杀red3 8,5 Flux？但Lyn危险；或Hector/Eliwood配合）；或回滚ch17_015_t6找不失Oswin的路线（T6存Oswin3但可试其他站位）。",
+    "已确认：Eliwood→8,2 Rescue Lyn可行，EP Eliwood HP3存活；Hector HP8在Flux射程内各站位均死。",
+    "Eliwood可到8,4攻击Flux red3(8,5 HP18)：dmg约10 hit63，不足击杀；可考虑先削弱或让Lyn杀但LynHP5危险；或回滚ch17_015_t6另找不失Oswin的T6路线。",
     "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
@@ -144,8 +144,8 @@
   ],
   "notes": [
     "Ch17 Turn8 ch17_017_t8：Oswin阵亡；Eliwood10,1 HP19；Hector11,2 HP8；Lyn8,3 HP5；红10。",
-    "Eliwood→8,2 Rescue Lyn成功；EP Eliwood HP3存活带Lyn；但Hector在9,2/7,2/8,1等均被Flux杀（HP8无法承受）。",
-    "回滚点ch17_015_t6：Turn6、Oswin仍活、Eliwood19/Hector22/Oswin3/Lyn25、红10。"
+    "Rescue Lyn可行；但Hector HP8在Flux射程内站哪都被杀（11,1/9,2/8,1/7,2）。",
+    "Eliwood可到8,4攻击Flux red3；预测dmg约10、hit63，不能一击击杀HP18；需另寻办法。"
   ],
   "recovery_point_sha256": "89b7d500c3ebc1a8144d42d9561404b98ebcafa60e3223e8e2941df7bbd42804",
   "enemy_scanned_count": 10,
