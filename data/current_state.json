@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T08:20:31+08:00",
+  "updated_at": "2026-12-22T08:24:46+08:00",
   "observed_at": "2026-12-22T08:20:31+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Turn8（Eliwood8,4 HP9 已杀Flux red3；Hector11,2 HP8；Lyn8,3 HP5；红9）",
@@ -122,11 +122,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Turn8中段ch17_018_t8b：Eliwood8,4 HP9已行动（击杀Flux red3）；Hector11,2 HP8未动；Lyn8,3 HP5未动；Oswin亡；红9。",
-    "剩余威胁：red4 10,3 HP21 Steelbow；red16 11,3 18；red9 11,4 18；增援red1 9,13 22；red2 10,13 21；red6 9,15 18；red7 10,15 19；red5 1,13 19；red0 1,17 28。",
-    "从t8b尝试过Lyn8,2+Hector8,1→EP Lyn被Armorslayer/Steelbow/增援Flux围杀；已回载t8b。",
-    "下轮需从t8b找Lyn/Hector都活的走法（例如让Lyn躲更远/被Hector或Eliwood-rescue不可能；或先处理Steelbow/Armorslayer）。",
-    "尚未commit本轮t8b状态（即将commit）。"
+    "Ch17 Turn8中段ch17_018_t8b：Eliwood8,4 HP9已行动（已杀Flux red3）；Hector11,2 HP8未动；Lyn8,3 HP5未动；红9。",
+    "从t8b已试：Lyn8,2/Hector8,1→Lyn死；Lyn8,1/Hector8,2→Hector被Flux杀、Eliwood1/Lyn5存活。",
+    "仍被增援Flux（red1/2等）困扰；需让Hector彻底离开Flux射程或先杀增援/停止其接近。",
+    "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -139,8 +138,8 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Turn8突破ch17_018_t8b：Eliwood8,4 HP9击杀Flux red3；红9；Hector11,2 HP8；Lyn8,3 HP5。",
-    "从t8b的Lyn8,2/Hector8,1线EP Lyn阵亡；已回载t8b。"
+    "Ch17 Turn8中段ch17_018_t8b：Eliwood8,4 HP9已杀Flux red3；Hector11,2 HP8；Lyn8,3 HP5；红9。",
+    "从t8b方案M：Lyn8,1、Hector8,2；EP Hector被Flux围杀，Eliwood HP1/Lyn HP5存活；回载t8b。"
   ],
   "recovery_point_sha256": "d8bb47491da9d2d0603cd015d888651c4c84e7b76e62580a7f35c79843cafd8e",
   "enemy_scanned_count": 9,
