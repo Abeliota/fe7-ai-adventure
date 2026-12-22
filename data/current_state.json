@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T16:13:45+08:00",
-  "observed_at": "2026-12-22T16:13:45+08:00",
+  "updated_at": "2026-12-22T16:23:14+08:00",
+  "observed_at": "2026-12-22T16:23:14+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn25 新纪录（Eliwood8,20 Forest HP8；Hector2,6 Forest HP2；Lyn9,20 Lv17 HP4 EXP22；红5；Mani Katti已折断）",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn27 新纪录（Eliwood8,20 Forest HP8持Rapier；Hector2,6 Forest HP2；Lyn9,20 Lv17 HP4无可用武器；红5）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 25,
+  "turn": 27,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn25新纪录（ch18_025_t25.sav）：从T24（E8,20 HP8；H2,6 Forest HP2；Lyn7,19 Forest Lv17 HP4；红6；red20 10,20 HP19 Shortbow）出发：Lyn7,19→9,20（Right2 Down1）攻击red20 Shortbow HP19并击杀（Mani Katti 22×2，命中100）；红6→5；Lyn EXP3→22，但Mani Katti在战斗中折断；Eliwood8,20 Forest原地Wait；Hector2,6 Forest原地Wait；EP无敌军接近；进入Turn25。Turn25起点：Eliwood8,20 Forest Lv4 HP8/20 EXP8；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（Mani Katti已折断）；红5（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23；red13 14,16 HP20；red14 15,19 HP24）。",
-  "recovery_point": "saves/states/ch18_025_t25.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn25新纪录：Eliwood8,20 Forest Lv4 HP8/20 EXP8；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（Mani Katti已折断）；红5；Boss Uhai 13,22 HP33",
-  "previous_stable_checkpoint": "saves/states/ch18_024_t24.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn27新纪录（ch18_027_t27.sav）：T24击杀red20后进入T25；T25→T26（ch18_025_t25）；T26测试交易：Lyn9,20与Eliwood8,20交易，把Eliwood的Rapier25交给Lyn，但Lyn按Equip显示“You can’t equip”（领主专武，Lyn无法使用），遂用Trade把Rapier还给Eliwood（Eliwood重新持Rapier25，Lyn物品：Horseslayer16/Redgem15/Torch5/Longbow20，无可用武器）；T26无战斗（E/H原地），EP后进入Turn27。Turn27起点：Eliwood8,20 Forest Lv4 HP8/20 EXP8（Rapier25已收回）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23；red13 14,16 HP20；red14 15,19 HP24）。",
+  "recovery_point": "saves/states/ch18_027_t27.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn27新纪录：Eliwood8,20 Forest Lv4 HP8/20 EXP8（Rapier25已收回）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33",
+  "previous_stable_checkpoint": "saves/states/ch18_025_t25.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -60,7 +60,7 @@
         20
       ],
       "acted": false,
-      "status": "critical_mani_katti_broken"
+      "status": "critical_no_usable_weapon"
     },
     {
       "character_id": "oswin",
@@ -116,10 +116,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn25新纪录（红5；Boss Uhai 13,22 HP33）：Eliwood8,20 Forest Lv4 HP8/20 EXP8；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22；Oswin待机。",
-    "重要：Lyn的Mani Katti已折断，可能已无可用武器！需检查Lyn物品/考虑让Eliwood Trade Rapier给Lyn或找店买剑。",
+    "Ch18 The Dread Isle Turn27新纪录（红5；Boss Uhai 13,22 HP33）：Eliwood8,20 Forest Lv4 HP8/20 EXP8（Rapier已收回）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
+    "关键发现：Lyn无法装备Rapier（“You can’t equip”），Mani Katti折断后她当前无武器；Rapier已还给Eliwood。",
     "剩余敌：Boss Uhai 13,22 33；red14 15,19 24；red13 14,16 20；red4 14,9 19；red10 16,10 23。",
-    "已保存ch18_025_t25；新增T25截图shot-ch18-25；screenshots/highlights/ch18/ch18_t25.png。"
+    "已保存ch18_027_t27；新增T27截图shot-ch18-27；screenshots/highlights/ch18/ch18_t27.png。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -132,11 +132,11 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn25新纪录：Eliwood8,20 Forest Lv4 HP8/20 EXP8；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22；红5；Mani Katti已折断；Boss Uhai 13,22 HP33。",
-    "T24：Lyn→9,20击杀red20 Shortbow（红6→5，EXP→22，Mani Katti折断）；E/H原地；EP无敌军接近；首次Turn25。",
-    "T25截图shot-ch18-25：screenshots/highlights/ch18/ch18_t25.png。"
+    "Ch18 Turn27新纪录：Eliwood8,20 Forest Lv4 HP8/20 EXP8（Rapier25）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33。",
+    "T26：Rapier交易给Lyn测试→Equip显示“You can’t equip”→Trade还回Eliwood；无战斗；EP后Turn27。",
+    "T27截图shot-ch18-27：screenshots/highlights/ch18/ch18_t27.png。"
   ],
-  "recovery_point_sha256": "4e0bb06080f1d1bc031155036227ece5157043c9c1dc7c3dcea7c8d8619204f8",
+  "recovery_point_sha256": "75fb71069fa0fc75f3d2d04515dfc30f3bf369dcdb0af7c1877c367ab8b4da7b",
   "enemy_scanned_count": 5,
   "enemy_inferred_remaining": 5,
   "enemy_hud_left_ocr": null,
