@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T12:39:35+08:00",
-  "observed_at": "2026-12-22T12:39:35+08:00",
+  "updated_at": "2026-12-22T12:41:33+08:00",
+  "observed_at": "2026-12-22T12:41:33+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第18章 The Dread Isle Turn7（Defeat Uhai；Hector7,4 HP4扛Eliwood HP6；Lyn6,9 HP5；红21）",
   "is_live": false,
@@ -196,10 +196,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn7（红21；Boss Uhai 13,22 HP33）：Hector7,4 Forest HP4/25 EXP72 扛着Eliwood HP6/20 EXP56；Lyn6,9 HP5/27 Lv13 EXP67；Merlinus退出；Dart阵亡；Oswin待机。",
-    "Hector四周近敌：red7(7,5)6、red2(6,6)20、red1(6,7)10、red16(5,8)19、red8(6,8)24、red9(7,8)19、red6(8,4)23、red17(6,4)22、red21(7,3)23；Lyn6,9附近同样。",
-    "Turn7极危急：H和Lyn都只剩4/5HP；需要先看能否用支援/换位/撤离、或先手击杀关键敌人；似乎需要完美走位。",
-    "已保存ch18_007_t7；含T7截图shot-ch18-07；screenshots/highlights/ch18/ch18_t7.png。"
+    "Ch18 The Dread Isle Turn7（红21；Boss Uhai 13,22 HP33）：Hector7,4 Forest HP4/25 EXP72 扛着Eliwood HP6/20 EXP56；Lyn6,9 HP5/27 Lv13 EXP67；Oswin待机。",
+    "T7分析：Hector四邻格(7,3 red21 /8,4 red6 /7,5 red7 /6,4 red17)全被敌占，扛着Eliwood时试5,2/8,3/9,4等均不可达（移动力受限）；Drop也无空位，暂无法脱困。Lyn6,9 HP5被red8(6,8)、red9(7,8)、red16(5,8)等包围，尝试→7,6不可达。",
+    "结论：T7目前极可能无解；下轮需考虑回滚到ch18_006b_t6重新设计T6（或从更早T5换线），寻找Hector在T6能更安全脱离包围的走法。",
+    "已保存ch18_007_t7；T7截图shot-ch18-07；档案保持Turn7。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -214,7 +214,8 @@
   "notes": [
     "Ch18 Turn7开始：Hector7,4 Forest HP4/25 EXP72 扛着Eliwood HP6/20 EXP56；Lyn6,9 HP5/27 Lv13 EXP67；红21；Boss Uhai 13,22 HP33。",
     "Turn6方案J：Hector7,5→7,4 Forest；Lyn3,10→6,9；EP H HP9→4、Lyn HP26→5存活；Lyn反杀2敌，红23→21。",
-    "T7截图shot-ch18-07：screenshots/highlights/ch18/ch18_t7.png。"
+    "T7截图shot-ch18-07：screenshots/highlights/ch18/ch18_t7.png。",
+    "T7卡点：Hector带Eliwood无法移动（四邻全为敌人、无可Drop空位），HP4；LynHP5被围；尝试T7脱困均失败。下轮考虑回滚T6重排。"
   ],
   "recovery_point_sha256": "8c14f7226859b70776994012238032a57fe1b1a2ab9c8824cf0f4d5f5c6b2f58",
   "enemy_scanned_count": 21,
