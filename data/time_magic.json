@@ -716,6 +716,24 @@
       ],
       "confidence": "high",
       "timeline_id": "ch18-restart-01"
+    },
+    {
+      "id": "loss-ch18-rebecca-t12",
+      "chapter_id": "ch18",
+      "turn": 12,
+      "phase": "enemy_phase",
+      "character_id": "rebecca",
+      "cause_zh": "第18章 T12 敌方阶段：Rebecca(11,10) HP7/18被E6 Ironbow攻击命中（10伤）→HP0阵亡（“Forgive me... Brother...”）。T12曾回载尝试把她移到4,8仍被E6射杀；11,10无Attack可选；最终接受第2名永久损失（Dart+Rebecca=2，已达≤2上限）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "新重打线第2名永久阵亡；此后不可再损失任何蓝方角色。",
+      "evidence": [
+        "saves/states/ch18_r2_024_t12.sav",
+        "saves/states/ch18_r2_027_t12_preEP3.sav",
+        "saves/states/ch18_r2_028_t13.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch18-restart-01"
     }
   ],
   "ordinary_undo": {
@@ -3093,5 +3111,5 @@
       "recorded_at": "2026-12-23T00:34:49+08:00"
     }
   ],
-  "updated_at": "2026-12-23T06:00:27+08:00"
+  "updated_at": "2026-12-23T06:32:03+08:00"
 }

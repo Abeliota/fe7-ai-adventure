@@ -648,10 +648,11 @@
     "turns": null,
     "turns_source": "in_progress",
     "play_time": null,
-    "survivors": null,
+    "survivors": 8,
     "party_total": 10,
     "permanent_losses": [
-      "dart"
+      "dart",
+      "rebecca"
     ],
     "report_html": null,
     "report_md": null,

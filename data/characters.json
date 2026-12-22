@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-23T06:00:27+08:00",
+  "updated_at": "2026-12-23T06:32:03+08:00",
   "characters": [
     {
       "id": "eliwood",
@@ -842,73 +842,22 @@
         "艾利乌德篇"
       ],
       "biography_zh": "费雷的年轻弓手；擅长两格安全输出，成长好但血薄。",
-      "current_status": "active",
-      "status_note_zh": "第15章 restart-04 Turn11敌方阶段阵亡（(2,3) HP17→7→0，Iron lance连击；死亡对白“Forgive me... Brother...”），已接受为当前线永久损失 loss-ch15-restart4-rebecca。",
+      "current_status": "defeated",
+      "status_note_zh": "第18章 T12敌方阶段：Rebecca HP7被敌方E6 Ironbow击中10伤→HP0永久阵亡（“Forgive me... Brother...”）；曾多次回载尝试转移到4,8/11,10等均无法逃出E6射程，最终接受第2名永久损失（已达≤2上限）。",
       "ai_evaluation_zh": "低等级、需保护；Ch13 被疾追击阵亡后回档救回，靠 Rescue 才能活到通关。对高防 Boies 无输出，适合清弓/法/补刀。",
-      "development_zh": "Lv1 EXP21；第14章要争取安全的两格攻击与补刀经验，不能再让她暴露在骑兵追击范围。",
+      "development_zh": "已永久阵亡；不再出场。",
       "snapshots": [
         {
-          "chapter_id": "ch15",
-          "turn": 1,
-          "label_zh": "第15章 restart-01 Turn1起点（HP17/17，1,1，从失败尝试重开恢复）",
-          "hp": 17,
-          "max_hp": 17,
-          "level": 1,
-          "exp": 21,
-          "pos": [
-            1,
-            1
-          ],
-          "source": "mGBA实时游玩：载入第15章起始存档后只读单位槽",
-          "confidence": "high",
-          "observed_at": "2026-12-20T11:25:44+08:00"
-        },
-        {
-          "chapter_id": "ch15",
-          "turn": 11,
-          "label_zh": "第15章 retry-06 Turn11（HP0/17，永久损失）",
+          "chapter_id": "ch18",
+          "turn": 12,
+          "label_zh": "Ch18 T12 阵亡（真实内存）",
           "hp": 0,
-          "max_hp": 17,
-          "level": 1,
-          "exp": 24,
-          "pos": [
-            3,
-            2
-          ],
-          "source": "mGBA实时游玩：Turn12起点只读槽3 HP0 flags0x05",
+          "max_hp": 18,
+          "level": 3,
+          "exp": 47,
+          "source": "memory/live_units",
           "confidence": "high",
-          "observed_at": "2026-12-20T10:48:50+08:00"
-        },
-        {
-          "chapter_id": "ch14",
-          "turn": 1,
-          "label_zh": "第14章 Turn1 停手时",
-          "hp": 17,
-          "max_hp": 17,
-          "level": 1,
-          "exp": 21,
-          "pos": [
-            16,
-            2
-          ],
-          "equipment": [
-            "铁弓"
-          ],
-          "source": "ch14_08_t1_mid_stopped.sav",
-          "confidence": "high",
-          "observed_at": "2026-12-20T00:36:03+08:00",
-          "observed_at_note": "停手时只读快照时间"
-        },
-        {
-          "chapter_id": "ch13",
-          "turn": 50,
-          "label_zh": "第13章通关时",
-          "hp": 3,
-          "max_hp": 17,
-          "level": 1,
-          "exp": 21,
-          "source": "reports/chapter13.html",
-          "confidence": "high"
+          "note_zh": "HP0；永久阵亡。"
         }
       ],
       "evaluations": [
