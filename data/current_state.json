@@ -1,129 +1,99 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T19:35:24+08:00",
-  "observed_at": "2026-12-22T19:35:24+08:00",
+  "updated_at": "2026-12-22T19:55:01+08:00",
+  "observed_at": "2026-12-22T19:55:01+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn116 新纪录（Eliwood4,11 Fort Lv6 HP22/22满血 EXP22；Boss Uhai HP19 仅剩1敌；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器）",
+  "status_label": "🎉Ch18 The Dread Isle 通关！→ Ch19 The Dragon's Gate 准备画面（Pick units 3/3：Eliwood Lv7 EXP57 HP22/22、Hector Lv8 HP25/25、Lyn Lv17 HP31/31；目标 Seize throne）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
-  "chapter_id": "ch18",
-  "chapter_title_zh": "恐怖之岛（暂译）",
+  "chapter_id": "ch19",
+  "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 116,
-  "phase": "player_phase_start",
-  "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn116新纪录（ch18_116_t116.sav）：Boss Uhai HP33→19（T105命中并升级Lv6 HP22/Def7/Skill8；EP反击再7伤）后，Eliwood HP5从13,18→10,18→7,18→6,15→4,13→4,11 Fort安全撤退回血；T112 HP5→9，T113→13，T114→17，T115→21，T116→22/22满血；Lyn/H原地；Boss未追；三人存活。Turn116起点：Eliwood4,11 Fort Lv6 HP22/22 EXP22（Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1 Boss Uhai 13,22 HP19。",
-  "recovery_point": "saves/states/ch18_116_t116.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn116新纪录：Eliwood4,11 Fort Lv6 HP22/22 EXP22（满血！持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1（Boss Uhai 13,22 HP19）",
-  "previous_stable_checkpoint": "saves/states/ch18_107_t107.sav",
+  "turn": 0,
+  "phase": "prep_screen",
+  "objective_zh": "Seize throne（占领王座）",
+  "progress_zh": "🎉Ch18 The Dread Isle 通关（T123）！T116满血22后南下：T116-T120 4,11→4,15→4,18→7,18→10,18→13,18；T121→13,19 Forest Wait，Boss Longbow（命中46%）miss，EXP22→23；T122 E→13,21 Rapier命中7（Boss19→12，EXP40）；EP Boss SteelSword命中16伤（E22→6），E反击Rapier7命中（Boss12→5，EXP57）；T123 E先手Rapier命中7 → Boss Uhai HP5→0！Boss对话“Well...done.”后章节结束；Eliwood升级Lv7（EXP57），三人存活。剧情后自动保存至槽1并进入Ch19 The Dragon's Gate准备画面：Pick units 3/3（Eliwood/Hector/Lyn）；Eliwood Lv7 HP22/22 EXP57（Rapier14/Mine1/Nosferatu20/Orion's Bolt1）、Hector Lv8 HP25/25 EXP86、Lyn Lv17 HP31/31 EXP22；目标Seize throne。",
+  "recovery_point": "saves/states/ch19_000_prep.sav",
+  "recovery_point_description": "Ch19 The Dragon's Gate 准备画面（Pick units 3/3：Eliwood/Hector/Lyn）。Eliwood Lv7 HP22/22 EXP57（Rapier14/Mine1/Nosferatu20/Orion's Bolt1）；Hector Lv8 HP25/25 EXP86；Lyn Lv17 HP31/31 EXP22；目标 Seize throne。",
+  "previous_stable_checkpoint": "saves/states/ch18_123_t123.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
     {
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
-      "level": 6,
+      "level": 7,
       "hp": 22,
       "max_hp": 22,
-      "exp": 22,
+      "exp": 57,
       "pos": [
-        4,
-        11
+        6,
+        17
       ],
       "acted": false,
-      "status": "full_hp_fort"
+      "status": "prep_selected"
     },
     {
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 8,
-      "hp": 2,
+      "hp": 25,
       "max_hp": 25,
       "exp": 86,
       "pos": [
-        2,
-        6
+        6,
+        17
       ],
       "acted": false,
-      "status": "critical"
+      "status": "prep_selected"
     },
     {
       "character_id": "lyn",
       "name_zh": "琳",
       "level": 17,
-      "hp": 4,
+      "hp": 31,
       "max_hp": 31,
       "exp": 22,
       "pos": [
-        9,
-        20
+        8,
+        17
       ],
       "acted": false,
-      "status": "critical_no_usable_weapon"
-    },
-    {
-      "character_id": "oswin",
-      "name_zh": "奥斯温",
-      "level": 18,
-      "hp": 37,
-      "max_hp": 37,
-      "exp": 81,
-      "pos": [
-        0,
-        0
-      ],
-      "acted": false,
-      "status": "reserve"
+      "status": "prep_selected"
     }
   ],
-  "enemies_remaining": 1,
-  "enemy_boss": {
-    "name": "Bernard",
-    "class": "General",
-    "level": 1,
-    "pos": [
-      14,
-      1
-    ],
-    "hp": 29
-  },
-  "enemy_positions": [
-    [
-      13,
-      22,
-      19
-    ]
-  ],
+  "enemies_remaining": 25,
+  "enemy_boss": null,
+  "enemy_positions": [],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn116新纪录（红1）：Eliwood4,11 Fort Lv6 HP22/22 EXP22（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
-    "Boss Uhai(13,22 HP19)仅剩19HP！E Lv6（HP22上限、Def7、Skill8）；上次循环命中7+EP反击7=14伤。",
-    "胜利路线：满血再南下（4,11→4,15→4,18→7,18→10,18→13,18→13,19 Forest等Longbow miss现身）→13,21攻击：若我方攻击7+EP反击7均命中，Boss19→12→5；下一回合E先手7伤击杀（需命中）。",
-    "已保存ch18_116_t116（及T108-T115回血存档）；新增T116截图shot-ch18-116。"
+    "🎉Ch18已通关！当前Ch19 The Dragon's Gate准备画面（ch19_000_prep.sav）：Pick units 3/3 = Eliwood(Lv7 HP22/22 EXP57；Rapier14/Mine1/Nosferatu20/Orion's Bolt1)、Hector(Lv8 HP25/25 EXP86)、Lyn(Lv17 HP31/31 EXP22)。",
+    "下一步：在准备画面确认/调整出战人选（当前E/H/Lyn 3/3），按START→Fight开始Ch19（目标Seize throne）；新章地图/敌人配置尚未侦察（内存红25）。",
+    "Ch19为Seize throne章节：需占领王座；注意新敌人/增援与Boss。",
+    "已保存ch19_000_prep.sav，以及Ch18通关前的ch18_123_t123.sav；新增Ch19准备截图shot-ch19-prep与Ch18通关截图shot-ch18-victory。"
   ],
   "uncertainties": [
-    "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
-    "restart-11 Turn21-47未逐事件回填data（已注明，不编造）。"
+    "Ch19刚进入准备画面，地图/敌人/增援尚未侦察（内存红25可能含预备数据）。"
   ],
-  "evidence": [
-    "reports/ch16_165417..?",
-    "docs/TEAM_ACTION_DOCTRINE.md",
-    "saves/states/ch16_309_t1_restart11.sav",
-    "saves/states/ch16_408_t1_restart12.sav"
-  ],
+  "evidence": {
+    "ch18_victory_screenshot": "screenshots/highlights/ch18/ch18_victory_save.png",
+    "ch18_victory_narration": "screenshots/highlights/ch18/ch18_victory_narration.png",
+    "ch19_prep_screenshot": "screenshots/highlights/ch19/ch19_prep.png",
+    "ch19_prep_save": "saves/states/ch19_000_prep.sav"
+  },
   "notes": [
-    "Ch18 Turn116新纪录：Eliwood4,11 Fort Lv6 HP22/22 EXP22（满血）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1 Boss Uhai13,22 HP19。",
-    "T107-T115：E13,18→10,18→7,18→6,15→4,13→4,11 Fort；T112 HP5→9，T113→13，T114→17，T115→21，T116→22满血；Boss未追；三人存活。",
-    "Boss HP19；E Lv6 HP22 Def7 Skill8 EXP22。",
-    "T116截图shot-ch18-116：screenshots/highlights/ch18/ch18_t116.png。"
+    "🎉Ch18 The Dread Isle 通关！T123 Eliwood以Rapier终结Boss Uhai（HP33→19→12→5→0），升级Lv7（EXP57），三人存活；Boss战后对话后进入通关存档/下一章。",
+    "Ch19 The Dragon's Gate 准备画面：Pick units 3/3 = Eliwood/Hector/Lyn；Eliwood Lv7 HP22/22 EXP57（Rapier14/Mine1/Nosferatu20/Orion's Bolt1）；Hector Lv8 HP25/25 EXP86；Lyn Lv17 HP31/31 EXP22；目标Seize throne。",
+    "Ch18关键：T121在13,19 Forest Longbow miss→Boss现身 EXP23；T122 Rapier命中7（Boss19→12，EXP40）；EP Boss SteelSword16（E22→6），E反击7（Boss12→5，EXP57）；T123 Rapier命中7终结Boss（HP5→0）。",
+    "Ch19截图shot-ch19-prep：screenshots/highlights/ch19/ch19_prep.png；Ch18通关截图shot-ch18-victory：screenshots/highlights/ch18/ch18_victory_save.png。"
   ],
-  "recovery_point_sha256": "e09755a82cbe161c315482ddf222528ac8f1728141f68758ac5672ac348d698b",
-  "enemy_scanned_count": 1,
-  "enemy_inferred_remaining": 1,
+  "recovery_point_sha256": "980031b1a2a917ac894b5d4803f454d85bd5ed60b3f963d279ecacfca49882a3",
+  "enemy_scanned_count": null,
+  "enemy_inferred_remaining": 25,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "restart-12 Turn1起点红25：Boss14,1 HP29；red1 2,11 HP22；red2 1,20 HP23；red3 3,2 HP20；red4 0,6 HP23；red5 11,21 HP19；red6 0,5 HP21；red7 14,14 HP22；red8 8,2 HP18；red9 15,15 HP21；red10 1,23 HP16；red11 3,15 HP21；red12 4,14 HP20；red13 5,21 HP19；red14 13,2 HP20；red15 15,2 HP19；red16 14,4 HP19；red17 10,22 HP22；red18 12,22 HP22；red19 7,1 HP23；red20 9,1 HP22；red21 1,5 HP19；red22 1,6 HP22；red23 8,1 HP22；red24 16,8 HP25。",
-  "recovery_timeline_id": "ch18-main-1",
-  "timeline_id": "ch18-main-1",
+  "enemy_count_note_zh": "Ch19刚入准备画面，尚未侦察敌人位置；内存红25可能含预备/增援数据，仅作粗略推断。",
+  "recovery_timeline_id": "ch19-main-1",
+  "timeline_id": "ch19-main-1",
   "green_allies": [],
   "green_ally_note_zh": "16x实际地图无绿方单位（槽50-59 HP0）。",
   "permanent_losses": [
