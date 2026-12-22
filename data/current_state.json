@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T17:26:32+08:00",
-  "observed_at": "2026-12-22T17:26:32+08:00",
+  "updated_at": "2026-12-22T17:36:40+08:00",
+  "observed_at": "2026-12-22T17:36:40+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn41 新纪录（Eliwood10,19 Forest HP20/20满血持Rapier；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器；红5）",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn43 新纪录（Eliwood9,19 HP7 EXP22；red13 14,18 HP20；red14 13,18 HP15；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器；红5）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 41,
+  "turn": 43,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn41新纪录（ch18_041_t41.sav）：从T40（E11,20 Forest HP20/20；H2,6 Forest HP2；Lyn9,20 Forest HP4；红5原位置）出发：Eliwood11,20→10,19（Left1 Up1，Forest）并Wait；Lyn9,20、Hector2,6 Forest原地Wait；EP敌人未行动（该格在red13法师/red14剑士/Boss威胁范围外）；红5保持原位置；三人满状态进入Turn41。Turn41起点：Eliwood10,19 Forest Lv4 HP20/20 EXP8（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23；red13 14,16 HP20；red14 15,19 HP24）。",
-  "recovery_point": "saves/states/ch18_041_t41.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn41新纪录：Eliwood10,19 Forest Lv4 HP20/20 EXP8（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33",
-  "previous_stable_checkpoint": "saves/states/ch18_040_t40.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn43新纪录（ch18_043_t43.sav）：从T41（E10,19 Forest HP20；H2,6 Forest HP2；Lyn9,20 Forest HP4；红5原位置）出发：Eliwood10,19→12,18（Right2 Up1，Forest），EP被red13(Lightning法师)与red14(Slimsword剑士)夹击：E HP20→7（EXP8→22），E反击red14 HP24→15；战后red13→14,18 HP20、red14→13,18 HP15、Boss仍13,22。T42：Eliwood12,18→9,19（Left3 Down1，Plain）撤出；Lyn9,20/Hector2,6原地Wait；EP无敌人追击；进入Turn43。Turn43起点：Eliwood9,19 Plain Lv4 HP7/20 EXP22（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23；red13 14,18 HP20；red14 13,18 HP15）。",
+  "recovery_point": "saves/states/ch18_043_t43.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn43新纪录：Eliwood9,19 Plain Lv4 HP7/20 EXP22（Rapier，已从交火中撤出）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5（red13 14,18 HP20；red14 13,18 HP15）；Boss Uhai 13,22 HP33",
+  "previous_stable_checkpoint": "saves/states/ch18_041_t41.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,15 +24,15 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 4,
-      "hp": 20,
+      "hp": 7,
       "max_hp": 20,
-      "exp": 8,
+      "exp": 22,
       "pos": [
-        10,
+        9,
         19
       ],
       "acted": false,
-      "status": "full_hp"
+      "status": "wounded"
     },
     {
       "character_id": "hector",
@@ -106,20 +106,20 @@
     ],
     [
       14,
-      16,
+      18,
       20
     ],
     [
-      15,
-      19,
-      24
+      13,
+      18,
+      15
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn41新纪录（红5；Boss Uhai 13,22 HP33）：Eliwood10,19 Forest Lv4 HP20/20 EXP8（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
-    "已知：12,19会引red13法师+red14剑士合围（E→7），11,20/10,19 Forest安全；Boss Uhai Longbow射程3，red13为Lightning法师(威胁半径约6)，red14为Slimsword剑士(HP24，反击4×2)。",
-    "下一步：从10,19 Forest寻找能只引red14或先手安全攻击的站位（例如10,18/9,19等），或向北绕行先处理red4/red10。",
-    "已保存ch18_041_t41；新增T41截图shot-ch18-41；screenshots/highlights/ch18/ch18_t41.png。"
+    "Ch18 The Dread Isle Turn43新纪录（红5；Boss Uhai 13,22 HP33）：Eliwood9,19 Plain Lv4 HP7/20 EXP22（Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
+    "red13(14,18)HP20法师、red14(13,18)HP15剑士已在附近，E HP7危险；需立即向Fort4,11撤退回血（9,19→约6,17/5,15→4,11），或先找安全Forest。",
+    "注意：red14已掉血至15（E的反击）；若能回血后再战，可能可以收割。Boss Uhai Longbow射程3；法师威胁半径约5。",
+    "已保存ch18_043_t43；新增T43截图shot-ch18-43；screenshots/highlights/ch18/ch18_t43.png。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -132,11 +132,11 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn41新纪录：Eliwood10,19 Forest Lv4 HP20/20 EXP8（满血）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33。",
-    "T40：E11,20→10,19 Forest并Wait；EP敌人未行动；红5原位置；首次Turn41（安全站位）。",
-    "T41截图shot-ch18-41：screenshots/highlights/ch18/ch18_t41.png。"
+    "Ch18 Turn43新纪录：Eliwood9,19 Plain Lv4 HP7/20 EXP22；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33；red13 14,18 HP20；red14 13,18 HP15。",
+    "T41：E10,19→12,18 Forest；EP法师+剑士夹击E→HP7，E反击red14→HP15；红13→14,18、red14→13,18。T42：E→9,19 Plain撤出，EP无敌追击；首次Turn43。",
+    "T43截图shot-ch18-43：screenshots/highlights/ch18/ch18_t43.png。"
   ],
-  "recovery_point_sha256": "a30143addb9ff1b7062e7ceae9cc1dec2396088e0e93d86db9d09faa73f20caf",
+  "recovery_point_sha256": "aaf8e4edb3d0533013dc1c87d413ffea6552e7864d416bed9411ef1b25432a4f",
   "enemy_scanned_count": 5,
   "enemy_inferred_remaining": 5,
   "enemy_hud_left_ocr": null,
