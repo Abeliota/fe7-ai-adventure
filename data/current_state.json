@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T08:53:04+08:00",
+  "updated_at": "2026-12-22T08:55:56+08:00",
   "observed_at": "2026-12-22T08:53:04+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Last Turn（Survive 11/11；Eliwood8,4 HP6；Hector12,3 HP8；Lyn10,0 HP5；红14）",
@@ -147,11 +147,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Last Turn ch17_022_t11（Survive 11/11，只差最后敌阶段！）：Eliwood8,4 HP6；Hector12,3 HP8；Lyn10,0 HP5；红14。",
-    "直接End失败：Eliwood8,4被Slim sword群打后升Lv3，最终被Steel lance击杀；Hector/Lyn存活。",
-    "Eliwood→11,2失败：Eliwood11,2被Slim sword群+Steel lance击杀；Hector/Lyn存活。",
-    "下轮：最后EP需让Eliwood避开Slim sword群/Steel lance（或许移动到更右/角落或让Hector/Lyn挡），或让其他人成为目标；只要三领主活过最后EP即通关！",
-    "尚未commit Last Turn状态（即将commit）。"
+    "Ch17 Last Turn ch17_022_t11（只差最后EP）：Eliwood8,4 HP6未动；Hector12,3 HP8未动；Lyn10,0 HP5未动；红14。",
+    "已试：直接End（Eliwood8,4死）；Eliwood→11,2（死）；Eliwood原地打red1→HP3后死；均Hector/Lyn存活。",
+    "下轮：试Eliwood→12,3（先移开Hector）、→7,4、→10,1、→11,3等新位置；目标避开Slim sword群/Steel lance，活过最后EP即通关。",
+    "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -164,8 +163,9 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17首次到Last Turn ch17_022_t11：Eliwood8,4 HP6；Hector12,3 HP8；Lyn10,0 HP5；Oswin亡；红14。",
-    "最后EP尝试：直接End或Eliwood→11,2均被围杀；Hector12,3/Lyn10,0存活。"
+    "Ch17 Last Turn ch17_022_t11：Eliwood8,4 HP6；Hector12,3 HP8；Lyn10,0 HP5；红14；只差最后EP。",
+    "最后EP尝试：直接End→Eliwood被Slim sword群+Steel lance杀；Eliwood→11,2→被杀；Eliwood原地攻击red1→HP3→被杀。Hector12,3/Lyn10,0均安全。",
+    "需让Eliwood最后EP完全避开Slim sword/Steel lance等，或回滚更早状态。"
   ],
   "recovery_point_sha256": "7fbb5e47c7ba41712934e17d3efb178fec8134795dfe2b378b1dbbabc1e21fec",
   "enemy_scanned_count": 14,
