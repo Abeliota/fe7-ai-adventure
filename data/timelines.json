@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-22T21:37:05+08:00",
+  "updated_at": "2026-12-22T21:45:46+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -760,12 +760,23 @@
       "id": "ch19-main-1",
       "chapter_id": "ch19",
       "label_zh": "第19章 The Dragon's Gate（首次进入）",
-      "status": "active",
+      "status": "failed",
       "started_at": "2026-12-22T19:55:01+08:00",
       "latest_checkpoint": "saves/states/ch19_009_t9.sav",
       "latest_turn": 9,
       "turns": 8,
-      "summary_zh": "Ch19 The Dragon's Gate T9：Eliwood8,19 Lv9 HP19/24 EXP31；Hector5,19 HP16/25 EXP96；Lyn9,19 HP23/31 EXP54；红25；Guiding Ring被偷；目标Seize throne。"
+      "summary_zh": "Ch19首次线（已失败）：推进到Turn9；T9 EP中Rapier耐久耗尽破碎，Eliwood阵亡Game Over（用户指示重开）。旧检查点ch19_009_t9等保留作历史。"
+    },
+    {
+      "id": "ch19-restart-01",
+      "chapter_id": "ch19",
+      "label_zh": "第19章 The Dragon's Gate 重开线 restart-01（用户指示重开：Rapier耗尽+E阵亡→从Prep重开）",
+      "status": "active",
+      "started_at": "2026-12-22T21:45:46+08:00",
+      "latest_checkpoint": "saves/states/ch19_r2_001_t1.sav",
+      "latest_turn": 1,
+      "turns": 0,
+      "summary_zh": "Ch19重开 T1：Eliwood6,19 Lv7 HP22/22 EXP57（Rapier14满耐久）；Hector6,17 HP25/25 EXP86；Lyn8,17 HP31/31 EXP22；红25。目标Seize throne。"
     }
   ]
 }
