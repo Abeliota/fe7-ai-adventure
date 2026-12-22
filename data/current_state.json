@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T21:54:10+08:00",
+  "updated_at": "2026-12-22T21:59:53+08:00",
   "observed_at": "2026-12-22T21:54:10+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章重开线restart-01 Turn4（Eliwood6,19 Lv8 HP22/23 EXP1；Hector6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24；Rapier耐久已消耗需省用）",
@@ -188,10 +188,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch19重开线restart-01 T4（ch19_r2_004_t4.sav）：E6,19 Forest Lv8 HP22/23 EXP1；H6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24；目标Seize throne。",
-    "已知上一线同状态（旧T4c）可行走法：E绕到9,19杀red10 Steelbow（消耗2耐久）；但本线Rapier耐久更紧张，需权衡是否改为省耐久路线。",
-    "核心约束：Rapier14起点，T2反击+T3击杀已耗数点；需精确计算剩余耐久，尽量只打必杀且少双次攻击。",
-    "重开线T1-T4存档齐（ch19_r2_001_t1…004_t4）；旧线ch19-main-1已failed保留。"
+    "【攻略新发现】Legault可在T2-T4用Eliwood/Lyn的Talk招募（T4在11,2；Slot26 HP26 Lv12 Thief；Steel Sword+Lockpick+Light rune）。招募他=第4名战力+钢剑+开锁，可能逆转！",
+    "当前官方T4 r2：E6,19；H6,18；Lyn8,17；Legault在11,2太远。建议回载ch19_r2_002_t2.sav（或再Prep重开）从T2起让E尽快向上接近Legault（E移动受地形限制约3格/回合：6,19→6,16→6,13→6,11→…；T4 Legault到11,2）；也可尝试用Lyn（但受地形限制）。",
+    "招募Legault后可交易Steel Sword给Eliwood（解决Rapier只剩10耐久问题）；Legault用Lockpick开箱/偷Member Card；秘密商店可买Steel Blade/Silver Blade。",
+    "宝箱：Brave Bow(southwest room)、Blue Gem/Luna(northwest room)、Barrier/Guiding Ring(eastern room)。Member Card由Turn6/7 east stairs登场的敌盗贼携带（需偷取，不可击杀掉落）。"
   ],
   "uncertainties": [
     "Rapier剩余耐久未精确确认（约10左右？）；必须保守。",
@@ -207,7 +207,8 @@
     "Ch19重开线restart-01 T4：E6,19 Forest Lv8 HP22/23 EXP1；H6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24。",
     "T1/T2全员Wait（turtle）；T3 E击杀red14(6,18 HP9)升Lv8，H6,18；EP H20、Lyn23→T4。",
     "Rapier耐久被T2反击/T3击杀消耗数点（起始14），必须省用；旧线是在T9 EP耗尽破碎。",
-    "T4截图shot-ch19-r2-4：screenshots/highlights/ch19/ch19_r2_t4.png；T1-T4 r2存档齐。"
+    "T4截图shot-ch19-r2-4：screenshots/highlights/ch19/ch19_r2_t4.png；T1-T4 r2存档齐。",
+    "攻略调查（Round139）：本章正常可上场14人（+Merlinus）；我们只有3人是因为此前永久阵亡过多（只剩E/H/Lyn可战）。特殊机制：Legault（Thief Lv12 HP26，Steel Sword+Lockpick+Light rune）T2出现在左上角(0,1)，可被Eliotwood或Lyn用Talk招募（T4时他在11,2）；招募后多1名可战+钢剑可交易给Eliwood+Lockpick开箱/偷Member Card。Member Card在T6登场的敌盗贼身上（需Legault/盗贼偷，不能击杀掉落）；秘密商店（西北/东南）卖Iron Blade980/Steel Blade1250/Silver Blade1800/Physic/Unlock等，需Member Card。宝箱：Brave Bow、Blue Gem、Luna、Guiding Ring、Barrier。"
   ],
   "recovery_point_sha256": "6440e1503098901972f2eae21c8edec402dc86bacab954d982809ad1d7c2f015",
   "enemy_scanned_count": 24,
