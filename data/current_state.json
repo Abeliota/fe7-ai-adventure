@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T10:10:46+08:00",
+  "updated_at": "2026-12-22T10:17:05+08:00",
   "observed_at": "2026-12-22T10:10:46+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Last Turn中段（Eliwood8,4 HP16已用Vulnerary；Lyn8,3 HP5已等；Hector12,3 HP8未动；红14）",
@@ -147,10 +147,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Last Turn中段ch17_024_t11c（只差最后EP！红14）：Eliwood8,4 HP16已动（已用Vulnerary）；Lyn8,3 HP5已等；Hector12,3 HP8未动。",
-    "从t11c可免重做交易继续试Hector走位（H可去8,4?被E占；H11,3/9,3/10,2等）或直接End（E16可能扛住）。",
-    "注意：此前从t11 E8,4 HP16直接End（H12,3；Lyn8,3；red9活）→E被Iron sword群打后升Lv3，最终Steel lance杀→GAME OVER；需给H安排吸怪/挡刀。",
-    "尚未commit t11c状态（即将commit）。"
+    "Ch17 Last Turn中段ch17_024_t11c（只差最后EP！红14含red9活）：Eliwood8,4 HP16已动；Lyn8,3 HP5已等；Hector12,3 HP8未动。",
+    "已试t11c：P(H11,3)→E被Iron/Slim sword杀；Q(E11,2 heal HP16→H无法到8,4→H11,3→Lyn被杀)。",
+    "关键矛盾：t11c有E16但red9活→H到不了8,4；t11b red9死→H8,4可扛但E6。需其他解法（如H去9,3?/10,2?等；或t11c下H能否从别路到8,4/9,4?）。",
+    "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -163,8 +163,9 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Last Turn中段ch17_024_t11c：Eliwood8,4 HP16已动（Vulnerary 6→16）；Lyn8,3 HP5已等（Trade给E）；Hector12,3 HP8未动；红14（red9仍活）。",
-    "从t11直接End：E8,4 HP16仍被Iron sword群+Steel lance杀；需再调整Hector。"
+    "Ch17 Last Turn中段ch17_024_t11c：Eliwood8,4 HP16已动（Vulnerary）；Lyn8,3 HP5已等；Hector12,3 HP8未动；红14（red9 9,3仍活）。",
+    "t11c：H→11,3→E8,4 HP16仍被Iron sword+Steel lance杀；E→11,2用Vulnerary HP16（需重做交易）→red9挡路H无法到8,4；H→11,3→Lyn被Slim sword杀。",
+    "t11b（red9死）可让H→8,4，但E仅HP6。"
   ],
   "recovery_point_sha256": "a97e81c0b63bbfdd807ded5e14a1c5ac8a2af0edf9f93b662c88b6bff81df4bd",
   "enemy_scanned_count": 14,
