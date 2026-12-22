@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T15:59:56+08:00",
-  "observed_at": "2026-12-22T15:59:56+08:00",
+  "updated_at": "2026-12-22T16:03:52+08:00",
+  "observed_at": "2026-12-22T16:03:52+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn22 新纪录（Eliwood5,20 HP8；Hector2,6 Forest HP2；Lyn6,20 Forest HP4 EXP82；红7）",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn23 新纪录（Eliwood7,19 Forest HP8；Hector2,6 Forest HP2；Lyn7,20 Lv17 HP4 EXP3；红6）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 22,
+  "turn": 23,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn22新纪录（ch18_022_t22.sav）：从T21（E8,21 HP8；H2,6 Forest HP2；Lyn6,20 Forest HP4；红7）出发：Eliwood8,21→5,21→5,20（撤回西侧，HP8保持）；Lyn6,20 Forest原地Wait；Hector2,6 Forest原地Wait；EP：red19 Steelbow追到7,21并射击Lyn6,20，Lyn HP4存活并反击（EXP81→82）；Eliwood5,20 HP8、Hector2,6 Forest HP2安然；进入Turn22。Turn22起点：Eliwood5,20 Lv4 HP8/20 EXP7；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn6,20 Forest Lv16 HP4/30 EXP82；红7（Boss Uhai 13,22 HP33；red19 7,21 HP19；red20 13,21 HP19；red14 15,19 HP24；red13 14,16 HP20；red4 14,9 HP19；red10 16,10 HP23）。",
-  "recovery_point": "saves/states/ch18_022_t22.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn22新纪录：Eliwood5,20 Lv4 HP8/20 EXP7；Hector2,6 Forest HP2/25 EXP86；Lyn6,20 Forest Lv16 HP4/30 EXP82；红7；Boss Uhai 13,22 HP33",
-  "previous_stable_checkpoint": "saves/states/ch18_021_t21.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn23新纪录（ch18_023_t23.sav）：从T22（E5,20 HP8；H2,6 Forest HP2；Lyn6,20 Forest HP4；红7；red19 7,21 Steelbow HP19）出发：Lyn6,20→7,20（Right1）从上方攻击red19并击杀（Mani Katti 20×2，命中89），EXP→3并升Lv17（HP31 max），红7→6；Eliwood5,20→7,19（Right2 Up1，Forest）前进；Hector2,6 Forest原地Wait；EP无交战；进入Turn23。Turn23起点：Eliwood7,19 Forest Lv4 HP8/20 EXP7；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn7,20 Lv17 HP4/31 EXP3；红6（Boss Uhai 13,22 HP33；red20 13,21 HP19；red14 15,19 HP24；red13 14,16 HP20；red4 14,9 HP19；red10 16,10 HP23）。",
+  "recovery_point": "saves/states/ch18_023_t23.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn23新纪录：Eliwood7,19 Forest Lv4 HP8/20 EXP7；Hector2,6 Forest HP2/25 EXP86；Lyn7,20 Lv17 HP4/31 EXP3；红6；Boss Uhai 13,22 HP33",
+  "previous_stable_checkpoint": "saves/states/ch18_022_t22.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,8 +28,8 @@
       "max_hp": 20,
       "exp": 7,
       "pos": [
-        5,
-        20
+        7,
+        19
       ],
       "acted": false,
       "status": "wounded"
@@ -51,12 +51,12 @@
     {
       "character_id": "lyn",
       "name_zh": "琳",
-      "level": 16,
+      "level": 17,
       "hp": 4,
-      "max_hp": 30,
-      "exp": 82,
+      "max_hp": 31,
+      "exp": 3,
       "pos": [
-        6,
+        7,
         20
       ],
       "acted": false,
@@ -77,7 +77,7 @@
       "status": "reserve"
     }
   ],
-  "enemies_remaining": 7,
+  "enemies_remaining": 6,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -115,21 +115,16 @@
       24
     ],
     [
-      7,
-      21,
-      19
-    ],
-    [
       13,
       21,
       19
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn22新纪录（红7；Boss Uhai 13,22 HP33）：Eliwood5,20 Lv4 HP8/20 EXP7；Hector2,6 Forest HP2/25 EXP86；Lyn6,20 Forest Lv16 HP4/30 EXP82；Oswin待机。",
-    "Eliwood5,20 HP8；Lyn6,20 Forest HP4；Hector2,6 Forest HP2。",
-    "red19 Steelbow已到7,21 HP19（靠近Lyn/E）；red20 13,21 19；red14 15,19 24；red13 14,16 20；red4 14,9 19；red10 16,10 23；Boss Uhai 13,22 33。",
-    "已保存ch18_022_t22；新增T22截图shot-ch18-22；screenshots/highlights/ch18/ch18_t22.png。"
+    "Ch18 The Dread Isle Turn23新纪录（红6；Boss Uhai 13,22 HP33）：Eliwood7,19 Forest Lv4 HP8/20 EXP7；Hector2,6 Forest HP2/25 EXP86；Lyn7,20 Lv17 HP4/31 EXP3；Oswin待机。",
+    "剩余敌仅6：Boss Uhai 13,22 33；red20 13,21 19；red14 15,19 24；red13 14,16 20；red4 14,9 19；red10 16,10 23。",
+    "Eliwood7,19 Forest HP8；Lyn7,20 HP4；下一步接近red20/red14/red13，注意HP低需用Forest/反击。",
+    "已保存ch18_023_t23；新增T23截图shot-ch18-23；screenshots/highlights/ch18/ch18_t23.png。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -142,13 +137,13 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn22新纪录：Eliwood5,20 Lv4 HP8/20 EXP7；Hector2,6 Forest HP2/25 EXP86；Lyn6,20 Forest Lv16 HP4/30 EXP82；红7；Boss Uhai 13,22 HP33。",
-    "T21：E8,21→5,20后撤；Lyn/H原地；EP red19 Steelbow追到7,21射Lyn，Lyn HP4存活反击EXP→82；首次Turn22。",
-    "T22截图shot-ch18-22：screenshots/highlights/ch18/ch18_t22.png。"
+    "Ch18 Turn23新纪录：Eliwood7,19 Forest Lv4 HP8/20 EXP7；Hector2,6 Forest HP2/25 EXP86；Lyn7,20 Lv17 HP4/31 EXP3；红6；Boss Uhai 13,22 HP33。",
+    "T22：Lyn7,20击杀red19 Steelbow（升级Lv17 HP31，EXP→3），红7→6；E5,20→7,19 Forest；H留Forest；EP无战，首进Turn23。",
+    "T23截图shot-ch18-23：screenshots/highlights/ch18/ch18_t23.png。"
   ],
-  "recovery_point_sha256": "e69ac4bc4886be598e74db98d95081e57f4146dbe8cb832712237a02edff2c48",
-  "enemy_scanned_count": 7,
-  "enemy_inferred_remaining": 7,
+  "recovery_point_sha256": "e5ee8e5c859ecaca9e21da660971f0929f9293200f6f975807bd246c8fff8398",
+  "enemy_scanned_count": 6,
+  "enemy_inferred_remaining": 6,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "restart-12 Turn1起点红25：Boss14,1 HP29；red1 2,11 HP22；red2 1,20 HP23；red3 3,2 HP20；red4 0,6 HP23；red5 11,21 HP19；red6 0,5 HP21；red7 14,14 HP22；red8 8,2 HP18；red9 15,15 HP21；red10 1,23 HP16；red11 3,15 HP21；red12 4,14 HP20；red13 5,21 HP19；red14 13,2 HP20；red15 15,2 HP19；red16 14,4 HP19；red17 10,22 HP22；red18 12,22 HP22；red19 7,1 HP23；red20 9,1 HP22；red21 1,5 HP19；red22 1,6 HP22；red23 8,1 HP22；red24 16,8 HP25。",
   "recovery_timeline_id": "ch18-main-1",
