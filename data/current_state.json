@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T09:36:13+08:00",
+  "updated_at": "2026-12-22T09:45:42+08:00",
   "observed_at": "2026-12-22T09:36:13+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Last Turn中段（red9已死；Lyn8,3 HP5已动；Eliwood8,4 HP6；Hector12,3 HP8；红13）",
@@ -142,11 +142,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch17 Last Turn中段ch17_023_t11b（只差最后EP！red9已死；红13）：Lyn8,3 HP5已动；Eliwood8,4 HP6未动；Hector12,3 HP8未动。",
-    "已测：组合D E→11,3；H12,3原地Rescue E→EP物理Slim sword群杀Lyn8,3→GAME OVER。",
-    "此前（red9活）H11,3带E可扛物理但Lyn死；H9,3带Lyn可扛物理但E死；E8,4带Lyn→E死。",
-    "下轮：从t11b可免赌继续试：E→?/H→?组合（如H12,3带E+Lyn?；E/H都动让Lyn躲？）；或回ch17_021_t10调整Turn10。",
-    "尚未commit t11b状态（即将commit）。"
+    "Ch17 Last Turn中段ch17_023_t11b（只差最后EP！red9死；红13）：Lyn8,3 HP5 EXP81已动；Eliwood8,4 HP6未动；Hector12,3 HP8未动。",
+    "新发现：E→11,3或11,4；H→8,4；Lyn留8,3→EP H8,4+ Lyn8,3都可存活（Lyn扛Steel lance并升Lv13 HP27！）；但Eliwood被Slim/ Iron sword群+Slim lance杀。",
+    "下轮：从t11b换Eliwood位置（10,3?9,4?10,4?）或让E被携带而H仍在8,4（H8,4可Rescue Lyn或? E→?）；或让H8,4带Lyn、E在其他位。",
+    "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -159,8 +158,9 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Last Turn中段ch17_023_t11b：Lyn8,3击杀red9 Flux（HP5 EXP81已动）；Eliwood8,4 HP6；Hector12,3 HP8；红13。",
-    "从t11b：E→11,3；H12,3原地Rescue E→EP Lyn8,3被Slim sword杀；已回载t11b。"
+    "Ch17 Last Turn中段ch17_023_t11b：Lyn8,3 HP5 EXP81已动（red9死）；Eliwood8,4 HP6；Hector12,3 HP8；红13。",
+    "组合F/G：E→11,3或11,4；H→8,4；Lyn留8,3→EP Hector8,4扛Iron/Slim sword（HP8存活）；Lyn8,3扛Steel lance并升Lv13 HP27；但Eliwood被Slim sword+Iron sword群+Slim lance杀。",
+    "H9,3 Rescue Lyn + E11,3→E被Iron sword+Slim lance杀。"
   ],
   "recovery_point_sha256": "9c78592a5b76706c0d47762c321b9f4bd7cec62e78b42f2375d07cef32cb014c",
   "enemy_scanned_count": 13,
