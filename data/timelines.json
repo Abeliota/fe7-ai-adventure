@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T00:04:13+08:00",
+  "updated_at": "2026-12-23T00:16:22+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -784,10 +784,10 @@
       "label_zh": "第16x章 The Port of Badon 重打线 restart-01（用户要求回滚拯救Lowen/Kent/Wil/Sain/Rebecca；新规：阵亡>2即读档重开；T1起点10人全活）",
       "status": "active",
       "started_at": "2026-12-22T22:16:12+08:00",
-      "latest_checkpoint": "saves/states/ch16x_r2_005_t5.sav",
-      "latest_turn": 5,
-      "turns": 4,
-      "summary_zh": "16x重打 T5：0阵亡；Hector19,5击杀red7并携带Rebecca HP7；Eli16,7 HP19；Lowen15,0 HP28/31；Oswin21,6 HP35；Lyn21,8 HP24；Sain18,7 HP18/23；Kent17,7 HP22；Wil21,7 HP23；Merlinus21,13 HP18；红17（red5 15,1 HP22贴Lowen；red10 19,3 HP22；Fargus2,8 HP58勿杀）。目标Reach Fargus。"
+      "latest_checkpoint": "saves/states/ch16x_r2_007_t7.sav",
+      "latest_turn": 7,
+      "turns": 6,
+      "summary_zh": "16x重打 T7：0阵亡；Hector19,5击杀red10并升Lv7（HP13/25）且携带Rebecca HP7；Eli16,7 HP19；Lowen7,0 HP26/31（red5 8,0、red6 7,1夹击）；Oswin21,6 HP35；Lyn21,8 HP24；Sain18,7 HP18；Kent17,7 HP22；Wil21,7 HP23；Merlinus21,13；红16（Fargus2,8 HP58勿杀）。目标Reach Fargus。"
     }
   ]
 }
