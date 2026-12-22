@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-20T01:00:00+08:00",
+  "updated_at": "2026-12-23T05:43:30+08:00",
   "characters": [
     {
       "id": "eliwood",
@@ -3182,6 +3182,59 @@
         }
       ],
       "development_plans": []
+    },
+    {
+      "id": "dart",
+      "name_zh": "达茨",
+      "name_en": "Dart",
+      "aliases": [],
+      "role": "playable",
+      "class_zh": "海盗",
+      "class_en": "Pirate",
+      "first_met_chapter": "ch18",
+      "join_chapter": "ch18",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "法尔加斯海盗团“敢死队”队长；第18章在恐怖之岛与艾利乌德一行共同作战。",
+      "current_status": "active",
+      "status_note_zh": "第18章T7发现为蓝方可控单位（玩家槽20，Lv8 HP34 EXP0，Steel axe/Hand axe）；T8 HP34，0阵亡。",
+      "ai_evaluation_zh": "T7用Steel axe重创E6（20伤），T8 HP34可救Lowen。",
+      "development_zh": "第18章加入；与Rebecca一起负责左下/南侧火力。",
+      "snapshots": [
+        {
+          "chapter_id": "ch18",
+          "turn": 8,
+          "label_zh": "Ch18 T8 起点（真实内存）",
+          "hp": 34,
+          "max_hp": 34,
+          "level": 8,
+          "exp": 0,
+          "source": "memory/live_units",
+          "confidence": "high",
+          "note_zh": "玩家槽20；Steel axe30、Hand axe20、Vulnerary等；位置7,6。"
+        }
+      ],
+      "evaluations": [
+        {
+          "id": "eval-dart-ch18",
+          "chapter_id": "ch18",
+          "label_zh": "第18章T7-T8实战",
+          "summary_zh": "T7钢铁斧打E6 20伤；已确认为蓝方永久单位。",
+          "basis_zh": "真实mGBA内存与战斗记录。",
+          "author": "AI Mark",
+          "kind": "subjective"
+        }
+      ],
+      "development_plans": [
+        {
+          "id": "plan-dart-ch18",
+          "chapter_id": "ch18",
+          "status": "active",
+          "plan_zh": "保护HP34的Dart，利用高HP与Steel axe清理Lowen周围E1/E3/E6/E9。",
+          "note_zh": "T8 HP34，满血。"
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-23T05:43:00+08:00",
+  "generated_at": "2026-12-23T05:43:31+08:00",
   "current_state_updated_at": "2026-12-23T05:42:58+08:00",
   "generator": "tools/build_archive.py",
   "source_data": {
@@ -17,8 +17,8 @@
       "bytes": 42521
     },
     "characters.json": {
-      "sha256": "4bd029e6a5a220d61946efba3fc455ebfea13bab2cd07259bf076f30a6005245",
-      "bytes": 103840
+      "sha256": "ca7de1313c04ab598876136fe653bb6e3ccfd27a506cf919ce9c8bb884fa2621",
+      "bytes": 105760
     },
     "current_state.json": {
       "sha256": "f82f37a942bdda2c7686f8a86bd29fca8618776417ee4091d899bbfbc11179d0",
@@ -69,7 +69,7 @@
     "chapters": 20,
     "cleared": 18,
     "in_progress": 1,
-    "characters": 38,
+    "characters": 39,
     "events": 506,
     "experiences": 16,
     "screenshots": 216,
@@ -80,7 +80,7 @@
     "avatars": 37,
     "experience_usage": 0,
     "journal_entries": 5,
-    "pages": 76
+    "pages": 77
   },
   "pages": [
     "index.html",
@@ -154,6 +154,7 @@
     "characters/helman.html",
     "characters/elbert.html",
     "characters/ephidel.html",
+    "characters/dart.html",
     "journal/2026-12-16.html",
     "journal/2026-12-17.html",
     "journal/2026-12-18.html",
