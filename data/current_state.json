@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T18:49:32+08:00",
-  "observed_at": "2026-12-22T18:49:32+08:00",
+  "updated_at": "2026-12-22T18:55:00+08:00",
+  "observed_at": "2026-12-22T18:55:00+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn83 新纪录（Eliwood13,15 Plain Lv5 HP21/21满血；红3：Boss Uhai13,22 33、red4 14,9 19、red10 16,10 23；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器）",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn86 重大进展：Eliwood14,13 Lv5 HP16/21 EXP86（击杀red4黑魔导+red10！红1，仅剩Boss Uhai 13,22 HP33）；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 83,
+  "turn": 86,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn83新纪录（ch18_083_t83.sav）：从T81（E13,18 Forest HP21/21 EXP14；红3）出发，Eliwood向北探索：T81 E13,18→13,17（Plain）；T82 E13,17→13,15（Plain）；Lyn/H原地，红3不动（Boss13,22 HP33；red4 14,9 19；red10 16,10 23）。Turn83起点：Eliwood13,15 Plain Lv5 HP21/21 EXP14（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3同上。",
-  "recovery_point": "saves/states/ch18_083_t83.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn83新纪录：Eliwood13,15 Plain Lv5 HP21/21 EXP14（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23）",
-  "previous_stable_checkpoint": "saves/states/ch18_081_t81.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn86重大进展（ch18_086_t86.sav）：从T83（E13,15 Plain HP21 EXP14；红3）出发：T83 E13,15→13,14（River）；T84 E13,14→13,13（River）；T85 E13,13→14,13（River）攻击red4（已移动至15,13 HP19的Nosferatu黑魔导）：Rapier 11×2、命中100、暴击13%，先手击杀red4（E HP21全程未受伤；EXP14→48）；T85 EP red10（16,10 HP23 Iron sword）主动攻击E14,13，E HP21→16，E反击Rapier 13伤击杀red10，EXP48→86；红3→1！仅剩Boss Uhai（13,22 HP33）。Turn86起点：Eliwood14,13 River Lv5 HP16/21 EXP86（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1：Boss Uhai 13,22 HP33。",
+  "recovery_point": "saves/states/ch18_086_t86.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn86重大进展：Eliwood14,13 River Lv5 HP16/21 EXP86（击杀red4+red10！红3→1，仅剩Boss Uhai 13,22 HP33）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1（Boss Uhai 13,22 HP33）",
+  "previous_stable_checkpoint": "saves/states/ch18_083_t83.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,15 +24,15 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 5,
-      "hp": 21,
+      "hp": 16,
       "max_hp": 21,
-      "exp": 14,
+      "exp": 86,
       "pos": [
-        13,
-        15
+        14,
+        13
       ],
       "acted": false,
-      "status": "full_hp"
+      "status": "wounded"
     },
     {
       "character_id": "hector",
@@ -77,7 +77,7 @@
       "status": "reserve"
     }
   ],
-  "enemies_remaining": 3,
+  "enemies_remaining": 1,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -93,23 +93,13 @@
       13,
       22,
       33
-    ],
-    [
-      14,
-      9,
-      19
-    ],
-    [
-      16,
-      10,
-      23
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn83新纪录（红3）：Eliwood13,15 Plain Lv5 HP21/21 EXP14（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
-    "Boss Uhai(13,22 HP33)：Shortbow射程2伤害14；Longbow射程3；近战Steel Sword伤害17命中92；Rapier仅7伤（无特效），HP7近战会被反杀；需另寻办法或先升级/提升伤害。",
-    "当前在13,15向北探索去red4(14,9)/red10(16,10)路线；已知13,14/13,13/13,12从13,17或13,15均不可达（可能有河流/地形阻挡），可试从13,15向左/右绕行。",
-    "已保存ch18_083_t83（及T82）；新增T83截图shot-ch18-83；screenshots/highlights/ch18/ch18_t83.png。"
+    "Ch18 The Dread Isle Turn86重大进展（红1）：Eliwood14,13 River Lv5 HP16/21 EXP86（Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
+    "red4黑魔导、red10均已被击杀；现仅剩Boss Uhai(13,22 HP33)：Shortbow射程2伤14、Longbow射程3、近战Steel Sword伤17命中92；Rapier仅7伤。",
+    "E HP16/21、EXP86（差14升级）；建议先回Fort4,11回满HP（16→20→21）再考虑Boss；或利用满血+升级/暴击/森林回避寻找机会。",
+    "已保存ch18_086_t86（及T84-T85途中存档）；新增T86截图shot-ch18-86；screenshots/highlights/ch18/ch18_t86.png。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -122,13 +112,13 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn83新纪录：Eliwood13,15 Plain Lv5 HP21/21 EXP14（满血）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 19；red10 16,10 23）。",
-    "T81-T82：E13,18→13,17→13,15向北探路；Lyn/H原地；红3不变；首次Turn83。",
-    "T83截图shot-ch18-83：screenshots/highlights/ch18/ch18_t83.png。"
+    "Ch18 Turn86重大进展：Eliwood14,13 River Lv5 HP16/21 EXP86（击杀red4黑魔导+red10！红3→1）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1（Boss Uhai 13,22 HP33）。",
+    "T83-T84：E13,15→13,14(River)→13,13(River)；T85：E13,13→14,13攻击red4(15,13 HP19 Nosferatu) Rapier 11×2 hit100击杀，EXP14→48；EP red10(Iron sword)攻击E，E HP21→16，反击13伤击杀red10，EXP48→86；红3→1。",
+    "T86截图shot-ch18-86：screenshots/highlights/ch18/ch18_t86.png。"
   ],
-  "recovery_point_sha256": "c0fdfbb197c1bd61b10851b69ae7b2bf53505aa830722eed05457edb4ca151c7",
-  "enemy_scanned_count": 3,
-  "enemy_inferred_remaining": 3,
+  "recovery_point_sha256": "83874d9e48dbf0478c3ffa67b7f21390c8e3a5eff7e5d8d4ac95e08ae3ee56de",
+  "enemy_scanned_count": 1,
+  "enemy_inferred_remaining": 1,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "restart-12 Turn1起点红25：Boss14,1 HP29；red1 2,11 HP22；red2 1,20 HP23；red3 3,2 HP20；red4 0,6 HP23；red5 11,21 HP19；red6 0,5 HP21；red7 14,14 HP22；red8 8,2 HP18；red9 15,15 HP21；red10 1,23 HP16；red11 3,15 HP21；red12 4,14 HP20；red13 5,21 HP19；red14 13,2 HP20；red15 15,2 HP19；red16 14,4 HP19；red17 10,22 HP22；red18 12,22 HP22；red19 7,1 HP23；red20 9,1 HP22；red21 1,5 HP19；red22 1,6 HP22；red23 8,1 HP22；red24 16,8 HP25。",
   "recovery_timeline_id": "ch18-main-1",
