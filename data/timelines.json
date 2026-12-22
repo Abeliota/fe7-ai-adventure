@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-22T12:50:35+08:00",
+  "updated_at": "2026-12-22T13:25:22+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -751,10 +751,10 @@
       "label_zh": "第18章 The Dread Isle（首次进入）",
       "status": "active",
       "started_at": "2026-12-22T10:56:56+08:00",
-      "latest_checkpoint": "saves/states/ch18_007b_t7.sav",
-      "latest_turn": 7,
-      "turns": 6,
-      "summary_zh": "Ch18 The Dread Isle：Turn6方案L（Hector7,4 Forest；Lyn5,8满HP）→Turn7；Hector7,4 HP4/25 扛着Eliwood HP6/20；Lyn5,8 HP26/27 EXP43；红22；Boss Uhai 13,22 HP33。"
+      "latest_checkpoint": "saves/states/ch18_005b_t5.sav",
+      "latest_turn": 5,
+      "turns": 4,
+      "summary_zh": "Ch18 The Dread Isle：T4新路线（E6,5治疗→HP13；Dart→7,8；Lyn→7,7）→Turn5；Eliwood6,5 HP13/20 EXP55；Hector10,3 HP23/25 EXP61；Lyn7,7 HP26/27 EXP8；Dart阵亡；红23；Boss Uhai 13,22 HP33。"
     }
   ]
 }
