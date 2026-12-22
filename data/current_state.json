@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T18:30:41+08:00",
-  "observed_at": "2026-12-22T18:30:41+08:00",
+  "updated_at": "2026-12-22T18:43:22+08:00",
+  "observed_at": "2026-12-22T18:43:22+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn75 新纪录（Eliwood4,11 Fort Lv5 HP21/21满血！EXP14；红3：Boss Uhai13,22 33、red4 14,9 19、red10 16,10 23；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器）",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn81 新纪录（Eliwood13,18 Forest Lv5 HP21/21满血；红3：Boss Uhai13,22 33、red4 14,9 19、red10 16,10 23；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 75,
+  "turn": 81,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn75新纪录（ch18_075_t75.sav）：T67击杀red13法师后（红4→3；E Lv5 HP10/21），Eliwood从11,18→8,19→7,18→6,15→4,13→4,11 Fort安全撤退回血；Lyn9,20、Hector2,6 Forest始终原地，EP无敌追击；T73 HP10→14；T74 HP14→18；T75 HP18→21/21满血。Turn75起点：Eliwood4,11 Fort Lv5 HP21/21 EXP14（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23）。",
-  "recovery_point": "saves/states/ch18_075_t75.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn75新纪录：Eliwood4,11 Fort Lv5 HP21/21 EXP14（回满！持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23）",
-  "previous_stable_checkpoint": "saves/states/ch18_068_t68.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn81新纪录（ch18_081_t81.sav）：从T75（E4,11 Fort HP21/21；红3）出发：Eliwood满血再南下：4,11→4,15→4,18→7,18→10,18→13,18（Forest）；Lyn/H原地，红3未动。Turn81起点：Eliwood13,18 Forest Lv5 HP21/21 EXP14（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23）。侦察（T81尝试，已回档）：E13,20会被Boss Shortbow打14（HP21→7，EXP→15）；E13,21可攻击Boss，Rapier仅造成7伤害（Boss HP33→26，EXP→32，Boss不反击），但EP时Boss切换Steel Sword造成17伤害（命中92）击杀HP7的E→Game Over；已回载T81满血安全存档。Boss可见性：受Boss攻击后其位置显现，在此之前相邻格Attack不显示（战争迷雾）。",
+  "recovery_point": "saves/states/ch18_081_t81.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn81新纪录：Eliwood13,18 Forest Lv5 HP21/21 EXP14（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23）",
+  "previous_stable_checkpoint": "saves/states/ch18_075_t75.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,11 +28,11 @@
       "max_hp": 21,
       "exp": 14,
       "pos": [
-        4,
-        11
+        13,
+        18
       ],
       "acted": false,
-      "status": "full_hp_fort"
+      "status": "full_hp"
     },
     {
       "character_id": "hector",
@@ -106,10 +106,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn75新纪录（红3）：Eliwood4,11 Fort Lv5 HP21/21 EXP14（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
-    "仅剩3敌：Boss Uhai(13,22 HP33，Longbow射程3，骑乘吃Rapier特效)；red4(14,9 HP19)；red10(16,10 HP23)。",
-    "Eliwood已满血21；下一步满血再南下，可直取Boss或先清red4/red10。注意Boss攻击范围/反击伤害，先看战斗预测。",
-    "已保存ch18_075_t75（及T69-T74途中存档）；新增T75截图shot-ch18-75；screenshots/highlights/ch18/ch18_t75.png。"
+    "Ch18 The Dread Isle Turn81新纪录（红3）：Eliwood13,18 Forest Lv5 HP21/21 EXP14（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
+    "Boss Uhai(13,22 HP33)：Shortbow射程2伤害14；Longbow射程3；近战切换Steel Sword伤害17命中92；Rapier仅7伤（无特效），需5次命中才能击杀，不能以HP7近战。",
+    "下一步建议：先清理red4(14,9 HP19)/red10(16,10 HP23)获取EXP升级（E EXP14，Lv5），或继续满血回Fort/利用森林消耗；击败Boss需更高HP/伤害或暴击。",
+    "已保存ch18_081_t81（及T76-T80途中存档）；新增T81截图shot-ch18-81；screenshots/highlights/ch18/ch18_t81.png。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -122,11 +122,12 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn75新纪录：Eliwood4,11 Fort Lv5 HP21/21 EXP14（满血）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 19；red10 16,10 23）。",
-    "T68-T74：E11,18→8,19→7,18→6,15→4,13→4,11 Fort；T73 HP10→14，T74→18，T75→21满血；EP无战；首次Turn75。",
-    "T75截图shot-ch18-75：screenshots/highlights/ch18/ch18_t75.png。"
+    "Ch18 Turn81新纪录：Eliwood13,18 Forest Lv5 HP21/21 EXP14；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红3（Boss Uhai 13,22 HP33；red4 14,9 19；red10 16,10 23）。",
+    "T75-T80：E4,11→4,15→4,18→7,18→10,18→13,18满血南下；Lyn/H原地；红3不变；首次Turn81。",
+    "T81侦察：E→13,20被Boss Shortbow打14→HP7；E→13,21攻击Boss（Rapier7伤，HP33→26，无反击，EXP32），但EP Boss换Steel Sword17伤命中92杀E→Game Over→回载T81。",
+    "T81截图shot-ch18-81：screenshots/highlights/ch18/ch18_t81.png。"
   ],
-  "recovery_point_sha256": "5e96f8f97d10d3d99fe016cf14d1c5d1cf97ec4d785934b009130d9e5583dbb3",
+  "recovery_point_sha256": "1aaad48ae218c85172f071733a4ba1b6fe36c5fb32d7c7a0d4d532c65beeffc5",
   "enemy_scanned_count": 3,
   "enemy_inferred_remaining": 3,
   "enemy_hud_left_ocr": null,
