@@ -1,69 +1,69 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T21:45:46+08:00",
-  "observed_at": "2026-12-22T21:45:46+08:00",
+  "updated_at": "2026-12-22T21:54:10+08:00",
+  "observed_at": "2026-12-22T21:54:10+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第19章 The Dragon's Gate 重开线restart-01 Turn1（用户指示重开：Eliwood6,19 Lv7 HP22/22 EXP57 Rapier14满耐久；Hector6,17 HP25/25 EXP86；Lyn8,17 HP31/31 EXP22；红25）",
+  "status_label": "游玩中 · 第19章重开线restart-01 Turn4（Eliwood6,19 Lv8 HP22/23 EXP1；Hector6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24；Rapier耐久已消耗需省用）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 1,
+  "turn": 4,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "Ch19 The Dragon's Gate 重开线restart-01（Round137，用户指示“重开这一章吧，没救了，而且我看到你武器好像都碎了”）：原线ch19-main-1在T9 EP中“A Rapier broke!”（Rapier耐久耗尽破碎），Eliwood随后被集火阵亡→Game Over（临时档ch19_010_t10已删）。已回载ch19_000_prep.sav，START→Fight→Deploy Merlinus? No，重新开始本章：Rapier耐久/经验/回合全部重置。新T1起点：Eliwood6,19 Forest Lv7 HP22/22 EXP57（Rapier14/Mine1/Nosferatu20/Orion's Bolt1）；Hector6,17 Lv8 HP25/25 EXP86；Lyn8,17 Lv17 HP31/31 EXP22；红25（red14 6,15 HP23；red9 0,13 HP23；red2 11,12 HP24；...；Boss red0 12,2 HP34）。",
-  "recovery_point": "saves/states/ch19_r2_001_t1.sav",
-  "recovery_point_description": "Ch19重开线restart-01 Turn1起点（从ch19_000_prep.sav重开）：Eliwood6,19 Forest Lv7 HP22/22 EXP57（Rapier14恢复满耐久）；Hector6,17 Lv8 HP25/25 EXP86；Lyn8,17 Lv17 HP31/31 EXP22；红25。目标Seize throne。",
-  "previous_stable_checkpoint": "saves/states/ch19_r2_001_t1.sav",
+  "progress_zh": "Ch19重开线restart-01 T1→T4（正式恢复点 ch19_r2_004_t4.sav）：T1全员原地Wait（EP H25→23，Longbow打Lyn miss）→T2（E6,19 HP22 EXP57、H6,17 HP23、Lyn8,17 HP31、红25）。T2全员原地Wait→EP：Iron lance打E，E反击（EXP57→68）；Iron sword打H（H23→20，EXP89）；Longbow打Lyn miss；Silverbow打E miss；Steelbow打H（20）→T3（E6,19 HP22 Lv7 EXP68、H6,17 HP20、Lyn8,17 HP31 EXP24、红25）。T3：E6,19击杀red14(6,18 HP9 Iron lance，Rapier7×2)→升Lv8（HP23+1、Str7+1、Luck10+1、Def9+1，EXP→1），红25→24；H6,17→6,18；Lyn8,17原地Wait。EP：Steel lance打H（H20，EXP→90）、Iron sword/Longbow/Silverbow/Steelbow集火Lyn（Lyn31→23，EXP→28）；E无伤→T4：E6,19 Forest Lv8 HP22/23 EXP1；H6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24（red6 7,18 HP28、red9 6,17 HP23、red10 8,19 HP20、red13 7,17 HP25、red2 8,15 HP24、red7 5,15 HP24；Cameron 10,7 HP31；Boss 12,2 HP34）。重要：Rapier耐久已因T2反击/T3击杀消耗数点，必须省用。",
+  "recovery_point": "saves/states/ch19_r2_004_t4.sav",
+  "recovery_point_description": "Ch19重开线restart-01 Turn4：Eliwood6,19 Forest Lv8 HP22/23 EXP1；Hector6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24。目标Seize throne。",
+  "previous_stable_checkpoint": "saves/states/ch19_r2_003_t3.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
     {
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
-      "level": 7,
+      "level": 8,
       "hp": 22,
-      "max_hp": 22,
-      "exp": 57,
+      "max_hp": 23,
+      "exp": 1,
       "pos": [
         6,
         19
       ],
       "acted": false,
-      "status": "full_hp"
+      "status": "near_full_hp"
     },
     {
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 8,
-      "hp": 25,
+      "hp": 20,
       "max_hp": 25,
-      "exp": 86,
+      "exp": 90,
       "pos": [
         6,
-        17
+        18
       ],
       "acted": false,
-      "status": "full_hp"
+      "status": "wounded"
     },
     {
       "character_id": "lyn",
       "name_zh": "琳",
       "level": 17,
-      "hp": 31,
+      "hp": 23,
       "max_hp": 31,
-      "exp": 22,
+      "exp": 28,
       "pos": [
         8,
         17
       ],
       "acted": false,
-      "status": "full_hp"
+      "status": "wounded"
     }
   ],
-  "enemies_remaining": 25,
+  "enemies_remaining": 24,
   "enemy_boss": "Darin（推测，General，12,2 HP34）",
   "enemy_positions": [
     [
@@ -77,8 +77,8 @@
       31
     ],
     [
-      11,
-      12,
+      8,
+      15,
       24
     ],
     [
@@ -87,8 +87,8 @@
       22
     ],
     [
-      17,
-      14,
+      7,
+      9,
       25
     ],
     [
@@ -97,13 +97,13 @@
       22
     ],
     [
-      2,
+      7,
       18,
       28
     ],
     [
-      16,
-      8,
+      5,
+      15,
       24
     ],
     [
@@ -112,13 +112,13 @@
       21
     ],
     [
-      0,
-      13,
+      6,
+      17,
       23
     ],
     [
-      11,
       8,
+      19,
       20
     ],
     [
@@ -132,14 +132,9 @@
       24
     ],
     [
-      9,
-      8,
+      7,
+      17,
       25
-    ],
-    [
-      6,
-      15,
-      23
     ],
     [
       2,
@@ -157,13 +152,13 @@
       20
     ],
     [
-      15,
-      16,
+      9,
+      9,
       20
     ],
     [
-      18,
-      16,
+      9,
+      8,
       19
     ],
     [
@@ -182,8 +177,8 @@
       19
     ],
     [
-      17,
-      15,
+      8,
+      9,
       24
     ],
     [
@@ -193,31 +188,32 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch19重开线restart-01 Turn1（ch19_r2_001_t1.sav）：E6,19 Lv7 HP22/22 EXP57 Rapier14；H6,17 HP25；Lyn8,17 HP31；红25。",
-    "新线最大教训：Rapier只有14耐久，必须节约！只打必要目标/确保击杀；不要用Rapier打无收益目标；安全时多让步/等待。",
-    "上一线的turtle防守线（T1全员Wait→T2全员Wait→T3 E杀red14等）证明可低损存活；可复用但需更省Rapier（否则到T9会碎）。",
-    "旧线ch19-main-1已标failed，旧存档保留（ch19_009_t9等）；新timeline ch19-restart-01。"
+    "Ch19重开线restart-01 T4（ch19_r2_004_t4.sav）：E6,19 Forest Lv8 HP22/23 EXP1；H6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24；目标Seize throne。",
+    "已知上一线同状态（旧T4c）可行走法：E绕到9,19杀red10 Steelbow（消耗2耐久）；但本线Rapier耐久更紧张，需权衡是否改为省耐久路线。",
+    "核心约束：Rapier14起点，T2反击+T3击杀已耗数点；需精确计算剩余耐久，尽量只打必杀且少双次攻击。",
+    "重开线T1-T4存档齐（ch19_r2_001_t1…004_t4）；旧线ch19-main-1已failed保留。"
   ],
   "uncertainties": [
-    "重开后仍仅3名战斗单位（E/H/Lyn）；Rapier14耐久能否支撑通关是核心问题。",
-    "旧线经验/等级已重置（E Lv7、H Lv8、Lyn Lv17）。"
+    "Rapier剩余耐久未精确确认（约10左右？）；必须保守。",
+    "重开后同旧线T4c状态；后续T5f、T8等路线可参考，但需更省武器。"
   ],
   "evidence": {
-    "ch19_r2_t1_screenshot": "screenshots/highlights/ch19/ch19_r2_t1.png",
+    "ch19_r2_t4_screenshot": "screenshots/highlights/ch19/ch19_r2_t4.png",
+    "ch19_r2_t4_save": "saves/states/ch19_r2_004_t4.sav",
     "ch19_r2_t1_save": "saves/states/ch19_r2_001_t1.sav",
-    "previous_line_last_save": "saves/states/ch19_009_t9.sav"
+    "old_line_failed_save": "saves/states/ch19_009_t9.sav"
   },
   "notes": [
-    "Ch19重开线restart-01 T1起点：E6,19 Forest Lv7 HP22/22 EXP57 Rapier14；H6,17 HP25/25 EXP86；Lyn8,17 HP31/31 EXP22；红25。",
-    "原线ch19-main-1已在T9耗尽Rapier（A Rapier broke!）并Game Over；用户指示重开本章。",
-    "重开来源ch19_000_prep.sav（Restart），武器耐久/经验/回合重置。必须节约Rapier14耐久。",
-    "新截图shot-ch19-r2-1：screenshots/highlights/ch19/ch19_r2_t1.png；新检查点saves/states/ch19_r2_001_t1.sav。"
+    "Ch19重开线restart-01 T4：E6,19 Forest Lv8 HP22/23 EXP1；H6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24。",
+    "T1/T2全员Wait（turtle）；T3 E击杀red14(6,18 HP9)升Lv8，H6,18；EP H20、Lyn23→T4。",
+    "Rapier耐久被T2反击/T3击杀消耗数点（起始14），必须省用；旧线是在T9 EP耗尽破碎。",
+    "T4截图shot-ch19-r2-4：screenshots/highlights/ch19/ch19_r2_t4.png；T1-T4 r2存档齐。"
   ],
-  "recovery_point_sha256": "c6f4373c1c18565cdf832aac3b86bb2d4d125b333515420b05ce8e5f66c8d38f",
-  "enemy_scanned_count": 25,
-  "enemy_inferred_remaining": 25,
-  "enemy_hud_left_ocr": 25,
-  "enemy_count_note_zh": "Ch19重开T1内存红25（已扫描实际位置）。",
+  "recovery_point_sha256": "6440e1503098901972f2eae21c8edec402dc86bacab954d982809ad1d7c2f015",
+  "enemy_scanned_count": 24,
+  "enemy_inferred_remaining": 24,
+  "enemy_hud_left_ocr": 24,
+  "enemy_count_note_zh": "Ch19重开T4内存红24（已扫描实际位置）；T3击杀red14后25→24。",
   "recovery_timeline_id": "ch19-restart-01",
   "timeline_id": "ch19-restart-01",
   "green_allies": [],
