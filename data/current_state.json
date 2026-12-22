@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T19:55:01+08:00",
-  "observed_at": "2026-12-22T19:55:01+08:00",
+  "updated_at": "2026-12-22T19:56:34+08:00",
+  "observed_at": "2026-12-22T19:56:34+08:00",
   "mode": "playing",
-  "status_label": "🎉Ch18 The Dread Isle 通关！→ Ch19 The Dragon's Gate 准备画面（Pick units 3/3：Eliwood Lv7 EXP57 HP22/22、Hector Lv8 HP25/25、Lyn Lv17 HP31/31；目标 Seize throne）",
+  "status_label": "游玩中 · 第19章 The Dragon's Gate Turn1 起点（Eliwood6,19 Forest Lv7 HP22/22 EXP57；Hector6,17 HP25/25；Lyn8,17 HP31/31；红25；目标Seize throne）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 0,
-  "phase": "prep_screen",
+  "turn": 1,
+  "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "🎉Ch18 The Dread Isle 通关（T123）！T116满血22后南下：T116-T120 4,11→4,15→4,18→7,18→10,18→13,18；T121→13,19 Forest Wait，Boss Longbow（命中46%）miss，EXP22→23；T122 E→13,21 Rapier命中7（Boss19→12，EXP40）；EP Boss SteelSword命中16伤（E22→6），E反击Rapier7命中（Boss12→5，EXP57）；T123 E先手Rapier命中7 → Boss Uhai HP5→0！Boss对话“Well...done.”后章节结束；Eliwood升级Lv7（EXP57），三人存活。剧情后自动保存至槽1并进入Ch19 The Dragon's Gate准备画面：Pick units 3/3（Eliwood/Hector/Lyn）；Eliwood Lv7 HP22/22 EXP57（Rapier14/Mine1/Nosferatu20/Orion's Bolt1）、Hector Lv8 HP25/25 EXP86、Lyn Lv17 HP31/31 EXP22；目标Seize throne。",
-  "recovery_point": "saves/states/ch19_000_prep.sav",
-  "recovery_point_description": "Ch19 The Dragon's Gate 准备画面（Pick units 3/3：Eliwood/Hector/Lyn）。Eliwood Lv7 HP22/22 EXP57（Rapier14/Mine1/Nosferatu20/Orion's Bolt1）；Hector Lv8 HP25/25 EXP86；Lyn Lv17 HP31/31 EXP22；目标 Seize throne。",
-  "previous_stable_checkpoint": "saves/states/ch18_123_t123.sav",
+  "progress_zh": "Ch19 The Dragon's Gate Turn1（ch19_001_t1.sav）：Ch18通关后进入Ch19准备画面，选择不部署Merlinus，出战3/3（Eliwood/Hector/Lyn），按START→Fight开始。Turn1起点：Eliwood6,19 Forest Lv7 HP22/22 EXP57（Rapier14/Mine1/Nosferatu20/Orion's Bolt1）；Hector6,17 HP25/25 Lv8 EXP86；Lyn8,17 HP31/31 Lv17 EXP22；红25初始位置已读取（敌方BOSS/首领待侦察）。目标 Seize throne。",
+  "recovery_point": "saves/states/ch19_001_t1.sav",
+  "recovery_point_description": "Ch19 The Dragon's Gate Turn1起点：Eliwood6,19 Forest Lv7 HP22/22 EXP57；Hector6,17 HP25/25 Lv8 EXP86；Lyn8,17 HP31/31 Lv17 EXP22；红25（初始位置已扫描）。目标Seize throne。",
+  "previous_stable_checkpoint": "saves/states/ch19_000_prep.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -29,10 +29,10 @@
       "exp": 57,
       "pos": [
         6,
-        17
+        19
       ],
       "acted": false,
-      "status": "prep_selected"
+      "status": "full_hp"
     },
     {
       "character_id": "hector",
@@ -46,7 +46,7 @@
         17
       ],
       "acted": false,
-      "status": "prep_selected"
+      "status": "full_hp"
     },
     {
       "character_id": "lyn",
@@ -60,38 +60,163 @@
         17
       ],
       "acted": false,
-      "status": "prep_selected"
+      "status": "full_hp"
     }
   ],
   "enemies_remaining": 25,
   "enemy_boss": null,
-  "enemy_positions": [],
+  "enemy_positions": [
+    [
+      12,
+      2,
+      34
+    ],
+    [
+      10,
+      7,
+      31
+    ],
+    [
+      11,
+      12,
+      24
+    ],
+    [
+      1,
+      2,
+      22
+    ],
+    [
+      17,
+      14,
+      25
+    ],
+    [
+      1,
+      9,
+      22
+    ],
+    [
+      2,
+      18,
+      28
+    ],
+    [
+      16,
+      8,
+      24
+    ],
+    [
+      20,
+      2,
+      21
+    ],
+    [
+      0,
+      13,
+      23
+    ],
+    [
+      11,
+      8,
+      20
+    ],
+    [
+      11,
+      7,
+      20
+    ],
+    [
+      9,
+      7,
+      24
+    ],
+    [
+      9,
+      8,
+      25
+    ],
+    [
+      6,
+      15,
+      23
+    ],
+    [
+      2,
+      1,
+      26
+    ],
+    [
+      0,
+      3,
+      21
+    ],
+    [
+      13,
+      3,
+      20
+    ],
+    [
+      15,
+      16,
+      20
+    ],
+    [
+      18,
+      16,
+      19
+    ],
+    [
+      21,
+      1,
+      22
+    ],
+    [
+      4,
+      5,
+      19
+    ],
+    [
+      11,
+      3,
+      19
+    ],
+    [
+      17,
+      15,
+      24
+    ],
+    [
+      16,
+      15,
+      25
+    ]
+  ],
   "next_actions_zh": [
-    "🎉Ch18已通关！当前Ch19 The Dragon's Gate准备画面（ch19_000_prep.sav）：Pick units 3/3 = Eliwood(Lv7 HP22/22 EXP57；Rapier14/Mine1/Nosferatu20/Orion's Bolt1)、Hector(Lv8 HP25/25 EXP86)、Lyn(Lv17 HP31/31 EXP22)。",
-    "下一步：在准备画面确认/调整出战人选（当前E/H/Lyn 3/3），按START→Fight开始Ch19（目标Seize throne）；新章地图/敌人配置尚未侦察（内存红25）。",
-    "Ch19为Seize throne章节：需占领王座；注意新敌人/增援与Boss。",
-    "已保存ch19_000_prep.sav，以及Ch18通关前的ch18_123_t123.sav；新增Ch19准备截图shot-ch19-prep与Ch18通关截图shot-ch18-victory。"
+    "Ch19 The Dragon's Gate Turn1（ch19_001_t1.sav）：E6,19 Forest Lv7 HP22/22 EXP57；H6,17 HP25/25 Lv8 EXP86；Lyn8,17 HP31/31 Lv17 EXP22；红25。目标Seize throne。",
+    "第一步：侦察地图/敌军类型与Boss/王座位置，确认推进路线与需保护单位；利用Hector与Lyn（现已Lv17满血，有Longbow?无法装备仍待查）等。",
+    "本作Lv20可转职；Lyn Lv17接近转职但无转职道具；目前只能靠Eliwood Rapier/Mine等。",
+    "已保存ch19_001_t1.sav；新增T1截图shot-ch19-1。"
   ],
   "uncertainties": [
-    "Ch19刚进入准备画面，地图/敌人/增援尚未侦察（内存红25可能含预备数据）。"
+    "Ch19敌方兵种/Boss/王座位置尚未侦察；25名敌人初始位置已读取。",
+    "Hector/Lyn武器可用性待确认（Lyn的Longbow此前显示不可装备；Hector物品栏仅Wait）。"
   ],
   "evidence": {
-    "ch18_victory_screenshot": "screenshots/highlights/ch18/ch18_victory_save.png",
-    "ch18_victory_narration": "screenshots/highlights/ch18/ch18_victory_narration.png",
-    "ch19_prep_screenshot": "screenshots/highlights/ch19/ch19_prep.png",
-    "ch19_prep_save": "saves/states/ch19_000_prep.sav"
+    "ch19_t1_screenshot": "screenshots/highlights/ch19/ch19_t1.png",
+    "ch19_t1_save": "saves/states/ch19_001_t1.sav",
+    "ch18_victory_screenshot": "screenshots/highlights/ch18/ch18_victory_save.png"
   },
   "notes": [
-    "🎉Ch18 The Dread Isle 通关！T123 Eliwood以Rapier终结Boss Uhai（HP33→19→12→5→0），升级Lv7（EXP57），三人存活；Boss战后对话后进入通关存档/下一章。",
-    "Ch19 The Dragon's Gate 准备画面：Pick units 3/3 = Eliwood/Hector/Lyn；Eliwood Lv7 HP22/22 EXP57（Rapier14/Mine1/Nosferatu20/Orion's Bolt1）；Hector Lv8 HP25/25 EXP86；Lyn Lv17 HP31/31 EXP22；目标Seize throne。",
-    "Ch18关键：T121在13,19 Forest Longbow miss→Boss现身 EXP23；T122 Rapier命中7（Boss19→12，EXP40）；EP Boss SteelSword16（E22→6），E反击7（Boss12→5，EXP57）；T123 Rapier命中7终结Boss（HP5→0）。",
-    "Ch19截图shot-ch19-prep：screenshots/highlights/ch19/ch19_prep.png；Ch18通关截图shot-ch18-victory：screenshots/highlights/ch18/ch18_victory_save.png。"
+    "Ch19 The Dragon's Gate Turn1起点：E6,19 Forest Lv7 HP22/22 EXP57；H6,17 HP25/25 Lv8 EXP86；Lyn8,17 HP31/31 Lv17 EXP22；红25（初始位置已扫描）。目标Seize throne。",
+    "Ch19准备画面Pick units 3/3=Eliwood/Hector/Lyn；未部署Merlinus。",
+    "T1截图shot-ch19-1：screenshots/highlights/ch19/ch19_t1.png。"
   ],
-  "recovery_point_sha256": "980031b1a2a917ac894b5d4803f454d85bd5ed60b3f963d279ecacfca49882a3",
-  "enemy_scanned_count": null,
+  "recovery_point_sha256": "eb21fbf25733129329fbd31497894a71a725fe184fd62c1e466ccd167aac9abf",
+  "enemy_scanned_count": 25,
   "enemy_inferred_remaining": 25,
-  "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Ch19刚入准备画面，尚未侦察敌人位置；内存红25可能含预备/增援数据，仅作粗略推断。",
+  "enemy_hud_left_ocr": 25,
+  "enemy_count_note_zh": "Ch19 Turn1内存敌方25名（已扫描实际位置）；BOSS待识别。",
   "recovery_timeline_id": "ch19-main-1",
   "timeline_id": "ch19-main-1",
   "green_allies": [],
