@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T02:21:42+08:00",
+  "updated_at": "2026-12-23T02:34:23+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -800,10 +800,10 @@
       "label_zh": "第17章 海盗船 重打线 restart-01（16x重打0阵亡通关后接续；10人全活）",
       "status": "active",
       "started_at": "2026-12-23T00:34:22+08:00",
-      "latest_checkpoint": "saves/states/ch17_r2_007_t6.sav",
-      "latest_turn": 6,
-      "turns": 5,
-      "summary_zh": "Ch17重打线restart-01 T6：Survive 6/11；0阵亡；红10（Zoldam1,17 HP28；E1 11,6 HP19；E3 11,5 HP6；E4 10,5 HP20；E5 1,13 HP18；E6 9,5 HP2；E7 9,6 HP18；E8 5,10 HP18；E10 6,10 HP18；E13 8,7 HP19）。Hector11,4 HP2/26 Lv8 Longsword18；Oswin8,5 HP2/37 Lv18；Wil8,3 HP5；Rebecca11,3 HP17；Lyn8,4 HP24；Sain12,3，Kent12,2，Eli10,2，Lowen8,2，Merlinus9,1。T5多回载后0阵亡到T6；T6多次尝试失败回载，现完善T6防守方案。"
+      "latest_checkpoint": "saves/states/ch17_r2_008_t7.sav",
+      "latest_turn": 7,
+      "turns": 6,
+      "summary_zh": "Ch17重打线restart-01 T7：Survive 7/11；0阵亡；红8（Zoldam1,17 HP28；E1 11,4 HP19；E4 9,5 HP20；E5 1,13 HP18；E7 10,5 HP18；E8 7,7 HP18；E10 8,8 HP18；E13 9,6 HP19）。T6以Sain救Rebecca、Lowen11,3肉盾、Eliwood救Wil、Lyn给Oswin药、Hector退11,1，0阵亡过EP→T7。T7：Eliwood8,2 HP19背Wil5；Lowen11,3 HP31；Hector11,1 HP2 Lv8 Longsword18；Oswin8,5 HP8/37 Lv18；Lyn8,4 HP24；Sain12,3 HP12背Rebecca；Kent12,2 HP22；Merlinus9,1 HP19。"
     }
   ]
 }

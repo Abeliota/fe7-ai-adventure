@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-23T02:21:42+08:00",
-  "observed_at": "2026-12-23T02:21:42+08:00",
+  "updated_at": "2026-12-23T02:34:23+08:00",
+  "observed_at": "2026-12-23T02:34:23+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第17章 海盗船 重打线restart-01 Turn6（Survive 6/11；0阵亡；Hector11,4 HP2/26 Lv8 Longsword18；Oswin8,5 HP2/37 Lv18；Wil8,3 HP5；红10）",
+  "status_label": "游玩中 · 第17章 海盗船 重打线restart-01 Turn7（Survive 7/11；0阵亡；红8；Hector2/26；Oswin8/37；Sain12/23；Wil5；Lowen11,3肉盾；Eliwood8,2背Wil；Sain背Rebecca）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch17",
   "chapter_title_zh": "第17章 海盗船（重打线）",
   "story": "艾利乌德篇",
-  "turn": 6,
+  "turn": 7,
   "phase": "player_phase_start",
   "objective_zh": "Survive 11回合（或击败Zoldam；Eliwood/Hector/Lyn任一死亡即失败）",
-  "progress_zh": "★重大进展★ 16x重打线restart-01（用户Round140新规：永久阵亡>2即读档重开）已完成：T1→T9零阵亡通关！回载ch16x_002_t1_map.sav后，全队按攻略走北侧/上方路线：T1全队北移（仅Rebecca HP17→7）；T2 Hector对Rebecca使用Rescue并全程携带（Rebecca HP7保命）；T3 Lowen19,2→19,0；T4 Hector Wolf Beil攻击red7→EP反击击杀；T5 Lowen→15,0、Eli→16,7、Sain→18,7、Kent→17,7；T6 Lowen→7,0，Hector反击杀red10并升Lv7（HP13→最终HP25全满）；T7 Lowen改走5,2（先试6,4，T8 HP7被围判断无法生还后回载T7改线）；T8 Lowen→2,4；T9 Lowen2,4→3,8，菜单出现Talk→选Talk与Fargus对话→Fargus守诺给众人免费载去Valor→Save菜单选Ch.16x保存→Ch17开场剧情。最终存活10人：Eliwood Lv2 HP19/19 EXP25；Lowen Lv12 HP31/31 EXP10；Rebecca Lv2 HP17/17 EXP81；Hector Lv7 HP25/25 EXP5；Oswin Lv16 HP35/35 EXP32；Lyn Lv10 HP24/24 EXP62；Sain Lv8 HP23/23 EXP66；Kent Lv6 HP22/22 EXP40；Wil Lv5 HP23/23 EXP32；Merlinus Lv6 HP19/19。阵亡：0！原旧16x线阵亡的Lowen/Kent/Wil/Sain/Rebecca全部救回，且全员进入Ch17时HP全满。Ch16主线遗留永久损失6人：Dorcas/Matthew/Marcus/Bartre/Serra/Guy。 【Ch17 T1】16x重打0阵亡通关后，Ch17开场对话→Preparations（Pick Units 9/9；Deploy Merlinus=Yes）→START Fight→Turn1地图：目标Survive 11回合（Turn1/11）。我方10人全HP满：Eli9,3 HP19；Lowen8,2 HP31；Rebecca11,2 HP17；Hector7,3 HP25 Lv7；Oswin8,3 HP35；Lyn10,3 HP24；Sain12,3 HP23；Kent11,4 HP22；Wil8,5 HP23；Merlinus9,1 HP19 Lv6。红18（Zoldam1,17 HP28 Lv18；red1 0,17 HP19；red5 1,13 HP18；red6 7,10 HP17；red7 0,10 HP18；red9 2,12 HP19；red15 2,18 HP19；red17 5,11 HP19；右路red2 18,9 HP22；red3 17,13 HP22；red4 18,11 HP20；red8 17,8 HP22；red10 18,4 HP23；red11 12,10 HP24；red12 17,10 HP22；red13 9,12 HP19；red14 10,12 HP22；red16 15,6 HP22）。旧Ch17成功线经验：需守两处楼梯/通道（约11,4与8,5），Eliwood/Hector/Oswin/Lyn在旧线4人苦撑11回合（旧线Oswin T6阵亡）；现在我们多Lowen/Rebecca/Sain/Kent/Wil共9角色+Merlinus，HP全满，可轮换堵口/远程输出，务必保三主角且0/≤2阵亡。 【Ch17 T1→T2】T1布防成功：Kent11,4→12,2；Wil8,5→8,4；Oswin8,3→8,5（左楼梯）；Hector7,3→11,4（右楼梯）；Rebecca11,2→11,3；Eliwood9,3→10,2；Lyn留10,3；Lowen/Sain原地Wait。EP：Hector在11,4与黑牙Iron sword交战（HP25→23，EXP6）；Wil8,4被Ironbow射HP23→15（EXP67）；红6被击杀（红18→17）；其余人无伤；0阵亡→T2：Eli10,2 HP19；Lowen8,2 HP31；Rebecca11,3 HP17；Hector11,4 HP23/25 EXP6；Oswin8,5 HP35；Lyn10,3 HP24；Sain12,3 HP23；Kent12,2 HP22；Wil8,4 HP15/23 EXP67；Merlinus9,1 HP19。红17：Zoldam1,17 HP28；red1 2,14 HP19；red2 16,6 HP22；red3 15,10 HP22；red4 17,7 HP20；red5 1,13 HP18；red7 5,10 HP18；red8 14,6 HP22；red9 6,11 HP19；red10 17,6 HP23；red11 11,6 HP24；red12 12,10 HP22；red13 7,9 HP19；red14 12,9 HP22；red15 2,13 HP19；red16 11,5 HP22；red17 7,8 HP19。 【Ch17 T2→T5】T3：Wil8,4→8,3（HP5保命）；Oswin8,5 Ironlance杀E11(8,6 HP7 Iron sword)EXP67；Hector11,4 Wolf Beil杀E8(11,5 HP22 Iron sword)→Lv8（HP上限26，Wolf Beil2，EXP93）；其余Wait；EP：Oswin/ Wil受伤但0阵亡→T4（Oswin31/35；Hector19/25；Wil5/24；红15）。T4首次尝试：Oswin杀E12(9,5 HP4 Steel sword)→升Lv17（HP36/当前31）；Lyn10,3→9,5 Mani Katti杀E3(10,5 HP22 Lancereaver)得Purewater EXP90；Rebecca射E2→HP16；Hector打E2→HP3（Lv8 HP26/当前18，Wolf Beil1）；EP中Lyn在9,5被Steelbow/Flux围杀HP0阵亡→GAME OVER（Lyn死亡）。★立即回载T4起点ch17_r2_005_t4.sav重做：Lyn改10,3→8,4（旧线安全位）不攻击；Oswin再次杀E12升Lv17；Rebecca射E2→16（升Lv3 HP18）；Hector打E2→3；其余Wait；EP：Hector被Longsword/Steelbow等打但存活HP16/26；OswinHP31→21仍存活；Lyn8,4未受伤；0阵亡→T5（ch17_r2_006_t5.sav）：Eli10,2 HP19；Lowen8,2 HP31；Rebecca11,3 HP17/18 Lv3 EXP3；Hector11,4 HP16/26 Lv8 EXP5（Wolf Beil1）；Oswin8,5 HP21/36 Lv17 EXP44（Iron lance15）；Lyn8,4 HP24 EXP62；Sain12,3 HP23；Kent12,2 HP22；Wil8,3 HP5/24 Lv6 EXP4；Merlinus9,1 HP19。红15：Zoldam1,17 HP28；E1 9,7 HP19；E2 11,5 HP3；E3 9,5 HP6；E4 10,5 HP20；E5 1,13 HP18；E6 12,6 HP20；E7 9,6 HP18；E8 1,9 HP18；E9 10,6 HP19；E10 1,10 HP18；E13 8,7 HP19；E14 8,6 HP4；E15 7,7 HP19；E16 11,6 HP18。 【Ch17 T5→T6】T5最终线（多次回载T5）：Oswin8,5打E3 Lancereaver(HP6)未中(49%)，EXP45；Hector11,4用最后1次Wolf Beil击杀E2(11,5 HP3 Longsword)→武器损坏得Longsword(13,18)，HP16 EXP37；Wil留8,3、Sain留12,3、Rebecca/ Lyn/ E/ Lowen/ Kent均Wait。EP：Oswin被E3/E13/E7/E4等围攻HP20→2但未死并升Lv18(HP37，EXP28)；Hector被E1/E7 Flux等打HP16→2存活；0阵亡→T6（ch17_r2_007_t6.sav）。T6红10：Zoldam1,17 HP28；E1 11,6 HP19；E3 11,5 HP6；E4 10,5 HP20；E5 1,13 HP18；E6 9,5 HP2；E7 9,6 HP18；E8 5,10 HP18；E10 6,10 HP18；E13 8,7 HP19。★T5曾多次失败回载：①Wil→9,3杀E3后EP被Flux杀；②Sain→11,5占位被Flux集火杀；③T6首试Hector误退11,1+未救Rebecca/Wil致Rebecca/Hector/Wil阵亡→GAME OVER；④T6救走Wil/Rebecca但Hector11,1仍被E3 Lancereaver斩杀→GAME OVER。现停在T6起点，正尝试：Sain救Rebecca、Lowen移11,3挡路、Eliwood移8,2救Wil、Lyn给Oswin药回血、Hector退最北安全位。",
-  "recovery_point": "saves/states/ch17_r2_007_t6.sav",
-  "recovery_point_description": "Ch17 海盗船重打线restart-01 Turn6：Survive 6/11；0阵亡；红10（Zoldam1,17 HP28；E1 11,6 HP19；E3 11,5 HP6；E4 10,5 HP20；E5 1,13 HP18；E6 9,5 HP2；E7 9,6 HP18；E8 5,10 HP18；E10 6,10 HP18；E13 8,7 HP19）。Hector11,4 HP2/26 Lv8 Longsword18；Oswin8,5 HP2/37 Lv18 Iron lance10+Pure water3+Vulnerary3；Wil8,3 HP5；其余满/安全。",
-  "previous_stable_checkpoint": "saves/states/ch17_r2_006_t5.sav",
+  "progress_zh": "★重大进展★ 16x重打线restart-01（用户Round140新规：永久阵亡>2即读档重开）已完成：T1→T9零阵亡通关！回载ch16x_002_t1_map.sav后，全队按攻略走北侧/上方路线：T1全队北移（仅Rebecca HP17→7）；T2 Hector对Rebecca使用Rescue并全程携带（Rebecca HP7保命）；T3 Lowen19,2→19,0；T4 Hector Wolf Beil攻击red7→EP反击击杀；T5 Lowen→15,0、Eli→16,7、Sain→18,7、Kent→17,7；T6 Lowen→7,0，Hector反击杀red10并升Lv7（HP13→最终HP25全满）；T7 Lowen改走5,2（先试6,4，T8 HP7被围判断无法生还后回载T7改线）；T8 Lowen→2,4；T9 Lowen2,4→3,8，菜单出现Talk→选Talk与Fargus对话→Fargus守诺给众人免费载去Valor→Save菜单选Ch.16x保存→Ch17开场剧情。最终存活10人：Eliwood Lv2 HP19/19 EXP25；Lowen Lv12 HP31/31 EXP10；Rebecca Lv2 HP17/17 EXP81；Hector Lv7 HP25/25 EXP5；Oswin Lv16 HP35/35 EXP32；Lyn Lv10 HP24/24 EXP62；Sain Lv8 HP23/23 EXP66；Kent Lv6 HP22/22 EXP40；Wil Lv5 HP23/23 EXP32；Merlinus Lv6 HP19/19。阵亡：0！原旧16x线阵亡的Lowen/Kent/Wil/Sain/Rebecca全部救回，且全员进入Ch17时HP全满。Ch16主线遗留永久损失6人：Dorcas/Matthew/Marcus/Bartre/Serra/Guy。 【Ch17 T1】16x重打0阵亡通关后，Ch17开场对话→Preparations（Pick Units 9/9；Deploy Merlinus=Yes）→START Fight→Turn1地图：目标Survive 11回合（Turn1/11）。我方10人全HP满：Eli9,3 HP19；Lowen8,2 HP31；Rebecca11,2 HP17；Hector7,3 HP25 Lv7；Oswin8,3 HP35；Lyn10,3 HP24；Sain12,3 HP23；Kent11,4 HP22；Wil8,5 HP23；Merlinus9,1 HP19 Lv6。红18（Zoldam1,17 HP28 Lv18；red1 0,17 HP19；red5 1,13 HP18；red6 7,10 HP17；red7 0,10 HP18；red9 2,12 HP19；red15 2,18 HP19；red17 5,11 HP19；右路red2 18,9 HP22；red3 17,13 HP22；red4 18,11 HP20；red8 17,8 HP22；red10 18,4 HP23；red11 12,10 HP24；red12 17,10 HP22；red13 9,12 HP19；red14 10,12 HP22；red16 15,6 HP22）。旧Ch17成功线经验：需守两处楼梯/通道（约11,4与8,5），Eliwood/Hector/Oswin/Lyn在旧线4人苦撑11回合（旧线Oswin T6阵亡）；现在我们多Lowen/Rebecca/Sain/Kent/Wil共9角色+Merlinus，HP全满，可轮换堵口/远程输出，务必保三主角且0/≤2阵亡。 【Ch17 T1→T2】T1布防成功：Kent11,4→12,2；Wil8,5→8,4；Oswin8,3→8,5（左楼梯）；Hector7,3→11,4（右楼梯）；Rebecca11,2→11,3；Eliwood9,3→10,2；Lyn留10,3；Lowen/Sain原地Wait。EP：Hector在11,4与黑牙Iron sword交战（HP25→23，EXP6）；Wil8,4被Ironbow射HP23→15（EXP67）；红6被击杀（红18→17）；其余人无伤；0阵亡→T2：Eli10,2 HP19；Lowen8,2 HP31；Rebecca11,3 HP17；Hector11,4 HP23/25 EXP6；Oswin8,5 HP35；Lyn10,3 HP24；Sain12,3 HP23；Kent12,2 HP22；Wil8,4 HP15/23 EXP67；Merlinus9,1 HP19。红17：Zoldam1,17 HP28；red1 2,14 HP19；red2 16,6 HP22；red3 15,10 HP22；red4 17,7 HP20；red5 1,13 HP18；red7 5,10 HP18；red8 14,6 HP22；red9 6,11 HP19；red10 17,6 HP23；red11 11,6 HP24；red12 12,10 HP22；red13 7,9 HP19；red14 12,9 HP22；red15 2,13 HP19；red16 11,5 HP22；red17 7,8 HP19。 【Ch17 T2→T5】T3：Wil8,4→8,3（HP5保命）；Oswin8,5 Ironlance杀E11(8,6 HP7 Iron sword)EXP67；Hector11,4 Wolf Beil杀E8(11,5 HP22 Iron sword)→Lv8（HP上限26，Wolf Beil2，EXP93）；其余Wait；EP：Oswin/ Wil受伤但0阵亡→T4（Oswin31/35；Hector19/25；Wil5/24；红15）。T4首次尝试：Oswin杀E12(9,5 HP4 Steel sword)→升Lv17（HP36/当前31）；Lyn10,3→9,5 Mani Katti杀E3(10,5 HP22 Lancereaver)得Purewater EXP90；Rebecca射E2→HP16；Hector打E2→HP3（Lv8 HP26/当前18，Wolf Beil1）；EP中Lyn在9,5被Steelbow/Flux围杀HP0阵亡→GAME OVER（Lyn死亡）。★立即回载T4起点ch17_r2_005_t4.sav重做：Lyn改10,3→8,4（旧线安全位）不攻击；Oswin再次杀E12升Lv17；Rebecca射E2→16（升Lv3 HP18）；Hector打E2→3；其余Wait；EP：Hector被Longsword/Steelbow等打但存活HP16/26；OswinHP31→21仍存活；Lyn8,4未受伤；0阵亡→T5（ch17_r2_006_t5.sav）：Eli10,2 HP19；Lowen8,2 HP31；Rebecca11,3 HP17/18 Lv3 EXP3；Hector11,4 HP16/26 Lv8 EXP5（Wolf Beil1）；Oswin8,5 HP21/36 Lv17 EXP44（Iron lance15）；Lyn8,4 HP24 EXP62；Sain12,3 HP23；Kent12,2 HP22；Wil8,3 HP5/24 Lv6 EXP4；Merlinus9,1 HP19。红15：Zoldam1,17 HP28；E1 9,7 HP19；E2 11,5 HP3；E3 9,5 HP6；E4 10,5 HP20；E5 1,13 HP18；E6 12,6 HP20；E7 9,6 HP18；E8 1,9 HP18；E9 10,6 HP19；E10 1,10 HP18；E13 8,7 HP19；E14 8,6 HP4；E15 7,7 HP19；E16 11,6 HP18。 【Ch17 T5→T6】T5最终线（多次回载T5）：Oswin8,5打E3 Lancereaver(HP6)未中(49%)，EXP45；Hector11,4用最后1次Wolf Beil击杀E2(11,5 HP3 Longsword)→武器损坏得Longsword(13,18)，HP16 EXP37；Wil留8,3、Sain留12,3、Rebecca/ Lyn/ E/ Lowen/ Kent均Wait。EP：Oswin被E3/E13/E7/E4等围攻HP20→2但未死并升Lv18(HP37，EXP28)；Hector被E1/E7 Flux等打HP16→2存活；0阵亡→T6（ch17_r2_007_t6.sav）。T6红10：Zoldam1,17 HP28；E1 11,6 HP19；E3 11,5 HP6；E4 10,5 HP20；E5 1,13 HP18；E6 9,5 HP2；E7 9,6 HP18；E8 5,10 HP18；E10 6,10 HP18；E13 8,7 HP19。★T5曾多次失败回载：①Wil→9,3杀E3后EP被Flux杀；②Sain→11,5占位被Flux集火杀；③T6首试Hector误退11,1+未救Rebecca/Wil致Rebecca/Hector/Wil阵亡→GAME OVER；④T6救走Wil/Rebecca但Hector11,1仍被E3 Lancereaver斩杀→GAME OVER。现停在T6起点，正尝试：Sain救Rebecca、Lowen移11,3挡路、Eliwood移8,2救Wil、Lyn给Oswin药回血、Hector退最北安全位。 【Ch17 T6→T7】T6防守成功（0阵亡）：①Sain12,3 Rescue Rebecca11,3（Rebecca被背，tile11,3空出）；②Lowen8,2→9,2→9,3→10,3→11,3，占11,3当HP31无武器肉盾（挡E3/E1到Hector路线）；③Eliwood10,2→8,2，Rescue Wil8,3（背Wil，HP5）；④Lyn8,4→Trade→Oswin：Vulnerary给Oswin；Oswin Item→Vulnerary→Use：HP2→12（Vulnerary3→2）；⑤Hector11,4→11,1（退到安全位）；⑥Kent/Lyn等Wait。EP：E6(9,5 HP2 Iron sword)攻击Oswin→Oswin Iron lance反击杀（EXP+26→54，Iron lance10→8）；Sain被E1 Flux打HP23→12；Lyn被Steelbow打0伤害；Oswin被Flux等打HP12→8；Hector/Lowen/Eliwood等安全；0阵亡→T7，红10→8（E3/E6亡）。T7：Eliwood8,2 HP19背Wil5/24；Lowen11,3 HP31；Rebecca12,3 HP17/18（背）；Hector11,1 HP2/26 Lv8 Longsword18；Oswin8,5 HP8/37 Lv18 EXP54 Iron lance8、Vulnerary2、Pure water3；Lyn8,4 HP24 EXP63；Sain12,3 HP12/23 EXP67背Rebecca；Kent12,2 HP22；Wil8,3→8,2被Eliwood背，HP5；Merlinus9,1 HP19。红8：Zoldam1,17 HP28；E1 11,4 HP19；E4 9,5 HP20；E5 1,13 HP18；E7 10,5 HP18；E8 7,7 HP18；E10 8,8 HP18；E13 9,6 HP19。",
+  "recovery_point": "saves/states/ch17_r2_008_t7.sav",
+  "recovery_point_description": "Ch17 海盗船重打线restart-01 Turn7：Survive 7/11；0阵亡；红8（Zoldam1,17 HP28；E1 11,4 HP19；E4 9,5 HP20；E5 1,13 HP18；E7 10,5 HP18；E8 7,7 HP18；E10 8,8 HP18；E13 9,6 HP19）。Eliwood8,2 HP19背Wil5；Lowen11,3 HP31（无武器肉盾）；Hector11,1 HP2/26 Lv8 Longsword18；Oswin8,5 HP8/37 Lv18 Iron lance8+Vulnerary2+Pure water3；Lyn8,4 HP24 EXP63；Sain12,3 HP12/23背Rebecca17；Kent12,2 HP22；Merlinus9,1 HP19。",
+  "previous_stable_checkpoint": "saves/states/ch17_r2_007_t6.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,11 +28,11 @@
       "max_hp": 19,
       "exp": 25,
       "pos": [
-        10,
+        8,
         2
       ],
       "acted": false,
-      "status": "normal"
+      "status": "carrying_wil"
     },
     {
       "character_id": "lowen",
@@ -42,11 +42,11 @@
       "max_hp": 31,
       "exp": 10,
       "pos": [
-        8,
-        2
+        11,
+        3
       ],
       "acted": false,
-      "status": "unarmed_tank"
+      "status": "unarmed_blocker"
     },
     {
       "character_id": "rebecca",
@@ -56,11 +56,11 @@
       "max_hp": 18,
       "exp": 4,
       "pos": [
-        11,
+        12,
         3
       ],
       "acted": false,
-      "status": "archer"
+      "status": "carried_by_sain"
     },
     {
       "character_id": "hector",
@@ -71,7 +71,7 @@
       "exp": 41,
       "pos": [
         11,
-        4
+        1
       ],
       "acted": false,
       "status": "longsword18"
@@ -80,15 +80,15 @@
       "character_id": "oswin",
       "name_zh": "奥森",
       "level": 18,
-      "hp": 2,
+      "hp": 8,
       "max_hp": 37,
-      "exp": 28,
+      "exp": 54,
       "pos": [
         8,
         5
       ],
       "acted": false,
-      "status": "lv18_iron_lance10_purewater3_vuln3"
+      "status": "iron_lance8_vuln2_purewater3"
     },
     {
       "character_id": "lyn",
@@ -96,7 +96,7 @@
       "level": 10,
       "hp": 24,
       "max_hp": 24,
-      "exp": 62,
+      "exp": 63,
       "pos": [
         8,
         4
@@ -108,15 +108,15 @@
       "character_id": "sain",
       "name_zh": "赛因",
       "level": 8,
-      "hp": 23,
+      "hp": 12,
       "max_hp": 23,
-      "exp": 66,
+      "exp": 67,
       "pos": [
         12,
         3
       ],
       "acted": false,
-      "status": "normal"
+      "status": "carrying_rebecca"
     },
     {
       "character_id": "kent",
@@ -141,13 +141,13 @@
       "exp": 4,
       "pos": [
         8,
-        3
+        2
       ],
       "acted": false,
-      "status": "wounded"
+      "status": "carried_by_eliwood"
     }
   ],
-  "enemies_remaining": 10,
+  "enemies_remaining": 8,
   "enemy_boss": "Zoldam（Shaman Lv18 HP28，1,17；不移动；Normal掉落Guiding Ring）；Survive 11回合或击败他",
   "enemy_positions": [
     [
@@ -157,16 +157,11 @@
     ],
     [
       11,
-      6,
+      4,
       19
     ],
     [
-      11,
-      5,
-      6
-    ],
-    [
-      10,
+      9,
       5,
       20
     ],
@@ -176,46 +171,42 @@
       18
     ],
     [
-      9,
+      10,
       5,
-      2
-    ],
-    [
-      9,
-      6,
       18
     ],
     [
-      5,
-      10,
-      18
-    ],
-    [
-      6,
-      10,
+      7,
+      7,
       18
     ],
     [
       8,
-      7,
+      8,
+      18
+    ],
+    [
+      9,
+      6,
       19
     ]
   ],
   "next_actions_zh": [
-    "Ch17 T6（ch17_r2_007_t6.sav）：Survive 6/11；0阵亡；红10；Hector2/26、Oswin2/37、Wil5/24；Hector Wolf Beil已坏持Longsword18；Oswin Iron lance10 + Pure water3 + Vulnerary3；E3 11,5 HP6 Lancereaver、E4 10,5 HP20 Steelbow、E6 9,5 HP2、E7 9,6 HP18 Flux、E13 8,7 HP19 Flux、E1 11,6 HP19 Flux。",
-    "T6关键：不能让Hector留11,4/11,1/11,2被E3 Lancereaver或E1 Flux摸到；不能留Rebecca11,3被E3+E1夹杀；Wil5不能被E4 Steelbow射；Oswin2须用Vulnerary→12。",
-    "可行防守（待验证）：Sain Rescue Rebecca（Carry）→Rebecca离场→Lowen移到11,3当肉盾（HP31，吃E3/E1/E4）→Eliwood移8,2 Rescue Wil→Lyn Trade Vulnerary给Oswin→Oswin Use→12→Hector退11,1→Kent/E Wait→EP→T7。若Lowen无法到11,3/ Eliwood不能救Wil需调整。",
-    "之后：继续Survive到11（还剩T6-T10五个EP）；Turn7增援（左下大批Flux/弓）；Hector/Oswin每回合优先回血/保命；仍0阵亡，阵亡>2立即回载。"
+    "Ch17 T7（ch17_r2_008_t7.sav）：Survive 7/11；0阵亡；红8；Hector2/26、Oswin8/37、Sain12/23、Wil5；Turn7起左下增援可能出现（本回合开始暂未见，EP前注意）。",
+    "T7我方阵型：Eliwood8,2 HP19背Wil（carrying）；Lowen11,3 HP31无武器；Rebecca12,3 HP17被Sain背；Hector11,1 HP2 Longsword18；Oswin8,5 HP8（Iron lance8、Vulnerary2、Pure water3）；Lyn8,4 HP24；Sain12,3 HP12（Steel lance/ Iron sword，背Rebecca）；Kent12,2 HP22；Merlinus9,1。",
+    "建议先评估：Hector2/ Oswin8/ Sain12/ Wil5均需保护；可用Oswin的Vulnerary回血（他还有2个）；Sain也需治疗（Rebecca有Vulnerary3? Rebecca被背无法用，可让Sain Drop/换位或吃Sain自身无药）。",
+    "敌方8：Zoldam1,17 HP28；E1 Flux11,4 HP19；E4 Steelbow9,5 HP20；E5 1,13 HP18；E7 Flux10,5 HP18；E8 7,7 HP18；E10 8,8 HP18；E13 Flux9,6 HP19。可优先集火E1/E4/E7/E13等近战脆皮；保持堵口/救援。",
+    "继续Survive到11（还需T7-T10四个EP）；若左下增援涌来按旧经验退守；阵亡>2立即回载。"
   ],
   "uncertainties": [
-    "T6：Hector2/26、Oswin2/37、Wil5/24极危；E1/E7/E13 Flux、E4 Steelbow、E3 Lancereaver；需要靠Rescue/肉盾和药水过EP。",
-    "T6起多次试错失败（Rebecca/Hector/Wil/Sain等阵亡均回载）；当前0阵亡。"
+    "T7：Hector HP2、Oswin HP8、Sain HP12、Wil HP5；Turn7左下增援可能出现；需继续小心保命。",
+    "之前T6各种失败分支均已回载；当前记录线0阵亡。"
   ],
   "evidence": {
+    "ch17_t7_save": "saves/states/ch17_r2_008_t7.sav",
+    "ch17_t7_shot": "screenshots/highlights/ch17/ch17_r2_t7.png",
     "ch17_t6_save": "saves/states/ch17_r2_007_t6.sav",
-    "ch17_t6_shot": "screenshots/highlights/ch17/ch17_r2_t6.png",
-    "ch17_t5_save": "saves/states/ch17_r2_006_t5.sav",
-    "ch17_t4_save": "saves/states/ch17_r2_005_t4.sav"
+    "ch17_t5_save": "saves/states/ch17_r2_006_t5.sav"
   },
   "notes": [
     "★16x重打线restart-01 0阵亡通关（T1-T9）！最终Lowen2,4→3,8对Fargus选Talk；Fargus对话→Save Ch.16x→Ch17开场。",
@@ -226,12 +217,13 @@
     "Ch17 T1实际地图（ch17_r2_002_t1.sav）：Survive 1/11；10人全HP满；红18；Zoldam 1,17 HP28；旧成功线仅E/H/Oswin/Lyn苦撑11回合（Oswin旧线T6阵亡），本次有9角色+Merlinus。",
     "Ch17 T1→T2：0阵亡；Oswin8,5/Hector11,4守住两楼梯；Wil被打至15；红6死；红17；T2。",
     "Ch17 T2→T5：0阵亡；T4首次试Lyn9,5击杀后EP阵亡→回载T4重做，Lyn退8,4；Oswin Lv17 HP21、Hector Lv8 HP16、Wil HP5；红15；T5 Survive 5/11。",
-    "Ch17 T6起点：0阵亡；Hector2/Oswin2/Wil5；红10；T5多次回载后最终线。T6首试失败（Hector/Rebecca/Wil死）→回载；现记录的是T6起点存档，尚需打通T6 EP。"
+    "Ch17 T6起点：0阵亡；Hector2/Oswin2/Wil5；红10；T5多次回载后最终线。T6首试失败（Hector/Rebecca/Wil死）→回载；现记录的是T6起点存档，尚需打通T6 EP。",
+    "Ch17 T6→T7成功：Sain救Rebecca、Lowen移11,3肉盾、Eliwood救Wil、Lyn给Oswin药、Hector退11,1；0阵亡；红8；T7 Survive 7/11。"
   ],
-  "recovery_point_sha256": "4feee9cecfc5777172d2cf5aa0e34579b31fcce93a991dca0598b222decd65aa",
-  "enemy_scanned_count": 10,
-  "enemy_inferred_remaining": 10,
-  "enemy_hud_left_ocr": 10,
+  "recovery_point_sha256": "e7d4057bd3b91fb30a6e2c52ab3dd6d1ca73a7b15a6ac87e9edee11dfb04887f",
+  "enemy_scanned_count": 8,
+  "enemy_inferred_remaining": 8,
+  "enemy_hud_left_ocr": 8,
   "enemy_count_note_zh": "Ch17 T1：红18（槽0-17全读）。敌方增援：Turn7等共15名（旧线经验：T7从左下x9-11,y13-15出现）；其他增援待验证。",
   "recovery_timeline_id": "ch17-restart-01",
   "timeline_id": "ch17-restart-01",
