@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-22T21:11:41+08:00",
+  "updated_at": "2026-12-22T21:29:58+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -762,10 +762,10 @@
       "label_zh": "第19章 The Dragon's Gate（首次进入）",
       "status": "active",
       "started_at": "2026-12-22T19:55:01+08:00",
-      "latest_checkpoint": "saves/states/ch19_005_t5f.sav",
-      "latest_turn": 5,
-      "turns": 4,
-      "summary_zh": "Ch19 The Dragon's Gate T5f（turtle防守线）：Eliwood9,19 Lv8 HP22/23 EXP40；Hector6,18 HP17/25 EXP91；Lyn8,17 HP23/31 EXP32；红25含増援；目标Seize throne。"
+      "latest_checkpoint": "saves/states/ch19_008_t8.sav",
+      "latest_turn": 8,
+      "turns": 7,
+      "summary_zh": "Ch19 The Dragon's Gate T8：Eliwood8,19 Lv8 HP22/23 EXP92；Hector6,19 Forest HP16/25 EXP96；Lyn9,19 HP23/31 EXP48；红25（含Mend回复兵）；目标Seize throne。"
     }
   ]
 }

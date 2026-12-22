@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T21:11:41+08:00",
-  "observed_at": "2026-12-22T21:11:41+08:00",
+  "updated_at": "2026-12-22T21:29:58+08:00",
+  "observed_at": "2026-12-22T21:29:58+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第19章 The Dragon's Gate Turn5f（turtle防守线：Eliwood9,19 Lv8 HP22/23 EXP40；Hector6,18 HP17/25 EXP91；Lyn8,17 HP23/31 EXP32；红25含増援）",
+  "status_label": "游玩中 · 第19章 The Dragon's Gate Turn8（turtle线：Eliwood8,19 Lv8 HP22/23 EXP92；Hector6,19 Forest HP16/25 EXP96；Lyn9,19 HP23/31 EXP48；红25含Mend回复兵）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 5,
+  "turn": 8,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "Ch19 The Dragon's Gate 新防守线 T4c→T5f（正式恢复点 ch19_005_t5f.sav）：T4c起点E6,19 HP22/H6,18 HP20/Lyn8,17 HP23/红24。E从6,19绕行（7,19→7,20→9,20→9,19，共5步）到red10 Steelbow右侧并击杀（Rapier 17×2命中100无反击；EXP1→40）；H6,18原地Wait，Lyn8,17原地Wait。EP：Steel lance打Lyn（命中22%但Lyn剩23→?），Armorslayer打H（H20→17，EXP91）；Longbow/Silverbow多数miss；E未受伤HP22。敌方增援出现（red10 15,19 HP22、red14 17,19 HP25、red18 6,13 HP20、red19 6,12 HP19、red23 6,14 HP24、red4 6,15 HP25等）→红25。T5f起点：E9,19 Lv8 HP22/23 EXP40；H6,18 HP17/25 EXP91；Lyn8,17 HP23/31 EXP32；红25（red9 8,18 HP23、red7 6,17 HP24、red6 7,18 HP28、red13 7,17 HP25等近身；右侧red10 15,19 HP22、red14 17,19 HP25新增援）。",
-  "recovery_point": "saves/states/ch19_005_t5f.sav",
-  "recovery_point_description": "Ch19 The Dragon's Gate Turn5f：Eliwood9,19 Lv8 HP22/23 EXP40；Hector6,18 HP17/25 EXP91；Lyn8,17 HP23/31 EXP32；红25（含増援）。目标Seize throne。",
-  "previous_stable_checkpoint": "saves/states/ch19_004_t4c.sav",
+  "progress_zh": "Ch19 The Dragon's Gate T5f→T8（正式恢复点 ch19_008_t8.sav）：T5f全员原地Wait→EP：Steel lance/Armorslayer/Iron sword/Longbow/Silverbow均打Lyn/H，三人均存活（E9,19 HP22、H6,18 HP16、Lyn8,17 HP23）→T6。T6：E9,19→8,19攻击red9(Steel lance HP23；7×2命中81)，red9 HP→9；EP red9反击被E反击击杀（EXP40→82），H6,18→6,19 Forest，Lyn8,17→8,20；三人存活→T7。T7：E8,19攻击red18(Iron bow HP20；16伤命中100→HP4，EXP82→92)，Lyn8,20→9,19，H6,19 Forest原地；EP Armorslayer/Iron sword/Steelbow/Silverbow/Ironbow攻击Lyn/H，三人仍存活（E22、H16、Lyn23）→T8。T8起点：E8,19 Lv8 HP22/23 EXP92；H6,19 Forest HP16/25 EXP96；Lyn9,19 HP23/31 EXP48；红25（red4 9,18 HP25 Armorslayer?；red6 8,18 HP28 Silverbow；red7 9,20 HP24；red13 10,19 HP25；red23 7,19 HP24；red19 6,18 HP19；red18 5,18 HP20；右侧red10 14,19 HP22、red14 18,15 HP25；red9 20,10 HP17 携带Mend回复；Boss 12,2 HP34）。",
+  "recovery_point": "saves/states/ch19_008_t8.sav",
+  "recovery_point_description": "Ch19 The Dragon's Gate Turn8：Eliwood8,19 Lv8 HP22/23 EXP92；Hector6,19 Forest HP16/25 EXP96；Lyn9,19 HP23/31 EXP48；红25。目标Seize throne。",
+  "previous_stable_checkpoint": "saves/states/ch19_005_t5f.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -26,9 +26,9 @@
       "level": 8,
       "hp": 22,
       "max_hp": 23,
-      "exp": 40,
+      "exp": 92,
       "pos": [
-        9,
+        8,
         19
       ],
       "acted": false,
@@ -38,12 +38,12 @@
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 8,
-      "hp": 17,
+      "hp": 16,
       "max_hp": 25,
-      "exp": 91,
+      "exp": 96,
       "pos": [
         6,
-        18
+        19
       ],
       "acted": false,
       "status": "wounded"
@@ -54,10 +54,10 @@
       "level": 17,
       "hp": 23,
       "max_hp": 31,
-      "exp": 32,
+      "exp": 48,
       "pos": [
-        8,
-        17
+        9,
+        19
       ],
       "acted": false,
       "status": "wounded"
@@ -87,8 +87,8 @@
       22
     ],
     [
-      6,
-      15,
+      9,
+      18,
       25
     ],
     [
@@ -97,13 +97,13 @@
       22
     ],
     [
-      7,
+      8,
       18,
       28
     ],
     [
-      6,
-      17,
+      9,
+      20,
       24
     ],
     [
@@ -112,12 +112,12 @@
       21
     ],
     [
-      8,
-      18,
-      23
+      20,
+      10,
+      17
     ],
     [
-      15,
+      14,
       19,
       22
     ],
@@ -132,13 +132,13 @@
       24
     ],
     [
-      7,
-      17,
+      10,
+      19,
       25
     ],
     [
-      17,
-      19,
+      18,
+      15,
       25
     ],
     [
@@ -157,13 +157,13 @@
       20
     ],
     [
-      6,
-      13,
+      5,
+      18,
       20
     ],
     [
       6,
-      12,
+      18,
       19
     ],
     [
@@ -182,8 +182,8 @@
       19
     ],
     [
-      6,
-      14,
+      7,
+      19,
       24
     ],
     [
@@ -193,31 +193,33 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch19 T5f（正式恢复点 ch19_005_t5f.sav）：E9,19 Lv8 HP22/23 EXP40；H6,18 HP17/25 EXP91；Lyn8,17 HP23/31 EXP32；红25（含增援）；目标Seize throne。",
-    "T5f：E可绕过打人；Lyn8,17被red13 7,17/red9 8,18贴住但HP23；H17被red7 6,17/red6 7,18贴住。",
-    "已试探：E→8,20杀Steelbow→EP Lyn只剩12、被围；E→7,19杀Steelbow→EP Lyn死；E→9,19杀Steelbow→三人存活至T5f（当前正式线）。",
-    "接下来需在T5f处理近身敌人：可考虑Lyn→9,17？E从9,19向上攻击red9/red13；Hector可退/守。注意右侧增援red10/red14（弓/骑兵）逼近。"
+    "Ch19 T8（正式恢复点 ch19_008_t8.sav）：E8,19 Lv8 HP22/23 EXP92；H6,19 Forest HP16/25 EXP96；Lyn9,19 HP23/31 EXP48；红25；目标Seize throne。",
+    "T8三人再次被围：E邻red6 8,18(Silverbow)/red23 7,19；Lyn邻red4 9,18/red7 9,20/red13 10,19；H邻red19 6,18/red23 7,19。",
+    "可行方向：Lyn→8,20（仅邻red7）、H→5,19（仅邻red18）；E可攻击red23/red6/red4或Rescue Lyn。注意敌方有Mend回复兵（red9 20,10 HP17）。",
+    "T6/T7/T8存档均已保存；T5f-T8连续存活，进度从T5f推进到T8。"
   ],
   "uncertainties": [
-    "Lyn8,17 HP23被red13 7,17/red9 8,18贴住，仍有被集火风险；T5f操作需谨慎。",
-    "右侧新増援red10/red14等可能向E逼近。"
+    "T8三人仍被围，H16/Lyn23危险；E22可用。",
+    "敌方有Mend回复兵（red9 20,10 HP17），伤敌可能被回复。"
   ],
   "evidence": {
-    "ch19_t5f_screenshot": "screenshots/highlights/ch19/ch19_t5f.png",
-    "ch19_t5f_save": "saves/states/ch19_005_t5f.sav",
-    "ch19_t4c_save": "saves/states/ch19_004_t4c.sav"
+    "ch19_t8_screenshot": "screenshots/highlights/ch19/ch19_t8.png",
+    "ch19_t8_save": "saves/states/ch19_008_t8.sav",
+    "ch19_t7_save": "saves/states/ch19_007_t7.sav",
+    "ch19_t6_save": "saves/states/ch19_006_t6.sav",
+    "ch19_t5f_save": "saves/states/ch19_005_t5f.sav"
   },
   "notes": [
-    "Ch19 T5f（新正式恢复点）：E9,19 Lv8 HP22/23 EXP40；H6,18 HP17/25 EXP91；Lyn8,17 HP23/31 EXP32；红25（含増援）。",
-    "T4c→T5f：E绕至9,19杀red10 Steelbow（17×2命中100）；H/Lyn原地；EP H20→17，Lyn仍23（多次miss），E未伤；增援出现→红25。",
-    "T5f近身：red9 8,18 HP23、red7 6,17 HP24、red6 7,18 HP28、red13 7,17 HP25；右侧red10 15,19 HP22、red14 17,19 HP25、red18 6,13 HP20、red19 6,12 HP19、red23 6,14 HP24、red4 6,15 HP25。",
-    "T5f截图shot-ch19-5f：screenshots/highlights/ch19/ch19_t5f.png。"
+    "Ch19 T8（新恢复点）：E8,19 HP22/23 EXP92；H6,19 Forest HP16/25 EXP96；Lyn9,19 HP23/31 EXP48；红25。",
+    "T5f→T6：全员Wait；EP三人存活。T6：E8,19攻击red9→EP反击杀red9（EXP82）；H→6,19 Forest；Lyn→8,20。T7：E攻击red18(Iron bow)削至HP4（EXP92）；Lyn→9,19；H留6,19；EP三人存活→T8。",
+    "T8近身：red4 9,18 HP25；red6 8,18 HP28 Silverbow；red7 9,20 HP24；red13 10,19 HP25；red23 7,19 HP24；red19 6,18 HP19；red18 5,18 HP20；red9 20,10 HP17 Mend回复兵。",
+    "T8截图shot-ch19-8：screenshots/highlights/ch19/ch19_t8.png；T6/T7/T8 saves已存。"
   ],
-  "recovery_point_sha256": "5d01e9fb780b19bdf7ded7374cc8a4c0e8ccdaa9de6cb94f866643dfb5fad90b",
+  "recovery_point_sha256": "72470b3960c85c3a98a8e7d9e7a6b7a527893e4f7556ac993494d8a27b013880",
   "enemy_scanned_count": 25,
   "enemy_inferred_remaining": 25,
   "enemy_hud_left_ocr": 25,
-  "enemy_count_note_zh": "Ch19 T5f内存红25（已扫描实际位置）；T4c杀red10后增援补入→25。",
+  "enemy_count_note_zh": "Ch19 T8内存红25（已扫描实际位置）；T6/T7击杀后增援补入，维持25。",
   "recovery_timeline_id": "ch19-main-1",
   "timeline_id": "ch19-main-1",
   "green_allies": [],
