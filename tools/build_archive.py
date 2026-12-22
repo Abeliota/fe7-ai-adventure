@@ -222,6 +222,15 @@ def build_index():
     shots_html = "".join(
         f'<figure class="shot"><a href="{e(s["file"])}"><img src="{e(s["file"])}" alt="{e(s["caption_zh"][:80])}" loading="lazy"></a><figcaption>{e(s["caption_zh"])}</figcaption></figure>'
         for s in pinned)
+    cur_shots = [s for s in SHOTS if CUR_CH and s["chapter_id"] == CUR_CH["id"]]
+    cur_shots_html = "".join(
+        f'<figure class="shot"><a href="{e(s["file"])}"><img src="{e(s["file"])}" alt="{e(s["caption_zh"][:80])}" loading="lazy"></a><figcaption>{e(s["caption_zh"])}</figcaption></figure>'
+        for s in cur_shots[:4])
+    cur_shots_section = ""
+    if cur_shots_html:
+        cur_shots_section = f'''<section class="section"><div class="section-head"><div><div class="label">05B / CURRENT CHAPTER SHOTS</div><h2><em>05B</em>当前进行中 · {e(chapter_display(CUR_CH))} {e(CUR_CH["title_zh"])}截图</h2></div><a href="chapters/{e(CUR_CH["id"])}.html">当前章节档案 →</a></div>
+<div class="gallery">{cur_shots_html}</div></section>
+'''
     recent_ev_html = "".join(
         f'<div class="ev"><div class="when">{e(CH_BY[x["chapter_id"]]["title_zh"])} · {("第"+str(x["turn"])+"回合") if x.get("turn") else "回合未知"} · {e(event_type_label(x["type"]))}</div><div class="what">{e(x["title_zh"])}</div><p>{e(x["summary_zh"])}</p><div class="meta"><a href="{event_anchor(x)}">时间线：{e(x.get("timeline_id"))}</a></div></div>'
         for x in recent_events)
@@ -301,6 +310,7 @@ def build_index():
 
 <section class="section"><div class="section-head"><div><div class="label">05 / PINNED SHOTS</div><h2><em>05</em>钉在战术板上的{e("最近通关 · " + chapter_display(LATEST) if LATEST else "最近截图")}</h2></div><a href="gallery.html">画廊 →</a></div>
 <div class="gallery">{shots_html}</div></section>
+{cur_shots_section}
 
 <section class="section"><div class="section-head"><div><div class="label">06 / DATA HONESTY</div><h2><em>06</em>数据诚实声明</h2></div><a href="lab.html">观察室 →</a></div>
 <div class="grid g3">
