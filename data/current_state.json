@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T20:42:35+08:00",
-  "observed_at": "2026-12-22T20:42:35+08:00",
+  "updated_at": "2026-12-22T20:56:17+08:00",
+  "observed_at": "2026-12-22T20:56:17+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第19章 The Dragon's Gate Turn3（回档恢复点：Eliwood6,13 Lv8 HP14/23 EXP41；Hector5,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24；目标Seize throne）",
+  "status_label": "游玩中 · 第19章 The Dragon's Gate Turn4（turtle防守突破：Eliwood6,19 Lv8 HP22/23 EXP1；Hector6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 3,
+  "turn": 4,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "Ch19 The Dragon's Gate T1→T3来回探索（正式恢复点 ch19_003_t3b.sav）：T1 E6,19→6,16击杀Iron lance兵（Rapier 7×2命中100；敌miss反击；EXP57→67）；EP red14攻击E，E反击两次击杀→升Lv8（HP23+1、Def9+1、Luck10+1），Longbow打Lyn miss（EXP23）；T2 E6,16→6,13攻击Iron sword兵（13伤命中100，敌miss反击；EXP39）；H5,15原地；Lyn原地；EP Steel lance打H（H25→20，EXP87）；Longbow/Steelbow打E均miss（EXP→41）；Iron sword兵被E反击击杀；红25→24。T3b起点：E6,13 Lv8 HP14/23 EXP41；H5,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24（red9 4,15；red2 8,14；red10 7,12；red7 7,10等）。注：T4曾以E→7,11击杀Steelbow（16×2命中100）到达，但EP后E HP4/H HP11；T4再击杀HP2 Iron lance→Lv9，或Hector Rescue Eliwood，均被Cameron等击杀Game Over→回载T3b重试。",
-  "recovery_point": "saves/states/ch19_003_t3b.sav",
-  "recovery_point_description": "Ch19 The Dragon's Gate Turn3另一路线（正式恢复点）：Eliwood6,13 Lv8 HP14/23 EXP41；Hector5,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24。目标Seize throne。",
-  "previous_stable_checkpoint": "saves/states/ch19_002_t2b.sav",
+  "progress_zh": "Ch19 The Dragon's Gate 新防守线 T1→T4c（正式恢复点 ch19_004_t4c.sav）：从ch19_001_t1重新来，采用turtle：T1全员原地Wait（E6,19 Forest/H6,17/Lyn8,17）；EP red14打H（H25→23）、Longbow打Lyn miss。T2c全员原地Wait；EP E被Iron lance打但仍HP22（E反击得EXP57→68）、H被Iron sword/Steelbow打至20、Longbow打Lyn miss、Silverbow打E miss；红25。T3c E6,19击杀相邻red14（6,18 HP9，Rapier 7×2命中100，敌反击54%未命中）→升Lv8（HP23+1、Str7+1、Luck10+1、Def9+1，EXP→1），红25→24；H6,17→6,18挡在E上方；Lyn原地。EP：Steel lance打H（H仍20，EXP→90），Iron sword/Longbow/Silverbow/Steelbow打Lyn（Lyn31→23，EXP→28），E未受伤→HP22满状态进入T4c。T4c起点：E6,19 Lv8 HP22/23 EXP1；H6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24（red9 6,17 HP23；red6 7,18 HP28；red13 7,17 HP25；red10 8,19 HP20；red2 8,15 HP24；red7 5,15 HP24；Cameron red1 10,7 HP31；Boss red0 12,2 HP34）。",
+  "recovery_point": "saves/states/ch19_004_t4c.sav",
+  "recovery_point_description": "Ch19 The Dragon's Gate Turn4（turtle防守线重大突破）：Eliwood6,19 Forest Lv8 HP22/23 EXP1；Hector6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24。目标Seize throne。",
+  "previous_stable_checkpoint": "saves/states/ch19_003_t3c.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,15 +24,15 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 8,
-      "hp": 14,
+      "hp": 22,
       "max_hp": 23,
-      "exp": 41,
+      "exp": 1,
       "pos": [
         6,
-        13
+        19
       ],
       "acted": false,
-      "status": "wounded"
+      "status": "near_full_hp"
     },
     {
       "character_id": "hector",
@@ -40,10 +40,10 @@
       "level": 8,
       "hp": 20,
       "max_hp": 25,
-      "exp": 87,
+      "exp": 90,
       "pos": [
-        5,
-        15
+        6,
+        18
       ],
       "acted": false,
       "status": "wounded"
@@ -52,15 +52,15 @@
       "character_id": "lyn",
       "name_zh": "琳",
       "level": 17,
-      "hp": 31,
+      "hp": 23,
       "max_hp": 31,
-      "exp": 23,
+      "exp": 28,
       "pos": [
         8,
         17
       ],
       "acted": false,
-      "status": "full_hp"
+      "status": "wounded"
     }
   ],
   "enemies_remaining": 24,
@@ -78,7 +78,7 @@
     ],
     [
       8,
-      14,
+      15,
       24
     ],
     [
@@ -87,8 +87,8 @@
       22
     ],
     [
-      12,
       7,
+      9,
       25
     ],
     [
@@ -97,13 +97,13 @@
       22
     ],
     [
-      5,
-      19,
+      7,
+      18,
       28
     ],
     [
-      7,
-      10,
+      5,
+      15,
       24
     ],
     [
@@ -112,13 +112,13 @@
       21
     ],
     [
-      4,
-      15,
+      6,
+      17,
       23
     ],
     [
-      7,
-      12,
+      8,
+      19,
       20
     ],
     [
@@ -132,9 +132,9 @@
       24
     ],
     [
-      6,
-      1,
-      26
+      7,
+      17,
+      25
     ],
     [
       2,
@@ -152,13 +152,13 @@
       20
     ],
     [
-      14,
+      9,
       9,
       20
     ],
     [
-      13,
       9,
+      8,
       19
     ],
     [
@@ -177,8 +177,8 @@
       19
     ],
     [
-      13,
-      7,
+      8,
+      9,
       24
     ],
     [
@@ -188,29 +188,32 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch19 T3b（正式恢复点 ch19_003_t3b.sav）：Eliwood6,13 Lv8 HP14/23 EXP41；Hector5,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24；目标Seize throne。",
-    "已知：T3 E→7,11击杀Steelbow（16×2命中100）→EP后E HP4/H HP11，T4仍难逃围攻（E杀HP2敌升Lv9后，H被Cameron Halberd杀→Game Over）；E→6,17后撤路线会被Steel lance+Silverbow集火致死。",
-    "T3b优势：H在5,15 HP20（比旧T3的H6,15 HP20多一条路线），需寻找新的T3走法：例如不深入7,11，利用H/Lyn站位/救援/让敌分散；或考虑更早T2/T1重打以保留HP。",
-    "已保存ch19_003_t3b（及T2b）；新增T3b截图shot-ch19-3b。"
+    "Ch19 T4c（新正式恢复点 ch19_004_t4c.sav）：E6,19 Forest Lv8 HP22/23 EXP1；H6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24；目标Seize throne。",
+    "E终于有HP22且Lv8 Str7，能打能扛；继续利用森林+窄道防守反击，逐個击破近身敌人（H周围red9 6,17 HP23、red6 7,18 HP28、red13 7,17 HP25等；E可打red6/red10等，视可达）。",
+    "注意Lyn HP23，H HP20；优先杀能打E的Steelbow red10(8,19 HP20)与近身威胁。",
+    "保留ch19_003_t3c/ch19_002_t2c；已保存ch19_004_t4c与截图shot-ch19-4c。"
   ],
   "uncertainties": [
-    "Eliwood/Hector HP仍低；T3b多条路线失败，仍需新思路（可能需更早T1/T2重打优化或完全避战路线）。"
+    "T4c敌方围在H/Lyn身边，E可行动但可达攻击格有限；需确认可达格与预测。",
+    "T4c红24中Cameron仍未动；继续谨慎避免被群集火。"
   ],
   "evidence": {
-    "ch19_t3b_screenshot": "screenshots/highlights/ch19/ch19_t3b.png",
-    "ch19_t3b_save": "saves/states/ch19_003_t3b.sav",
-    "ch19_t1_screenshot": "screenshots/highlights/ch19/ch19_t1.png"
+    "ch19_t4c_screenshot": "screenshots/highlights/ch19/ch19_t4c.png",
+    "ch19_t4c_save": "saves/states/ch19_004_t4c.sav",
+    "ch19_t3c_screenshot": "screenshots/observations/ch19_t3c.png",
+    "ch19_t2c_save": "saves/states/ch19_002_t2c.sav"
   },
   "notes": [
-    "Ch19 T3b（正式恢复点）：E6,13 Lv8 HP14/23 EXP41；H5,15 HP20/25 EXP87；Lyn8,17 HP31/31 EXP23；红24。",
-    "Round131另路尝试：E6,12杀Steelbow后EP被Cameron/群敌击杀（E曾升Lv9后被Silverbow杀）；T4击杀HP2敌/Rescue均Game Over；实验档已清理。",
-    "确认：Prep Pick Units上限3/3，仅E/H/Lyn；部署Merlinus也无法地图操作/Supply；无回复药。保留T3b。"
+    "Ch19 T4c（turtle防守线恢复点）：E6,19 Forest Lv8 HP22/23 EXP1；H6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24。",
+    "路径：T1全员Wait→T2c全员Wait→T3c E6,19杀red14(6,18 HP9)升Lv8→H6,18→EP→T4c。",
+    "T4c敌人近身：red9 6,17 HP23；red6 7,18 HP28；red13 7,17 HP25；red10 8,19 HP20 Steelbow；red2 8,15 HP24；red7 5,15 HP24；Cameron 10,7 HP31；Boss 12,2 HP34。",
+    "T3c截图/存档：ch19_003_t3c.sav；T4c截图shot-ch19-4c：screenshots/highlights/ch19/ch19_t4c.png。"
   ],
-  "recovery_point_sha256": "e4f7abac23e3042b10d442ba0abfdfaf956e60e6591c9f3fe8cc6b2003a1f785",
+  "recovery_point_sha256": "2a991dd0cbc5ce534b2810b54aa8099821051a8783b33c29cbf7ca0ec96584b2",
   "enemy_scanned_count": 24,
   "enemy_inferred_remaining": 24,
   "enemy_hud_left_ocr": 24,
-  "enemy_count_note_zh": "Ch19 T3b内存红24（已扫描实际位置）；较T1红25少1。",
+  "enemy_count_note_zh": "Ch19 T4c内存红24（已扫描实际位置）；T3c击杀red14后25→24。",
   "recovery_timeline_id": "ch19-main-1",
   "timeline_id": "ch19-main-1",
   "green_allies": [],
