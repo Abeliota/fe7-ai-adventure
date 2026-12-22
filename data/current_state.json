@@ -1,69 +1,83 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T10:19:51+08:00",
-  "observed_at": "2026-12-22T10:10:46+08:00",
+  "updated_at": "2026-12-22T10:45:55+08:00",
+  "observed_at": "2026-12-22T10:45:55+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第17章 Pirate Ship Last Turn中段（Eliwood8,4 HP16已用Vulnerary；Lyn8,3 HP5已等；Hector12,3 HP8未动；红14）",
+  "status_label": "🎉 Ch17 Pirate Ship 通关！→ Ch18 The Dread Isle 开场（Eliwood Lv3 HP20；Hector Lv8 HP25；Lyn Lv12 HP26；Oswin Lv18 HP37；Merlinus Lv6 HP19）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "行踪不明（暂译）",
   "story": "艾利乌德篇",
-  "turn": 11,
-  "phase": "player_phase_mid",
+  "turn": 1,
+  "phase": "chapter_intro",
   "objective_zh": "Seize throne（压制王座）",
-  "progress_zh": "Ch17 Last Turn中段ch17_024_t11c：Eliwood8,4 HP16/19 EXP79已动（已用Vulnerary，从6+10）；Lyn8,3 HP5/26 EXP50已等（Trade给Eliwood Vulnerary）；Hector12,3 HP8/25 EXP58未动；Oswin死；Merlinus9,1 HP18；红14（0 1,17 28；1 8,5 14；2 9,5 21；3 9,12 21；4 17,6 21；5 1,13 19；6 10,5 18；7 8,6 19；8 8,12 20；9 9,3 18；10 16,6 19；11 4,6 17；12 15,6 17；13 14,6 18）。",
-  "recovery_point": "saves/states/ch17_024_t11c.sav",
+  "progress_zh": "🎉Ch17 Pirate Ship已通关（Survive Turn11/11）！Ch18 The Dread Isle开场。存活：Eliwood Lv3 HP20/20 EXP1；Hector Lv8 HP25/25 EXP60；Lyn Lv12 HP26/26 EXP77；Oswin Lv18 HP37/37 EXP81（回来了）；Merlinus Lv6 HP19/19。已在游戏存档界面保存 Ch.17:Pirate Ship（PLAYTIME 62:46.15）。",
+  "recovery_point": "saves/states/ch18_000_intro.sav",
   "recovery_point_description": "16x The Port of Badon Turn1 ch16x_002_t1_map：蓝10 active（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14；目标ReachFargus",
-  "previous_stable_checkpoint": "saves/states/ch17_022_t11.sav",
+  "previous_stable_checkpoint": "saves/states/ch17_025_t11d.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
     {
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
-      "level": 2,
-      "hp": 16,
-      "max_hp": 19,
-      "exp": 79,
+      "level": 3,
+      "hp": 20,
+      "max_hp": 20,
+      "exp": 1,
       "pos": [
-        8,
-        4
+        0,
+        0
       ],
-      "acted": true,
-      "status": "healthy"
+      "acted": false,
+      "status": "ok"
     },
     {
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 8,
-      "hp": 8,
+      "hp": 25,
       "max_hp": 25,
-      "exp": 58,
+      "exp": 60,
       "pos": [
-        12,
-        3
+        0,
+        0
       ],
       "acted": false,
-      "status": "critical"
+      "status": "ok"
     },
     {
       "character_id": "lyn",
       "name_zh": "琳",
       "level": 12,
-      "hp": 5,
+      "hp": 26,
       "max_hp": 26,
-      "exp": 50,
+      "exp": 77,
       "pos": [
-        8,
-        3
+        0,
+        0
       ],
-      "acted": true,
-      "status": "critical"
+      "acted": false,
+      "status": "ok"
+    },
+    {
+      "character_id": "oswin",
+      "name_zh": "奥斯温",
+      "level": 18,
+      "hp": 37,
+      "max_hp": 37,
+      "exp": 81,
+      "pos": [
+        0,
+        0
+      ],
+      "acted": false,
+      "status": "ok"
     }
   ],
-  "enemies_remaining": 14,
+  "enemies_remaining": 0,
   "enemy_boss": {
     "name": "Bernard",
     "class": "General",
@@ -74,83 +88,12 @@
     ],
     "hp": 29
   },
-  "enemy_positions": [
-    [
-      1,
-      17,
-      28
-    ],
-    [
-      8,
-      5,
-      14
-    ],
-    [
-      9,
-      5,
-      21
-    ],
-    [
-      9,
-      12,
-      21
-    ],
-    [
-      17,
-      6,
-      21
-    ],
-    [
-      1,
-      13,
-      19
-    ],
-    [
-      10,
-      5,
-      18
-    ],
-    [
-      8,
-      6,
-      19
-    ],
-    [
-      8,
-      12,
-      20
-    ],
-    [
-      9,
-      3,
-      18
-    ],
-    [
-      16,
-      6,
-      19
-    ],
-    [
-      4,
-      6,
-      17
-    ],
-    [
-      15,
-      6,
-      17
-    ],
-    [
-      14,
-      6,
-      18
-    ]
-  ],
+  "enemy_positions": [],
   "next_actions_zh": [
-    "Ch17 Last Turn中段ch17_024_t11c（只差最后EP！红14含red9活）：Eliwood8,4 HP16已动；Lyn8,3 HP5已等；Hector12,3 HP8未动。",
-    "已试t11c：H11,3/H11,4均→E被Iron sword+Steel lance杀；E→11,2 heal→H到不了8,4→Lyn被杀。",
-    "下轮可试：从t11改顺序，如E→10,1+Trade Vuln?/或T10提前给E Vulnerary，使T11既有E16又能让Lyn杀red9；或H其他落点（10,3/10,2/11,2?）。",
-    "尚未commit本轮研究（即将commit）。"
+    "🎉Ch17通关→Ch18 The Dread Isle开场对话（当前在Ch18 intro对话中；savestate ch18_000_intro.sav）。",
+    "按A看完Ch18剧情→进入Ch18地图/准备界面；记录Ch18起始存档与敌人。",
+    "Ch18队伍满血：Eliwood Lv3 HP20；Hector Lv8 HP25；Lyn Lv12 HP26；Oswin Lv18 HP37；Merlinus Lv6 HP19。",
+    "已通过游戏内存档界面保存Ch.17；可从ch18_000_intro.sav继续。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -163,13 +106,12 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch17 Last Turn中段ch17_024_t11c：Eliwood8,4 HP16已动（Vulnerary）；Lyn8,3 HP5已等；Hector12,3 HP8未动；红14（red9 9,3仍活）。",
-    "t11c：H11,3/H11,4→E8,4 HP16仍被Iron sword群+Steel lance杀；E→11,2用Vulnerary→red9挡路H无法到8,4→H11,3→Lyn被Slim sword杀。",
-    "t11b（red9死）H8,4可到、可扛物理，但E仅6HP。"
+    "🎉Ch17 Pirate Ship通关！Ch18 The Dread Isle开场。Eliwood Lv3 HP20；Hector Lv8 HP25；Lyn Lv12 HP26；Oswin复活 Lv18 HP37；Merlinus Lv6 HP19。",
+    "通关关键：T10 Lyn→8,3 Trade Vulnerary给E；E用Vulnerary HP9→19；T11 Hector→10,2；E8,4/H10,2/L8,3分别扛住最后EP。"
   ],
-  "recovery_point_sha256": "a97e81c0b63bbfdd807ded5e14a1c5ac8a2af0edf9f93b662c88b6bff81df4bd",
-  "enemy_scanned_count": 14,
-  "enemy_inferred_remaining": 14,
+  "recovery_point_sha256": "d05d44057b5f758e7ea21be920c6cb5a7e63580bc2c62817df9d326ada1048e9",
+  "enemy_scanned_count": 0,
+  "enemy_inferred_remaining": 0,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "restart-12 Turn1起点红25：Boss14,1 HP29；red1 2,11 HP22；red2 1,20 HP23；red3 3,2 HP20；red4 0,6 HP23；red5 11,21 HP19；red6 0,5 HP21；red7 14,14 HP22；red8 8,2 HP18；red9 15,15 HP21；red10 1,23 HP16；red11 3,15 HP21；red12 4,14 HP20；red13 5,21 HP19；red14 13,2 HP20；red15 15,2 HP19；red16 14,4 HP19；red17 10,22 HP22；red18 12,22 HP22；red19 7,1 HP23；red20 9,1 HP22；red21 1,5 HP19；red22 1,6 HP22；red23 8,1 HP22；red24 16,8 HP25。",
   "recovery_timeline_id": "ch16-restart-12",
@@ -221,5 +163,5 @@
     "guy",
     "matthew"
   ],
-  "fallback_checkpoint": "saves/states/ch17_015_t6.sav"
+  "fallback_checkpoint": "saves/states/ch17_021_t10.sav"
 }
