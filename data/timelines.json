@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T02:42:24+08:00",
+  "updated_at": "2026-12-23T02:54:17+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -800,10 +800,10 @@
       "label_zh": "第17章 海盗船 重打线 restart-01（16x重打0阵亡通关后接续；10人全活）",
       "status": "active",
       "started_at": "2026-12-23T00:34:22+08:00",
-      "latest_checkpoint": "saves/states/ch17_r2_009_t8.sav",
-      "latest_turn": 8,
-      "turns": 7,
-      "summary_zh": "Ch17重打线restart-01 T8：Survive 8/11；0阵亡；红12（原8+左下增援4：E2 9,13 HP21；E3 10,13 HP21；E6 9,15 HP18；E9 10,15 HP19）。T7 Oswin回血HP18后全军Wait，EP后Lyn4、Sain1、Oswin6、Hector2；0阵亡→T8。T8：Eliwood8,2 HP19背Wil5；Lowen11,3 HP31；Rebecca12,3 HP17被Sain背；Hector11,1 HP2 Lv8 Longsword18；Oswin8,5 HP6/37 Lv18；Lyn8,4 HP4；Sain12,3 HP1背Rebecca；Kent12,2 HP22；Merlinus9,1 HP19。"
+      "latest_checkpoint": "saves/states/ch17_r2_010_t9.sav",
+      "latest_turn": 9,
+      "turns": 8,
+      "summary_zh": "Ch17重打线restart-01 T9：Survive 9/11；0阵亡；红16（多批增援）。T8重排：Lowen→10,3；Kent→11,3堵E1；Sain→12,2；Lyn→9,2；Oswin用最后Vulnerary HP16→EP后3；0阵亡→T9。T9全员：Eliwood8,2 HP19背Wil5；Lowen10,3 HP28；Rebecca12,2 HP17被Sain背；Hector11,1 HP2 Lv8 Longsword18；Oswin8,5 HP3/37 Lv18 EXP80；Lyn9,2 HP4；Sain12,2 HP1背Rebecca；Kent11,3 HP12；Merlinus9,1 HP19。"
     }
   ]
 }
