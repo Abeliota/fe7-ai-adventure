@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T16:58:15+08:00",
-  "observed_at": "2026-12-22T16:58:15+08:00",
+  "updated_at": "2026-12-22T17:03:41+08:00",
+  "observed_at": "2026-12-22T17:03:41+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn38 新纪录（Eliwood10,20 HP20/20满血持Rapier；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器；红5）",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn39 新纪录（Eliwood11,19 Forest HP20/20满血持Rapier；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器；红5）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 38,
+  "turn": 39,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn38新纪录（ch18_038_t38.sav）：从T37（E8,21 Plain HP20/20；H2,6 Forest HP2；Lyn9,20 Forest HP4；红5）出发：Eliwood8,21→10,20（Right2 Up1，Plain）满血接近敌群；Lyn9,20、Hector2,6 Forest原地Wait；EP无敌军行动；红5不变，进入Turn38。Turn38起点：Eliwood10,20 Plain Lv4 HP20/20 EXP8（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23；red13 14,16 HP20；red14 15,19 HP24）。",
-  "recovery_point": "saves/states/ch18_038_t38.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn38新纪录：Eliwood10,20 Plain Lv4 HP20/20 EXP8（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33",
-  "previous_stable_checkpoint": "saves/states/ch18_037_t37.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn39新纪录（ch18_039_t39.sav）：从T38（E10,20 Plain HP20/20；H2,6 Forest HP2；Lyn9,20 Forest HP4；红5）出发：Eliwood10,20尝试Right5到15,20/14,19均不可达，改走11,19（Forest）满血接近red14(15,19)；Lyn9,20、Hector2,6 Forest原地Wait；EP无敌军行动（敌人未动）；红5不变，进入Turn39。Turn39起点：Eliwood11,19 Forest Lv4 HP20/20 EXP8（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5（Boss Uhai 13,22 HP33；red4 14,9 HP19；red10 16,10 HP23；red13 14,16 HP20；red14 15,19 HP24）。",
+  "recovery_point": "saves/states/ch18_039_t39.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn39新纪录：Eliwood11,19 Forest Lv4 HP20/20 EXP8（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33",
+  "previous_stable_checkpoint": "saves/states/ch18_038_t38.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,8 +28,8 @@
       "max_hp": 20,
       "exp": 8,
       "pos": [
-        10,
-        20
+        11,
+        19
       ],
       "acted": false,
       "status": "full_hp"
@@ -116,10 +116,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn38新纪录（红5；Boss Uhai 13,22 HP33）：Eliwood10,20 Plain Lv4 HP20/20 EXP8（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
-    "Eliwood满血到10,20；距离red14(15,19)5格、red13(14,16)7格、Boss(13,22)5格；下一步可向11,20/12,20推进以触发接战。",
+    "Ch18 The Dread Isle Turn39新纪录（红5；Boss Uhai 13,22 HP33）：Eliwood11,19 Forest Lv4 HP20/20 EXP8（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
+    "Eliwood满血在11,19 Forest；red14(15,19)距4格。下一步尝试靠近并利用Rapier对骑兵特效先手攻击red14。",
     "剩余敌：Boss Uhai 13,22 33（Nomadic Trooper，Rapier特效）；red14 15,19 24；red13 14,16 20；red4 14,9 19；red10 16,10 23。",
-    "已保存ch18_038_t38；新增T38截图shot-ch18-38；screenshots/highlights/ch18/ch18_t38.png。"
+    "已保存ch18_039_t39；新增T39截图shot-ch18-39；screenshots/highlights/ch18/ch18_t39.png。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -132,11 +132,11 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn38新纪录：Eliwood10,20 Plain Lv4 HP20/20 EXP8（满血）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33。",
-    "T37：E8,21→10,20（Right2 Up1，Plain）满血推进；Lyn/H原地；EP敌人未动，红5不变；首次Turn38。",
-    "T38截图shot-ch18-38：screenshots/highlights/ch18/ch18_t38.png。"
+    "Ch18 Turn39新纪录：Eliwood11,19 Forest Lv4 HP20/20 EXP8（满血）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红5；Boss Uhai 13,22 HP33。",
+    "T38：E10,20尝试15,20/14,19不可达，改11,19 Forest；Lyn/H原地；EP敌人未动，红5不变；首次Turn39。",
+    "T39截图shot-ch18-39：screenshots/highlights/ch18/ch18_t39.png。"
   ],
-  "recovery_point_sha256": "d745b362a60a16d140193add8bfa160561bd19ac465449a0e64fab4bc602f125",
+  "recovery_point_sha256": "c77c44a80364d2dae3a441c5fd9b49c84af8dd7ee1f1bec77271933640be7f78",
   "enemy_scanned_count": 5,
   "enemy_inferred_remaining": 5,
   "enemy_hud_left_ocr": null,
