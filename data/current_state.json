@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T09:16:44+08:00",
+  "updated_at": "2026-12-22T09:18:48+08:00",
   "observed_at": "2026-12-22T08:53:04+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第17章 Pirate Ship Last Turn（Survive 11/11；Eliwood8,4 HP6；Hector12,3 HP8；Lyn10,0 HP5；红14）",
@@ -148,8 +148,8 @@
   ],
   "next_actions_zh": [
     "Ch17 Last Turn ch17_022_t11（只差最后EP）：Eliwood8,4 HP6；Hector12,3 HP8；Lyn10,0 HP5；红14。",
-    "已成功：Eliwood→11,2；Hector→11,3 Rescue Eliwood（Aid12）；Hector11,3带Eliwood扛住最后EP（HP8存活）；但Lyn10,0/11,1/9,0都被Flux杀；Merlinus不能动。",
-    "下轮思路：也许让Hector在另一格（例如更靠近Lyn/不同站位）Rescue Eliwood+吸引Flux；或让Eliwood带Lyn（Eliwood→10,1等+Rescue Lyn）但EliwoodHP6危险；或回滚Turn10/更早以不同站位进入Last Turn。",
+    "新发现：Lyn→8,3（Left2 Down3）可达，正好在Eliwood8,4下方邻格，且邻接red9(9,3 Flux)；Eliwood→10,1/9,0不可达，无法Eliwood Rescue Lyn。",
+    "下轮：可试Lyn→8,3 + Eliwood Rescue Lyn（Hector另动/不动）或Lyn8,3攻击red9等；或Hector/不同站位。",
     "尚未commit本轮研究（即将commit）。"
   ],
   "uncertainties": [
@@ -164,8 +164,7 @@
   ],
   "notes": [
     "Ch17 Last Turn ch17_022_t11：Eliwood8,4 HP6；Hector12,3 HP8；Lyn10,0 HP5；红14；只差最后EP。",
-    "Hector11,3 Rescue Eliwood后：Hector带Eliwood扛住Slim sword/Slim lance（HP8存活）；但Lyn10,0/11,1/9,0均被Flux围杀；Merlinus不可移动。",
-    "Lyn从10,0可达左中上区域（截图lyn_range），但都在Flux射程；仍需不同办法保Lyn。"
+    "Hector11,3 Rescue Eliwood可扛最后EP但Lyn被Flux杀（10,0/11,1/9,0）；Eliwood→10,1/9,0不可达（无法Rescue Lyn）；Lyn→9,4不可达但→8,3可达。"
   ],
   "recovery_point_sha256": "7fbb5e47c7ba41712934e17d3efb178fec8134795dfe2b378b1dbbabc1e21fec",
   "enemy_scanned_count": 14,
