@@ -1,21 +1,21 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T22:16:12+08:00",
-  "observed_at": "2026-12-22T22:16:12+08:00",
+  "updated_at": "2026-12-22T22:25:25+08:00",
+  "observed_at": "2026-12-22T22:25:25+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第16x章 港町巴顿 重打线restart-01 Turn1（10人全活：Eli21,9/Lowen20,7/Rebecca19,8/Hector19,10/Oswin22,10/Lyn22,8/Sain20,9/Kent20,10/Wil21,10/Merlinus21,13；目标Reach Fargus）",
+  "status_label": "游玩中 · 第16x章 港町巴顿 重打线restart-01 Turn2（0阵亡；Eli21,6 HP19/Lowen19,2 HP31/Rebecca19,5 HP7/Hector19,6 HP24/Oswin22,7 HP35/Lyn22,8 HP24/Sain20,7/Kent20,8/Wil21,7/Merlinus21,13；目标Reach Fargus）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch16",
   "chapter_title_zh": "第16x章 港町巴顿（The Port of Badon）",
   "story": "艾利乌德篇",
-  "turn": 1,
+  "turn": 2,
   "phase": "player_phase_start",
   "objective_zh": "Reach Fargus（与Fargus对话/到达Fargus旁）",
-  "progress_zh": "用户指示（Round140）：无法接受Ch16x阵亡Lowen/Kent/Wil/Sain/Rebecca，要求“重新回到16x章节”，并立新规：若死亡人数超过2，就重新读档重开。已回载ch16x_002_t1_map.sav（T1实际地图起点，10人全活）并建立新线ch16x-restart-01；旧ch16-restart-13标superseded（其中Ch16/16x已完成但16x阵亡5人+Merlinus）。攻略要点：16x目标Reach Fargus（与Fargus对话/靠近），不必清敌；走北侧/上方路线（敌人分散）；不要杀Fargus（2,8 HP58）或Dart（22,3 HP22，Ch18自动加入）；可访问村庄招Canas；第2-3回合Damian+骑兵/修女增援。当前T1起点10人：Eliwood21,9 Lv2 HP19 EXP25；Lowen20,7 Lv12 HP31；Rebecca19,8 Lv2 HP17 EXP80；Hector19,10 Lv6 HP24 EXP23；Oswin22,10 Lv16 HP35 EXP32；Lyn22,8 Lv10 HP24 EXP62；Sain20,9 Lv8 HP23 EXP65；Kent20,10 Lv6 HP22 EXP40；Wil21,10 Lv5 HP23 EXP32；Merlinus21,13 Lv5 HP18。红14位置见enemy_positions。",
-  "recovery_point": "saves/states/ch16x_002_t1_map.sav",
-  "recovery_point_description": "Ch16x The Port of Badon 重打线restart-01 Turn1：10人出战全活（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14（Fargus 2,8 HP58；Dart 22,3 HP22勿杀）；目标Reach Fargus。",
+  "progress_zh": "用户指示（Round140）：无法接受Ch16x阵亡Lowen/Kent/Wil/Sain/Rebecca，要求“重新回到16x章节”，并立新规：若死亡人数超过2，就重新读档重开。已回载ch16x_002_t1_map.sav（T1实际地图起点，10人全活）并建立新线ch16x-restart-01；旧ch16-restart-13标superseded（其中Ch16/16x已完成但16x阵亡5人+Merlinus）。攻略要点：16x目标Reach Fargus（与Fargus对话/靠近），不必清敌；走北侧/上方路线（敌人分散）；不要杀Fargus（2,8 HP58）或Dart（22,3 HP22，Ch18自动加入）；可访问村庄招Canas；第2-3回合Damian+骑兵/修女增援。当前T1起点10人：Eliwood21,9 Lv2 HP19 EXP25；Lowen20,7 Lv12 HP31；Rebecca19,8 Lv2 HP17 EXP80；Hector19,10 Lv6 HP24 EXP23；Oswin22,10 Lv16 HP35 EXP32；Lyn22,8 Lv10 HP24 EXP62；Sain20,9 Lv8 HP23 EXP65；Kent20,10 Lv6 HP22 EXP40；Wil21,10 Lv5 HP23 EXP32；Merlinus21,13 Lv5 HP18。红14位置见enemy_positions。 【T1→T2重打】T1全队向北机动：E21,9→21,6；Lowen20,7→19,2；Rebecca19,8→19,5；Hector19,10→19,6；Oswin22,10→22,7；Lyn留22,8；Sain20,9→20,7；Kent20,10→20,8；Wil21,10→21,7；Merlinus留21,13。EP仅Rebecca19,5 HP17→7（其余无伤），0阵亡；T2：Eli21,6 HP19；Lowen19,2 HP31；Rebecca19,5 HP7；Hector19,6 HP24；Oswin22,7 HP35；Lyn22,8 HP24；Sain20,7 HP23；Kent20,8 HP22；Wil21,7 HP23；Merlinus21,13 HP18；红14（red7 18,1 HP21；red10 19,4 HP22贴Rebecca；Fargus 2,8 HP58勿杀）。",
+  "recovery_point": "saves/states/ch16x_r2_002_t2.sav",
+  "recovery_point_description": "Ch16x The Port of Badon 重打线restart-01 Turn2：10人全活（Eli21,6 HP19；Lowen19,2 HP31；Rebecca19,5 HP7；Hector19,6 HP24；Oswin22,7 HP35；Lyn22,8 HP24；Sain20,7 HP23；Kent20,8 HP22；Wil21,7 HP23；Merlinus21,13 HP18）；红14；目标Reach Fargus。",
   "previous_stable_checkpoint": "saves/states/ch16x_002_t1_map.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
@@ -29,7 +29,7 @@
       "exp": 25,
       "pos": [
         21,
-        9
+        6
       ],
       "acted": false
     },
@@ -41,8 +41,8 @@
       "max_hp": 31,
       "exp": 0,
       "pos": [
-        20,
-        7
+        19,
+        2
       ],
       "acted": false
     },
@@ -50,12 +50,12 @@
       "character_id": "rebecca",
       "name_zh": "蕾贝卡",
       "level": 2,
-      "hp": 17,
+      "hp": 7,
       "max_hp": 17,
       "exp": 80,
       "pos": [
         19,
-        8
+        5
       ],
       "acted": false
     },
@@ -68,7 +68,7 @@
       "exp": 23,
       "pos": [
         19,
-        10
+        6
       ],
       "acted": false
     },
@@ -81,7 +81,7 @@
       "exp": 32,
       "pos": [
         22,
-        10
+        7
       ],
       "acted": false
     },
@@ -107,7 +107,7 @@
       "exp": 65,
       "pos": [
         20,
-        9
+        7
       ],
       "acted": false
     },
@@ -120,7 +120,7 @@
       "exp": 40,
       "pos": [
         20,
-        10
+        8
       ],
       "acted": false
     },
@@ -133,7 +133,7 @@
       "exp": 32,
       "pos": [
         21,
-        10
+        7
       ],
       "acted": false
     }
@@ -178,7 +178,7 @@
     ],
     [
       18,
-      0,
+      1,
       21
     ],
     [
@@ -192,8 +192,8 @@
       27
     ],
     [
-      22,
-      3,
+      19,
+      4,
       22
     ],
     [
@@ -213,27 +213,27 @@
     ]
   ],
   "next_actions_zh": [
-    "【新规】用户：若阵亡人数超过2，立即读档重开；目标是拯救16x的Lowen/Kent/Wil/Sain/Rebecca（最低0阵亡）。",
-    "16x重打线restart-01 T1（ch16x_002_t1_map.sav）：10人全活；红14：Fargus2,8 HP58(勿杀)、Dart22,3 HP22(勿杀)、red1 5,11 HP34、red2 9,8 HP28、red3 9,7 HP27、red4 8,8 HP23、red5 12,0 HP22、red6 6,2 HP21、red7 18,0 HP21、red8 8,7 HP28、red9 11,13 HP27、red11 9,6 HP23、red12 9,9 HP22、red13 12,14 HP26。",
-    "攻略路线：不要像上次那样让Lowen冲13,7送死；按攻略从上方（北侧）前进，主力结队，避开/逐个击破海盗；只需一人到达Fargus旁对话（Reach Fargus）即通关；可让Eliwood/Lowen等沿右上→上方→左侧绕行。",
-    "上一线教训：T1 Lowen→13,7被Killer axe/bow集火、T4阵亡；T2 Rebecca19,8被袭HP17→7；T5-13 Wil/Sain/Kent/Rebecca陆续在混战中被杀。本次须全队机动/保护弱小，不再留守原地。"
+    "16x重打T2（ch16x_r2_002_t2.sav）：10人全活，但Rebecca HP7且在19,5、red10 19,4 HP22就在她上方；需立刻救/移走Rebecca（如后撤到Hector/Oswin身边或让单位攻击red10）。",
+    "攻略：继续北/上路向Fargus2,8推进；不要杀Fargus与Dart；只需一人Talk Fargus或到其旁即通关；可访问村庄招Canas；T2-3有Damian增援。",
+    "新规：阵亡>2立即读档重开；当前0阵亡。避免上一条线Lowen冲13,7被围的错误；保持队形。"
   ],
   "uncertainties": [
-    "16x敌强我弱（Lowen31/ Oswin35等），必须按攻略走上方路线，避免被Killer武器集火。",
-    "用户新规：阵亡>2立即重开；当前0阵亡。"
+    "Rebecca HP7在19,5，邻red10(19,4 HP22)；T2须优先保她。",
+    "16x敌强；需按攻略走北方路线，避免混战；新规>2阵亡重开。"
   ],
   "evidence": {
-    "ch16x_r2_t1_screenshot": "screenshots/highlights/ch16/ch16x_r2_t1.png",
-    "ch16x_r2_t1_save": "saves/states/ch16x_002_t1_map.sav",
-    "old_ch16x_final": "saves/states/ch16x_030_t28.sav"
+    "ch16x_r2_t2_screenshot": "screenshots/highlights/ch16/ch16x_r2_t2.png",
+    "ch16x_r2_t2_save": "saves/states/ch16x_r2_002_t2.sav",
+    "ch16x_r2_t1_save": "saves/states/ch16x_002_t1_map.sav"
   },
   "notes": [
     "【16x重打线restart-01 T1】10人全活：Eliwood21,9 Lv2 HP19 EXP25；Lowen20,7 Lv12 HP31；Rebecca19,8 Lv2 HP17 EXP80；Hector19,10 Lv6 HP24 EXP23；Oswin22,10 Lv16 HP35 EXP32；Lyn22,8 Lv10 HP24 EXP62；Sain20,9 Lv8 HP23 EXP65；Kent20,10 Lv6 HP22 EXP40；Wil21,10 Lv5 HP23 EXP32；Merlinus21,13 Lv5 HP18。",
     "目标Reach Fargus：Fargus2,8 HP58（勿攻击）；Dart22,3 HP22（勿杀，Ch18加入）。",
     "攻略：走北侧路线，避免正面混战；只需Talk Fargus或到其旁；增援T2-3(Damian+骑兵+修女)；村庄可招Canas。",
-    "旧16x线损失：Lowen(T4-5)、Kent(T8-10)、Wil/Sain(T10-13)、Rebecca(T14-19)+Merlinus；本次立规≤2阵亡否则重读档。"
+    "旧16x线损失：Lowen(T4-5)、Kent(T8-10)、Wil/Sain(T10-13)、Rebecca(T14-19)+Merlinus；本次立规≤2阵亡否则重读档。",
+    "16x重打T1→T2：全队北移后EP仅Rebecca HP17→7，0阵亡；T2 ch16x_r2_002_t2.sav。"
   ],
-  "recovery_point_sha256": "12dccab27d1e96870a769148f4eff9ab333a086606e6f08a3eb9ba9deadefd2a",
+  "recovery_point_sha256": "d0ce878b0d0432fa105789cb9edd7d62f14edc1b4c8bcdb9da6810c12296a44f",
   "enemy_scanned_count": 14,
   "enemy_inferred_remaining": 14,
   "enemy_hud_left_ocr": 14,
