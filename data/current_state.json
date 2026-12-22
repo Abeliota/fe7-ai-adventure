@@ -136,19 +136,6 @@
         10
       ],
       "acted": false
-    },
-    {
-      "character_id": "merlinus",
-      "name_zh": "梅林努斯",
-      "level": 5,
-      "hp": 18,
-      "max_hp": 18,
-      "exp": 255,
-      "pos": [
-        21,
-        13
-      ],
-      "acted": false
     }
   ],
   "enemies_remaining": 14,

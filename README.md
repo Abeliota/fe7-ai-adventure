@@ -14,7 +14,7 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-22T22:16:14+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第16x章 港町巴顿 重打线restart-01 Turn1（10人全活：Eli21,9/Lowen20,7/Rebecca19,8/Hector19,10/Oswin22,10/Lyn22,8/Sain20,9/Kent20,10/Wil21,10/Merlinus21,13；目标Reach Fargus）`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-22T22:16:22+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第16x章 港町巴顿 重打线restart-01 Turn1（10人全活：Eli21,9/Lowen20,7/Rebecca19,8/Hector19,10/Oswin22,10/Lyn22,8/Sain20,9/Kent20,10/Wil21,10/Merlinus21,13；目标Reach Fargus）`。
 
 - **当前**：行踪不明（暂译） · 第 1 回合 · `player_phase_start`；恢复点 `saves/states/ch16x_002_t1_map.sav`。
 - **已通关**：19 章（含序章）；进行中 1 章；最终线永久损失 **13**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、多尔克斯（行踪不明（暂译） · 第12回合）、马修（行踪不明（暂译） · 第12回合）、巴特尔（行踪不明（暂译） · 第13回合）、马库斯（行踪不明（暂译） · 第13回合）、疾（行踪不明（暂译） · 第14回合）、塞拉（行踪不明（暂译） · 第14回合）、罗文（行踪不明（暂译） · 第4回合）、肯特（行踪不明（暂译） · 第9回合）、威尔（行踪不明（暂译） · 第11回合）、赛因（行踪不明（暂译） · 第12回合）、蕾贝卡（行踪不明（暂译） · 第14回合））；正式时间魔法累计 **23** 次（每章上限 5）。
