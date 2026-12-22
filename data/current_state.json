@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T18:55:00+08:00",
-  "observed_at": "2026-12-22T18:55:00+08:00",
+  "updated_at": "2026-12-22T19:11:26+08:00",
+  "observed_at": "2026-12-22T19:11:26+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第18章 The Dread Isle Turn86 重大进展：Eliwood14,13 Lv5 HP16/21 EXP86（击杀red4黑魔导+red10！红1，仅剩Boss Uhai 13,22 HP33）；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器",
+  "status_label": "游玩中 · 第18章 The Dread Isle Turn97 新纪录（Eliwood4,11 Fort Lv5 HP21/21满血 EXP86；红1仅剩Boss Uhai13,22 HP33；Hector2,6 Forest HP2；Lyn9,20 HP4无可用武器）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch18",
   "chapter_title_zh": "恐怖之岛（暂译）",
   "story": "艾利乌德篇",
-  "turn": 86,
+  "turn": 97,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Uhai（击败Uhai）",
-  "progress_zh": "Ch18 The Dread Isle Turn86重大进展（ch18_086_t86.sav）：从T83（E13,15 Plain HP21 EXP14；红3）出发：T83 E13,15→13,14（River）；T84 E13,14→13,13（River）；T85 E13,13→14,13（River）攻击red4（已移动至15,13 HP19的Nosferatu黑魔导）：Rapier 11×2、命中100、暴击13%，先手击杀red4（E HP21全程未受伤；EXP14→48）；T85 EP red10（16,10 HP23 Iron sword）主动攻击E14,13，E HP21→16，E反击Rapier 13伤击杀red10，EXP48→86；红3→1！仅剩Boss Uhai（13,22 HP33）。Turn86起点：Eliwood14,13 River Lv5 HP16/21 EXP86（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1：Boss Uhai 13,22 HP33。",
-  "recovery_point": "saves/states/ch18_086_t86.sav",
-  "recovery_point_description": "Ch18 The Dread Isle Turn86重大进展：Eliwood14,13 River Lv5 HP16/21 EXP86（击杀red4+red10！红3→1，仅剩Boss Uhai 13,22 HP33）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1（Boss Uhai 13,22 HP33）",
-  "previous_stable_checkpoint": "saves/states/ch18_083_t83.sav",
+  "progress_zh": "Ch18 The Dread Isle Turn97新纪录（ch18_097_t97.sav）：T85击杀red4、T85EP反击击杀red10（红3→1，仅剩Boss Uhai 13,22 HP33）后，Eliwood从14,13→13,13→13,14→13,15→13,17→13,18→10,18→7,18→6,15→4,13→4,11 Fort安全撤退回血；T96 HP16→20，T97 HP20→21/21满血；Lyn/H原地，Boss未追；三人存活。Turn97起点：Eliwood4,11 Fort Lv5 HP21/21 EXP86（Rapier）；Hector2,6 Forest HP2/25 Lv8 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1：Boss Uhai 13,22 HP33。",
+  "recovery_point": "saves/states/ch18_097_t97.sav",
+  "recovery_point_description": "Ch18 The Dread Isle Turn97新纪录：Eliwood4,11 Fort Lv5 HP21/21 EXP86（回满！持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1（仅剩Boss Uhai 13,22 HP33）",
+  "previous_stable_checkpoint": "saves/states/ch18_086_t86.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,15 +24,15 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 5,
-      "hp": 16,
+      "hp": 21,
       "max_hp": 21,
       "exp": 86,
       "pos": [
-        14,
-        13
+        4,
+        11
       ],
       "acted": false,
-      "status": "wounded"
+      "status": "full_hp_fort"
     },
     {
       "character_id": "hector",
@@ -96,10 +96,11 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch18 The Dread Isle Turn86重大进展（红1）：Eliwood14,13 River Lv5 HP16/21 EXP86（Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
-    "red4黑魔导、red10均已被击杀；现仅剩Boss Uhai(13,22 HP33)：Shortbow射程2伤14、Longbow射程3、近战Steel Sword伤17命中92；Rapier仅7伤。",
-    "E HP16/21、EXP86（差14升级）；建议先回Fort4,11回满HP（16→20→21）再考虑Boss；或利用满血+升级/暴击/森林回避寻找机会。",
-    "已保存ch18_086_t86（及T84-T85途中存档）；新增T86截图shot-ch18-86；screenshots/highlights/ch18/ch18_t86.png。"
+    "Ch18 The Dread Isle Turn97新纪录（红1）：Eliwood4,11 Fort Lv5 HP21/21 EXP86（满血持Rapier）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）。",
+    "仅剩Boss Uhai(13,22 HP33)：Shortbow射程2伤14；Longbow射程3；近战Steel Sword伤17命中92；Rapier仅7伤（Rapier似有效但Boss站堡垒/高防）；E EXP86差14升级。",
+    "已发现：red4掉落Nosferatu(Lyn/E均不可装备)；Mine为放置型陷阱（需敌踩，Boss不移动无���）；Longbow Lyn也不能装备；Ch18无村庄/商店（仅掉落/偷窃）。",
+    "下一步：满血再南下，考虑以森林/高回避站位诱Boss攻击（受击后Boss现身），或暴击/升级破局；避免HP不足时近战。",
+    "已保存ch18_097_t97（及T87-T96撤退存档）；新增T97截图shot-ch18-97。"
   ],
   "uncertainties": [
     "Eliwood HP8、Bartre HP8、Marcus HP7需立即保护；red9 9,20 HP13在Eliwood附近。",
@@ -112,11 +113,12 @@
     "saves/states/ch16_408_t1_restart12.sav"
   ],
   "notes": [
-    "Ch18 Turn86重大进展：Eliwood14,13 River Lv5 HP16/21 EXP86（击杀red4黑魔导+red10！红3→1）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1（Boss Uhai 13,22 HP33）。",
-    "T83-T84：E13,15→13,14(River)→13,13(River)；T85：E13,13→14,13攻击red4(15,13 HP19 Nosferatu) Rapier 11×2 hit100击杀，EXP14→48；EP red10(Iron sword)攻击E，E HP21→16，反击13伤击杀red10，EXP48→86；红3→1。",
-    "T86截图shot-ch18-86：screenshots/highlights/ch18/ch18_t86.png。"
+    "Ch18 Turn97新纪录：Eliwood4,11 Fort Lv5 HP21/21 EXP86（满血）；Hector2,6 Forest HP2/25 EXP86；Lyn9,20 Forest Lv17 HP4/31 EXP22（无可用武器）；红1（Boss Uhai 13,22 HP33）。",
+    "T86-T96：E14,13→13,13→13,14→13,15→13,17→13,18→10,18→7,18→6,15→4,13→4,11 Fort；T96 HP16→20，T97→21满血；Boss未追；三人存活。",
+    "侦察：Nosferatu掉落但E/Lyn不能装备；Mine是放置陷阱仅对踩中者10伤；Longbow Lyn不能装备；Ch18无村/店。",
+    "T97截图shot-ch18-97：screenshots/highlights/ch18/ch18_t97.png。"
   ],
-  "recovery_point_sha256": "83874d9e48dbf0478c3ffa67b7f21390c8e3a5eff7e5d8d4ac95e08ae3ee56de",
+  "recovery_point_sha256": "81a4fe6343d94c433ab5b08d400d691b4f2b50bedd243fbabe9ed00c9e88d559",
   "enemy_scanned_count": 1,
   "enemy_inferred_remaining": 1,
   "enemy_hud_left_ocr": null,
