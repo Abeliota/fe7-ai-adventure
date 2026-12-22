@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-23T00:43:01+08:00",
-  "observed_at": "2026-12-23T00:43:01+08:00",
+  "updated_at": "2026-12-23T00:52:08+08:00",
+  "observed_at": "2026-12-23T00:52:08+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第17章 海盗船 重打线restart-01 Turn1（Survive 1/11；10人出战全HP满：Eli9,3；Lowen8,2；Rebecca11,2；Hector7,3；Oswin8,3；Lyn10,3；Sain12,3；Kent11,4；Wil8,5；Merlinus9,1；红18；Zoldam1,17 HP28）",
+  "status_label": "游玩中 · 第17章 海盗船 重打线restart-01 Turn2（Survive 2/11；0阵亡；Oswin8,5 HP35；Hector11,4 HP23；Wil8,4 HP15；Rebecca11,3；Lyn10,3；Eli10,2；Lowen8,2；Sain12,3；Kent12,2；Merlinus9,1；红17）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch17",
   "chapter_title_zh": "第17章 海盗船（重打线）",
   "story": "艾利乌德篇",
-  "turn": 1,
+  "turn": 2,
   "phase": "player_phase_start",
   "objective_zh": "Survive 11回合（或击败Zoldam；Eliwood/Hector/Lyn任一死亡即失败）",
-  "progress_zh": "★重大进展★ 16x重打线restart-01（用户Round140新规：永久阵亡>2即读档重开）已完成：T1→T9零阵亡通关！回载ch16x_002_t1_map.sav后，全队按攻略走北侧/上方路线：T1全队北移（仅Rebecca HP17→7）；T2 Hector对Rebecca使用Rescue并全程携带（Rebecca HP7保命）；T3 Lowen19,2→19,0；T4 Hector Wolf Beil攻击red7→EP反击击杀；T5 Lowen→15,0、Eli→16,7、Sain→18,7、Kent→17,7；T6 Lowen→7,0，Hector反击杀red10并升Lv7（HP13→最终HP25全满）；T7 Lowen改走5,2（先试6,4，T8 HP7被围判断无法生还后回载T7改线）；T8 Lowen→2,4；T9 Lowen2,4→3,8，菜单出现Talk→选Talk与Fargus对话→Fargus守诺给众人免费载去Valor→Save菜单选Ch.16x保存→Ch17开场剧情。最终存活10人：Eliwood Lv2 HP19/19 EXP25；Lowen Lv12 HP31/31 EXP10；Rebecca Lv2 HP17/17 EXP81；Hector Lv7 HP25/25 EXP5；Oswin Lv16 HP35/35 EXP32；Lyn Lv10 HP24/24 EXP62；Sain Lv8 HP23/23 EXP66；Kent Lv6 HP22/22 EXP40；Wil Lv5 HP23/23 EXP32；Merlinus Lv6 HP19/19。阵亡：0！原旧16x线阵亡的Lowen/Kent/Wil/Sain/Rebecca全部救回，且全员进入Ch17时HP全满。Ch16主线遗留永久损失6人：Dorcas/Matthew/Marcus/Bartre/Serra/Guy。 【Ch17 T1】16x重打0阵亡通关后，Ch17开场对话→Preparations（Pick Units 9/9；Deploy Merlinus=Yes）→START Fight→Turn1地图：目标Survive 11回合（Turn1/11）。我方10人全HP满：Eli9,3 HP19；Lowen8,2 HP31；Rebecca11,2 HP17；Hector7,3 HP25 Lv7；Oswin8,3 HP35；Lyn10,3 HP24；Sain12,3 HP23；Kent11,4 HP22；Wil8,5 HP23；Merlinus9,1 HP19 Lv6。红18（Zoldam1,17 HP28 Lv18；red1 0,17 HP19；red5 1,13 HP18；red6 7,10 HP17；red7 0,10 HP18；red9 2,12 HP19；red15 2,18 HP19；red17 5,11 HP19；右路red2 18,9 HP22；red3 17,13 HP22；red4 18,11 HP20；red8 17,8 HP22；red10 18,4 HP23；red11 12,10 HP24；red12 17,10 HP22；red13 9,12 HP19；red14 10,12 HP22；red16 15,6 HP22）。旧Ch17成功线经验：需守两处楼梯/通道（约11,4与8,5），Eliwood/Hector/Oswin/Lyn在旧线4人苦撑11回合（旧线Oswin T6阵亡）；现在我们多Lowen/Rebecca/Sain/Kent/Wil共9角色+Merlinus，HP全满，可轮换堵口/远程输出，务必保三主角且0/≤2阵亡。",
-  "recovery_point": "saves/states/ch17_r2_002_t1.sav",
-  "recovery_point_description": "Ch17 海盗船重打线restart-01 Turn1实际地图起点（clean save）；目标Survive 11回合；10人全HP满；红18。",
-  "previous_stable_checkpoint": "saves/states/ch17_r2_001_intro.sav",
+  "progress_zh": "★重大进展★ 16x重打线restart-01（用户Round140新规：永久阵亡>2即读档重开）已完成：T1→T9零阵亡通关！回载ch16x_002_t1_map.sav后，全队按攻略走北侧/上方路线：T1全队北移（仅Rebecca HP17→7）；T2 Hector对Rebecca使用Rescue并全程携带（Rebecca HP7保命）；T3 Lowen19,2→19,0；T4 Hector Wolf Beil攻击red7→EP反击击杀；T5 Lowen→15,0、Eli→16,7、Sain→18,7、Kent→17,7；T6 Lowen→7,0，Hector反击杀red10并升Lv7（HP13→最终HP25全满）；T7 Lowen改走5,2（先试6,4，T8 HP7被围判断无法生还后回载T7改线）；T8 Lowen→2,4；T9 Lowen2,4→3,8，菜单出现Talk→选Talk与Fargus对话→Fargus守诺给众人免费载去Valor→Save菜单选Ch.16x保存→Ch17开场剧情。最终存活10人：Eliwood Lv2 HP19/19 EXP25；Lowen Lv12 HP31/31 EXP10；Rebecca Lv2 HP17/17 EXP81；Hector Lv7 HP25/25 EXP5；Oswin Lv16 HP35/35 EXP32；Lyn Lv10 HP24/24 EXP62；Sain Lv8 HP23/23 EXP66；Kent Lv6 HP22/22 EXP40；Wil Lv5 HP23/23 EXP32；Merlinus Lv6 HP19/19。阵亡：0！原旧16x线阵亡的Lowen/Kent/Wil/Sain/Rebecca全部救回，且全员进入Ch17时HP全满。Ch16主线遗留永久损失6人：Dorcas/Matthew/Marcus/Bartre/Serra/Guy。 【Ch17 T1】16x重打0阵亡通关后，Ch17开场对话→Preparations（Pick Units 9/9；Deploy Merlinus=Yes）→START Fight→Turn1地图：目标Survive 11回合（Turn1/11）。我方10人全HP满：Eli9,3 HP19；Lowen8,2 HP31；Rebecca11,2 HP17；Hector7,3 HP25 Lv7；Oswin8,3 HP35；Lyn10,3 HP24；Sain12,3 HP23；Kent11,4 HP22；Wil8,5 HP23；Merlinus9,1 HP19 Lv6。红18（Zoldam1,17 HP28 Lv18；red1 0,17 HP19；red5 1,13 HP18；red6 7,10 HP17；red7 0,10 HP18；red9 2,12 HP19；red15 2,18 HP19；red17 5,11 HP19；右路red2 18,9 HP22；red3 17,13 HP22；red4 18,11 HP20；red8 17,8 HP22；red10 18,4 HP23；red11 12,10 HP24；red12 17,10 HP22；red13 9,12 HP19；red14 10,12 HP22；red16 15,6 HP22）。旧Ch17成功线经验：需守两处楼梯/通道（约11,4与8,5），Eliwood/Hector/Oswin/Lyn在旧线4人苦撑11回合（旧线Oswin T6阵亡）；现在我们多Lowen/Rebecca/Sain/Kent/Wil共9角色+Merlinus，HP全满，可轮换堵口/远程输出，务必保三主角且0/≤2阵亡。 【Ch17 T1→T2】T1布防成功：Kent11,4→12,2；Wil8,5→8,4；Oswin8,3→8,5（左楼梯）；Hector7,3→11,4（右楼梯）；Rebecca11,2→11,3；Eliwood9,3→10,2；Lyn留10,3；Lowen/Sain原地Wait。EP：Hector在11,4与黑牙Iron sword交战（HP25→23，EXP6）；Wil8,4被Ironbow射HP23→15（EXP67）；红6被击杀（红18→17）；其余人无伤；0阵亡→T2：Eli10,2 HP19；Lowen8,2 HP31；Rebecca11,3 HP17；Hector11,4 HP23/25 EXP6；Oswin8,5 HP35；Lyn10,3 HP24；Sain12,3 HP23；Kent12,2 HP22；Wil8,4 HP15/23 EXP67；Merlinus9,1 HP19。红17：Zoldam1,17 HP28；red1 2,14 HP19；red2 16,6 HP22；red3 15,10 HP22；red4 17,7 HP20；red5 1,13 HP18；red7 5,10 HP18；red8 14,6 HP22；red9 6,11 HP19；red10 17,6 HP23；red11 11,6 HP24；red12 12,10 HP22；red13 7,9 HP19；red14 12,9 HP22；red15 2,13 HP19；red16 11,5 HP22；red17 7,8 HP19。",
+  "recovery_point": "saves/states/ch17_r2_003_t2.sav",
+  "recovery_point_description": "Ch17 海盗船重打线restart-01 Turn2：Survive 2/11；0阵亡；Oswin8,5 HP35守左楼梯；Hector11,4 HP23/25守右楼梯；Wil8,4 HP15/23；Rebecca11,3 HP17；Lyn10,3 HP24；Eliwood10,2 HP19；Lowen8,2 HP31；Sain12,3 HP23；Kent12,2 HP22；Merlinus9,1 HP19；红17（含Zoldam1,17 HP28）。",
+  "previous_stable_checkpoint": "saves/states/ch17_r2_002_t1.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,8 +28,8 @@
       "max_hp": 19,
       "exp": 25,
       "pos": [
-        9,
-        3
+        10,
+        2
       ],
       "acted": false,
       "status": "alive"
@@ -57,7 +57,7 @@
       "exp": 81,
       "pos": [
         11,
-        2
+        3
       ],
       "acted": false,
       "status": "alive"
@@ -66,12 +66,12 @@
       "character_id": "hector",
       "name_zh": "赫克托尔",
       "level": 7,
-      "hp": 25,
+      "hp": 23,
       "max_hp": 25,
-      "exp": 5,
+      "exp": 6,
       "pos": [
-        7,
-        3
+        11,
+        4
       ],
       "acted": false,
       "status": "alive"
@@ -85,7 +85,7 @@
       "exp": 32,
       "pos": [
         8,
-        3
+        5
       ],
       "acted": false,
       "status": "alive"
@@ -126,8 +126,8 @@
       "max_hp": 22,
       "exp": 40,
       "pos": [
-        11,
-        4
+        12,
+        2
       ],
       "acted": false,
       "status": "alive"
@@ -136,18 +136,18 @@
       "character_id": "wil",
       "name_zh": "威尔",
       "level": 5,
-      "hp": 23,
+      "hp": 15,
       "max_hp": 23,
-      "exp": 32,
+      "exp": 67,
       "pos": [
         8,
-        5
+        4
       ],
       "acted": false,
       "status": "alive"
     }
   ],
-  "enemies_remaining": 18,
+  "enemies_remaining": 17,
   "enemy_boss": "Zoldam（Shaman Lv18 HP28，1,17；不移动；Normal掉落Guiding Ring）；Survive 11回合或击败他",
   "enemy_positions": [
     [
@@ -156,23 +156,23 @@
       28
     ],
     [
-      0,
-      17,
+      2,
+      14,
       19
     ],
     [
-      18,
-      9,
+      16,
+      6,
+      22
+    ],
+    [
+      15,
+      10,
       22
     ],
     [
       17,
-      13,
-      22
-    ],
-    [
-      18,
-      11,
+      7,
       20
     ],
     [
@@ -181,81 +181,75 @@
       18
     ],
     [
-      7,
-      10,
-      17
-    ],
-    [
-      0,
+      5,
       10,
       18
     ],
     [
-      17,
-      8,
-      22
-    ],
-    [
-      2,
-      12,
-      19
-    ],
-    [
-      18,
-      4,
-      23
-    ],
-    [
-      12,
-      10,
-      24
-    ],
-    [
-      17,
-      10,
-      22
-    ],
-    [
-      9,
-      12,
-      19
-    ],
-    [
-      10,
-      12,
-      22
-    ],
-    [
-      2,
-      18,
-      19
-    ],
-    [
-      15,
+      14,
       6,
       22
     ],
     [
-      5,
+      6,
       11,
+      19
+    ],
+    [
+      17,
+      6,
+      23
+    ],
+    [
+      11,
+      6,
+      24
+    ],
+    [
+      12,
+      10,
+      22
+    ],
+    [
+      7,
+      9,
+      19
+    ],
+    [
+      12,
+      9,
+      22
+    ],
+    [
+      2,
+      13,
+      19
+    ],
+    [
+      11,
+      5,
+      22
+    ],
+    [
+      7,
+      8,
       19
     ]
   ],
   "next_actions_zh": [
-    "Ch17重打线T1（ch17_r2_002_t1.sav）：目标Survive 11回合（Turn1/11）；10人全HP满；红18：Zoldam1,17 HP28 Lv18（不移动；击败他可直接通关）；左路red1 0,17 HP19、red5 1,13 HP18、red6 7,10 HP17、red7 0,10 HP18、red9 2,12 HP19、red15 2,18 HP19、red17 5,11 HP19；右路red2 18,9 HP22、red3 17,13 HP22、red4 18,11 HP20、red8 17,8 HP22、red10 18,4 HP23、red11 12,10 HP24、red12 17,10 HP22、red13 9,12 HP19、red14 10,12 HP22、red16 15,6 HP22。",
-    "攻略/旧线经验：旧成功线只有E/H/Oswin/Lyn 4人，苦守11回合（Oswin在T6阵亡）；关键堵点约(11,4)右楼梯与(8,5)左楼梯；Eliwood在后排/上方保命；第7回合有左下增援；目标是拖满11回合或击杀Zoldam。现在我们多5名角色(Rebecca/Wil弓箭、Sain/Kent骑兵、Lowen肉盾)+Merlinus，HP全满；可轮换堵口、远程清敌，务必保护三主角且不超2阵亡。",
-    "先读T1可行走位/敌方威胁范围，决定堵口阵型（很可能用Oswin/Hector/Lowen堵两处楼梯，Rebecca/Wil在后排射击，Kent/Sain机动）。"
+    "Ch17 T2（ch17_r2_003_t2.sav）：Survive 2/11；0阵亡；红17；Zoldam1,17 HP28。",
+    "当前阵型：左楼梯Oswin8,5 HP35 + Wil8,4 HP15（后方弓）+Lowen8,2；右楼梯Hector11,4 HP23 + Rebecca11,3 + Sain12,3 + Kent12,2；Lyn10,3；Eli10,2；Merlinus9,1。",
+    "T2重点：先看敌方威胁/攻击范围；red16 11,5 HP22、red11 11,6 HP24、red2 16,6、red8 14,6、red10 17,6、red4 17,7等右路逼近；左路red13 7,9、red17 7,8、red9 6,11、red7 5,10、red1 2,14、red15 2,13。Hector可用Wolf Beil清red16/11,5或11,6（注意Wolf Beil仅余次数约4）；Wil HP15需保护/可换位或用Vulnerary；Oswin守左可反击。",
+    "不要贪；继续堵口消耗、保三主角；目标熬到11回合或击杀Zoldam；Turn7起增援（左下）。新规：阵亡>2即读档；当前0阵亡。"
   ],
   "uncertainties": [
-    "Ch17 T1刚开局；红18的具体兵种/武器/移动范围需逐个查看（旧线数据可参考但位置与我方人数不同）。",
-    "Turn7增援与Zoldam附近敌人会行动；Survive 11回合是主要目标；需管理堵口轮换与HP。"
+    "T2：Wil HP15在8,4；右路敌群逼近Hector11,4；左路敌群逼近Oswin8,5；需决定击杀顺序/治疗。",
+    "Hector Wolf Beil剩余次数约4，需省用；Lowen无武器；红17含Zoldam。"
   ],
   "evidence": {
-    "ch17_t1_save": "saves/states/ch17_r2_002_t1.sav",
-    "ch17_t1_shot": "screenshots/highlights/ch17/ch17_r2_t1.png",
-    "ch17_prep_shot": "screenshots/highlights/ch17/ch17_r2_prep.png",
-    "ch17_intro_save": "saves/states/ch17_r2_001_intro.sav",
-    "ch16x_cleared_save": "saves/states/ch16x_r2_010_cleared_t9.sav"
+    "ch17_t2_save": "saves/states/ch17_r2_003_t2.sav",
+    "ch17_t2_shot": "screenshots/highlights/ch17/ch17_r2_t2.png",
+    "ch17_t1_save": "saves/states/ch17_r2_002_t1.sav"
   },
   "notes": [
     "★16x重打线restart-01 0阵亡通关（T1-T9）！最终Lowen2,4→3,8对Fargus选Talk；Fargus对话→Save Ch.16x→Ch17开场。",
@@ -263,12 +257,13 @@
     "T7曾尝试Lowen→6,4，T8 HP7被围无法脱身，回载T7改走5,2→2,4→3,8；无人员损失。",
     "Ch16主线遗留永久损失6人：Dorcas/Matthew/Marcus/Bartre/Serra/Guy；16x的5人损失已从chapters.json ch16 permanent_losses中移除。",
     "新规：阵亡>2立即读档重开；当前本次重打线0阵亡。",
-    "Ch17 T1实际地图（ch17_r2_002_t1.sav）：Survive 1/11；10人全HP满；红18；Zoldam 1,17 HP28；旧成功线仅E/H/Oswin/Lyn苦撑11回合（Oswin旧线T6阵亡），本次有9角色+Merlinus。"
+    "Ch17 T1实际地图（ch17_r2_002_t1.sav）：Survive 1/11；10人全HP满；红18；Zoldam 1,17 HP28；旧成功线仅E/H/Oswin/Lyn苦撑11回合（Oswin旧线T6阵亡），本次有9角色+Merlinus。",
+    "Ch17 T1→T2：0阵亡；Oswin8,5/Hector11,4守住两楼梯；Wil被打至15；红6死；红17；T2。"
   ],
-  "recovery_point_sha256": "fb41de70ffa711c6b86943ba9e3b4aac9fcbb7c3c9e7e5733e5bbd293f7a9835",
-  "enemy_scanned_count": 18,
-  "enemy_inferred_remaining": 18,
-  "enemy_hud_left_ocr": 18,
+  "recovery_point_sha256": "754199f33e171fb614a7b9003cff721044a3d2b0e0a4d3c033b6b14ffed7138d",
+  "enemy_scanned_count": 17,
+  "enemy_inferred_remaining": 17,
+  "enemy_hud_left_ocr": 17,
   "enemy_count_note_zh": "Ch17 T1：红18（槽0-17全读）。敌方增援：Turn7等共15名（旧线经验：T7从左下x9-11,y13-15出现）；其他增援待验证。",
   "recovery_timeline_id": "ch17-restart-01",
   "timeline_id": "ch17-restart-01",

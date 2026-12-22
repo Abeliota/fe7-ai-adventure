@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T00:43:01+08:00",
+  "updated_at": "2026-12-23T00:52:08+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -800,10 +800,10 @@
       "label_zh": "第17章 海盗船 重打线 restart-01（16x重打0阵亡通关后接续；10人全活）",
       "status": "active",
       "started_at": "2026-12-23T00:34:22+08:00",
-      "latest_checkpoint": "saves/states/ch17_r2_002_t1.sav",
-      "latest_turn": 1,
-      "turns": 0,
-      "summary_zh": "Ch17重打线restart-01 T1实际地图：目标Survive 11回合（Turn1/11）；10人出战全HP满：Eliwood9,3 HP19；Lowen8,2 HP31；Rebecca11,2 HP17；Hector7,3 HP25 Lv7；Oswin8,3 HP35；Lyn10,3 HP24；Sain12,3 HP23；Kent11,4 HP22；Wil8,5 HP23；Merlinus9,1 HP19 Lv6。红18（Zoldam1,17 HP28 Lv18；red1 0,17 HP19；右/左两路海盗与黑牙）。"
+      "latest_checkpoint": "saves/states/ch17_r2_003_t2.sav",
+      "latest_turn": 2,
+      "turns": 1,
+      "summary_zh": "Ch17重打线restart-01 T2：Survive 2/11；0阵亡；Oswin8,5 HP35守左楼梯；Hector11,4 HP23/25守右楼梯；Wil8,4 HP15/23；Rebecca11,3；Lyn10,3；Eli10,2 HP19；Lowen8,2 HP31；Sain12,3 HP23；Kent12,2 HP22；Merlinus9,1；红17（red6已死；Zoldam1,17 HP28）。"
     }
   ]
 }
