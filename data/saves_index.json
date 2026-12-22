@@ -1,17 +1,17 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-22T08:29:36+08:00",
-  "current_recovery": "saves/states/ch17_019_t9.sav",
+  "generated_at": "2026-12-22T08:35:41+08:00",
+  "current_recovery": "saves/states/ch17_020_t9b.sav",
   "summary": {
-    "total_files": 1899,
-    "total_bytes": 266274095,
-    "tracked_files": 1898,
-    "tracked_bytes": 266143959,
-    "unique_sha256": 1888,
+    "total_files": 1900,
+    "total_bytes": 266401791,
+    "tracked_files": 1899,
+    "tracked_bytes": 266274095,
+    "unique_sha256": 1889,
     "duplicate_groups": 10,
     "duplicate_wasted_bytes": 1003172,
     "by_chapter": {
-      "unknown": 52,
+      "unknown": 53,
       "ch10": 310,
       "ch11": 56,
       "ch12": 43,
@@ -19500,11 +19500,25 @@
       "bytes": 130136,
       "chapter_id": null,
       "turn": 9,
+      "timeline_id": "main",
+      "purpose": "checkpoint",
+      "status": "historical",
+      "tracked": true,
+      "observed_mtime": "2026-12-22T08:27:47.606955+08:00"
+    },
+    {
+      "id": "save-7ae50eb92b5d",
+      "path": "saves/states/ch17_020_t9b.sav",
+      "kind": "state",
+      "sha256": "0f7b1ecaa662c234c5f6e60e200f4eafd91f77198ec01181f909a566c91ec2f2",
+      "bytes": 127696,
+      "chapter_id": null,
+      "turn": 9,
       "timeline_id": "ch16-restart-12",
       "purpose": "current_recovery",
       "status": "current",
       "tracked": false,
-      "observed_mtime": "2026-12-22T08:27:47.606955+08:00"
+      "observed_mtime": "2026-12-22T08:35:25.928180+08:00"
     },
     {
       "id": "save-7fa356f1a955",
@@ -26440,7 +26454,7 @@
       "id": "save-26819ae4d0c8",
       "path": "saves/gba/FE7.sav",
       "kind": "gba_save",
-      "sha256": "34f403fa57cc5111913e384856a3f842356f3d62eb18312d134ebfa08ab3d094",
+      "sha256": "6c6c7bb4bb5af2614476303835a7f13c90e5b79b0976ff9bcf17138dc320df6a",
       "bytes": 32768,
       "chapter_id": null,
       "turn": null,
@@ -26448,7 +26462,7 @@
       "purpose": "checkpoint",
       "status": "historical",
       "tracked": true,
-      "observed_mtime": "2026-12-22T08:27:31.448000+08:00"
+      "observed_mtime": "2026-12-22T08:35:06.743000+08:00"
     },
     {
       "id": "save-1af20c5bafc7",
