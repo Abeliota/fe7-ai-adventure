@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T00:52:08+08:00",
+  "updated_at": "2026-12-23T01:22:08+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -800,10 +800,10 @@
       "label_zh": "第17章 海盗船 重打线 restart-01（16x重打0阵亡通关后接续；10人全活）",
       "status": "active",
       "started_at": "2026-12-23T00:34:22+08:00",
-      "latest_checkpoint": "saves/states/ch17_r2_003_t2.sav",
-      "latest_turn": 2,
-      "turns": 1,
-      "summary_zh": "Ch17重打线restart-01 T2：Survive 2/11；0阵亡；Oswin8,5 HP35守左楼梯；Hector11,4 HP23/25守右楼梯；Wil8,4 HP15/23；Rebecca11,3；Lyn10,3；Eli10,2 HP19；Lowen8,2 HP31；Sain12,3 HP23；Kent12,2 HP22；Merlinus9,1；红17（red6已死；Zoldam1,17 HP28）。"
+      "latest_checkpoint": "saves/states/ch17_r2_006_t5.sav",
+      "latest_turn": 5,
+      "turns": 4,
+      "summary_zh": "Ch17重打线restart-01 T5：Survive 5/11；0阵亡；Oswin8,5 HP21/36 Lv17（Iron lance15）；Hector11,4 HP16/26 Lv8（Wolf Beil1）；Lyn8,4 HP24；Rebecca11,3 HP17/18 Lv3；Wil8,3 HP5/24 Lv6；Eli10,2 HP19；Lowen8,2 HP31；Sain12,3 HP23；Kent12,2 HP22；Merlinus9,1 HP19；红15（Zoldam1,17 HP28；E2 11,5 HP3；E3 9,5 HP6；E14 8,6 HP4等）。T3杀E8/E11；T4首次Lyn阵亡→回载T4重做（Lyn退8,4），0阵亡。"
     }
   ]
 }
