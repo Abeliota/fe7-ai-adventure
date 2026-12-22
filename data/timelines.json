@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T03:43:37+08:00",
+  "updated_at": "2026-12-23T04:21:36+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -811,10 +811,10 @@
       "label_zh": "第18章 恐怖之岛 The Dread Isle 重打线restart-01（Ch17 0阵亡通关后接续；10人全活满血）",
       "status": "active",
       "started_at": "2026-12-23T03:29:50+08:00",
-      "latest_checkpoint": "saves/states/ch18_r2_003_t1.sav",
-      "latest_turn": 1,
-      "turns": 0,
-      "summary_zh": "Ch18 The Dread Isle Turn1开局：目标Defeat Uhai；10人满血（Eliwood3,6 HP19；Lowen7,3 HP31；Rebecca7,4 HP18；Hector1,5 HP26；Oswin3,5 HP38；Lyn6,5 HP24；Sain4,6 HP23；Kent6,6 HP22；Wil3,7 HP24；Merlinus1,9 HP20）。敌21（内存扫描）；Uhai大概率E14 15,19 HP23 Lv12。已过开场剧情/Prep。"
+      "latest_checkpoint": "saves/states/ch18_r2_008_t4.sav",
+      "latest_turn": 4,
+      "turns": 3,
+      "summary_zh": "Ch18 The Dread Isle T4：0阵亡；红22；Uhai=E0 13,22 HP33 Lv7。T1 Lowen10,3/Lyn8,4/Rebecca8,5/Eli5,8等推进→Lyn反杀E6升Lv11；T2 Wil杀E17→Eli HP12；Fiora出现；T3初试Rebecca被Longbow杀→回载T3重做：Rebecca→6,7 Trade药给Eli，Eli HP5→15，Wil→5,9杀E1；EP0阵亡→T4。T4：Eli6,8 HP15；Lowen10,3 HP31；Rebecca6,7 HP18；Hector3,4 HP25；Oswin4,5 HP38；Lyn8,4 HP24 Lv11；Sain5,7 HP23；Kent9,6 HP22；Wil5,9 HP17 EXP86；Merlinus1,9 HP20；Fiora绿6,2 HP18。"
     }
   ]
 }
