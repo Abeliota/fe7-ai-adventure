@@ -1,222 +1,258 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-22T21:59:53+08:00",
-  "observed_at": "2026-12-22T21:54:10+08:00",
+  "updated_at": "2026-12-22T22:16:12+08:00",
+  "observed_at": "2026-12-22T22:16:12+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第19章重开线restart-01 Turn4（Eliwood6,19 Lv8 HP22/23 EXP1；Hector6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24；Rapier耐久已消耗需省用）",
+  "status_label": "游玩中 · 第16x章 港町巴顿 重打线restart-01 Turn1（10人全活：Eli21,9/Lowen20,7/Rebecca19,8/Hector19,10/Oswin22,10/Lyn22,8/Sain20,9/Kent20,10/Wil21,10/Merlinus21,13；目标Reach Fargus）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
-  "chapter_id": "ch19",
-  "chapter_title_zh": "龙之门（暂译）",
+  "chapter_id": "ch16",
+  "chapter_title_zh": "第16x章 港町巴顿（The Port of Badon）",
   "story": "艾利乌德篇",
-  "turn": 4,
+  "turn": 1,
   "phase": "player_phase_start",
-  "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "Ch19重开线restart-01 T1→T4（正式恢复点 ch19_r2_004_t4.sav）：T1全员原地Wait（EP H25→23，Longbow打Lyn miss）→T2（E6,19 HP22 EXP57、H6,17 HP23、Lyn8,17 HP31、红25）。T2全员原地Wait→EP：Iron lance打E，E反击（EXP57→68）；Iron sword打H（H23→20，EXP89）；Longbow打Lyn miss；Silverbow打E miss；Steelbow打H（20）→T3（E6,19 HP22 Lv7 EXP68、H6,17 HP20、Lyn8,17 HP31 EXP24、红25）。T3：E6,19击杀red14(6,18 HP9 Iron lance，Rapier7×2)→升Lv8（HP23+1、Str7+1、Luck10+1、Def9+1，EXP→1），红25→24；H6,17→6,18；Lyn8,17原地Wait。EP：Steel lance打H（H20，EXP→90）、Iron sword/Longbow/Silverbow/Steelbow集火Lyn（Lyn31→23，EXP→28）；E无伤→T4：E6,19 Forest Lv8 HP22/23 EXP1；H6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24（red6 7,18 HP28、red9 6,17 HP23、red10 8,19 HP20、red13 7,17 HP25、red2 8,15 HP24、red7 5,15 HP24；Cameron 10,7 HP31；Boss 12,2 HP34）。重要：Rapier耐久已因T2反击/T3击杀消耗数点，必须省用。",
-  "recovery_point": "saves/states/ch19_r2_004_t4.sav",
-  "recovery_point_description": "Ch19重开线restart-01 Turn4：Eliwood6,19 Forest Lv8 HP22/23 EXP1；Hector6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24。目标Seize throne。",
-  "previous_stable_checkpoint": "saves/states/ch19_r2_003_t3.sav",
+  "objective_zh": "Reach Fargus（与Fargus对话/到达Fargus旁）",
+  "progress_zh": "用户指示（Round140）：无法接受Ch16x阵亡Lowen/Kent/Wil/Sain/Rebecca，要求“重新回到16x章节”，并立新规：若死亡人数超过2，就重新读档重开。已回载ch16x_002_t1_map.sav（T1实际地图起点，10人全活）并建立新线ch16x-restart-01；旧ch16-restart-13标superseded（其中Ch16/16x已完成但16x阵亡5人+Merlinus）。攻略要点：16x目标Reach Fargus（与Fargus对话/靠近），不必清敌；走北侧/上方路线（敌人分散）；不要杀Fargus（2,8 HP58）或Dart（22,3 HP22，Ch18自动加入）；可访问村庄招Canas；第2-3回合Damian+骑兵/修女增援。当前T1起点10人：Eliwood21,9 Lv2 HP19 EXP25；Lowen20,7 Lv12 HP31；Rebecca19,8 Lv2 HP17 EXP80；Hector19,10 Lv6 HP24 EXP23；Oswin22,10 Lv16 HP35 EXP32；Lyn22,8 Lv10 HP24 EXP62；Sain20,9 Lv8 HP23 EXP65；Kent20,10 Lv6 HP22 EXP40；Wil21,10 Lv5 HP23 EXP32；Merlinus21,13 Lv5 HP18。红14位置见enemy_positions。",
+  "recovery_point": "saves/states/ch16x_002_t1_map.sav",
+  "recovery_point_description": "Ch16x The Port of Badon 重打线restart-01 Turn1：10人出战全活（Eliwood21,9 HP19；Lowen20,7 HP31；Rebecca19,8 HP17；Hector19,10 HP24；Oswin22,10 HP35；Lyn22,8 HP24；Sain20,9 HP23；Kent20,10 HP22；Wil21,10 HP23；Merlinus21,13 HP18）；红14（Fargus 2,8 HP58；Dart 22,3 HP22勿杀）；目标Reach Fargus。",
+  "previous_stable_checkpoint": "saves/states/ch16x_002_t1_map.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
     {
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
-      "level": 8,
-      "hp": 22,
-      "max_hp": 23,
-      "exp": 1,
+      "level": 2,
+      "hp": 19,
+      "max_hp": 19,
+      "exp": 25,
       "pos": [
-        6,
-        19
+        21,
+        9
       ],
-      "acted": false,
-      "status": "near_full_hp"
+      "acted": false
+    },
+    {
+      "character_id": "lowen",
+      "name_zh": "罗文",
+      "level": 12,
+      "hp": 31,
+      "max_hp": 31,
+      "exp": 0,
+      "pos": [
+        20,
+        7
+      ],
+      "acted": false
+    },
+    {
+      "character_id": "rebecca",
+      "name_zh": "蕾贝卡",
+      "level": 2,
+      "hp": 17,
+      "max_hp": 17,
+      "exp": 80,
+      "pos": [
+        19,
+        8
+      ],
+      "acted": false
     },
     {
       "character_id": "hector",
       "name_zh": "赫克托尔",
-      "level": 8,
-      "hp": 20,
-      "max_hp": 25,
-      "exp": 90,
+      "level": 6,
+      "hp": 24,
+      "max_hp": 24,
+      "exp": 23,
       "pos": [
-        6,
-        18
+        19,
+        10
       ],
-      "acted": false,
-      "status": "wounded"
+      "acted": false
+    },
+    {
+      "character_id": "oswin",
+      "name_zh": "奥森",
+      "level": 16,
+      "hp": 35,
+      "max_hp": 35,
+      "exp": 32,
+      "pos": [
+        22,
+        10
+      ],
+      "acted": false
     },
     {
       "character_id": "lyn",
       "name_zh": "琳",
-      "level": 17,
-      "hp": 23,
-      "max_hp": 31,
-      "exp": 28,
+      "level": 10,
+      "hp": 24,
+      "max_hp": 24,
+      "exp": 62,
       "pos": [
-        8,
-        17
+        22,
+        8
       ],
-      "acted": false,
-      "status": "wounded"
+      "acted": false
+    },
+    {
+      "character_id": "sain",
+      "name_zh": "赛因",
+      "level": 8,
+      "hp": 23,
+      "max_hp": 23,
+      "exp": 65,
+      "pos": [
+        20,
+        9
+      ],
+      "acted": false
+    },
+    {
+      "character_id": "kent",
+      "name_zh": "肯特",
+      "level": 6,
+      "hp": 22,
+      "max_hp": 22,
+      "exp": 40,
+      "pos": [
+        20,
+        10
+      ],
+      "acted": false
+    },
+    {
+      "character_id": "wil",
+      "name_zh": "威尔",
+      "level": 5,
+      "hp": 23,
+      "max_hp": 23,
+      "exp": 32,
+      "pos": [
+        21,
+        10
+      ],
+      "acted": false
+    },
+    {
+      "character_id": "merlinus",
+      "name_zh": "梅林努斯",
+      "level": 5,
+      "hp": 18,
+      "max_hp": 18,
+      "exp": 255,
+      "pos": [
+        21,
+        13
+      ],
+      "acted": false
     }
   ],
-  "enemies_remaining": 24,
-  "enemy_boss": "Darin（推测，General，12,2 HP34）",
+  "enemies_remaining": 14,
+  "enemy_boss": "Fargus（2,8 HP58，对话目标，勿攻击）；Damian（增援）",
   "enemy_positions": [
     [
-      12,
       2,
+      8,
+      58
+    ],
+    [
+      5,
+      11,
       34
     ],
     [
-      10,
-      7,
-      31
-    ],
-    [
+      9,
       8,
-      15,
-      24
-    ],
-    [
-      1,
-      2,
-      22
-    ],
-    [
-      7,
-      9,
-      25
-    ],
-    [
-      1,
-      9,
-      22
-    ],
-    [
-      7,
-      18,
       28
     ],
     [
-      5,
-      15,
-      24
+      9,
+      7,
+      27
     ],
     [
-      20,
-      2,
-      21
-    ],
-    [
-      6,
-      17,
+      8,
+      8,
       23
     ],
     [
-      8,
-      19,
-      20
-    ],
-    [
-      11,
-      7,
-      20
-    ],
-    [
-      9,
-      7,
-      24
-    ],
-    [
-      7,
-      17,
-      25
-    ],
-    [
-      2,
-      1,
-      26
-    ],
-    [
+      12,
       0,
-      3,
-      21
-    ],
-    [
-      13,
-      3,
-      20
-    ],
-    [
-      9,
-      9,
-      20
-    ],
-    [
-      9,
-      8,
-      19
-    ],
-    [
-      21,
-      1,
       22
     ],
     [
-      4,
-      5,
-      19
+      6,
+      2,
+      21
     ],
     [
-      11,
-      3,
-      19
+      18,
+      0,
+      21
     ],
     [
       8,
-      9,
-      24
+      7,
+      28
     ],
     [
-      16,
-      15,
-      25
+      11,
+      13,
+      27
+    ],
+    [
+      22,
+      3,
+      22
+    ],
+    [
+      9,
+      6,
+      23
+    ],
+    [
+      9,
+      9,
+      22
+    ],
+    [
+      12,
+      14,
+      26
     ]
   ],
   "next_actions_zh": [
-    "【攻略新发现】Legault可在T2-T4用Eliwood/Lyn的Talk招募（T4在11,2；Slot26 HP26 Lv12 Thief；Steel Sword+Lockpick+Light rune）。招募他=第4名战力+钢剑+开锁，可能逆转！",
-    "当前官方T4 r2：E6,19；H6,18；Lyn8,17；Legault在11,2太远。建议回载ch19_r2_002_t2.sav（或再Prep重开）从T2起让E尽快向上接近Legault（E移动受地形限制约3格/回合：6,19→6,16→6,13→6,11→…；T4 Legault到11,2）；也可尝试用Lyn（但受地形限制）。",
-    "招募Legault后可交易Steel Sword给Eliwood（解决Rapier只剩10耐久问题）；Legault用Lockpick开箱/偷Member Card；秘密商店可买Steel Blade/Silver Blade。",
-    "宝箱：Brave Bow(southwest room)、Blue Gem/Luna(northwest room)、Barrier/Guiding Ring(eastern room)。Member Card由Turn6/7 east stairs登场的敌盗贼携带（需偷取，不可击杀掉落）。"
+    "【新规】用户：若阵亡人数超过2，立即读档重开；目标是拯救16x的Lowen/Kent/Wil/Sain/Rebecca（最低0阵亡）。",
+    "16x重打线restart-01 T1（ch16x_002_t1_map.sav）：10人全活；红14：Fargus2,8 HP58(勿杀)、Dart22,3 HP22(勿杀)、red1 5,11 HP34、red2 9,8 HP28、red3 9,7 HP27、red4 8,8 HP23、red5 12,0 HP22、red6 6,2 HP21、red7 18,0 HP21、red8 8,7 HP28、red9 11,13 HP27、red11 9,6 HP23、red12 9,9 HP22、red13 12,14 HP26。",
+    "攻略路线：不要像上次那样让Lowen冲13,7送死；按攻略从上方（北侧）前进，主力结队，避开/逐个击破海盗；只需一人到达Fargus旁对话（Reach Fargus）即通关；可让Eliwood/Lowen等沿右上→上方→左侧绕行。",
+    "上一线教训：T1 Lowen→13,7被Killer axe/bow集火、T4阵亡；T2 Rebecca19,8被袭HP17→7；T5-13 Wil/Sain/Kent/Rebecca陆续在混战中被杀。本次须全队机动/保护弱小，不再留守原地。"
   ],
   "uncertainties": [
-    "Rapier剩余耐久未精确确认（约10左右？）；必须保守。",
-    "重开后同旧线T4c状态；后续T5f、T8等路线可参考，但需更省武器。"
+    "16x敌强我弱（Lowen31/ Oswin35等），必须按攻略走上方路线，避免被Killer武器集火。",
+    "用户新规：阵亡>2立即重开；当前0阵亡。"
   ],
   "evidence": {
-    "ch19_r2_t4_screenshot": "screenshots/highlights/ch19/ch19_r2_t4.png",
-    "ch19_r2_t4_save": "saves/states/ch19_r2_004_t4.sav",
-    "ch19_r2_t1_save": "saves/states/ch19_r2_001_t1.sav",
-    "old_line_failed_save": "saves/states/ch19_009_t9.sav"
+    "ch16x_r2_t1_screenshot": "screenshots/highlights/ch16/ch16x_r2_t1.png",
+    "ch16x_r2_t1_save": "saves/states/ch16x_002_t1_map.sav",
+    "old_ch16x_final": "saves/states/ch16x_030_t28.sav"
   },
   "notes": [
-    "Ch19重开线restart-01 T4：E6,19 Forest Lv8 HP22/23 EXP1；H6,18 HP20/25 EXP90；Lyn8,17 HP23/31 EXP28；红24。",
-    "T1/T2全员Wait（turtle）；T3 E击杀red14(6,18 HP9)升Lv8，H6,18；EP H20、Lyn23→T4。",
-    "Rapier耐久被T2反击/T3击杀消耗数点（起始14），必须省用；旧线是在T9 EP耗尽破碎。",
-    "T4截图shot-ch19-r2-4：screenshots/highlights/ch19/ch19_r2_t4.png；T1-T4 r2存档齐。",
-    "攻略调查（Round139）：本章正常可上场14人（+Merlinus）；我们只有3人是因为此前永久阵亡过多（只剩E/H/Lyn可战）。特殊机制：Legault（Thief Lv12 HP26，Steel Sword+Lockpick+Light rune）T2出现在左上角(0,1)，可被Eliotwood或Lyn用Talk招募（T4时他在11,2）；招募后多1名可战+钢剑可交易给Eliwood+Lockpick开箱/偷Member Card。Member Card在T6登场的敌盗贼身上（需Legault/盗贼偷，不能击杀掉落）；秘密商店（西北/东南）卖Iron Blade980/Steel Blade1250/Silver Blade1800/Physic/Unlock等，需Member Card。宝箱：Brave Bow、Blue Gem、Luna、Guiding Ring、Barrier。"
+    "【16x重打线restart-01 T1】10人全活：Eliwood21,9 Lv2 HP19 EXP25；Lowen20,7 Lv12 HP31；Rebecca19,8 Lv2 HP17 EXP80；Hector19,10 Lv6 HP24 EXP23；Oswin22,10 Lv16 HP35 EXP32；Lyn22,8 Lv10 HP24 EXP62；Sain20,9 Lv8 HP23 EXP65；Kent20,10 Lv6 HP22 EXP40；Wil21,10 Lv5 HP23 EXP32；Merlinus21,13 Lv5 HP18。",
+    "目标Reach Fargus：Fargus2,8 HP58（勿攻击）；Dart22,3 HP22（勿杀，Ch18加入）。",
+    "攻略：走北侧路线，避免正面混战；只需Talk Fargus或到其旁；增援T2-3(Damian+骑兵+修女)；村庄可招Canas。",
+    "旧16x线损失：Lowen(T4-5)、Kent(T8-10)、Wil/Sain(T10-13)、Rebecca(T14-19)+Merlinus；本次立规≤2阵亡否则重读档。"
   ],
-  "recovery_point_sha256": "6440e1503098901972f2eae21c8edec402dc86bacab954d982809ad1d7c2f015",
-  "enemy_scanned_count": 24,
-  "enemy_inferred_remaining": 24,
-  "enemy_hud_left_ocr": 24,
-  "enemy_count_note_zh": "Ch19重开T4内存红24（已扫描实际位置）；T3击杀red14后25→24。",
-  "recovery_timeline_id": "ch19-restart-01",
-  "timeline_id": "ch19-restart-01",
+  "recovery_point_sha256": "12dccab27d1e96870a769148f4eff9ab333a086606e6f08a3eb9ba9deadefd2a",
+  "enemy_scanned_count": 14,
+  "enemy_inferred_remaining": 14,
+  "enemy_hud_left_ocr": 14,
+  "enemy_count_note_zh": "16x重打T1：HUD红14（含Fargus 2,8 HP58/对话目标与Dart 22,3 HP22/勿杀）。",
+  "recovery_timeline_id": "ch16x-restart-01",
+  "timeline_id": "ch16x-restart-01",
   "green_allies": [],
   "green_ally_note_zh": "16x实际地图无绿方单位（槽50-59 HP0）。",
   "permanent_losses": [
@@ -264,5 +300,8 @@
     "guy",
     "matthew"
   ],
-  "fallback_checkpoint": "saves/states/ch17_025_t11d.sav"
+  "fallback_checkpoint": "saves/states/ch17_025_t11d.sav",
+  "run_rules": [
+    "【用户新规 Round140】永久阵亡人数超过2人 → 立即读档/重开；绝对目标是0阵亡（最多2）救回16x的Lowen/Kent/Wil/Sain/Rebecca。"
+  ]
 }
