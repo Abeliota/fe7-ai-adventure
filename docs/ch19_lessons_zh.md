@@ -30,6 +30,11 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T22→T23：敌人推进到 9,7/10,4，红26（全员存活）
+- 已实机确认正确 End 操作：**所有单位 Wait 后，在地图菜单把指针从 Unit 按 Up 到 End（或 Down4），再按 A**；菜单截图见 `screenshots/observations/t22_endmenu_up.png`。按 Start 只是小地图。
+- T22 EP 敌人推进：E1 9,7 HP20、E2 10,7 HP19（Steelbow）；E6 10,4 HP22；E9 12,3 HP22；E10 10,2 HP19；E11 9,2 HP19；E12 6,1 HP22；E13 7,1 HP22；E21 4,5 HP20；E5 1,9 HP23；等。
+- T23 档：`saves/states/ch19_r4_030_t23.sav`；Oswin6,11 HP27；Lowen6,15 HP5；Sain6,16 HP6；Kent5,17 HP7；Wil12,21 HP7。红26 全员存活。
+
 ## T21→T22：红25（全员存活；上左增援）
 - T21：Oswin 6,11→6,9 推进；T21 EP 无战斗；T22 敌增援使红25（E1 12,5、E2 12,4、E6 9,1、E9 9,3、E10 5,2、E11 5,1、E12 3,0、E13 4,0、E5 1,9 等）。
 - T22 档：`saves/states/ch19_r4_029_t22.sav`；Oswin6,9 HP27；Lowen6,15 HP5；Sain6,16 HP6；Kent5,17 HP7。E7 4,12 HP19；E0 Darin12,2 HP34；等 25 敌。
