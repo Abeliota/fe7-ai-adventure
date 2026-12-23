@@ -39,6 +39,12 @@
 - T11 注意：Oswin 从 6,14 走到 **5,15** 可用 Steel lance 杀 E13(5,16 HP8)；Lowen 从 6,18→5,18 打 E28 只能到 HP8（不能一回合杀）。**不要**让 Kent 去 6,13：上一轮实测 T11 EP 被 Slim lance + Longbow + Thunder 链杀并 GameOver。T11 需先处理贴脸的 E13/E28，同时让 Kent 躲开 E2 Longbow(8,15) 的射程 3，并防 E7 4,13。
 - 回载链：T10 `ch19_r4_012_t10.sav` → T9 `ch19_r4_009_t9.sav`；T9 的 Steel lance 交易与 Vulnerary 取用已验证可行。
 
+#### T11 已尝试验证（均失败，已回载 T11）
+- A：Kent→6,13 → 被 **E7 Thunder(4,13)+E28 Slim lance+E2 Longbow** 链杀，Eli 亦亡。
+- B：Oswin→5,15 杀 E13（HP8→0）；Wil→7,21 Ironbow 打 E10(6,20 HP18) 17 伤并击杀（E10 Steel lance 不能反击，Wil 升 Lv8）；Lowen→5,18 打 E28→HP8；Kent→6,12 → **Cameron(10,7→6,11) Halberd dmg21 秒杀 Kent**，Eli 随后被 Iron lance 杀。
+- C：Kent 留 6,16 → E2 Longbow(8,15)+E28 贴脸威胁未解。
+- 新认识：**E7 4,13 是 Thunder mage (range2)**；**E1 Cameron 10,7 在 T11 EP 南下到 6,11**，对 6,12 的骑兵用 Halberd 21 伤；E2 Longbow range3、E28 Slim lance、E10(6,20) Steel lance 飞马（可被 Wil 7,21 Ironbow 杀）同时存在。T11 必须先解决 Cameron/E2/E28 中至少两类，或让 Kent 完全离开其 mov8+1 与弓/法射程。
+
 ### 备选：r3 T10（`ch19_r3_018_t10.sav`）
 - 全员存活但全体残血、31 敌，已不如 r4 T11。
 

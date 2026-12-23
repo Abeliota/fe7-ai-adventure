@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T03:20:39+08:00",
-  "observed_at": "2026-12-24T03:20:39+08:00",
+  "updated_at": "2026-12-24T03:31:48+08:00",
+  "observed_at": "2026-12-24T03:31:48+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 restart-04 T11起点（红27；全员存活；Kent2带Eli；E13 5,16 HP8；E28 5,17 HP19；Oswin37）",
   "is_live": false,
@@ -288,16 +288,17 @@
   ],
   "next_actions_zh": [
     "Ch19 restart-04 T11起点（saves/states/ch19_r4_013_t11.sav；红27；全员存活）：Eli6,16 HP1被Kent6,16 HP2背；Hector6,18 HP16被Lowen6,18 HP22背；Lyn6,17 HP4被Sain6,17 HP22背；Oswin6,14 HP37；Wil12,21 HP7；Merlinus11,21 HP20。",
-    "T11必须：先处理E13 5,16 HP8（Slim lance，贴Kent6,16）与E28 5,17 HP19（Slim lance，贴Sain6,17/Lowen外侧）。Oswin5,15 Steel lance可杀E13（上一轮已验证可走到5,15并杀E13→HP0）；Lowen可从6,18→5,18 Iron sword打E28（HP19→8，不能一回合杀）。",
-    "Kent HP2仍极危：E2 Longbow在8,15（range3）可打Kent6,16；E13/E28贴脸也会攻击；T11上一轮把Kent移到6,13后被E7 Armorslayer/Longbow/Thunder链杀并GameOver，不可取。需先清理E7/E2或把Kent藏到6,14/6,15后方并清掉贴脸飞马。",
-    "T11轮E13/E28/E10飞马与E2/E7威胁叠加；建议回载T10（saves/states/ch19_r4_012_t10.sav）或T9（ch19_r4_009_t9.sav），在T10先杀/堵E13、E28，并让Kent用Vulnerary后站到6,17或更安全位置；或先杀E2 Longbow/E7（Oswin在5,15可攻击E7，若先不杀E13?）。不要牺牲任何人。",
-    "备选：r3 T10（ch19_r3_018_t10.sav）全员存活但全体残血+31敌；r4 T11整体更优。"
+    "T11已试并失败（均回载T11）：(a) Kent→6,13：被E7 Thunder+E28 Slim lance+E2 Longbow链杀，Eli亦亡；(b) Oswin杀E13、Lowen打E28、Kent→6,12：Cameron从10,7冲到6,11用Halberd秒杀Kent21，Eli随后被Iron lance杀；(c) 保留Kent6,16：E2 Longbow(8,15)+E28贴脸威胁仍在。",
+    "T11关键威胁：E1 Cameron(10,7 HP31，Halberd克骑兵，mov约8)可到6,11/6,12杀Kent；E2 Longbow(8,15,range3)可打6,16；E13 5,16 HP8 Slim lance；E28 5,17 HP19 Slim lance；E7 4,13 Thunder range2；E10 6,20 HP18 Steel lance飞马（已可被Wil在7,21 Ironbow满血秒杀/升Lv8）。",
+    "已验证的T11动作：Oswin6,14→5,15 Steel lance杀E13（HP8→0）；Wil12,21→7,21 Ironbow打E10(6,20 HP18) 伤害17→击杀（E10 Steel lance无法反击，Wil升Lv8）；Lowen6,18→5,18 Iron sword打E28(HP19→8，不能一回合杀)；Kent6,16→6,12会吃Cameron，不能走；Kent→6,13吃E7 Thunder。",
+    "建议：回载T10(ch19_r4_012_t10.sav)或T9，先在T10集火/阻挡Cameron或E2 Longbow（Cameron HP31；Oswin Steel lance?/Wil?），或把Kent放在Cameron mov8+1打不到的位置并同时避开E2/E28；T11若能把E10先杀（Wil→7,21）后，需解决E28与E2/Cameron，Kent不能再暴露。",
+    "备选r3 T10全员存活但全体残血31敌；r4 T11为当前最佳。"
   ],
   "uncertainties": [
-    "T11：Kent6,16 HP2；E13 5,16 HP8 与 E28 5,17 HP19 两只Slim lance飞马贴脸；E2 8,15 Longbow(range3)可打6,16；E7 4,13 Armorslayer；E10 0,21新飞马。",
-    "T11测试：Kent→6,13（认为E7不动）后，T11 EP被Slim lance+Longbow+Thunder链杀，Eli/Lyn(?)也亡，GameOver；已回载T11。",
-    "T11测试：Oswin5,15 Steel lance杀E13可行；E13死；Lowen6,18→5,18打E28只降到8。Kent→6,13后T11 EP E28?/E?杀Kent并Longbow/Thunder杀Eli；不可重犯。",
-    "T10：Kent用Vulnerary→13；T10 EP Longbow打至2并升Lv8（HP24满）；Sain移6,17挡飞马；E19治疗被Oswin杀；E18被Lowen杀；敌27。"
+    "T11尝试均因Kent（HP2）被Cameron Halberd、E7 Thunder+Longbow或E28/E13 Slim lance链杀而GameOver；已回载T11，尚未通关。",
+    "E1 Cameron在T11 EP首次主动南下：10,7→6,11攻击Kent6,12（Halberd dmg21，骑兵特效）；T11把他当成远处圣骑士是致命误判。",
+    "E28 5,17 HP19 Slim lance与E13 5,16 HP8同时贴脸；Oswin可杀E13，Lowen只能把E28打到8。",
+    "E2 Longbow 8,15 range3可打6,16；E7 4,13是Thunder mage(range2)，不是纯近战。"
   ],
   "evidence": {
     "ch19_r3_t10": "saves/states/ch19_r3_018_t10.sav",
@@ -450,6 +451,9 @@
     "弓手射程按3计算时，6,15/6,16都可能被8,15/9,14的Longbow或6,12的Steelbow打到；残血Lord/骑兵要躲到移动后仍够不到的格子，或先杀弓手。",
     "飞马增援E13/E18/E19/E28：会贴脸Slim lance/Steel lance；E28 5,17与E13 5,16同时贴脸时，HP2的Kent/HP22的Sain都会受到威胁，必须先清或堵。",
     "多目标攻击时：在预测界面按Up/Down/Right可切换目标（Oswin在6,14可切E10 Steelbow或E19 Mend）；不要默认只打第一个目标。",
-    "Steelbow/弓在随机化ROM的实际射程与预期可能不同（E10从6,12可打6,15/6,16），必须以预测为准。"
+    "Steelbow/弓在随机化ROM的实际射程与预期可能不同（E10从6,12可打6,15/6,16），必须以预测为准。",
+    "T11新教训：Cameron(10,7)在T11 EP会南下到6,11，以Halberd打6,12的Kent dmg21；任何把Kent放在6,12的计划都会先被Cameron秒。",
+    "T11新教训：E7 4,13是Thunder mage(range2)，可打6,13/5,14等；Kent6,13会同时吃Thunder+Slim lance+Longbow。",
+    "T11新发现：Wil→7,21 Ironbow可打E10(6,20)17伤并击杀（E10 Steel lance无法反击），是处理底部飞马的好办法；Lowen→5,18可把E28(HP19)打到8。"
   ]
 }

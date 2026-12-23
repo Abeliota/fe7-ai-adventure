@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-24T02:23:57+08:00",
+  "updated_at": "2026-12-24T03:31:48+08:00",
   "categories": {
     "game_mechanic": "游戏客观机制",
     "general_tactic": "一般战术原则",
@@ -663,6 +663,34 @@
         "操作",
         "Rescue",
         "Drop"
+      ]
+    },
+    {
+      "id": "EXP-021",
+      "title_zh": "Cameron的Halberd与弓/法夹击：T11的Kent必须同时躲开三类威胁",
+      "title_en": "Cameron Halberd plus bow/mage crossfire",
+      "category": "map_specific",
+      "statement_zh": "Ch19时Cameron(E1 10,7)会在T11 EP南下到6,11，以Halberd对6,12的Kent造成21伤害；同时E7(4,13)是Thunder mage(range2)，E2(8,15) Longbow range3，E28 Slim lance贴脸。HP2的Kent无论去6,12（Cameron）或6,13（Thunder+Slim lance+Longbow）都会被链杀；必须先清Cameron/E2/E28中至少两类，或把Kent放在其mov8+1与弓/法射程之外。",
+      "trigger_zh": "Ch19 T11前后，Kent残血、Cameron仍在场时。",
+      "source_chapter_ids": [
+        "ch19"
+      ],
+      "evidence": [
+        "data/events.jsonl#ev-ch19-r4-006",
+        "saves/states/ch19_r4_013_t11.sav"
+      ],
+      "exceptions_zh": [
+        "若先击杀/堵住Cameron或把Kent由高HP单位背着且不进入范围，可降低风险。"
+      ],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [],
+      "violations": [],
+      "tags": [
+        "Cameron",
+        "Halberd",
+        "T11",
+        "Kent"
       ]
     }
   ]
