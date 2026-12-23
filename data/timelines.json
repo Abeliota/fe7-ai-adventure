@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T14:07:35+08:00",
+  "updated_at": "2026-12-23T14:19:53+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -822,10 +822,10 @@
       "label_zh": "第19章 The Dragon's Gate 新线 restart-02（承接Ch18通关，8人+Ninian）",
       "status": "active",
       "started_at": "2026-12-23T09:20:39+08:00",
-      "latest_checkpoint": "saves/states/ch19_r2_080_t28_afterE10.sav",
+      "latest_checkpoint": "saves/states/ch19_r2_084_t28.sav",
       "latest_turn": 28,
       "turns": 27,
-      "summary_zh": "Ch19 T28中段（红29；无阵亡）：E10已被Sain击杀（Sain升Lv12 HP9 EXP10已动，10,21）；Eli8,19被Oswin背；Oswin8,19 HP12 EXP89未动；Hector12,21被Kent背；Kent12,21 HP12 EXP10未动；Lowen9,20 HP12背Wil；Wil9,20 HP1；Lyn0,21 HP7；Merlinus11,21 HP10。E2 6,19 Thunder；E4 8,17 Thunder；E13 7,18；等29敌。"
+      "summary_zh": "Ch19 T28起点（新线；红30；无阵亡）：Eli8,19被Oswin背；Oswin8,19 HP12 EXP89；Hector11,20被Kent背；Kent11,20 HP12 EXP10；Lowen9,20 HP12背Wil；Wil9,20 HP1；Lyn0,21 HP7；Sain12,21 HP9 Lv11 EXP76（安全）；Merlinus11,21 HP10。E10 10,21 HP16；E2 6,19 Thunder；E4 8,17 Thunder；E13 7,18；E14 6,17；E18 5,16；E6 5,17；等30敌。"
     }
   ]
 }
