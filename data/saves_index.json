@@ -1,13 +1,13 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-23T10:06:35+08:00",
+  "generated_at": "2026-12-23T10:20:10+08:00",
   "current_recovery": "saves/states/ch19_r2_012_t8.sav",
   "summary": {
-    "total_files": 2156,
-    "total_bytes": 303842733,
-    "tracked_files": 2152,
-    "tracked_bytes": 303261603,
-    "unique_sha256": 2144,
+    "total_files": 2157,
+    "total_bytes": 303984453,
+    "tracked_files": 2156,
+    "tracked_bytes": 303842733,
+    "unique_sha256": 2145,
     "duplicate_groups": 11,
     "duplicate_wasted_bytes": 1149995,
     "by_chapter": {
@@ -21,7 +21,7 @@
       "ch16": 456,
       "ch17": 38,
       "ch18": 198,
-      "ch19": 31,
+      "ch19": 32,
       "ch01": 21,
       "ch02": 15,
       "ch03": 18,
@@ -23071,7 +23071,7 @@
       "timeline_id": "main",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-23T09:58:00.061226+08:00"
     },
     {
@@ -23085,7 +23085,7 @@
       "timeline_id": "main",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-23T09:59:05.284162+08:00"
     },
     {
@@ -23099,7 +23099,7 @@
       "timeline_id": "ch19-restart-02",
       "purpose": "current_recovery",
       "status": "current",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-23T10:05:43.488156+08:00"
     },
     {
@@ -23113,8 +23113,22 @@
       "timeline_id": "main",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-23T10:05:01.123439+08:00"
+    },
+    {
+      "id": "save-9422e9ec59c2",
+      "path": "saves/states/ch19_r2_014_t8_prepared.sav",
+      "kind": "state",
+      "sha256": "be521e4c07f7a06089603ca38a508880ce4e4ecd5d5443959e57be5c02aa0f49",
+      "bytes": 141720,
+      "chapter_id": "ch19",
+      "turn": 8,
+      "timeline_id": "main",
+      "purpose": "preparation",
+      "status": "historical",
+      "tracked": false,
+      "observed_mtime": "2026-12-23T10:20:08.102576+08:00"
     },
     {
       "id": "save-7fa356f1a955",
@@ -30050,7 +30064,7 @@
       "id": "save-26819ae4d0c8",
       "path": "saves/gba/FE7.sav",
       "kind": "gba_save",
-      "sha256": "50cd7bbf14b8487c5c1d24d3cc1b45eec12ef3c1ce475a2036e0431cf47aa458",
+      "sha256": "0a4fefed93e50967914e66bc013cdd9e572c7853bc496dcb3e599297d43a2e90",
       "bytes": 32768,
       "chapter_id": null,
       "turn": null,
@@ -30058,7 +30072,7 @@
       "purpose": "checkpoint",
       "status": "historical",
       "tracked": true,
-      "observed_mtime": "2026-12-23T10:05:36.098000+08:00"
+      "observed_mtime": "2026-12-23T10:19:39.670000+08:00"
     },
     {
       "id": "save-1af20c5bafc7",
