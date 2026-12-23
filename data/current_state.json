@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T03:31:48+08:00",
-  "observed_at": "2026-12-24T03:31:48+08:00",
+  "updated_at": "2026-12-24T03:39:41+08:00",
+  "observed_at": "2026-12-24T03:39:41+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 restart-04 T11起点（红27；全员存活；Kent2带Eli；E13 5,16 HP8；E28 5,17 HP19；Oswin37）",
   "is_live": false,
@@ -292,7 +292,8 @@
     "T11关键威胁：E1 Cameron(10,7 HP31，Halberd克骑兵，mov约8)可到6,11/6,12杀Kent；E2 Longbow(8,15,range3)可打6,16；E13 5,16 HP8 Slim lance；E28 5,17 HP19 Slim lance；E7 4,13 Thunder range2；E10 6,20 HP18 Steel lance飞马（已可被Wil在7,21 Ironbow满血秒杀/升Lv8）。",
     "已验证的T11动作：Oswin6,14→5,15 Steel lance杀E13（HP8→0）；Wil12,21→7,21 Ironbow打E10(6,20 HP18) 伤害17→击杀（E10 Steel lance无法反击，Wil升Lv8）；Lowen6,18→5,18 Iron sword打E28(HP19→8，不能一回合杀)；Kent6,16→6,12会吃Cameron，不能走；Kent→6,13吃E7 Thunder。",
     "建议：回载T10(ch19_r4_012_t10.sav)或T9，先在T10集火/阻挡Cameron或E2 Longbow（Cameron HP31；Oswin Steel lance?/Wil?），或把Kent放在Cameron mov8+1打不到的位置并同时避开E2/E28；T11若能把E10先杀（Wil→7,21）后，需解决E28与E2/Cameron，Kent不能再暴露。",
-    "备选r3 T10全员存活但全体残血31敌；r4 T11为当前最佳。"
+    "备选r3 T10全员存活但全体残血31敌；r4 T11为当前最佳。",
+    "T11尝试D（回载T10）：Sain取回Steel lance→T11有武装，但T10 EP Kent（HP13）被E13 Steel lance(10)+E2 Longbow(6)杀；证明E10必须先在T9杀。T11当前档为最佳。"
   ],
   "uncertainties": [
     "T11尝试均因Kent（HP2）被Cameron Halberd、E7 Thunder+Longbow或E28/E13 Slim lance链杀而GameOver；已回载T11，尚未通关。",
@@ -454,6 +455,7 @@
     "Steelbow/弓在随机化ROM的实际射程与预期可能不同（E10从6,12可打6,15/6,16），必须以预测为准。",
     "T11新教训：Cameron(10,7)在T11 EP会南下到6,11，以Halberd打6,12的Kent dmg21；任何把Kent放在6,12的计划都会先被Cameron秒。",
     "T11新教训：E7 4,13是Thunder mage(range2)，可打6,13/5,14等；Kent6,13会同时吃Thunder+Slim lance+Longbow。",
-    "T11新发现：Wil→7,21 Ironbow可打E10(6,20)17伤并击杀（E10 Steel lance无法反击），是处理底部飞马的好办法；Lowen→5,18可把E28(HP19)打到8。"
+    "T11新发现：Wil→7,21 Ironbow可打E10(6,20)17伤并击杀（E10 Steel lance无法反击），是处理底部飞马的好办法；Lowen→5,18可把E28(HP19)打到8。",
+    "T11尝试D：回载T10让Sain从Oswin取回Steel lance（Sain6,15 Trade；Oswin Javelin8；Kent用Vulnerary→13；Oswin杀E19；Lowen杀E18）；T10 EP Kent仍被E13 Steel lance(10)+E2 Longbow(6)杀。说明E10必须先在T9杀（否则T10 EP E10/弓+E13会补刀/H14仍掉）；Sain取回Steel lance会占用其行动，T11战力仍不足。"
   ]
 }
