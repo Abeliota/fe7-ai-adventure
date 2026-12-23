@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-24T00:42:09+08:00",
+  "updated_at": "2026-12-24T02:23:57+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -832,12 +832,27 @@
       "id": "ch19-restart-03",
       "chapter_id": "ch19",
       "label_zh": "第19章 The Dragon's Gate restart-03（查攻略重开，目标速推+特效武器）",
-      "status": "active",
+      "status": "superseded",
       "started_at": "2026-12-23T22:25:09+08:00",
       "latest_checkpoint": "saves/states/ch19_r3_018_t10.sav",
       "latest_turn": 10,
       "turns": 9,
-      "summary_zh": "Ch19 restart-03 T10起点（红31；全员存活）：Eli6,16 HP1背Lyn；Hector6,14 HP3；Lyn6,16 HP4 Lv17 EXP72；Lowen6,17 HP7自由；Oswin6,12 HP6背Kent；Sain5,16 HP2 Lv10；Kent6,12 HP3被背；Wil5,17 HP15 Lv8；Merlinus11,21 HP20。E7 6,11 HP25；E11 6,10 HP20；E12 7,12 HP25；E18 7,10 HP20；E19 7,9 HP19；E23 7,11 HP24；E13 4,12 HP20；E2 8,15 HP24；E27 6,18 HP19；E6 5,19 HP19；等31敌。"
+      "summary_zh": "Ch19 restart-03 T10起点（红31；全员存活）：Eli6,16 HP1背Lyn；Hector6,14 HP3；Lyn6,16 HP4 Lv17 EXP72；Lowen6,17 HP7自由；Oswin6,12 HP6背Kent；Sain5,16 HP2 Lv10；Kent6,12 HP3被背；Wil5,17 HP15 Lv8；Merlinus11,21 HP20。E7 6,11 HP25；E11 6,10 HP20；E12 7,12 HP25；E18 7,10 HP20；E19 7,9 HP19；E23 7,11 HP24；E13 4,12 HP20；E2 8,15 HP24；E27 6,18 HP19；E6 5,19 HP19；等31敌。；已由restart-04接续（r4从r3_001 T1中段交易重装、T1→T8全员存活；r3 T10保留为备选）"
+    },
+    {
+      "id": "ch19-restart-04",
+      "chapter_id": "ch19",
+      "label_zh": "第19章 The Dragon's Gate restart-04（r3_001接续；先Trade补武器、集中承伤、Rescue保Lord；T8全员存活）",
+      "status": "active",
+      "parent_id": "ch19-restart-03",
+      "trigger_event_id": "ev-ch19-r4-001",
+      "rollback_turn": 1,
+      "rollback_checkpoint": "saves/states/ch19_r3_001_t1_afterE14.sav",
+      "started_at": "2026-12-24T02:23:57+08:00",
+      "latest_checkpoint": "saves/states/ch19_r4_007_t8.sav",
+      "latest_turn": 8,
+      "turns": 7,
+      "summary_zh": "Ch19 restart-04 T8起点（红28；全员存活）：Eli10,21 HP1被Kent10,21 HP6背；Hector6,15 HP16被Lowen6,15 HP25背；Lyn11,20 HP4被Sain11,20 HP24背；Oswin6,14 HP37/39 Lv20；Wil12,21 HP7/25；Merlinus11,21 HP20。E13 8,21 Steelbow；E4 14,20；E23 14,19；E10 6,12；E18 6,13。T1用Trade补Javelin/Iron sword；T2-T5清E13/E9/E10/E18?/E23；T6三Lord全Rescue；T7挡E13路线保Wil；T8全员存活但Kent6/Wil7在E13射程内，尚未通关。"
     }
   ]
 }

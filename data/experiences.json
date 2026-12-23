@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-20T00:36:03+08:00",
+  "updated_at": "2026-12-24T02:23:57+08:00",
   "categories": {
     "game_mechanic": "游戏客观机制",
     "general_tactic": "一般战术原则",
@@ -557,6 +557,112 @@
       "tags": [
         "真实性",
         "边界"
+      ]
+    },
+    {
+      "id": "EXP-017",
+      "title_zh": "先重装武器，再谈推进",
+      "title_en": "Re-equip before advancing",
+      "category": "general_tactic",
+      "statement_zh": "出发前先检查每名单位的可用武器/物品，并用Trade/Conv分配：随机到不可用武器（Hector Longsword、Oswin Thunder）或空手的单位会白白失去输出与自保；把可用枪给重甲、剑给骑兵，就能多出2名以上战斗力。",
+      "trigger_zh": "章节准备或T1行动前；发现某单位Attack菜单缺失或菜单无Attack时。",
+      "source_chapter_ids": [
+        "ch19"
+      ],
+      "evidence": [
+        "saves/states/ch19_r4_001_t2.sav",
+        "data/events.jsonl#ev-ch19-r4-001"
+      ],
+      "exceptions_zh": [
+        "Trade/Supply占用当回合行动；优先给能承伤或补刀的单位。"
+      ],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [],
+      "violations": [],
+      "tags": [
+        "武器",
+        "Trade",
+        "准备"
+      ]
+    },
+    {
+      "id": "EXP-018",
+      "title_zh": "被背的Lord安全，但别让全部战力都在背人",
+      "title_en": "Rescuing lords is safe but ties up attackers",
+      "category": "map_specific",
+      "statement_zh": "残血Lord被Rescue背着时不会成为敌方目标，是保命首选；但背人者不能Attack；若同时让Lowen/Kent/Sain都背着三位Lord，就只剩Oswin/Wil可攻击，推进与清弓手会停滞。应尽早把Lord放到安全后排/由盾卫掩护，或分批Rescue，不要一口气把全部骑兵变成搬运工。",
+      "trigger_zh": "Ch19中盘弓手/骑兵追残血Lord时。",
+      "source_chapter_ids": [
+        "ch19"
+      ],
+      "evidence": [
+        "saves/states/ch19_r4_005_t6.sav",
+        "saves/states/ch19_r4_007_t8.sav"
+      ],
+      "exceptions_zh": [
+        "若下一回合能到达安全区/结束战斗，全员背着走可接受。"
+      ],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [],
+      "violations": [],
+      "tags": [
+        "Rescue",
+        "阵型",
+        "Lord"
+      ]
+    },
+    {
+      "id": "EXP-019",
+      "title_zh": "Steelbow/Longbow弓手射程与“移动+射程”必须先算",
+      "title_en": "Respect bow movement+range before ending turn",
+      "category": "map_specific",
+      "statement_zh": "Ch19的Steelbow/Longbow弓手mov约6、range2-3；左下增援E13(Steelbow)会一路追到x8-10,y21，把HP1的Eli、HP4的Lyn、HP7的Wil从12,21射杀。残血单位必须放在该弓手“移动后仍够不到”的格子，或由高HP单位/被背保护；不要用低HP单位去卡弓手射程。",
+      "trigger_zh": "结束回合前，检查所有敌方弓手的mov+range覆盖；尤其是左下增援弓手E13。",
+      "source_chapter_ids": [
+        "ch19"
+      ],
+      "evidence": [
+        "saves/states/ch19_r4_005_t6.sav",
+        "saves/states/ch19_r4_006_t7.sav",
+        "saves/states/ch19_r4_007_t8.sav"
+      ],
+      "exceptions_zh": [
+        "若先击杀/堵住弓手（占其落点/相邻格），可降低威胁。"
+      ],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [],
+      "violations": [],
+      "tags": [
+        "弓手",
+        "射程",
+        "增援"
+      ]
+    },
+    {
+      "id": "EXP-020",
+      "title_zh": "Rescue后还要按A→Wait；Drop出来当回合不能动",
+      "title_en": "Finish Rescue with Wait; dropped units cannot act that turn",
+      "category": "operation",
+      "statement_zh": "本作（FE7）选择Rescue目标后会回到带蓝色移动范围的选择状态，需再按A打开[Wait]并确认才算结束行动；否则会误以为卡住。被Drop出来的单位带flags=0x2（已行动），当回合不能Attack，只能下回合行动。",
+      "trigger_zh": "使用Rescue/Drop且界面看似“卡住”或蓝范围未消失时。",
+      "source_chapter_ids": [
+        "ch19"
+      ],
+      "evidence": [
+        "data/events.jsonl#ev-ch19-r4-003"
+      ],
+      "exceptions_zh": [],
+      "confidence": "high",
+      "verification": "verified",
+      "applications": [],
+      "violations": [],
+      "tags": [
+        "操作",
+        "Rescue",
+        "Drop"
       ]
     }
   ]
