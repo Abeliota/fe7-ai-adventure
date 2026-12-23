@@ -30,6 +30,17 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T28→T29：成功给 Oswin 送药（HP4→14），红22 全员存活
+- 成功的 T28 顺序（已实机完成）：
+  1. **Lowen 7,17→6,17→6,18**；
+  2. **Sain 6,16→7,16→7,17**；
+  3. **Kent 5,17→6,17→6,16（Right1 再 Up1）**；移动后菜单选 **Trade**（不是 Wait）→ Eli → 取 Vulnerary；B→Item/Wait 选 Wait；
+  4. **Oswin 6,11→6,15**（Down4）；菜单 OCR “Take | Item | Trade | Wait”指针在 Take，需 **Down2→Trade**；选 Kent；交易 UI：Right→Down2→Vulnerary→A,A；B 后指针仍在 Take，需 **Down1→Item**；物品列表 Down2→Vulnerary→A→Use→A → HP4→14。
+  - 关键：交易后菜单指针在 Take，不能直接 A；要 Down1 才到 Item。
+- T28 EP：E14 未打 Oswin（或许移动/目标选择），全员存活进入 **T29**。
+- T29 档：`saves/states/ch19_r4_036_t29.sav`；Oswin6,15 HP14；Lowen6,18 HP5；Sain7,17 HP6；Kent6,16 HP7。E14 6,11；E12 6,12；E13 6,13；E18 7,12；E19 9,7；E26 9,8；E21 4,5；E5 1,9；E7 4,12；E0 Darin12,2 HP34 等 22 敌。
+- 注意：**Steel lance 仅剩4次**，且 Halberd 不可用。
+
 ## T28 尝试2：计划让 Kent 送 Vulnerary 给 Oswin（尚未跑完，已回载 T28）
 - 思路：Lowen7,17→6,18；Sain6,16→7,17；Kent5,17→6,16；Oswin6,11→6,15；Kent 先 Trade Eli 取 Vulnerary，再让 Oswin Trade Kent 取药并 Use（HP4→14）；E14 Thunder 只打6→HP8，再 T29 杀 E14。
 - 实际执行到 Lowen6,18、Sain7,17 之后，光标导航误选（Left/Up 偏移一格）打开了 Unit 列表；**未完成送药**，已回载 T28。下一步需更谨慎选 Kent：光标在7,17时到 Kent5,17 是 Left2（不是 Left1+Up1）。
