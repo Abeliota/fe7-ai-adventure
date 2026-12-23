@@ -44,7 +44,7 @@
 - B：Oswin→5,15 杀 E13（HP8→0）；Wil→7,21 Ironbow 打 E10(6,20 HP18) 17 伤并击杀（E10 Steel lance 不能反击，Wil 升 Lv8）；Lowen→5,18 打 E28→HP8；Kent→6,12 → **Cameron(10,7→6,11) Halberd dmg21 秒杀 Kent**，Eli 随后被 Iron lance 杀。
 - C：Kent 留 6,16 → E2 Longbow(8,15)+E28 贴脸威胁未解。
 - 新认识：**E7 4,13 是 Thunder mage (range2)**；**E1 Cameron 10,7 在 T11 EP 南下到 6,11**，对 6,12 的骑兵用 Halberd 21 伤；E2 Longbow range3、E28 Slim lance、E10(6,20) Steel lance 飞马（可被 Wil 7,21 Ironbow 杀）同时存在。T11 必须先解决 Cameron/E2/E28 中至少两类，或让 Kent 完全离开其 mov8+1 与弓/法射程。
-- D：回载 T10 让 Sain 从 Oswin 取回 Steel lance（Sain 6,15 Trade；Oswin Javelin8；Kent 用 Vulnerary→13；Oswin 杀 E19；Lowen 杀 E18）→ T10 EP Kent 被 E13 Steel lance(≈11)+E2 Longbow(6) 杀。**改变行动顺序重试 5 次，Longbow 均命中**（标准 T10 全员存活时 Longbow 曾 miss，概率约 31%），因此这条“T11 让 Sain 持 Steel lance”的路线本质依赖 RNG。结论：E10 必须在 T9 先杀；若不重试 RNG，T11 仍无解。
+- D：回载 T10 让 Sain 从 Oswin 取回 Steel lance（Sain 6,15 Trade；Oswin Javelin8；Kent 用 Vulnerary→13；Oswin 杀 E19；Lowen 杀 E18）→ T10 EP Kent 被 E13 Steel lance(≈11)+E2 Longbow(6) 杀。**改变行动顺序重试 6 次，Longbow 均命中**（标准 T10 全员存活时 Longbow 曾 miss，概率约 31%），因此这条“T11 让 Sain 持 Steel lance”的路线本质依赖 RNG。结论：E10 必须在 T9 先杀；若不重试 RNG，T11 仍无解。
 
 ### 备选：r3 T10（`ch19_r3_018_t10.sav`）
 - 全员存活但全体残血、31 敌，已不如 r4 T11。
