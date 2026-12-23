@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-24T00:42:09+08:00",
+  "updated_at": "2026-12-24T00:44:35+08:00",
   "observed_at": "2026-12-24T00:42:09+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 restart-03 T10起点（红31；全员存活；Eli1背Lyn；Oswin6；Hector3；Sain2；Lowen7；Wil15；永久损失2/2）",
@@ -417,7 +417,8 @@
     "【T8 v4/v5结果】v4（Wil杀E27；Hector6,14；Oswin6,11；Sain5,16；Lowen6,17；Wil5,17；Eli5,18背Lyn）：T8 EP **仅Hector6,14 HP3被E7 Armorslayer杀**（E7 6,9绕路→6,13攻击6,14）；Eli5,18/Aid?存活（HP1），Lyn4、Lowen7、Oswin30、Sain2、Wil15全活；红27。v5（Hector改6,16，其余同v4）：Hector6,16 HP3被E2 Longbow(8,15)+Ironbow杀；Sain5,16 HP2被Iron sword（E12/E11/E23从右绕下，E12 6,15/E11 6,14）杀；Oswin6,11 HP23；Eli5,18/Wil5,17/Lowen6,17活；红27。结论：E7(6,9 mov5 Armorslayer)能绕右到6,13杀Hector6,14；E12/E11/E23会绕下攻击5,16/6,16。最佳仍T8 016。",
     "【T8 v6】Hector→5,15（其余v4：Eli5,18；Oswin6,11；Sain5,16；Lowen6,17；Wil5,17）：T8 EP中E12/E11/E23绕下来（T9 E12 6,15/E11 6,14/E23 6,16）攻击Hector5,15与Sain5,16→两人阵亡；Oswin6,11 HP30→23；Eli5,18/Wil5,17/Lowen6,17活。结论：Hector离开6,14后E12/E11/E23会绕下杀Hector/Sain；v4（Hector6,14）反而是唯一只死Hector的（E7 Armorslayer绕6,13杀）。最佳仍T8 016。",
     "【T8 v7成功→T9】Wil→5,17杀E27；Hector→6,14；Oswin→6,12 HP30背Kent；Sain→5,16；Eli→5,18背Lyn；T8 EP：Oswin6,12被集火HP30→18存活；Hector6,14 HP3存活；全员存活→T9红29。",
-    "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。"
+    "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。",
+    "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。"
   ],
   "recovery_point_sha256": "f17dcca2923f71e2ccb3295786f0688d02c45a20c773f7b091948339d339a0d7",
   "enemy_scanned_count": 31,
