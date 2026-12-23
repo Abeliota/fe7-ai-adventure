@@ -30,6 +30,11 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T28 尝试2：计划让 Kent 送 Vulnerary 给 Oswin（尚未跑完，已回载 T28）
+- 思路：Lowen7,17→6,18；Sain6,16→7,17；Kent5,17→6,16；Oswin6,11→6,15；Kent 先 Trade Eli 取 Vulnerary，再让 Oswin Trade Kent 取药并 Use（HP4→14）；E14 Thunder 只打6→HP8，再 T29 杀 E14。
+- 实际执行到 Lowen6,18、Sain7,17 之后，光标导航误选（Left/Up 偏移一格）打开了 Unit 列表；**未完成送药**，已回载 T28。下一步需更谨慎选 Kent：光标在7,17时到 Kent5,17 是 Left2（不是 Left1+Up1）。
+- 注意：T28 EP 若 Oswin 留在6,11 HP4 会被 E14/E12/E13 杀，必须在本回合完成撤退+治疗或换位。
+
 ## T28 尝试：杀 E14 后 Oswin 仍被 E12/E13 杀（已回载 T28）
 - T28：Oswin 6,11→6,10，Steel lance 打 E14（6,9 HP19；预测 Oswin dmg23/hit92，敌反击6/hit45）→命中，**E14 HP0**；Oswin 6,10 HP4。
 - T28 EP：E12（Steel lance dmg17）+E13（Poison lance dmg16）+E18 Thunder 等连续打 Oswin；Steel lance 打完后甚至 **broke**；Oswin 4血阵亡，已回载 `ch19_r4_035_t28.sav`。
