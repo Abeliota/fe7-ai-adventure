@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T18:58:18+08:00",
+  "updated_at": "2026-12-23T22:25:09+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -820,12 +820,24 @@
       "id": "ch19-restart-02",
       "chapter_id": "ch19",
       "label_zh": "第19章 The Dragon's Gate 新线 restart-02（承接Ch18通关，8人+Ninian）",
-      "status": "active",
+      "status": "abandoned",
       "started_at": "2026-12-23T09:20:39+08:00",
       "latest_checkpoint": "saves/states/ch19_r2_133_t32_Z_afterE19.sav",
       "latest_turn": 32,
       "turns": 31,
-      "summary_zh": "Ch19 T32 Z中段（红25；E19已死；8战斗单位存活；E2/E10/E14/E18/E19死；Merlinus撤退）：Oswin7,19 HP11 Lv20 EXP255（未动）背Eli；Sain7,20 HP9 Lv13 EXP13（已动）；Kent12,21 HP2 EXP69（未动）背Hector；Lowen8,20 HP3 EXP35（未动）背Wil；Wil8,20 HP1；Lyn0,21 HP7（未动）。E4 7,18；E6 8,19；E13 6,19；E23 5,20；E26 7,17；E27 5,19；E29 6,18；E28 6,14；E25 13,16；E9 14,19；E7 14,20；E24 16,15等25敌。"
+      "summary_zh": "Ch19 T32 Z中段（红25；E19已死；8战斗单位存活；E2/E10/E14/E18/E19死；Merlinus撤退）：Oswin7,19 HP11 Lv20 EXP255（未动）背Eli；Sain7,20 HP9 Lv13 EXP13（已动）；Kent12,21 HP2 EXP69（未动）背Hector；Lowen8,20 HP3 EXP35（未动）背Wil；Wil8,20 HP1；Lyn0,21 HP7（未动）。E4 7,18；E6 8,19；E13 6,19；E23 5,20；E26 7,17；E27 5,19；E29 6,18；E28 6,14；E25 13,16；E9 14,19；E7 14,20；E24 16,15等25敌。【用户指示查攻略重开后此线下线；存档保留】",
+      "ended_at": "2026-12-23T22:25:09+08:00"
+    },
+    {
+      "id": "ch19-restart-03",
+      "chapter_id": "ch19",
+      "label_zh": "第19章 The Dragon's Gate restart-03（查攻略重开，目标速推+特效武器）",
+      "status": "active",
+      "started_at": "2026-12-23T22:25:09+08:00",
+      "latest_checkpoint": "saves/states/ch19_r3_002_t2.sav",
+      "latest_turn": 2,
+      "turns": 1,
+      "summary_zh": "Ch19 restart-03 T2起点（红25；E14已死；8战斗+Merlinus存活）：Eli6,18 HP19；Hector7,17 HP26；Lyn6,16 HP13；Lowen5,17 HP19；Oswin6,17 HP38；Sain8,17 HP24；Kent7,18 HP23；Wil8,18 HP25；Merlinus11,21 HP20。攻略：速推、Rapier/Wolf Beil/Mani Katti/Armorslayer/Horseslayer、Boss Darin用特效、Cameron Halberd克骑兵。"
     }
   ]
 }
