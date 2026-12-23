@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T09:20:39+08:00",
+  "updated_at": "2026-12-23T09:47:26+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -822,10 +822,10 @@
       "label_zh": "第19章 The Dragon's Gate 新线 restart-02（承接Ch18通关，8人+Ninian）",
       "status": "active",
       "started_at": "2026-12-23T09:20:39+08:00",
-      "latest_checkpoint": "saves/states/ch19_r2_001_t1.sav",
-      "latest_turn": 1,
-      "turns": 0,
-      "summary_zh": "Ch19 T1起点：Eliwood6,19 HP19/19；Lowen5,18 HP31；Hector6,17 HP26；Oswin7,18 HP38；Lyn8,17 HP26 Lv15；Sain9,18 HP24；Kent7,19 HP23；Wil8,19 HP25；Ninian11,21 HP20。目标Seize throne；红26。"
+      "latest_checkpoint": "saves/states/ch19_r2_010_t5_mid.sav",
+      "latest_turn": 5,
+      "turns": 4,
+      "summary_zh": "Ch19 T5中段（红27含增援；无阵亡）：Lyn Lv16 HP26 EXP43 Armorslayer16（Mani在Merlinus）；Hector7,17 HP10；Lowen5,18 HP18；Wil8,17 HP18 EXP86；Eli6,19 HP19；Oswin6,18 HP38；Sain9,18 HP24；Kent7,19 HP23；Ninian11,21 HP20。E2 Longbow 8,15 HP4；E6 3,18 HP27；E27 1,18 HP23；E4 6,13 HP24；红27。T5未End。"
     }
   ]
 }
