@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-24T00:10:09+08:00",
+  "updated_at": "2026-12-24T00:20:38+08:00",
   "observed_at": "2026-12-24T00:10:09+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 restart-03 T8起点（红28；E14/E13/E9/Cameron/E10/E4/E6已死；全员存活；Eli背Lyn；Sain HP2 Lv10；Kent HP3；Hector HP5；Lowen自由HP7；永久损失2/2）",
@@ -292,12 +292,10 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch19 restart-03 T8起点（ch19_r3_015_t8.sav；红28；E14/E13/E9/Cameron/E10/E4/E6已死；全员存活；永久损失2/2）：Eli6,15 HP8背Lyn；Hector6,11 HP5；Lyn6,15 HP4 Lv17 EXP72；Lowen6,17 HP7自由；Oswin6,13 HP35背Kent；Sain6,16 HP2 Lv10 EXP16（SteelLance23/IronSword46/Silverbow20）；Kent6,13 HP3被背；Wil6,18 HP15 EXP85；Merlinus11,21 HP20。",
-    "敌28：E0 12,2 HP34；E1 14,20 HP22；E2 9,12 HP24；E4 20,16 HP18；E7 6,9 HP3；E9 16,18 HP25；E10 14,19 HP22；E11 7,10 HP20；E12 6,10 HP25；E13 4,12 HP20；E14 15,2 HP26；E18 5,10 HP20；E19 7,9 HP19；E23 7,11 HP24；E24 16,15；E25 17,16；E26 14,12；E27 5,15 HP2；E28 16,16 HP26；等。",
-    "T8优先：E27 5,15 HP2（Wil6,18 Ironbow可射? dist? 6,18→5,15=1+3=4不行；Lyn? 6,15→5,15=1可 Steel sword击杀HP2；但Lyn被Eli背需先Drop；或Eli6,15 Abandon?）；E7 6,9 HP3；E12 6,10 HP25在Hector上；E11 7,10；E23 7,11；E13 4,12 Thunder。",
-    "推荐：先处理E27（Lyn被背，可Drop Lyn到5,15? 或Eli Drop），以及E7 6,9 HP3；Hector HP5极危，Oswin6,13背KentHP35可顶；Sain HP2退；LowenHP7自由；Eli8背Lyn。",
-    "注意：Eli Aid6不能救Sain(Con9)；只能救Lyn(Con5)。不要留在6,15背人太久（弓集火）。",
-    "任何阵亡回载；永久损失2/2。"
+    "【T8 v4（下一轮立即做）】回载 ch19_r3_016_t8_real.sav（真正T8起点；全员存活；Eli6,15 HP1背Lyn；Hector6,11 HP3；Lyn HP4；Lowen6,17 HP7；Oswin6,13 HP30；Sain6,16 HP2；Kent6,13 HP3；Wil6,18 HP15；Merlinus11,21 HP20；敌28）。",
+    "步骤：Wil6,18→Left1 Up1到5,17，Ironbow杀E27(5,15 HP2)（升Lv8 EXP26；HP15）；Hector6,11→Down3到6,14 Wait；Oswin6,13→Up2到6,11 Wait（背Kent HP30）；Sain6,16→Left1到5,16 Wait；Lowen6,17原地；Eli6,15→**Left1到5,15→Down3到5,18**（穿5,16 Sain、5,17 Wil；背Lyn HP1）Wait；End→监控T8 EP。",
+    "v2显示：Hector6,14/Oswin6,11/Sain5,16/Lowen6,17/Wil5,17可全活；仅Eli6,13被E7 Armorslayer杀。v4把Eli放5,18应可避开E7/E2 Longbow/Thunder。",
+    "保留016_t8_real.sav为T8最佳；若v4成功→T9（红27）。"
   ],
   "uncertainties": [
     "Ch19 restart-03 T8：红28；E6已死；全员存活；Eli6,15 HP8背Lyn；Hector6,11 HP5；Lyn6,15 HP4 Lv17 EXP72；Lowen6,17 HP7自由；Oswin6,13 HP35背Kent；Sain6,16 HP2 Lv10 EXP16；Kent6,13 HP3被背；Wil6,18 HP15；Merlinus11,21 HP20；E27 5,15 HP2；E7 6,9 HP3；E12 6,10 HP25；永久损失2/2。"
@@ -397,7 +395,8 @@
     "【246-247】T6回溯尝试（009）中L选人/箭头定位反复进入Eli物品菜单或空光标状态，未成功执行“T6先Drop Lowen”；已回载T7最佳档。下轮若做T6回溯，建议用截图/CUA点击或先B清空后L选择，确认OCR显示Lyn HP4/27再A。",
     "【247-248 T6回溯进展】回载009_t6后B+L2选Lyn成功：Lyn6,12 Steel sword杀E4（HP4→0；Lyn EXP51；满包提示把Redgem送到Merlinus，保留Steel sword20+Doorkey1）；Sain6,16 Drop Lowen→6,17（不是5,16；默认下格；Lowen6,17 HP7，相邻E6 6,18弓手无法近打）；已存ch19_r3_012_t6_afterDropLowen.sav。但Drop后UI又卡在“选择掉落格/无光标”状态：A/Start均无地图菜单，无法End T6；回载012仍如此。T7最佳档已恢复。下轮可试：回载012后按B/多次B清Drop模式；或直接在012上按A?（已试无效）；或用CUA真实点击；或避免Drop界面：在T6让Sain移动背Lowen到安全处（如5,16）而非Drop。",
     "【T7-013新局】由T6回溯（009→Lyn杀E4→Sain Drop Lowen到6,17→T6 EP）成功到达T7：Lowen6,17 HP7自由（未背）、Sain6,16 HP2未背人/未行动；E6 5,16 HP27；E27 5,17 HP22。新T7尝试：Lowen→8,17；Kent→6,14；Oswin→6,13 Rescue Kent；Lyn→5,15；Eli Rescue目标默认Lyn（未切换）背了Lyn；Sain→6,12；End→T7 EP：Sain被Ironlance杀、Eli6,15被Longbow/Steelbow/Silverbow杀（背Lyn）；Lyn掉落到6,15 HP4存活；回载013。教训：Eli6,15背着人/无掩护会被弓集火死；下次应让Eli不背人（Plan F时Eli曾存活HP1），并给Sain找安全格（Wil→8,18、Sain→7,18可试；E27/E6弓够不到7,18? E27 5,17→7,18=3>2，E6 5,16→7,18=4）。",
-    "【T7-013→T8成功】Lowen→8,17；Kent→6,14；Oswin→6,13背Kent；Lyn→5,15打E6(HP3)；Sain→6,16 Steel lance杀E6升Lv10得Silverbow；Wil→6,18 Ironbow打E27(HP2,Wil15)；Eli Rescue Lyn（Aid6不能救Sain Con9；目标只有Lyn）；End→T7 EP E27 Steelbow打Sain但Sain活（HP2）；全员存活→T8红28！"
+    "【T7-013→T8成功】Lowen→8,17；Kent→6,14；Oswin→6,13背Kent；Lyn→5,15打E6(HP3)；Sain→6,16 Steel lance杀E6升Lv10得Silverbow；Wil→6,18 Ironbow打E27(HP2,Wil15)；Eli Rescue Lyn（Aid6不能救Sain Con9；目标只有Lyn）；End→T7 EP E27 Steelbow打Sain但Sain活（HP2）；全员存活→T8红28！",
+    "【T8尝试】v1（Oswin→6,12；Eli6,14；Sain6,16；Hector6,11）：T8 EP Hector6,11与Sain6,16被Longbow/Ironlance杀；v2（Wil→5,17杀E27；Hector→6,14；Oswin→6,11背Kent；Sain→5,16；Eli6,15→6,13背Lyn）：T8 EP仅Eli6,13 HP1被E7 Armorslayer（E7从6,9到6,12）杀（Eli死后Lyn掉6,13 HP4存活）；Hector3/Oswin30/Sain2/Lowen7/Wil15全活；E27已死、E6已死；红27。v2证明除Eli外全员可活。新方案v4：Eli6,15→**5,18**（径5,15→5,16→5,17→5,18，穿Sain/Wil；避开Longbow E2 9,15射程3与Thunder4,13射程2）；其余v2同（Wil→5,17杀E27；Hector→6,14；Oswin→6,11；Sain→5,16；Lowen6,17；Wil5,17；Hector6,14；Eli5,18背Lyn）。v4需从016_t8_real重做。"
   ],
   "recovery_point_sha256": "5f3cdf2ffd80eaaffe5dfdc7465358bb91531fb5834a897d08808e3b0e619d17",
   "enemy_scanned_count": 28,
