@@ -14,7 +14,7 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-23T16:41:21+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第19章 Turn30 J起点（红29；8战斗单位存活；OswinLv20 HP12 EXP255；Sain Lv12 HP9 EXP10在10,21；Lowen12,17 HP11；Kent10,20 HP12 EXP20；E2已死；E10 12,20 HP3；E14 11,19 HP20；E25 13,16；E9 14,18；永久损失2/2）`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-23T16:41:29+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第19章 Turn30 J起点（红29；8战斗单位存活；OswinLv20 HP12 EXP255；Sain Lv12 HP9 EXP10在10,21；Lowen12,17 HP11；Kent10,20 HP12 EXP20；E2已死；E10 12,20 HP3；E14 11,19 HP20；E25 13,16；E9 14,18；永久损失2/2）`。
 
 - **当前**：龙之门（暂译） · 第 30 回合 · `player_phase_start`；恢复点 `saves/states/ch19_r2_113_t30_J.sav`。
 - **已通关**：19 章（含序章）；进行中 1 章；最终线永久损失 **10**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、多尔克斯（行踪不明（暂译） · 第12回合）、马修（行踪不明（暂译） · 第12回合）、巴特尔（行踪不明（暂译） · 第13回合）、马库斯（行踪不明（暂译） · 第13回合）、疾（行踪不明（暂译） · 第14回合）、塞拉（行踪不明（暂译） · 第14回合）、达茨（恐怖之岛（暂译） · 第9回合）、蕾贝卡（恐怖之岛（暂译） · 第12回合））；正式时间魔法累计 **23** 次（每章上限 5）。
