@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T18:34:02+08:00",
+  "updated_at": "2026-12-23T18:48:16+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -822,10 +822,10 @@
       "label_zh": "第19章 The Dragon's Gate 新线 restart-02（承接Ch18通关，8人+Ninian）",
       "status": "active",
       "started_at": "2026-12-23T09:20:39+08:00",
-      "latest_checkpoint": "saves/states/ch19_r2_130_t31_U_afterE18_oswin719_ready.sav",
-      "latest_turn": 31,
-      "turns": 30,
-      "summary_zh": "Ch19 T31 U中段（红26；E18已死；8战斗单位存活；E2/E10/E14/E18死；Merlinus撤退）：Oswin7,19 HP11（已动）背Eli；Sain7,20 HP9 Lv12 EXP72（已动）；Kent11,20 HP2 EXP69（未动）背Hector；Lowen12,17 HP10 EXP34（未动）背Wil；Wil12,17 HP1；Lyn0,21 HP7（未动）。E4 7,18；E6 8,17；E13 7,17；E19 6,17；E23 5,17；E26 6,18；E29 6,16；E27 6,15；E28 7,11；E25 13,16；E9 14,18；E7 14,19；E24 16,15等26敌。"
+      "latest_checkpoint": "saves/states/ch19_r2_132_t32_Z.sav",
+      "latest_turn": 32,
+      "turns": 31,
+      "summary_zh": "Ch19 T32 Z起点（红26；8战斗单位存活；E18已死；E2/E10/E14/E18死；Merlinus撤退）：Oswin7,19 HP11 Lv20 EXP255 Plain（无PW，未中毒）背Eli；Sain7,20 HP9 Lv12 EXP82；Kent12,21 HP2 EXP69背Hector；Lowen8,20 HP3 EXP35背Wil；Wil8,20 HP1；Lyn0,21 HP7；Hector12,21 HP5；Eli7,19 HP4。E4 7,18；E6 8,19；E13 6,19；E19 6,20 HP6；E23 5,20；E26 7,17；E27 5,19；E29 6,18；E28 6,14；E25 13,16；E9 14,19；E7 14,20；E24 16,15等26敌。"
     }
   ]
 }
