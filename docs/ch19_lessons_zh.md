@@ -30,6 +30,11 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T29 尝试：Oswin→6,14卡位失败（E13是Poison lance近战）
+- 尝试让 Oswin 6,15→6,14 不攻击，希望 E13（6,13）是弓手不能近战/E12被堵；T29 EP **E13 6,13 Poison lance 打 Oswin（dmg16，Oswin HP14→阵亡）**；E12/E14/E18也压上。已回载 T29 全员存活。
+- 重要：**E13（1828）是 Poison lance 近战骑兵/枪兵，不是弓手**；E12（161e）Steel lance；E14（3822）Thunder；E18（3823）Thunder；E26（1828）也是 Poison lance；E19（161e）Steel lance。
+- T29 仍在6,15 HP14，Steel lance4；当前站位无安全格。需回 T26/T27/T28 改变 Oswin 与 E12/E13/E14 的距离/阻挡，避免它们汇成一列（6,11/12/13）后围杀。
+
 ## T29 分析：敌人在6,11/12/13列，Oswin HP14、Steel lance仅4次
 - T29：E14 6,11 Thunder；E12 6,12（Steel lance）；E13 6,13；E18 7,12 Thunder；E19 9,7；E26 9,8；E21 4,5；E5 1,9；E7 4,12。
 - 直接 **Oswin6,15→6,14 打 E13（6,13 HP22）**：即使命中杀 E13（dmg23），**E12 6,12 仍可移到6,14攻击 Oswin**（Steel lance约17；HP14必死）；E14/E18 Thunder 也在旁。
