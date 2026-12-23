@@ -3184,6 +3184,30 @@
           "note_zh": "Ch18 T9 被E3反击杀。"
         }
       ]
+    },
+    {
+      "id": "ninian",
+      "name_zh": "尼尼安",
+      "name_en": "Ninian",
+      "aliases": [
+        "Ninian"
+      ],
+      "role": "playable",
+      "class_zh": "舞娘",
+      "class_en": "Dancer",
+      "first_met_chapter": "ch06",
+      "join_chapter": null,
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "尼尼安，能起舞让队友再动的少女；Ch17后随艾利乌德一行前往龙之门。",
+      "current_status": "active",
+      "status_note_zh": "Ch19 T1起随队出战（P8 11,21 HP20 Lv7 EXP255；Dancer，无物品）；待确认是否可在本线使用。",
+      "ai_evaluation_zh": "Dancer：可用再动提升行动效率；非战斗单位。",
+      "development_zh": "Ch19 T1在队（P8推测）；待实战验证。",
+      "snapshots": [],
+      "evaluations": [],
+      "development_plans": []
     }
   ]
 }
