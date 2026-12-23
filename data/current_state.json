@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-23T15:09:06+08:00",
-  "observed_at": "2026-12-23T15:09:06+08:00",
+  "updated_at": "2026-12-23T15:18:42+08:00",
+  "observed_at": "2026-12-23T15:18:42+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 Turn29起点（V2路线；红30；8战斗单位存活；Kent10,20 HP6 EXP32；Oswin8,18 HP12 EXP90；Lowen9,20 HP12；Sain12,21 HP9；E10 10,21 HP3；E2 11,19 Thunder；E13 10,19 HP16；Merlinus撤退；永久损失2/2）",
   "is_live": false,
@@ -303,13 +303,13 @@
   ],
   "next_actions_zh": [
     "Ch19 T29起点V2（ch19_r2_094_t29_v2.sav；红30；8战斗单位存活；永久损失2/2；Merlinus撤退）：Eli8,18 HP4被Oswin背；Oswin8,18 HP12/38 EXP90背Eli（Pure water1）；Hector10,20 HP5被Kent背；Kent10,20 HP6/24 Lv8 EXP32背Hector；Lowen9,20 HP12/31 EXP31背Wil；Wil9,20 HP1；Lyn0,21 HP7；Sain12,21 HP9 Lv11 EXP76。",
-    "敌30：**E10 10,21 HP3**（残血，Kent10,20 Javelin可一击杀，但KentHP6危险）；**E2 11,19 HP19 Thunder**（距Sain12,21=3格！Thunder dmg10）；**E4 9,19 HP19 Thunder；E13 10,19 HP16 Poison；E14 10,18 HP20 Thunder；E6 7,17 HP21；E18 6,18 HP19**；E19 6,15；E23 6,13；等。",
-    "**新路线分析**：若Kent留在10,20、Lowen留在9,20，则E4 9,19可能被Kent/Lowen/E13 10,19挡住难以接近Sain；Sain12,21主要威胁是E2 11,19 Thunder(dist3)。Sain可考虑：①**Sain12,21→11,20 Iron sword打E2(11,19 HP19)**：从11,20相邻，dmg22 Hit74（同090杀E2成功的一击；E2 HP19→死；若失手E2 Thunder dmg10 Hit65危险）。杀后Sain在11,20 HP9；E14 10,18可移至11,19 Thunder(dmg10) →危险；需评估。②Sain→12,19? 打E2？E2 11,19；dmg22 hit74；杀后Sain12,19仍暴露E4/E13/E14。③先不杀E2，Oswin8,18用Pure water（剩1）+Kent杀E10/或移走；但E2仍可能Thunder Sain。④留意E10 HP3：Kent可Javelin秒（不反击，EXP+）；但Kent HP6太脆，需防E2/E4/E13/E14。",
-    "可选替代档：090 T29中段（E10/E2已死红28；Sain Lv12 HP9 EXP10已动；Kent HP12 EXP59已动；Oswin8,19 HP7；Lowen9,20 HP12）——已证死局，但若V2失败可回看。",
-    "三carry（Eli4/Hector5/Wil1）不可暴露；永久损失2/2上限；任何战斗阵亡回载。"
+    "敌30：E10 10,21 HP3；E2 11,19 HP19 Thunder；E4 9,19 HP19 Thunder；E13 10,19 HP16 Poison；E14 10,18 HP20 Thunder；E6 7,17 HP21；E18 6,18 HP19；E19 6,15；E23 6,13；等。",
+    "**已验证/失败**：Oswin PW可用（res+7；Thunder伤害大减；对Oswin打得0）；Sain从11,20 Iron sword(dmg22 Hit74)或Steel lance(17x2 Hit94)打E2均MISS（E2也MISS），E2仍HP19，Sain HP9；Kent若Attack默认目标是E13（10,19 Poison lance）而非E10，Steel sword会被反杀（HP5；勿选错目标/需先确认）。",
+    "下一步思路：①换一种行动顺序/多消耗RN后重试Sain Iron sword一击（74%命中）；若命中E2死，Sain11,20 HP9；随后E14 10,18可能移11,19/12,19 Thunder Sain（dmg10），需用Oswin(8,18 PW)或Lowen/Kent挡/吸；②或先让Oswin不用PW而移到11,19挡E14（HP12无res风险）；③Kent应避免10,20同时邻E13/E10时盲Attack；可先移动/或杀E10（Javelin）但注意目标选择；④Lowen/Lyn未动可调整；任何阵亡回载。",
+    "E1 Cameron10,7 HP31勿近；永久损失2/2上限。"
   ],
   "uncertainties": [
-    "Ch19 T29 V2：Kent10,20 HP6 EXP32；Oswin8,18 HP12 EXP90；Lowen9,20 HP12 EXP31；Sain12,21 HP9；E10 10,21 HP3；E2 11,19 HP19 Thunder（距Sain3格）；E4 9,19；E13 10,19 HP16；E14 10,18；E18 6,18；红30；Merlinus撤退；永久损失2/2。另有090 T29中段（E10/E2已死红28；Sain Lv12 HP9 EXP10已动）已证死局。"
+    "Ch19 T29 V2：Sain对E2两次攻击(MISS)未造成伤害；Kent攻击默认目标为E13导致误杀；当前已回载094 T29 V2起点；需换RN序列重试或新方案。"
   ],
   "evidence": {
     "ch19_t29_v2": "saves/states/ch19_r2_094_t29_v2.sav",
@@ -373,7 +373,8 @@
     "Ch19 T29中段：Kent Javelin(12伤Hit89)杀E10 HP3→EXP59 HP12；红29；Sain→10,21对E2预测：17x2 Hit94 vs Thunder dmg10 Hit57；57%被反杀→取消；保存089；E2 9,21 HP19仍威胁。",
     "Ch19 T29中段：Sain10,21 Iron sword(dmg22 Hit74)一击杀E2(HP19 Thunder)→LevelUp Lv12 HP25 Def+1 Str15 Luck9；HP9 EXP10；红28；Kent HP12 EXP59；E10/E2均死；Oswin8,19 HP7；Lowen9,20 HP12；Merlinus撤退。",
     "T29中段090生存尝试（均失败回载）：①不移动直接End→Sain被E4/E14 Thunder杀（Lady Lyndis）、Lowen被Thunder杀（A knight of Pherae）；②正确选中Oswin（用光标而非L）→Item→Pure water成功（res+7；Thunder对Oswin伤害降低；EXP92→93）；Lowen→3,21（7步via9,21→8,21..）Wait；End→Sain仍被Thunder杀；Lowen3,21被E18追至3,20等Thunder杀；Kent存活EXP60；Oswin存活HP7 EXP93→回载090。结论：T29中段从090起，即使Oswin PW+Lowen远走，Sain10,21 HP9仍被E4/E14（dmg10 Hit65）秒；Lowen也难逃；需考虑回退T28改路线或T29中段另法。",
-    "T28 V2→T29 V2：Kent10,20 Steel sword打E10至3HP（EXP20）；Oswin8,19→8,18+Eli用PW；End：E13 Poison打Kent12→6（EXP32）；E2/E4/E14/E18 Thunder打Oswin（PW后HP12不变，EXP90）；Merlinus撤退；全战斗单位存活；T29红30；E10 10,21 HP3；E2 11,19 HP19；E4 9,19；E13 10,19 HP16；E14 10,18；E6 7,17；E18 6,18。"
+    "T28 V2→T29 V2：Kent10,20 Steel sword打E10至3HP（EXP20）；Oswin8,19→8,18+Eli用PW；End：E13 Poison打Kent12→6（EXP32）；E2/E4/E14/E18 Thunder打Oswin（PW后HP12不变，EXP90）；Merlinus撤退；全战斗单位存活；T29红30；E10 10,21 HP3；E2 11,19 HP19；E4 9,19；E13 10,19 HP16；E14 10,18；E6 7,17；E18 6,18。",
+    "T29 V2尝试（均失败，回载094）：①Oswin PW后Sain12,21→11,20 Iron sword打E2(11,19 HP19)：dmg22 Hit74；结果MISS；E2 Thunder dmg10 Hit65也MISS；SainHP9/E2HP19不变（EXP76）→未杀成。②Oswin PW后Sain Steel lance：17×2 Hit94；同样未造成伤害（E2 HP19；Sain HP9存活）→未杀成。③Oswin PW后选Kent10,20 Attack：菜单默认目标竟是E13(10,19 Poison lance)而非E10(10,21)；Kent Steel sword砍E13→被Poison反击/双击杀（Kent HP5→0；death quote \"Lady Lyndis. Travel safely.\"）→回载094。结论：T29 V2需精确确认Kent攻击目标（他邻E13 10,19与E10 10,21两个敌人）；Sain打E2命中问题是关键（Iron Hit74/Steel Hit94均未命中；可能需换行动顺序改RN或换打法）。"
   ],
   "recovery_point_sha256": "716cd14dddbe5d223b254694433282f990ed82307a9cf80c53722b0a2528c6a7",
   "enemy_scanned_count": 30,
