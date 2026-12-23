@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-23T16:41:18+08:00",
-  "observed_at": "2026-12-23T16:41:18+08:00",
+  "updated_at": "2026-12-23T16:49:07+08:00",
+  "observed_at": "2026-12-23T16:49:07+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 Turn30 J起点（红29；8战斗单位存活；OswinLv20 HP12 EXP255；Sain Lv12 HP9 EXP10在10,21；Lowen12,17 HP11；Kent10,20 HP12 EXP20；E2已死；E10 12,20 HP3；E14 11,19 HP20；E25 13,16；E9 14,18；永久损失2/2）",
   "is_live": false,
@@ -379,7 +379,8 @@
     "T29 H探索：Sain12,21邻Merlinus11,21，菜单Take | Item | Trade | Merch(Supply) | Wait；选Merch打开Supply（Stock 1/100）：库存只有Mani Katti(15)一件（各类别浏览均为Nothing）→无伤药/Pure water/靴子等可用。Supply为Sain行动，取物会把Sain行动用掉；无法借此同回合攻击/回血。已回载108。另读内存槽位0-8为我方9人；槽位9-20为x=255的未部署/离场单位（HP>0,flags0xd/0x9），本关不可操作。",
     "T29 H机制探索：Sain12,21邻Lowen12,20（Lowen背Wil）→Sain菜单Take：选Take后按A可把Lowen的Wil接过来（Sain背Wil；Lowen不再背；Sain flags0x51→仅能Wait，动作被耗）；Sain动作消耗后无法再攻击。Lowen（不背Wil）菜单为Take|Trade|Wait，无Rescue选项；Take会把Wil接回而非接Sain。无法通过Rescue/Sain背Wil回避E2；已回载108。",
     "T29 H封路分析：若Sain→10,21 Iron sword杀E2（Hit74），杀后Sain10,21 HP9会被E4 9,19 Thunder威胁；E4可直接移10,19（邻E2格空出）/或移9,20/10,20后用Thunder打10,21（dist2）。要封死E4需同时占9,20、10,19、10,20三格（或杀E4），但我方仅Kent10,20与Lowen12,20两人可机动到这些格（Kent可9,20/10,19/10,20；Lowen可经12,19→10,20或9,20? 实际Lowen可9,20? 需Kent让路；两人最多占2格）；Lyn0,21/Oswin6,17移动力不足以到这三格（Lyn到不了，Oswin到10,19需6步>4）。故Sain杀E2后必被E4 Thunder杀；不杀E2则Sain被E2 Thunder杀。T29 H无解。",
-    "T29 H Plan J成功：Oswin PW；Lowen→12,17；Sain从10,21 Iron sword杀E2（dmg22 Hit74命中）→Sain升Lv12 EXP10；EP后Lowen HP11 EXP33，Oswin Lv20 HP12 EXP255，Kent HP12，Sain HP9；Merlinus撤退；全8人存活进入T30（红29）。之前“E4在9,19”是误记：T29 H里E4实为6,15，故E14才是杀后威胁；E14仍被Oswin PW吸引（0伤），Sain存活。"
+    "T29 H Plan J成功：Oswin PW；Lowen→12,17；Sain从10,21 Iron sword杀E2（dmg22 Hit74命中）→Sain升Lv12 EXP10；EP后Lowen HP11 EXP33，Oswin Lv20 HP12 EXP255，Kent HP12，Sain HP9；Merlinus撤退；全8人存活进入T30（红29）。之前“E4在9,19”是误记：T29 H里E4实为6,15，故E14才是杀后威胁；E14仍被Oswin PW吸引（0伤），Sain存活。",
+    "T30 J尝试（均回载113）：1) Sain10,21→11,21→11,20，Steel/Iron sword打E14(11,19 HP20)：dmg17x2 Hit96 Crit3；E14反击Thunder dmg11 Hit55——首次E14反击命中→Sain HP9→0阵亡（E14剩3）；不能硬打。2) Kent10,20→10,19，Steel sword打E14：dmg12 Hit75 Crit1；E14反击dmg10 Hit75 Crit2——Kent被反击（疑似暴击/未命中）杀，E14仍HP20；阵亡→回载。E14 HP20必须被一击击杀或先削到≤?但被反击风险大；E10 12,20 HP3仍在；E25 13,16 HP20、E9 14,18 HP22、E7 14,20 HP22弓在右翼。"
   ],
   "recovery_point_sha256": "456d4d927b53020a9fe4021e34faf8496b0c2432974b1158e6930d777bd5ed23",
   "enemy_scanned_count": 29,
