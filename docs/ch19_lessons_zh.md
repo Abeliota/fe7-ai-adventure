@@ -30,6 +30,11 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T23→T24：红28（全员存活；Oswin HP21）
+- T23：Oswin 6,11→6,12；其余 Wait；地图菜单 **Up→End** 成功；T23 EP E14 Thunder 打 Oswin（HP27→21）；敌人推进到 E1 7,10、E2 7,9、E6 12,6、E9 12,7、E10 12,5、E11 12,4、E12 9,1、E13 9,3、E14 5,2、E18 5,1、E19 3,0、E26 4,0、E21 4,5、E5 1,9、E7 4,12；红28。
+- T24 档：`saves/states/ch19_r4_031_t24.sav`；Oswin6,12 HP21；Lowen6,15 HP5；Sain6,16 HP6；Kent5,17 HP7。
+- 选人提示：从存档载入后光标未必在预期位置；L 循环/方向键前先读 OCR 或 `fe7ctl read` 的 flags。T24 尝试选 Oswin 时 L 循环未找到、误开菜单；已回载 T24，未损档。
+
 ## T22→T23：敌人推进到 9,7/10,4，红26（全员存活）
 - 已实机确认正确 End 操作：**所有单位 Wait 后，在地图菜单把指针从 Unit 按 Up 到 End（或 Down4），再按 A**；菜单截图见 `screenshots/observations/t22_endmenu_up.png`。按 Start 只是小地图。
 - T22 EP 敌人推进：E1 9,7 HP20、E2 10,7 HP19（Steelbow）；E6 10,4 HP22；E9 12,3 HP22；E10 10,2 HP19；E11 9,2 HP19；E12 6,1 HP22；E13 7,1 HP22；E21 4,5 HP20；E5 1,9 HP23；等。
