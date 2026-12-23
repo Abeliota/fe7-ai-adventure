@@ -834,10 +834,10 @@
       "label_zh": "第19章 The Dragon's Gate restart-03（查攻略重开，目标速推+特效武器）",
       "status": "active",
       "started_at": "2026-12-23T22:25:09+08:00",
-      "latest_checkpoint": "saves/states/ch19_r3_010_t7.sav",
+      "latest_checkpoint": "saves/states/ch19_r3_013_t7_from012.sav",
       "latest_turn": 7,
       "turns": 6,
-      "summary_zh": "Ch19 restart-03 T7起点（红29；E14/E13/E9/Cameron/E10/E4死；8战斗+Merlinus存活）：Eli6,15 HP8；Hector6,11 HP5；Lyn6,12 HP4 Lv17 EXP60（Steel sword18/Door key）；Lowen6,16 HP7被Sain背；Oswin5,15 HP35；Sain6,16 HP2背Lowen；Kent6,13 HP3；Wil7,18 HP25；Merlinus11,21 HP20。E7 7,12 HP3；E11 7,10 HP20；E12 6,10 HP25；E23 7,11 HP24；E18 5,10 HP20；E19 7,9 HP19；等29敌。"
+      "summary_zh": "Ch19 restart-03 T7-013（新）：由T6回溯成功；Lowen6,17 HP7自由、Sain6,16 HP2未背人、Eli6,15 HP8、Hector6,11 HP5、Lyn6,12 HP4 Lv17 EXP60、Oswin5,15 HP35、Kent6,13 HP3、Wil7,18 HP25、Merlinus11,21 HP20；敌29，E6 5,16 HP27、E27 5,17 HP22、E7 7,12 HP3、E12 6,10 HP25。"
     }
   ]
 }
