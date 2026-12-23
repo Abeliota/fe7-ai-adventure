@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-23T22:57:29+08:00",
+  "updated_at": "2026-12-23T22:59:44+08:00",
   "observed_at": "2026-12-23T22:57:29+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 restart-03 T5起点（红28；Cameron已死；全员存活；Hector HP16；Lyn HP4；Kent HP3；Lowen被Sain背；永久损失2/2）",
@@ -297,7 +297,8 @@
     "T5关键：Hector6,11 HP16顶在E7（7,11 HP25）/E4（6,10 HP24）/E10（7,12 HP4）/E11（6,9 HP20）之间；Lyn6,12 HP4相邻E10(HP4)可补刀；Kent6,13 HP3极危；Lowen被Sain背HP7。",
     "建议：Lyn击杀E10（HP4，Mani Katti，一击无反击）；让Hector/Hector等堵路，E7/E4威胁大；注意Hector不能攻击（Longsword不可用）——真正能打的只有Eli/Lyn/Sain/Kent/Wil；Lowen可被Sain背着逃；",
     "注意：本ROM/存档中Hector与Oswin都无法攻击（Longsword/Thunder不可用），只能挡路/背人。",
-    "任何阵亡回载；永久损失2/2。"
+    "任何阵亡回载；永久损失2/2。",
+    "【T5注意】Lyn Mani Katti已碎→Lyn无可用剑，暂时不能攻击（Horseslayer/Halberd为枪、Longbow需转职）；Hector Longsword不可用→不能攻击；Odswin Thunder不可用→不能攻击。当前仅Eli/Sain/Kent/Wil可攻击。E10 7,12 HP4仍需处理（Kent Javelin/Lyn? 需查攻击菜单）；先保护Hector6,11 HP16与Kent6,13 HP3；Sain背着Lowen HP7。"
   ],
   "uncertainties": [
     "Ch19 restart-03 T5起点：红28；E14/E13/E9/Cameron死；Eli6,15 HP8；Hector6,11 HP16；Lyn6,12 HP4 Lv16 EXP95；Lowen6,16 HP7被Sain背；Oswin5,15 HP35；Sain6,16 HP24；Kent6,13 HP3；Wil7,18 HP25；Merlinus11,21 HP20；永久损失2/2。"
@@ -387,7 +388,8 @@
     "T32 Z→133红25：Sain7,20 Iron sword打E19（6,20 HP6）→击杀E19；Sain升级Lv12→Lv13 HP9/25 EXP13；保存133（T32中段红25；全员8存活；Lowen HP3；Sain已动Lv13；其余未动）。从133直接End→T33 AA Lowen被E6 Steel杀、Wil陪葬；需用剩余行动解围。",
     "【Ch19 restart-03/攻略重开】先查RPGClassics/IGN/FireEmblemWiki攻略：速推、特效武器（Rapier/Wolf Beil/Mani Katti/Armorslayer/Horseslayer）、Boss Darin用Armorslayer/Rapier/Wolf Beil、Cameron Halberd克骑兵勿派骑兵近战、T4/5/6/8/9/19-24增援。重开自ch19_r2_001_t1：T1 Lyn6,16 Mani Katti杀E14（Lyn HP13 EXP36）；全队向x6走廊集结；T1 EP Lowen被Silverbow打12→T2红25无阵亡。旧线ch19-restart-02（T32 Z 133）作为研究档保留。",
     "【restart-03 T2→T4】T2 Lyn6,13 Mani Katti杀E13（HP4）；Eli Vuln→15；T3 Lyn5,16 Mani Katti杀E9（EXP94）；Oswin6,12/Hector6,14/Kent6,13；T3 EP Cameron打Oswin38→35、Eli15→8、Lowen19→7、Kent23→13；全员存活→T4红24。",
-    "【restart-03 T4→T5】Oswin→5,15让路；Lyn6,12 Mani Katti击杀Cameron（dmg18x2，Halberd反击Hit15 miss），Lyn升Lv16 HP4 EXP94；Hector6,11堵路；Sain6,17 Rescue Lowen（Sain背Lowen）；T4 EP HectorHP26→16、LynHP4、KentHP13→3、Lowen被背安全、无人阵亡→T5红28；发现Hector的Longsword不可用（攻击菜单无Attack）→Hector不能攻击。"
+    "【restart-03 T4→T5】Oswin→5,15让路；Lyn6,12 Mani Katti击杀Cameron（dmg18x2，Halberd反击Hit15 miss），Lyn升Lv16 HP4 EXP94；Hector6,11堵路；Sain6,17 Rescue Lowen（Sain背Lowen）；T4 EP HectorHP26→16、LynHP4、KentHP13→3、Lowen被背安全、无人阵亡→T5红28；发现Hector的Longsword不可用（攻击菜单无Attack）→Hector不能攻击。",
+    "【T5重要】Lyn的Mani Katti在击杀Cameron后耐久耗尽破碎；T5起Lyn物品=Redgem1,Horseslayer16,Longbow20,OrionsBolt1,Halberd18，均非剑/或未转职不可用→Lyn暂时无法攻击（需找剑/转职/Heaven Seal）。Hector的Longsword也不可用（无Attack），Hector只能挡路。当前可攻击者仅Eli(Rapier)/Sain(Steel lance/Iron sword)/Kent(Steel sword/Javelin)/Wil(bows)。"
   ],
   "recovery_point_sha256": "780117c0f13ec5ac351d23afa10bd27c990629b26429e2e5ce9664d71700ca7b",
   "enemy_scanned_count": 28,

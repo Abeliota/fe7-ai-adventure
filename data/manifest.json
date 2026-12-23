@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-23T22:57:32+08:00",
-  "current_state_updated_at": "2026-12-23T22:57:29+08:00",
+  "generated_at": "2026-12-23T22:59:44+08:00",
+  "current_state_updated_at": "2026-12-23T22:59:44+08:00",
   "generator": "tools/build_archive.py",
   "source_data": {
     "audit_findings.json": {
@@ -21,8 +21,8 @@
       "bytes": 106040
     },
     "current_state.json": {
-      "sha256": "7171648fcbe5470a06e8473c98afc581310c3c0b6f42c0a5bfd13dfdce7deed9",
-      "bytes": 79907
+      "sha256": "285ed6ebf867f70c28ef339060b637636a28c24963f36a51f87179a1475a03ab",
+      "bytes": 80708
     },
     "experience_scenes.json": {
       "sha256": "0bf36f2448bfc0ce2467d23e2fc232a460dbb86a8ccd1324dfecaa8080ef4b45",
