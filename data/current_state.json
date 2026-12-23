@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-23T16:21:46+08:00",
-  "observed_at": "2026-12-23T16:21:46+08:00",
+  "updated_at": "2026-12-23T16:27:02+08:00",
+  "observed_at": "2026-12-23T16:27:02+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 Turn29 H起点（红30；8战斗单位存活；Merlinus HP10仍活；Lowen12,20 HP12 Forest；Oswin6,17 HP12 EXP97；Kent10,20 HP12 EXP20；Sain12,21 HP9；E2 9,21 HP19 Thunder；E10 11,19 HP3；永久损失2/2）",
   "is_live": false,
@@ -382,7 +382,8 @@
     "T29 V2 中段095：E10/E2死红28；Sain Lv12 HP9 EXP10在11,20已动；Kent HP5 EXP71在11,21已动（毒）；Oswin8,18 HP12 EXP90未动（PW1）；Lowen9,20 HP12 EXP31未动；Lyn0,21未动。Plan D（Oswin9,18 PW+Lowen10,20+End）EP Kent/Sain阵亡→回载095；T28变体E/F也失败。",
     "T27 G→T28 G2→T29 G2新线：Oswin留6,17引敌；T28 Kent10,20 Steel sword打E10至3HP（EXP20）+Oswin PW；T29 G2全员存活（Kent HP12；Oswin HP11 EXP97；Lowen HP2；Sain HP9；Merlinus撤退）；E10 10,21 HP3；E2 7,20 HP19。",
     "T29 G2分析（未推进，回载106）：Lowen HP2在E2 7,20 Thunder射程(dist2)且也在E14 6,19威胁内，Lowen无论移到近处哪格都难脱E2/E14射程；Kent10,20→8,20 Steel sword打E2预测：E2 HP19；Kent dmg12 Hit75不连击；E2反击 dmg9 Hit75→Kent HP12→3且E2剩7，不能杀；Sain/E2路径被E10(10,21 HP3)与Kent10,20挡住。若杀E10会开10,21让E2威胁Sain。因此T29 G2暂无可行解，仍为106起点。",
-    "T28 G2改为Lowen→12,20 Forest→T29 H：全员存活（Lowen HP12 EXP32；Oswin HP12 EXP97；Kent HP12 EXP20；Sain HP9；Merlinus HP10仍活）；E2 9,21 HP19；E10 11,19 HP3。T29 H尝试Oswin PW+End→Sain被E2 Thunder杀、其余活（Oswin Lv20 HP39 EXP255；LowenHP1）→回载108。"
+    "T28 G2改为Lowen→12,20 Forest→T29 H：全员存活（Lowen HP12 EXP32；Oswin HP12 EXP97；Kent HP12 EXP20；Sain HP9；Merlinus HP10仍活）；E2 9,21 HP19；E10 11,19 HP3。T29 H尝试Oswin PW+End→Sain被E2 Thunder杀、其余活（Oswin Lv20 HP39 EXP255；LowenHP1）→回载108。",
+    "T29 H探索：Sain12,21邻Merlinus11,21，菜单Take | Item | Trade | Merch(Supply) | Wait；选Merch打开Supply（Stock 1/100）：库存只有Mani Katti(15)一件（各类别浏览均为Nothing）→无伤药/Pure water/靴子等可用。Supply为Sain行动，取物会把Sain行动用掉；无法借此同回合攻击/回血。已回载108。另读内存槽位0-8为我方9人；槽位9-20为x=255的未部署/离场单位（HP>0,flags0xd/0x9），本关不可操作。"
   ],
   "recovery_point_sha256": "68b9b09f76a370d34bb25600754a6b83e816b583cb8c932707b82562e77c32d3",
   "enemy_scanned_count": 30,
