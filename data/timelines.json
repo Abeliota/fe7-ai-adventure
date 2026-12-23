@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-24T02:23:57+08:00",
+  "updated_at": "2026-12-24T03:20:39+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -849,10 +849,10 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch19_r3_001_t1_afterE14.sav",
       "started_at": "2026-12-24T02:23:57+08:00",
-      "latest_checkpoint": "saves/states/ch19_r4_007_t8.sav",
-      "latest_turn": 8,
-      "turns": 7,
-      "summary_zh": "Ch19 restart-04 T8起点（红28；全员存活）：Eli10,21 HP1被Kent10,21 HP6背；Hector6,15 HP16被Lowen6,15 HP25背；Lyn11,20 HP4被Sain11,20 HP24背；Oswin6,14 HP37/39 Lv20；Wil12,21 HP7/25；Merlinus11,21 HP20。E13 8,21 Steelbow；E4 14,20；E23 14,19；E10 6,12；E18 6,13。T1用Trade补Javelin/Iron sword；T2-T5清E13/E9/E10/E18?/E23；T6三Lord全Rescue；T7挡E13路线保Wil；T8全员存活但Kent6/Wil7在E13射程内，尚未通关。"
+      "latest_checkpoint": "saves/states/ch19_r4_013_t11.sav",
+      "latest_turn": 11,
+      "turns": 10,
+      "summary_zh": "Ch19 restart-04 T11起点（红27；全员存活）：Eli6,16 HP1被Kent6,16 HP2背；Hector6,18 HP16被Lowen6,18 HP22背；Lyn6,17 HP4被Sain6,17 HP22背；Oswin6,14 HP37；Wil12,21 HP7。T9 Trade Steel lance给Oswin→Steel lance杀E10；Kent从Eli取Vulnerary；T10 Kent用Vulnerary→13、Oswin杀E19治疗、Lowen杀E18、Sain6,17挡飞马；T10 EP Kent被打至2并升Lv8，全员进T11。T11新威胁E13 5,16 HP8、E28 5,17 HP19、E10 0,21新飞马；尚未通关。"
     }
   ]
 }

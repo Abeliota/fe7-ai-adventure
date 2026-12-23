@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-2026-12-24T0230-ch19r4t8",
-  "updated_at": "2026-12-24T02:23:57+08:00",
-  "observed_at": "2026-12-24T02:23:57+08:00",
+  "id": "state-2026-12-24T0315-ch19r4t11",
+  "updated_at": "2026-12-24T03:20:39+08:00",
+  "observed_at": "2026-12-24T03:20:39+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第19章 restart-04 T8起点（红28；全员存活；三Lord暂被背；Oswin37；Wil7；永久损失2/2）",
+  "status_label": "游玩中 · 第19章 restart-04 T11起点（红27；全员存活；Kent2带Eli；E13 5,16 HP8；E28 5,17 HP19；Oswin37）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 8,
+  "turn": 11,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "★Ch19 restart-04（从r3_001 T1中段接续；先交易重装武器）★ T1：Oswin用Trade从Kent取Javelin18（可1-2格攻击）；Lowen→9,19用Trade从Sain取Iron sword46；T1 EP无伤。T2：Lyn6,13 Mani Katti杀E13；布阵Oswin6,16、Hector6,14、Eli6,17、Lowen8,17、Sain7,18、Kent6,19、Wil8,18。T3：Oswin6,16 Javelin杀E9(6,15)（升Lv20）；Wil7,21 Ironbow打E6→HP19；Kent6,19 Steel sword打E6→HP10；Sain7,20 Steel lance杀E6（升Lv10得Silverbow），保住Wil；Lyn后撤5,16；Lowen6,15、Hector6,14、Oswin6,14顶住；T3 EP仅Hector/Hector被Longbow/Steelbow轻伤，无人亡。T4：Oswin Javelin打E10→HP3并升Lv20；Lyn后撤7,19；T4 EP Oswin杀E10得Door Key；Lyn5,16反杀E7得Armorslayer（满包Mani Katti送Merlinus）；全员进T5。T5：Oswin Javelin打E23→7；Lowen→6,15 Iron sword杀E23；Hector→6,14；全员进T6。T6：Lowen Rescue Hector；Kent Rescue Eli；Sain Rescue Lyn（三Lord全被背保命）；Wil→12,21；Oswin→6,14；T6 EP三Lord无人可被射；全员进T7。T7：Oswin Javelin打E18（未命中）；Sain11,20背Lyn、Kent10,21背Eli挡住E13射Wil路线；Wil12,21；T7 EP Kent被Steelbow打至6，E13→8,21；Wil存活；全员进T8（28敌）。",
-  "recovery_point": "saves/states/ch19_r4_007_t8.sav",
-  "recovery_point_description": "Ch19 restart-04 T8起点（红28；全员存活）：Eli10,21 HP1/19 被Kent10,21 HP6背；Hector6,15 HP16/26 被Lowen6,15 HP25背；Lyn11,20 HP4/26 被Sain11,20 HP24背；Oswin6,14 HP37/39 Lv20；Wil12,21 HP7/25；Merlinus11,21 HP20。E13 8,21 HP22 Steelbow；E4 14,20；E23 14,19；E10 6,12；E18 6,13；等28敌。",
-  "previous_stable_checkpoint": "saves/states/ch19_r3_018_t10.sav",
+  "progress_zh": "r4 T9→T11实况：T9用Sain Trade把Steel lance交给Oswin；Oswin Steel lance杀E10(6,13)（此前E10 Steelbow每回合把Kent打残/击杀）；Kent用Trade从Eli取Vulnerary（Eli其实一直带着1个Vulnerary，此前误认Orion Bolt）。T9 EP Kent被打到3；T10 Kent用Vulnerary回到13，Oswin杀E19治疗(Mend)，Lowen杀E18(HP6)，Sain→6,17堵路；T10 EP Kent被Longbow打至2并升Lv8，全员存活。T11起点：E13 5,16 HP8、E28 5,17 HP19两只飞马贴脸；E10 0,21新飞马；E2 Longbow 8,15；E7 4,13；红27。当前T11已保存但尚未找到零阵亡解。",
+  "recovery_point": "saves/states/ch19_r4_013_t11.sav",
+  "recovery_point_description": "Ch19 restart-04 T11起点（红27；全员存活）：Eli6,16 HP1/19 被Kent6,16 HP2/24 Lv8背；Hector6,18 HP16/26 被Lowen6,18 HP22/31背；Lyn6,17 HP4/26 被Sain6,17 HP22/25背；Oswin6,14 HP37/39；Wil12,21 HP7/25；Merlinus11,21 HP20。紧邻威胁：E13 5,16 HP8 Slim lance；E28 5,17 HP19 Slim lance；E2 8,15 HP24 Longbow；E7 4,13 HP19 Armorslayer；E10 0,21 HP18。",
+  "previous_stable_checkpoint": "saves/states/ch19_r4_012_t10.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,11 +28,11 @@
       "max_hp": 19,
       "exp": 51,
       "pos": [
-        10,
-        21
+        6,
+        16
       ],
       "acted": false,
-      "status": "Rapier14/Mine/Nosferatu；被Kent背"
+      "status": "Rapier/Mine；被Kent背"
     },
     {
       "character_id": "hector",
@@ -43,7 +43,7 @@
       "exp": 50,
       "pos": [
         6,
-        15
+        18
       ],
       "acted": false,
       "status": "Longsword；被Lowen背"
@@ -56,8 +56,8 @@
       "max_hp": 26,
       "exp": 91,
       "pos": [
-        11,
-        20
+        6,
+        17
       ],
       "acted": false,
       "status": "Redgem/Horseslayer/Longbow/OrionBolt/Armorslayer；被Sain背"
@@ -65,16 +65,16 @@
     {
       "character_id": "lowen",
       "name_zh": "罗文",
-      "level": 12,
-      "hp": 25,
+      "level": 13,
+      "hp": 22,
       "max_hp": 31,
-      "exp": 57,
+      "exp": 26,
       "pos": [
         6,
-        15
+        18
       ],
       "acted": false,
-      "status": "IronSword45；背Hector"
+      "status": "IronSword43；背Hector"
     },
     {
       "character_id": "oswin",
@@ -88,35 +88,35 @@
         14
       ],
       "acted": false,
-      "status": "Javelin11/Thunder/PureWater/DoorKey；自由"
+      "status": "SteelLance21/Thunder/PureWater/DoorKey；自由"
     },
     {
       "character_id": "sain",
       "name_zh": "塞恩",
       "level": 10,
-      "hp": 24,
+      "hp": 22,
       "max_hp": 25,
-      "exp": 12,
+      "exp": 14,
       "pos": [
-        11,
-        20
+        6,
+        17
       ],
       "acted": false,
-      "status": "SteelLance23/Silverbow20；背Lyn"
+      "status": "Silverbow20；背Lyn"
     },
     {
       "character_id": "kent",
       "name_zh": "肯特",
-      "level": 7,
-      "hp": 6,
-      "max_hp": 23,
-      "exp": 78,
+      "level": 8,
+      "hp": 2,
+      "max_hp": 24,
+      "exp": 0,
       "pos": [
-        10,
-        21
+        6,
+        16
       ],
       "acted": false,
-      "status": "SteelSword24/Redgem；背Eli"
+      "status": "SteelSword22/Redgem；背Eli"
     },
     {
       "character_id": "wil",
@@ -147,7 +147,7 @@
       "status": "运输队；自由"
     }
   ],
-  "enemies_remaining": 28,
+  "enemies_remaining": 27,
   "enemy_boss": "E0 12,2 HP34 Darin（General，不移动）；Cameron已击破",
   "enemy_positions": [
     [
@@ -162,7 +162,7 @@
     ],
     [
       8,
-      14,
+      15,
       24
     ],
     [
@@ -181,8 +181,8 @@
       23
     ],
     [
-      18,
-      15,
+      20,
+      16,
       24
     ],
     [
@@ -197,13 +197,13 @@
     ],
     [
       14,
-      12,
+      9,
       22
     ],
     [
       6,
-      12,
-      20
+      20,
+      18
     ],
     [
       11,
@@ -216,13 +216,13 @@
       25
     ],
     [
-      8,
-      21,
-      22
+      5,
+      16,
+      8
     ],
     [
+      0,
       9,
-      8,
       26
     ],
     [
@@ -238,16 +238,6 @@
     [
       13,
       3,
-      19
-    ],
-    [
-      6,
-      13,
-      20
-    ],
-    [
-      6,
-      11,
       19
     ],
     [
@@ -281,28 +271,33 @@
       20
     ],
     [
-      17,
-      14,
+      21,
+      15,
       25
     ],
     [
-      20,
-      10,
+      16,
+      2,
       17
+    ],
+    [
+      5,
+      17,
+      19
     ]
   ],
   "next_actions_zh": [
-    "Ch19 restart-04 T8起点（saves/states/ch19_r4_007_t8.sav；红28；全员存活）：Eli10,21 HP1被Kent10,21 HP6背；Hector6,15 HP16被Lowen6,15 HP25背；Lyn11,20 HP4被Sain11,20 HP24背；Oswin6,14 HP37/39 Lv20；Wil12,21 HP7；Merlinus11,21 HP20。",
-    "T8最大威胁：E13(8,21 HP22 Steelbow) 射程2：可打Kent10,21(HP6)或Wil12,21(HP7)；E4(14,20)/E23(14,19)也威胁Wil；E10(6,12)/E18(6,13)/E19(6,11)压在Oswin6,14前方；E7(4,13)Armorslayer。",
-    "T8尝试记录：Sain11,20→9,20并把Lyn Drop到8,20（邻E13）；但被Drop的Lyn flags=0x2不能再行动，且Sain行动结束；T8开局Sain未动前Kent6血/Eli1血极危。",
-    "T8可考虑：回载T7重排（让Kent+Eli和Wil在本回合就离开E13的6移动+2射程；或T7就Drop Lyn/让Lyn站邻E13以卡住其下一回合射击位；或先集中杀E13/E4/E23）；T7时Oswin应稳定用Javelin打E18（HP20→2）并下一回合清掉；不要把HP6的Kent或HP7的Wil留在E13射程2内。",
-    "若T8无法零阵亡，回载T7(ch19_r4_006_t7.sav)或T6(ch19_r4_005_t6.sav)调整，不要牺牲任何人。",
-    "备选：r3 T10 (ch19_r3_018_t10.sav) 全员存活但全体残血+31敌；r4 T8整体HP与敌数更优；继续优先r4。"
+    "Ch19 restart-04 T11起点（saves/states/ch19_r4_013_t11.sav；红27；全员存活）：Eli6,16 HP1被Kent6,16 HP2背；Hector6,18 HP16被Lowen6,18 HP22背；Lyn6,17 HP4被Sain6,17 HP22背；Oswin6,14 HP37；Wil12,21 HP7；Merlinus11,21 HP20。",
+    "T11必须：先处理E13 5,16 HP8（Slim lance，贴Kent6,16）与E28 5,17 HP19（Slim lance，贴Sain6,17/Lowen外侧）。Oswin5,15 Steel lance可杀E13（上一轮已验证可走到5,15并杀E13→HP0）；Lowen可从6,18→5,18 Iron sword打E28（HP19→8，不能一回合杀）。",
+    "Kent HP2仍极危：E2 Longbow在8,15（range3）可打Kent6,16；E13/E28贴脸也会攻击；T11上一轮把Kent移到6,13后被E7 Armorslayer/Longbow/Thunder链杀并GameOver，不可取。需先清理E7/E2或把Kent藏到6,14/6,15后方并清掉贴脸飞马。",
+    "T11轮E13/E28/E10飞马与E2/E7威胁叠加；建议回载T10（saves/states/ch19_r4_012_t10.sav）或T9（ch19_r4_009_t9.sav），在T10先杀/堵E13、E28，并让Kent用Vulnerary后站到6,17或更安全位置；或先杀E2 Longbow/E7（Oswin在5,15可攻击E7，若先不杀E13?）。不要牺牲任何人。",
+    "备选：r3 T10（ch19_r3_018_t10.sav）全员存活但全体残血+31敌；r4 T11整体更优。"
   ],
   "uncertainties": [
-    "r4 T8三Lord均被背，Lowen/Kent/Sain不能攻击；E13(8,21)背射程覆盖Kent10,21和Wil12,21；T8需要先释放Lord或移动Kent/Wil出射程。",
-    "Steelbow弓手E13在T5由左下增援出现；其mov6+range2可追到12,21，是本线Eli/Wil多次阵亡主因。",
-    "T6/T7的Rescue后会出现蓝色移动范围：需A→Wait结束该单位行动；Drop单位当回合不能再行动（flags0x2）。"
+    "T11：Kent6,16 HP2；E13 5,16 HP8 与 E28 5,17 HP19 两只Slim lance飞马贴脸；E2 8,15 Longbow(range3)可打6,16；E7 4,13 Armorslayer；E10 0,21新飞马。",
+    "T11测试：Kent→6,13（认为E7不动）后，T11 EP被Slim lance+Longbow+Thunder链杀，Eli/Lyn(?)也亡，GameOver；已回载T11。",
+    "T11测试：Oswin5,15 Steel lance杀E13可行；E13死；Lowen6,18→5,18打E28只降到8。Kent→6,13后T11 EP E28?/E?杀Kent并Longbow/Thunder杀Eli；不可重犯。",
+    "T10：Kent用Vulnerary→13；T10 EP Longbow打至2并升Lv8（HP24满）；Sain移6,17挡飞马；E19治疗被Oswin杀；E18被Lowen杀；敌27。"
   ],
   "evidence": {
     "ch19_r3_t10": "saves/states/ch19_r3_018_t10.sav",
@@ -408,9 +403,9 @@
     "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。",
     "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。"
   ],
-  "recovery_point_sha256": "6f6e23fa6510d5486696740192d7ae4c42b768f8e8820a66e46f1d74c322ba16",
-  "enemy_scanned_count": 28,
-  "enemy_inferred_remaining": 28,
+  "recovery_point_sha256": "8ec91584a6434d061e93d5ca86e257b59f83cdb2f7388af3af97a627875a84aa",
+  "enemy_scanned_count": 27,
+  "enemy_inferred_remaining": 27,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "Ch19 restart-04 T8：红28（含增援）；E13 8,21 HP22 Steelbow；E4 14,20 HP22；E23 14,19 HP22；E10 6,12 HP20；E18 6,13 HP20；E19 6,11 HP19；E7 4,13 HP19；E2 8,14 HP24 Longbow；等。",
   "recovery_timeline_id": "ch19-restart-04",
@@ -450,11 +445,11 @@
     "rebecca"
   ],
   "lessons_zh": [
-    "重装优先于堆前：出发前用Trade把可用的枪给Oswin（Javelin），剑给Lowen（Iron sword），立刻多了两名能攻击/反击的单位。",
-    "不要全员残血挤在一条窄道慢慢磨；应尽早按攻略分队/快速通过，或用Oswin这种高防单位单独承伤并让其余人不进射程。",
-    "被弓手集火：Steelbow/Longbow的range2-3+弓手mov6能覆盖大片；HP1的Eli/HP4的Lyn/HP7的Wil必须由人背（Rescue）或远离其移动+射程；Rescue后要A→Wait收尾。",
-    "Drop出来当回合不能行动（flags0x2）；想用被背者攻击需提前一回合Drop或让其自行走位。",
-    "实战交易与武器可用性：Hector只可用斧（Longsword为剑不可用）；Oswin只可用枪（Thunder不可用）；Lowen可用剑/枪；交易可让4名以上单位恢复战斗力。",
-    "永远先算敌方下一EP的弓/特效武器射程（Armorslayer克重甲、Halberd克骑兵、Mani Katti/Rapier对骑兵重甲）再结束回合。"
+    "Eli一开始就带着1个Vulnerary（item 0x6b），并非Orion Bolt；Kent在T9用Trade从Eli处取出，T10使用可把HP3→13，避免Longbow直接击杀。",
+    "Oswin需要Steel lance才能一击(22dmg)杀HP20的E10 Steelbow；Javelin(18dmg)只留2血，是本线T9-T10多次被E10点杀Kent的根因。Sain→6,15 Trade Steel lance给Oswin可行，但Sain Trade后当回合不能再移动/攻击。",
+    "弓手射程按3计算时，6,15/6,16都可能被8,15/9,14的Longbow或6,12的Steelbow打到；残血Lord/骑兵要躲到移动后仍够不到的格子，或先杀弓手。",
+    "飞马增援E13/E18/E19/E28：会贴脸Slim lance/Steel lance；E28 5,17与E13 5,16同时贴脸时，HP2的Kent/HP22的Sain都会受到威胁，必须先清或堵。",
+    "多目标攻击时：在预测界面按Up/Down/Right可切换目标（Oswin在6,14可切E10 Steelbow或E19 Mend）；不要默认只打第一个目标。",
+    "Steelbow/弓在随机化ROM的实际射程与预期可能不同（E10从6,12可打6,15/6,16），必须以预测为准。"
   ]
 }

@@ -30,14 +30,18 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
-## 四、当前最佳/备选
+## 四、当前最佳/备选（已推进到 r4 T11）
 
-- **r4 T8**（当前，`ch19_r4_007_t8.sav`）：红28，全员存活；Eli10,21 HP1 被 Kent10,21 HP6 背；Hector6,15 HP16 被 Lowen6,15 HP25 背；Lyn11,20 HP4 被 Sain11,20 HP24 背；Oswin6,14 HP37 Lv20；Wil12,21 HP7；Merlinus11,21 HP20。
-  - T8 威胁：E13(8,21 HP22 Steelbow) 可射 Kent(10,21,HP6) 或 Wil(12,21,HP7)；E4(14,20)/E23(14,19)也压向 Wil；E10(6,12)/E18(6,13)/E19(6,11) 在 Oswin 前方。
-  - T8 已试：Sain→9,20 Drop Lyn 到 8,20（邻 E13）；Lyn 被 Drop 后 flags=0x2 不能行动，Sain 行动结束；未解 Kent/Wil 的射程问题。
-  - 建议下一步：**回载 T7**（`ch19_r4_006_t7.sav`），在 T7 就把 Kent+Eli、Wil 移到 E13 的 6+2 射程外（或先杀 E13）；T7 的 Oswin 稳定 Javelin 打 E18（20→2），T8 优先清残血弓手；不要再把 HP6 的 Kent / HP7 的 Wil 留在 E13 射程 2 内。
-- **备选 r3 T10**（`ch19_r3_018_t10.sav`）：全员存活但全体残血、31 敌。
+### 当前最佳：r4 T11 起点（`ch19_r4_013_t11.sav`）
+- 红 **27**，全员存活（E13 5,16 HP8 与 E28 5,17 HP19 两只 Slim lance 飞马贴脸；E10 0,21 新飞马；E2 8,15 Longbow；E7 4,13 Armorslayer）。
+- Eli6,16 HP1 被 **Kent6,16 HP2/24 Lv8** 背；Hector6,18 HP16 被 **Lowen6,18 HP22/31** 背；Lyn6,17 HP4 被 **Sain6,17 HP22/25** 背；Oswin6,14 HP37/39；Wil12,21 HP7/25；Merlinus11,21 HP20。
+- 关键进展：T9 用 **Sain→6,15 Trade Steel lance 给 Oswin**，Oswin **Steel lance 一击杀 E10(6,13 HP20 Steelbow)**（Javelin 18 伤只留 2 血，是之前 Kent 反复被点杀的根因）；**Eli 一开始就带着 1 个 Vulnerary（item 0x6b）**，此前误认成 Orion Bolt；T9 Kent 用 Trade 从 Eli 取出，T10 把 Kent 从 HP3 回到 HP13，再扛住 Longbow 升 Lv8。T10 还杀了 E19 治疗（Oswin）与 E18（Lowen），Sain 到 6,17 堵飞马。
+- T11 注意：Oswin 从 6,14 走到 **5,15** 可用 Steel lance 杀 E13(5,16 HP8)；Lowen 从 6,18→5,18 打 E28 只能到 HP8（不能一回合杀）。**不要**让 Kent 去 6,13：上一轮实测 T11 EP 被 Slim lance + Longbow + Thunder 链杀并 GameOver。T11 需先处理贴脸的 E13/E28，同时让 Kent 躲开 E2 Longbow(8,15) 的射程 3，并防 E7 4,13。
+- 回载链：T10 `ch19_r4_012_t10.sav` → T9 `ch19_r4_009_t9.sav`；T9 的 Steel lance 交易与 Vulnerary 取用已验证可行。
+
+### 备选：r3 T10（`ch19_r3_018_t10.sav`）
+- 全员存活但全体残血、31 敌，已不如 r4 T11。
 
 ## 五、结论
 
-- 本次完成了 **T1→T8 零阵亡**的重新推进，并修正了 r3 的两个关键问题（武器未重装、三 Lord 各自暴露），但 **尚未通关**。下一步需从 T7/T6 回载，解决 E13 与三 Lord 被背导致的输出不足，再继续向王座推进。
+- 本次已完成 **T1→T11 零阵亡**的重新推进（当前最佳 `ch19_r4_013_t11.sav`，红27、全员存活），并修正了 r3 的三个关键问题（武器未重装、三 Lord 各自暴露、E10 Steelbow 与 Eli 的 Vulnerary 未用），但 **尚未通关**。下一步需从 T11/T10 回载，先清贴脸飞马 E13/E28，再处理 E2 Longbow/E7，逐步向王座推进。
