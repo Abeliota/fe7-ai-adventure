@@ -30,6 +30,11 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T21→T22：红25（全员存活；上左增援）
+- T21：Oswin 6,11→6,9 推进；T21 EP 无战斗；T22 敌增援使红25（E1 12,5、E2 12,4、E6 9,1、E9 9,3、E10 5,2、E11 5,1、E12 3,0、E13 4,0、E5 1,9 等）。
+- T22 档：`saves/states/ch19_r4_029_t22.sav`；Oswin6,9 HP27；Lowen6,15 HP5；Sain6,16 HP6；Kent5,17 HP7。E7 4,12 HP19；E0 Darin12,2 HP34；等 25 敌。
+- 操作提示：本作**地图菜单第一项是 Unit**，有 Unit 时 End 是第5项（从指针需 Down4 或 Up）；只有 4 项时 End 是第4项（Down3）。误选 **Suspend** 会弹出 “Do you want to quit?” 并回标题；可通过 fe7ctl load 存档恢复。按 **Start** 是打开小地图概览，不是地图菜单。
+
 ## T19→T21：清 E11/E26，红23（全员存活）
 - T19：Oswin→6,11，**改杀 E11（7,11 Ironbow HP20）**（先杀E11，否则E11 Ironbow会杀HP6 Sain）；E26 6,10 HP2 留给下一回合。E26 Handaxe 打 Lowen（HP5仍活）。
 - T20：**Lowen 6,15→6,14 Iron sword 杀 E26（6,13 HP2）**（Lowen命中100；HP5仍活）；T20 EP E7 未攻击 Lowen。

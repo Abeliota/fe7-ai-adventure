@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T06:04:36+08:00",
-  "observed_at": "2026-12-24T06:04:36+08:00",
+  "updated_at": "2026-12-24T06:13:20+08:00",
+  "observed_at": "2026-12-24T06:13:20+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第19章 restart-04 T21起点（红23；全员存活；E26/E11死；Oswin6,11 HP27；Lowen6,15 HP5；Sain6,16 HP6）",
+  "status_label": "游玩中 · 第19章 restart-04 T22起点（红25；全员存活；Oswin6,9 HP27；Lowen6,15 HP5；Sain6,16 HP6）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 21,
+  "turn": 22,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "r4 T19→T21：T19 Oswin改杀E11(7,11 Ironbow HP20，否则E11会杀Sain)；T19 EP E26 Handaxe打Lowen（HP5仍活）；T20 Lowen6,15→6,14 Iron sword杀E26(6,13 HP2)；T20 EP E7未攻击（Lowen6,15存活）；进入T21红23（增援到上左：E6 6,1 HP22；E9 7,1 HP22；E1 10,2 HP20；E2 9,2 HP19；E10/E11 0,2/0,1；等）。",
-  "recovery_point": "saves/states/ch19_r4_028_t21.sav",
-  "recovery_point_description": "Ch19 restart-04 T21起点（红23；全员存活）：Eli5,17 HP1被Kent5,17 HP7背；Hector6,15 HP16被Lowen6,15 HP5/31背；Lyn6,16 HP4被Sain6,16 HP6背；Oswin6,11 HP27/39（Steel lance14/Thunder/DoorKey/DoorKey/Halberd18）；Sain6,16 HP6（Javelin4/Silverbow）；Kent5,17 HP7；Wil12,21 HP7/26；Merlinus11,21 HP9。Cameron/E6/E11/E12/E26已死；E7 4,12 HP19；E14 0,2 HP26；E17 13,3 HP19；E0 Darin12,2 HP34；增援E6 6,1 HP22、E9 7,1 HP22、E1 10,2 HP20、E2 9,2 HP19、E10/E11 0,2/0,1 HP19；等23敌。",
-  "previous_stable_checkpoint": "saves/states/ch19_r4_027_t20.sav",
+  "progress_zh": "r4 T21→T22：T21 Oswin6,11→6,9推进；T21 EP无战斗；T22敌人增援至红25（E6 9,1、E9 9,3、E1 12,5、E2 12,4、E12 3,0、E13 4,0、E10 5,2、E11 5,1等）；全员存活。",
+  "recovery_point": "saves/states/ch19_r4_029_t22.sav",
+  "recovery_point_description": "Ch19 restart-04 T22起点（红25；全员存活）：Eli5,17 HP1被Kent5,17 HP7背；Hector6,15 HP16被Lowen6,15 HP5/31背；Lyn6,16 HP4被Sain6,16 HP6背；Oswin6,9 HP27/39（Steel lance14/Thunder/DoorKey/DoorKey/Halberd18）；Sain6,16 HP6（Javelin4/Silverbow）；Kent5,17 HP7；Wil12,21 HP7/26；Merlinus11,21 HP9。E7 4,12 HP19；E14 0,2 HP26；E17 13,3 HP19；E0 Darin12,2 HP34；增援E1 12,5 HP20、E2 12,4 HP19、E6 9,1 HP22、E9 9,3 HP22、E10 5,2 HP19、E11 5,1 HP19、E12 3,0 HP22、E13 4,0 HP22、E5 1,9 HP23等25敌。",
+  "previous_stable_checkpoint": "saves/states/ch19_r4_028_t21.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -85,7 +85,7 @@
       "exp": 255,
       "pos": [
         6,
-        11
+        9
       ],
       "acted": false,
       "status": "Steel lance14/Thunder/DoorKey/DoorKey/Halberd18"
@@ -147,7 +147,7 @@
       "status": "收到PureWater"
     }
   ],
-  "enemies_remaining": 23,
+  "enemies_remaining": 25,
   "enemy_boss": "E0 12,2 HP34 Darin（General，不移动）；Cameron已击破",
   "enemy_positions": [
     [
@@ -156,13 +156,13 @@
       34
     ],
     [
-      10,
-      2,
+      12,
+      5,
       20
     ],
     [
-      9,
-      2,
+      12,
+      4,
       19
     ],
     [
@@ -181,7 +181,7 @@
       23
     ],
     [
-      6,
+      9,
       1,
       22
     ],
@@ -196,19 +196,29 @@
       22
     ],
     [
-      7,
-      1,
+      9,
+      3,
       22
     ],
     [
-      0,
+      5,
       2,
       19
     ],
     [
-      0,
+      5,
       1,
       19
+    ],
+    [
+      3,
+      0,
+      22
+    ],
+    [
+      4,
+      0,
+      22
     ],
     [
       0,
@@ -267,8 +277,8 @@
     ]
   ],
   "next_actions_zh": [
-    "T21起点（红23；全员存活）：Oswin6,11 HP27（Steel lance14+Halberd18）；Lowen6,15 HP5；Sain6,16 HP6；Kent5,17 HP7；Wil12,21 HP7。E7 4,12 HP19；E14 0,2 HP26；E17 13,3 HP19；E4 14,20 HP22；E23 14,19 HP22；E0 Darin12,2 HP34；增援E6 6,1 HP22、E9 7,1 HP22、E1 10,2 HP20、E2 9,2 HP19、E10/E11 0,2/0,1 HP19；等23敌。",
-    "T21：Lowen HP5极脆，需继续远离E7；Oswin6,11可上移清E7？E7 4,12在封闭房间（5,12/5,13/4,11不可达）；可先处理上左增援E6/E9/先锋或等E7；不要急着让Lowen/Sain暴露。"
+    "T22起点（红25；全员存活）：Oswin6,9 HP27（Steel lance14+Halberd18）；Lowen6,15 HP5；Sain6,16 HP6；Kent5,17 HP7；Wil12,21 HP7。E7 4,12 HP19；E14 0,2 HP26；E17 13,3 HP19；E4 14,20 HP22；E23 14,19 HP22；E0 Darin12,2 HP34；增援E1 12,5 HP20、E2 12,4 HP19、E6 9,1 HP22、E9 9,3 HP22、E10 5,2 HP19、E11 5,1 HP19、E12 3,0 HP22、E13 4,0 HP22、E5 1,9 HP23；等25敌。",
+    "T22：Oswin6,9 HP27在上左；Lowen/Sain HP极低留在6,15/6,16；先清E5(1,9)或让Oswin回6,11守 choke；E7 4,12不可近战，可忽略；上左增援多，需谨慎推进，勿让Oswin孤军深入被围。"
   ],
   "uncertainties": [
     "T11尝试均因Kent（HP2）被Cameron Halberd、E7 Thunder+Longbow或E28/E13 Slim lance链杀而GameOver；已回载T11，尚未通关。",
@@ -380,11 +390,11 @@
     "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。",
     "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。"
   ],
-  "recovery_point_sha256": "028c67562b0b4c79d7ce46f09cf778ffaa01cc29792972ae37f8ec1d68128bf0",
-  "enemy_scanned_count": 23,
-  "enemy_inferred_remaining": 23,
+  "recovery_point_sha256": "0cce60363f5252efdef8a79280e76c43369af2739c581998b9b9e7940e69b1f5",
+  "enemy_scanned_count": 25,
+  "enemy_inferred_remaining": 25,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Ch19 restart-04 T21起点：红23；E7 4,12 HP19；E14 0,2 HP26；E17 13,3 HP19；E4 14,20 HP22；E23 14,19 HP22；E0 Darin12,2 HP34；增援E6 6,1 HP22、E9 7,1 HP22、E1 10,2 HP20、E2 9,2 HP19、E10/E11 0,2/0,1 HP19；等。",
+  "enemy_count_note_zh": "Ch19 restart-04 T22起点：红25；E7 4,12 HP19；E14 0,2 HP26；E17 13,3 HP19；E0 Darin12,2 HP34；增援E1 12,5 HP20、E2 12,4 HP19、E6 9,1 HP22、E9 9,3 HP22、E10 5,2 HP19、E11 5,1 HP19、E12 3,0 HP22、E13 4,0 HP22、E5 1,9 HP23；等25敌。",
   "recovery_timeline_id": "ch19-restart-04",
   "timeline_id": "ch19-restart-04",
   "green_allies": [],
