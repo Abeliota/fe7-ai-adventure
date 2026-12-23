@@ -30,6 +30,12 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T27→T28：杀 E10，红22（全员存活；Oswin HP4 极危）
+- **纠正预测列**：GBA 战斗预测左/右两列是 目标/我方（不是我方/目标）！T26 误读“Oswin dmg5、被反击23”实际相反：**Oswin Steel lance 对 E10 dmg23（敌HP19→死），E10 Thunder 反击仅5~6**。因此 T27 Oswin 6,12→6,11 成功 **Steel lance 杀 E10（6,10 HP19）**。
+- T27 EP E14 Thunder 打 Oswin（HP10→4）；进入 **T28 红22 全员存活**。
+- T28 档：`saves/states/ch19_r4_035_t28.sav`；Oswin6,11 **HP4**（Steel lance14/Halberd18不可用）；Lowen7,17 HP5；Sain6,16 HP6；Kent5,17 HP7。E14 6,9 HP19；E12 7,9 HP22；E13 7,10 HP22；E18 8,9 HP19；E19 12,6 HP22；E26 12,7 HP22；E21 4,5 HP20；E5 1,9 HP23；E7 4,12 HP19；E0 Darin12,2 HP34。
+- 注意：Oswin 只能装备 Steel lance（武器列表无 Halberd）；HP4 时被任何 Thunder/近战摸到即死，需优先保命/击杀 E14。
+
 ## T26→T27：红23（全员存活；Oswin HP10；E10 是 Thunder 硬骨头）
 - T26：尝试 Oswin→7,9 打 E10；**预测显示 Steel lance 对 E10 仅 dmg5、E10 Thunder 反击 dmg23**（Oswin HP16）→**取消攻击**，撤回6,12；T26 EP 被 Thunder 打至 HP10。E10 不能硬打。
 - T27 档：`saves/states/ch19_r4_034_t27.sav`；红23；Oswin6,12 HP10；Lowen7,17 HP5；Sain6,16 HP6；Kent5,17 HP7。E10 6,10 HP19；E21 4,5 HP20；E5 1,9 HP23；E12 9,7 HP22；E13 9,8 HP22；E14 10,8 HP19；E18 10,7 HP19；E19 10,4 HP22；E26 12,3 HP22；E7 4,12 HP19；E0 Darin12,2 HP34。
