@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-23T16:08:24+08:00",
-  "observed_at": "2026-12-23T16:08:24+08:00",
+  "updated_at": "2026-12-23T16:10:23+08:00",
+  "observed_at": "2026-12-23T16:10:23+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 Turn29 G2新起点（红30；8战斗单位存活；Kent10,20 HP12 EXP20；Oswin6,17 HP11 EXP97；Lowen9,20 HP2；Sain12,21 HP9；E10 10,21 HP3；E2 7,20 Thunder；永久损失2/2）",
   "is_live": false,
@@ -307,7 +307,7 @@
     "**T29 G2关键**：Sain12,21 HP9仅受E2 7,20 Thunder威胁（dist6；E4/E14等远）；**E10 10,21 HP3 (Iron/Hand axe) 若保留可阻挡E2接近Sain（E2无法绕到12,21两格内）**；**Lowen9,20 HP2在E2射程(dist2)，E2可直接Thunder杀Lowen**；Kent10,20 HP12。未动：全部（T29起点）。",
     "思路：①Oswin6,17用PW（剩1）继续吸附近E4/E14/E6/E13/E18（相邻，Thunder对Oswin0伤；但Lowen仍可能被E2杀）；②让Lowen移走/或Oswin移到E2附近挡/诱；③**Sain或许可攻击E10/或E2？** E2 7,20距Sain远且路被E10/Kent挡；④Kent10,20可直接Steel sword杀E10 HP3（但E10若死10,21开，E2可进10,21威胁Sain）；⑤Lyn0,21未动。",
     "三carry不可暴露；任何阵亡回载；永久损失2/2；E1勿近。",
-    "备选档：095 T29 V2中段（红28；E10/E2死；Sain Lv12 HP9 EXP10在11,20已动；Kent11,21 HP5 EXP71已动毒；Oswin8,18 HP12 EXP90未动；Lowen9,20 HP12 EXP31未动；Lyn0,21未动）。"
+    "备选档：095 T29 V2中段（红28；E10/E2死；Sain Lv12 HP9 EXP10在11,20已动；Kent11,21 HP5 EXP71已动毒；Oswin8,18 HP12 EXP90未动；Lowen9,20 HP12 EXP31未动；Lyn0,21未动）。**G2分析**：Lowen HP2在E2 7,20/E14 6,19射程，难保；Kent8,20打E2预测dmg12 Hit75不连击、E2反击dmg9 Hit75→杀不掉；杀E10会让E2进10,21威胁Sain。G2暂无解，需回T28/T27或另法。"
   ],
   "uncertainties": [
     "Ch19 T29 G2起点：Lowen HP2在E2 7,20 Thunder射程(dist2)；E10 10,21 HP3可挡E2路但本身Iron/Hand axe；Oswin6,17 HP11 EXP97（Pure water1）；Kent10,20 HP12 EXP20；Sain12,21 HP9；Merlinus撤退；永久损失2/2。备选095为红28线。"
@@ -381,7 +381,8 @@
     "T29 V2回载094后Kent因Poison每回合-1：HP6→5（EXP32；毒状态）。effective T29 V2起点Kent HP5。",
     "用户2026-12-23指出帧率过低（31fps），要求存档重启：回载094→保存干净档098；关闭mGBA并重启（ROM→语言选择界面，FPS 60.1）；重新在Scripting窗口dofile fe7_bridge.lua；fe7ctl load 098；已确认T29 V2起点各HP正确（Kent HP5 poisoned；Oswin12；Lowen12；Sain9）且FPS约60。",
     "T29 V2 中段095：E10/E2死红28；Sain Lv12 HP9 EXP10在11,20已动；Kent HP5 EXP71在11,21已动（毒）；Oswin8,18 HP12 EXP90未动（PW1）；Lowen9,20 HP12 EXP31未动；Lyn0,21未动。Plan D（Oswin9,18 PW+Lowen10,20+End）EP Kent/Sain阵亡→回载095；T28变体E/F也失败。",
-    "T27 G→T28 G2→T29 G2新线：Oswin留6,17引敌；T28 Kent10,20 Steel sword打E10至3HP（EXP20）+Oswin PW；T29 G2全员存活（Kent HP12；Oswin HP11 EXP97；Lowen HP2；Sain HP9；Merlinus撤退）；E10 10,21 HP3；E2 7,20 HP19。"
+    "T27 G→T28 G2→T29 G2新线：Oswin留6,17引敌；T28 Kent10,20 Steel sword打E10至3HP（EXP20）+Oswin PW；T29 G2全员存活（Kent HP12；Oswin HP11 EXP97；Lowen HP2；Sain HP9；Merlinus撤退）；E10 10,21 HP3；E2 7,20 HP19。",
+    "T29 G2分析（未推进，回载106）：Lowen HP2在E2 7,20 Thunder射程(dist2)且也在E14 6,19威胁内，Lowen无论移到近处哪格都难脱E2/E14射程；Kent10,20→8,20 Steel sword打E2预测：E2 HP19；Kent dmg12 Hit75不连击；E2反击 dmg9 Hit75→Kent HP12→3且E2剩7，不能杀；Sain/E2路径被E10(10,21 HP3)与Kent10,20挡住。若杀E10会开10,21让E2威胁Sain。因此T29 G2暂无可行解，仍为106起点。"
   ],
   "recovery_point_sha256": "e16a11860a43f22f2b7deafd9f8a035d72a67bf64955ce890862d43a6946f5b5",
   "enemy_scanned_count": 30,
