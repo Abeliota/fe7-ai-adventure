@@ -30,6 +30,12 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T19→T21：清 E11/E26，红23（全员存活）
+- T19：Oswin→6,11，**改杀 E11（7,11 Ironbow HP20）**（先杀E11，否则E11 Ironbow会杀HP6 Sain）；E26 6,10 HP2 留给下一回合。E26 Handaxe 打 Lowen（HP5仍活）。
+- T20：**Lowen 6,15→6,14 Iron sword 杀 E26（6,13 HP2）**（Lowen命中100；HP5仍活）；T20 EP E7 未攻击 Lowen。
+- T21 起点：**红23、全员存活**；Oswin6,11 HP27；Lowen6,15 HP5；Sain6,16 HP6；Kent5,17 HP7。E7 4,12 HP19；E14 0,2 HP26；E17 13,3 HP19；E0 Darin12,2 HP34；上左增援 E6 6,1 HP22、E9 7,1 HP22、E1 10,2 HP20、E2 9,2 HP19、E10/E11 0,2/0,1 HP19。
+- T21 档：`saves/states/ch19_r4_028_t21.sav`。
+
 ## T16→T19：红19（全员存活）
 - T16：Oswin→6,10 Steel lance 杀 E6（6,9 HP24）；Lowen→6,13、Sain→6,15。
 - T17：Lowen 6,13 被 E7 Thunder + E26 Handaxe 打至 HP5；Oswin→6,12 Steel lance 打 E26（7,12 HP25→2，但未死）。
