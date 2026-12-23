@@ -30,6 +30,11 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T11 突破记录（→ T12，2026-12-24）
+- 新路线：T8 先杀 E2 Longbow → T9 Sain6,17→6,16 Trade Steel lance 给 Oswin（Sain 得 Javelin）→ T10 Oswin Steel lance 一击杀 E18(6,14 HP5)、Lowen 杀 E13(5,17 HP8) → T11 Wil Steelbow 杀 E2(10,21 HP18，克飞马 dmg222)、Oswin→5,15 堵 E7、Lowen 打 E29(6,18 HP17→5)、Sain→6,16 用 Javelin 补刀杀 E29 → **全员存活进 T12（红25）**。
+- 关键教训：E29 必须真死（不能只打到 HP5），否则它移到 6,17 打 Kent；Sain 也不能停在 6,17，否则 E10 会进 6,16 双击 Kent。Wil 的 Steelbow 射程2、Ironbow 射程3；Steelbow 克飞马可秒 E2。
+- T12 档：`saves/states/ch19_r4_021_t12.sav`（红25；E2/E13/E18/E29 已死；E10 6,14 HP20 Ironbow；E19 healer6,15；E7 4,13；E6 18,13 HP24）。
+
 ## 四、当前最佳/备选（已推进到 r4 T11）
 
 ### 当前最佳：r4 T11 起点（`ch19_r4_013_t11.sav`）
