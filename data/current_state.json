@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-23T14:46:05+08:00",
-  "observed_at": "2026-12-23T14:46:05+08:00",
+  "updated_at": "2026-12-23T15:00:05+08:00",
+  "observed_at": "2026-12-23T15:00:05+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 Turn29中段（红28；E10/E2均已被Sain击杀；Sain升Lv12 HP9 EXP10在10,21已动；Kent10,20 HP12 EXP59已动；Oswin8,19 HP7；Lowen9,20 HP12；Merlinus撤退；永久损失2/2）",
   "is_live": false,
@@ -292,15 +292,14 @@
     ]
   ],
   "next_actions_zh": [
-    "Ch19 T29中段（ch19_r2_090_t29_afterE2.sav；红28；8战斗单位存活；E10/E2均死；Sain Lv12 HP9 EXP10已动在10,21；Kent HP12 EXP59已动在10,20；Oswin8,19 HP7未动；Lowen9,20 HP12未动；Lyn0,21 HP7未动；Merlinus HP0撤退；永久损失2/2）：Eli8,19 HP4被Oswin背；Hector10,20 HP5被Kent背；Wil9,20 HP1被Lowen背。",
-    "**T29剩余EP威胁**：Sain10,21 HP9在 E4 9,19 Thunder(dist3,dmg10)、E14 8,20 Thunder(dist3)、E18 6,19(dist6) 射程内；Oswin8,19 HP7在 E13 8,18 Poison(adj)、E6 7,19 Steel(adj)、E14/E4/E18 的射程内；Lowen9,20 HP12在 E4/E14/E13/E6 射程；Kent10,20 HP12在 E4/E14/E18/E6。",
-    "可行动作（未动者：Oswin、Lowen、Lyn；Sain/Kent已动）：“T29中段尝试Oswin菜单时发现Item选项似乎不见了/菜单只有Drop,Trade,Wait；操作中断，已回载090，未损失。下一轮需重新确认Oswin能否用Pure water（items仍2字节 38236d01=Thunder35+Pure water1）。”",
-    "可考虑：①Oswin PW（若可）使Thunder伤害降为3后留8,19扛；②Lowen移动？9,20周围：8,19 Oswin、8,20 E14、9,19 E4、9,21已空(E2死)→可下到9,21? 但更近E4/E14；或经9,21→8,21→...；③把Oswin移走（可去7,20/8,17/9,18?）以躲近战；④Lyn0,21未动可移动/待机；⑤若End风险高，可接受保存在T29中段，下轮继续找解。",
-    "其他敌人：E4 9,19 HP19 Thunder；E14 8,20 HP20 Thunder；E13 8,18 HP22；E6 7,19 HP21；E18 6,19 HP19；E19 6,15；E23 6,13；E26 6,12；E27 6,11；E28 4,7；E29 6,9；E1 10,7 Cameron HP31；E0 12,2 HP34。",
+    "Ch19 T29中段（ch19_r2_090_t29_afterE2.sav；红28；8战斗单位存活；E10/E2均死；Sain Lv12 HP9 EXP10已动在10,21；Kent HP12 EXP59已动在10,20；Oswin8,19 HP7未动；Lowen9,20 HP12未动；Lyn0,21 HP7未动；永久损失2/2；Merlinus撤退）。",
+    "**已证实的死路**：从090直接End或只做Oswin PW+Lowen→3,21，Sain10,21 HP9都会被E4 9,19/E14 8,20 Thunder（dmg10 Hit65）秒杀；Lowen也常被Thunder（HP12吃两发）或追兵杀。090状态下未动者仅Oswin/Lowen/Lyn，无法击杀E4/E14/E18（Oswin无攻击、Lowen无武器、Lyn太远且HP7不能挨反击）。",
+    "**下一轮建议**：考虑回退T28起点084重做，寻找让T29起始局面不同的路线（如T28不让Kent/E10/Thunder群形成对Sain10,21与Lowen9,20的必杀包围；或T28将Sain留在12,21且不杀E10/另杀E2等），或从T28用不同击杀/站位使T29 E2/E4/E14不在9,21/8,20/9,19。单靠090中段剩余3人动作似乎无法过EP。",
+    "如仍从090试：唯一可能需让Sain攻击E2后意外落点/或留Sain12,21不杀E2（E2仍威胁）；或接受风险用其他人（Lowen/Oswin）挡刀；但均未见可行。",
     "永久损失2/2上限；任何战斗阵亡回载。"
   ],
   "uncertainties": [
-    "Ch19 T29中段：E10/E2已死红28；Sain Lv12 HP9在10,21（E4 9,19/E14 8,20 Thunder dist3）；Oswin8,19 HP7被E13/E6贴身；Lowen9,20 HP12；Kent10,20 HP12；永久损失2/2。"
+    "Ch19 T29中段090看似死局：Sain10,21 HP9在E4/E14/E18 Thunder射程内且已动；未动Oswin/Lowen/Lyn无法清除Thunder群；尝试End/PW+Lowen远走均Sain+Lowen阵亡。需回退T28(084)重做或另寻奇策。"
   ],
   "evidence": {
     "ch19_t29_afterE2": "saves/states/ch19_r2_090_t29_afterE2.sav",
@@ -360,7 +359,8 @@
     "Ch19 T27→T28新线成功：Kent→11,20让出12,21；Sain→12,21安全；Oswin→8,19；End后Oswin17→12 EXP89；E10→10,21 HP16；无阵亡红30；Sain HP9 Lv11 EXP76。",
     "Ch19 T28→T29：Kent10,20 Steel sword打E10至3HP（Kent HP12 EXP20）；Oswin PW；EP Merlinus撤退（HP0）；Oswin HP12→7 EXP92；Lowen HP12 EXP33；Kent HP12；Sain12,21 HP9；8战斗单位全活；T29红30；E10 10,21 HP3；E2 9,21 Thunder威胁Sain12,21（dist3）！",
     "Ch19 T29中段：Kent Javelin(12伤Hit89)杀E10 HP3→EXP59 HP12；红29；Sain→10,21对E2预测：17x2 Hit94 vs Thunder dmg10 Hit57；57%被反杀→取消；保存089；E2 9,21 HP19仍威胁。",
-    "Ch19 T29中段：Sain10,21 Iron sword(dmg22 Hit74)一击杀E2(HP19 Thunder)→LevelUp Lv12 HP25 Def+1 Str15 Luck9；HP9 EXP10；红28；Kent HP12 EXP59；E10/E2均死；Oswin8,19 HP7；Lowen9,20 HP12；Merlinus撤退。"
+    "Ch19 T29中段：Sain10,21 Iron sword(dmg22 Hit74)一击杀E2(HP19 Thunder)→LevelUp Lv12 HP25 Def+1 Str15 Luck9；HP9 EXP10；红28；Kent HP12 EXP59；E10/E2均死；Oswin8,19 HP7；Lowen9,20 HP12；Merlinus撤退。",
+    "T29中段090生存尝试（均失败回载）：①不移动直接End→Sain被E4/E14 Thunder杀（Lady Lyndis）、Lowen被Thunder杀（A knight of Pherae）；②正确选中Oswin（用光标而非L）→Item→Pure water成功（res+7；Thunder对Oswin伤害降低；EXP92→93）；Lowen→3,21（7步via9,21→8,21..）Wait；End→Sain仍被Thunder杀；Lowen3,21被E18追至3,20等Thunder杀；Kent存活EXP60；Oswin存活HP7 EXP93→回载090。结论：T29中段从090起，即使Oswin PW+Lowen远走，Sain10,21 HP9仍被E4/E14（dmg10 Hit65）秒；Lowen也难逃；需考虑回退T28改路线或T29中段另法。"
   ],
   "recovery_point_sha256": "d4060a2e034cefa9eacb22876c4f293705cc039d7f2776691b559aa62e92bace",
   "enemy_scanned_count": 28,
