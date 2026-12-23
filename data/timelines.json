@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:44:59+08:00",
+  "updated_at": "2026-12-23T11:13:49+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -822,10 +822,10 @@
       "label_zh": "第19章 The Dragon's Gate 新线 restart-02（承接Ch18通关，8人+Ninian）",
       "status": "active",
       "started_at": "2026-12-23T09:20:39+08:00",
-      "latest_checkpoint": "saves/states/ch19_r2_019_t10.sav",
-      "latest_turn": 10,
-      "turns": 9,
-      "summary_zh": "Ch19 T10起点（红29；无阵亡）：Eli6,21 HP16/20 Lv3 EXP15；Hector9,18 HP5被Kent背；Kent9,18 HP23；Lyn6,15 HP7 Lv17 EXP12；Lowen5,20 HP18；Oswin5,19 HP17；Sain8,18 HP24；Wil8,17 HP11 Lv8 EXP34；Ninian11,21 HP20。小偷E2 3,20/E18 4,21/E19 0,21/E28 1,20；E6 5,21 HP21 Silverbow；E27 4,20 HP23；E13 4,13 Thunder；E26 1,8。EP盗Luna。"
+      "latest_checkpoint": "saves/states/ch19_r2_027_t12.sav",
+      "latest_turn": 12,
+      "turns": 11,
+      "summary_zh": "Ch19 T12起点（红26；无阵亡）：Eli7,17 HP4/21 Lv4 EXP19；Hector9,18 HP5被Kent背；Kent9,18 HP23；Lyn6,15 HP7；Lowen7,18 HP18；Oswin6,17 HP17；Sain5,20 HP15 Lv10 EXP28；Wil8,17 HP1；Ninian11,21 HP20。E27 6,21 HP23；E18 6,18；E19 8,18；E13 4,13；E26 9,8；E7/E9 14,20/19；等。"
     }
   ]
 }
