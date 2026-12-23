@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-23T23:48:54+08:00",
+  "updated_at": "2026-12-23T23:54:20+08:00",
   "observed_at": "2026-12-23T23:12:21+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 restart-03 T7起点（红29；E14/E13/E9/Cameron/E10/E4已死；全员存活；Hector HP5；Sain HP2；Kent HP3；Lyn HP4；Lowen被Sain背；永久损失2/2）",
@@ -401,7 +401,8 @@
     "【T7情报】Lyn在原位6,12：E7留7,12也挡不住E12（E12可到7,12 Iron lance杀Lyn）；Lyn6,13被E13 Thunder(4,13→range2)杀；Lyn6,14被E2 Longbow(9,14→range3)杀；Lyn5,15安全（Thunder距3、Longbow距5）。可行阵型：Kent6,13→6,14；Oswin5,15→6,13并Rescue Kent（背）；Lyn6,12→5,15；Hector6,11；Eli6,15；Sain6,16背Lowen。该阵型成功进入T8（Hector1、Oswin30背Kent、Lyn4、Eli8、Lowen7、Wil25），但Sain被Steelbow杀（HP2）→不合法，须救Sain。可试：Sain在6,16 Drop Lowen到5,16，再Eli6,15 Rescue Sain（未完成，光标/输入受阻）；或让Wil先杀E6弓。",
     "【T7进一步】Sain Drop Lowen后已行动(flags0x42)，Eli Rescue目标列表只有Lyn（Sain不可被救）→“Drop后Eli救Sain”方案不可行（试了两次都只能救Lyn，已回载）。新方案：成功阵型（Kent→6,14；Oswin→6,13 Rescue Kent；Lyn→5,15）后，不移Sain去5,16，而让Sain(背Lowen)从6,16→Up4到6,12；E7仍在7,12阻挡E12进入7,12（E12不能杀Sain6,12）；E7对Sain仅1×2 dmg hit45（有约20%双命中+crit风险）；其他弓/雷/长弓均打不到6,12。若E7打Sain且双命中则回载重试/换方案；此方案保留Sain背Lowen（不用Drop）。",
     "【T7 Plan F失败】阵型Kent→6,14；Oswin→6,13背Kent；Lyn→5,15；Sain背Lowen→6,12：T7 EP Sain被Ironlance杀（HP2），Lowen同时HP0；不合法，回载T7。新思路：T6提前把Lowen从Sain身上Drop（如5,16），使T7 Sain未行动、Eli6,15可Rescue Sain（此前Sain已行动时目标列表只有Lyn；未验证Sain未行动时是否可选Down切到Sain）；Lowen5,16在T7阵型中曾安全存活。需要回载T6 009_t6.sav重做T6（Lyn杀E4后让Sain Drop Lowen到5,16）→T7 Eli Rescue Sain。",
-    "【246-247】T6回溯尝试（009）中L选人/箭头定位反复进入Eli物品菜单或空光标状态，未成功执行“T6先Drop Lowen”；已回载T7最佳档。下轮若做T6回溯，建议用截图/CUA点击或先B清空后L选择，确认OCR显示Lyn HP4/27再A。"
+    "【246-247】T6回溯尝试（009）中L选人/箭头定位反复进入Eli物品菜单或空光标状态，未成功执行“T6先Drop Lowen”；已回载T7最佳档。下轮若做T6回溯，建议用截图/CUA点击或先B清空后L选择，确认OCR显示Lyn HP4/27再A。",
+    "【247-248 T6回溯进展】回载009_t6后B+L2选Lyn成功：Lyn6,12 Steel sword杀E4（HP4→0；Lyn EXP51；满包提示把Redgem送到Merlinus，保留Steel sword20+Doorkey1）；Sain6,16 Drop Lowen→6,17（不是5,16；默认下格；Lowen6,17 HP7，相邻E6 6,18弓手无法近打）；已存ch19_r3_012_t6_afterDropLowen.sav。但Drop后UI又卡在“选择掉落格/无光标”状态：A/Start均无地图菜单，无法End T6；回载012仍如此。T7最佳档已恢复。下轮可试：回载012后按B/多次B清Drop模式；或直接在012上按A?（已试无效）；或用CUA真实点击；或避免Drop界面：在T6让Sain移动背Lowen到安全处（如5,16）而非Drop。"
   ],
   "recovery_point_sha256": "98e57cc49461ddcd88ca7262c5c701256158905a8d2b30b16cfa5c76365d7ab9",
   "enemy_scanned_count": 29,
