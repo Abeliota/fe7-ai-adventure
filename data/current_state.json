@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-24T00:28:57+08:00",
+  "updated_at": "2026-12-24T00:33:25+08:00",
   "observed_at": "2026-12-24T00:10:09+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 restart-03 T8起点（红28；E14/E13/E9/Cameron/E10/E4/E6已死；全员存活；Eli背Lyn；Sain HP2 Lv10；Kent HP3；Hector HP5；Lowen自由HP7；永久损失2/2）",
@@ -397,7 +397,8 @@
     "【T7-013新局】由T6回溯（009→Lyn杀E4→Sain Drop Lowen到6,17→T6 EP）成功到达T7：Lowen6,17 HP7自由（未背）、Sain6,16 HP2未背人/未行动；E6 5,16 HP27；E27 5,17 HP22。新T7尝试：Lowen→8,17；Kent→6,14；Oswin→6,13 Rescue Kent；Lyn→5,15；Eli Rescue目标默认Lyn（未切换）背了Lyn；Sain→6,12；End→T7 EP：Sain被Ironlance杀、Eli6,15被Longbow/Steelbow/Silverbow杀（背Lyn）；Lyn掉落到6,15 HP4存活；回载013。教训：Eli6,15背着人/无掩护会被弓集火死；下次应让Eli不背人（Plan F时Eli曾存活HP1），并给Sain找安全格（Wil→8,18、Sain→7,18可试；E27/E6弓够不到7,18? E27 5,17→7,18=3>2，E6 5,16→7,18=4）。",
     "【T7-013→T8成功】Lowen→8,17；Kent→6,14；Oswin→6,13背Kent；Lyn→5,15打E6(HP3)；Sain→6,16 Steel lance杀E6升Lv10得Silverbow；Wil→6,18 Ironbow打E27(HP2,Wil15)；Eli Rescue Lyn（Aid6不能救Sain Con9；目标只有Lyn）；End→T7 EP E27 Steelbow打Sain但Sain活（HP2）；全员存活→T8红28！",
     "【T8尝试】v1（Oswin→6,12；Eli6,14；Sain6,16；Hector6,11）：T8 EP Hector6,11与Sain6,16被Longbow/Ironlance杀；v2（Wil→5,17杀E27；Hector→6,14；Oswin→6,11背Kent；Sain→5,16；Eli6,15→6,13背Lyn）：T8 EP仅Eli6,13 HP1被E7 Armorslayer（E7从6,9到6,12）杀（Eli死后Lyn掉6,13 HP4存活）；Hector3/Oswin30/Sain2/Lowen7/Wil15全活；E27已死、E6已死；红27。v2证明除Eli外全员可活。新方案v4：Eli6,15→**5,18**（径5,15→5,16→5,17→5,18，穿Sain/Wil；避开Longbow E2 9,15射程3与Thunder4,13射程2）；其余v2同（Wil→5,17杀E27；Hector→6,14；Oswin→6,11；Sain→5,16；Lowen6,17；Wil5,17；Hector6,14；Eli5,18背Lyn）。v4需从016_t8_real重做。",
-    "【T8 v4/v5结果】v4（Wil杀E27；Hector6,14；Oswin6,11；Sain5,16；Lowen6,17；Wil5,17；Eli5,18背Lyn）：T8 EP **仅Hector6,14 HP3被E7 Armorslayer杀**（E7 6,9绕路→6,13攻击6,14）；Eli5,18/Aid?存活（HP1），Lyn4、Lowen7、Oswin30、Sain2、Wil15全活；红27。v5（Hector改6,16，其余同v4）：Hector6,16 HP3被E2 Longbow(8,15)+Ironbow杀；Sain5,16 HP2被Iron sword（E12/E11/E23从右绕下，E12 6,15/E11 6,14）杀；Oswin6,11 HP23；Eli5,18/Wil5,17/Lowen6,17活；红27。结论：E7(6,9 mov5 Armorslayer)能绕右到6,13杀Hector6,14；E12/E11/E23会绕下攻击5,16/6,16。最佳仍T8 016。"
+    "【T8 v4/v5结果】v4（Wil杀E27；Hector6,14；Oswin6,11；Sain5,16；Lowen6,17；Wil5,17；Eli5,18背Lyn）：T8 EP **仅Hector6,14 HP3被E7 Armorslayer杀**（E7 6,9绕路→6,13攻击6,14）；Eli5,18/Aid?存活（HP1），Lyn4、Lowen7、Oswin30、Sain2、Wil15全活；红27。v5（Hector改6,16，其余同v4）：Hector6,16 HP3被E2 Longbow(8,15)+Ironbow杀；Sain5,16 HP2被Iron sword（E12/E11/E23从右绕下，E12 6,15/E11 6,14）杀；Oswin6,11 HP23；Eli5,18/Wil5,17/Lowen6,17活；红27。结论：E7(6,9 mov5 Armorslayer)能绕右到6,13杀Hector6,14；E12/E11/E23会绕下攻击5,16/6,16。最佳仍T8 016。",
+    "【T8 v6】Hector→5,15（其余v4：Eli5,18；Oswin6,11；Sain5,16；Lowen6,17；Wil5,17）：T8 EP中E12/E11/E23绕下来（T9 E12 6,15/E11 6,14/E23 6,16）攻击Hector5,15与Sain5,16→两人阵亡；Oswin6,11 HP30→23；Eli5,18/Wil5,17/Lowen6,17活。结论：Hector离开6,14后E12/E11/E23会绕下杀Hector/Sain；v4（Hector6,14）反而是唯一只死Hector的（E7 Armorslayer绕6,13杀）。最佳仍T8 016。"
   ],
   "recovery_point_sha256": "5f3cdf2ffd80eaaffe5dfdc7465358bb91531fb5834a897d08808e3b0e619d17",
   "enemy_scanned_count": 28,
