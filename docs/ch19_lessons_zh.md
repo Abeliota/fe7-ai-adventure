@@ -30,6 +30,13 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T16→T19：红19（全员存活）
+- T16：Oswin→6,10 Steel lance 杀 E6（6,9 HP24）；Lowen→6,13、Sain→6,15。
+- T17：Lowen 6,13 被 E7 Thunder + E26 Handaxe 打至 HP5；Oswin→6,12 Steel lance 打 E26（7,12 HP25→2，但未死）。
+- T18：Oswin 攻击 E26 HP2 未命中；Lowen→6,15、Sain→6,16 撤退；E26/E7/E11 继续打 Oswin（HP33→27）；**E11 7,12 Ironbow 打 Lowen**（HP16→5）。
+- T19 起点：**红19、全员存活**；Oswin6,12 HP27；Lowen6,15 HP5；Sain6,16 HP6；Kent5,17 HP7。E26 6,10 HP2（Handaxe）；E11 7,11 HP20（Ironbow）；E7 4,12 HP19；E14 0,2 HP26；E17 13,3 HP19；E0 Darin12,2 HP34。
+- T19 档：`saves/states/ch19_r4_026_t19.sav`。
+
 ## T15→T16：击杀 Cameron，红20（全员存活）
 - T14：Oswin→6,12、Lowen→6,14、Sain→6,16；T14 EP **Cameron 冲到7,12用Halberd打Oswin**（HP37→33）。
 - T15：**Oswin 6,12 Steel lance 杀 Cameron（7,12 HP15）**，获得 **Halberd18**。背包满时提示送物品给 Merlinus：**按 Down 选 PureWater 送出（不要送 Steel lance）**，保住 Steel lance15+Halberd。
