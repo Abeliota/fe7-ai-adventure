@@ -30,6 +30,11 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T12→T14 连续推进（全员存活）
+- T12：Oswin Steel lance 杀 E19 healer（6,15）；**Sain→7,17** 避开 E10；**Lowen→6,16** 堵住 E10 的 6,16 攻击位（否则 E10 Steelbow 会杀 HP7 Kent 或 HP6 Sain）；E10 只能打 Lowen（HP21→16）。E19/E10 顺序错误会死 Sain/Kent。
+- T13：Oswin→6,15 Steel lance 杀 E10（6,14 HP20）；T13 EP E9 攻击 Oswin 被反击杀；进入 T14 **红22、全员存活**。
+- T14 档：`saves/states/ch19_r4_023_t14.sav`；Oswin6,15 HP37；Lowen6,16 HP16 背 Hector；Sain7,17 HP6 背 Lyn；Kent5,17 HP7 背 Eli；Wil12,21 HP7。E7 4,13 HP19；E14 9,8 HP26；E6 14,9 HP24；E12 9,7 HP25；E11 11,7 HP20；E26 15,9 HP25；Cameron10,7；Darin12,2 等 22 敌。
+
 ## T11 突破记录（→ T12，2026-12-24）
 - 新路线：T8 先杀 E2 Longbow → T9 Sain6,17→6,16 Trade Steel lance 给 Oswin（Sain 得 Javelin）→ T10 Oswin Steel lance 一击杀 E18(6,14 HP5)、Lowen 杀 E13(5,17 HP8) → T11 Wil Steelbow 杀 E2(10,21 HP18，克飞马 dmg222)、Oswin→5,15 堵 E7、Lowen 打 E29(6,18 HP17→5)、Sain→6,16 用 Javelin 补刀杀 E29 → **全员存活进 T12（红25）**。
 - 关键教训：E29 必须真死（不能只打到 HP5），否则它移到 6,17 打 Kent；Sain 也不能停在 6,17，否则 E10 会进 6,16 双击 Kent。Wil 的 Steelbow 射程2、Ironbow 射程3；Steelbow 克飞马可秒 E2。
