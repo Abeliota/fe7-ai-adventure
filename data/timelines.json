@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T23:12:21+08:00",
+  "updated_at": "2026-12-24T00:10:09+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -834,10 +834,10 @@
       "label_zh": "第19章 The Dragon's Gate restart-03（查攻略重开，目标速推+特效武器）",
       "status": "active",
       "started_at": "2026-12-23T22:25:09+08:00",
-      "latest_checkpoint": "saves/states/ch19_r3_013_t7_from012.sav",
-      "latest_turn": 7,
-      "turns": 6,
-      "summary_zh": "Ch19 restart-03 T7-013（新）：由T6回溯成功；Lowen6,17 HP7自由、Sain6,16 HP2未背人、Eli6,15 HP8、Hector6,11 HP5、Lyn6,12 HP4 Lv17 EXP60、Oswin5,15 HP35、Kent6,13 HP3、Wil7,18 HP25、Merlinus11,21 HP20；敌29，E6 5,16 HP27、E27 5,17 HP22、E7 7,12 HP3、E12 6,10 HP25。"
+      "latest_checkpoint": "saves/states/ch19_r3_015_t8.sav",
+      "latest_turn": 8,
+      "turns": 7,
+      "summary_zh": "Ch19 restart-03 T8起点（红28；E14/E13/E9/Cameron/E10/E4/E6死；8战斗+Merlinus存活）：Eli6,15 HP8背Lyn；Hector6,11 HP5；Lyn6,15 HP4 Lv17 EXP72；Lowen6,17 HP7自由；Oswin6,13 HP35背Kent；Sain6,16 HP2 Lv10 EXP16；Kent6,13 HP3被背；Wil6,18 HP15；Merlinus11,21 HP20。E27 5,15 HP2；E7 6,9 HP3；E12 6,10 HP25；E11 7,10 HP20；E23 7,11 HP24；等28敌。"
     }
   ]
 }
