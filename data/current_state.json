@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-22T064234-ch17t6",
-  "updated_at": "2026-12-23T23:36:10+08:00",
+  "updated_at": "2026-12-23T23:43:01+08:00",
   "observed_at": "2026-12-23T23:12:21+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 restart-03 T7起点（红29；E14/E13/E9/Cameron/E10/E4已死；全员存活；Hector HP5；Sain HP2；Kent HP3；Lyn HP4；Lowen被Sain背；永久损失2/2）",
@@ -302,7 +302,8 @@
     "T7关键：Hector6,11 HP5、Sain6,16 HP2、Kent6,13 HP3、Lyn6,12 HP4、Eli6,15 HP8、Lowen被背HP7——全员极危；E7 7,12 HP3紧邻Lyn（右）；E12 6,10 HP25在Hector上；E11 7,10 HP20；E23 7,11 HP24；E6 6,17 HP27在后方；E27 5,17 HP22。",
     "建议：Lyn可杀E7 7,12 HP3（相邻、Steel sword，EXP）；但E12/E11/E23仍压Hector；Hector/Sain/Kent需撤离或由Oswin35顶；Oswin5,15可移动/挡；Lyn有Door Key，可用Door Key开右侧门（原E2 8,14一带）绕后/进房？需注意E2 9,12 HP24。",
     "任何阵亡回载；永久损失2/2。",
-    "【T7下一步】用上述阵型：Kent→6,14；Oswin→6,13 Rescue Kent；Lyn→5,15；然后Sain6,16 Drop Lowen到5,16；Eli6,15 Rescue Sain（Eli在6,15；需光标准确移到Eli，A两次进入菜单，Rescue选择Sain——注意目标列表顺序）。完成后End；若成功T8全员存活。注意Sain必须在EP前离开6,16（被E6/E27弓集火HP2死）。"
+    "【T7下一步】用上述阵型：Kent→6,14；Oswin→6,13 Rescue Kent；Lyn→5,15；然后Sain6,16 Drop Lowen到5,16；Eli6,15 Rescue Sain（Eli在6,15；需光标准确移到Eli，A两次进入菜单，Rescue选择Sain——注意目标列表顺序）。完成后End；若成功T8全员存活。注意Sain必须在EP前离开6,16（被E6/E27弓集火HP2死）。",
+    "【T7最后方案】Kent→6,14；Oswin→6,13 Rescue Kent；Lyn→5,15；然后Sain(背Lowen)6,16→Up4到6,12（经过Eli/Oswin）Wait；End。E7留7,12；Sain6,12只被E7(1×2,hit45)威胁，E12/Thunder/Longbow打不到。若Sain存活→T8。若Sain死→回载T7另想（可试Lyn5,15+Wil杀E6等）。"
   ],
   "uncertainties": [
     "Ch19 restart-03 T7起点：红29；E14/E13/E9/Cameron/E10/E4死；Eli6,15 HP8；Hector6,11 HP5；Lyn6,12 HP4 Lv17 EXP60；Lowen6,16 HP7被Sain背；Oswin5,15 HP35；Sain6,16 HP2；Kent6,13 HP3；Wil7,18 HP25；Merlinus11,21 HP20；永久损失2/2。"
@@ -396,7 +397,8 @@
     "【T5重要】Lyn的Mani Katti在击杀Cameron后耐久耗尽破碎；T5起Lyn物品=Redgem1,Horseslayer16,Longbow20,OrionsBolt1,Halberd18，均非剑/或未转职不可用→Lyn暂时无法攻击（需找剑/转职/Heaven Seal）。Hector的Longsword也不可用（无Attack），Hector只能挡路。当前可攻击者仅Eli(Rapier)/Sain(Steel lance/Iron sword)/Kent(Steel sword/Javelin)/Wil(bows)。",
     "【restart-03 T5→T6】Kent Trade Steel sword→Lyn（Kent留Javelin）；Lyn Steel sword杀E10升Lv17 HP4 EXP28；T5 EP Lyn HP4存活；Hector HP16→9；Sain HP24→9（Silverbow15）；Lowen被背；无人阵亡→T6红29。",
     "【restart-03 T6→T7】Lyn杀E4 HP4得Door Key（中途误发Longbow到Merlinus）；T6 EP Hector HP9→5、Sain HP9→2、Lyn HP4、Eli HP8均存活；无人阵亡→T7红29；全员残血但仍在推进。",
-    "【T7情报】Lyn在原位6,12：E7留7,12也挡不住E12（E12可到7,12 Iron lance杀Lyn）；Lyn6,13被E13 Thunder(4,13→range2)杀；Lyn6,14被E2 Longbow(9,14→range3)杀；Lyn5,15安全（Thunder距3、Longbow距5）。可行阵型：Kent6,13→6,14；Oswin5,15→6,13并Rescue Kent（背）；Lyn6,12→5,15；Hector6,11；Eli6,15；Sain6,16背Lowen。该阵型成功进入T8（Hector1、Oswin30背Kent、Lyn4、Eli8、Lowen7、Wil25），但Sain被Steelbow杀（HP2）→不合法，须救Sain。可试：Sain在6,16 Drop Lowen到5,16，再Eli6,15 Rescue Sain（未完成，光标/输入受阻）；或让Wil先杀E6弓。"
+    "【T7情报】Lyn在原位6,12：E7留7,12也挡不住E12（E12可到7,12 Iron lance杀Lyn）；Lyn6,13被E13 Thunder(4,13→range2)杀；Lyn6,14被E2 Longbow(9,14→range3)杀；Lyn5,15安全（Thunder距3、Longbow距5）。可行阵型：Kent6,13→6,14；Oswin5,15→6,13并Rescue Kent（背）；Lyn6,12→5,15；Hector6,11；Eli6,15；Sain6,16背Lowen。该阵型成功进入T8（Hector1、Oswin30背Kent、Lyn4、Eli8、Lowen7、Wil25），但Sain被Steelbow杀（HP2）→不合法，须救Sain。可试：Sain在6,16 Drop Lowen到5,16，再Eli6,15 Rescue Sain（未完成，光标/输入受阻）；或让Wil先杀E6弓。",
+    "【T7进一步】Sain Drop Lowen后已行动(flags0x42)，Eli Rescue目标列表只有Lyn（Sain不可被救）→“Drop后Eli救Sain”方案不可行（试了两次都只能救Lyn，已回载）。新方案：成功阵型（Kent→6,14；Oswin→6,13 Rescue Kent；Lyn→5,15）后，不移Sain去5,16，而让Sain(背Lowen)从6,16→Up4到6,12；E7仍在7,12阻挡E12进入7,12（E12不能杀Sain6,12）；E7对Sain仅1×2 dmg hit45（有约20%双命中+crit风险）；其他弓/雷/长弓均打不到6,12。若E7打Sain且双命中则回载重试/换方案；此方案保留Sain背Lowen（不用Drop）。"
   ],
   "recovery_point_sha256": "98e57cc49461ddcd88ca7262c5c701256158905a8d2b30b16cfa5c76365d7ab9",
   "enemy_scanned_count": 29,
