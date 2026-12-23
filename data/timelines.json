@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T22:25:09+08:00",
+  "updated_at": "2026-12-23T22:40:21+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -834,10 +834,10 @@
       "label_zh": "第19章 The Dragon's Gate restart-03（查攻略重开，目标速推+特效武器）",
       "status": "active",
       "started_at": "2026-12-23T22:25:09+08:00",
-      "latest_checkpoint": "saves/states/ch19_r3_002_t2.sav",
-      "latest_turn": 2,
-      "turns": 1,
-      "summary_zh": "Ch19 restart-03 T2起点（红25；E14已死；8战斗+Merlinus存活）：Eli6,18 HP19；Hector7,17 HP26；Lyn6,16 HP13；Lowen5,17 HP19；Oswin6,17 HP38；Sain8,17 HP24；Kent7,18 HP23；Wil8,18 HP25；Merlinus11,21 HP20。攻略：速推、Rapier/Wolf Beil/Mani Katti/Armorslayer/Horseslayer、Boss Darin用特效、Cameron Halberd克骑兵。"
+      "latest_checkpoint": "saves/states/ch19_r3_005_t4.sav",
+      "latest_turn": 4,
+      "turns": 3,
+      "summary_zh": "Ch19 restart-03 T4起点（红24；E14/E13/E9死；8战斗+Merlinus存活）：Eli6,15 HP8；Hector6,14 HP26；Lyn5,16 HP4；Lowen5,17 HP7；Oswin6,12 HP35；Sain7,17 HP24；Kent6,13 HP13；Wil7,18 HP25；Merlinus11,21 HP20。E1 Cameron 6,11 HP31；E7 7,11；E10 7,12 HP12；E4 7,9；E18 9,9；E19 9,8；E23 8,9等24敌。"
     }
   ]
 }
