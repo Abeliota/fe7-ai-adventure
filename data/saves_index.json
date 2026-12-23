@@ -1,12 +1,12 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-23T11:26:50+08:00",
+  "generated_at": "2026-12-23T11:27:04+08:00",
   "current_recovery": "saves/states/ch19_r2_030_t12_afterE27.sav",
   "summary": {
     "total_files": 2173,
     "total_bytes": 306296004,
-    "tracked_files": 2172,
-    "tracked_bytes": 306153825,
+    "tracked_files": 2173,
+    "tracked_bytes": 306296004,
     "unique_sha256": 2159,
     "duplicate_groups": 13,
     "duplicate_wasted_bytes": 1435290,
@@ -23369,7 +23369,7 @@
       "timeline_id": "ch19-restart-02",
       "purpose": "current_recovery",
       "status": "current",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-23T11:26:23.811040+08:00"
     },
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-23T11:26:47+08:00",
+  "updated_at": "2026-12-23T11:27:01+08:00",
   "characters": [
     {
       "id": "eliwood",
@@ -3216,7 +3216,7 @@
       "aliases": [
         "Merlinus"
       ],
-      "role": "transporter",
+      "role": "npc",
       "class_zh": "运输队",
       "class_en": "Transporter",
       "first_met_chapter": "ch19",
