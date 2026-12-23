@@ -14,7 +14,7 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-24T00:28:58+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第19章 restart-03 T8起点（红28；E14/E13/E9/Cameron/E10/E4/E6已死；全员存活；Eli背Lyn；Sain HP2 Lv10；Kent HP3；Hector HP5；Lowen自由HP7；永久损失2/2）`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-24T00:33:31+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `游玩中 · 第19章 restart-03 T8起点（红28；E14/E13/E9/Cameron/E10/E4/E6已死；全员存活；Eli背Lyn；Sain HP2 Lv10；Kent HP3；Hector HP5；Lowen自由HP7；永久损失2/2）`。
 
 - **当前**：龙之门（暂译） · 第 8 回合 · `player_phase_start`；恢复点 `saves/states/ch19_r3_015_t8.sav`。
 - **已通关**：19 章（含序章）；进行中 1 章；最终线永久损失 **10**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、多尔克斯（行踪不明（暂译） · 第12回合）、马修（行踪不明（暂译） · 第12回合）、巴特尔（行踪不明（暂译） · 第13回合）、马库斯（行踪不明（暂译） · 第13回合）、疾（行踪不明（暂译） · 第14回合）、塞拉（行踪不明（暂译） · 第14回合）、达茨（恐怖之岛（暂译） · 第9回合）、蕾贝卡（恐怖之岛（暂译） · 第12回合））；正式时间魔法累计 **23** 次（每章上限 5）。
