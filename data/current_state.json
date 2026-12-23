@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T05:02:16+08:00",
-  "observed_at": "2026-12-24T05:02:16+08:00",
+  "updated_at": "2026-12-24T05:21:34+08:00",
+  "observed_at": "2026-12-24T05:21:34+08:00",
   "mode": "playing",
   "status_label": "游玩中 · 第19章 restart-04 T11起点（红27；全员存活；Kent2带Eli；E13 5,16 HP8；E28 5,17 HP19；Oswin37）",
   "is_live": false,
@@ -297,7 +297,8 @@
     "T10 alt D（让Sain持Steel lance）重试6次，Longbow连续命中杀Kent；该路线依赖Longbow miss(31%)。标准T10（Sain6,17；Longbow曾miss）是当前唯一全员到T11的实线；T11仍无解。",
     "新备选：T11 altE（ch19_r4_015_t11_altE.sav；红26；全员活；Sain持Steel lance；E13死；E28 5,19 HP8；E10死；Lowen5,18 HP11；Kent6,16 HP7；Wil12,21 HP2）。但E18 12,20 HP6贴Wil，T11需先杀E18；Wil从12,21只能向左移动、无法靠近E18；Lowen可杀E28；若能用某人（Oswin?Javelin）远程杀E18则可能破局。",
     "新分支：T9 ch19_r4_017_t9_nolongbow.sav（E2 Longbow死；Kent15→T9 EP后T10 HP1）；T10 ch19_r4_018_t10_nolongbow.sav（全员活；E2 Longbow/E10死；Kent1，Eli有Vulnerary；E13 6,19 HP7；E2 5,19 HP18；E18 6,14 HP20；E19 6,13 HP19）。T10可先Kent Trade+Use→11；Lowen杀E13；Sain/Oswin处理E2/E18；E18 Ironbow会打Kent(约7)；E2/E28/E10 pegs被6,15 Oswin/6,17 Sain挡住无法贴Kent。",
-    "下一步（T9 new改造）：T9从ch19_r4_017_t9_nolongbow.sav：Lowen→?；Sain6,17→6,16(Up1)；Sain Trade把Steel lance给Oswin6,15(相邻)；Oswin用Javelin杀E10；Kent→6,16/arrange；T10 Oswin持Steel lance可一击杀E18(6,14 HP20，dmg约22)！这是解决E18双击的关键。"
+    "下一步（T9 new改造）：T9从ch19_r4_017_t9_nolongbow.sav：Lowen→?；Sain6,17→6,16(Up1)；Sain Trade把Steel lance给Oswin6,15(相邻)；Oswin用Javelin杀E10；Kent→6,16/arrange；T10 Oswin持Steel lance可一击杀E18(6,14 HP20，dmg约22)！这是解决E18双击的关键。",
+    "T11最佳档：ch19_r4_020_t11_lanceOswin.sav（全员活；E13/E18死；E10/E7/E19/E29/E2活）。下一步按：Wil Steelbow杀E2 HP18→Oswin→5,15→Lowen打E29(6,18 HP17)→Sain→6,16 Javelin杀E29→End。注意选Wil Attack的菜单（不是Item）：unit菜单 hand可能在Item；需Up到Attack再A，inventory选Steelbow（Steelbow range2克飞马）→target E2 HP18 dmg222。"
   ],
   "uncertainties": [
     "T11尝试均因Kent（HP2）被Cameron Halberd、E7 Thunder+Longbow或E28/E13 Slim lance链杀而GameOver；已回载T11，尚未通关。",
@@ -465,6 +466,8 @@
     "T10变线E：Oswin杀E19、Lowen→5,18改打E13(HP18→7、T10 EP反击杀E13)，留E18 HP6；Kent用Vulnerary、Sain取回Steel lance。T11全员存活、26敌、Sain持Steel lance、E13死、E28 5,19 HP8、E10死；但E18 12,20 HP6把Wil打到HP2（Wil在12,21、Sain等无人能救），T11 EP必被E18杀。该T11 altE档已存saves/states/ch19_r4_015_t11_altE.sav，但需先解决E18(HP6)才能用。",
     "新分支（r4_008 T8重打）：T8让Oswin6,14→6,15用Javelin杀E2 Longbow(8,15 HP24，含反击/两次命中)；Lowen5,21→6,18；Sain7,21→6,17；Kent留6,20。T8 EP无Longbow伤害→T9全员活、Kent15、E2 Longbow已死、E10 6,13 HP2、E13 1,20/E2 0,21等27→28敌。T9：Oswin6,15 Javelin杀E10；Kent→6,16；T9 EP Kent被E13/E2?（实际E18 6,14 Ironbow）打到HP1；T10全员存活（E2 Longbow死、E10死、E13 6,19 HP7、E2 5,19 HP18、E18 6,14 HP20、E19 6,13 HP19）。",
     "重要机制发现：Trade不消耗行动！T10 Kent(HP1)与Eli交易取得Vulnerary后，菜单仍可Item→Use，Kent当场回复到11并结束行动。可在同一回合内完成取药+吃药。",
-    "T10 new防守尝试：Kent用Trade+Use→11，移到5,17；Lowen5,18/Sain7,17/Oswin6,17堵住pegs；Lowen杀E13成功。但T10 EP E18(6,14 Ironbow)移到5,15，对Kent5,17射程2并**双击**（7x2=14），Kent11→死。E18 Ironbow是T10最大威胁；必须杀E18或把Kent放在其mov+2之外（很难）。"
+    "T10 new防守尝试：Kent用Trade+Use→11，移到5,17；Lowen5,18/Sain7,17/Oswin6,17堵住pegs；Lowen杀E13成功。但T10 EP E18(6,14 Ironbow)移到5,15，对Kent5,17射程2并**双击**（7x2=14），Kent11→死。E18 Ironbow是T10最大威胁；必须杀E18或把Kent放在其mov+2之外（很难）。",
+    "新T11（ch19_r4_020_t11_lanceOswin.sav）：从T9把Sain Steel lance给Oswin→T10 Oswin Steel lance一击杀E18(6,14 HP5)；Lowen杀E13(5,17 HP8)；Kent→5,17 HP7；Sain→6,17；Lowen5,18；Oswin6,15→随后T11。T11全员存活、27敌；E13/E18/E2?（E2 10,21仍活）...E10 6,13 Ironbow HP20；E7 4,13；E29 6,18 Slim HP17；E2 10,21 Steel lance HP18；E19 healer6,12；Kent5,17 HP7；Oswin6,15 Steel lance16；Sain6,17 Javelin5+Silverbow；Lowen5,18 HP21。",
+    "T11关键威胁：E2(10,21 Steel lance peg)会南下杀Wil12,21 HP7（dmg11）——Wil用Steelbow可一击杀E2（克飞马，dmg222）；E29(6,18 HP17)必须杀，否则它可移到6,17打Kent；Lowen只能打E29 HP17→5，需Sain补Javelin杀。若E29只到HP5未死，Sain不能从6,17移开去6,16（否则E29进6,17杀Kent）；若Sain在6,17，E10可进6,16双击Kent。故T11顺序：Wil Steelbow杀E2→Oswin5,15；Lowen打E29→Sain移6,16 Javelin杀E29；Lowen留5,18；Kent5,17；Sain6,16；End。"
   ]
 }
