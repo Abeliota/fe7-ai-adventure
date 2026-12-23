@@ -30,6 +30,11 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T24→T26：清 E1/E2/E6/E9，红24（全员存活）
+- **Lowen 6,15→7,17（经7,15→7,16→7,17）可安全躲开 E7 Thunder**；7,15/7,16 均可走。T24 先移 Lowen 到 7,17（HP5存活），Oswin 6,12→6,10 杀 E1（7,10 Thunder HP20）。
+- T25：Oswin→6,9 Steel lance 杀 E2（6,8 HP19）；T25 EP **E6/E9 攻击 Oswin 被 Steel lance 反击杀**；进入 **T26 红24 全员存活**。
+- T26 档：`saves/states/ch19_r4_033_t26.sav`；Oswin6,9 HP21；Lowen7,17 HP5；Sain6,16 HP6；Kent5,17 HP7。E10 8,9 HP19；E11 10,7 HP19；E12 12,6 HP22；E13 12,7 HP22；E14 10,2 HP19；E18 9,2 HP19；E19 9,1 HP22；E26 9,3 HP22；E21 4,5 HP20；E5 1,9 HP23；E7 4,12 HP19；E0 Darin12,2 HP34。
+
 ## T23→T24：红28（全员存活；Oswin HP21）
 - T23：Oswin 6,11→6,12；其余 Wait；地图菜单 **Up→End** 成功；T23 EP E14 Thunder 打 Oswin（HP27→21）；敌人推进到 E1 7,10、E2 7,9、E6 12,6、E9 12,7、E10 12,5、E11 12,4、E12 9,1、E13 9,3、E14 5,2、E18 5,1、E19 3,0、E26 4,0、E21 4,5、E5 1,9、E7 4,12；红28。
 - T24 档：`saves/states/ch19_r4_031_t24.sav`；Oswin6,12 HP21；Lowen6,15 HP5；Sain6,16 HP6；Kent5,17 HP7。
