@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T07:42:51+08:00",
+  "updated_at": "2026-12-23T08:12:31+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -811,10 +811,10 @@
       "label_zh": "第18章 恐怖之岛 The Dread Isle 重打线restart-01（Ch17 0阵亡通关后接续；10人全活满血）",
       "status": "active",
       "started_at": "2026-12-23T03:29:50+08:00",
-      "latest_checkpoint": "saves/states/ch18_r2_047_t22.sav",
-      "latest_turn": 22,
-      "turns": 21,
-      "summary_zh": "Ch18 T22：红9；永久损失Dart+Rebecca=2/2；E11已死；Hector5,14 HP22背Kent9；Eli1,4 HP2背Wil8；Lowen2,3 HP9；Oswin5,17 HP38背Sain5；Lyn5,15 HP24 Lv12 EXP46；E6 4,10 HP3；E4 14,9 HP19；E10 16,10 HP23；E13 14,16；E14 15,19；E18 9,20；E19 12,22；E20 13,21；Uhai13,22 HP33。"
+      "latest_checkpoint": "saves/states/ch18_r2_052_t29.sav",
+      "latest_turn": 29,
+      "turns": 28,
+      "summary_zh": "Ch18 T29：红5；永久损失Dart+Rebecca=2/2；E6/E18/E19/E20已死（E6、E18被Lyn反击杀；E20/E19被Lyn击杀）；Lyn Lv13 HP15 EXP59；Hector9,19 HP22背Kent9；Oswin8,19 HP38背Sain5；Eli1,3 HP2背Wil8；Lowen2,2 HP9；红5：Uhai13,22 HP33；E4 14,9 HP19；E10 16,10 HP23；E13 14,16 HP20；E14 15,19 HP23 Lv12。"
     }
   ]
 }
