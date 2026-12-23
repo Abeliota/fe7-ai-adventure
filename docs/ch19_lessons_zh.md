@@ -30,6 +30,12 @@
 5. **别只挤在 x6 窄道磨血**：r3 线的 T10 全员残血（Eli1/Hector3/Oswin6/Sain2/Lowen7）加 31 敌，难以续推。更接近攻略的做法是分队、快速走右侧/东宝箱房，堵楼梯、说得 Legault、偷 Member Card，再用宝箱的 Brave Bow 等增强。
 6. **Cameron 与特效武器**：Cameron 的 Halberd 对骑兵极痛；Mani Katti/Rapier 对骑兵重甲有效，Armorslayer 对重甲有效（Lyn 杀 E7 后取得）。不要用残血骑兵去接 Halberd。
 
+## T29 分析：敌人在6,11/12/13列，Oswin HP14、Steel lance仅4次
+- T29：E14 6,11 Thunder；E12 6,12（Steel lance）；E13 6,13；E18 7,12 Thunder；E19 9,7；E26 9,8；E21 4,5；E5 1,9；E7 4,12。
+- 直接 **Oswin6,15→6,14 打 E13（6,13 HP22）**：即使命中杀 E13（dmg23），**E12 6,12 仍可移到6,14攻击 Oswin**（Steel lance约17；HP14必死）；E14/E18 Thunder 也在旁。
+- **Oswin→6,17 + Kent留6,16**：E14仍可到6,15 Thunder6,17；E13可到6,15打 Kent6,16（HP7必死）。
+- 结论：T29 及当前 T28→T29 走法进入死局；需考虑更早（T26/T27）改变队形，或寻找让 E12/E13/E14 互相阻塞/分开击杀的方法。Steel lance 仅剩4次、Halberd 不可用，Oswin 输出窗口极短。
+
 ## T28→T29：成功给 Oswin 送药（HP4→14），红22 全员存活
 - 成功的 T28 顺序（已实机完成）：
   1. **Lowen 7,17→6,17→6,18**；
