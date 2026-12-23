@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T15:09:06+08:00",
+  "updated_at": "2026-12-23T15:54:54+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -822,10 +822,10 @@
       "label_zh": "第19章 The Dragon's Gate 新线 restart-02（承接Ch18通关，8人+Ninian）",
       "status": "active",
       "started_at": "2026-12-23T09:20:39+08:00",
-      "latest_checkpoint": "saves/states/ch19_r2_094_t29_v2.sav",
+      "latest_checkpoint": "saves/states/ch19_r2_095_t29_v2_afterE2.sav",
       "latest_turn": 29,
       "turns": 28,
-      "summary_zh": "Ch19 T29起点V2（红30；8战斗单位存活；永久损失2/2；Merlinus撤退）：Eli8,18被Oswin背；Oswin8,18 HP12 EXP90；Hector10,20被Kent背；Kent10,20 HP6 EXP32；Lowen9,20 HP12 EXP31背Wil；Wil9,20 HP1；Lyn0,21 HP7；Sain12,21 HP9 Lv11 EXP76。E10 10,21 HP3；E2 11,19 Thunder HP19；E4 9,19；E13 10,19 HP16；E14 10,18；E6 7,17；E18 6,18；等30敌。另一支090线：T29中段红28 E10/E2已死，Sain Lv12 HP9 EXP10已动，已证死局。"
+      "summary_zh": "Ch19 T29 V2中段（红28；8战斗单位存活）：E10（Kent Steel sword）、E2（Sain Iron sword dmg22 Hit74，升Lv12 HP25 Def9）均死；Sain11,20 HP9 EXP10已动；Kent11,21 HP5 EXP71已动（中毒）；Oswin8,18 HP12 EXP90未动（Pure water1）；Lowen9,20 HP12 EXP31未动；Lyn0,21 HP7未动；Hector11,21；Wil9,20；Merlinus撤退。E4 9,19；E13 10,19 HP16；E14 10,18；E6 7,17；E18 6,18；等28敌。"
     }
   ]
 }
