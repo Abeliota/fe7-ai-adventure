@@ -367,3 +367,10 @@
 - 决定尝试回退到**015_t19b.sav**（T19中：Oswin11,3预览攻击前；全员存活：Eli5,Hector3,Lowen24,Oswin6,Sain21,Kent16,Legault18,Wil1）。
 - 分析：Darin在T19为31，回血+3/回合到34封顶。全队可用伤害 Lowen12?+Sain8+Oswin6+Legault3+Wil2+Eli5。但相邻格只有3个(12,3/11,2/13,2)，4个近战(Sain,Legault,Eli,Lowen)放不下 → 需某人从远程格打(Oswin Javelin/Wil弓/或用Dropped Wil)。
 - 待办：在015下重新布置 T19-T22 的站位（Sain从5,19→6,15→7,10→10,7→12,3；Eli→12,5→11,2/13,2等），凑齐34伤击杀。
+
+### R348-349 r6 从015再试：Lowen先手miss；Oswin(6→25)→Legault miss死→Lowen miss
+- 015 cancel→光标移至Lowen(12,4)选他→R,U,U至13,2→Armorslayer：**miss**（41%），Darin31不变，Lowen HP24→7。
+- reload015→先确认Oswin攻击：命中6伤→25；再Legault→11,2攻击：**miss→阵亡**（HP0）。
+- 再Lowen→13,2 Armorslayer：**miss**→HP7（Darin仍25）。
+- 回载 015_t19b.sav。
+- 观察：从这个档出发，Lowen的Armorslayer在两种序列下都miss；Legault也是。
