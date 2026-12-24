@@ -510,3 +510,11 @@
 - 说明：Eli杀Darin后（Eli在12,3 acted），若Oswin站在11,3（与Eli相邻）→ 菜单里可能有Rescue！
 - 本轮操作失误：L选Oswin后第一次A未确认打开菜单（OCR空），Down把光标移到11,4，之后菜单只剩Attack/Item/Wait（11,4不与Eli相邻）→ 没救成。回载023_t25。
 - 下轮要点：选到Oswin后直接A（确认菜单已打开，看OCR 'Rescue'字样）；若有Rescue即按Down→A→选Eli。成功后Eli被背→EP安全→T26再想办法Seize（如Oswin背着Eli到王座边Drop）。
+
+### R389-390 r6 T25→T26：**Rescue成功！** 击杀Darin→Oswin背Eli→EP Oswin战死→Eli落地存活→T26
+- T25：Eli→12,3 Rapier→Darin HP0（死）→ 剧情。
+- **Oswin(11,3)菜单: Attack | Rescue | Item | Trade | Wait** → Down1 → A → 选Eli → **Rescue成功**（Eli flags0x23，Oswin0x12，同在11,3）。
+- End→EP：众多敌人（Steel lance、Poison lance、Thunder...）齐打Oswin（背着Eli）→ **Oswin阵亡**（“Oswin!!!”“I must withdraw”）→ Eli被放下到11,3 HP5 **存活** → T26。
+- **T26状态：Darin已死；Eli11,3 HP5 自由可动；Oswin阵亡；Hector4,20(背Lyn)、Merlinus。**
+  **但一个 Thunder 法师 #10 占了王座 12,2（HP20）！** 旁边 #1 11,2 HP10、#6 11,4 HP17、#7 9,3 HP19、#11 10,2 HP19。
+- 已存 **ch19_r6_024_t26.sav**。
