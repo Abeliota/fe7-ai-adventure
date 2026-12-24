@@ -727,3 +727,10 @@
 - Oswin Jav（12,4 → Darin）命中：26→**21**；但 Oswin 6血被反击死。
 - End → EP：**Darin 改用 Silver lance（95%，23伤）打 Eli**（HP20→0） → GAME OVER（Darin24）。
 - 已回载 033_t21b。教训：Darin 会切武器（Handaxe 73% ↔ Silver lance 43%/23伤）；即使 Eli HP20 也扛不住 Silver lance 的23伤。
+
+
+### R535-540 r7 T78：T21b 试「不打Eli，只 Oswin Jav」→ MISS 被反杀(Oswin死)；T22(Darin29) Eli命中→22(HP6)；Rescue/Lowen躲 → T23b Darin25
+- 033_t21b：T21 只让 Oswin Jav 打 → 这次 MISS（上一轮他是命中）→ 被反击死（Oswin亡）；Eli 误操作选了 Wait（无伤）。End→EP 无人可打 → T22 Darin29（且**法师群没跟来**，仍在 9,2/10,2/5,x 一线）。
+- T22：Eli 13,4→12,3 Armorslayer 预测73% → **命中 29→22**；Darin反击命中 → Eli HP20→**6**。
+- Legault 13,7→12,4 Rescue Eli；Lowen 10,3→12,7；End→EP：Darin 打 Legault（16→16? 反正没死）→ **T23b：Darin25**、Eli6(在Legault上)、Legault16、Lowen6@12,7、Kent16@12,8、Sain21、Hector3+Lyn4、Wil1。
+- 已存 ch19_r7_034_t23b.sav。
