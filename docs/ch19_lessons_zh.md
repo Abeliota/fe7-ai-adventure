@@ -354,3 +354,10 @@
 - 另从017重试：Kent(44%) miss→死；随后Lowen Armorslayer(41%) miss→死（Darin仍19）。
 - 回载 019_t22.sav（T22：(Darin 14 HP, Handaxe)、Eli5、Hector3、Lyn4、Sain21、Kent16、Legault9、Wil1）。
 - 待想：在这种低命中下如何稳定chip 3伤（或改变RN）。
+
+### R344-345 r6 T22：Eli先攻命中(14→9)但后续全miss；End后Wil/Legault阵亡→T23 Darin12
+- T22先让**Eli 12,3 Rapier**打Darin14：**命中！14→9**（注意：实际只打了5伤——之前把11当伤害读错了）；Darin反击42% miss → Eli HP5存活。
+- 之后 Legault(26%)miss；Wil(52%)miss→死。
+- 改：Eli命中后**直接End**→EP：Darin(Silver lance)杀Wil；Poison lance敌人打Legault(升Lv13)→Thunder敌人再打→Legault死；Thunder打Eli miss；Darin 9→12。
+- T23：只剩 Eli5, Kent16, Sain21(+Hector/Lyn/Merlinus)，Darin12。估计此分支难了。
+- 已回载 019_t22.sav。
