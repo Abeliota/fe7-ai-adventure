@@ -935,3 +935,9 @@
 ### R713-718 r8 T108：T20g → Drop Eli→13,4；EP Darin Handaxe：Oswin 7→1 → T21h（Eli16@13,4、Oswin1、Darin33）
 - T20g：Oswin12,4 HP7（背Eli16）→ Drop Eli→13,4（prompt按Right）→ End → EP Darin Handaxe：Oswin 7→**1** → T21h。
 - T21h：Eli13,4 HP16；Oswin12,4 HP1；Darin33；其余不变。存 ch19_r8_035_t21h.sav。
+
+
+### R719-724 r8 T109：T19起支线全败，回载 024_t19（T19起点）为恢复点
+- T19 起四条路总结：①Javelin+Rapier→025_t20（4种走法全败）；②Trade Armorslayer→Eli1血→GAME OVER；③Oswin Javelin单打→死；④Rescue→T20g→T21h（Oswin 1，Darin 33）。
+- 回载 ch19_r8_024_t19.sav（T19：Eli16@13,4；Oswin19；Darin27）。
+- 待想：回 T17/T16/T15 或更早，换打法（例如不让 Eli 挨 Handaxe、先清外围、或让 Legault/Lowen 一起上）。
