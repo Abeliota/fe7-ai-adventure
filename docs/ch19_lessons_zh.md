@@ -260,3 +260,9 @@
 - T4：Oswin Javelin杀E7(6,15)；Lowen→5,15 用Iron sword杀E10(5,16)；Wil→8,17 Steelbow杀E2(8,15)（Wil升Lv8，HP18）；Lyn→5,19。EP Lowen被Steel lance打 HP31→24。
 - 发现：Hector的武器是Longsword(剑)→Hector不能攻击！只能当肉盾/背人。Sain的mov=6（不是7）：从7,20到6,15要7步→到不了。
 - T5起点：红25（增援：E2 15,19;E6 17,19;E7 4,13;E9 14,12;E10 1,18;E14 12,5;E18 6,13;E19 6,12;E23 6,14；另有E4 6,15 HP8）。
+
+### R309-311 r6 T5→T8（继续推进）
+- T5：Lowen杀E4（掉Door Key→Lowen）；Oswin Javelin E23→HP7；Kent→6,15杀E23；EP Kent 23→16。
+- T6：Oswin杀E19；Kent打E18未命中；Wil射E18→HP8(被反击→11)；Sain打E10(4,20)→HP3；Lyn→4,21杀E10。
+- T7：Kent→6,13杀E18(升级)；Wil→4,15射E7→HP5(被Thunder反击→HP1)；Lowen Rescue Wil（背着）；Oswin→4,15 Javelin杀E7。
+- T7 EP无战斗；T8开始红22。低血量：Wil HP1(被背)、Lyn HP4、Kent HP16。
