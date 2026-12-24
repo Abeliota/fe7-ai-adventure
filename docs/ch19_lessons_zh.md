@@ -698,3 +698,13 @@
 - 想 Lowen 补刀(12,5 HP7) — но：**12,5 四周 11,5/13,5 是墙，12,6是Eli，12,4是法师** → Lowen 无相邻格可站；也试过 Lowen Rescue Eli（Aid不够，菜单无Rescue）→ 失败。
 - Lowen只好 Wait(12,7) → End → EP：Thunder 70%打 Lowen(10伤)→Lowen死；Thunder 71%打 Eli(11伤)→ Eli死 → GAME OVER → 回 028_t24b。
 - 观察：拥挤地形+法师群让“补刀/救援”都难；也许该考虑回更早节点或重开一章。
+
+
+### R511-516 r7 T74：★Eli 用 Vulnerary 回血 10→20 → 重走 T21-T26（T25/T26 各杀法师）→ T27 Eli Lv5 HP2 存活，Darin29
+- T21（025）：Oswin Jav→18；**Eli 用 Item→Vulnerary：HP10→20**（Didn't move,还在12,3）；End→EP Darin 打 Oswin（死）→T22（Eli20@12,3）。
+- T22：Eli Armorslayer 命中→14；Legault→12,4 Rescue Eli；**Lowen→12,7 躲** → End → T23（Eli20在Legault上、Lowen6@12,7、Darin17）。
+- T23：退 Legault→13,7、Lowen→13,8 → T24c（存 030_t24c，Eli HP20 版本）。
+- T24：退 Legault→15,8、Lowen→15,9 → EP Thunder 杀 Legault，Eli 掉落（HP20 活）→ T25：Darin23，Eli20@15,8。
+- T25：Eli→14,8(forest) 打 mage14,7（19→8，88%）；Lowen→15,7 杀之 → Lv14 → EP：Thunder 杀 Lowen → T26：Darin26，Eli20@14,8。
+- T26：Wil Steel bow 打 mage13,7（20→6，80%）；Eli→13,8 补刀杀 → End → EP：Steel lance 敌杀 Wil；Thunder 多法师打 Eli（Eli 升 Lv5）→ **T27：Eli HP2 存活！** 其余皆亡（Lowen/Wil/Legault/Oswin/Kent），剩 Sain21、Hector3、Lyn4。
+- 已存 ch19_r7_031_t27.sav。备选：030_t24c（Eli20 版 T24）。
