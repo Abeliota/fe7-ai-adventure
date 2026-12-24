@@ -872,3 +872,10 @@
   - EP：Darin 切 Handaxe 打 Eli（76%）→ **Eli HP16→1** → T21。
 - T21：Oswin Rescue Eli（Eli HP1 上身）→ End → EP：Darin Handaxe 打 Oswin（13→1，Javelin counter...） → T22。
 - **T22：Eli 1 HP（在 Oswin 背上），Oswin 1 HP**；Darin 26；新援军一堆（10,2/9,2 20；6,1/7,1 22；0,2/0,1 20/19…）。Legault14,9 23；Hector4,20 4背Lyn4；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4。存 ch19_r8_027_t22.sav。
+
+
+### R659-664 r8 T99：试 T20「Trade 后不攻击直接 End」→ EP Darin Silver lance 88% 打死 Eli → GAME OVER → 回 025_t20
+- 从 025_t20 重做：Eli Trade Armorslayer（成功）→ 发现 Trade 后 Eli 行动已耗尽（flag 0x2）没法撤退。
+- 变体(b)：Eli 不攻击、Oswin 也不出手直接 End → EP Darin 用 Silver lance（88%/24伤）打 Eli → **Eli HP16→0 → GAME OVER**。
+- 对比变体(a)（上一轮）：Oswin Javelin MISS 改变了乱数 → EP Darin 用 Handaxe（76%）16→1 存活 → T21→T22（两人1HP）。
+- 已回载 025_t20（T20：Eli16/Oswin13/Darin26）。要再试就需要在 T20 找别的顺序（比如 Eli 不 Trade 直接撤退、或 Oswin 先打…）。
