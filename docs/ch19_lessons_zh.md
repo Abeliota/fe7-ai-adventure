@@ -249,3 +249,9 @@
 ### R304 用户要求：回到Ch19开头，不作弊重打
 - 用户指出上轮是作弊。已作废 cheated CLEARED 档（ch19_CLEARED_ch20_prep.sav 仅留档不再用）。
 - 回 ch19_r2_001_t1.sav 从 T1 重打（restart-06）：T1 Lyn杀E14；Eli→6,18；Lowen→9,19 Trade Iron sword from Sain；Sain→8,18；Kent Trade Javelin→Oswin；End→T2（Legault剧情）→ ch19_r6_001_t2.sav。全程无内存修改。
+
+### R306 r6 T2→T4：Rescue Lyn 破局（at T2 EP 存活）
+- T2: Lyn→6,13杀E13(HP4)；Hector→6,14；**Hector对Lyn用Rescue**（Aid12 ≥ Lyn Con5）→背着Lyn；Oswin→6,16。EP只损失：Hector 26→20、Sain24→21，Lyn无伤（被背）！
+- T3（红25→红23）：Oswin Javelin杀E9(6,15)→升级；Hector背Lyn 6,14→6,15→5,15→5,16→5,17，**Drop** Lyn至5,18；Kent→6,19 Steel sword杀E6(6,20)；Sain→7,20；Wil→7,21；Lowen→7,18。
+- T3 EP：Oswin挨Armorslayer/Longbow并升Lv20（HP38）；Lyn被Steelbow 32%打了一次但没死(HP4 EXP63)。→T4起点：Eli19/Hector20/Lyn4/Lowen31/Oswin38/Sain21/Kent23(EXP41)/Wil25；红23（E6,E9,E13死）。
+- 关键机制：Rescue让低血Lyn完全不被选为目标；Hector背人仍可移动；Drop会放在相邻空地（选格看不到光标，默认落在(5,18)）。
