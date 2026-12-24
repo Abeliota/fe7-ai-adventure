@@ -444,3 +444,9 @@
 - End→EP：Darin(Silver lance)杀 Legault(18→0)；**Poison lance 敌人打 Eli(10,4) 13伤 → 阵亡 → GAME OVER**（Darin 22→25）。
 - 回载 021_t23.sav。
 - 注：T23用「Sain→Oswin→Lowen→Legault」这个顺序Lowen能命中；关键仍是让Eli安全（10,4被Poison lance打，9,3可能安全些？要试）。
+
+### R371-372 r6 T23：复现「Sain→Oswin→Lowen→Legault」→Darin22；Drop Eli 仍落10,4（不是9,3）
+- 再执行：Sain miss；Oswin miss；**Lowen hit12→Darin22**；Legault miss。
+- Kent→Drop prompt 后按 Up,Up,Left → Eli 落在10,4（上次只按Up也落10,4；похоже drop光标活动范围/起点不是预想）→ 仍会被Poison lance打。
+- 回载021_t23。
+- 想法：round32那次从读档后直接(drop)按Up落到了9,3。可能“读档后直接Drop”才到9,3。
