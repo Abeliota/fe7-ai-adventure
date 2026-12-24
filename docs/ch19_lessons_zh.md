@@ -156,3 +156,10 @@
 - T30 曾试：Sain→6,15 Trade 把 Javelin 给 Oswin；Oswin Javelin 12×2 杀 E12；随后 EP E26 攻击（0伤害+毒）后 Oswin 死亡（HP2→0，可能 E19/其他也补了伤害）。已回载 T30。**该方案不行**。
 - 已试 Merlinus：L 循环选中 Merlinus 按 A 打开的是地图菜单（Unit/Status/Options…），未发现 Supply 选项；Wil 也未能进入道具菜单测试。无法确认有解毒手段。
 - 可考虑的下一步：①从 T29 重试“Wait反击”路线，争取 E13 Poison lance **miss**（50%）→ Oswin 不带毒进 T30；②从更早（T26/T27）设法让 Oswin 避开 E13 的毒枪/别被毒；③另考虑 ch19_000_prep.sav 的完整名册（Eli7、Hector8、Lyn17、Ninian、Oswin18、Lowen12、Serra 等，但当年只部署3人，界面还待研究）重开。
+
+### T31 Rescue 中毒冻结试验（2026-12-24 中午）
+- 机制：Fire Emblem GBA 中被 **Rescue（背着）** 的单位的异常状态会被冻结、**不会受到毒伤**。
+- T30 操作：Lowen 6,18→6,15，菜单选 **Drop** 把 Hector 放到 5,15；其余不动，End。EP 后进入 T31：Oswin 6,14 HP1（毒），Hector5,15 HP16，Lowen6,15 HP5，E12 6,13、E19 6,12、E26 6,11。
+- T31：Lowen 菜单选 **Rescue** → 选 Oswin（Aid15/Con14）→ 成功，Lowen 6,15 背着 Oswin（HP1，毒冻结）。存档 `ch19_r4_038_t31_rescue.sav`（救援瞬间）、`ch19_r4_039_t31_rescued.sav`（Lowen Wait 后）。
+- 注意：救援后的菜单要再按 A 选 **Wait** 才算完成 Lowen 行动；之后其他单位可以正常选中（Kent 已验证 flags 0x11）。
+- 原计划：Lowen 背走 Oswin 后，让 **Hector 5,15→6,14 攻击 E12**（E12 对 Hector 约6伤，Hector HP16 可扛）挡在 6,14；待后续清除敌人。
