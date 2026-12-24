@@ -400,3 +400,10 @@
 - →T23：Eli12,7 HP5；Oswin11,3 HP6；Kent12,8 HP16；Wil13,2 HP1；Darin 14→17。Lowen/Sain/Legault阵亡。
 - 判断：Eli保住了但Lowen被Thunder杀→T23剩 Oswin6+Wil2+Eli5+Kent1=14<17 → 难。
 - 回载 020_t22.sav。
+
+### R358-359 r6 T22：先杀两只Thunder法师（成功）→ 但Eli停在10,2被Darin Handaxe打死
+- T22：Oswin 11,4→10,4 Javelin **击杀** Thunder法师(10,2 HP19)；Lowen 13,4→9,3(L,L,L,L,U) Armorslayer 打(9,2) HP19→3（Lowen24→14）；Eli 12,5→10,2(U,U,L,U,L) Rapier 击杀(9,2)。**两只Thunder法师全灭** ✓
+- 接着 Sain→12,3 命中6（34→28）；Legault→11,2 MISS→死。End→EP：
+  - **Darin(Handaxe 14伤) 打 Eli(10,2 HP5) → Eli阵亡 → GAME OVER**（Darin Handaxe 射程2，10,2距Darin 2格在范围内）
+- 教训：杀了法师后Eli站在10,2仍在Darin射程内。下次Eli可从更远的格（如9,3距Darin 4格）攻击法师，或杀完法师别站10,2。
+- 回载 020_t22.sav。
