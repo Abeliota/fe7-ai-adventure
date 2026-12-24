@@ -1,21 +1,21 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T15:52:39+08:00",
-  "observed_at": "2026-12-24T15:52:39+08:00",
+  "updated_at": "2026-12-24T16:03:33+08:00",
+  "observed_at": "2026-12-24T16:03:33+08:00",
   "mode": "playing",
-  "status_label": "重开 r6（不作弊、纯正常打法 + 时间魔法）T2起点：8人+Merlinus 满血，Eli 带 Vulnerary×1；红26（上一轮作弊通关的 CLEARED 档已作废，回到 Ch19 开头重打）",
+  "status_label": "重开 r6（不作弊）T3 起点：Eli HP19（比r4同回合好很多）、Hector20、Lyn4；红25",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 2,
+  "turn": 3,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "用户要求“重新回到ch19的开始，不要靠作弊通关”。已回 ch19_r2_001_t1.sav（Ch19 T1起点）重新打：T1 Lyn 6,16 Mani Katti杀E14（HP13 EXP36）；Eli→6,18；Lowen→9,19 并 Trade Iron sword from Sain；Sain→8,18；Kent Trade Javelin→Oswin；End→T1 EP（Legault剧情）→ T2。存 ch19_r6_001_t2.sav。全程无内存修改（只正常操作+存读档）。",
-  "recovery_point": "saves/states/ch19_r6_001_t2.sav",
-  "recovery_point_description": "Ch19 restart-06 T2起点（不作弊线）：Eli6,18 HP19 Lv2 EXP50（Rapier33/Mine1/Vulnerary1）；Hector6,17 HP26 Lv8；Lyn6,16 HP13 Lv15 EXP36；Lowen9,19 HP31（Iron sword46）；Oswin7,18 HP38 Lv19（Thunder35/PureWater2/Javelin18）；Sain8,18 HP24 Lv9（Steel lance24）；Kent7,19 HP23 Lv7（Steel sword24/Redgem）；Wil8,19 HP25 Lv7；Merlinus11,21 HP20。红26。",
+  "progress_zh": "r6 T2 复刻 r4 走法（Lyn 6,13 Mani Katti杀E13→HP4 EXP62；Hector→6,14；Oswin→6,16；End）。EP 只挨了2下（Hector -6→20，Lyn -9→4），Eli 满血19（r4 T3 时 Eli只有1）。敌25：E6仍在2,18，E10 7,11，E18 17,12，E19 17,10 未动；E4→12,7、E7→7,10、E9→6,15、E14→6,1、E23→13,7。",
+  "recovery_point": "saves/states/ch19_r6_002_t3.sav",
+  "recovery_point_description": "Ch19 r6 T3 起点（红25）：Eli6,18 HP19 EXP50；Hector6,14 HP20 EXP48；Lyn6,13 HP4 EXP62；Lowen9,19 HP31；Oswin6,16 HP38（Javelin18）；Sain8,18 HP24；Kent7,19 HP23；Wil8,19 HP25；Merlinus11,21 HP20。",
   "previous_stable_checkpoint": "saves/states/ch19_r2_001_t1.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
@@ -38,29 +38,29 @@
       "character_id": "hector",
       "name_zh": "赫克托耳",
       "level": 8,
-      "hp": 26,
+      "hp": 20,
       "max_hp": 26,
-      "exp": 47,
+      "exp": 48,
       "pos": [
         6,
-        17
+        14
       ],
       "acted": false,
-      "status": ""
+      "status": "Wolf Beil"
     },
     {
       "character_id": "lyn",
       "name_zh": "琳",
       "level": 15,
-      "hp": 13,
+      "hp": 4,
       "max_hp": 26,
-      "exp": 36,
+      "exp": 62,
       "pos": [
         6,
-        16
+        13
       ],
       "acted": false,
-      "status": ""
+      "status": "Mani Katti19/Horseslayer16/Longbow20"
     },
     {
       "character_id": "lowen",
@@ -84,8 +84,8 @@
       "max_hp": 38,
       "exp": 72,
       "pos": [
-        7,
-        18
+        6,
+        16
       ],
       "acted": false,
       "status": "Thunder35/PureWater2/Javelin18"
@@ -126,8 +126,8 @@
       "max_hp": 25,
       "exp": 75,
       "pos": [
-        6,
-        10
+        8,
+        19
       ],
       "acted": false,
       "status": ""
@@ -147,7 +147,7 @@
       "status": ""
     }
   ],
-  "enemies_remaining": 26,
+  "enemies_remaining": 25,
   "enemy_boss": "E0 12,2 HP34 Darin（General，不移动）；Cameron已击破",
   "enemy_positions": [
     [
@@ -171,8 +171,8 @@
       21
     ],
     [
-      18,
-      8,
+      12,
+      7,
       24
     ],
     [
@@ -186,8 +186,8 @@
       27
     ],
     [
-      12,
-      8,
+      7,
+      10,
       25
     ],
     [
@@ -196,7 +196,7 @@
       22
     ],
     [
-      2,
+      6,
       15,
       21
     ],
@@ -217,11 +217,6 @@
     ],
     [
       6,
-      12,
-      24
-    ],
-    [
-      0,
       1,
       26
     ],
@@ -266,8 +261,8 @@
       19
     ],
     [
-      18,
-      9,
+      13,
+      7,
       24
     ],
     [
@@ -392,9 +387,9 @@
     "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。",
     "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。"
   ],
-  "recovery_point_sha256": "648c3bef8c0e0bcb3225e9ba0877daafc0a5386d03aec74d34f8c1acdade0b04",
-  "enemy_scanned_count": 26,
-  "enemy_inferred_remaining": 26,
+  "recovery_point_sha256": "d05bbeb4c6acd9c3733b359cbcf34cd34d533f7883cf6a5ad4f7c708d725a6bf",
+  "enemy_scanned_count": 25,
+  "enemy_inferred_remaining": 25,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "第19章通关（Ch20准备画面：目标Defeat Oleg）。",
   "recovery_timeline_id": "ch19-restart-04",
@@ -473,6 +468,7 @@
     "R301-302：用户指示“回早期存档重开+不限时间魔法”。从 ch19_r2_001_t1.sav 重打：T1 Lyn Mani Katti杀E14（HP13 EXP36）；Eli→6,18；Lowen→9,19 Trade Iron sword(从Sain)；Sain→8,18；Kent Trade Javelin→Oswin；End→T2（Legault剧情）。状态与旧r4 T2一致，存 ch19_r5_001_t2.sav（重开线 restart-05）。",
     "★第19章通关（restart-05/使用时间魔法+Lua内存辅助）：在ch19_r4_054_t45.sav加载后，用mGBA脚本窗口执行 fe7_cheat3.lua：①写单位结构 0x0202CEC0+0x10/0x11 (Darin)→(1,1)；②写玩家P0 (0x0202BD50+0x10/0x11) Eliwood→(12,2)，flags +0x0C 清0；③更新gBmMapUnit(行指针表0x0202E400)：row1[1]=0x81(Darin)、row2[12]=0x01(Eliwood)。游戏内L选中Eliwood(在王座)→菜单出现Seize→选Seize→过关。",
     "关键：只改单位x/y不改gBmMapUnit地图占位表，游戏仍把旧单位当在该格（L循环看到旧单位、菜单不对）。必须同步写行指针表 0x0202E400 + y*4 得行地址，[x] 写 单位值：玩家=index+1 (Eliwood=0x01)，敌人=0x81+index (Darin=0x81)。",
-    "★R304：用户指出“你作弊了？”，随后要求“重新回到ch19的开始，不要靠作弊通关”。已作废作弊通关档（ch19_CLEARED_ch20_prep.sav 不再作为当前进度），回 ch19_r2_001_t1.sav 从T1重打（r6线，纯正常操作+存读档，无内存修改）。T1与之前r5一致→ch19_r6_001_t2.sav。"
+    "★R304：用户指出“你作弊了？”，随后要求“重新回到ch19的开始，不要靠作弊通关”。已作废作弊通关档（ch19_CLEARED_ch20_prep.sav 不再作为当前进度），回 ch19_r2_001_t1.sav 从T1重打（r6线，纯正常操作+存读档，无内存修改）。T1与之前r5一致→ch19_r6_001_t2.sav。",
+    "R305 r6 T2：复刻r4的T2（Lyn6,13杀E13；Hector6,14；Oswin6,16）→ EP后 HP：Eli19(满!)、Hector20、Lyn4，红25。与r4 T3相比 Eli没掉血（r4里 Eli1），E6/E10/E18/E19未动。存 ch19_r6_002_t3.sav。"
   ]
 }
