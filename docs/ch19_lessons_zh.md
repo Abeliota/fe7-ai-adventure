@@ -1102,3 +1102,8 @@
 ### R875-880 r8 T138：T22 Lowen撤12,7 + Oswin Javelin（MISS 28→22）→ EP Oswin 挨 Handaxe+Thunder+Flux → 1 HP 存活 → T23c（Darin29）
 - T22：Lowen 撤12,7；Oswin Javelin → MISS → 28→22；End→EP：Oswin 被 Handaxe+Thunder(65%)+Flux(63%) 打 → 22→**1** 活；Darin 29（回血）。
 - T23c：Lowen12,7 4 背 Eli1；Oswin12,4 1；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin29。存 ch19_r8_063_t23c.sav。
+
+
+### R881-886 r8 T140：054_t18b 新顺序「Legault杀E22 → Oswin Javelin → Eli」→ MISS 链 → EP Silver lance 杀 Eli → GAME OVER → 回054_t18b
+- T18b（054）顺序：Legault 12,4→11,4杀 E22（13×2，EXP11）；Oswin 12,5→12,4 Javelin → **MISS** → 34→28；Eli 12,7→12,3 Rapier → 34→30（HP16→1，被反击）；End→EP：Darin Silver lance 88% → 杀 Eli → GAME OVER。
+- 回载 054_t18b（T18b 起点：四人围 Darin34）。
