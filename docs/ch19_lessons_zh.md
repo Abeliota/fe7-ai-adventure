@@ -207,3 +207,8 @@
 - T44：Lyn 10,8→9,7。其他未动。EP无战斗。T45起点 ch19_r4_054_t45.sav。
 - Lyn菜单无Support选项；Merlinus Supply Stock 1/100、Take→Nothing（拿不到东西）。
 - Lyn 从10,8/9,7 的 move5 可达范围内没有法师相邻格（需再北进2格）。安全区最北=row7。
+
+### T45 冒险尝试：Lyn 进威胁区 → 被 Luna 打死（已 reload）
+- T45把Lyn从9,7移到12,6（在双法师威胁内），想赌他们miss后下一回合击杀。
+- 结果：EP里法师用的是 **Luna**（不是Thunder/Fire！），"BlackFang | Lyn | ... Luna | Armorslayer ..." 命中→Lyn HP4→0死亡→GAME OVER（Lyn是Lord）。
+- 已reload回 ch19_r4_054_t45.sav。**结论：E17/E22 是 Luna 法师（无视Res、伤害高），赌miss不可行；Lyn不能进其威胁区。**
