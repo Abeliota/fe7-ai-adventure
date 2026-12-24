@@ -1130,3 +1130,10 @@
 - T20 结尾：Kent 一直未行动导致菜单无 End；B 后 L 找到 Kent（A→菜单 Item/Wait→Wait）→ 菜单出现 End → End 成功。
 - EP：Darin Silver lance 71%/20伤 → Legault 7→0 阵亡 → T21（Darin 33）。
 - T21：Eli12,3 16；Oswin13,3 28；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin33；5,2 19、5,1 19、3,0 23、4,0 22、1,9 23… 存 ch19_r8_068_t21.sav。
+
+
+### R911-916 r8 T148：T21 Oswin Javelin 33→27；Eli 撤12,7；全员Wait→End→EP：Handaxe打Oswin 28→22（反击 27→25）→ T22（Darin25！）
+- T21：Oswin 13,3 Javelin 命中 33→27（Silver lance 不反击）；Eli 12,3→12,7（D×4）撤；Lowen/Kent/Sain/Wil/Hector 全 Wait → End。
+- EP：Darin Handaxe 打 Oswin 28→22；Oswin 反击 Javelin → Darin 27→25 → T22。
+- T22：Eli12,7 16；Oswin13,3 22；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin25；敌19（10,2/9,2 19；6,1 23；7,1 22；0,2 20；0,1 20…）。存 ch19_r8_069_t22.sav。
+- ★"Oswin Javelin（不反击）＋Eli 退到12,7（脱离Silver lance）"是个可行节奏：每回合 Harin −5~6+3，慢慢磨到25了。
