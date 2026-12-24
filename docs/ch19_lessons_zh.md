@@ -633,3 +633,15 @@
 - 顺序B（换RN）：T19e直接**End不攻击** → Darin 只打 Oswin（18→12）→ **T20：全队都活**（Darin33；Eli在Oswin上；Oswin12,4 HP12；Lowen10,3 HP6；Legault13,7；Kent12,8；Sain5,19）。
 - T20：Oswin Jav(6x2,79%)→MISS，HP12→6；Legault→12,3 MISS。→ 已存 ch19_r7_022_t20b.sav（T20中，Darin33）。
 - 现状：攻击命中率/结果都极差（连续许多MISS）。下一步考虑：**程序化 brute-force 各种出手顺序**（同一存档反复reload试npmutations）来撞出能命中的RN序列。
+
+
+### R466-471 r7 T66：★预测表读法修正（左列=敌/Darin，右列=我方）+ T20 Eli命中但被反击杀
+- 截图OCR坐标：预测画面 **左列 x≈16 是敌方(Darin)，右列 x≈64 是我方**。
+  - T19e Oswin Javelin：左 Darin「HP30，6×2，Hit79」= Darin 对 Oswin 6×2、79%；右 Oswin「HP18，5，Hit30，Crit1」= Oswin 伤害5、**命中只有30%**（此前误当79%）。
+  - T20 Eli Armorslayer：左 Darin「HP33，14×2，Hit50」；右 Eli「HP10，7，Hit73，Crit1」→ **Eli 命中73%、7伤**；Darin 反击14×2、50%。
+- 结论：不能再拿 Oswin/Lowen/Kent 那些 30~44% 命中/0~1伤 的攻击去送；Eli 的 Armorslayer 才靠谱（73%）。
+- T19e：Oswin 选 Drop → 把 Eli 放到 **13,4**，End → EP：Darin 打 Oswin（18→12）→ T20（Darin33）。
+- T20 试1：Eli 13,4→12,3（L,U）Armorslayer：**命中（33→26）**，但 Darin 反击 14×2 命中 50% → **Eli HP10→0 → GAME OVER**。
+- T20 试2：先 Lowen→13,2 攻击（MISS→被反杀），再 Eli→12,3：仍命中 33→26，仍被反击打死 → GAME OVER。
+- 已重生成并保存 **ch19_r7_023_t20c.sav**（T20开始，Eli13,4 HP10 未被背、Oswin12 HP12、Lowen10,3 HP6、Kent16、Legault16、Sain21、Darin33）；备选 021_t19e。
+- 要点：Eli 的命中可以（73%），但要过 Darin 的反击（50%×2=75%概率被打死）这关→ 需要「命中且两次反击都MISS」=约18%的运气，或者靠顺序/RNG改。
