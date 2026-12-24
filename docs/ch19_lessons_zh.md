@@ -432,3 +432,8 @@
 - →**T23**：Eli9,4 HP5(被Kent背)；Lowen10,2 HP6；Oswin10,4 HP6；Sain10,7 HP21；Kent9,4 HP16；Legault12,6 HP18；Wil10,2 HP1(被Lowen背)；Darin34。敌人：(9,2)HP8 + 西北(5,2)(5,1)(4,0)(3,0)等压来。
 - 已存 **ch19_r6_021_t23.sav**。
 - T23尝试(Sain/Oswin/Lowen全miss)：Sain→12,3 miss→HP7；Oswin→11,3 miss；Lowen→11,2 选了...дмг0... → 回载021_t23。
+
+### R367-368 r6 T23：Kent Drop Eli→9,3（Eli flags0x2不能动）；Oswin先攻→miss→死
+- 021_t23：Kent菜单(Drop)把Eli放到9,3（Eli flags0x2=本回合不能动；Kent0x41 acted）。
+- 然后试“Oswin先攻”：Oswin 10,4→11,3 Javelin 打Darin34 → **MISS → HP0阵亡**（Darin Handaxe反击）。
+- 回载 021_t23.sav。
