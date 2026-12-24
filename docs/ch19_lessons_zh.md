@@ -1097,3 +1097,8 @@
 - T23b：Oswin 12,4→12,3（adj Darin）菜单只有 ['Item','Wait']。
 - 读物品栏：Oswin 已无可用武器（Javelin broke；Thunder 是魔法书不能用；Armorslayer 是剑，枪系 Oswin 不能用）。
 - → 此分支断了，回载 060_t22（T22：Lowen13,3 4背Eli1；Oswin12,4 28；Darin26）。
+
+
+### R875-880 r8 T138：T22 Lowen撤12,7 + Oswin Javelin（MISS 28→22）→ EP Oswin 挨 Handaxe+Thunder+Flux → 1 HP 存活 → T23c（Darin29）
+- T22：Lowen 撤12,7；Oswin Javelin → MISS → 28→22；End→EP：Oswin 被 Handaxe+Thunder(65%)+Flux(63%) 打 → 22→**1** 活；Darin 29（回血）。
+- T23c：Lowen12,7 4 背 Eli1；Oswin12,4 1；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin29。存 ch19_r8_063_t23c.sav。
