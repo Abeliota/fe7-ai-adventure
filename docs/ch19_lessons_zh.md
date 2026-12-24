@@ -625,3 +625,11 @@
 - T20：Oswin Javelin 命中率只有 **45%**（Darin 当时用 Silver lance）→ MISS。Lowen Iron sword → MISS → 被 Silver lance 反击死（HP6→0）。End→EP Darin 打 Wil（Handaxe 58%命中）→ MISS → **T21：Darin34（33+3−2?），Lowen死，Wil HP1 活着**。
 - 当前这局比 T19d 更差 → 保留 T19d 作为 recovery（ch19_r7_020_t19d.sav）。
 - 教训：Darin 的武器会变（Handaxe 时我方命中79%/6×2；Silver lance 时 45%）。命中率随他武器/装备切换而变。
+
+
+### R460-465 r7 T64：重降到T19e（全队活）→ 两条路（攻击顺序换）全部MISS；改「T19不打直接End」→ T20全队活（Darin33）→ Oswin Jav MISS(HP12→6)、Legault MISS
+- 重走 T17→T18（Eli命中27；Oswin Rescue Eli）→ **T19e**（存 ch19_r7_021_t19e.sav：全队活，Eli背在Oswin上HP10/Oswin18/Lowen6/Kent16/Legault16/Sain21）。
+- 顺序A：Legault→12,3(Steel sword MISS)→Oswin Jav(MISS, 18→12)→Lowen→13,2(MISS→被反杀)。→ 同T19d下场。
+- 顺序B（换RN）：T19e直接**End不攻击** → Darin 只打 Oswin（18→12）→ **T20：全队都活**（Darin33；Eli在Oswin上；Oswin12,4 HP12；Lowen10,3 HP6；Legault13,7；Kent12,8；Sain5,19）。
+- T20：Oswin Jav(6x2,79%)→MISS，HP12→6；Legault→12,3 MISS。→ 已存 ch19_r7_022_t20b.sav（T20中，Darin33）。
+- 现状：攻击命中率/结果都极差（连续许多MISS）。下一步考虑：**程序化 brute-force 各种出手顺序**（同一存档反复reload试npmutations）来撞出能命中的RN序列。
