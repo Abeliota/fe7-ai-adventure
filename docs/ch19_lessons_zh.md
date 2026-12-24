@@ -987,3 +987,9 @@
 - 回 043_t18（T18：Legault 12,4 HP7）：Legault→11,4（Left）→ Steel sword 13×2 杀 E22(11,3 19hp)。End→EP 无战斗 → T19b（同局面，回合+1）。
 - T19b：Legault→12,3（Right,Up）打 Darin → forecast「7 | 0x2 | 79」→ **MISS**（EXP12）。End→EP：Darin Silver lance 70% → 多次 MISS → **Legault HP7 存活** → T20。
 - T20：Eli9,9 16；Oswin10,7 34；Legault12,3 7；Lowen7,10 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin34；新援军 0,2 19、0,1 19。存 ch19_r8_046_t20.sav。
+
+
+### R767-772 r8 T117：T21 Oswin Javelin 34→29（命中）、Legault 又 MISS → EP Silver lance 杀 Legault → T22（Oswin34@12,4, Darin32）
+- T20：Oswin 10,7→12,5（R,R,U,U）；Legault 没动；EP Handaxe 打 Legault 25%→HP7 撑过 → T21。
+- T21：Oswin 12,5→12,4（Up×2; Down是往南！）→ Javelin 命中 **34→29**；Legault 12,3 打 Darin → **MISS**（EXP15）；End→EP：**Darin Silver lance 70%/20伤 → Legault 7→0 阵亡** → T22（Darin 32）。
+- T22：Eli9,9 16；Oswin12,4 34；Lowen7,10 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin32。新援军 10,2/9,2 19；6,1/7,1 22；0,2 19；0,1 20。存 ch19_r8_048_t22.sav。
