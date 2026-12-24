@@ -855,3 +855,11 @@
 - T17：Oswin 12,5→12,4 → menu 里要按 Down 到 **Drop**（A 默认是 Attack！）→ 提示里按 Right → **Eli 落到 13,4**；End → EP：Darin 切 Handaxe 打 Oswin（25→19）→ T18。
 - T18：**Eli 用 Item→Vulnerary：HP6→16**（列表第3项，Use）。Oswin 12,4 HP19。
 - 存 ch19_r8_023_t18b.sav。Darin 12,2 HP34，Silence? — оружие Silver lance (T17 预测) / Handaxe (T17EP实打)。
+
+
+### R647-652 r8 T97：T18→T20 — 与 Darin 对峙：Oswin Javelin 34→29；Eli Rapier 27→23；EP Darin Silver lance 88% 打 Eli 竟然 MISS → T20
+- T18（Eli已经吃过Vulnerary在13,4）：Oswin 12,4 Javelin → Darin 34→29（预测 hit71%）；EP Darin Handaxe 反击 → T19: 27。Oswin 19。
+- T19：Oswin Javelin → **MISS**（71%）→ 被 Handaxe 反击 19→13；Eli 13,4→12,3（L,U）→ 武器列表默认 **Rapier**（不是Armorslayer!）→ 命中 27→**23**（4 дмг）；EP：**Darin 换 Silver lance（hit88%，24伤）打 Eli → MISS!** → T20。
+- T20：Darin 12,2 HP26；Eli 12,3 HP16；Oswin 12,4 HP13；Legault14,9 23；Hector4,20 4背Lyn4；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4；Merlinus。
+  敌15（新增：(1)0,2 20；(2)0,1 20 等 — 新一批法师/援军；E15 2,1 25；E16 0,3 21；E18 0,2 17；E3 1,2 21；E21 4,5 20；E5 1,9 23…）存 ch19_r8_025_t20.sav。
+- 备注：Eli 的武器只有 Rapier/PureWater/Vulnerary/Halberd（**没有 Armorslayer**，r8 没做过 r7 的换装）；对 Darin 只有 4 伤/次。
