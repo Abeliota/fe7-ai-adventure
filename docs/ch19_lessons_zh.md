@@ -462,3 +462,9 @@
 - T24(022_t24)：读档→Kent Drop→按Up→Eli落10,4（flags0x2）。
 - 想攻击时L循环/光标定位失败(OCR空白)，折腾未打成→回载 022_t24。
 - 待办：T24 Darin25；Eli被背(不能用)或Drop后0x2(不能用)。
+
+### R377-378 r6 T24：Oswin命中6(25→19)；第二手Lowen/Sain都miss死
+- T24（022_t24）：L循环正常→选Oswin: Javelin 命中6→Darin19 ✔（Oswin6存活）。
+- 之后 Lowen(HP2)攻→miss→死；或 Sain(HP7)攻→miss→死。两人都撑不住反击。
+- 回载 022_t24.sav。
+- 待办：T24 Oswin命中后（Darin19）后续出手顺序/人选需再想（Lowen/Sain 都一碰就死）。
