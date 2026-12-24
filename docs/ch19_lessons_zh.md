@@ -382,3 +382,9 @@
 - 随后End→EP：Darin杀Sain(HP1)；Thunder法师杀Lowen(HP7)、再杀Eli→**GAME OVER**，Darin 14→17。
 - 回载 020_t22.sav。
 - 备注：T22可打至Darin14但Eli必须最后出手（HP5被打就死）；需先处理Thunder法师或结束战斗前击杀Darin。
+
+### R352-353 r6 T21提前开打变体（从015重做T19-T20）
+- T19/T20站位同前（Oswin12,5;Lowen13,4;Sain6,15→7,10）→T21。
+- T21（Sain还到不了12,3；改在T21就攻击）：Lowen→13,2 Armorslayer **MISS**→HP7；Oswin→12,4 Javelin **命中6**（34→28）；Legault→11,2 **MISS→阵亡**。
+- 计划原案：T21 Oswin6+Lowen8+Legault3=17（不出Eli）→T22 Sain6+Oswin6+Lowen8+Legault3+Eli5=28杀；但Lowen和Legault都miss，T21计划崩。
+- 回载 020_t22.sav。
