@@ -677,3 +677,11 @@
 - T23：Legault(背Eli)12,4→13,7（R,D,D,D）；Lowen 12,7→13,8（D,R）；End → T24：Darin20；Thunder mages 追到 **12,5 / 12,4**（另 9,3 等）；我方 Eli10@13,7（在Legault上HP5）、Lowen6@13,8、Sain21@5,19、Hector3、Lyn4、Wil1、Merlinus。
 - 已存 ch19_r7_028_t24b.sav。
 - 教训：Thunder 法师（11伤，Eli10血一碰就死）会追；让 Lowen 提前挪走可避免他被 Thunder 打死。
+
+
+### R495-500 r7 T71：T25 反杀 2 个 Thunder 法师（Eli 打残、Lowen 补刀升Lv14），但 EP 中 Lowen 被另一个 Thunder 打死 → T26 Darin26
+- 028_t24b：撤退到 15,8(Legault+Eli) / 15,9(Lowen+Wil) → End→EP：Thunder 杀 Legault（HP5），Eli 掉落在15,8竟存活 → T25：Darin23；我方 Eli10@15,8、Lowen6@15,9(Wil1)、Legault死；敌 mages 追到 13,8/14,7。
+- T25：**Eli 14,8（Forest, AVO+20）Armorslayer → Thunder法师(14,7 HP19)：命中88% → 19→8**；反击51% MISS → Eli活。
+  然后 **Lowen→15,7 补刀（命中94%）→ 杀该法师 → 升 Lv14（HP33, Lck9, Def13）**。
+- End → EP：**另一个 Thunder 法师(13,8) 杀 Lowen（69%）** → T26：Darin26；剩 Eli10@14,8、Sain21@5,19、Hector3(背Lyn4)、Wil1@15,7、Merlinus。已存 ch19_r7_029_t26.sav。
+- 新情报：**Eli Armorslayer 打 Thunder 法师 11 伤（19→8），命中88%；Lowen 补刀能杀（90%+）**。森林地形给 Eli +20 AVO（mages 命中 51%）。
