@@ -822,3 +822,9 @@
 - Eli 7,12→9,9（U,U,U,R,R）→ menu 出现 **Talk** → Talk → 与 Legault（9,8）对话 → **Legault 入伙**（玩家21号 9,8 HP26，道具 031e/6a0b/7a01/7401/4523；敌14号消失）。
 - Legault（9,8）Steel sword → 10,8 敌（22hp，11×2 hit82）→ 击杀（EXP38；被反击 HP26→23）。
 - End → EP：Steel lance 打 Hector（8→4）；→ **T13**：Eli9,9 6；Hector4,20 4(背Lyn4)；Lowen4,21 22；Oswin6,11 34；Sain5,20 21；Kent5,21 7；Wil9,17 4；Legault9,8 23；Merlinus。敌18：Darin34；E2 3,20 19；E7 18,8 25；E26 17,10 25；E18 4,2 17… 存 ch19_r8_015_t13.sav。
+
+
+### R617-622 r8 T92：T13  Sain 杀 E2(3,20 19hp) → End → T14（EP 无战斗）
+- T13：Sain 5,20→3,21（D,L,L）Steel lance 杀 E2(3,20 19hp) → EXP86（升Lv?）。
+- End→EP：无战斗 → T14，站位同 T13 结束：Eli9,9 6；Hector4,20 4(背Lyn4)；Lowen4,21 22；Oswin6,11 34；Sain3,21 21；Kent5,21 7；Wil9,17 4；Legault9,8 23；Merlinus。
+  敌17：(0)12,2 34 Darin；(7)14,9 25；(26)15,9 25；(22)11,3 19；(17)13,3 19；(21)4,5 20；(16)0,3 21；(15)2,1 25；(18)0,2 17；(3)1,2 21；(4)14,19 23；(6)14,20 22；(5)1,9 23… 存 ch19_r8_016_t14.sav。
