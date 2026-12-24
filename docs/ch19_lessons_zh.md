@@ -941,3 +941,9 @@
 - T19 起四条路总结：①Javelin+Rapier→025_t20（4种走法全败）；②Trade Armorslayer→Eli1血→GAME OVER；③Oswin Javelin单打→死；④Rescue→T20g→T21h（Oswin 1，Darin 33）。
 - 回载 ch19_r8_024_t19.sav（T19：Eli16@13,4；Oswin19；Darin27）。
 - 待想：回 T17/T16/T15 或更早，换打法（例如不让 Eli 挨 Handaxe、先清外围、或让 Legault/Lowen 一起上）。
+
+
+### R725-730 r8 T110：024_t19 → T19「什么都不做 End」→ T20i（Oswin19→13，Darin30，援军0,2/0,1 19）→ Oswin Javelin MISS → T20j
+- T19 空过 → EP Darin Handaxe 打 Oswin 19→13；Darin 27→30；新援军 (1)0,2 19、(2)0,1 19 → T20i。
+- T20i：Oswin Javelin（forecast 显示 Darin 是 Handaxe 态）→ **MISS**（71%）→ Darin30 不变；反击未中，Oswin13 无损 → T20j。
+- 剩 Eli（13,4 HP16）未动。存 ch19_r8_037_t20j.sav。
