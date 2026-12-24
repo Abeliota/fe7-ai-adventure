@@ -319,3 +319,13 @@
 - 尝试让Kent先送（12,8→11,2攻击Darin 1伤，被反击23死）来改变RN → Lowen仍然miss。**Kent牺牲无效**。
 - 已回载 ch19_r6_015_t19b.sav（Kent救回，Oswin在11,3攻击预览处）。
 - 待办：找人/换法提高命中或改变RN；或看Eli Rapier的伤害/命中（HP5会被23反击秒）。
+
+### R334-335 r6 T19：Armorslayer连续miss（~6次），尝试均回载
+- 从015_t19b出发：
+  a) 取消Oswin攻击→等→Lowen先手Armorslayer：MISS（31→31；Lowen 24→7）。
+  b) Oswin(6伤→25)→Legault 12,3攻击(预测3伤/命中49%)→MISS并被反杀(HP18→0,EXP89)；→Lowen Armorslayer→MISS。
+  c) 之前：Oswin→Lowen MISS；Oswin→Kent牺牲→Lowen MISS。
+- 每次均回载 ch19_r6_015_t19b.sav。
+- 结论：Armorslayer(命中41%)连续miss，运气/RN固着；需要别的办法。
+- 新信息：Legault打Darin预测伤害**3**（不是1），命中49%；Darin反杀Legault(20伤)；
+- Eli Rapier 从12,3打Darin 需先让 Oswin 离开12,3（Oswin在11,3时可通过12,4→12,3到达）。
