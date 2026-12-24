@@ -863,3 +863,12 @@
 - T20：Darin 12,2 HP26；Eli 12,3 HP16；Oswin 12,4 HP13；Legault14,9 23；Hector4,20 4背Lyn4；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4；Merlinus。
   敌15（新增：(1)0,2 20；(2)0,1 20 等 — 新一批法师/援军；E15 2,1 25；E16 0,3 21；E18 0,2 17；E3 1,2 21；E21 4,5 20；E5 1,9 23…）存 ch19_r8_025_t20.sav。
 - 备注：Eli 的武器只有 Rapier/PureWater/Vulnerary/Halberd（**没有 Armorslayer**，r8 没做过 r7 的换装）；对 Darin 只有 4 伤/次。
+
+
+### R653-658 r8 T98：T20→T22 — 从Oswin Trade Armorslayer给Eli成功；但EP里Eli被Handaxe打到1血、Oswin也只剩1血；Darin回26
+- T20：Eli菜单Trade→Oswin→trade UI Right→Down×2→A→A：**Armorslayer 从 Oswin 转给 Eli**（Eli items 091c790125120e12）。Trade 后仍可选 Attack（未耗行动）。
+  - 但 Eli 拿Armorslayer后 forecast 显示 **Darin 是 Silver lance（24×2，hit96）** → 太危险 → 放弃攻击 → Wait。
+  - Oswin Javelin（Darin Silver lance 不反击）→ **MISS（59%）** → End。
+  - EP：Darin 切 Handaxe 打 Eli（76%）→ **Eli HP16→1** → T21。
+- T21：Oswin Rescue Eli（Eli HP1 上身）→ End → EP：Darin Handaxe 打 Oswin（13→1，Javelin counter...） → T22。
+- **T22：Eli 1 HP（在 Oswin 背上），Oswin 1 HP**；Darin 26；新援军一堆（10,2/9,2 20；6,1/7,1 22；0,2/0,1 20/19…）。Legault14,9 23；Hector4,20 4背Lyn4；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4。存 ch19_r8_027_t22.sav。
