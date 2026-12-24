@@ -1,21 +1,21 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T20:01:19+08:00",
-  "observed_at": "2026-12-24T20:01:19+08:00",
+  "updated_at": "2026-12-24T22:02:53+08:00",
+  "observed_at": "2026-12-24T22:02:53+08:00",
   "mode": "playing",
-  "status_label": "r6 T22 起点（不作弊）：Darin HP14 (Handaxe)；Lowen/Oswin已阵亡；Wil HP1；Eli/Kent/Legault/Wil未行动",
+  "status_label": "r6 T24 起点（不作弊）：Eli被Kent背着；Lowen HP4 Lv14；Oswin6；Sain7；Darin25；Legault阵亡",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 22,
+  "turn": 24,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "T21：Legault→11,2 (Steel sword打Darin miss)；Lowen(13,2) Armorslayer **命中**(19→11，Lowen被反击17死)；Kent→12,3 miss/阵亡；Eli→12,3 Rapier 87% miss→Eli阵亡(GAME OVER)→回载018。改：T21 End（EP Darin(11→14)打Wil(HP1)没死、Thunder法师打Legault 18→9）→T22。T22尝试：Legault miss / Wil→13,3 Steelbow miss(死于反击) / Kent→12,3 无伤(?)→均回载。",
-  "recovery_point": "saves/states/ch19_r6_019_t22.sav",
-  "recovery_point_description": "Ch19 r6 T22 起点（Darin14 HP，Handaxe）：Eli12,7 HP5；Hector4,20 HP3（背Lyn HP4）；Sain9,17 HP21；Kent12,8 HP16；Legault11,2 HP9；Wil13,2 HP1；Merlinus11,21 HP20。Lowen/Oswin已阵亡。敌15只：Darin12,2 HP14 + 远处。",
+  "progress_zh": "T22：杀两Thunder法师(Eli从9,3)→Kent Rescue Eli→EP无损→T23(021)。T23：Sain miss, Oswin miss, Lowen Armorslayer命中12(34→22), Legault miss；不drop Eli直接End→EP：Darin杀Legault；Poison/Thunder打Lowen（升Lv14 HP4存活）；Eli(被背)安全→T24 Darin25。",
+  "recovery_point": "saves/states/ch19_r6_022_t24.sav",
+  "recovery_point_description": "Ch19 r6 T24 起点（Darin25）：Eli9,4 HP5（被Kent背，flags0x21）；Kent9,4 HP16；Lowen11,2 HP4 Lv14（背Wil HP1）；Oswin11,3 HP6；Sain12,3 HP7；Hector4,20；Lyn4,20；Merlinus。Legault已阵亡。",
   "previous_stable_checkpoint": "saves/states/ch19_r2_001_t1.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
@@ -153,12 +153,12 @@
     [
       12,
       2,
-      14
+      25
     ],
     [
-      9,
-      2,
-      19
+      6,
+      1,
+      22
     ],
     [
       14,
@@ -181,21 +181,6 @@
       23
     ],
     [
-      9,
-      1,
-      19
-    ],
-    [
-      6,
-      1,
-      22
-    ],
-    [
-      20,
-      2,
-      22
-    ],
-    [
       7,
       1,
       22
@@ -206,7 +191,22 @@
       19
     ],
     [
+      20,
+      2,
+      22
+    ],
+    [
       0,
+      1,
+      20
+    ],
+    [
+      9,
+      2,
+      20
+    ],
+    [
+      9,
       1,
       19
     ],
@@ -352,7 +352,7 @@
     "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。",
     "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。"
   ],
-  "recovery_point_sha256": "7d315043772b4355ad1da2a457cd5421b4eb1336e19c311ea65de836b4a90881",
+  "recovery_point_sha256": "626ed83d0f6e132b017846eb2f10fff4742a6ab311dda7a011d29bcfe51074d2",
   "enemy_scanned_count": 18,
   "enemy_inferred_remaining": 18,
   "enemy_hud_left_ocr": null,

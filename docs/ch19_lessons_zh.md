@@ -450,3 +450,10 @@
 - Kent→Drop prompt 后按 Up,Up,Left → Eli 落在10,4（上次只按Up也落10,4；похоже drop光标活动范围/起点不是预想）→ 仍会被Poison lance打。
 - 回载021_t23。
 - 想法：round32那次从读档后直接(drop)按Up落到了9,3。可能“读档后直接Drop”才到9,3。
+
+### R373-374 r6 T23（不Drop Eli）→ T24：Darin25，Eli被背存活，Lowen升Lv14
+- 从021_t23：Sain→12,3 miss(HP7)；Oswin→11,3 miss；Lowen→11,2 hit12→Darin22；Legault→13,2 miss；**不Drop Eli**直接End→EP：
+  - Darin杀Legault(18→0)；Poison lance & Thunder 敌人打Lowen（HP5→4）→ **Lowen Lv14升级**（HP33，luck+1...）存活；Eli(被Kent背)安全。
+  - → **T24：Darin 25**。
+- 已存 **ch19_r6_022_t24.sav**：Eli9,4 HP5(被Kent背)；Kent9,4 HP16；**Lowen11,2 HP4**；Oswin11,3 HP6；Sain12,3 HP7；Hector4,20；Lyn4,20；Merlinus。Legault阵亡。
+- （之前round32/33/34的Drop实验都令Eli暴露，被Poison lance杀→GAME OVER）
