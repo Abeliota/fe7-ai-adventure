@@ -691,3 +691,10 @@
 - 029_t26 起：Wil(15,7) Steel bow 打 Thunder 法师13,7（80%命中，14伤）→ 20→6（反击MISS，Wil活）；Eli→13,8 Armorslayer 补刀 → 杀。
 - End → EP：某 Steel lance 敌杀 Wil；Thunder 法师（68%命中10伤）围攻 Eli——Eli 升到 Lv5（HP21）后仍被打死 → GAME OVER（Darin29）。
 - 已回载 028_t24b（T24，Darin20，Legault+Lowen 都还在）。
+
+
+### R506-510 r7 T73：T24b 试“Legault强攻法师12,5 → Lowen补刀” → Legault被反杀、Eli掉落；EP 双Thunder杀 Lowen+Eli → GAME OVER → 回028_t24b
+- 028_t24b：Legault(背Eli)13,7→12,6 攻 Thunder法师(12,5 HP20)：命中80% → 20→7；但被反击65%/9伤 → Legault5→0 死；Eli掉在12,6。
+- 想 Lowen 补刀(12,5 HP7) — но：**12,5 四周 11,5/13,5 是墙，12,6是Eli，12,4是法师** → Lowen 无相邻格可站；也试过 Lowen Rescue Eli（Aid不够，菜单无Rescue）→ 失败。
+- Lowen只好 Wait(12,7) → End → EP：Thunder 70%打 Lowen(10伤)→Lowen死；Thunder 71%打 Eli(11伤)→ Eli死 → GAME OVER → 回 028_t24b。
+- 观察：拥挤地形+法师群让“补刀/救援”都难；也许该考虑回更早节点或重开一章。
