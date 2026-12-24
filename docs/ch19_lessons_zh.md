@@ -669,3 +669,11 @@
 - T23(026)：Legault(背Eli) 12,4→12,7（D×3）Wait；Wil 10,3→12,6（D,R,R,D,D）Wait；End。
 - EP：**Thunder 法师杀 Wil**（“That's it. I'm finished...”）→ T24：Darin20(17+3)；我方 Eli10@12,7（背在Legault上）, Legault5, Sain21@5,19, Hector3+Lyn4@4,20, Merlinus；敌 mage 到12,4 / 12,3（Thunder），步步紧逼。已存 ch19_r7_027_t24.sav。
 - 现状：Darin20；我方几乎只剩 Eli(Lv4,10HP) + Sain + Hector/Lyn，且被 Thunder 法师群围。需要另想（可能回 024_t20d 或更早）。
+
+
+### R489-494 r7 T70：把 T22 的 Lowen 提前挪到 12,7 → Thunder 法师没杀到他（Lowen/Wil 保住）→ T23 再退 → T24b
+- 重载 025_t21：T21 同前（Oswin Jav →18；Eli→12,5；End→EP Oswin死）→T22（Darin21，mages 在 5,2/5,1/4,5 一线）。
+- T22：Eli→12,3 命中73%→Darin14；Legault→12,4 Rescue Eli；**Lowen 10,3→12,7（D,R,R,D,D,D）提前躲**；End → EP：只有 Darin 打 Legault（16→5）——**Lowen 没死**（Thunder 没够到他）→ T23：Darin17，Lowen6@12,7(背Wil1) 都在！
+- T23：Legault(背Eli)12,4→13,7（R,D,D,D）；Lowen 12,7→13,8（D,R）；End → T24：Darin20；Thunder mages 追到 **12,5 / 12,4**（另 9,3 等）；我方 Eli10@13,7（在Legault上HP5）、Lowen6@13,8、Sain21@5,19、Hector3、Lyn4、Wil1、Merlinus。
+- 已存 ch19_r7_028_t24b.sav。
+- 教训：Thunder 法师（11伤，Eli10血一碰就死）会追；让 Lowen 提前挪走可避免他被 Thunder 打死。
