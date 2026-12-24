@@ -300,3 +300,8 @@
 - T17：Oswin 12,7→12,3（12,6→12,5→12,4→12,3，mov4），显示可攻击目标选择（forecast可按左右/上下切换目标）→选“Luna”→Javelin 21伤杀E17(13,4 HP19)。
 - T17 EP：Darin Silver lance打Oswin（30→18），Oswin反击6（Darin 34→28）；E22打Legault（HP18不变，EXP89）；E22移动到12,4。
 - T18起点：Oswin12,3 HP18；Legault12,6 HP18；Lowen11,7 HP24；E22 12,4 HP19；Darin 12,2 HP28；红14。
+
+### R327-329 r6 T18→T19：杀E22（最后法师），Darin HP31
+- T18：Oswin 12,3→Attack→forecast的“Flux”目标=E22(12,4)→Javelin 22伤杀E22。Lowen→12,4；Eli→12,7；Kent→12,8。
+- EP：Darin Silver lance打Oswin 18→6；Darin HP28→31（王座回复）。→T19红13。
+- T19：只剩Darin(12,2 HP31) + 远处杂兵。Oswin HP6、Eli HP5、Lowen24、Legault18、Kent16、Sain21。Oswin包里有 Armorslayer18。
