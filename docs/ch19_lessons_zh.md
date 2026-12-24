@@ -1042,3 +1042,9 @@
 - T18b（054）：Legault 12,4→12,3 → forecast「…79…Handaxe」→ **MISS**（EXP72）；Oswin 12,5→12,4 → Javelin → **34→29**（命中）；Lowen 11,7→13,2（R,U,U,U,U,R,U：BFS修好代价后）→ Iron sword → **0×2 伤**（EXP85）。
 - T18c：Eli12,7 16（未动）；Oswin12,4 34；Legault12,3 7；Lowen13,2 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin29。存 ch19_r8_055_t18c.sav。
 - 发现：**Lowen 对 Darin 伤害为 0**（0×2），别让他上。
+
+
+### R821-826 r8 T127：T18c Eli 够不到 Darin（12,3 被 Legault 占）只能 End → EP Silver lance 71% 杀 Legault → T19（Darin32）
+- T18c BFS：Eli 12,7 的 5 步内到不了 Darin 的任何邻格（12,3 被 Legault 占；11,2/13,2/12,1 走不到）→ Eli 只能 Wait，End。
+- EP：Darin Silver lance 71%/20伤 → Legault 7→0 阵亡；Lowen 被 Flux 打（HP22 未变？EXP86）→ T19（Darin 32）。
+- T19：Eli12,7 16；Oswin12,4 34；Lowen13,2 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin32；E22 11,2 19。存 ch19_r8_056_t19.sav。
