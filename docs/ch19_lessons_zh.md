@@ -740,3 +740,11 @@
 - 载入 ch19_r2_001_t1.sav（T1 全满血：Eli 19/19 Lv2, Hector 26/26 Lv8, Lyn 26/26 Lv15, Lowen 31/31 Lv12, Oswin 38/38 Lv19, Sain 24/24 Lv9, Kent 23/23 Lv7, Wil 25/25 Lv7, Merlinus 20/20）。
 - T1 第一手：Lyn 8,17→6,16（L,L,U）Mani Katti 打 E14(6,15 HP23) → 击杀；Lyn 被 Iron lance 反击 HP26→13（EXP36）。
 - 存档 ch19_r8_001_t1.sav（T1 进行中）。
+
+
+### R545-550 r8 T1→T3：重开正式开跑；学会 trade UI 的“交换”操作（Down→A 选中会给对方）
+- T1：Lyn 6,16 杀E14（HP→13）；Eli→6,18；Lowen→9,19 与 Sain 交易得 Iron sword（Trade：Sam… 流程=Trade→Sain→trade UI：Down→Iron sword→A→A）；Sain→8,18。
+  - 试了 T1 把 Kent 的 Javelin 给 Oswin **没成功**（trade UI 乱按只把物品顺序换）。最后放弃，直接 End。
+- T2：**trade UI 经验**：在“Kent | Oswin”界面，直接 **Down→A** 就会把选中的物品和对面交换（Javelin↔Pure water，Oswin 得 Javelin，Kent 得 Pure water）。
+- T2 动作：Lyn 6,16→6,13 Mani Katti 杀 E13（HP→4）；Hector 6,17→6,14 Rescue Lyn；Oswin 7,18→6,16；End→T3。
+- r8 T3 起点：Eli6,18 HP19；Hector6,14 HP20(背Lyn4)；Lowen9,19 HP31；Oswin6,16 HP38；Sain8,18 HP21；Kent7,19 HP23；Wil8,19 HP25；Merlinus。已存 ch19_r8_002_t3.sav。
