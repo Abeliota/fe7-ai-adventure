@@ -305,3 +305,9 @@
 - T18：Oswin 12,3→Attack→forecast的“Flux”目标=E22(12,4)→Javelin 22伤杀E22。Lowen→12,4；Eli→12,7；Kent→12,8。
 - EP：Darin Silver lance打Oswin 18→6；Darin HP28→31（王座回复）。→T19红13。
 - T19：只剩Darin(12,2 HP31) + 远处杂兵。Oswin HP6、Eli HP5、Lowen24、Legault18、Kent16、Sain21。Oswin包里有 Armorslayer18。
+
+### R330 r6 T19 尝试：Armorslayer 打 Darin（未命中→回载）
+- T19 操作：Oswin(12,3)选Trade给Lowen→把 **Armorslayer** 交给Lowen（Lowen仍可行动）；Lowen 12,4→13,2 (R,U,U) → Attack → 选Armorslayer。
+- 预测：Lowen | 31 | 24 | **17** | 00 | 91 | **41** | Crit0 | Darin | Silver lance → 即我方伤害17、命中41%；Darin命中91、反击17伤。
+- 实际：Lowen攻击**未命中**（41%）；Darin反击17 → Lowen 24→7。Darin HP仍31（王座每回合回血：28→31）。
+- 结果：若留Lowen在13,2，EP会被Darin打死（HP7）。已**回载 ch19_r6_014_t19.sav**（Armorslayer回到Oswin处）。结论：Armorslayer对Darin有效（预测17伤），但命中仅41%；需要考虑：先消耗/改RN 或 由更高命中的剑士（Legault skl11）使用；或先处理被打问题（保Lowen）。
