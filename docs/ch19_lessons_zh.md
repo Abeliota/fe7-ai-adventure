@@ -468,3 +468,13 @@
 - 之后 Lowen(HP2)攻→miss→死；或 Sain(HP7)攻→miss→死。两人都撑不住反击。
 - 回载 022_t24.sav。
 - 待办：T24 Oswin命中后（Darin19）后续出手顺序/人选需再想（Lowen/Sain 都一碰就死）。
+
+### R379-380 r6 T24：**顺序 Lowen→Oswin→Sain 三连命中**，Darin 25→17→11→5！但Drop Eli→EP又死(GAME OVER)
+- T24（022_t24）：
+  - **Lowen先攻** Armorslayer 命中8 → 25→17（Lowen HP2→死）
+  - **Oswin** Javelin 命中6 → 17→11（HP6活）
+  - **Sain** Steel lance 命中6 → 11→5（HP7→死）
+  → **Darin只剩5！**
+  - Kent Drop Eli→10,4（flags0x2）；End→EP：Darin(5→8) Handaxe杀Wil；Poison lance打Kent(16→10)；**Thunder法师打Eli(10,4)→Eli阵亡→GAME OVER**。
+- 回载022_t24。
+- 关键：这个顺序能一口气打到5！下一步要想办法让Eli活到T25（Drop地点/或走别的路）。
