@@ -772,3 +772,9 @@
 ### R569-574 r8 T7 重做：Wil 先撤到 8,21 → EP Longbow 改打 Kent（23→17）→ T8b（Wil 救回）
 - 重载 006_t7：T7 同前（Oswin杀6,14；Sain→5,20 打4,20→3；Lyn→4,21 杀之）；**Wil 8,17→8,21（D×4）撤退**；End。
 - EP：Longbow 打 Kent（59%）HP23→17；Wil 安然无恙 → **T8b**：Eli6,18 19；Hector5,17 20；Lyn4,21 4；Lowen5,15 22；Oswin6,16 38；Sain5,20 21；Kent6,15 17；Wil8,21 4；Merlinus。已存 ch19_r8_008_t8b.sav。
+
+
+### R575-580 r8 T8b→T9：Wil 射杀 E2(9,15)；Oswin→6,13 Javelin 杀 E9(4,13)；EP 盗贼偷走 Bluegem+Guiding ring
+- T8b：Wil 8,21→9,17（U,U,R,U,U）Ironbow 杀 E2(9,15 HP4，EXP26)；Oswin 6,16→6,13（U×3）Javelin 杀 E9(4,13 HP19)。
+- End → EP：盗贼偷走 Bluegem、Guiding ring → T9。
+- r8 T9：Eli6,18 19；Hector5,17 20；Lyn4,21 4；Lowen5,15 22；Oswin6,13 38；Sain5,20 21；Kent6,15 17；Wil9,17 4；Merlinus。敌24（新面孔：2 0,21 19；9 1,20 18 — 飞马？；E14 0,9 26；E18 21,9 17；E26 17,11 25…）。存 ch19_r8_009_t9.sav。
