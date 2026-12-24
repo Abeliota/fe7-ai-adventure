@@ -663,3 +663,9 @@
 - T23：Legault Drop Eli → (Up方向) Eli 落 11,4（drop 后已 acted）；End → EP：Thunder 法师杀 Wil、再打 Eli 11伤 → **Eli 死 → GAME OVER**。已存 ch19_r7_026_t23.sav。
 - 关键经验：**Darin 拿 Silver lance 时（1射程），我方用 Javelin 在2格打 → 他不能反击**（Oswin Javelin 59%命中可白嫖5伤）；Handaxe 时返击 14×2@50。
 - 目前最好推进：Darin 14~17 血；我方还剩 Eli(Lv4,10) / Sain21 / Hector3+Lyn4 / Wil1 / Merlinus / Legault5。
+
+
+### R485-488 r7 T69：T23 撤退 → Thunder 法师杀 Wil → T24 Darin20（mages 围到12,4/12,3）
+- T23(026)：Legault(背Eli) 12,4→12,7（D×3）Wait；Wil 10,3→12,6（D,R,R,D,D）Wait；End。
+- EP：**Thunder 法师杀 Wil**（“That's it. I'm finished...”）→ T24：Darin20(17+3)；我方 Eli10@12,7（背在Legault上）, Legault5, Sain21@5,19, Hector3+Lyn4@4,20, Merlinus；敌 mage 到12,4 / 12,3（Thunder），步步紧逼。已存 ch19_r7_027_t24.sav。
+- 现状：Darin20；我方几乎只剩 Eli(Lv4,10HP) + Sain + Hector/Lyn，且被 Thunder 法师群围。需要另想（可能回 024_t20d 或更早）。
