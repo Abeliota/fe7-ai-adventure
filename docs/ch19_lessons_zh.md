@@ -910,3 +910,10 @@
 - T18e：Oswin 12,5→12,4 → Javelin 打 Darin（银枪不反击）→ 34→**28**（命中）；End → EP Darin Handaxe → Oswin 25→**13** → **T19e**。
 - T19e：Oswin12,4 HP13 背 Eli6；Darin31；其余不变。
 - 对比：这样打比 024_t19（Eli16/Oswin19/Darin27）更差 → 此路不太行。
+
+
+### R695-700 r8 T105：回 024_t19，Eli 先 Trade 拿 Armorslayer 再打：27→21（升级 Lv5, HP21）但被反击 16→1 → T19f
+- 024_t19：Eli 13,4→12,3（L,U）→ menu → **Trade（Down×2）→ Oswin → tradeUI: Right→Down×2→A→A** 拿 Armorslayer（Eli items 091d790125120e12）。
+- 回菜单 → Attack → **Armorslayer** → forecast「Eliwood | 27 | 16 | 152 | Mt | 51 | … | Darin | Handaxe」→ 确认。
+- 结果：**Darin 27→21**（6 伤？）、**Eli 升级 Lv4→5（HP21）**；被 Handaxe 反击 → **Eli HP16→1**。
+- T19f：Eli12,3 HP1（Lv5）持Armorslayer；Oswin12,4 HP19；Darin21；其余同024。存 ch19_r8_033_t19f.sav。
