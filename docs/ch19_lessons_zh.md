@@ -1036,3 +1036,9 @@
 - End→EP：Legault 挨 Handaxe(26%)+Flux → 18→7 → **T18b**。
 - T18b：Oswin12,5 34；Eli12,7 16；Lowen11,7 22；Legault12,4 7；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin34；E22 11,3 19；E17剩13,3 19?（清单里未见13,3=已死）；敌13只。存 ch19_r8_054_t18b.sav。
 - ★这是比之前更好的阵形：Oswin(34)、Lowen(22)、Eli(16)、Legault(7) 全在 Darin 身边。
+
+
+### R815-820 r8 T126：T18b 围攻：Legault MISS；Oswin Javelin 34→29；Lowen→13,2 打 Darin 0 伤（0×2）
+- T18b（054）：Legault 12,4→12,3 → forecast「…79…Handaxe」→ **MISS**（EXP72）；Oswin 12,5→12,4 → Javelin → **34→29**（命中）；Lowen 11,7→13,2（R,U,U,U,U,R,U：BFS修好代价后）→ Iron sword → **0×2 伤**（EXP85）。
+- T18c：Eli12,7 16（未动）；Oswin12,4 34；Legault12,3 7；Lowen13,2 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin29。存 ch19_r8_055_t18c.sav。
+- 发现：**Lowen 对 Darin 伤害为 0**（0×2），别让他上。
