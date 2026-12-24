@@ -1011,3 +1011,9 @@
 - T23：只让 Oswin(12,4) Javelin → **MISS**，被 Handaxe 反击 18→12；Eli 停在11,7没动。
 - End→EP：Handaxe 打 Oswin 12→6（活）；Poison lance 等 → **T24**。
 - T24：Eli11,7 16；Oswin12,4 **6**；Lowen7,10 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin32。敌21（新增 10,2/9,2 19/20、11,3 22、6,1/7,1 21/22…）。存 ch19_r8_051_t24.sav。
+
+
+### R791-796 r8 T121：T24 让 Oswin 撤到12,6 → EP 被 Steel lance(53%)+Thunder 打死（Javelin也断了）→ T25 Oswin阵亡 → 回 049_t23
+- T24：Oswin 12,4→12,6 撤退（Eli 仍11,7）。
+- EP：Steel lance(53%)+Thunder 连击→ **Oswin 6→0 阵亡**，Javelin broke → T25：Oswin、Legault 死；Eli16@11,7；Darin34。
+- 此线崩 → 回载 049_t23（T23起点：Darin29；Eli16@11,7；Oswin18@12,4）。
