@@ -1,21 +1,21 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T17:52:18+08:00",
-  "observed_at": "2026-12-24T17:52:18+08:00",
+  "updated_at": "2026-12-24T17:59:37+08:00",
+  "observed_at": "2026-12-24T17:59:37+08:00",
   "mode": "playing",
-  "status_label": "r6 T12 起点（不作弊）：T11杀E12,E19；Hector HP3(背Lyn HP4)；红21",
+  "status_label": "r6 T13 起点（不作弊）：T12用Eli说得Legault（加入！P21 9,8 HP26）；杀E7；红19；Eli HP5",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 12,
+  "turn": 13,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "T11：Oswin Javelin杀E12(7,11 HP14)；Sain(5,19) Steel lance杀E19飞马(5,20)→升Lv10 HP25。EP：E7(Steel lance)打Hector HP7→3；E23(Slim lance)无伤。→T12 红21。",
-  "recovery_point": "saves/states/ch19_r6_009_t12.sav",
-  "recovery_point_description": "Ch19 r6 T12 起点（红21）：Eli7,12 HP10；Hector4,20 HP3（背Lyn HP4）；Lowen6,10 HP24（背Wil HP1）；Oswin6,11 HP30；Sain5,19 HP21 Lv10；Kent6,13 HP16；Merlinus11,21 HP20。敌：E7 5,20 HP18、E23 3,20 HP18；E14 9,8 HP26；E9 10,8；E10 10,2；E13 17,14；E6 18,13；等。",
+  "progress_zh": "T12：Sain Steel lance杀E7(5,20)；Eli→9,9 对E14用Talk → 对话 → **Legault加入**（P21, 9,8, HP26, EXP0）；EP：E9(10,8)攻Eli（Rapier反击，Eli 10→5，E9 22→15）；飞马E23 Slim lance对Hector 0伤。→T13 红19。",
+  "recovery_point": "saves/states/ch19_r6_010_t13.sav",
+  "recovery_point_description": "Ch19 r6 T13 起点（红19）：Eli9,9 HP5；Hector4,20 HP3（背Lyn HP4）；Lowen6,10 HP24（背Wil HP1）；Oswin6,11 HP30；Sain5,19 HP21；Kent6,13 HP16；**Legault 9,8 HP26**（新加入）；Merlinus11,21 HP20。敌：E9 10,9 HP15；E23 5,20 HP18；E6 18,8 HP24；E13 17,10 HP25；E10 4,2 HP17；E2/E4 14,20/14,19；E24/E25 等。",
   "previous_stable_checkpoint": "saves/states/ch19_r2_001_t1.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
@@ -147,7 +147,7 @@
       "status": ""
     }
   ],
-  "enemies_remaining": 21,
+  "enemies_remaining": 19,
   "enemy_boss": "E0 12,2 HP34 Darin（General，不移动）；Cameron已击破",
   "enemy_positions": [
     [
@@ -177,13 +177,8 @@
     ],
     [
       18,
-      13,
+      8,
       24
-    ],
-    [
-      5,
-      20,
-      18
     ],
     [
       20,
@@ -192,23 +187,18 @@
     ],
     [
       10,
-      8,
-      22
+      9,
+      15
     ],
     [
-      10,
+      4,
       2,
       17
     ],
     [
       17,
-      14,
+      10,
       25
-    ],
-    [
-      9,
-      8,
-      26
     ],
     [
       2,
@@ -241,7 +231,7 @@
       19
     ],
     [
-      3,
+      5,
       20,
       18
     ],
@@ -367,9 +357,9 @@
     "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。",
     "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。"
   ],
-  "recovery_point_sha256": "c77169aad16f1f04485d8b406aa8aee4854c9b4aef1755bb63478941ee9f0318",
-  "enemy_scanned_count": 21,
-  "enemy_inferred_remaining": 21,
+  "recovery_point_sha256": "862dd197d94b1614c25abff269f23b12e3d42a05cd32b13f10bcfa0870801851",
+  "enemy_scanned_count": 19,
+  "enemy_inferred_remaining": 19,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "第19章通关（Ch20准备画面：目标Defeat Oleg）。",
   "recovery_timeline_id": "ch19-restart-04",
@@ -455,6 +445,7 @@
     "R309-311 r6 T5→T8：T5杀E4(掉Door Key于Lowen)+E23；T6杀E19/E10，打残E18、E7；T7 杀E18( Kent升Lv8？)与E7(Oswin)；Lowen Rescue Wil(HP1)保护。T7 EP无战斗。T8：红22。",
     "R312-313 r6 T8-T10：T8保守站位（Kent留6,13）→EP无战斗。T9 Hector→4,20 Rescue Lyn（避左下刷的两只飞马E7/E18），Oswin→6,11引Cameron。EP：Cameron打Oswin（38→34），飞马打Hector（20→16）；又刷2只飞马→T10红26。Lyn被Hector背着(HP4)；Wil被Lowen背着(HP1)。",
     "R314-315 r6 T10→T11：T10用Sain杀E18、Lowen杀E11、Oswin+Eli(Rapier骑克13)杀Cameron(7,11)。注意：Cameron会优先Halberd杀骑兵(Kent)；E1(7,11)就是Cameron(HP31→19)；E14(1,8)是另一个Lv12。EP：E12 Ironlance打Eli(19→10)，飞马打Hector(16→7)。T11红23。",
-    "R316-317 r6 T11→T12：T11 Oswin杀E12；Sain杀E19飞马(升Lv10)。EP：E7(Steel lance 4伤)打Hector 7→3；E23(Slim lance)无伤→存活。T12红21（E7 5,20;E23 3,20;E14 9,8 HP26;E9 10,8;E10 10,2;E13 17,14;E6 18,13）。"
+    "R316-317 r6 T11→T12：T11 Oswin杀E12；Sain杀E19飞马(升Lv10)。EP：E7(Steel lance 4伤)打Hector 7→3；E23(Slim lance)无伤→存活。T12红21（E7 5,20;E23 3,20;E14 9,8 HP26;E9 10,8;E10 10,2;E13 17,14;E6 18,13）。",
+    "★R318 r6 T12：E14(9,8)其实是 **Legault**！Eli站9,9出现Talk选项→对话后Legault加入（P21，9,8 HP26）；同时Sain杀E7。EP：E9攻Eli(Rapier反击，Eli 10→5)；E23 Slim lance对Hector0伤；→T13红19。"
   ]
 }

@@ -281,3 +281,8 @@
 - T11：Oswin Javelin杀E12(7,11 HP14)；Sain(5,19) Steel lance杀E19飞马(5,20)（升Lv10 HP25）。
 - EP：E7(Steel lance,对Hector 4伤) HP7→3；E23(Slim lance)对Hector 0伤 → 存活！→T12红21。
 - T12起点：Eli HP10、Hector HP3(背Lyn HP4)、Lowen HP24(背Wil HP1)、Oswin HP30、Sain HP21 Lv10、Kent HP16。敌21：E7 5,20、E23 3,20、E14 9,8 HP26、E9 10,8、E10 10,2、E13 17,14、E6 18,13 等。
+
+### R318 r6 T12：招募 Legault！
+- 发现 E14(9,8) 就是 **Legault**（鲁伽）；Eli 走到9,9后菜单出现 **Talk** → 选Talk对话 → Legault加入：玩家P21、位置(9,8)、HP26、EXP0、道具同原E14(031e,6a0b,7a01,7401,4523)。敌人E14消失。
+- 同回合 Sain Steel lance 杀 E7(5,20)。
+- EP：E9(10,8)攻Eli（Rapier反击，Eli HP10→5；E9 HP22→15）；飞马E23 Slim lance 打 Hector 0伤。→T13红19。
