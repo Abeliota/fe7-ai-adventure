@@ -834,3 +834,11 @@
 - T14：Legault 9,8→13,9（R×4,D）→ 预测 14×2 必中(100) → 杀 E7(14,9 HP25)，自己 HP23 无损。
 - 其余未动（Eli9,9 6；Hector4,20 4背Lyn；Lowen4,21；Oswin6,11；Sain3,21；Kent5,21；Wil9,17）。
 - 敌 باقی：Darin34；E26 15,9 25（逼近Legault）；E22 11,3 19；E17 13,3 19；E21 4,5 20… 存 ch19_r8_017_t14b.sav。
+
+
+### R629-634 r8 T94：T14 — Oswin 走到 8,9 并 Rescue Eli（Eli 上身安全）；EP Legault 挨 Handaxe 未倒 → T15
+- 教训/技巧：A选中后方向键“点不动”时 → **B取消 → A再选 → 再走** 就正常了（Oswin: 6,11→7,11→8,9）。
+- T14：Oswin 8,9 → menu Rescue → 选 Eli → **Eli 被背起（0x21）**，Oswin 0x12 在 8,9。
+- End→EP：E26(14,8 25) 用 Handaxe 打 Legault（17%命中…）→ Legault HP23（EXP81，未伤）→ **T15**。
+- r8 T15：Oswin8,9 34(背Eli6)；Legault13,9 23；Hector4,20 4(背Lyn4)；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4；Merlinus。
+  敌16：Darin34；E26 14,8 25；E22 11,3 19；E17 13,3 19；E21 4,5 20；E16 0,3 21；E15 2,1 25；E18 0,2 17；E3 1,2 21；E4 14,19 23；E6 14,20 22；E5 1,9 23… 存 ch19_r8_018_t15.sav。
