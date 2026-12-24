@@ -1005,3 +1005,9 @@
 - T23：Eli 11,7→12,3（U×4,R）Rapier → **29→25**（HP16 无损）；Oswin Javelin → **MISS**（71%）。
 - End→EP：**Darin Silver lance 86%/24伤 → Eli 16→0 → GAME OVER**（Darin 28）。
 - 已回载 049_t23（T23 起点）。教训：Eli 站到 Darin 身边（12,3）后，若当回合没打死他，EP 几乎必被 Silver lance 收掉。
+
+
+### R785-790 r8 T120：T23 让 Oswin 先手 Javelin（MISS→反击18→12）；Eli 不动 → EP Oswin 12→6 存活 → T24（Darin32）
+- T23：只让 Oswin(12,4) Javelin → **MISS**，被 Handaxe 反击 18→12；Eli 停在11,7没动。
+- End→EP：Handaxe 打 Oswin 12→6（活）；Poison lance 等 → **T24**。
+- T24：Eli11,7 16；Oswin12,4 **6**；Lowen7,10 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin32。敌21（新增 10,2/9,2 19/20、11,3 22、6,1/7,1 21/22…）。存 ch19_r8_051_t24.sav。
