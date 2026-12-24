@@ -493,3 +493,8 @@
 - End→EP：Steel lance敌人打Eli（HP5，13伤）→ **Eli阵亡→GAME OVER**。
 - 回载 023_t25.sav。
 - 关键：**已经可以杀Darin！** 剩下问题：杀完后如何撑过EP/立刻Seize。
+
+### R385 r6 T25 敌人分析（Darin死后的威胁）
+- T25周围敌人：**#1 (8,2) HP22 [8,4,1,11] Steel lance**（对Eli13伤）；#6 (9,3) HP17 [7,4,1,10] 1827（对Eli~12）；#10 (10,3) HP20 法师(Thunder)；#11 (9,2) HP19 法师；#7(5,2)、#9(5,1) 法师...
+- 上轮EP杀Eli的是Steel lance — 大概率 #1(8,2) or #6(9,3)。
+- T25可试方向：先处理#1/#6/法师，再考虑杀Darin；或杀Darin后立刻撤离Eli（Rescue不可行，因Eli已行动）。
