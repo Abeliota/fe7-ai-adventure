@@ -981,3 +981,9 @@
 - T18：Legault 12,4→12,3 打 Darin（Handaxe 态）→ **MISS**（EXP72）；End→EP：Darin **Silver lance 71%/20伤 → Legault 7→0 阵亡**；Oswin 34→30（Flux 91%）。
 - T19：Eli9,9 16；Oswin10,7 30；Lowen7,10 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault 死；Darin34。敌13（E22 11,3 也消失了）。存 ch19_r8_044_t19.sav。
 - 评：集结线在 T17-T18 又损失了 Legault（14×2 主力输出）。
+
+
+### R761-766 r8 T116：改打 E22 保住 Legault —— T18 Legault→11,4 杀 E22；T19b 打 Darin MISS；EP 他 7血存活 → T20
+- 回 043_t18（T18：Legault 12,4 HP7）：Legault→11,4（Left）→ Steel sword 13×2 杀 E22(11,3 19hp)。End→EP 无战斗 → T19b（同局面，回合+1）。
+- T19b：Legault→12,3（Right,Up）打 Darin → forecast「7 | 0x2 | 79」→ **MISS**（EXP12）。End→EP：Darin Silver lance 70% → 多次 MISS → **Legault HP7 存活** → T20。
+- T20：Eli9,9 16；Oswin10,7 34；Legault12,3 7；Lowen7,10 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin34；新援军 0,2 19、0,1 19。存 ch19_r8_046_t20.sav。
