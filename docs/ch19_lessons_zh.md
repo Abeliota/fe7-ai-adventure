@@ -1091,3 +1091,9 @@
   - Darin Handaxe 打 Oswin；Thunder×? → Oswin 28→7；Flux → Oswin 7→7?；Javelin broke；Oswin 反击 → Darin 26→24。
   - Lowen/Eli 12,7 未被攻击（保住）。
 - T23b：Lowen12,7 4 背 Eli1；Oswin12,4 7；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin24；敌22。存 ch19_r8_062_t23b.sav。
+
+
+### R869-874 r8 T137：T23b Oswin 走到12,3仍无 Attack —— 原因：Javelin断了，剩的 Thunder(无法用)/Armorslayer(剑,枪兵用不了) → 无可用武器 → 回 060_t22
+- T23b：Oswin 12,4→12,3（adj Darin）菜单只有 ['Item','Wait']。
+- 读物品栏：Oswin 已无可用武器（Javelin broke；Thunder 是魔法书不能用；Armorslayer 是剑，枪系 Oswin 不能用）。
+- → 此分支断了，回载 060_t22（T22：Lowen13,3 4背Eli1；Oswin12,4 28；Darin26）。
