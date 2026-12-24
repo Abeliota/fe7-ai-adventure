@@ -585,3 +585,14 @@
 - 但之后：**画面 OCR 全空白（map 状态），Lowen flags 0x51；按 A/B/方向/L 都没恢复**（帧数仍在走，游戏没卡死）。没找到原因。
 - 已 reload ch19_r7_009_t8.sav（T8 起点）→ 当前 live = T8 起点。
 - 下次可试： Wil 射完 E7后，不用 Lowen Rescue，而让 Lowen 直接去打 E7（看 Lowen 从5,15 能否到 E7 相邻格）；或试别的办法腾出 4,15 给 Oswin。
+
+
+### R432-437 r7 T19 磨血尝试全部失败（均 GAME OVER）→ 回载 018_t19b
+- 重要度完：T18 End→"T19读"是 EP 中途（Wil还HP1）；之后 Darin 用 Handaxe 打 Wil(HP1)→死（"That's it. I'm finished..."）→ 继续按A后才是真正 T19。已另存 **ch19_r7_018_t19b.sav**（T19，Lowen/Wil已死）。
+- T19b 起点：Eli12,3 HP10(Armorslayer)；Oswin12,4 HP24；Kent11,2 HP16；Legault13,7 HP16；Sain5,19 HP21；Hector4,20 HP3(背Lyn)；Merlinus。Darin12,2 HP30。
+- 尝试1：Eli Armorslayer 先攻 → MISS(43%) → 被 Silver lance 23 反杀 → GAME OVER
+- 尝试2：Eli 先退12,5；Legault→12,3 攻 → MISS(49%) → 被打死 → GAME OVER
+- 尝试3：Oswin Javelin 先攻 → MISS；Eli Armorslayer → MISS → 死 → GAME OVER
+- 尝试4：Kent Steel sword(0伤)先攻 → 被反杀(HP16→0) → GAME OVER
+- 已回载 018_t19b。
+- 观察：Darin 反击极痛（Silver lance 23/89%、Handaxe 14）；命中率不高（43-50%）→ 需要找能连中的顺序或改变战术。
