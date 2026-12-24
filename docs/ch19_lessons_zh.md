@@ -1144,3 +1144,10 @@
 - EP：Darin Silver lance 87%/23伤 → **Eli 16→0 → GAME OVER**（Darin24）。
 - 回载 069_t22（T22 起点：Darin25；Oswin22@13,3；Eli16@12,7）。
 - 注：这轮「Oswin 打 + Eli 打」后 EP 还是 Silver lance 打 Eli。要过关需要：Eli 在 EP 前离开 Darin 邻格（但打过就走不了），或当回合直接打死 Darin。
+
+
+### R923-928 r8 T150：T22 只 Oswin Javelin（MISS 22→16），Eli 不上 → EP Thunder 打 Eli 16→6、Oswin 16→5 → T23（Darin28）
+- T22：Oswin Javelin → MISS（Handaxe）→ 22→16；Eli 留在12,7（没打）；Lowen/Kent/Sain/Wil Wait → End（Hector 0x10 仍带Lyn，最后 End 还是发生了）。
+- EP：Thunder 打 Eli（16→6）、Thunder 打 Oswin（16→5）→ T23。
+- T23：Eli12,7 6；Oswin13,3 5；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin28；新敌12,5 19、4,0 22、3,0 21… 存 ch19_r8_070_t23.sav。
+- 评：Eli 不上 → EP 就被 Thunder 打；Oswin 也只剩5。这轮走「纯磨血」更糟。
