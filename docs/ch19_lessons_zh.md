@@ -1062,3 +1062,8 @@
 - End→EP：Darin Silver lance(92%) → Lowen 13,2 17伤…→阵亡；Flux 90% → 也打 Lowen；→ T20：Lowen、Legault 已死；Oswin34@12,4；Eli16@12,7；Darin29；E22 12,3 19。
 - 回载 056_t19（T19：Darin32，Oswin34@12,4，Eli16@12,7，Lowen22@13,2）。
 - 观察：Lowen(22HP) 在 13,2 会被 Silver lance 17×? 打；下次得让 Lowen 躲（或干脆别站那个位）。
+
+
+### R839-844 r8 T130：T19 Oswin Javelin 32→26；Lowen 撤到 13,3 → EP Handaxe+Flux 打 Lowen 22→13 → T20b（Darin29）
+- T19：Oswin Javelin 命中 32→26；Lowen 13,2→13,3（Down）撤；End→EP：Darin Handaxe 打 Lowen（22→13）+ Flux（53%/90%）→ T20b。
+- T20b：Eli12,7 16；Oswin12,4 34；Lowen13,3 13；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin29；E22 14,2 19；新援军 0,2 19、0,1 19。存 ch19_r8_058_t20b.sav。
