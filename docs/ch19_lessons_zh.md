@@ -518,3 +518,52 @@
 - **T26状态：Darin已死；Eli11,3 HP5 自由可动；Oswin阵亡；Hector4,20(背Lyn)、Merlinus。**
   **但一个 Thunder 法师 #10 占了王座 12,2（HP20）！** 旁边 #1 11,2 HP10、#6 11,4 HP17、#7 9,3 HP19、#11 10,2 HP19。
 - 已存 **ch19_r6_024_t26.sav**。
+
+
+---
+
+# R391（2026-12-24 深夜）用户指示：r6 已死，总结经验 → r7 重打（从 ch19_r2_001_t1 起）
+
+## 一、r6 战绩回顾（restart-06）
+- 从 `ch19_r2_001_t1.sav`（T1）重打，一路打到 **T26**（R304→R390）；**全程只用按键 + mGBA 存档/读档，没有改内存/用 Lua 改数据**（savestate 属“时间魔法”，用户允许）。
+- 最高成就：**T25 用 Eliwood 的 Rapier 把 Darin 打到 HP 0（击杀成功，触发死亡剧情）**；随后用 Oswin 的 Rescue 把 Eli 背起来撑过 EP，Eli 掉落后存活到 T26。
+- 最终卡死在 T26：Darin 死了，但 **EP 里一个 Thunder 法师 (E10) 走上了王座 12,2（HP20）**；Eli 11,3 HP5 打它（Rapier 9 伤 → 20→11），被 Thunder 反击 → Eli 阵亡 → GAME OVER。=> 放弃、总结、重打。
+
+## 二、r6 的关键教训（r7 必须记住）
+1. **打死 Darin ≠ 通关：必须 Eliwood 站上王座 12,2 选 Seize。** 而且 **Darin 一死，敌人会占王座**（r6 T26 是 Thunder 法师 E10 占 12,2 HP20）。杀 Darin 的同回合或下一回合就得能站上 12,2；要么先清掉/idle 掉会占王座的敌人。
+2. **Eli 打完 Darin 就“已行动”，当回合不能再移动/Seize**；被打（HP5 纸）就 GAME OVER。
+   - 解法（r6 已实测）：**Rescue 把 Eli 背起来**（Oswin 11,3 与 Eli 12,3 相邻时 菜单出现 `Attack | Rescue | ...`：Down→A→选 Eli）。
+   - 被背的单位 **不会被敌方选为目标**；但 **承载者被打死时 Eli 会掉回该格并存活**（r6：Oswin 被围殴死 → Eli 11,3 HP5 活着 → T26）。
+   - Rescue 条件：相邻、Aid ≥ Con（Oswin Aid13 ≥ Eli Con7；Hector Aid12 ≥ Lyn Con5）。Drop 后该单位 flags=0x2（**本回合不能再动**）。
+3. **命中/闪避是确定性 RN**：同一个 savestate + 同一动作序列 → 结果完全一样；**换出手顺序、多打一场，结果会变**。所以“这个顺序打不过”可以换顺序，不要只 reload 重放同一串。
+4. **Darin 机制**：12,2 王座；HP34（上限），**每回合回血 +3**；Def15/Res13/Str14/Spd8；武器在 **Silver lance（命中高、伤害 17~23）↔ Handaxe（伤害 14~15、射程2）** 间切换。装备 Handaxe 时我方命中高一些。
+5. **对 Darin 伤害实测**（r6 后期数值，会随等级/属性略变，最终以 forecast 为准）：
+   - Eli Rapier ≈5（只能早收尾，不能满血先上）
+   - Sain Steel lance ≈6、Oswin Javelin ≈6
+   - Lowen Armorslayer ≈8~12（最痛，但有 miss 风险）
+   - Legault Steel sword ≈3、Wil Steelbow ≈2（射程2）、Kent ≈0~1（白打）
+6. **残血 = 一碰就死**：Darin 反击 14~23 伤。r6 后期 Lowen HP2、Sain HP7、Oswin HP6 这种状态上去砍，miss 就被反击打死。**要保证：出手前 HP > 反击伤害，或祈祷命中。**
+7. **别把兵力耗光**：r6 从 T16 起不断有人阵亡（Lowen/Oswin/Sain/Legault/… 全没了），到 T24 只剩 Eli+Oswin+Sain+Lowen 几个残血。**r7 要更保守：能不死就不死**，Rescue/后撤/让肉盾顶。
+8. **T22 前后的北部是火力陷阱**：Thunder 法师、Steel lance、Poison lance 一大堆（02 2,2 附近）——不要站着不动挨 EP。**先清法师/先撤**。
+9. **战前准备/交易**：r6 在 T1 通过 Trade 把 Iron sword 给 Lowen、Javelin 给 Oswin（关键）。武器耐久也要注意（r6 有 Javelin 用光、Sword broken 的情况）。
+10. **UI/OCR 坑**（耗时最多）：
+   - OCR 常空白（menu_options=[]）：按 B / 稍等 / 再读；用 ocr 文本里子串匹配（`'swin'` 比 `'Oswin'` 稳，O 常被认成 0）。
+   - L 键循环可选人（顺序大约 Eli→Hector→Lowen→Sain→Kent→Merlinus→Legault→…）；选到后**通常要按一次 A 进入选中态、再按一次 A 才开菜单**（有时第一次 A 就开）。
+   - 移动：选中后按方向键走，到目标格按 A 开菜单（Attack/Item/Wait…）；菜单本身就能原地出手。
+   - 战斗后 continue 对话：一直按 A（screen_type 可能是 battle_animation/dialogue/unknown）。
+   - 回合结束：A → 地图菜单 → Up → A = End（有时菜单只有 Unit|Status|Options|Suspend，End 在最后）。
+   - Drop 的光标落点不稳定（r6 有时落 9,3 有时 10,4）；给出前先存档。
+
+## 三、r7 重开计划
+- **起点**：`saves/states/ch19_r2_001_t1.sav`（T1，8人+Merlinus 全满血：Eli19/Hec26/Lyn26/Lowen31/Oswin38/Sain24/Kent23/Wil25/Merlinus20）。
+  位置：Eli 6,19；Hector 6,17；Lyn 8,17；Lowen 5,18；Oswin 7,18；Sain 9,18；Kent 7,19；Wil 8,19。
+- **r6 证明可行的开局**（照做即可打到 r6 的 T2 状态 = `ch19_r6_001_t2.sav`）：
+  1. T1：Lyn 8,17→6,16 用 Mani Katti 双击杀 E14；Eli→6,18；Lowen→9,19 从 Sain Trade Iron sword；Sain→8,18；Kent Trade Javelin→Oswin；End→T2 → `ch19_r6_001_t2.sav`。
+  2. T2：Lyn→6,13 杀 E13；Hector→6,14；**Hector Rescue Lyn**；Oswin→6,16；End（EP 只损失 Hector 26→20、Sain24→21，Lyn 被背无伤）。
+  3. T3：Oswin Javelin 杀 E9(6,15)；Hector 背 Lyn →5,17 → **Drop Lyn 至 5,18**；Kent→6,19 Steel sword 杀 E6；Sain→7,20；Wil→7,21；Lowen→7,18。
+  - 之后详细走法见本文档 R306–R390（r6）各节，尤其 R306–R330（到 T19 的打法）。
+- **r7 的新目标/策略调整**：
+  - 优先 **保人**（Oswin/Lowen/Sain 是主要 Darin 输出），不要让他们残血白挨 EP。
+  - 早点处理 **北面 Thunder 法师**（r6 后期 9,2/10,2 两只，后来 T25 9,2/10,3 等）→ 它们会追杀 Eli。
+  - 打 Darin 时算好：**同一回合杀掉 Darin 后，用另一个人 Rescue Eli（相邻+未行动），或预先清掉王座周边敌人保证 Eli 下一回合能 Seize**。
+  - 杀 Darin 的回合结束前：**确认王座 12,2 空着**（或已计划好清掉占座敌人），Eli 能站上去 → Seize。
