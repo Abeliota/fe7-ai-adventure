@@ -190,3 +190,8 @@
 - 踩坑：Wil 12,21→12,17 会被 E23(14,19→14,18) 和 E25(17,16→13,16) 打死 →已reload。12,17/13,16一带危险。
 - T42重做：Lowen→8,17；Kent→9,17（Door+Wait）；Lyn→9,9；Hector→9,16；Sain→6,16；Wil留12,21。EP无战斗。T43起点 ch19_r4_052_t43.sav，红16全员存活。
 - T43位置：Eli9,17(背)；Hector9,16；Lyn9,9；Lowen8,17(背Oswin)；Sain6,16；Kent9,17；Wil12,21；Merlinus11,21。
+
+### T43–T44 继续北进到安全区边缘（2026-12-24 夜）
+- T43：Lyn9,9→10,8；Lowen8,17→10,12；Kent9,17→10,11；Hector9,16→10,13；Sain6,16、Wil12,21未动。EP无战斗。
+- 北侧 E17(13,3)、E22(11,3) 是Thunder法师(Res6, Lv7-8)；其威胁区覆盖到row7-8（x≥7）。我们安全区最大到row7。
+- T44起点 ch19_r4_053_t44.sav：Eli10,11(背)；Hector10,13；Lyn10,8；Lowen10,12(背Oswin)；Sain6,16；Kent10,11；Wil12,21。红16未动。
