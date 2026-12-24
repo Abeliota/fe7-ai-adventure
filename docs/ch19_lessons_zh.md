@@ -930,3 +930,8 @@
 - T19：Oswin 12,4 → Rescue Eli（Eli16 背上）→ End → EP Darin Handaxe → Oswin 19→7 → T20g。
 - T20g：Oswin12,4 HP7(背Eli16)；Darin30；新援军 (1)0,2 19、(2)0,1 19…
 - 存 ch19_r8_034_t20g.sav。
+
+
+### R713-718 r8 T108：T20g → Drop Eli→13,4；EP Darin Handaxe：Oswin 7→1 → T21h（Eli16@13,4、Oswin1、Darin33）
+- T20g：Oswin12,4 HP7（背Eli16）→ Drop Eli→13,4（prompt按Right）→ End → EP Darin Handaxe：Oswin 7→**1** → T21h。
+- T21h：Eli13,4 HP16；Oswin12,4 HP1；Darin33；其余不变。存 ch19_r8_035_t21h.sav。
