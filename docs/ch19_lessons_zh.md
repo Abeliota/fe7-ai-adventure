@@ -785,3 +785,9 @@
   Oswin 6,13→6,11；Eli 6,18→6,16；End→EP：Cameron 打 Oswin（38→34）；Hector 20→16；盗贼偷 Luna → T10。
 - T10 起点：Eli6,16 19；Hector4,20 16(背Lyn4)；Lowen5,15 22；Oswin6,11 34；Sain5,20 21；Kent6,15 17；Wil9,17 4；Merlinus。Cameron 7,11 HP31；E11 7,10 HP2…
 - T10 第一手：Oswin Javelin → 结果打的是 7,10 的 Ironbow 敌（HP2）→ 击杀；Cameron 还是 31。已存 ch19_r8_010_t10.sav（T10 中，Oswin 已动）。
+
+
+### R587-592 r8 T10：Eli→7,12 Rapier 打 Cameron 31→20（Eli HP19→6）；想动 Kent 时方向键“点不动”（选中态空屏OCR）
+- T10（010_t10 起，Oswin已杀7,10）：Eli 6,16→7,12（U×4,R）Rapier → Cameron 31→**20**；Cameron 反击 13 → **Eli HP19→6**（活）。
+- 之后想 Kent 6,15→7,10 打 Cameron(20)（BFS 路径 U×5,R）：**A选Kent后按方向键/ A 都没反应**（screen_type map、OCR空、截图OCR也空 → 停在“选中/移动范围”状态）；Kent 仍在6,15、flag 0x1。
+- 已存 ch19_r8_011_t10b.sav（T10 中，Eli/Oswin 已动，Kent 选中卡住）。
