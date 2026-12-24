@@ -720,3 +720,10 @@
 - 032_t26b 判定几乎无解（Eli 9血+远处 Sain/Hector/Lyn，Darin26）→ 回 023_t20c。
 - T20：Eli 13,4 用 Item→Vulnerary → **HP20**（本回合已动，未去12,3）；Oswin Javelin 命中（33→28…读数）；End→EP Darin 打 Oswin（12→6）→ T21：**Darin26**、Eli20@13,4、Oswin6@12,4、Lowen6@10,3、Kent16@12,8、Legault16@13,7、Sain21、Hector3(+Lyn4)、Wil1。已存 ch19_r7_033_t21b.sav。
 - 注：Eli 这次没走到12,3（用了道具），下回合得先靠近再打。
+
+
+### R529-534 r7 T77：T21b 试 Eli 出手（MISS）→ Oswin Jav 命中 26→21（Oswin 死）→ EP Darin 换 Silver lance 23伤 杀 Eli(HP20) → GAME OVER → 回033_t21b
+- 033_t21b：Eli 13,4→12,3 Armorslayer 预测 **73% 命中（Darin 当时 Handaxe）** → 结果 **MISS**（EXP+1）。
+- Oswin Jav（12,4 → Darin）命中：26→**21**；但 Oswin 6血被反击死。
+- End → EP：**Darin 改用 Silver lance（95%，23伤）打 Eli**（HP20→0） → GAME OVER（Darin24）。
+- 已回载 033_t21b。教训：Darin 会切武器（Handaxe 73% ↔ Silver lance 43%/23伤）；即使 Eli HP20 也扛不住 Silver lance 的23伤。
