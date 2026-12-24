@@ -437,3 +437,10 @@
 - 021_t23：Kent菜单(Drop)把Eli放到9,3（Eli flags0x2=本回合不能动；Kent0x41 acted）。
 - 然后试“Oswin先攻”：Oswin 10,4→11,3 Javelin 打Darin34 → **MISS → HP0阵亡**（Darin Handaxe反击）。
 - 回载 021_t23.sav。
+
+### R369-370 r6 T23：Sain/Oswin miss；**Lowen Armorslayer 命中12（34→22）**；Legault miss；Kent Drop Eli到10,4→EP Poison lance杀Eli
+- T23：Sain→12,3 MISS(HP21→7)；Oswin→11,3 MISS(HP6, survived)；**Lowen 11,2 Armorslayer 命中12 → Darin 34→22**（Lowen HP5）；Legault→13,2 MISS（HP18存活）。
+- Kent 用Drop把Eli放到 **10,4**（本想要9,3，结果光标到了10,4）；Eli flags0x2。
+- End→EP：Darin(Silver lance)杀 Legault(18→0)；**Poison lance 敌人打 Eli(10,4) 13伤 → 阵亡 → GAME OVER**（Darin 22→25）。
+- 回载 021_t23.sav。
+- 注：T23用「Sain→Oswin→Lowen→Legault」这个顺序Lowen能命中；关键仍是让Eli安全（10,4被Poison lance打，9,3可能安全些？要试）。
