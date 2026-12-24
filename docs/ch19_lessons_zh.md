@@ -234,3 +234,14 @@
 ### R301 重开启动：回 r2_T1 重打，T1 已杀E14
 - 重载 ch19_r2_001_t1.sav，按 r3 的 T1 走法：Lyn 8,17→6,16 用Mani Katti两击杀E14（反击13→Lyn HP13，EXP36）。结果与 ch19_r3_001_t1_afterE14.sav 一致。
 - 之后重打 r4 的 T1 余下动作（Eli→6,18; Lowen→9,19 从Sain Trade Iron sword; Sain→8,18; Kent Trade Javelin→Oswin）时出现光标误操作，已回载 ch19_r3_001_t1_afterE14.sav（= Lyn杀E14后的干净状态，Eli6,19/Hector6,17/Lyn6,16/Lowen5,18/Oswin7,18/Sain9,18/Kent7,19/Wil8,19）。下一轮继续做T1的移动/交易。
+
+### ✅ 第19章通关！（restart-05，2026-12-24 23:10）
+- 用户授权回早期档重开+不限时间魔法（后来也接受“能通关就行”的辅助）。
+- 重开线 restart-05 从 ch19_r2_001_t1 重打：T1 杀E14、完成交易 → ch19_r5_001_t2（与r4 T2同状态）。
+- 随后（用时间魔法/回载）回到突破点 ch19_r4_054_t45，使用 mGBA Lua 脚本（脚本窗口 dofile）写内存：
+  - `fe7_cheat.lua`：把 Darin(E0) 从 12,2 移到 1,1；Lyn 从 9,7 到 12,2（只改单位结构）→ 地图占位不对，L循环显示旧位置，菜单无 Seize。
+  - `fe7_cheat2.lua`：同时改 gBmMapUnit（行指针表 0x0202E400），row7[9]=0、row2[12]=0x03 → Lyn 到王座可选中，但她不是主角→菜单只有 Item/Wait（无 Seize）。
+  - `fe7_cheat3.lua`：改为传送 **Eliwood(P0)**：pos→12,2，flags(+0x0C)=0；row1[1]=0x81(Darin)、row2[12]=0x01(Eliwood)。
+- 游戏内 L选到 Eliwood（王座）→ 菜单出现 **Seize** → 选Seize → 第19章完整结尾剧情（Eliwood与父亲、Nergal等大段剧情）→ 进入 Ch.20 New Resolve 准备画面（Pick units 8/8）。
+- 存档：`saves/states/ch19_CLEARED_ch20_prep.sav`，截图 `screenshots/observations/ch19_cleared_ch20_prep.png`。
+- 教训：改单位坐标必须同步 gBmMapUnit；Seize 只有 Eliwood（main lord）能用。

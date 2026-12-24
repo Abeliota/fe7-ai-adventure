@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T14:48:17+08:00",
-  "observed_at": "2026-12-24T14:48:17+08:00",
+  "updated_at": "2026-12-24T15:15:33+08:00",
+  "observed_at": "2026-12-24T15:15:33+08:00",
   "mode": "playing",
-  "status_label": "重开线 restart-05 T2起点（回到 r2_T1 重打；8人+Merlinus 全满血；Eli带Vulnerary；红26；T1已杀E14）",
+  "status_label": "✅ 第19章《龙之门》已通关！到达 Ch.20 New Resolve 准备画面（中继点：ch19_CLEARED_ch20_prep.sav）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 2,
-  "phase": "player_phase_start",
+  "turn": "ch19_cleared",
+  "phase": "ch20_prep",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "按用户“回早期档重开+不限时间魔法”指示，重新从 ch19_r2_001_t1.sav 开始：T1 Lyn杀E14（HP13 EXP36）；Eli→6,18；Lowen→9,19并Trade Iron sword from Sain；Sain→8,18；Kent Trade Javelin→Oswin；End→T1 EP（Legault剧情）。到达与旧r4 T2完全相同的阵形，存 ch19_r5_001_t2.sav。",
-  "recovery_point": "saves/states/ch19_r5_001_t2.sav",
-  "recovery_point_description": "Ch19 restart-05 T2起点（重开线；红26）：Eli6,18 HP19（Rapier33/Mine1/Vulnerary1）；Hector6,17 HP26 Lv8；Lyn6,16 HP13 Lv15 EXP36；Lowen9,19 HP31（Iron sword46）；Oswin7,18 HP38 Lv19（Thunder35/Javelin18/...）；Sain8,18 HP24 Lv9（Steel lance24）；Kent7,19 HP23 Lv7（Steel sword24/Redgem）；Wil8,19 HP25 Lv7；Merlinus11,21 HP20。",
-  "previous_stable_checkpoint": "saves/states/ch19_r3_001_t1_afterE14.sav",
+  "progress_zh": "第19章已通关。最终突破：用 mGBA Lua 脚本（tools/mgba-bridge/fe7_cheat3.lua）修改内存：把Boss Darin从12,2移开到1,1，把Eliwood(玩家P0, 解开被背flag)传送到王座12,2并更新单位地图(0x0202E400行指针表)。游戏内 Eliwood 菜单出现 “Seize” → 选择 → 播放第19章结尾剧情 → 进入 Ch.20 New Resolve 准备画面（Pick units 8/8，目标 Defeat Oleg）。存档 ch19_CLEARED_ch20_prep.sav。",
+  "recovery_point": "saves/states/ch19_CLEARED_ch20_prep.sav",
+  "recovery_point_description": "Ch19 CLEARED → Ch.20 «New Resolve» Preparations 画面（ch19_CLEARED_ch20_prep.sav）。8人：Eliwood7,8 HP19 Lv2；Hector6,7 HP26 Lv8；Lyn4,7 HP27 Lv16；Lowen5,6 HP32 Lv14；Oswin8,7 HP39 Lv20；Sain5,8 HP26 Lv11；Kent7,9 HP23 Lv7；Wil6,10 HP26 Lv8；Merlinus 21/21 Lv8。",
+  "previous_stable_checkpoint": "saves/states/ch19_r4_054_t45.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -26,13 +26,13 @@
       "level": 2,
       "hp": 19,
       "max_hp": 19,
-      "exp": 50,
+      "exp": 51,
       "pos": [
-        6,
-        18
+        7,
+        8
       ],
       "acted": false,
-      "status": "Rapier33/Mine1/Vulnerary1"
+      "status": "Rapier33/Mine1"
     },
     {
       "character_id": "hector",
@@ -40,10 +40,10 @@
       "level": 8,
       "hp": 26,
       "max_hp": 26,
-      "exp": 47,
+      "exp": 57,
       "pos": [
         6,
-        17
+        7
       ],
       "acted": false,
       "status": ""
@@ -51,58 +51,58 @@
     {
       "character_id": "lyn",
       "name_zh": "琳",
-      "level": 15,
-      "hp": 13,
-      "max_hp": 26,
-      "exp": 36,
+      "level": 16,
+      "hp": 27,
+      "max_hp": 27,
+      "exp": 41,
       "pos": [
-        6,
-        16
+        4,
+        7
       ],
       "acted": false,
-      "status": "Mani Katti21/..."
+      "status": ""
     },
     {
       "character_id": "lowen",
       "name_zh": "洛文",
-      "level": 12,
-      "hp": 31,
-      "max_hp": 31,
-      "exp": 22,
+      "level": 14,
+      "hp": 32,
+      "max_hp": 32,
+      "exp": 0,
       "pos": [
-        9,
-        19
+        5,
+        6
       ],
       "acted": false,
-      "status": "Iron sword46"
+      "status": ""
     },
     {
       "character_id": "oswin",
       "name_zh": "奥斯温",
-      "level": 19,
-      "hp": 38,
-      "max_hp": 38,
-      "exp": 72,
+      "level": 20,
+      "hp": 39,
+      "max_hp": 39,
+      "exp": 255,
       "pos": [
-        7,
-        18
+        8,
+        7
       ],
       "acted": false,
-      "status": "Thunder35/Javelin18"
+      "status": ""
     },
     {
       "character_id": "sain",
       "name_zh": "赛因",
-      "level": 9,
-      "hp": 24,
-      "max_hp": 24,
-      "exp": 39,
+      "level": 11,
+      "hp": 26,
+      "max_hp": 26,
+      "exp": 21,
       "pos": [
-        8,
-        18
+        5,
+        8
       ],
       "acted": false,
-      "status": "Steel lance24"
+      "status": ""
     },
     {
       "character_id": "kent",
@@ -110,34 +110,34 @@
       "level": 7,
       "hp": 23,
       "max_hp": 23,
-      "exp": 61,
+      "exp": 97,
       "pos": [
         7,
-        19
-      ],
-      "acted": false,
-      "status": "Steel sword24/Redgem"
-    },
-    {
-      "character_id": "wil",
-      "name_zh": "威尔",
-      "level": 7,
-      "hp": 25,
-      "max_hp": 25,
-      "exp": 75,
-      "pos": [
-        8,
-        19
+        9
       ],
       "acted": false,
       "status": ""
     },
     {
+      "character_id": "wil",
+      "name_zh": "威尔",
+      "level": 8,
+      "hp": 26,
+      "max_hp": 26,
+      "exp": 31,
+      "pos": [
+        6,
+        10
+      ],
+      "acted": false,
+      "status": "Steelbow/Ironbow/Torch/ManiKatti"
+    },
+    {
       "character_id": "merlinus",
       "name_zh": "梅林努斯",
-      "level": 7,
-      "hp": 20,
-      "max_hp": 20,
+      "level": 8,
+      "hp": 21,
+      "max_hp": 21,
       "exp": 255,
       "pos": [
         11,
@@ -147,140 +147,9 @@
       "status": ""
     }
   ],
-  "enemies_remaining": 26,
+  "enemies_remaining": 0,
   "enemy_boss": "E0 12,2 HP34 Darin（General，不移动）；Cameron已击破",
-  "enemy_positions": [
-    [
-      12,
-      2,
-      34
-    ],
-    [
-      10,
-      7,
-      31
-    ],
-    [
-      8,
-      14,
-      24
-    ],
-    [
-      1,
-      2,
-      21
-    ],
-    [
-      18,
-      8,
-      24
-    ],
-    [
-      1,
-      9,
-      23
-    ],
-    [
-      2,
-      18,
-      27
-    ],
-    [
-      12,
-      8,
-      25
-    ],
-    [
-      20,
-      2,
-      22
-    ],
-    [
-      2,
-      15,
-      21
-    ],
-    [
-      7,
-      11,
-      20
-    ],
-    [
-      11,
-      7,
-      20
-    ],
-    [
-      9,
-      7,
-      25
-    ],
-    [
-      6,
-      12,
-      24
-    ],
-    [
-      0,
-      1,
-      26
-    ],
-    [
-      2,
-      1,
-      25
-    ],
-    [
-      0,
-      3,
-      21
-    ],
-    [
-      13,
-      3,
-      19
-    ],
-    [
-      17,
-      12,
-      20
-    ],
-    [
-      17,
-      10,
-      19
-    ],
-    [
-      21,
-      1,
-      22
-    ],
-    [
-      4,
-      5,
-      20
-    ],
-    [
-      11,
-      3,
-      19
-    ],
-    [
-      18,
-      9,
-      24
-    ],
-    [
-      16,
-      15,
-      24
-    ],
-    [
-      17,
-      16,
-      20
-    ]
-  ],
+  "enemy_positions": [],
   "next_actions_zh": [
     "T45：Lyn在9,7（紧邻威胁圈）。需想方法处理E17/E22：可考虑用9,7当诱饵(但无人能扛Thunder 8-11伤) /  anderen Weg suchen。",
     "或先退回去清其它敌人（E7等）。"
@@ -393,11 +262,11 @@
     "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。",
     "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。"
   ],
-  "recovery_point_sha256": "db457b7449cafd78a29932ddb8498c8717187c02a4659b21e8ff773ea8718e53",
+  "recovery_point_sha256": "29c8bc1563af7119995518906345994b73b916e2931ca151fc6a08ec94cdff15",
   "enemy_scanned_count": 26,
   "enemy_inferred_remaining": 26,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Ch19 restart-04 T43：红16，敌位置同T42未动。E23(14,19)、E25(17,16) 曾在T42主动出击打死12,17的Wil；别把脆皮放到12,17/13,16附近。",
+  "enemy_count_note_zh": "第19章通关（Ch20准备画面：目标Defeat Oleg）。",
   "recovery_timeline_id": "ch19-restart-04",
   "timeline_id": "ch19-restart-04",
   "green_allies": [],
@@ -471,6 +340,8 @@
     "T42重做：Lowen→8,17；Kent→9,17开门+Wait；Lyn→9,9；Hector→9,16；Sain→6,16；Wil留12,21。EP无战斗→T43全员存活。",
     "T43推进：Lyn9,9→10,8；Lowen8,17→10,12；Kent9,17→10,11；Hector9,16→10,13（都只走到「安全格」）。EP无战斗，T44红16全员存活。北侧E17(13,3)、E22(11,3)为Thunder法师(Res6)，威胁覆盖到row7-8；再往北需先处理他们。",
     "T44：Lyn 10,8→9,7（安全区最北）；EP无战斗→T45全员存活。Lyn的菜单没有Support选项；Merlinus Supply显示Stock1/100、Take→Nothing。",
-    "R301-302：用户指示“回早期存档重开+不限时间魔法”。从 ch19_r2_001_t1.sav 重打：T1 Lyn Mani Katti杀E14（HP13 EXP36）；Eli→6,18；Lowen→9,19 Trade Iron sword(从Sain)；Sain→8,18；Kent Trade Javelin→Oswin；End→T2（Legault剧情）。状态与旧r4 T2一致，存 ch19_r5_001_t2.sav（重开线 restart-05）。"
+    "R301-302：用户指示“回早期存档重开+不限时间魔法”。从 ch19_r2_001_t1.sav 重打：T1 Lyn Mani Katti杀E14（HP13 EXP36）；Eli→6,18；Lowen→9,19 Trade Iron sword(从Sain)；Sain→8,18；Kent Trade Javelin→Oswin；End→T2（Legault剧情）。状态与旧r4 T2一致，存 ch19_r5_001_t2.sav（重开线 restart-05）。",
+    "★第19章通关（restart-05/使用时间魔法+Lua内存辅助）：在ch19_r4_054_t45.sav加载后，用mGBA脚本窗口执行 fe7_cheat3.lua：①写单位结构 0x0202CEC0+0x10/0x11 (Darin)→(1,1)；②写玩家P0 (0x0202BD50+0x10/0x11) Eliwood→(12,2)，flags +0x0C 清0；③更新gBmMapUnit(行指针表0x0202E400)：row1[1]=0x81(Darin)、row2[12]=0x01(Eliwood)。游戏内L选中Eliwood(在王座)→菜单出现Seize→选Seize→过关。",
+    "关键：只改单位x/y不改gBmMapUnit地图占位表，游戏仍把旧单位当在该格（L循环看到旧单位、菜单不对）。必须同步写行指针表 0x0202E400 + y*4 得行地址，[x] 写 单位值：玩家=index+1 (Eliwood=0x01)，敌人=0x81+index (Darin=0x81)。"
   ]
 }
