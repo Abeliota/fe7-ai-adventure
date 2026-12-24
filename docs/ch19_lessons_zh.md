@@ -1074,3 +1074,8 @@
 - 然后 Lowen 13,3 → Rescue → Eli（背上）→ 安全。Oswin 12,4 Javelin → **25→20**（命中71%）。
 - End→EP：Darin Handaxe 打 Lowen（13→13 撑过）+ Flux（67%）→ T21。
 - T21：Lowen13,3 13 背 Eli1；Oswin12,4 34；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin23；E22 14,2 19；新 5,2 19、5,1 19、3,0 23、4,0 22。存 ch19_r8_059_t21.sav。
+
+
+### R851-856 r8 T132：T21 Oswin Javelin MISS（反击 34→28）；EP Handaxe+Flux 打 Lowen 13→4 → T22（Darin26）
+- T21：Oswin Javelin → MISS（71%）→ 被 Handaxe 反击 34→28；End→EP：Darin Handaxe+2 Flux(67%) 打 Lowen → 13→4（活）→ T22。
+- T22：Lowen13,3 4背Eli1；Oswin12,4 28；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin26；E22 11,3 19；10,2/9,2 19；6,1 23；7,1 22；0,2 20；0,1 19… 存 ch19_r8_060_t22.sav。
