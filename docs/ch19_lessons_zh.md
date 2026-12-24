@@ -999,3 +999,9 @@
 - T22：Oswin12,4 Javelin → forecast「32 | 34 | 59 | Silverlance」→ **MISS**；Eli 9,9→11,7（R,R,U,U）→Wait。
 - End→EP：Darin Handaxe（打Oswin）＋2个Thunder（87%）→ Oswin 34→**18** → T23：Darin 29；Oswin18@12,4；Eli16@11,7。
 - 敌19：10,2/9,2 19→移走；9,1 22、9,3 22、5,2 19、5,1 20… 存 ch19_r8_049_t23.sav。
+
+
+### R779-784 r8 T119：T23 Eli→12,3 Rapier 29→25；Oswin Javelin MISS；EP Darin Silver lance 86% 杀 Eli → GAME OVER → 回 049_t23
+- T23：Eli 11,7→12,3（U×4,R）Rapier → **29→25**（HP16 无损）；Oswin Javelin → **MISS**（71%）。
+- End→EP：**Darin Silver lance 86%/24伤 → Eli 16→0 → GAME OVER**（Darin 28）。
+- 已回载 049_t23（T23 起点）。教训：Eli 站到 Darin 身边（12,3）后，若当回合没打死他，EP 几乎必被 Silver lance 收掉。
