@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T13:08:42+08:00",
-  "observed_at": "2026-12-24T13:08:42+08:00",
+  "updated_at": "2026-12-24T13:17:43+08:00",
+  "observed_at": "2026-12-24T13:17:43+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第19章 restart-04 T38起点（红18；全员存活；Hector6,14 HP4；Lyn5,15 HP4；Oswin被Lowen背着毒冻结HP1；E12已死；E19 6,13 HP13；E26 6,12 HP22）",
+  "status_label": "游玩中 · 第19章 restart-04 T39起点（红18；全员存活；已后撤至6,18-5,20；E19 5,16 HP13、E26 6,16 HP22 已追上来）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 38,
+  "turn": 39,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "T33–T35：利用Rescue冻结毒（Lowen背Oswin HP1），Hector挡6,14吃E12/敌人攻击；T33 Sain Javelin打E12(10)→T34又10→HP2，T35再Javelin10击杀E12（Sain升Lv11 HP26 Def9，Javelin损至1）。T36：Sain Drop Lyn到5,15（Lyn可行动）；T37：Sain Javelin(最后1发,9伤)把E19 6,13 HP22→13，Javelin断（Sain只剩Silverbow）；但EP E19反击把Hector HP10→4。E19仍HP13，E26 6,12 HP22。",
-  "recovery_point": "saves/states/ch19_r4_046_t38.sav",
-  "recovery_point_description": "Ch19 restart-04 T38起点（红18；全员存活）：P0 Eli6,16 HP1（被Kent背）；P1 Hector6,14 HP4/26；P2 Lyn5,15 HP4/26（已落地，可行动，带Armorslayer/Longbow/Horseslayer）；P3 Lowen5,16 HP5/31（背着Oswin HP1，毒冻结）；P4 Oswin5,16 HP1/39（毒冻结）；P5 Sain6,15 HP6/26（Silverbow only，Javelin已断）；P6 Kent6,16 HP7/23（背Eli）；P7 Wil12,21 HP7/26（Steelbow/Ironbow/Torch/Mani Katti15）；P8 Merlinus11,21 HP9。敌18：E19 6,13 HP13 Steel lance；E26 6,12 HP22 Poison lance；E0 Darin12,2 HP34；E3 1,2 HP21；E4 14,20 HP22；E5 1,9 HP23；E7 4,12 HP19；E8 20,2 HP22；E15 2,1 HP25；E16 0,3 HP21；E17 13,3 HP19；E20 21,1 HP22；E21 4,5 HP20；E22 11,3 HP19；E23 14,19 HP22；E24 16,15 HP24；E25 17,16 HP20；E27 0,2 HP17。",
-  "previous_stable_checkpoint": "saves/states/ch19_r4_045_t37.sav",
+  "progress_zh": "T38重试：把Oswin放到6,13堵E26、Lowen打E26进6,13 → EP被E26+E7 Thunder围攻，Lowen+Oswin死亡（reload撤销）。改为T38全员后撤：Sain→5,20、Hector→6,18、Lyn→5,19、Lowen(背Oswin)→6,19、Kent→7,19，安全过EP。T39：E19(HP13)进到5,16，E26(HP22)到6,16；E7仍4,12不动；我方全员存活。",
+  "recovery_point": "saves/states/ch19_r4_048_t39_retreat.sav",
+  "recovery_point_description": "Ch19 restart-04 T39起点（红18；全员存活；已后撤）：P0 Eli7,19 HP1（Kent背）；P1 Hector6,18 HP4/26；P2 Lyn5,19 HP4/27；P3 Lowen6,19 HP5/31（背Oswin）；P4 Oswin6,19 HP1/39（毒冻结）；P5 Sain5,20 HP6/26（无武器）；P6 Kent7,19 HP7/23（背Eli）；P7 Wil12,21 HP7（Steelbow/Ironbow/Torch/ManiKatti）；P8 Merlinus11,21 HP9。敌18：E19 5,16 HP13 Steel lance；E26 6,16 HP22 Poison lance；E7 4,12 HP19 Thunder（未移动，原地警戒）；其余远处。",
+  "previous_stable_checkpoint": "saves/states/ch19_r4_046_t38.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,8 +28,8 @@
       "max_hp": 19,
       "exp": 51,
       "pos": [
-        6,
-        16
+        7,
+        19
       ],
       "acted": false,
       "status": "被Kent背"
@@ -43,35 +43,35 @@
       "exp": 50,
       "pos": [
         6,
-        14
+        18
       ],
       "acted": false,
-      "status": "HP4! 无可用武器(Longsword不可用)；待救援/勿再挨打"
+      "status": "HP4；无可用武器"
     },
     {
       "character_id": "lyn",
       "name_zh": "琳",
-      "level": 15,
+      "level": 16,
       "hp": 4,
-      "max_hp": 26,
+      "max_hp": 27,
       "exp": 91,
       "pos": [
         5,
-        15
+        19
       ],
       "acted": false,
-      "status": "已落地可行动；Armorslayer/Longbow/Horseslayer"
+      "status": "已落地；Armorslayer/Longbow/Horseslayer"
     },
     {
       "character_id": "lowen",
       "name_zh": "洛文",
-      "level": 13,
+      "level": 14,
       "hp": 5,
-      "max_hp": 31,
+      "max_hp": 32,
       "exp": 92,
       "pos": [
-        5,
-        16
+        6,
+        19
       ],
       "acted": false,
       "status": "铁剑；背Oswin"
@@ -84,8 +84,8 @@
       "max_hp": 39,
       "exp": 255,
       "pos": [
-        5,
-        16
+        6,
+        19
       ],
       "acted": false,
       "status": "中毒(被背冻结)；Steel lance断；Thunder/Doorkey/Halberd"
@@ -98,11 +98,11 @@
       "max_hp": 26,
       "exp": 59,
       "pos": [
-        6,
-        15
+        5,
+        20
       ],
       "acted": false,
-      "status": "Silverbow only（Javelin已断，无可用武器）"
+      "status": "Silverbow only（无可用武器）"
     },
     {
       "character_id": "kent",
@@ -112,8 +112,8 @@
       "max_hp": 23,
       "exp": 97,
       "pos": [
-        6,
-        16
+        7,
+        19
       ],
       "acted": false,
       "status": "Steel sword/Redgem/DoorKey；背Eliwood"
@@ -130,7 +130,7 @@
         21
       ],
       "acted": false,
-      "status": "Steelbow/Ironbow/Torch/Mani Katti"
+      "status": "Steelbow/Ironbow/Torch/ManiKatti"
     },
     {
       "character_id": "merlinus",
@@ -196,8 +196,8 @@
       19
     ],
     [
-      6,
-      13,
+      5,
+      16,
       13
     ],
     [
@@ -232,7 +232,7 @@
     ],
     [
       6,
-      12,
+      16,
       22
     ],
     [
@@ -242,13 +242,12 @@
     ]
   ],
   "next_actions_zh": [
-    "T38优先：①把Sain移开6,15；②Hector 6,14→6,15（或更远）脱离E19直击范围；③Lyn 5,15→6,14用Armorslayer打E19(HP13，13伤，命中100→击杀)；④用Lowen(HP5，E26伤害约1)或其他人堵6,13，防E26摸到Lyn。",
-    "然后转向E26(HP22)及其他敌人。",
-    "备用：回045 T37可重试。"
+    "T39：可先用Lyn Longbow从5,19打E19（距3，无反击，10伤→HP3），再看能否用Lowen/Kent等安全收掉；或先撤退/站位。",
+    "长期：需要先清掉这3个（E19/E26/E7），再用Wil/ManiKatti/Lyn等等打剩下的。"
   ],
   "uncertainties": [
-    "Hector HP4且无武器，E19(HP13)在旁；必须避免Hector再被E19命中(6伤)。T38需要把Hector移走并/或击杀E19（Lyn Armorslayer 13伤可刚好击杀被削弱到13的E19，但需先让Hector离开6,14且Lyn站到6,14）。",
-    "E26(6,12) HP22 Poison lance；若E19死后暴露，可能会攻击Lyn（16伤）。"
+    "E19 5,16 HP13、E26 6,16 HP22 已逼近我方后排；若主动打它们，可能被另一个+E7 Thunder反击。",
+    "Hector HP4无武器，仍需保护。"
   ],
   "evidence": {
     "ch19_r3_t10": "saves/states/ch19_r3_018_t10.sav",
@@ -354,11 +353,11 @@
     "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。",
     "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。"
   ],
-  "recovery_point_sha256": "ec8e823ea0bc2dc905ca7e1417874a6a76fc26c64cc2910593247e3f683b4788",
+  "recovery_point_sha256": "2af6148aef4909628c93dbd3c465b7c3efa8b64f74b12717f13d041af5b8e541",
   "enemy_scanned_count": 18,
   "enemy_inferred_remaining": 18,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Ch19 restart-04 T38：红18。E12已死。剩下的近敌：E19(6,13) HP13 Steel lance；E26(6,12) HP22 Poison lance。其余：E21(4,5)HP20 Thunder、E7(4,12)HP19 Thunder、E5(1,9)HP23、E3(1,2)21、E15(2,1)25、E16(0,3)21、E17(13,3)19、E22(11,3)19、E23(14,19)22、E24(16,15)24、E25(17,16)20、E8(20,2)22、E20(21,1)22、E4(14,20)22、E27(0,2)17、E0 Darin(12,2)34。",
+  "enemy_count_note_zh": "Ch19 restart-04 T39：红18。E19(5,16)HP13 Steel lance；E26(6,16)HP22 Poison lance；E7(4,12)HP19 Thunder；E21(4,5)HP20 Thunder；E5(1,9)HP23；E3(1,2)21；E15(2,1)25；E16(0,3)21；E17(13,3)19；E22(11,3)19；E23(14,19)22；E24(16,15)24；E25(17,16)20；E8(20,2)22；E20(21,1)22；E4(14,20)22；E27(0,2)17；E0 Darin(12,2)34。",
   "recovery_timeline_id": "ch19-restart-04",
   "timeline_id": "ch19-restart-04",
   "green_allies": [],
@@ -418,6 +417,9 @@
     "T33–T35：Sain用Javelin隔着2格磨E12：每次10伤（不双击），T33 22→12、T34 12→2、T35 10击杀（Sain升Lv11 HP26 Def9，Javelin 4→1）。E12死，红22→18。Javelin耗完后Sain只剩Silverbow（不可用→无武器）。",
     "重要陷阱：Rescue冻结毒只在进行中有效——被Drop后毒立即恢复。T36把Oswin放到5,16后当回合结束毒发HP1→0死亡（已reload撤销）。所以Oswin只能一直被背着，除非能解毒或当回合通关。",
     "Lyn用Armorslayer打E19(HP22)：伤害13、命中100，但E19反击16(命中53)先把HP4的Lyn打死（Lyn没有打出第二击/或被反击先杀）；不可让Lyn正面打满血E19。应先用别人削到≤13再由Lyn收或干脆远程磨。",
-    "T37：Sain最后1发Javelin打E19：22→13（伤害9），Javelin断。EP E19反击Hector 6 → Hector HP10→4。当前T38起点：E19 HP13@6,13；E26 HP22@6,12；Hector HP4危急。"
+    "T37：Sain最后1发Javelin打E19：22→13（伤害9），Javelin断。EP E19反击Hector 6 → Hector HP10→4。当前T38起点：E19 HP13@6,13；E26 HP22@6,12；Hector HP4危急。",
+    "T38（从046重试）①：Sain移开→Hector6,15→Lyn 6,14 Armorslayer击杀E19(13伤,命中100)→Lowen到6,13堵/打E26。EP：E26(Poison) + E7(Thunder, 从4,12→4,13) 围攻Lowen→Lowen+（背着的）Oswin双双阵亡。结论：6,13这个堵点会被E7 Thunder覆盖，Lowen顶不住。",
+    "T38②（成功存活）：全员后撤：Sain→5,20、Hector→6,18、Lyn→5,19、Lowen(背Oswin)→6,19、Kent→7,19，End（无战斗）。T39：E19→5,16(HP13)、E26→6,16(HP22)，E7仍在4,12没动。「guard」型敌人（E7）只在能打到人时才移动/攻击。存档 ch19_r4_048_t39_retreat.sav。",
+    "T39注意：E19(5,16 HP13)可用Lyn Armorslayer从5,17相邻击杀（13伤，命中100）但之后会被E26(6,16 HP22)追打；若先让Lyn在5,19用Longbow打E19(距离3,约10伤→HP3)则安全但只削血。需解决E26后再动。"
   ]
 }
