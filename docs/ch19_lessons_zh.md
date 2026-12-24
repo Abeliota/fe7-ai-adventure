@@ -1048,3 +1048,10 @@
 - T18c BFS：Eli 12,7 的 5 步内到不了 Darin 的任何邻格（12,3 被 Legault 占；11,2/13,2/12,1 走不到）→ Eli 只能 Wait，End。
 - EP：Darin Silver lance 71%/20伤 → Legault 7→0 阵亡；Lowen 被 Flux 打（HP22 未变？EXP86）→ T19（Darin 32）。
 - T19：Eli12,7 16；Oswin12,4 34；Lowen13,2 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin32；E22 11,2 19。存 ch19_r8_056_t19.sav。
+
+
+### R827-832 r8 T128：T19 起 Oswin Javelin 命中 32→26（Silver lance 不反击）→ Eli→12,3 Rapier 时 Darin 却用 Silver lance（88%/24伤）→ Eli 16→0 GAME OVER → 回 056_t19
+- T19（056）：Oswin 12,4 Javelin → forecast「32 | 34 | 59 | Silverlance」→ **命中 32→26**（无反击）。
+- 然后 Eli 12,7→12,3（U×4）→ Rapier → forecast 显示 **Darin 已变 Silver lance（24伤/88%）**→ 确认 → **Eli 16→0 → GAME OVER**。
+- 教训：Oswin 用 Javelin 打完之后，Darin 会立刻换 Silver lance（而且 Eli 贴身就会挨 24 伤）→ **Eli 不该在 Oswin 之后同一回合上**。
+- 回载 056_t19（T19 起点：Darin32；Oswin34@12,4；Eli16@12,7）。
