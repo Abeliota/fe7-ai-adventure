@@ -778,3 +778,10 @@
 - T8b：Wil 8,21→9,17（U,U,R,U,U）Ironbow 杀 E2(9,15 HP4，EXP26)；Oswin 6,16→6,13（U×3）Javelin 杀 E9(4,13 HP19)。
 - End → EP：盗贼偷走 Bluegem、Guiding ring → T9。
 - r8 T9：Eli6,18 19；Hector5,17 20；Lyn4,21 4；Lowen5,15 22；Oswin6,13 38；Sain5,20 21；Kent6,15 17；Wil9,17 4；Merlinus。敌24（新面孔：2 0,21 19；9 1,20 18 — 飞马？；E14 0,9 26；E18 21,9 17；E26 17,11 25…）。存 ch19_r8_009_t9.sav。
+
+
+### R581-586 r8 T9→T10：Hector Rescue Lyn（提示里要 Right 切到 Lyn）；Oswin→6,11 引 Cameron；T10 Oswin 杀了 7,10 Ironbow
+- T9：Hector 5,17→4,20（D,D,D,L）→ **Rescue**：提示候选先显示 Sain，要 **Right** 切到「Lyn」，再 A（才会救 Lyn）。
+  Oswin 6,13→6,11；Eli 6,18→6,16；End→EP：Cameron 打 Oswin（38→34）；Hector 20→16；盗贼偷 Luna → T10。
+- T10 起点：Eli6,16 19；Hector4,20 16(背Lyn4)；Lowen5,15 22；Oswin6,11 34；Sain5,20 21；Kent6,15 17；Wil9,17 4；Merlinus。Cameron 7,11 HP31；E11 7,10 HP2…
+- T10 第一手：Oswin Javelin → 结果打的是 7,10 的 Ironbow 敌（HP2）→ 击杀；Cameron 还是 31。已存 ch19_r8_010_t10.sav（T10 中，Oswin 已动）。
