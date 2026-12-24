@@ -202,3 +202,8 @@
 - 其他单位无法一击杀法师，硬打会被反击（Thunder/Fire伤 ~8-11，HP4-7的我们全灭）。
 - 去 Merlinus Supply（Wil 12,21 菜单 Merch）：显示 Stock 1/100，Take 后提示 "Nothing"，似乎没有可用道具/拿不到东西。
 - T44状态未变，仍为 ch19_r4_053_t44.sav。
+
+### T44–T45：Lyn 到最前安全格 9,7
+- T44：Lyn 10,8→9,7。其他未动。EP无战斗。T45起点 ch19_r4_054_t45.sav。
+- Lyn菜单无Support选项；Merlinus Supply Stock 1/100、Take→Nothing（拿不到东西）。
+- Lyn 从10,8/9,7 的 move5 可达范围内没有法师相邻格（需再北进2格）。安全区最北=row7。
