@@ -1,21 +1,21 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T18:21:10+08:00",
-  "observed_at": "2026-12-24T18:21:10+08:00",
+  "updated_at": "2026-12-24T18:44:21+08:00",
+  "observed_at": "2026-12-24T18:44:21+08:00",
   "mode": "playing",
-  "status_label": "r6 T16 起点（不作弊）：T15 Legault杀E13；Oswin→10,9；红15（只剩boss组+边角）",
+  "status_label": "r6 T18 起点（不作弊）：T17 Oswin杀E17(Luna)；E22→12,4 HP19；Darin HP28；Oswin HP18；红14",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 16,
+  "turn": 18,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "T15：Legault→14,9 Steel sword 13×2击破E13(HP25)；Oswin→10,9；Kent→6,12；Lowen等待(6,10)。EP无战斗→T16 红15。",
-  "recovery_point": "saves/states/ch19_r6_012_t16.sav",
-  "recovery_point_description": "Ch19 r6 T16 起点（红15）：Eli9,9 HP5；Hector4,20 HP3（背Lyn HP4）；Lowen6,10 HP24（背Wil HP1）；Oswin10,9 HP30；Sain5,19 HP21；Kent6,12 HP16；Legault14,9 HP23；Merlinus11,21 HP20。敌：E0 12,2 HP34、E17 13,3 HP19、E22 11,3 HP19（Luna）、E10 0,2 HP17、E21 4,5 HP20、E5 1,9、E3 1,2、E15 2,1、E16 0,3、E8 20,2、E20 21,1、E2 14,20、E4 14,19、E24 16,15、E25 17,16。",
+  "progress_zh": "T16：Oswin→12,7、Legault→12,5、Lowen→11,8、Kent→8,9（进威胁区站位）。EP：Legault被Luna/Flux打（HP23→18）。T17：Oswin 12,7→12,3，Javelin range2 杀E17(13,4 HP19)（21伤）；Legault→12,6 acted; Lowen→11,7。EP：Darin(12,2) Silver lance打Oswin（30→18，Oswin反击6 → Darin 34→28）；E22(Flux/Luna)打Legault（HP18不变，EXP89）；E22→12,4。→T18 红14。",
+  "recovery_point": "saves/states/ch19_r6_013_t18.sav",
+  "recovery_point_description": "Ch19 r6 T18 起点（红14）：Eli9,9 HP5；Hector4,20 HP3（背Lyn HP4）；Lowen11,7 HP24（背Wil HP1）；Oswin12,3 HP18；Sain5,19 HP21；Kent8,9 HP16；Legault12,6 HP18；Merlinus11,21 HP20。敌：E0 Darin12,2 HP28；E22 12,4 HP19；E10 0,2 HP17；E21 4,5 HP20；E5 1,9；E3 1,2；E15 2,1；E16 0,3；E8 20,2；E20 21,1；E2 14,20；E4 14,19；E24 16,15；E25 17,16。",
   "previous_stable_checkpoint": "saves/states/ch19_r2_001_t1.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
@@ -147,13 +147,13 @@
       "status": ""
     }
   ],
-  "enemies_remaining": 15,
+  "enemies_remaining": 14,
   "enemy_boss": "E0 12,2 HP34 Darin（General，不移动）；Cameron已击破",
   "enemy_positions": [
     [
       12,
       2,
-      34
+      28
     ],
     [
       14,
@@ -196,11 +196,6 @@
       21
     ],
     [
-      13,
-      3,
-      19
-    ],
-    [
       21,
       1,
       22
@@ -211,8 +206,8 @@
       20
     ],
     [
-      11,
-      3,
+      12,
+      4,
       19
     ],
     [
@@ -337,9 +332,9 @@
     "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。",
     "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。"
   ],
-  "recovery_point_sha256": "e24fb74317a51785e9d704deaac4114b7fc8bd5f2651e214576deacbd6baaa22",
-  "enemy_scanned_count": 15,
-  "enemy_inferred_remaining": 15,
+  "recovery_point_sha256": "cdcc1da80c18282c8ad952350f9bd8eb31eeaab20d17d33fbca8d0ae7ef57779",
+  "enemy_scanned_count": 14,
+  "enemy_inferred_remaining": 14,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "第19章通关（Ch20准备画面：目标Defeat Oleg）。",
   "recovery_timeline_id": "ch19-restart-04",
@@ -428,6 +423,7 @@
     "R316-317 r6 T11→T12：T11 Oswin杀E12；Sain杀E19飞马(升Lv10)。EP：E7(Steel lance 4伤)打Hector 7→3；E23(Slim lance)无伤→存活。T12红21（E7 5,20;E23 3,20;E14 9,8 HP26;E9 10,8;E10 10,2;E13 17,14;E6 18,13）。",
     "★R318 r6 T12：E14(9,8)其实是 **Legault**！Eli站9,9出现Talk选项→对话后Legault加入（P21，9,8 HP26）；同时Sain杀E7。EP：E9攻Eli(Rapier反击，Eli 10→5)；E23 Slim lance对Hector0伤；→T13红19。",
     "R319-320 r6 T13-T15：T13 Oswin杀E9，Sain杀E23；T14 Legault→13,9 Steel sword 15×2杀E6；EP E13→14,8打Legault。红16：boss组E0/E17/E22、E13 14,8、E10 0,2、E21 4,5、E5/E3/E15/E16/E8/E20/E2/E4/E24/E25。",
-    "R321-323 r6 T15→T16：T15 Legault→14,9杀E13（13×2）；Oswin→10,9；Kent→6,12（Kent mov=7，不是8！原计划Kent→9,8到不了）。EP无战斗→T16红15。"
+    "R321-323 r6 T15→T16：T15 Legault→14,9杀E13（13×2）；Oswin→10,9；Kent→6,12（Kent mov=7，不是8！原计划Kent→9,8到不了）。EP无战斗→T16红15。",
+    "R324-326 r6 T16→T18：T16站位（Oswin12,7;Legault12,5;Lowen11,8;Kent8,9）；EP Legault被Luna打23→18。T17 Oswin→12,3 Javelin杀E17(13,4)；Oswin挨Darin Silver lance 12伤(30→18)并反击6(Darin34→28)；E22→12,4。T18红14。注意：12,4在T17时被地图占用（E22在11,4但地图值在12,4→造成移动异常？）"
   ]
 }

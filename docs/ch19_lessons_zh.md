@@ -294,3 +294,9 @@
 ### R321-323 r6 T15→T16
 - T15：Legault→14,9 Steel sword 13×2 杀E13(HP25)；Oswin 8,9→10,9；Kent 6,13→6,12（注：Kent的mov=7不是8，原先计划Kent→9,8 cost8到不了）。EP无战斗。
 - T16起点：Eli9,9 HP5、Hector4,20 HP3(背Lyn)、Lowen6,10 HP24(背Wil)、Oswin10,9 HP30、Sain5,19、Kent6,12 HP16、Legault14,9 HP23。红15：boss组(E0 12,2;E17 13,3;E22 11,3) + 边角。
+
+### R324-326 r6 T16→T18：杀E17（Luna法师），Darin削到28
+- T16：Oswin→12,7；Legault→12,5；Lowen→11,8；Kent→8,9（进入Luna威胁区站位）。EP：Legault被Luna/Flux打（23→18）。
+- T17：Oswin 12,7→12,3（12,6→12,5→12,4→12,3，mov4），显示可攻击目标选择（forecast可按左右/上下切换目标）→选“Luna”→Javelin 21伤杀E17(13,4 HP19)。
+- T17 EP：Darin Silver lance打Oswin（30→18），Oswin反击6（Darin 34→28）；E22打Legault（HP18不变，EXP89）；E22移动到12,4。
+- T18起点：Oswin12,3 HP18；Legault12,6 HP18；Lowen11,7 HP24；E22 12,4 HP19；Darin 12,2 HP28；红14。
