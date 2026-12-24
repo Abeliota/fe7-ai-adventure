@@ -655,3 +655,11 @@
 - 之后从 024 继续：Lowen 81%命中但 **дмг0 → NO DAMAGE**（又白给一次，幸好Dar in反击MISS）；End→EP Darin 用 Silver lance 杀 Kent → **T21: Darin24**。
 - T21：Eli Armorslayer 预测（vs Silver lance）：左 Darin HP24/23×2/95 Hit；右 Eli HP10/**Hit43**/Crit1 → 43% MISS → 被 23×2 打死 → GAME OVER。回载 024→直接End（不动Lowen）→ 仍同样 T21（Darin24，Kent死）。已存 ch19_r7_025_t21.sav。
 - 当前最佳节点：024_t20d（Darin21，全员活，Eli/Oswin/Kent已动，Lowen/Legault可动）与 025_t21（Darin24，Kent死）。
+
+
+### R479-484 r7 T68：Darin 24→18→14 → 17（差一点！）; Eli 升 Lv4；但 T23 被 Thunder 法师杀 Eli → GAME OVER
+- T21（025 读）：**Oswin Javelin 命中59% → Darin 24→18**（Darin 拿 Silver lance 时是1射程→Oswin 在2格打**不会被反击**！）→ Eli 12,3→12,5 后退 → End → EP Darin 杀 Oswin → T22 Darin21。
+- T22：**Eli 12,3 Armorslayer 命中73% → 21→14**；Eli 撑过反击且 **升级 Lv3→Lv4**（HP20/Str7/Skl7）。→ Legault 13,7→12,4 **Rescue Eli** → End → EP：Darin 打 Legault（16→5）；**Thunder 法师杀 Lowen** → T23 Darin17。
+- T23：Legault Drop Eli → (Up方向) Eli 落 11,4（drop 后已 acted）；End → EP：Thunder 法师杀 Wil、再打 Eli 11伤 → **Eli 死 → GAME OVER**。已存 ch19_r7_026_t23.sav。
+- 关键经验：**Darin 拿 Silver lance 时（1射程），我方用 Javelin 在2格打 → 他不能反击**（Oswin Javelin 59%命中可白嫖5伤）；Handaxe 时返击 14×2@50。
+- 目前最好推进：Darin 14~17 血；我方还剩 Eli(Lv4,10) / Sain21 / Hector3+Lyn4 / Wil1 / Merlinus / Legault5。
