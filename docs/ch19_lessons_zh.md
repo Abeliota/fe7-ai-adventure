@@ -618,3 +618,10 @@
 - 支线2：reload 016_t17 → T17 如旧 → T18：Eli→12,3 Armorslayer 命中→Darin27；**Oswin 12,6→12,4 (U,U) → Rescue Eli** → End → EP Darin打Oswin 30→18 → **T19：全队都活着**（Eli背在Oswin上HP10；Oswin12,4 HP18；Lowen10,3 HP6(背Wil)；Kent12,8 HP16；Legault13,7 HP16；Sain5,19 HP21；Hector4,20 HP3(背Lyn)）；Darin30。
 - T19：Oswin Javelin(6x2,79%) 双MISS 反击6→HP12；Lowen→13,2 Iron sword MISS；Legault→12,3 Steel sword MISS。→ **已存 ch19_r7_020_t19d.sav（End前）**。
 - 又验证 End后：EP Darin 杀 Legault（68%命中20伤）→T20 Darin33。→ 回载 T19d。
+
+
+### R456-459 r7 T63：T19d→End→T20（Legault死, Darin33）→ Oswin Javelin(45%)MISS；Lowen攻击MISS被反杀（HP6→0）→ End→EP Darin打Wil(MISS)→T21 Darin34
+- T19d End 后：EP Darin 杀 Legault → T20（Darin33；Eli背在Oswin上HP10；Oswin12,4 HP12；Lowen13,2 HP6；Kent12,8 HP16；Sain5,19 HP21；Hector+ Lyn；Wil在13,2 HP1）。
+- T20：Oswin Javelin 命中率只有 **45%**（Darin 当时用 Silver lance）→ MISS。Lowen Iron sword → MISS → 被 Silver lance 反击死（HP6→0）。End→EP Darin 打 Wil（Handaxe 58%命中）→ MISS → **T21：Darin34（33+3−2?），Lowen死，Wil HP1 活着**。
+- 当前这局比 T19d 更差 → 保留 T19d 作为 recovery（ch19_r7_020_t19d.sav）。
+- 教训：Darin 的武器会变（Handaxe 时我方命中79%/6×2；Silver lance 时 45%）。命中率随他武器/装备切换而变。
