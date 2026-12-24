@@ -748,3 +748,9 @@
 - T2：**trade UI 经验**：在“Kent | Oswin”界面，直接 **Down→A** 就会把选中的物品和对面交换（Javelin↔Pure water，Oswin 得 Javelin，Kent 得 Pure water）。
 - T2 动作：Lyn 6,16→6,13 Mani Katti 杀 E13（HP→4）；Hector 6,17→6,14 Rescue Lyn；Oswin 7,18→6,16；End→T3。
 - r8 T3 起点：Eli6,18 HP19；Hector6,14 HP20(背Lyn4)；Lowen9,19 HP31；Oswin6,16 HP38；Sain8,18 HP21；Kent7,19 HP23；Wil8,19 HP25；Merlinus。已存 ch19_r8_002_t3.sav。
+
+
+### R551-556 r8 T3→T4（照 r7 的路线走）
+- T3：Oswin 6,16 Javelin 杀 E9(6,15)；Hector 6,14→5,17 → **Drop Lyn→6,17**（在 drop 界面按 Right 即选中6,17）；Kent 7,19→6,19 Steel sword 杀 E6(6,20)；Sain→7,20；Wil→7,21；Lowen→7,18。
+- End → EP：Oswin 被攻击/反击 → **升 Lv20（HP39）**；Lyn 被 Steelbow 12% 打…избежала；→ **r8 T4**：Eli6,18 HP19；Hector5,17 HP20；Lyn6,17 HP4；Lowen7,18 HP31；Oswin6,16 HP38；Sain7,20 HP21；Kent6,19 HP23；Wil7,21 HP25；Merlinus。
+- 敌：E7 6,15 HP9；E10 5,16 HP20；E2 8,15 HP24；... 与 r7 T4 一致（同样轨迹）。已存 ch19_r8_003_t4.sav。
