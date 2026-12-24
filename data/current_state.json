@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T13:38:06+08:00",
-  "observed_at": "2026-12-24T13:38:06+08:00",
+  "updated_at": "2026-12-24T13:47:19+08:00",
+  "observed_at": "2026-12-24T13:47:19+08:00",
   "mode": "playing",
-  "status_label": "游玩中 · 第19章 restart-04 T42起点（红16；全员存活；Lyn 7,12；Lowen 9,17；发现北路被9,16的0x1e地形(疑门)挡住，需要Door Key）",
+  "status_label": "游玩中 · 第19章 restart-04 T43起点（红16；全员存活；9,16门已开；Lyn 9,9；Hector9,16；Kent9,17；Lowen8,17；Sain6,16；Wil12,21）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 42,
+  "turn": 43,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "T41：发现一条经右侧大厅绕开E7的北路（BFS：6,14→6,15→6,16→6,17→7,17→8,17→9,17→9,16→9,15→10,15→10,14→10,13→10,12→11,12→12,12→13,12→14,12→15,12→15,11→16,11→17,11→17,10→17,9→16,9→15,9→14,9→13,9→12,9→12,8→12,7→12,6→12,5→12,4→12,3→12,2）。但9,16地形0x1e不可通行（Lowen走BFS路径到9,16时A无效）——疑似门/宝箱，需要Door Key（Kent与Oswin身上有）。T41：Lyn 6,14→7,12；Lowen 6,15→9,17；End无战斗。",
-  "recovery_point": "saves/states/ch19_r4_051_t42.sav",
-  "recovery_point_description": "Ch19 restart-04 T42起点（红16；全员存活）：P0 Eli7,19 HP1（Kent背）；P1 Hector6,18 HP4/26；P2 Lyn7,12 HP4/27；P3 Lowen9,17 HP5/32（背Oswin）；P4 Oswin9,17 HP1/39（毒冻结；有DoorKey）；P5 Sain5,20 HP6/26（无武器）；P6 Kent7,19 HP7/23（背Eli；有DoorKey）；P7 Wil12,21 HP7/26；P8 Merlinus11,21 HP9。敌16未动：E7 4,12 HP19；E21 4,5 HP20；E5 1,9 HP23；E3 1,2 HP21；E15 2,1 HP25；E16 0,3 HP21；E17 13,3 HP19；E22 11,3 HP19；E23 14,19 HP22；E24 16,15 HP24；E25 17,16 HP20；E8 20,2 HP22；E20 21,1 HP22；E4 14,20 HP22；E27 0,2 HP17；E0 Darin12,2 HP34。",
-  "previous_stable_checkpoint": "saves/states/ch19_r4_050_t41.sav",
+  "progress_zh": "T42：Kent到9,17后菜单出现「Door」→选Door→门开（地形9,16 0x1e→0x17）→再用Wait。随后Lyn 7,12→9,9（越过E7威胁区）；Hector 6,18→9,16；Sain 5,20→6,16；Lowen 6,15→8,17；Wil留12,21未动。End→EP无战斗→T43全员存活，红16敌未动。",
+  "recovery_point": "saves/states/ch19_r4_052_t43.sav",
+  "recovery_point_description": "Ch19 restart-04 T43起点（红16；全员存活；9,16门已开）：P0 Eli9,17 HP1（Kent背）；P1 Hector9,16 HP4/26；P2 Lyn9,9 HP4/27；P3 Lowen8,17 HP5/32（背Oswin HP1毒冻结）；P4 Oswin8,17 HP1/39；P5 Sain6,16 HP6/26（无武器）；P6 Kent9,17 HP7/23（背Eli）；P7 Wil12,21 HP7/26；P8 Merlinus11,21 HP9。敌16未动：E7 4,12 HP19；E21 4,5 HP20；E5 1,9 HP23；E3 1,2 HP21；E15 2,1 HP25；E16 0,3 HP21；E17 13,3 HP19；E22 11,3 HP19；E23 14,19 HP22；E24 16,15 HP24；E25 17,16 HP20；E8 20,2 HP22；E20 21,1 HP22；E4 14,20 HP22；E27 0,2 HP17；E0 Darin12,2 HP34。",
+  "previous_stable_checkpoint": "saves/states/ch19_r4_051_t42.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -28,8 +28,8 @@
       "max_hp": 19,
       "exp": 51,
       "pos": [
-        7,
-        19
+        9,
+        17
       ],
       "acted": false,
       "status": "被Kent背"
@@ -42,11 +42,11 @@
       "max_hp": 26,
       "exp": 50,
       "pos": [
-        6,
-        18
+        9,
+        16
       ],
       "acted": false,
-      "status": "HP4；无可用武器"
+      "status": "HP4；无可用武器；站在已开的门上"
     },
     {
       "character_id": "lyn",
@@ -56,11 +56,11 @@
       "max_hp": 27,
       "exp": 91,
       "pos": [
-        7,
-        12
+        9,
+        9
       ],
       "acted": false,
-      "status": "已到北路安全格7,12"
+      "status": "已在北侧；E7区之外"
     },
     {
       "character_id": "lowen",
@@ -70,11 +70,11 @@
       "max_hp": 32,
       "exp": 92,
       "pos": [
-        9,
+        8,
         17
       ],
       "acted": false,
-      "status": "铁剑；背Oswin；已到9,17"
+      "status": "铁剑；背Oswin"
     },
     {
       "character_id": "oswin",
@@ -84,11 +84,11 @@
       "max_hp": 39,
       "exp": 255,
       "pos": [
-        9,
+        8,
         17
       ],
       "acted": false,
-      "status": "中毒(被背冻结)；Steel lance断；Thunder/Doorkey/Halberd"
+      "status": "中毒(被背冻结)；Steel lance断"
     },
     {
       "character_id": "sain",
@@ -98,8 +98,8 @@
       "max_hp": 26,
       "exp": 59,
       "pos": [
-        5,
-        20
+        6,
+        16
       ],
       "acted": false,
       "status": "Silverbow only（无可用武器）"
@@ -112,8 +112,8 @@
       "max_hp": 23,
       "exp": 97,
       "pos": [
-        7,
-        19
+        9,
+        17
       ],
       "acted": false,
       "status": "Steel sword/Redgem/DoorKey；背Eliwood"
@@ -232,12 +232,12 @@
     ]
   ],
   "next_actions_zh": [
-    "T42：派Kent(带DoorKey)or Lowen/Oswin到9,16旁边的9,15或9,17，尝试用DoorKey开门/开箱；打开后大部队沿北路推进（Lyn7,12下一站9,9）。",
-    "其他单位(Kent/Hector/Sain/Wil)可逐步跟上。"
+    "T43：Lyn 9,9→9,7/10,7 朝北；Hector/Lowen/Kent/Sain 依次过9,16→9,15→10,15→…；小心E17/E22(x11-13,y3)与E24/E25。",
+    "Wil慢慢跟上。"
   ],
   "uncertainties": [
-    "9,16 的0x1e是否是门/宝箱、Door Key 怎么用（站邻格用Item的DoorKey？或相邻按A）待测。",
-    "北路后半段(15,12→17,9附近)在 E24/E25 威胁内；往北还有 E17/E22/boss 的威胁区。"
+    "北侧 E17(13,3)、E22(11,3)、Boss及E23/E24/E25/E4等仍多；需继续北进清理。",
+    "Oswin毒仍需背着。"
   ],
   "evidence": {
     "ch19_r3_t10": "saves/states/ch19_r3_018_t10.sav",
@@ -343,11 +343,11 @@
     "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。",
     "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。"
   ],
-  "recovery_point_sha256": "2378e0d305435681ba3c4f9eb1fe203be094da2685c5791622112ee1bc7059ee",
+  "recovery_point_sha256": "32ba9fb50a87bded4ed0b35be26c26ceaecbd8fd5c1e0448172baa804a6263c8",
   "enemy_scanned_count": 16,
   "enemy_inferred_remaining": 16,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Ch19 restart-04 T42：红16，敌人位置未变（E7 4,12 HP19同前）。",
+  "enemy_count_note_zh": "Ch19 restart-04 T43：红16，敌位置同T42未动。E23(14,19)、E25(17,16) 曾在T42主动出击打死12,17的Wil；别把脆皮放到12,17/13,16附近。",
   "recovery_timeline_id": "ch19-restart-04",
   "timeline_id": "ch19-restart-04",
   "green_allies": [],
@@ -415,6 +415,9 @@
     "E7威胁区（Thunder, 4,12, mov5+range2）：行9-15的x2-8范围内；我们站在行17-20安全。可安全用Longbow打E7的格子只有(7,12)（距3，在威胁区外）；相邻攻击格全在威胁区内。E7是guard型：只在能打人才动。要北上必须经过E7威胁区。",
     "Lyn移动力似乎有限：从5,17最多到6,14/5,15附近（上不去6,13/7,12）。T40可考虑让别的单位（mov7的Lowen/Kent/Sain）快速穿过威胁区到北侧安全格，或研究打E7的办法。",
     "T41：发现绕开E7的北路：经右侧大厅 6,14→…→9,17→9,16→9,15→10,15→…→17,9→…→12,9→12,8…12,2（BFS长度35）。但 (9,16) 地形0x1e不能站立（Lowen选择该格按A无效）→疑似门；需Door Key。若把0x1e当障碍，安全可达区只有64格（我们这一带）。",
-    "T41已移动：Lyn 6,14→7,12（安全格）；Lowen 6,15→9,17（安全格）。End后无战斗，T42全员存活（红16）。"
+    "T41已移动：Lyn 6,14→7,12（安全格）；Lowen 6,15→9,17（安全格）。End后无战斗，T42全员存活（红16）。",
+    "T42：门在9,16（地形0x1e）。Kent站到相邻的9,17后菜单出现隐藏项「Door」（OCR: Door|Drop|Item|Trade|Wait；status menu_options未列出Door）→选Door → 地形9,16变0x17，门开。用Door后单位还会弹出菜单要再选Wait。",
+    "T42踩坑：Wil 12,21→12,17 → EP被E23(14,19→14,18)和E25(17,16→13,16)打死。已reload。12,17/13,16附近危险。",
+    "T42重做：Lowen→8,17；Kent→9,17开门+Wait；Lyn→9,9；Hector→9,16；Sain→6,16；Wil留12,21。EP无战斗→T43全员存活。"
   ]
 }

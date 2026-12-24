@@ -184,3 +184,9 @@
 - **(9,16) 地形0x1e不可停留**：Lowen沿路径走到9,16按A无效。疑似门（需Door Key：Kent与Oswin都有）。把0x1e当障碍后安全区只剩64格（我们这一带）。
 - T41：Lyn 6,14→7,12；Lowen 6,15→9,17（均安全，EP无战斗，红16不变）。T42起点 ch19_r4_051_t42.sav。
 - 注意 Lyn 的移动力≈5，Lowen/Kent/Sain≈7，Hector≈5；森林0c cost2。
+
+### T42–T43 打开9,16的门，Lyn越过E7区（2026-12-24 傍晚）
+- 门：Kent站9,17 → 菜单有「Door」选项（OCR: Door|Drop|Item|Trade|Wait）→选Door→9,16地形0x1e→0x17→再选Wait。用Door后还要再Wait。
+- 踩坑：Wil 12,21→12,17 会被 E23(14,19→14,18) 和 E25(17,16→13,16) 打死 →已reload。12,17/13,16一带危险。
+- T42重做：Lowen→8,17；Kent→9,17（Door+Wait）；Lyn→9,9；Hector→9,16；Sain→6,16；Wil留12,21。EP无战斗。T43起点 ch19_r4_052_t43.sav，红16全员存活。
+- T43位置：Eli9,17(背)；Hector9,16；Lyn9,9；Lowen8,17(背Oswin)；Sain6,16；Kent9,17；Wil12,21；Merlinus11,21。
