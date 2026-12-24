@@ -961,3 +961,10 @@
 - T15b：Oswin6,11 34；Eli9,9 6；Legault13,9 23；Lowen6,16 22；Sain6,18 21；Kent6,15 7；Hector4,20 4背Lyn4；Wil死；Merlinus。
 - 教训：Wil（4血）不该前压到 12,17（Longbow 射程）。要集结也把 Wil 留后面。
 - 存 ch19_r8_039_t15b.sav。
+
+
+### R743-748 r8 T113：重做 T14→T16「集结路线」——Wil 不动保住了；全员存活到 T16
+- 重载 016_t14：T14 Lowen→6,16；Sain→6,18；Kent→6,15（Wil 留在9,17 不动）；Legault→13,9 杀 E7。EP：Handaxe 打 Legault 未伤 → T15c（Wil 活）。
+- T15c：Legault→14,9 杀 E26（EXP23）；Oswin 6,11→8,9；End → EP 无战斗 → **T16**。
+- T16：Eli9,9 6；Oswin8,9 34；Legault14,9 23；Lowen6,16 22；Sain6,18 21；Kent6,15 7；Wil9,17 4；Hector4,20 4背Lyn4；Merlinus。
+  敌15：Darin34；E17 13,3 19；E22 11,3 19；E21 4,5 20；E16 0,3 21；E15 2,1 25；E18 0,2 17；E3 1,2 21；E5 1,9 23；E4 14,19 23；E6 14,20 22… 存 ch19_r8_041_t16.sav。

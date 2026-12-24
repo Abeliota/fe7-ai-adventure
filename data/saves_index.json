@@ -1,13 +1,13 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-25T06:07:26+08:00",
-  "current_recovery": "saves/states/ch19_r8_039_t15b.sav",
+  "generated_at": "2026-12-25T06:11:16+08:00",
+  "current_recovery": "saves/states/ch19_r8_041_t16.sav",
   "summary": {
-    "total_files": 2446,
-    "total_bytes": 344591288,
-    "tracked_files": 2445,
-    "tracked_bytes": 344453304,
-    "unique_sha256": 2432,
+    "total_files": 2448,
+    "total_bytes": 344882362,
+    "tracked_files": 2446,
+    "tracked_bytes": 344591288,
+    "unique_sha256": 2434,
     "duplicate_groups": 13,
     "duplicate_wasted_bytes": 1435290,
     "by_chapter": {
@@ -21,7 +21,7 @@
       "ch16": 456,
       "ch17": 38,
       "ch18": 198,
-      "ch19": 321,
+      "ch19": 323,
       "ch01": 21,
       "ch02": 15,
       "ch03": 18,
@@ -27188,11 +27188,39 @@
       "bytes": 137984,
       "chapter_id": "ch19",
       "turn": 15,
+      "timeline_id": "main",
+      "purpose": "checkpoint",
+      "status": "historical",
+      "tracked": true,
+      "observed_mtime": "2026-12-25T06:07:13.286700+08:00"
+    },
+    {
+      "id": "save-482ae5a428e4",
+      "path": "saves/states/ch19_r8_040_t15c.sav",
+      "kind": "state",
+      "sha256": "11f363190888a7a3242cc7347435a223f072a545045b9be6883070ddd77a1363",
+      "bytes": 146790,
+      "chapter_id": "ch19",
+      "turn": 15,
+      "timeline_id": "main",
+      "purpose": "checkpoint",
+      "status": "historical",
+      "tracked": false,
+      "observed_mtime": "2026-12-25T06:09:30.656922+08:00"
+    },
+    {
+      "id": "save-6881a2aed6e7",
+      "path": "saves/states/ch19_r8_041_t16.sav",
+      "kind": "state",
+      "sha256": "15545fe825b7958bda76f908570aaab07d2cd9fefe03d7afab6fc2a645d828a6",
+      "bytes": 144284,
+      "chapter_id": "ch19",
+      "turn": 16,
       "timeline_id": "ch19-restart-04",
       "purpose": "current_recovery",
       "status": "current",
       "tracked": false,
-      "observed_mtime": "2026-12-25T06:07:13.286700+08:00"
+      "observed_mtime": "2026-12-25T06:11:02.451932+08:00"
     },
     {
       "id": "save-7fa356f1a955",
@@ -34128,7 +34156,7 @@
       "id": "save-26819ae4d0c8",
       "path": "saves/gba/FE7.sav",
       "kind": "gba_save",
-      "sha256": "576525caab00b7cb2974d37d8a4a9f14980bb5469abdbb690ac1294196b36afc",
+      "sha256": "57f321bc93f83319dfd4d046d2a59fde8a02c37cdde51571ebbd6b688af31694",
       "bytes": 32768,
       "chapter_id": null,
       "turn": null,
@@ -34136,7 +34164,7 @@
       "purpose": "checkpoint",
       "status": "historical",
       "tracked": true,
-      "observed_mtime": "2026-12-25T06:07:12.894000+08:00"
+      "observed_mtime": "2026-12-25T06:11:01.795000+08:00"
     },
     {
       "id": "save-1af20c5bafc7",
