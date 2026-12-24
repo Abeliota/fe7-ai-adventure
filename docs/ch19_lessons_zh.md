@@ -1119,3 +1119,8 @@
 - 然后 Legault 12,4→11,4→11,3→11,2（Left,Up,Up）→ Attack Darin：forecast「7 | 0x2 | 79 | Crit3 | Handaxe」→ **MISS** → 被 Handaxe 反击 → **Legault 7→0 阵亡**。
 - 回载 065_t19c（T19c 起点；E22 还在13,3）。
 - ★发现：Oswin 的 Javelin 打 Flux 法师有 **20×2** 的伤害（对法师特效/高伤？）——清法师很赚。
+
+
+### R899-904 r8 T145：T19c Oswin 杀 E22 后 End → EP Darin Handaxe 打 Legault（7撑住）→ T20（E22已死，Darin34）
+- T19c：Oswin→13,4 击杀 E22（20×2，EXP255）；Legault 没动；End→EP：Darin Handaxe 打 Legault → HP7 撑过 → T20。
+- T20（066）：Eli12,7 16；Oswin13,4 34；Lowen11,7 22；Legault12,4 7；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin34；新援军 0,2 19、0,1 19。存 ch19_r8_066_t20.sav。
