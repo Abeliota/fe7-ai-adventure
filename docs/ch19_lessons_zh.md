@@ -485,3 +485,11 @@
 - → **T25：Darin8！Eli9,4 HP5（自由可动）；Oswin11,3 HP6；Hector3；Lyn4；Merlinus。**
 - 已存 **ch19_r6_023_t25.sav**。
 - 计划：T25 Oswin Javelin(6)→Darin2；Eli→12,3 Rapier(5)→击杀！
+
+### R383-384 r6 T25：**Eli一击击杀Darin（Darin HP0）**！但EP被Steel lance敌人打死→GAME OVER
+- T25：Eli 9,4→12,3（R,R,R,U）→ Rapier打Darin8：**命中5伤 → Darin HP0！**（触发Darin死亡长对话："Blood?...Ephidel!..."）。
+- 但只打到 Darin 死，还不能Seize（Eli不在王座上，且已行动）。
+- 想用Oswin Rescue Eli → 菜单里没出现Rescue（可能Eli已行动的单位不能被救）。
+- End→EP：Steel lance敌人打Eli（HP5，13伤）→ **Eli阵亡→GAME OVER**。
+- 回载 023_t25.sav。
+- 关键：**已经可以杀Darin！** 剩下问题：杀完后如何撑过EP/立刻Seize。
