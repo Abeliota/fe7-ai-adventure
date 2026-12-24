@@ -329,3 +329,13 @@
 - 结论：Armorslayer(命中41%)连续miss，运气/RN固着；需要别的办法。
 - 新信息：Legault打Darin预测伤害**3**（不是1），命中49%；Darin反杀Legault(20伤)；
 - Eli Rapier 从12,3打Darin 需先让 Oswin 离开12,3（Oswin在11,3时可通过12,4→12,3到达）。
+
+### R336-338 r6 T19→T21：Oswin阵亡；Darin 28→16→19；Lowen重伤；T21重载
+- 从015_t19b：Oswin在11,3 Javelin攻击Darin（命中6伤，31→25）。随后T19 EP：Darin 用Handaxe反打Oswin（HP6）→ **Oswin阵亡**（"Oswin!!!"台词）。
+- T19余下：Lowen→12,5；Sain→9,17；Eli留12,7；→T20。
+- T20：Darin已用Handaxe（预测显示71%命中、我们12伤）→ Lowen Armorslayer **命中**！Darin 28→16（伤害12）；Lowen HP24未掉（反击Miss）。
+  之后没再攻击直接End→EP：Darin(16→19回血) Silver lance打Lowen 17伤→HP24→7。
+- T21：存档 ch19_r6_017_t21.sav（Darin19；Lowen7；Oswin已死）。
+- T21尝试：Lowen Armorslayer(第一项) 命中41%→MISS；Darin反击17→Lowen死→回载T21。
+  （注：Armorslayer用过一次后耐久17，武器列表变成"Armorslayer | Iron sword"，要选第一项。）
+- 新计划：不再硬拼。Sain从9,17需3步走到(10,7)/(11,8)再一步到12,3攻击。T21先把Lowen(HP7)撤到12,5；Sain→6,15；T22 Sain→7,10；T23 Sain→10,7、Eli→12,5；T24 Sain→12,3攻击(8伤→11)再Eli妈妈→11,2/13,2（从12,5可到）Rapier11→击杀。
