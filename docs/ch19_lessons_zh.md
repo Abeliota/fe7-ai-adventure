@@ -578,3 +578,10 @@
 - 再重载 ch19_r7_004_t5.sav → 读到 Lowen HP24 EXP61、敌20、flags全0（与本轮 Before-EP 的 31/53 不一致）。
 - **当前 live = 刚加载的 ch19_r7_004_t5.sav 状态（Lowen24/61, 20敌）**。状态追踪混乱，下一步要先重建真实现状（重新读数组/比较）。
 - 教训：**savestate 只在画面上完全稳定（map、无动画）后再 save**；save 后不要马上继续按；每次关键动作前读数组确认。
+
+
+### R406-407 r7 T8 尝试：Kent杀E18(升Lv9) → Wil射E7(→5,HP1) → Lowen Rescue Wil → 之后画面空白/没反应 → reload
+- T8：Kent 6,14→6,13 Steel sword 杀 E18(6,12 HP8)→ 升 **Lv9**；Wil 6,15→4,15 Steel bow 射 E7(4,13 Thunder) 19→**5**，被 Thunder 反击 HP11→**1**；Lowen(5,15) Rescue Wil 成功（Lowen 0x51, Wil0x23）。
+- 但之后：**画面 OCR 全空白（map 状态），Lowen flags 0x51；按 A/B/方向/L 都没恢复**（帧数仍在走，游戏没卡死）。没找到原因。
+- 已 reload ch19_r7_009_t8.sav（T8 起点）→ 当前 live = T8 起点。
+- 下次可试： Wil 射完 E7后，不用 Lowen Rescue，而让 Lowen 直接去打 E7（看 Lowen 从5,15 能否到 E7 相邻格）；或试别的办法腾出 4,15 给 Oswin。
