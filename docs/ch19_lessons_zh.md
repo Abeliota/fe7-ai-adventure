@@ -805,3 +805,13 @@
 - 余下未动：Lowen5,15、Sain5,20、Wil9,17、Hector4,20(背Lyn4)。
 - BFS：Sain/Lowen 现在够不到 E9(4,21) / E2(3,20)（邻格被Hector/Kent占或走不到）。Wil 可射 E4(14,19)。
 - 存 ch19_r8_012_t10c.sav。
+
+
+### R605-610 r8 T90：T11 杀 Cameron、E9、E19 → T12
+- 先回载 012_t10c：**放弃 Wil 射 E4 的尝试**（上一轮实测：Ironbow 只打10，被反击死）→ End → T11。
+- T11 起点：Eli7,12 HP6；Hector4,20 12(背Lyn)；Lowen5,15；Oswin6,11 34；Sain5,20；Kent5,21 7；Wil9,17 4；Cameron 7,11 HP9（Eli 反击打到的）。
+- T11：**Eli Rapier 杀 Cameron**（EXP85）；**Kent 杀 E9(4,21 8hp)**（EXP31）；**Lowen 5,15→4,21（D×6,L）Iron sword 双击杀 E19(3,21 18hp)**（EXP54）。
+  （注意：E14 6,7 26 → 是 Legault，不能打；Oswin 的 Javelin 能打到 6,9/6,8 的 E14 — 别打。）
+- End → EP：Steel lance 打 Hector（12→8）；Eli 被 84% 打但撑住(6)；Lowen 被 98% 打（22→22?）→ **T12**。
+- r8 T12：Eli7,12 6 EXP96；Hector4,20 8(背Lyn4)；Lowen4,21 22 EXP84；Oswin6,11 34；Sain5,20 21；Kent5,21 7；Wil9,17 4；Merlinus。
+  敌：(12) 7,11 15；(14) 9,8 26 (Legault?)；(18) 10,2 17；(10) 10,8 22；(7) 18,13 25；(26) 17,14 25… 存 ch19_r8_013_t12.sav。
