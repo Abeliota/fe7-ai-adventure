@@ -924,3 +924,9 @@
 - End → EP：**Darin Silver lance（95%，23伤）→ Eli HP1→0 → GAME OVER**（Darin 24）。
 - 已回载 024_t19（T19起点：Eli16@13,4；Oswin19；Darin27）。
 - 备注：上轮(T105)从 024_t19 的「Trade Armorslayer → Eli攻击→27→21、Eli→1血」路线也卒于此；маybe要换别的。
+
+
+### R707-712 r8 T107：024_t19 试「Oswin Rescue Eli → End」→ EP Oswin 19→7 → T20g（Oswin7背Eli16、Darin30）
+- T19：Oswin 12,4 → Rescue Eli（Eli16 背上）→ End → EP Darin Handaxe → Oswin 19→7 → T20g。
+- T20g：Oswin12,4 HP7(背Eli16)；Darin30；新援军 (1)0,2 19、(2)0,1 19…
+- 存 ch19_r8_034_t20g.sav。
