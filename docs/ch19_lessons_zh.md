@@ -346,3 +346,11 @@
 - **ch19_r6_019_t22.sav** = T22起点：Eli12,7 HP5; Hector4,20 HP3(背Lyn); Sain9,17 HP21; Kent12,8 HP16; Legault11,2 HP9; Wil13,2 HP1; 敌Darin12,2 **HP14**（Handaxe）。Lowen、Oswin已阵亡。
 - T22尝试：Legault (79%) miss；Wil 13,3 Steelbow (52%) miss→阵亡；Kent 12,3攻击后无伤害；皆回载。
 - 需要的击杀线：Darin 14 → 先chip到≤11 → Eli Rapier 11击杀（Eli打14会剩3并被反击死）。
+
+### R342-343 r6 T22：命中率真相 & 连续miss
+- T22存档(019_t22, Darin14 Handaxe)尝试：Wil→13,3 Steelbow：预测显示 `Wil | 14 | 10 | 15 | 58 | 52 | ...` 我们理解为 我方命中52% → **miss**（死）。
+- 试过顺序：Legault先(显示26/79 → **我方命中=26%**)、Wil先、Kent先、Kent→… 全部miss。
+- 重要发现：预测里的小数字可能是我方命中率：Legault 26%、Kent 44%、Wil 52%；我们误把79/89当自己的命中。
+- 另从017重试：Kent(44%) miss→死；随后Lowen Armorslayer(41%) miss→死（Darin仍19）。
+- 回载 019_t22.sav（T22：(Darin 14 HP, Handaxe)、Eli5、Hector3、Lyn4、Sain21、Kent16、Legault9、Wil1）。
+- 待想：在这种低命中下如何稳定chip 3伤（或改变RN）。
