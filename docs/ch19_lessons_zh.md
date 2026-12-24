@@ -708,3 +708,9 @@
 - T25：Eli→14,8(forest) 打 mage14,7（19→8，88%）；Lowen→15,7 杀之 → Lv14 → EP：Thunder 杀 Lowen → T26：Darin26，Eli20@14,8。
 - T26：Wil Steel bow 打 mage13,7（20→6，80%）；Eli→13,8 补刀杀 → End → EP：Steel lance 敌杀 Wil；Thunder 多法师打 Eli（Eli 升 Lv5）→ **T27：Eli HP2 存活！** 其余皆亡（Lowen/Wil/Legault/Oswin/Kent），剩 Sain21、Hector3、Lyn4。
 - 已存 ch19_r7_031_t27.sav。备选：030_t24c（Eli20 版 T24）。
+
+
+### R517-522 r7 T75：030_t24c → Lowen 打 mage12,5(20→7)被反杀 → T25 Legault 收掉该法师 → EP Legault死、Eli HP9 → T26b Darin26
+- 030_t24c：Lowen 13,8→12,6 攻 mage12,5（94%命中，14伤→20→7）；但法师反击70%/10伤 → Lowen6→0 阵亡。→EP Thunder杀Wil →T25。
+- T25：Legault(背Eli)13,7→12,6 攻 7血法师 → 击杀（EXP43）→ End→EP：Thunder杀Legault，Eli掉落12,6被打到 **HP9** 存活 → T26：Darin26。
+- 剩：Eli Lv5 HP9@12,6、Sain21@5,19、Hector3(背Lyn4)、Merlinus。已存 ch19_r7_032_t26b.sav。
