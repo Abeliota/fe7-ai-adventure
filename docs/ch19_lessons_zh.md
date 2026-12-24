@@ -993,3 +993,9 @@
 - T20：Oswin 10,7→12,5（R,R,U,U）；Legault 没动；EP Handaxe 打 Legault 25%→HP7 撑过 → T21。
 - T21：Oswin 12,5→12,4（Up×2; Down是往南！）→ Javelin 命中 **34→29**；Legault 12,3 打 Darin → **MISS**（EXP15）；End→EP：**Darin Silver lance 70%/20伤 → Legault 7→0 阵亡** → T22（Darin 32）。
 - T22：Eli9,9 16；Oswin12,4 34；Lowen7,10 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin32。新援军 10,2/9,2 19；6,1/7,1 22；0,2 19；0,1 20。存 ch19_r8_048_t22.sav。
+
+
+### R773-778 r8 T118：T22 Oswin Javelin MISS（59%）；Eli→11,7；EP Darin Handaxe + Thunder×2 打 Oswin 34→18 → T23（Darin29）
+- T22：Oswin12,4 Javelin → forecast「32 | 34 | 59 | Silverlance」→ **MISS**；Eli 9,9→11,7（R,R,U,U）→Wait。
+- End→EP：Darin Handaxe（打Oswin）＋2个Thunder（87%）→ Oswin 34→**18** → T23：Darin 29；Oswin18@12,4；Eli16@11,7。
+- 敌19：10,2/9,2 19→移走；9,1 22、9,3 22、5,2 19、5,1 20… 存 ch19_r8_049_t23.sav。
