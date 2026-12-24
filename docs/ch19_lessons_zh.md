@@ -290,3 +290,7 @@
 ### R319-320 r6 T13→T15
 - T13：Legault Steel sword 打 E9 未命中（85%? 失手，Legault HP23）；Oswin→8,9 Javelin杀E9；Sain杀E23（Slim飞马）。EP无战。
 - T14：Legault→13,9 Steel sword 15×2（速度双击）杀E6；EP E13(→14,8 HP25)用Handaxe打Legault（HP23不变）。→T15红16（boss组+边角）。
+
+### R321-323 r6 T15→T16
+- T15：Legault→14,9 Steel sword 13×2 杀E13(HP25)；Oswin 8,9→10,9；Kent 6,13→6,12（注：Kent的mov=7不是8，原先计划Kent→9,8 cost8到不了）。EP无战斗。
+- T16起点：Eli9,9 HP5、Hector4,20 HP3(背Lyn)、Lowen6,10 HP24(背Wil)、Oswin10,9 HP30、Sain5,19、Kent6,12 HP16、Legault14,9 HP23。红15：boss组(E0 12,2;E17 13,3;E22 11,3) + 边角。
