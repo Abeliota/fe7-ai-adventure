@@ -1137,3 +1137,10 @@
 - EP：Darin Handaxe 打 Oswin 28→22；Oswin 反击 Javelin → Darin 27→25 → T22。
 - T22：Eli12,7 16；Oswin13,3 22；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin25；敌19（10,2/9,2 19；6,1 23；7,1 22；0,2 20；0,1 20…）。存 ch19_r8_069_t22.sav。
 - ★"Oswin Javelin（不反击）＋Eli 退到12,7（脱离Silver lance）"是个可行节奏：每回合 Harin −5~6+3，慢慢磨到25了。
+
+
+### R917-922 r8 T149：T22 — Oswin Javelin MISS（22→16）；Eli Rapier 25→21；End→EP Silver lance 87% 杀 Eli → GAME OVER → 回 069_t22
+- T22：Oswin Javelin → MISS（Handaxe 态）→ 被反击 22→16；Eli 12,7→12,3 Rapier → 25→21（HP16 未损）；其余 Wait → End。
+- EP：Darin Silver lance 87%/23伤 → **Eli 16→0 → GAME OVER**（Darin24）。
+- 回载 069_t22（T22 起点：Darin25；Oswin22@13,3；Eli16@12,7）。
+- 注：这轮「Oswin 打 + Eli 打」后 EP 还是 Silver lance 打 Eli。要过关需要：Eli 在 EP 前离开 Darin 邻格（但打过就走不了），或当回合直接打死 Darin。
