@@ -797,3 +797,11 @@
 - 从 010_t10：Kent 6,15 选中后 **U×1→A → 到 6,14（menu Item/Wait）成功**；但从6,14继续（B回菜单再U×4,R）→ 回到6,15不动。
 - 又试 U×5→A、U×2→A 都不动（Kent 保持6,15 0x1）。地形上看 6,13/6,12/6,11(Oswin)/6,10(forest)/7,10 应可通（BFS 7步）——实机不行，原因不明（可能 pass 友军或 forest 消耗处）。
 - 已回载 010_t10（T10 起点，Oswin已动、Eli未动）。下一步可试：Eli先打Cameron（31→20）后，改让 **Lowen** 去打 Cameron（过BFS оно может）或换别的位置。
+
+
+### R599-604 r8 T89：T10 —— Eli Rapier 打 Cameron 31→20（Eli HP6）；Kent 走 L,D×6 到 5,21 打 E9 18→8（HP17→12）
+- Eli 6,16→7,12（U×4,R）Rapier→Cameron 31→20；Cameron 反击13 → Eli 19→6。
+- Kent 6,15→5,21（L,D×6，经5,15→5,20 Sain 等友军，可行！）→ Steel sword 打 E9(4,21 18HP) → 18→8；被 Slim lance 反击 HP17→12。
+- 余下未动：Lowen5,15、Sain5,20、Wil9,17、Hector4,20(背Lyn4)。
+- BFS：Sain/Lowen 现在够不到 E9(4,21) / E2(3,20)（邻格被Hector/Kent占或走不到）。Wil 可射 E4(14,19)。
+- 存 ch19_r8_012_t10c.sav。
