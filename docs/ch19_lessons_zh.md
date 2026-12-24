@@ -1029,3 +1029,10 @@
 - End→EP：Darin 切 Silver lance（87%/24伤）→ Eli 16→0 → GAME OVER（Darin 20）。
 - 已回载 049_t23。
 - ★发现：Eli 对 Darin 的 Rapier 伤害并不固定——暴击可到 12。若能在 Darin 17 血时补上别的一击/下一回合……但这轮 EP 又死在 Silver lance。
+
+
+### R809-814 r8 T125：回042_t17重做T17——补上之前「其他人没动」的空档：Oswin→12,5；Eli→12,7；Lowen→11,7 → T18b 四人贴身围Darin
+- 042_t17 T17：Legault→12,4 杀 E17（同前）；**然后补动其他人**（之前轮次 T17 只动了 Legault 就 End 了）：Oswin 10,7→12,5（R,R,U,U）；Eli 9,9→12,7（U,U,R,R,R）；Lowen 7,10→11,7（BFS 7步）；Kent 的走位没成（目标被Eli占了，仍在7,9）。
+- End→EP：Legault 挨 Handaxe(26%)+Flux → 18→7 → **T18b**。
+- T18b：Oswin12,5 34；Eli12,7 16；Lowen11,7 22；Legault12,4 7；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin34；E22 11,3 19；E17剩13,3 19?（清单里未见13,3=已死）；敌13只。存 ch19_r8_054_t18b.sav。
+- ★这是比之前更好的阵形：Oswin(34)、Lowen(22)、Eli(16)、Legault(7) 全在 Darin 身边。
