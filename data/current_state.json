@@ -1,21 +1,21 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-24T17:31:53+08:00",
-  "observed_at": "2026-12-24T17:31:53+08:00",
+  "updated_at": "2026-12-24T17:45:57+08:00",
+  "observed_at": "2026-12-24T17:45:57+08:00",
   "mode": "playing",
-  "status_label": "r6 T10 起点（不作弊）：Hector背着Lyn(HP4)在4,20；Oswin6,11 HP34；红了26（4只飞马在下方）",
+  "status_label": "r6 T11 起点（不作弊）：已杀Cameron、E18/E11；Eli HP10、Hector HP7(背Lyn)；红23",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
   "chapter_title_zh": "龙之门（暂译）",
   "story": "艾利乌德篇",
-  "turn": 10,
+  "turn": 11,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "T8(重试版)：保守站位（Oswin6,14;Lowen6,15;Eli6,16;Hector5,16;Sain6,17;Kent6,13）→EP无战斗（上一版Kent前压6,11被Cameron Halberd杀→已弃）。T9：Hector 5,16→4,20用Rescue背Lyn（避开左下刷出的2只飞马E7/E18）；Oswin→6,11引Cameron。EP：Cameron打Oswin（38→34，Oswin反击Cameron: Javelin 12×?）；飞马打Hector（20→16，Slim lance无伤）；又有新飞马增援E19/E23等。→T10 红26。",
-  "recovery_point": "saves/states/ch19_r6_007_t10.sav",
-  "recovery_point_description": "Ch19 r6 T10 起点（红26）：Eli6,16 HP19；Hector4,20 HP16（背Lyn）；Lyn4,20 HP4（被背）；Lowen6,15 HP24（背Wil）；Oswin6,11 HP34；Sain6,17 HP21；Kent6,13 HP16；Wil6,15 HP1；Merlinus11,21 HP20。飞马：E7 3,20、E18 5,20、E19 0,21、E23 1,20。",
+  "progress_zh": "T10：Sain→5,19杀E18(飞马)；Lowen→6,10杀E11(HP2)；Oswin Javelin打Cameron(HP19→7，Oswin38→34→30)；Eli→7,12 Rapier打Cameron(有效13)→杀（升级，得Halberd）；EP：E12(→7,11 HP14) Ironlance打Eli（19→10）；飞马打Hector（16→7）；→T11红23。",
+  "recovery_point": "saves/states/ch19_r6_008_t11.sav",
+  "recovery_point_description": "Ch19 r6 T11 起点（红23）：Eli7,12 HP10 EXP62；Hector4,20 HP7（背Lyn HP4）；Lowen6,10 HP24（背Wil HP1）；Oswin6,11 HP30；Sain5,19 HP21；Kent6,13 HP16；Merlinus11,21 HP20。敌：E12 7,11 HP14；飞马E7 3,20、E19 5,20、E23 4,21；E14 6,7 HP26；E9 14,9；等。",
   "previous_stable_checkpoint": "saves/states/ch19_r2_001_t1.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
@@ -147,18 +147,13 @@
       "status": ""
     }
   ],
-  "enemies_remaining": 26,
+  "enemies_remaining": 23,
   "enemy_boss": "E0 12,2 HP34 Darin（General，不移动）；Cameron已击破",
   "enemy_positions": [
     [
       12,
       2,
       34
-    ],
-    [
-      7,
-      11,
-      19
     ],
     [
       14,
@@ -182,7 +177,7 @@
     ],
     [
       20,
-      14,
+      16,
       24
     ],
     [
@@ -196,33 +191,28 @@
       22
     ],
     [
-      17,
-      10,
+      14,
+      9,
       22
     ],
     [
-      21,
-      3,
+      16,
+      2,
       17
     ],
     [
       7,
-      10,
-      2
+      11,
+      14
     ],
     [
-      9,
+      21,
+      15,
+      25
+    ],
+    [
+      6,
       7,
-      25
-    ],
-    [
-      19,
-      14,
-      25
-    ],
-    [
-      1,
-      8,
       26
     ],
     [
@@ -246,11 +236,6 @@
       18
     ],
     [
-      0,
-      21,
-      18
-    ],
-    [
       21,
       1,
       22
@@ -266,8 +251,8 @@
       19
     ],
     [
-      1,
-      20,
+      4,
+      21,
       18
     ],
     [
@@ -392,9 +377,9 @@
     "【T9→T10】Eli→6,16避开E6 Steel lance/Longbow；T9 EP Oswin6,12 HP18→6（Armorslayer/Ironlance/Thunder/Ironbow集火，存活）；Eli6,16 HP1被Longbow打但活；Lowen6,17被Slim lance打但7；全员存活→T10红31。",
     "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。"
   ],
-  "recovery_point_sha256": "30521f2a35b5cf0c80c282bec799dbb2d778fbc6ee0db9b49309ab1eda42b221",
-  "enemy_scanned_count": 26,
-  "enemy_inferred_remaining": 26,
+  "recovery_point_sha256": "fdeaf796cff1db3f4967cde5cf903e4b590c01fde787ce9c99ffe40f5b0f32f6",
+  "enemy_scanned_count": 23,
+  "enemy_inferred_remaining": 23,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "第19章通关（Ch20准备画面：目标Defeat Oleg）。",
   "recovery_timeline_id": "ch19-restart-04",
@@ -478,6 +463,7 @@
     "★R306 r6 T2-T4 突破：T2 用 **Hector Rescue Lyn**（Lyn在6,13杀E13后HP4，Hector到6,14用Rescue把她背走）→ EP Lyn无伤存活！T3：Oswin Javelin杀E9(6,15)；Hector背Lyn走5,17并把Lyn Drop在5,18；Kent Steel sword杀E6(6,20)；Sain→7,20、Wil→7,21、Lowen→7,18；EP：Oswin坦住Armorslayer/Longbow并升Lv20(HP38)，Lyn被Steelbow(32%)打但没死HP4。进T4红23。",
     "R307-308 r6 T4：Oswin杀E7(残血)；Lowen→5,15 Iron sword杀E10；Wil→8,17 Steelbow杀E2(升Lv8)；Lyn→5,19；EP Lowen挨多下Still alive HP24；T5红25（增援出现）。注：发现Hector不能用武器(Longsword是剑)；Sain mov只有6(到不了6,15)。",
     "R309-311 r6 T5→T8：T5杀E4(掉Door Key于Lowen)+E23；T6杀E19/E10，打残E18、E7；T7 杀E18( Kent升Lv8？)与E7(Oswin)；Lowen Rescue Wil(HP1)保护。T7 EP无战斗。T8：红22。",
-    "R312-313 r6 T8-T10：T8保守站位（Kent留6,13）→EP无战斗。T9 Hector→4,20 Rescue Lyn（避左下刷的两只飞马E7/E18），Oswin→6,11引Cameron。EP：Cameron打Oswin（38→34），飞马打Hector（20→16）；又刷2只飞马→T10红26。Lyn被Hector背着(HP4)；Wil被Lowen背着(HP1)。"
+    "R312-313 r6 T8-T10：T8保守站位（Kent留6,13）→EP无战斗。T9 Hector→4,20 Rescue Lyn（避左下刷的两只飞马E7/E18），Oswin→6,11引Cameron。EP：Cameron打Oswin（38→34），飞马打Hector（20→16）；又刷2只飞马→T10红26。Lyn被Hector背着(HP4)；Wil被Lowen背着(HP1)。",
+    "R314-315 r6 T10→T11：T10用Sain杀E18、Lowen杀E11、Oswin+Eli(Rapier骑克13)杀Cameron(7,11)。注意：Cameron会优先Halberd杀骑兵(Kent)；E1(7,11)就是Cameron(HP31→19)；E14(1,8)是另一个Lv12。EP：E12 Ironlance打Eli(19→10)，飞马打Hector(16→7)。T11红23。"
   ]
 }

@@ -271,3 +271,8 @@
 - T8教训：Kent若前进到6,11会被Cameron(Halberd)打死（v1）。改用保守站位（Kent留6,13，Oswin→6,14，Lowen6,15，Eli6,16，Hector5,16，Sain6,17）→EP无战斗。
 - T8 EP后左下刷出2只飞马（E7 0,21 / E18 1,20，武器Steel lance/Slim lance，HP18）。T9：Hector→4,20 用Rescue背起Lyn（避飞马）；Oswin→6,11引Cameron。EP：Cameron打Oswin（38→34；Oswin反击Javelin 12×2），飞马打Hector（20→16；Slim lance无伤），又刷2只飞马→T10红26。
 - T10起点：Hector4,20 HP16背Lyn(HP4)；Oswin6,11 HP34；Lowen6,15 HP24背Wil(HP1)；Eli6,16；Sain6,17；Kent6,13 HP16。飞马E7 3,20/E18 5,20/E19 0,21/E23 1,20。
+
+### R314-315 r6 T10→T11：击杀Cameron
+- T10：Sain→5,19杀E18；Lowen→6,10杀E11(HP2)；Oswin Javelin→Cameron HP19→7（Oswin HP34→30）；Eli→7,12 Rapier（骑克，13伤）→杀Cameron（升级得Halberd，HP19→10被E12 Ironlance反击）。
+- 教训：Cameron优先用Halberd打骑兵（Kent HP16会被21伤秒杀）；必须先手杀他或让骑兵远离。
+- T10 EP：E12→7,11 HP14 打Eli(19→10)；飞马打Hector(16→7)。→T11红23。T11起点：Eli HP10、Hector HP7（背Lyn）、Lowen HP24（背Wil HP1）、Oswin HP30、Sain HP21、Kent HP16。
