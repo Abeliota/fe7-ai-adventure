@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-25T00:57:02+08:00",
-  "current_state_updated_at": "2026-12-25T00:56:59+08:00",
+  "generated_at": "2026-12-25T01:14:36+08:00",
+  "current_state_updated_at": "2026-12-25T01:14:33+08:00",
   "generator": "tools/build_archive.py",
   "source_data": {
     "audit_findings.json": {
@@ -21,8 +21,8 @@
       "bytes": 106040
     },
     "current_state.json": {
-      "sha256": "c4607f71d25acbdebe867d3d7d65f5250b036009596dcc48ea170a971917f4fc",
-      "bytes": 49061
+      "sha256": "6414e89aa941bf7f88922b8d472acc384fc6f7f01a295e8a46bbffdb495b67ad",
+      "bytes": 49118
     },
     "experience_scenes.json": {
       "sha256": "0bf36f2448bfc0ce2467d23e2fc232a460dbb86a8ccd1324dfecaa8080ef4b45",
@@ -41,8 +41,8 @@
       "bytes": 7208
     },
     "saves_index.json": {
-      "sha256": "f5b5ccc7cb9f77ec053b0be81f85fa70a86aa1ca6701ed6b03508cc10913287e",
-      "bytes": 1116434
+      "sha256": "58fbc797ecc573c219c0e40874b7efe6bfad767118651b14461fd3a1091efe21",
+      "bytes": 1116892
     },
     "screenshots.json": {
       "sha256": "bf4a469b530b24edcd92004e99760220bf1056133bb2643438755b90e03d3379",
@@ -73,8 +73,8 @@
     "events": 573,
     "experiences": 21,
     "screenshots": 271,
-    "saves": 2391,
-    "saves_unique_sha256": 2377,
+    "saves": 2392,
+    "saves_unique_sha256": 2378,
     "audit_findings": 15,
     "timelines": 54,
     "avatars": 37,
