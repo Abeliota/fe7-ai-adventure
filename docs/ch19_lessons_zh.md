@@ -917,3 +917,10 @@
 - 回菜单 → Attack → **Armorslayer** → forecast「Eliwood | 27 | 16 | 152 | Mt | 51 | … | Darin | Handaxe」→ 确认。
 - 结果：**Darin 27→21**（6 伤？）、**Eli 升级 Lv4→5（HP21）**；被 Handaxe 反击 → **Eli HP16→1**。
 - T19f：Eli12,3 HP1（Lv5）持Armorslayer；Oswin12,4 HP19；Darin21；其余同024。存 ch19_r8_033_t19f.sav。
+
+
+### R701-706 r8 T106：T19f → Oswin Javelin 又 MISS（19→13）→ End → EP Darin Silver lance 95%/23伤 打死 1血 Eli → GAME OVER → 回 024_t19
+- T19f（Eli 1血@12,3、Darin21、Oswin19@12,4）：Oswin Javelin fore 71% → **MISS**；被 Handaxe 反击 19→13。
+- End → EP：**Darin Silver lance（95%，23伤）→ Eli HP1→0 → GAME OVER**（Darin 24）。
+- 已回载 024_t19（T19起点：Eli16@13,4；Oswin19；Darin27）。
+- 备注：上轮(T105)从 024_t19 的「Trade Armorslayer → Eli攻击→27→21、Eli→1血」路线也卒于此；маybe要换别的。
