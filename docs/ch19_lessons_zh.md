@@ -230,3 +230,7 @@
 - r2_001_t1.sav = r2线真正的T1起点（8人+Merlinus，全满HP：Eli19/Hec26/Lyn26/Lowen31/Oswin38/Sain24/Kent23/Wil25/Merlinus20；Eli带Vulnerary1、Mine1）。r3_001_t1_afterE14.sav = r2 T1里 Lyn 6,16杀E14后（r4就是从这开始的，即r4 T2=其后续）。
 - T45时间魔法试验1：让Lyn进12,6 + Sain到6,13吸引E7 Thunder以改变RN序列 → E7 Thunder命中(dmg11) Sain，随后Luna仍命中Lyn → GAME OVER。已reload 054。
 - live 已回 ch19_r4_054_t45.sav。
+
+### R301 重开启动：回 r2_T1 重打，T1 已杀E14
+- 重载 ch19_r2_001_t1.sav，按 r3 的 T1 走法：Lyn 8,17→6,16 用Mani Katti两击杀E14（反击13→Lyn HP13，EXP36）。结果与 ch19_r3_001_t1_afterE14.sav 一致。
+- 之后重打 r4 的 T1 余下动作（Eli→6,18; Lowen→9,19 从Sain Trade Iron sword; Sain→8,18; Kent Trade Javelin→Oswin）时出现光标误操作，已回载 ch19_r3_001_t1_afterE14.sav（= Lyn杀E14后的干净状态，Eli6,19/Hector6,17/Lyn6,16/Lowen5,18/Oswin7,18/Sain9,18/Kent7,19/Wil8,19）。下一轮继续做T1的移动/交易。
