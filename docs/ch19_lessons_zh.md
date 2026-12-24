@@ -842,3 +842,8 @@
 - End→EP：E26(14,8 25) 用 Handaxe 打 Legault（17%命中…）→ Legault HP23（EXP81，未伤）→ **T15**。
 - r8 T15：Oswin8,9 34(背Eli6)；Legault13,9 23；Hector4,20 4(背Lyn4)；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4；Merlinus。
   敌16：Darin34；E26 14,8 25；E22 11,3 19；E17 13,3 19；E21 4,5 20；E16 0,3 21；E15 2,1 25；E18 0,2 17；E3 1,2 21；E4 14,19 23；E6 14,20 22；E5 1,9 23… 存 ch19_r8_018_t15.sav。
+
+
+### R635-640 r8 T95：T15 — Legault（13,9→14,9）Steel sword 杀 E26(14,8 25hp)（EXP23）
+- 注意：Legault 在13,9 时菜单只有 ['Item','Wait']（14,8 是斜角不算相邻！）→ B取消 → Right 走到14,9 → Attack → Steel sword → 杀 E26 → EXP23（升级）。
+- T15 剩：Oswin(8,9 背Eli)、Hector、Lowen、Sain、Kent、Wil 未动。敌：Darin34；E22 11,3 19；E17 13,3 19；E21 4,5 20；E16 0,3 21；E15 2,1 25；E18 0,2 17；E3 1,2 21… 存 ch19_r8_019_t15b.sav。
