@@ -1022,3 +1022,10 @@
 ### R797-802 r8 T122：T23 试让 Oswin 去打 Thunder 法师(9,3)——走位没走通（12,4→9,3 的 L,L,L,U 被挡），回退；状态仍为 049_t23
 - 049_t23 起：想先清法师（Oswin 12,4 → 9,3 方向 L,L,L,U）→ 没移动成功（Oswin 仍 12,4）；已 B 取消选中。
 - 状态恢复为 T23 起点（Darin29；Eli16@11,7；Oswin18@12,4）。
+
+
+### R803-808 r8 T123：★Eli Rapier 出了 12 伤（29→17，疑似暴击×3）并升Lv（HP21）！→ 但 EP Darin Silver lance 87% 又杀 Eli → GAME OVER → 回049_t23
+- T23：Oswin Javelin → MISS → 反击 18→12；然后 Eli 11,7→12,3 Rapier → **29→17 = 12 伤**（此前同为Rapier都只有4伤——疑似暴击×3）→ EXP 13（升级，HP上限变21）。
+- End→EP：Darin 切 Silver lance（87%/24伤）→ Eli 16→0 → GAME OVER（Darin 20）。
+- 已回载 049_t23。
+- ★发现：Eli 对 Darin 的 Rapier 伤害并不固定——暴击可到 12。若能在 Darin 17 血时补上别的一击/下一回合……但这轮 EP 又死在 Silver lance。
