@@ -761,3 +761,9 @@
 - T5：End（空过）→EP（Lowen HP31→24? 24→22…）→T6。
 - T6：Lowen 5,15 杀 6,15 敌(7hp)；Oswin 6,16 Javelin → 6,14 敌 20→2；Kent 6,19→6,15 Steel sword 杀 6,14 敌；End→EP（Wil 被 Longbow 打 HP18→4, Lyn 被 Steelbow 28% — 活着）→T7。
 - r8 T7：Eli6,18 19；Hector5,17 20；Lyn5,19 4；Lowen5,15 22；Oswin6,16 38；Sain7,20 21；Kent6,15 23；Wil8,17 4；Merlinus。敌 26（E14 6,9 26；E19 6,14 19；E18 20,16 17；E26 16,16 25…）。存 ch19_r8_006_t7.sav。
+
+
+### R563-568 r8 T7→T8：Oswin/Sain/Lyn 清掉 6,14 与 4,20 → EP Wil 被 Longbow 打死（HP4→0）→ T8
+- T7：Oswin 6,16 Javelin 杀 6,14 敌(19hp)；Sain 7,20→5,20 Steel lance 打 4,20 敌 22→3；Lyn 5,19→4,21 Mani Katti 杀 4,20 敌(3hp)。
+- Wil(8,17 HP4) 没合适目标（8,16是墙，BFS 找不到能射 E2 的位）；Lowen 也够不到 E9(4,13)。→ End → EP：**Longbow 杀 Wil**（HP4→0）→ T8。
+- r8 T8：Eli6,18 19；Hector5,17 20；Lyn4,21 4；Lowen5,15 22；Oswin6,16 38；Sain5,20 21；Kent6,15 23；Merlinus。已存 ch19_r8_007_t8.sav。（教训：T7 应把 Wil 挪到安全处；可回 006_t7 重来。）
