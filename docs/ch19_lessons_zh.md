@@ -596,3 +596,11 @@
 - 尝试4：Kent Steel sword(0伤)先攻 → 被反杀(HP16→0) → GAME OVER
 - 已回载 018_t19b。
 - 观察：Darin 反击极痛（Silver lance 23/89%、Handaxe 14）；命中率不高（43-50%）→ 需要找能连中的顺序或改变战术。
+
+
+### R438-443 r7 T60：回T17重做「只Eli打的T18」分支 → EP走完后Eli仍被Darin打死 → 回018_t19b
+- reload 016_t17 → 重做T17（Oswin→12,6；Eli Trade Armorslayer；Wait）→End→T18 → Eli→12,3 Armorslayer 命中→Darin 27；然后**不做其他攻击**直接 End。
+- 反复等&读：期间“看似T19，flags全0、Eli10、Darin30”的读数其实仍是 EP 中/未稳——随后 Darin 用 Silver lance/Handaxe 打 Eli → GAME OVER。ankle 又 GA。
+- 结论：**不先解决“Darin每EP都会打Eli”问题（Eli HP10 一打就死），光磨Darin不行**；上一条T18路线（顺手动Oswin/Lowen/Kent）EP里Darin改打了Wil（Wil死）→T19b——那条线上的T19b 4种顺序全试过也失败。
+- 回载 ch19_r7_018_t19b.sav（T19b）。
+- 备注：多次“stable 8”读数后被证明是 EP 暂停/等待（不是真新回合）——必须谨慎；可能需要长按A/继续轮询更多时间，或者干脆用更简单可靠的“事件驱动”(看OCR有没有变化)。
