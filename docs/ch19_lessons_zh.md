@@ -457,3 +457,8 @@
   - → **T24：Darin 25**。
 - 已存 **ch19_r6_022_t24.sav**：Eli9,4 HP5(被Kent背)；Kent9,4 HP16；**Lowen11,2 HP4**；Oswin11,3 HP6；Sain12,3 HP7；Hector4,20；Lyn4,20；Merlinus。Legault阵亡。
 - （之前round32/33/34的Drop实验都令Eli暴露，被Poison lance杀→GAME OVER）
+
+### R375-376 r6 T24：Kent Drop Eli 仍落10,4（不是9,3）；随后光标/OCR导航混乱→回载
+- T24(022_t24)：读档→Kent Drop→按Up→Eli落10,4（flags0x2）。
+- 想攻击时L循环/光标定位失败(OCR空白)，折腾未打成→回载 022_t24。
+- 待办：T24 Darin25；Eli被背(不能用)或Drop后0x2(不能用)。
