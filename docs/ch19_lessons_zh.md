@@ -896,3 +896,10 @@
 - 022_t18 读档时注意：存档带 Eli “已选中(0x1)”态（OCR 空屏）→ 先 B 取消再 L循环选人。
 - T18：Oswin Javelin 命中 34→29；Eli Item→Vulnerary→Use 6→16；End→EP Darin Handaxe 打 Oswin（19 HP 未损）→T19d。
 - T19d：Eli13,4 16；Oswin12,4 19；Darin27；Legault14,9 23；Hector4,20 4背Lyn4；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4。存 ch19_r8_030_t19d.sav。
+
+
+### R683-688 r8 T103：T19d→T20d — 与上一轮完全同轨迹（Oswin Javelin MISS、Eli Rapier 27→23、EP Silver lance MISS）→ 又回 T20（=025_t20 同局面）
+- T19d：Oswin Javelin → MISS → 被 Handaxe 反击 19→13；Eli 13,4→12,3 Rapier → 27→23；EP Darin Silver lance 88% 打 Eli → MISS → T20d。
+- T20d：Eli12,3 16；Oswin12,4 13；Darin26；援军 (1)0,2 20、(2)0,1 20… — **状态和 025_t20 完全相同**。
+- 结论：T18 换序（Oswin先打/Eli后吃Vulnerary）对乱数没有实质影响；T20 这关还是无解（4种走法都试过）。
+  也许要到 T17（021_t17）或更早改走法，才能打破这个循环。
