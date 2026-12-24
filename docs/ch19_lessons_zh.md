@@ -224,3 +224,9 @@
 - 从9,7 Lyn的移动范围到不了任何法师相邻格；要先在威胁区(如12,6)停一回合→被Luna打→Lyn HP4即死(GAME OVER)。双法师威胁集相同，无法只让一个攻击；Rescue也无安全站位。
 - 右侧安全走廊(17,8/17,7/16,7/17,6/17,5等)虽不受威胁，但与我们的安全区不连通，中间隔着E24/E25威胁(17,9/17,10等)。左侧E7也封住。
 - 结论：以当前队伍与站位，无可行推进路线；已连续5轮停滞。
+
+### 用户新指示（2026-12-24 22:15 本地）：回到早期存档重开；不限制时间魔法（save/load）使用，只要通关
+- 已查：ch19_000_prep.sav 的玩家单位数组其实有21个（P0-P20），但 Prep 画面「Pick units」只能选中3个（Eli/Hector/Lyn），光标怎么走都只在3人之间；外面那18个选不到。
+- r2_001_t1.sav = r2线真正的T1起点（8人+Merlinus，全满HP：Eli19/Hec26/Lyn26/Lowen31/Oswin38/Sain24/Kent23/Wil25/Merlinus20；Eli带Vulnerary1、Mine1）。r3_001_t1_afterE14.sav = r2 T1里 Lyn 6,16杀E14后（r4就是从这开始的，即r4 T2=其后续）。
+- T45时间魔法试验1：让Lyn进12,6 + Sain到6,13吸引E7 Thunder以改变RN序列 → E7 Thunder命中(dmg11) Sain，随后Luna仍命中Lyn → GAME OVER。已reload 054。
+- live 已回 ch19_r4_054_t45.sav。
