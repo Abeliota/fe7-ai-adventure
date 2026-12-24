@@ -947,3 +947,9 @@
 - T19 空过 → EP Darin Handaxe 打 Oswin 19→13；Darin 27→30；新援军 (1)0,2 19、(2)0,1 19 → T20i。
 - T20i：Oswin Javelin（forecast 显示 Darin 是 Handaxe 态）→ **MISS**（71%）→ Darin30 不变；反击未中，Oswin13 无损 → T20j。
 - 剩 Eli（13,4 HP16）未动。存 ch19_r8_037_t20j.sav。
+
+
+### R731-736 r8 T111：T20j — Eli Rapier 30→26（未损），EP Darin 换 Silver lance 87%/24伤 → 打死 Eli → GAME OVER → 回 024_t19
+- T20j：Eli 13,4→12,3 Rapier → 30→26（HP16 无损）。
+- End → EP：Darin **Silver lance（87%/24伤）→ Eli 16→0 → GAME OVER**（Darin 29）。
+- 已回载 024_t19（T19 起点）。
