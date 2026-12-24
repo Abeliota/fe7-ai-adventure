@@ -953,3 +953,11 @@
 - T20j：Eli 13,4→12,3 Rapier → 30→26（HP16 无损）。
 - End → EP：Darin **Silver lance（87%/24伤）→ Eli 16→0 → GAME OVER**（Darin 29）。
 - 已回载 024_t19（T19 起点）。
+
+
+### R737-742 r8 T112：回 016_t14 试「全军北上重新集结」→ Wil 前进到 12,17 被 Longbow 打死（4血）→ T15b
+- T14：Legault 9,8→13,9 杀 E7（同前）；Lowen 4,21→6,16；Sain 3,21→6,18；Kent 5,21→6,15；Wil 9,17→12,17。
+- End→EP：Longbow 打 Wil（4血）→ **Wil 阵亡**；Legault 被 Handaxe 打（17%，未伤？HP23 EXP81）→ T15b。
+- T15b：Oswin6,11 34；Eli9,9 6；Legault13,9 23；Lowen6,16 22；Sain6,18 21；Kent6,15 7；Hector4,20 4背Lyn4；Wil死；Merlinus。
+- 教训：Wil（4血）不该前压到 12,17（Longbow 射程）。要集结也把 Wil 留后面。
+- 存 ch19_r8_039_t15b.sav。
