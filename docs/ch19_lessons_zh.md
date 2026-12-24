@@ -767,3 +767,8 @@
 - T7：Oswin 6,16 Javelin 杀 6,14 敌(19hp)；Sain 7,20→5,20 Steel lance 打 4,20 敌 22→3；Lyn 5,19→4,21 Mani Katti 杀 4,20 敌(3hp)。
 - Wil(8,17 HP4) 没合适目标（8,16是墙，BFS 找不到能射 E2 的位）；Lowen 也够不到 E9(4,13)。→ End → EP：**Longbow 杀 Wil**（HP4→0）→ T8。
 - r8 T8：Eli6,18 19；Hector5,17 20；Lyn4,21 4；Lowen5,15 22；Oswin6,16 38；Sain5,20 21；Kent6,15 23；Merlinus。已存 ch19_r8_007_t8.sav。（教训：T7 应把 Wil 挪到安全处；可回 006_t7 重来。）
+
+
+### R569-574 r8 T7 重做：Wil 先撤到 8,21 → EP Longbow 改打 Kent（23→17）→ T8b（Wil 救回）
+- 重载 006_t7：T7 同前（Oswin杀6,14；Sain→5,20 打4,20→3；Lyn→4,21 杀之）；**Wil 8,17→8,21（D×4）撤退**；End。
+- EP：Longbow 打 Kent（59%）HP23→17；Wil 安然无恙 → **T8b**：Eli6,18 19；Hector5,17 20；Lyn4,21 4；Lowen5,15 22；Oswin6,16 38；Sain5,20 21；Kent6,15 17；Wil8,21 4；Merlinus。已存 ch19_r8_008_t8b.sav。
