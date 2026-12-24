@@ -754,3 +754,10 @@
 - T3：Oswin 6,16 Javelin 杀 E9(6,15)；Hector 6,14→5,17 → **Drop Lyn→6,17**（在 drop 界面按 Right 即选中6,17）；Kent 7,19→6,19 Steel sword 杀 E6(6,20)；Sain→7,20；Wil→7,21；Lowen→7,18。
 - End → EP：Oswin 被攻击/反击 → **升 Lv20（HP39）**；Lyn 被 Steelbow 12% 打…избежала；→ **r8 T4**：Eli6,18 HP19；Hector5,17 HP20；Lyn6,17 HP4；Lowen7,18 HP31；Oswin6,16 HP38；Sain7,20 HP21；Kent6,19 HP23；Wil7,21 HP25；Merlinus。
 - 敌：E7 6,15 HP9；E10 5,16 HP20；E2 8,15 HP24；... 与 r7 T4 一致（同样轨迹）。已存 ch19_r8_003_t4.sav。
+
+
+### R557-562 r8 T4→T7（照 r7 路线）
+- T4：Oswin 杀 E7(6,15)；Lowen 7,18→5,15（L,U,U,U,L）Iron sword 杀 E10(5,16)；Wil 7,21→8,17 Ironbow 打 E2(8,15) 24→4（Wil HP25→18/EXP86）；Lyn→5,19；End→T5。
+- T5：End（空过）→EP（Lowen HP31→24? 24→22…）→T6。
+- T6：Lowen 5,15 杀 6,15 敌(7hp)；Oswin 6,16 Javelin → 6,14 敌 20→2；Kent 6,19→6,15 Steel sword 杀 6,14 敌；End→EP（Wil 被 Longbow 打 HP18→4, Lyn 被 Steelbow 28% — 活着）→T7。
+- r8 T7：Eli6,18 19；Hector5,17 20；Lyn5,19 4；Lowen5,15 22；Oswin6,16 38；Sain7,20 21；Kent6,15 23；Wil8,17 4；Merlinus。敌 26（E14 6,9 26；E19 6,14 19；E18 20,16 17；E26 16,16 25…）。存 ch19_r8_006_t7.sav。
