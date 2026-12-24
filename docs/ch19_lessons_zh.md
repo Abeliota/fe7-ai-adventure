@@ -685,3 +685,9 @@
   然后 **Lowen→15,7 补刀（命中94%）→ 杀该法师 → 升 Lv14（HP33, Lck9, Def13）**。
 - End → EP：**另一个 Thunder 法师(13,8) 杀 Lowen（69%）** → T26：Darin26；剩 Eli10@14,8、Sain21@5,19、Hector3(背Lyn4)、Wil1@15,7、Merlinus。已存 ch19_r7_029_t26.sav。
 - 新情报：**Eli Armorslayer 打 Thunder 法师 11 伤（19→8），命中88%；Lowen 补刀能杀（90%+）**。森林地形给 Eli +20 AVO（mages 命中 51%）。
+
+
+### R500-505 r7 T72：T26 杀 2 个法师后 EP 被围杀（Wil、Eli 死）→ GAME OVER → 回 028_t24b
+- 029_t26 起：Wil(15,7) Steel bow 打 Thunder 法师13,7（80%命中，14伤）→ 20→6（反击MISS，Wil活）；Eli→13,8 Armorslayer 补刀 → 杀。
+- End → EP：某 Steel lance 敌杀 Wil；Thunder 法师（68%命中10伤）围攻 Eli——Eli 升到 Lv5（HP21）后仍被打死 → GAME OVER（Darin29）。
+- 已回载 028_t24b（T24，Darin20，Legault+Lowen 都还在）。
