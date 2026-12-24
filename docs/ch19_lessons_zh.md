@@ -407,3 +407,11 @@
   - **Darin(Handaxe 14伤) 打 Eli(10,2 HP5) → Eli阵亡 → GAME OVER**（Darin Handaxe 射程2，10,2距Darin 2格在范围内）
 - 教训：杀了法师后Eli站在10,2仍在Darin射程内。下次Eli可从更远的格（如9,3距Darin 4格）攻击法师，或杀完法师别站10,2。
 - 回载 020_t22.sav。
+
+### R360-361 r6 T22：Eli改从9,3杀法师（安全）→ 但EP被“Steel lance”杂兵打死
+- 变体：Oswin→10,4击杀Thunder(10,2)；Lowen→10,2 Armorslayer 打(9,2) 19→3（Lowen14）；**Eli→9,3**(12,5: U,L,L,L,U) Rapier击杀(9,2)。法师全灭，Eli在9,3（距Darin 4格，Handaxe打不到）。
+- 之后：Sain→12,3 命中6（34→28）；Legault→11,2 MISS→死。End→EP：
+  - Darin用Handaxe杀 Sain(HP1) → Darin 28→31。
+  - **“Steel lance”杂兵打 Eli(9,3 HP5) 13伤 → Eli阵亡 → GAME OVER**。
+- 教训：9,3也仍被东北方来的 Steel-lance 敌人（可能是9,2北的增援/原有兵）打到。法师清完后仍有别的敌人能补刀Eli。
+- 回载 020_t22.sav。
