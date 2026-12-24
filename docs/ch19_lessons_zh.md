@@ -791,3 +791,9 @@
 - T10（010_t10 起，Oswin已杀7,10）：Eli 6,16→7,12（U×4,R）Rapier → Cameron 31→**20**；Cameron 反击 13 → **Eli HP19→6**（活）。
 - 之后想 Kent 6,15→7,10 打 Cameron(20)（BFS 路径 U×5,R）：**A选Kent后按方向键/ A 都没反应**（screen_type map、OCR空、截图OCR也空 → 停在“选中/移动范围”状态）；Kent 仍在6,15、flag 0x1。
 - 已存 ch19_r8_011_t10b.sav（T10 中，Eli/Oswin 已动，Kent 选中卡住）。
+
+
+### R593-598 r8 T88：试 Kent 走位（U×5,R 到7,10）失败——U×1→A 能到6,14，但U×2→A就不动；重载 010_t10
+- 从 010_t10：Kent 6,15 选中后 **U×1→A → 到 6,14（menu Item/Wait）成功**；但从6,14继续（B回菜单再U×4,R）→ 回到6,15不动。
+- 又试 U×5→A、U×2→A 都不动（Kent 保持6,15 0x1）。地形上看 6,13/6,12/6,11(Oswin)/6,10(forest)/7,10 应可通（BFS 7步）——实机不行，原因不明（可能 pass 友军或 forest 消耗处）。
+- 已回载 010_t10（T10 起点，Oswin已动、Eli未动）。下一步可试：Eli先打Cameron（31→20）后，改让 **Lowen** 去打 Cameron（过BFS оно может）或换别的位置。
