@@ -420,3 +420,7 @@
 - Steel lance 杂兵：#7 (6,1) HP22 [8,3,1,10,1,0] items 161e；#9 (7,1) HP22 [8,4,0,11,1,0] items 1828；#8 (20,2) 18286e03；#20 (21,1) 1e0f。它们也能摸到 9,3（#7距离5、#9距离4，mov可到）→ 所以Eli在9,3仍会被它们打。
 - 还有 (16,15)/(17,16)/(14,20)/(14,19) 等南边敌人是另一种类。
 - 本轮未行动（只做分析）。当前仍在 020_t22。
+
+### R363-364 r6 T22 顺序 Sain→Lowen→Oswin→Legault：Lowen miss(HP7)、Oswin命中6(28→22)、Legault miss死 → End后GAME OVER
+- 该顺序：Sain6→28；Lowen→13,2 Armorslayer MISS；Oswin→11,3 hit→22；Legault→11,2 MISS死；End→EP：Darin杀Sain；Thunder杀Lowen；Thunder杀Eli(12,5) → GAME OVER。
+- 回载 020_t22.sav。
