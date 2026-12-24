@@ -339,3 +339,10 @@
 - T21尝试：Lowen Armorslayer(第一项) 命中41%→MISS；Darin反击17→Lowen死→回载T21。
   （注：Armorslayer用过一次后耐久17，武器列表变成"Armorslayer | Iron sword"，要选第一项。）
 - 新计划：不再硬拼。Sain从9,17需3步走到(10,7)/(11,8)再一步到12,3攻击。T21先把Lowen(HP7)撤到12,5；Sain→6,15；T22 Sain→7,10；T23 Sain→10,7、Eli→12,5；T24 Sain→12,3攻击(8伤→11)再Eli妈妈→11,2/13,2（从12,5可到）Rapier11→击杀。
+
+### R339-341 r6 T21→T22：Darin 14HP 的T22起点
+- T21（017）：Legault(11,2) Steel sword攻击→miss；Lowen(13,2) Armorslayer命中→**Darin 19→11**，Lowen被反击17→阵亡；Kent(12,3)攻击 miss→阵亡；Eli(12,3) Rapier **87% miss**→被23反击死→GAME OVER。回载018。
+- T21→End：EP Darin打Wil(1HP) 15伤没死(HP1)；Thunder法师打Legault(18→9)；Darin 11→14（回血+3）。→T22。
+- **ch19_r6_019_t22.sav** = T22起点：Eli12,7 HP5; Hector4,20 HP3(背Lyn); Sain9,17 HP21; Kent12,8 HP16; Legault11,2 HP9; Wil13,2 HP1; 敌Darin12,2 **HP14**（Handaxe）。Lowen、Oswin已阵亡。
+- T22尝试：Legault (79%) miss；Wil 13,3 Steelbow (52%) miss→阵亡；Kent 12,3攻击后无伤害；皆回载。
+- 需要的击杀线：Darin 14 → 先chip到≤11 → Eli Rapier 11击杀（Eli打14会剩3并被反击死）。
