@@ -645,3 +645,13 @@
 - T20 试2：先 Lowen→13,2 攻击（MISS→被反杀），再 Eli→12,3：仍命中 33→26，仍被反击打死 → GAME OVER。
 - 已重生成并保存 **ch19_r7_023_t20c.sav**（T20开始，Eli13,4 HP10 未被背、Oswin12 HP12、Lowen10,3 HP6、Kent16、Legault16、Sain21、Darin33）；备选 021_t19e。
 - 要点：Eli 的命中可以（73%），但要过 Darin 的反击（50%×2=75%概率被打死）这关→ 需要「命中且两次反击都MISS」=约18%的运气，或者靠顺序/RNG改。
+
+
+### R472-478 r7 T67：T20c 批量筛序列 → **OKE 打出最佳局面（Darin 21，全员活）**；Lowen 0伤出手又白给；T21 Darin 24（Silver lance）
+- 预测表再确认：**左列=敌方(Darin)，右列=我方**。低_cf: Lowen 的预测「21 | 00 | 44 | 81」：左 HP21=Darin ✓；右 81=Lowen 命中；**「00」= Lowen 伤害0**（实测 "NO DAMAGE!"）。从不同方向(南/东)打都一样→与站位无关。
+- T20c 批量（每轮reload）：O=Oswin Javelin、E=Eli(13,4→12,3)Armorslayer、L=Lowen(→13,2)、K=Kent(→11,2)、G=Legault(→12,3)。
+  结果：OE→Darin21 但 Eli死；OLE→21但Lowen死；LOE→26; OKE→**21，El i10/Osw6/Low6/Leg16/Ken2 全活**; KOE→26。
+  → **OKE 最好**：Oswin Javelin命中 33→28；Kent(0伤,HP16→2)；Eli命中 28→21 并扛过反击。已存 **ch19_r7_024_t20d.sav**（OKE之后，Darin21）。
+- 之后从 024 继续：Lowen 81%命中但 **дмг0 → NO DAMAGE**（又白给一次，幸好Dar in反击MISS）；End→EP Darin 用 Silver lance 杀 Kent → **T21: Darin24**。
+- T21：Eli Armorslayer 预测（vs Silver lance）：左 Darin HP24/23×2/95 Hit；右 Eli HP10/**Hit43**/Crit1 → 43% MISS → 被 23×2 打死 → GAME OVER。回载 024→直接End（不动Lowen）→ 仍同样 T21（Darin24，Kent死）。已存 ch19_r7_025_t21.sav。
+- 当前最佳节点：024_t20d（Darin21，全员活，Eli/Oswin/Kent已动，Lowen/Legault可动）与 025_t21（Darin24，Kent死）。
