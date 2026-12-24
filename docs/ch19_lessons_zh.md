@@ -163,3 +163,12 @@
 - T31：Lowen 菜单选 **Rescue** → 选 Oswin（Aid15/Con14）→ 成功，Lowen 6,15 背着 Oswin（HP1，毒冻结）。存档 `ch19_r4_038_t31_rescue.sav`（救援瞬间）、`ch19_r4_039_t31_rescued.sav`（Lowen Wait 后）。
 - 注意：救援后的菜单要再按 A 选 **Wait** 才算完成 Lowen 行动；之后其他单位可以正常选中（Kent 已验证 flags 0x11）。
 - 原计划：Lowen 背走 Oswin 后，让 **Hector 5,15→6,14 攻击 E12**（E12 对 Hector 约6伤，Hector HP16 可扛）挡在 6,14；待后续清除敌人。
+
+### T33–T38 进展（2026-12-24 下午）
+- T33：Rescue冻结毒成立（Lowen背Oswin HP1）；Hector6,14当墙（无可用武器，Longsword不可用）。
+- T33–T35：Sain用Javelin磨E12（每次10伤、不双击）：22→12→2→击杀（T35，Sain升Lv11 HP26 Def9；Javelin 4→1）。**E12死，红22→18**。
+- T34：Wil通过Merlinus Supply取到**Mani Katti 15**（仓库存2件；另1件未取）。注意Oswin被Drop后毒会立即恢复：T36把Oswin放到5,16后当回合结束毒发HP1→0死（reload撤销）。
+- T36：Sain Drop Lyn到5,15（Lyn可行动）。
+- T37：Sain最后1发Javelin(9伤)打E19：22→13，Javelin断（Sain只剩Silverbow＝无可用武器）。EP E19反击Hector 6 → Hector HP10→4。
+- Lyn Armorslayer打满血E19(HP22)：伤害13、命中100，但被E19反击16(命中53)先打死Lyn（HP4）→不可让Lyn正面打满血E19；**应先用别人削到≤13再让Lyn收**。
+- T38起点（ch19_r4_046_t38.sav，红18，全员存活）：Hector6,14 HP4；Lyn5,15 HP4；Sain6,15 HP6；Lowen5,16 HP5（背Oswin HP1毒冻结）；Kent6,16 HP7；Wil12,21 HP7；E19 6,13 HP13；E26 6,12 HP22。
