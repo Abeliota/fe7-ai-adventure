@@ -611,3 +611,10 @@
 - ★重大教训：**“stable 8次(hash不变)”可能是停在等待按A的对话/演出上！** 循环一停按A，hash当然不动。必须同时看 screen_type：若是 dialogue/battle/unknown 就是还没完，要继续按A。上轮“T20读数”就是这样假的（当时其实是对话）。
 - 已回载 018_t19b。
 - 目前试过的T19b分支均失败：Eli攻(先)、Eli退+Legault攻(先)、Oswin→Eli、Kent攻(先)、Eli退+Oswin+Legault。→ 需另想策略（如 Eli先Vulnerary回血到20？Rescue Eli？等）。
+
+
+### R450-455 r7 T62：Rescue Eli 支线（T19b→Kent死→…Oswin阵亡）；重排T18“Eli命中+Oswin Rescue Eli”→T19d 全队存活但三连MISS
+- 支线1（018_t19b）：Oswin Rescue Eli → EP Darin 杀 Kent → T20 Oswin Javelin 命中 33→27 → EP Oswin 24→12 → T21 Oswin Javelin(6x2,79%) 双MISS → 被Handaxe反击死（“Lord Hector...must withdraw”）。放弃。
+- 支线2：reload 016_t17 → T17 如旧 → T18：Eli→12,3 Armorslayer 命中→Darin27；**Oswin 12,6→12,4 (U,U) → Rescue Eli** → End → EP Darin打Oswin 30→18 → **T19：全队都活着**（Eli背在Oswin上HP10；Oswin12,4 HP18；Lowen10,3 HP6(背Wil)；Kent12,8 HP16；Legault13,7 HP16；Sain5,19 HP21；Hector4,20 HP3(背Lyn)）；Darin30。
+- T19：Oswin Javelin(6x2,79%) 双MISS 反击6→HP12；Lowen→13,2 Iron sword MISS；Legault→12,3 Steel sword MISS。→ **已存 ch19_r7_020_t19d.sav（End前）**。
+- 又验证 End后：EP Darin 杀 Legault（68%命中20伤）→T20 Darin33。→ 回载 T19d。
