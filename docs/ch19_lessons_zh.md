@@ -172,3 +172,9 @@
 - T37：Sain最后1发Javelin(9伤)打E19：22→13，Javelin断（Sain只剩Silverbow＝无可用武器）。EP E19反击Hector 6 → Hector HP10→4。
 - Lyn Armorslayer打满血E19(HP22)：伤害13、命中100，但被E19反击16(命中53)先打死Lyn（HP4）→不可让Lyn正面打满血E19；**应先用别人削到≤13再让Lyn收**。
 - T38起点（ch19_r4_046_t38.sav，红18，全员存活）：Hector6,14 HP4；Lyn5,15 HP4；Sain6,15 HP6；Lowen5,16 HP5（背Oswin HP1毒冻结）；Kent6,16 HP7；Wil12,21 HP7；E19 6,13 HP13；E26 6,12 HP22。
+
+### T39–T40 双杀 E19/E26，红16（2026-12-24 下午）
+- T39：Lyn 5,17 Armorslayer打E19(5,16 HP13) → 13伤命中100 → 击杀；Lyn升Lv16(HP27 Str11)。Lowen 6,17 Iron sword打E26(6,16 HP22) → 10伤(HP12)，Lowen HP5。EP：E26移到5,16打Lyn(命中48)，被Lyn Armorslayer反击13 → E26死。**E19/E26双杀，红18→16**。
+- T40起点 ch19_r4_049_t40.sav：Hector6,18 HP4；Lyn5,17 HP4；Lowen6,17 HP5(背Oswin HP1)；Sain5,20 HP6(无武器)；Kent7,19 HP7；Wil12,21 HP7；E7 4,12 HP19 Thunder。
+- **E7威胁区**（Thunder, 4,12, mov5+range2）：行9–15、x2–8；我们站行17–20安全。可安全用Longbow打E7的格子只有(7,12)；相邻格全在威胁区。E7是guard型（只在能打到人才动）。E7的Thunder对每人约8–11伤=秒杀级。
+- Lyn移动力有限：从5,17只能到6,14/5,15一带，无法到达7,12。
