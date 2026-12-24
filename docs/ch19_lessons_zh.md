@@ -815,3 +815,10 @@
 - End → EP：Steel lance 打 Hector（12→8）；Eli 被 84% 打但撑住(6)；Lowen 被 98% 打（22→22?）→ **T12**。
 - r8 T12：Eli7,12 6 EXP96；Hector4,20 8(背Lyn4)；Lowen4,21 22 EXP84；Oswin6,11 34；Sain5,20 21；Kent5,21 7；Wil9,17 4；Merlinus。
   敌：(12) 7,11 15；(14) 9,8 26 (Legault?)；(18) 10,2 17；(10) 10,8 22；(7) 18,13 25；(26) 17,14 25… 存 ch19_r8_013_t12.sav。
+
+
+### R611-616 r8 T91：T12 — Talk 成功招募 Legault（★），Legault 首战杀 10,8 敌 → T13
+- T12：Oswin(6,11) Javelin 打 7,11 的 Iron lance 敌（15hp，hit67%）→ 命中击杀（EXP255）。
+- Eli 7,12→9,9（U,U,U,R,R）→ menu 出现 **Talk** → Talk → 与 Legault（9,8）对话 → **Legault 入伙**（玩家21号 9,8 HP26，道具 031e/6a0b/7a01/7401/4523；敌14号消失）。
+- Legault（9,8）Steel sword → 10,8 敌（22hp，11×2 hit82）→ 击杀（EXP38；被反击 HP26→23）。
+- End → EP：Steel lance 打 Hector（8→4）；→ **T13**：Eli9,9 6；Hector4,20 4(背Lyn4)；Lowen4,21 22；Oswin6,11 34；Sain5,20 21；Kent5,21 7；Wil9,17 4；Legault9,8 23；Merlinus。敌18：Darin34；E2 3,20 19；E7 18,8 25；E26 17,10 25；E18 4,2 17… 存 ch19_r8_015_t13.sav。
