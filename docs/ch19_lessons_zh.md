@@ -567,3 +567,14 @@
   - 早点处理 **北面 Thunder 法师**（r6 后期 9,2/10,2 两只，后来 T25 9,2/10,3 等）→ 它们会追杀 Eli。
   - 打 Darin 时算好：**同一回合杀掉 Darin 后，用另一个人 Rescue Eli（相邻+未行动），或预先清掉王座周边敌人保证 Eli 下一回合能 Seize**。
   - 杀 Darin 的回合结束前：**确认王座 12,2 空着**（或已计划好清掉占座敌人），Eli 能站上去 → Seize。
+
+
+### R400 r7 T5：操作混乱记录（重要！）
+- T5 起点（ch19_r7_004_t5.sav）读出来是 Lowen HP31 EXP53、敌20（Darin34 等，见上）。
+- 本轮先想 T5 把 Oswin 6,16→6,13：L选Oswin→A→A(menu)→B→Up×3→A → 结果还是6,16 flags0x1（没走动）——折腾几遍后 Oswin 意外“Wait”acted。
+- 于是 reload 005_t6 前的 T5 档 → 直接 End（无动作）→ EP：**Lowen 31→24、敌增至25（增援到 15,19 / 17,19 / 6,13 / 6,12 / 6,14 / 6,15 HP8 等）** → T6 状态与 r6 T5 同构。已存 ch19_r7_005_t6.sav（当时数组：Lowen HP24 EXP61；敌25）。
+- 接着按 r6 T5 想打 Lowen杀E4：但 L 循环选人出岔（OCR 空白等）→ 误开 Lyn 的攻击预览/attack，随后状态错乱（Lowen HP22 EXP93…）。
+- 重载 ch19_r7_005_t6.sav 时看到 “battle_animation (Oswin Javelin…)” —— 该档似乎被写入在动画中间（不可靠）。
+- 再重载 ch19_r7_004_t5.sav → 读到 Lowen HP24 EXP61、敌20、flags全0（与本轮 Before-EP 的 31/53 不一致）。
+- **当前 live = 刚加载的 ch19_r7_004_t5.sav 状态（Lowen24/61, 20敌）**。状态追踪混乱，下一步要先重建真实现状（重新读数组/比较）。
+- 教训：**savestate 只在画面上完全稳定（map、无动画）后再 save**；save 后不要马上继续按；每次关键动作前读数组确认。
