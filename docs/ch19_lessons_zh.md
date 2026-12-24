@@ -903,3 +903,10 @@
 - T20d：Eli12,3 16；Oswin12,4 13；Darin26；援军 (1)0,2 20、(2)0,1 20… — **状态和 025_t20 完全相同**。
 - 结论：T18 换序（Oswin先打/Eli后吃Vulnerary）对乱数没有实质影响；T20 这关还是无解（4种走法都试过）。
   也许要到 T17（021_t17）或更早改走法，才能打破这个循环。
+
+
+### R689-694 r8 T104：回 021_t17 试「T17 原地不动 → End」→ T18e 再打 → T19e（Oswin13背Eli6、Darin31，比024_t19差）
+- T17：什么都不做，直接 End（EP 安静，Dar e32? 34）→ T18e：Oswin12,5 HP25 背Eli6；Darin34。
+- T18e：Oswin 12,5→12,4 → Javelin 打 Darin（银枪不反击）→ 34→**28**（命中）；End → EP Darin Handaxe → Oswin 25→**13** → **T19e**。
+- T19e：Oswin12,4 HP13 背 Eli6；Darin31；其余不变。
+- 对比：这样打比 024_t19（Eli16/Oswin19/Darin27）更差 → 此路不太行。
