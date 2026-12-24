@@ -847,3 +847,11 @@
 ### R635-640 r8 T95：T15 — Legault（13,9→14,9）Steel sword 杀 E26(14,8 25hp)（EXP23）
 - 注意：Legault 在13,9 时菜单只有 ['Item','Wait']（14,8 是斜角不算相邻！）→ B取消 → Right 走到14,9 → Attack → Steel sword → 杀 E26 → EXP23（升级）。
 - T15 剩：Oswin(8,9 背Eli)、Hector、Lowen、Sain、Kent、Wil 未动。敌：Darin34；E22 11,3 19；E17 13,3 19；E21 4,5 20；E16 0,3 21；E15 2,1 25；E18 0,2 17；E3 1,2 21… 存 ch19_r8_019_t15b.sav。
+
+
+### R641-646 r8 T96：T15→T18 — Oswin 背着 Eli 推进到 Darin 面前；T17 Drop Eli→13,4；T18 Eli 吃 Vulnerary（6→16）
+- T15b：Oswin(8,9)→10,7（R,R,U,U）→ End → EP 被法师/飞兵集火 34→25 → T16。
+- T16：Oswin→12,5（R,R,U,U）→ End → (EP 安静) → T17。
+- T17：Oswin 12,5→12,4 → menu 里要按 Down 到 **Drop**（A 默认是 Attack！）→ 提示里按 Right → **Eli 落到 13,4**；End → EP：Darin 切 Handaxe 打 Oswin（25→19）→ T18。
+- T18：**Eli 用 Item→Vulnerary：HP6→16**（列表第3项，Use）。Oswin 12,4 HP19。
+- 存 ch19_r8_023_t18b.sav。Darin 12,2 HP34，Silence? — оружие Silver lance (T17 预测) / Handaxe (T17EP实打)。
