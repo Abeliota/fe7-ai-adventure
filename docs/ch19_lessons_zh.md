@@ -714,3 +714,9 @@
 - 030_t24c：Lowen 13,8→12,6 攻 mage12,5（94%命中，14伤→20→7）；但法师反击70%/10伤 → Lowen6→0 阵亡。→EP Thunder杀Wil →T25。
 - T25：Legault(背Eli)13,7→12,6 攻 7血法师 → 击杀（EXP43）→ End→EP：Thunder杀Legault，Eli掉落12,6被打到 **HP9** 存活 → T26：Darin26。
 - 剩：Eli Lv5 HP9@12,6、Sain21@5,19、Hector3(背Lyn4)、Merlinus。已存 ch19_r7_032_t26b.sav。
+
+
+### R523-528 r7 T76：从 023_t20c 重试「T20 就让 Eli 吃 Vulnerary」→ T21b：Darin26、Eli HP20@13,4、Oswin6
+- 032_t26b 判定几乎无解（Eli 9血+远处 Sain/Hector/Lyn，Darin26）→ 回 023_t20c。
+- T20：Eli 13,4 用 Item→Vulnerary → **HP20**（本回合已动，未去12,3）；Oswin Javelin 命中（33→28…读数）；End→EP Darin 打 Oswin（12→6）→ T21：**Darin26**、Eli20@13,4、Oswin6@12,4、Lowen6@10,3、Kent16@12,8、Legault16@13,7、Sain21、Hector3(+Lyn4)、Wil1。已存 ch19_r7_033_t21b.sav。
+- 注：Eli 这次没走到12,3（用了道具），下回合得先靠近再打。
