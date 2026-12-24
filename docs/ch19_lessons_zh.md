@@ -1151,3 +1151,7 @@
 - EP：Thunder 打 Eli（16→6）、Thunder 打 Oswin（16→5）→ T23。
 - T23：Eli12,7 6；Oswin13,3 5；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin28；新敌12,5 19、4,0 22、3,0 21… 存 ch19_r8_070_t23.sav。
 - 评：Eli 不上 → EP 就被 Thunder 打；Oswin 也只剩5。这轮走「纯磨血」更糟。
+
+
+### R929-934 r8 T151：T23（Oswin5/Eli6/Darin28）放弃 → 回载 069_t22（Oswin22/Eli16/Darin25）
+- T150 的「只 Oswin 磨血」把 Eli/Oswin 都打进残血（6/5），T23 已难打 → 回 069_t22 重试 T22。
