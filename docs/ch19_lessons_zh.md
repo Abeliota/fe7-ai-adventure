@@ -388,3 +388,8 @@
 - T21（Sain还到不了12,3；改在T21就攻击）：Lowen→13,2 Armorslayer **MISS**→HP7；Oswin→12,4 Javelin **命中6**（34→28）；Legault→11,2 **MISS→阵亡**。
 - 计划原案：T21 Oswin6+Lowen8+Legault3=17（不出Eli）→T22 Sain6+Oswin6+Lowen8+Legault3+Eli5=28杀；但Lowen和Legault都miss，T21计划崩。
 - 回载 020_t22.sav。
+
+### R354-355 r6 T22 另一种顺序：Sain→Oswin→Lowen→Legault 全miss
+- 020_t22：Sain→12,3 命中（34→28）✔；随后直接Oswin→11,3 Javelin **MISS**；Lowen→13,2 Armorslayer **MISS**（HP7）；Legault→11,2 **MISS→阵亡**。
+- 对比之前“Sain→Legault(miss)→Oswin(hit)→Lowen(hit)”的结果不同 → 说明顺序/前序战斗会改变RN结果（命中并非完全固定）。
+- 回载 020_t22.sav。
