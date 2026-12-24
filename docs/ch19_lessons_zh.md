@@ -266,3 +266,8 @@
 - T6：Oswin杀E19；Kent打E18未命中；Wil射E18→HP8(被反击→11)；Sain打E10(4,20)→HP3；Lyn→4,21杀E10。
 - T7：Kent→6,13杀E18(升级)；Wil→4,15射E7→HP5(被Thunder反击→HP1)；Lowen Rescue Wil（背着）；Oswin→4,15 Javelin杀E7。
 - T7 EP无战斗；T8开始红22。低血量：Wil HP1(被背)、Lyn HP4、Kent HP16。
+
+### R312-313 r6 T8→T10：飞马增援与Cameron
+- T8教训：Kent若前进到6,11会被Cameron(Halberd)打死（v1）。改用保守站位（Kent留6,13，Oswin→6,14，Lowen6,15，Eli6,16，Hector5,16，Sain6,17）→EP无战斗。
+- T8 EP后左下刷出2只飞马（E7 0,21 / E18 1,20，武器Steel lance/Slim lance，HP18）。T9：Hector→4,20 用Rescue背起Lyn（避飞马）；Oswin→6,11引Cameron。EP：Cameron打Oswin（38→34；Oswin反击Javelin 12×2），飞马打Hector（20→16；Slim lance无伤），又刷2只飞马→T10红26。
+- T10起点：Hector4,20 HP16背Lyn(HP4)；Oswin6,11 HP34；Lowen6,15 HP24背Wil(HP1)；Eli6,16；Sain6,17；Kent6,13 HP16。飞马E7 3,20/E18 5,20/E19 0,21/E23 1,20。
