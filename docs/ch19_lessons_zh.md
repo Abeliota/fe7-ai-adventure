@@ -374,3 +374,11 @@
 - 再Lowen→13,2 Armorslayer：**miss**→HP7（Darin仍25）。
 - 回载 015_t19b.sav。
 - 观察：从这个档出发，Lowen的Armorslayer在两种序列下都miss；Legault也是。
+
+### R350-351 r6 从015重排T19→T22站位，新存档 ch19_r6_020_t22.sav
+- 路线：T19 Oswin→12,5；Lowen→13,4；Sain→6,15；End→T20。T20 Sain→7,10；End→T21。T21 Oswin→11,4；Eli→12,5；Sain→10,7；End→T22。
+- **ch19_r6_020_t22.sav** (T22起点)：Eli12,5 HP5; Lowen13,4 HP24; Oswin11,4 HP6; Sain10,7 HP21; Legault12,6 HP18; Kent12,8 HP16; Darin34。
+- T22尝试：Sain→12,3 命中6伤(34→28，HP21→1)；Legault→11,2 miss→阵亡；Oswin→11,3 Javelin命中6(28→22)；Lowen→13,2 Armorslayer命中8(22→14，HP24→7)。
+- 随后End→EP：Darin杀Sain(HP1)；Thunder法师杀Lowen(HP7)、再杀Eli→**GAME OVER**，Darin 14→17。
+- 回载 020_t22.sav。
+- 备注：T22可打至Darin14但Eli必须最后出手（HP5被打就死）；需先处理Thunder法师或结束战斗前击杀Darin。
