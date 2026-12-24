@@ -149,3 +149,10 @@
 ## 五、结论
 
 - 本次已完成 **T1→T11 零阵亡**的重新推进（当前最佳 `ch19_r4_013_t11.sav`，红27、全员存活），并修正了 r3 的三个关键问题（武器未重装、三 Lord 各自暴露、E10 Steelbow 与 Eli 的 Vulnerary 未用），但 **尚未通关**。下一步需从 T11/T10 回载，先清贴脸飞马 E13/E28，再处理 E2 Longbow/E7，逐步向王座推进。
+
+### T30 毒伤实测（2026-12-24 下午）
+- **T30 全员原地End（不攻击）**：EP 敌人（E12/E19/E26等）围攻 Oswin，但伤害均被其高防挡下；回合结束 Oswin HP2→**HP1**，未死。→ **Poison 每回合只掉约1 HP**（不是2）。
+- T31 状态：Oswin 6,14 HP1（仍中毒）；E12 6,13 HP22、E19 6,12 HP22、E26 6,11 HP22 排成6,11-13一列；其余我方不变。T31 若不解除中毒，回合结束 HP1→0 必死；无解毒药。
+- T30 曾试：Sain→6,15 Trade 把 Javelin 给 Oswin；Oswin Javelin 12×2 杀 E12；随后 EP E26 攻击（0伤害+毒）后 Oswin 死亡（HP2→0，可能 E19/其他也补了伤害）。已回载 T30。**该方案不行**。
+- 已试 Merlinus：L 循环选中 Merlinus 按 A 打开的是地图菜单（Unit/Status/Options…），未发现 Supply 选项；Wil 也未能进入道具菜单测试。无法确认有解毒手段。
+- 可考虑的下一步：①从 T29 重试“Wait反击”路线，争取 E13 Poison lance **miss**（50%）→ Oswin 不带毒进 T30；②从更早（T26/T27）设法让 Oswin 避开 E13 的毒枪/别被毒；③另考虑 ch19_000_prep.sav 的完整名册（Eli7、Hector8、Lyn17、Ninian、Oswin18、Lowen12、Serra 等，但当年只部署3人，界面还待研究）重开。
