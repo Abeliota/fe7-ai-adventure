@@ -424,3 +424,11 @@
 ### R363-364 r6 T22 顺序 Sain→Lowen→Oswin→Legault：Lowen miss(HP7)、Oswin命中6(28→22)、Legault miss死 → End后GAME OVER
 - 该顺序：Sain6→28；Lowen→13,2 Armorslayer MISS；Oswin→11,3 hit→22；Legault→11,2 MISS死；End→EP：Darin杀Sain；Thunder杀Lowen；Thunder杀Eli(12,5) → GAME OVER。
 - 回载 020_t22.sav。
+
+### R365-366 r6 T22：**Kent Rescue Eli** 成功 → T23全员存活+两法师已死（新存档 021_t23）
+- T22：Oswin→10,4击杀Thunder(10,2)；Lowen→10,2打(9,2)→3（Lowen14）；Eli→9,3击杀(9,2)。
+- **Kent 12,8→9,4 (U,U,U,U,L,L,L) → 菜单出现 Rescue → 选 Eli（Aid16 ≥ Con）→ 背起 Eli！** Eli flags0x23、Kent flags0x12。
+- End→EP：Darin Handaxe打Lowen（HP14→6? actual HP6），Steel/Poison lance 敌人打Lowen（-14→... survived HP6）；**无人阵亡**！
+- →**T23**：Eli9,4 HP5(被Kent背)；Lowen10,2 HP6；Oswin10,4 HP6；Sain10,7 HP21；Kent9,4 HP16；Legault12,6 HP18；Wil10,2 HP1(被Lowen背)；Darin34。敌人：(9,2)HP8 + 西北(5,2)(5,1)(4,0)(3,0)等压来。
+- 已存 **ch19_r6_021_t23.sav**。
+- T23尝试(Sain/Oswin/Lowen全miss)：Sain→12,3 miss→HP7；Oswin→11,3 miss；Lowen→11,2 选了...дмг0... → 回载021_t23。
