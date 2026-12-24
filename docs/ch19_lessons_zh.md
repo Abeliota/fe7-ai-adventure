@@ -276,3 +276,8 @@
 - T10：Sain→5,19杀E18；Lowen→6,10杀E11(HP2)；Oswin Javelin→Cameron HP19→7（Oswin HP34→30）；Eli→7,12 Rapier（骑克，13伤）→杀Cameron（升级得Halberd，HP19→10被E12 Ironlance反击）。
 - 教训：Cameron优先用Halberd打骑兵（Kent HP16会被21伤秒杀）；必须先手杀他或让骑兵远离。
 - T10 EP：E12→7,11 HP14 打Eli(19→10)；飞马打Hector(16→7)。→T11红23。T11起点：Eli HP10、Hector HP7（背Lyn）、Lowen HP24（背Wil HP1）、Oswin HP30、Sain HP21、Kent HP16。
+
+### R316-317 r6 T11→T12
+- T11：Oswin Javelin杀E12(7,11 HP14)；Sain(5,19) Steel lance杀E19飞马(5,20)（升Lv10 HP25）。
+- EP：E7(Steel lance,对Hector 4伤) HP7→3；E23(Slim lance)对Hector 0伤 → 存活！→T12红21。
+- T12起点：Eli HP10、Hector HP3(背Lyn HP4)、Lowen HP24(背Wil HP1)、Oswin HP30、Sain HP21 Lv10、Kent HP16。敌21：E7 5,20、E23 3,20、E14 9,8 HP26、E9 10,8、E10 10,2、E13 17,14、E6 18,13 等。
