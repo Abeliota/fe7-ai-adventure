@@ -1124,3 +1124,9 @@
 ### R899-904 r8 T145：T19c Oswin 杀 E22 后 End → EP Darin Handaxe 打 Legault（7撑住）→ T20（E22已死，Darin34）
 - T19c：Oswin→13,4 击杀 E22（20×2，EXP255）；Legault 没动；End→EP：Darin Handaxe 打 Legault → HP7 撑过 → T20。
 - T20（066）：Eli12,7 16；Oswin13,4 34；Lowen11,7 22；Legault12,4 7；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin34；新援军 0,2 19、0,1 19。存 ch19_r8_066_t20.sav。
+
+
+### R905-910 r8 T147：补做 Kent Wait → End 成功 → EP Darin Silver lance 71% 杀 Legault → T21（Darin33）
+- T20 结尾：Kent 一直未行动导致菜单无 End；B 后 L 找到 Kent（A→菜单 Item/Wait→Wait）→ 菜单出现 End → End 成功。
+- EP：Darin Silver lance 71%/20伤 → Legault 7→0 阵亡 → T21（Darin 33）。
+- T21：Eli12,3 16；Oswin13,3 28；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin33；5,2 19、5,1 19、3,0 23、4,0 22、1,9 23… 存 ch19_r8_068_t21.sav。
