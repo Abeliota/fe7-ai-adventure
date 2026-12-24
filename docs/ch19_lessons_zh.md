@@ -1155,3 +1155,9 @@
 
 ### R929-934 r8 T151：T23（Oswin5/Eli6/Darin28）放弃 → 回载 069_t22（Oswin22/Eli16/Darin25）
 - T150 的「只 Oswin 磨血」把 Eli/Oswin 都打进残血（6/5），T23 已难打 → 回 069_t22 重试 T22。
+
+
+### R935-940 r8 T152：T22「Eli先打 25→21 → Oswin Javelin MISS → EP Silver lance 87% 杀 Eli」→ GAME OVER → 回 069_t22
+- T22：Eli 12,7→12,3 Rapier 25→21（HP16无损）；Oswin Javelin → MISS（22无损，反击未中）；Lowen/Kent/Sain/Wil Wait；Hector 0x10 → 自动进入 EP。
+- EP：Darin Silver lance 87%/23伤 → Eli 16→0 → GAME OVER。
+- 回载 069_t22。
