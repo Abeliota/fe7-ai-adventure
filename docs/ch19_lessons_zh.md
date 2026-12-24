@@ -505,3 +505,8 @@
 - End→EP：**剩1血的Thunder法师打Eli(HP5) 10伤→Eli阵亡→GAME OVER**。
 - 回载023_t25。
 - 就差1点伤害没杀掉法师…
+
+### R388 r6 T25：发现“Rescue”选项曾出现在Oswin菜单（OCR: Attack | Rescue | Item | Trade | Wait）
+- 说明：Eli杀Darin后（Eli在12,3 acted），若Oswin站在11,3（与Eli相邻）→ 菜单里可能有Rescue！
+- 本轮操作失误：L选Oswin后第一次A未确认打开菜单（OCR空），Down把光标移到11,4，之后菜单只剩Attack/Item/Wait（11,4不与Eli相邻）→ 没救成。回载023_t25。
+- 下轮要点：选到Oswin后直接A（确认菜单已打开，看OCR 'Rescue'字样）；若有Rescue即按Down→A→选Eli。成功后Eli被背→EP安全→T26再想办法Seize（如Oswin背着Eli到王座边Drop）。
