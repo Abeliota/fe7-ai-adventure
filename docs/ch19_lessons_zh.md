@@ -1112,3 +1112,10 @@
 ### R887-892 r8 T141：054_t18b 直接 End（空过）→ EP Handaxe+Flux 打 Legault（HP7撑住）→ T19c：全员存活（Darin34，E22移到13,3）
 - T18b 空过 → EP：Darin Handaxe 26% 打 Legault + Flux → Legault HP7 存活（EXP73）；Darin 34 未损；E22 从11,3 到 13,3 19。
 - T19c：Eli12,7 16；Oswin12,5 34；Lowen11,7 22；Legault12,4 7；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin34；E22 13,3 19。存 ch19_r8_065_t19c.sav。
+
+
+### R893-898 r8 T144：★Oswin→13,4 用 Javelin 打 E22(13,3)：20×2 → 击杀（EXP255）！→ 但 Legault→11,2 打 Darin 又 MISS → 被 Handaxe 反杀 → 回 065_t19c
+- T19c：Oswin 12,5→12,4→13,4（Up,Right）→ Attack → forecast「19 | 34 | 20×2 | 4 | 63 | 91 | Crit7 | Flux」→ **20×2 击杀 E22**（EXP255）。
+- 然后 Legault 12,4→11,4→11,3→11,2（Left,Up,Up）→ Attack Darin：forecast「7 | 0x2 | 79 | Crit3 | Handaxe」→ **MISS** → 被 Handaxe 反击 → **Legault 7→0 阵亡**。
+- 回载 065_t19c（T19c 起点；E22 还在13,3）。
+- ★发现：Oswin 的 Javelin 打 Flux 法师有 **20×2** 的伤害（对法师特效/高伤？）——清法师很赚。
