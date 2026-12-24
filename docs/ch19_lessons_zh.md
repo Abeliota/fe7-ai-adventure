@@ -1,5 +1,8 @@
 # 第19章《龙之门》教训、攻略与当前进度（restart-04 T8）
 
+> **最新更正（2026-12-24 中午，restart-04 T30）**：下面“T29 尝试：Oswin→6,14卡位失败”的结论是误读了战斗日志——Oswin **没有**被E13打死。实际：T29 Oswin 6,15→6,14 原地 **Wait**；E13（Poison lance）攻击只造成0伤害但使其**中毒**，Oswin Steel lance 反击16×2击杀E13；E14/E18的Thunder也被反击击杀；Oswin HP14→2存活，Steel lance耐久耗尽断裂。进入 **T30 红19 全员存活**（E13/E14/E18已死，E12 6,12 HP22、E19 7,9、E26 7,10仍在）。存档 `saves/states/ch19_r4_037_t30.sav`。
+> **T30 新问题**：Oswin HP2 且中毒（每回合结束约-2HP），若无解毒手段会在回合结束毒发阵亡；T30 用 Sain→6,15 Trade Javelin 给 Oswin、Oswin Javelin 12×2 杀E12 → E26攻击(0伤)后 Oswin 毒发HP0，已回载T30。T30 需要找到“不让 Oswin 毒发”的办法（解药/让Oswin暂时不死/ T29 重试让E13 miss 不带毒进入T30）。
+
 > 日期：2026-12-24　存档：`saves/states/ch19_r4_007_t8.sav`　状态：**全员存活到 T8，尚未通关**
 > 永久损失：2/2（无新增阵亡；任何新阵亡都立即回载）
 
