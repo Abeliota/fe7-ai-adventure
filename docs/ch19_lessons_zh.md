@@ -1055,3 +1055,10 @@
 - 然后 Eli 12,7→12,3（U×4）→ Rapier → forecast 显示 **Darin 已变 Silver lance（24伤/88%）**→ 确认 → **Eli 16→0 → GAME OVER**。
 - 教训：Oswin 用 Javelin 打完之后，Darin 会立刻换 Silver lance（而且 Eli 贴身就会挨 24 伤）→ **Eli 不该在 Oswin 之后同一回合上**。
 - 回载 056_t19（T19 起点：Darin32；Oswin34@12,4；Eli16@12,7）。
+
+
+### R833-838 r8 T129：T19 只让 Oswin Javelin（32→26）后 End → EP Darin Silver lance 92% 杀 Lowen（17伤）+ Flux → 死 → 回 056_t19
+- T19：Oswin Javelin 命中 32→26；Eli 没动（避免挨 Silver lance）。
+- End→EP：Darin Silver lance(92%) → Lowen 13,2 17伤…→阵亡；Flux 90% → 也打 Lowen；→ T20：Lowen、Legault 已死；Oswin34@12,4；Eli16@12,7；Darin29；E22 12,3 19。
+- 回载 056_t19（T19：Darin32，Oswin34@12,4，Eli16@12,7，Lowen22@13,2）。
+- 观察：Lowen(22HP) 在 13,2 会被 Silver lance 17×? 打；下次得让 Lowen 躲（或干脆别站那个位）。
