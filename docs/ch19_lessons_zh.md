@@ -604,3 +604,10 @@
 - 结论：**不先解决“Darin每EP都会打Eli”问题（Eli HP10 一打就死），光磨Darin不行**；上一条T18路线（顺手动Oswin/Lowen/Kent）EP里Darin改打了Wil（Wil死）→T19b——那条线上的T19b 4种顺序全试过也失败。
 - 回载 ch19_r7_018_t19b.sav（T19b）。
 - 备注：多次“stable 8”读数后被证明是 EP 暂停/等待（不是真新回合）——必须谨慎；可能需要长按A/继续轮询更多时间，或者干脆用更简单可靠的“事件驱动”(看OCR有没有变化)。
+
+
+### R444-449 r7 T19b 再试：Eli退12,5 → Oswin Javelin(MISS) → Legault→12,3 Steel sword(MISS) → End；EP里 Legault 阵亡 → 回载
+- T19b：Eli 12,3→12,5（Down×2；菜单'Item,Trade,Wait'要**Up回绕**到Wait，上次Down1误选Trade）。Oswin(12,4) Javelin→MISS；Legault 13,7→12,3 Steel sword→MISS（Darin30不动）。End→EP→**Legault死**（之后还出对话"I guess it's time.. to meet."）→T20时Darin33、Legault 0 0x5。
+- ★重大教训：**“stable 8次(hash不变)”可能是停在等待按A的对话/演出上！** 循环一停按A，hash当然不动。必须同时看 screen_type：若是 dialogue/battle/unknown 就是还没完，要继续按A。上轮“T20读数”就是这样假的（当时其实是对话）。
+- 已回载 018_t19b。
+- 目前试过的T19b分支均失败：Eli攻(先)、Eli退+Legault攻(先)、Oswin→Eli、Kent攻(先)、Eli退+Oswin+Legault。→ 需另想策略（如 Eli先Vulnerary回血到20？Rescue Eli？等）。
