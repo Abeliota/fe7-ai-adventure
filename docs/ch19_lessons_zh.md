@@ -478,3 +478,10 @@
   - Kent Drop Eli→10,4（flags0x2）；End→EP：Darin(5→8) Handaxe杀Wil；Poison lance打Kent(16→10)；**Thunder法师打Eli(10,4)→Eli阵亡→GAME OVER**。
 - 回载022_t24。
 - 关键：这个顺序能一口气打到5！下一步要想办法让Eli活到T25（Drop地点/或走别的路）。
+
+### R381-382 r6 T24→T25：三连命中打到5，不Drop Eli→Kent死→Eli落地存活！**T25 Darin8, Eli自由!**
+- T24：Lowen命中8(25→17,死)→Oswin命中6(17→11)→Sain命中6(11→5,死)；**不drop Eli**，End。
+- EP：Darin杀Wil；Poison lance打Kent(16→10)；Thunder打Kent→Kent死(HP0)；**Eli被放下→9,4 HP5 存活（flags0x0）**。Darin 5→8。
+- → **T25：Darin8！Eli9,4 HP5（自由可动）；Oswin11,3 HP6；Hector3；Lyn4；Merlinus。**
+- 已存 **ch19_r6_023_t25.sav**。
+- 计划：T25 Oswin Javelin(6)→Darin2；Eli→12,3 Rapier(5)→击杀！
