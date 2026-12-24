@@ -393,3 +393,10 @@
 - 020_t22：Sain→12,3 命中（34→28）✔；随后直接Oswin→11,3 Javelin **MISS**；Lowen→13,2 Armorslayer **MISS**（HP7）；Legault→11,2 **MISS→阵亡**。
 - 对比之前“Sain→Legault(miss)→Oswin(hit)→Lowen(hit)”的结果不同 → 说明顺序/前序战斗会改变RN结果（命中并非完全固定）。
 - 回载 020_t22.sav。
+
+### R356-357 r6 T22 PathA + Eli撤退12,7 → T23 (Darin17)
+- 重演PathA：Sain6→28；Legault miss死；Oswin6→22；Lowen8→14。然后**Eli从12,5退到12,7**（用Down×2，注意方向！先前误用Up失败）；End。
+- EP：Darin杀Sain(1)；Thunder法师杀**Lowen**（7→0）；Thunder打Wil（HP1活，EXP33）；**Eli(12,7)活了下来** ✓。
+- →T23：Eli12,7 HP5；Oswin11,3 HP6；Kent12,8 HP16；Wil13,2 HP1；Darin 14→17。Lowen/Sain/Legault阵亡。
+- 判断：Eli保住了但Lowen被Thunder杀→T23剩 Oswin6+Wil2+Eli5+Kent1=14<17 → 难。
+- 回载 020_t22.sav。
