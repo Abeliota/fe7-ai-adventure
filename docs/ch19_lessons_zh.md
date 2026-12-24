@@ -1084,3 +1084,10 @@
 ### R857-862 r8 T133：T22 Oswin Javelin MISS（28→22）；EP Thunder 杀 Lowen，Eli 掉落 → 被 Flux 杀 → GAME OVER → 回 060_t22
 - T22：Oswin Javelin → MISS（71%）→ 被 Handaxe 反击 28→22；End→EP：Thunder(69%) 杀 Lowen（4→0，Eli掉落13,3），随后 Flux(65%) 打 Eli → 1→0 → GAME OVER（Darin29）。
 - 已回载 060_t22（T22起点）。
+
+
+### R863-868 r8 T135：T22 Lowen 绕路撤到 12,7（带着Eli）→ EP Oswin 被 Handaxe+Thunder+Flux 打到 7（Javelin断）→ T23b：Darin24
+- T22：Lowen 13,3→12,7（Down,Left,Down,Down,Down 绕开13,5墙）；End→EP：
+  - Darin Handaxe 打 Oswin；Thunder×? → Oswin 28→7；Flux → Oswin 7→7?；Javelin broke；Oswin 反击 → Darin 26→24。
+  - Lowen/Eli 12,7 未被攻击（保住）。
+- T23b：Lowen12,7 4 背 Eli1；Oswin12,4 7；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin24；敌22。存 ch19_r8_062_t23b.sav。
