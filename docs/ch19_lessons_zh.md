@@ -1017,3 +1017,8 @@
 - T24：Oswin 12,4→12,6 撤退（Eli 仍11,7）。
 - EP：Steel lance(53%)+Thunder 连击→ **Oswin 6→0 阵亡**，Javelin broke → T25：Oswin、Legault 死；Eli16@11,7；Darin34。
 - 此线崩 → 回载 049_t23（T23起点：Darin29；Eli16@11,7；Oswin18@12,4）。
+
+
+### R797-802 r8 T122：T23 试让 Oswin 去打 Thunder 法师(9,3)——走位没走通（12,4→9,3 的 L,L,L,U 被挡），回退；状态仍为 049_t23
+- 049_t23 起：想先清法师（Oswin 12,4 → 9,3 方向 L,L,L,U）→ 没移动成功（Oswin 仍 12,4）；已 B 取消选中。
+- 状态恢复为 T23 起点（Darin29；Eli16@11,7；Oswin18@12,4）。
