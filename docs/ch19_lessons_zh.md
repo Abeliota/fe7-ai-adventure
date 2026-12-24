@@ -734,3 +734,9 @@
 - T22：Eli 13,4→12,3 Armorslayer 预测73% → **命中 29→22**；Darin反击命中 → Eli HP20→**6**。
 - Legault 13,7→12,4 Rescue Eli；Lowen 10,3→12,7；End→EP：Darin 打 Legault（16→16? 反正没死）→ **T23b：Darin25**、Eli6(在Legault上)、Legault16、Lowen6@12,7、Kent16@12,8、Sain21、Hector3+Lyn4、Wil1。
 - 已存 ch19_r7_034_t23b.sav。
+
+
+### R541-544 r7→r8：r7 的 034_t23b（Darin25, Eli6）判定无解；**决定从第19章开头重开（r8）**
+- 载入 ch19_r2_001_t1.sav（T1 全满血：Eli 19/19 Lv2, Hector 26/26 Lv8, Lyn 26/26 Lv15, Lowen 31/31 Lv12, Oswin 38/38 Lv19, Sain 24/24 Lv9, Kent 23/23 Lv7, Wil 25/25 Lv7, Merlinus 20/20）。
+- T1 第一手：Lyn 8,17→6,16（L,L,U）Mani Katti 打 E14(6,15 HP23) → 击杀；Lyn 被 Iron lance 反击 HP26→13（EXP36）。
+- 存档 ch19_r8_001_t1.sav（T1 进行中）。
