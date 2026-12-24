@@ -968,3 +968,9 @@
 - T15c：Legault→14,9 杀 E26（EXP23）；Oswin 6,11→8,9；End → EP 无战斗 → **T16**。
 - T16：Eli9,9 6；Oswin8,9 34；Legault14,9 23；Lowen6,16 22；Sain6,18 21；Kent6,15 7；Wil9,17 4；Hector4,20 4背Lyn4；Merlinus。
   敌15：Darin34；E17 13,3 19；E22 11,3 19；E21 4,5 20；E16 0,3 21；E15 2,1 25；E18 0,2 17；E3 1,2 21；E5 1,9 23；E4 14,19 23；E6 14,20 22… 存 ch19_r8_041_t16.sav。
+
+
+### R749-754 r8 T114：T16 集结推进——Eli Vulnerary(6→16)；Oswin→10,7、Legault→12,5、Lowen→7,10、Sain→11,17、Kent→7,9 → T17
+- T16：Eli Item→Vulnerary → HP6→**16**；BFS 推进：Oswin 8,9→10,7；Legault 14,9→12,5；Lowen 6,16→7,10；Sain 6,18→11,17；Kent 6,15→7,9。
+- End→EP：Luna打Legault（HIT63）→ HP23→**18**；敌出现到 13,4(19)、11,4(19) → T17。
+- T17：Eli9,9 16；Oswin10,7 34；Legault12,5 18；Lowen7,10 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Merlinus。敌15：Darin34；E17 13,4 19；E22 11,4 19；E21 4,5 20；E16 0,3 21；E15 2,1 25；E18 0,2 17；E3 1,2 21；E5 1,9 23；E4 14,18 23；E6 14,20 22… 存 ch19_r8_042_t17.sav。
