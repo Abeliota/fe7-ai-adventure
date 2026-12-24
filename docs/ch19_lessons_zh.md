@@ -884,3 +884,9 @@
 ### R665-670 r8 T100：T20 再试「Oswin Rescue Eli（不Trade）→ End」→ EP Darin Handaxe 13→1 → T21c：Oswin1血背Eli16、Darin29
 - 025_t20: Oswin12,4→menu Rescue→Eli → 背起(Eli16)；End → EP：Darin Handaxe 打 Oswin 13→**1**（活）；→T21c：Oswin1 HP 背 Eli16；Darin 29；其余不变（Legault14,9 23；Hector4,20 4背Lyn4；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4）。
 - 存 ch19_r8_028_t21c.sav。
+
+
+### R671-676 r8 T101：T21c Oswin 背着 Eli 撤到 12,6 → EP 无战斗 → T22c（Darin 回血32）
+- T21c：Oswin（1血，背Eli16）12,4→12,6（D×2）→Wait（注意：A选中后直接按方向是移动；若先按A会出菜单）。End→EP无战斗→T22c。
+- T22c：Oswin12,6 HP1(背Eli16)；Legault14,9 23；Hector4,20 4背Lyn4；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4；Darin32。
+  敌18：法师群移动到 10,2/9,2 20；6,1 23；7,1 22；0,2 19；0,1 19；2,1 25；0,3 21；4,5 20；1,9 23… 存 ch19_r8_029_t22c.sav。
