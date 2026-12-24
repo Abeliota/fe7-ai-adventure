@@ -879,3 +879,8 @@
 - 变体(b)：Eli 不攻击、Oswin 也不出手直接 End → EP Darin 用 Silver lance（88%/24伤）打 Eli → **Eli HP16→0 → GAME OVER**。
 - 对比变体(a)（上一轮）：Oswin Javelin MISS 改变了乱数 → EP Darin 用 Handaxe（76%）16→1 存活 → T21→T22（两人1HP）。
 - 已回载 025_t20（T20：Eli16/Oswin13/Darin26）。要再试就需要在 T20 找别的顺序（比如 Eli 不 Trade 直接撤退、或 Oswin 先打…）。
+
+
+### R665-670 r8 T100：T20 再试「Oswin Rescue Eli（不Trade）→ End」→ EP Darin Handaxe 13→1 → T21c：Oswin1血背Eli16、Darin29
+- 025_t20: Oswin12,4→menu Rescue→Eli → 背起(Eli16)；End → EP：Darin Handaxe 打 Oswin 13→**1**（活）；→T21c：Oswin1 HP 背 Eli16；Darin 29；其余不变（Legault14,9 23；Hector4,20 4背Lyn4；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4）。
+- 存 ch19_r8_028_t21c.sav。
