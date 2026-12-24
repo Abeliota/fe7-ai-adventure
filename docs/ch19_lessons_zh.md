@@ -974,3 +974,10 @@
 - T16：Eli Item→Vulnerary → HP6→**16**；BFS 推进：Oswin 8,9→10,7；Legault 14,9→12,5；Lowen 6,16→7,10；Sain 6,18→11,17；Kent 6,15→7,9。
 - End→EP：Luna打Legault（HIT63）→ HP23→**18**；敌出现到 13,4(19)、11,4(19) → T17。
 - T17：Eli9,9 16；Oswin10,7 34；Legault12,5 18；Lowen7,10 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Merlinus。敌15：Darin34；E17 13,4 19；E22 11,4 19；E21 4,5 20；E16 0,3 21；E15 2,1 25；E18 0,2 17；E3 1,2 21；E5 1,9 23；E4 14,18 23；E6 14,20 22… 存 ch19_r8_042_t17.sav。
+
+
+### R755-760 r8 T115：T17 Legault 杀 E17(13,4)→HP7；T18 他打 Darin MISS → EP Silver lance 71% 杀 Legault → T19（Legault阵亡）
+- T17：Legault 12,5→12,4（Up！不是Down）→ Steel sword 14×2 杀 E17(13,4 19hp)（EXP69）；End→EP Darin Handaxe 打 Legault 18→7。
+- T18：Legault 12,4→12,3 打 Darin（Handaxe 态）→ **MISS**（EXP72）；End→EP：Darin **Silver lance 71%/20伤 → Legault 7→0 阵亡**；Oswin 34→30（Flux 91%）。
+- T19：Eli9,9 16；Oswin10,7 30；Lowen7,10 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault 死；Darin34。敌13（E22 11,3 也消失了）。存 ch19_r8_044_t19.sav。
+- 评：集结线在 T17-T18 又损失了 Legault（14×2 主力输出）。
