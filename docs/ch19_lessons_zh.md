@@ -1067,3 +1067,10 @@
 ### R839-844 r8 T130：T19 Oswin Javelin 32→26；Lowen 撤到 13,3 → EP Handaxe+Flux 打 Lowen 22→13 → T20b（Darin29）
 - T19：Oswin Javelin 命中 32→26；Lowen 13,2→13,3（Down）撤；End→EP：Darin Handaxe 打 Lowen（22→13）+ Flux（53%/90%）→ T20b。
 - T20b：Eli12,7 16；Oswin12,4 34；Lowen13,3 13；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin29；E22 14,2 19；新援军 0,2 19、0,1 19。存 ch19_r8_058_t20b.sav。
+
+
+### R845-850 r8 T131：T20b — Eli Rapier 29→25（被反击 HP16→1）；Lowen Rescue Eli（背上）；Oswin Javelin 25→20 → T21（Darin23）
+- T20b：Eli 12,7→12,3 Rapier → **29→25**（Handaxe态，命中89%；被反击14伤 → **Eli 16→1**）。
+- 然后 Lowen 13,3 → Rescue → Eli（背上）→ 安全。Oswin 12,4 Javelin → **25→20**（命中71%）。
+- End→EP：Darin Handaxe 打 Lowen（13→13 撑过）+ Flux（67%）→ T21。
+- T21：Lowen13,3 13 背 Eli1；Oswin12,4 34；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin23；E22 14,2 19；新 5,2 19、5,1 19、3,0 23、4,0 22。存 ch19_r8_059_t21.sav。
