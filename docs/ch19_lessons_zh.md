@@ -255,3 +255,8 @@
 - T3（红25→红23）：Oswin Javelin杀E9(6,15)→升级；Hector背Lyn 6,14→6,15→5,15→5,16→5,17，**Drop** Lyn至5,18；Kent→6,19 Steel sword杀E6(6,20)；Sain→7,20；Wil→7,21；Lowen→7,18。
 - T3 EP：Oswin挨Armorslayer/Longbow并升Lv20（HP38）；Lyn被Steelbow 32%打了一次但没死(HP4 EXP63)。→T4起点：Eli19/Hector20/Lyn4/Lowen31/Oswin38/Sain21/Kent23(EXP41)/Wil25；红23（E6,E9,E13死）。
 - 关键机制：Rescue让低血Lyn完全不被选为目标；Hector背人仍可移动；Drop会放在相邻空地（选格看不到光标，默认落在(5,18)）。
+
+### R307-308 r6 T4→T5
+- T4：Oswin Javelin杀E7(6,15)；Lowen→5,15 用Iron sword杀E10(5,16)；Wil→8,17 Steelbow杀E2(8,15)（Wil升Lv8，HP18）；Lyn→5,19。EP Lowen被Steel lance打 HP31→24。
+- 发现：Hector的武器是Longsword(剑)→Hector不能攻击！只能当肉盾/背人。Sain的mov=6（不是7）：从7,20到6,15要7步→到不了。
+- T5起点：红25（增援：E2 15,19;E6 17,19;E7 4,13;E9 14,12;E10 1,18;E14 12,5;E18 6,13;E19 6,12;E23 6,14；另有E4 6,15 HP8）。
