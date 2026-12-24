@@ -1,13 +1,13 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-24T17:59:39+08:00",
-  "current_recovery": "saves/states/ch19_r6_010_t13.sav",
+  "generated_at": "2026-12-24T18:11:00+08:00",
+  "current_recovery": "saves/states/ch19_r6_011_t15.sav",
   "summary": {
-    "total_files": 2360,
-    "total_bytes": 332619142,
-    "tracked_files": 2359,
-    "tracked_bytes": 332477200,
-    "unique_sha256": 2346,
+    "total_files": 2361,
+    "total_bytes": 332767551,
+    "tracked_files": 2360,
+    "tracked_bytes": 332619142,
+    "unique_sha256": 2347,
     "duplicate_groups": 13,
     "duplicate_wasted_bytes": 1435290,
     "by_chapter": {
@@ -21,7 +21,7 @@
       "ch16": 456,
       "ch17": 38,
       "ch18": 198,
-      "ch19": 235,
+      "ch19": 236,
       "ch01": 21,
       "ch02": 15,
       "ch03": 18,
@@ -25984,11 +25984,25 @@
       "bytes": 141942,
       "chapter_id": "ch19",
       "turn": 13,
+      "timeline_id": "main",
+      "purpose": "checkpoint",
+      "status": "historical",
+      "tracked": true,
+      "observed_mtime": "2026-12-24T17:59:37.425520+08:00"
+    },
+    {
+      "id": "save-2ce73d6be650",
+      "path": "saves/states/ch19_r6_011_t15.sav",
+      "kind": "state",
+      "sha256": "67684a69c08e2aabb879f548d3a92cd25d657abc1b54c3898ba8c6b4b5a39918",
+      "bytes": 148409,
+      "chapter_id": "ch19",
+      "turn": 15,
       "timeline_id": "ch19-restart-04",
       "purpose": "current_recovery",
       "status": "current",
       "tracked": false,
-      "observed_mtime": "2026-12-24T17:59:37.425520+08:00"
+      "observed_mtime": "2026-12-24T18:10:58.928054+08:00"
     },
     {
       "id": "save-7fa356f1a955",
@@ -32924,7 +32938,7 @@
       "id": "save-26819ae4d0c8",
       "path": "saves/gba/FE7.sav",
       "kind": "gba_save",
-      "sha256": "2312582abae8ead1a2ff919ce05d9d19fa61d4f5a720b28aeef36788150c868b",
+      "sha256": "c8ac873c0ba5af4ebffcddcbb5212ca0c417cc06d34e770d65c0091ea0603df1",
       "bytes": 32768,
       "chapter_id": null,
       "turn": null,
@@ -32932,7 +32946,7 @@
       "purpose": "checkpoint",
       "status": "historical",
       "tracked": true,
-      "observed_mtime": "2026-12-24T17:57:30.994000+08:00"
+      "observed_mtime": "2026-12-24T18:08:35.266000+08:00"
     },
     {
       "id": "save-1af20c5bafc7",

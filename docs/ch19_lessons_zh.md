@@ -286,3 +286,7 @@
 - 发现 E14(9,8) 就是 **Legault**（鲁伽）；Eli 走到9,9后菜单出现 **Talk** → 选Talk对话 → Legault加入：玩家P21、位置(9,8)、HP26、EXP0、道具同原E14(031e,6a0b,7a01,7401,4523)。敌人E14消失。
 - 同回合 Sain Steel lance 杀 E7(5,20)。
 - EP：E9(10,8)攻Eli（Rapier反击，Eli HP10→5；E9 HP22→15）；飞马E23 Slim lance 打 Hector 0伤。→T13红19。
+
+### R319-320 r6 T13→T15
+- T13：Legault Steel sword 打 E9 未命中（85%? 失手，Legault HP23）；Oswin→8,9 Javelin杀E9；Sain杀E23（Slim飞马）。EP无战。
+- T14：Legault→13,9 Steel sword 15×2（速度双击）杀E6；EP E13(→14,8 HP25)用Handaxe打Legault（HP23不变）。→T15红16（boss组+边角）。
