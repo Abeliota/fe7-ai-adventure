@@ -311,3 +311,11 @@
 - 预测：Lowen | 31 | 24 | **17** | 00 | 91 | **41** | Crit0 | Darin | Silver lance → 即我方伤害17、命中41%；Darin命中91、反击17伤。
 - 实际：Lowen攻击**未命中**（41%）；Darin反击17 → Lowen 24→7。Darin HP仍31（王座每回合回血：28→31）。
 - 结果：若留Lowen在13,2，EP会被Darin打死（HP7）。已**回载 ch19_r6_014_t19.sav**（Armorslayer回到Oswin处）。结论：Armorslayer对Darin有效（预测17伤），但命中仅41%；需要考虑：先消耗/改RN 或 由更高命中的剑士（Legault skl11）使用；或先处理被打问题（保Lowen）。
+
+### R331-333 r6 T19 重打：Oswin Javelin=6伤命中；Armorslayer 41%连续miss
+- 重载T18(013)重做：T18改让Lowen(到12,4后)Trade拿Armorslayer；再Eli→12,7、Kent→12,8→T19。新savestate: ch19_r6_015_t19b.sav（T19,Oswin已移到11,3、攻击预览状态）。
+- T19：Oswin 11,3 Javelin打Darin → 命中，伤害**6**（31→25）；Darin反击miss（Oswin HP6不变）。
+- Lowen 13,2 Armorslayer：预测17伤/命中41%；**两次均MISS**（原始态一次 / 重载后一次）。miss后Darin反击17 → Lowen 24→7。
+- 尝试让Kent先送（12,8→11,2攻击Darin 1伤，被反击23死）来改变RN → Lowen仍然miss。**Kent牺牲无效**。
+- 已回载 ch19_r6_015_t19b.sav（Kent救回，Oswin在11,3攻击预览处）。
+- 待办：找人/换法提高命中或改变RN；或看Eli Rapier的伤害/命中（HP5会被23反击秒）。
