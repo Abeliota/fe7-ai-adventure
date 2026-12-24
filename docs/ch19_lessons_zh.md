@@ -890,3 +890,9 @@
 - T21c：Oswin（1血，背Eli16）12,4→12,6（D×2）→Wait（注意：A选中后直接按方向是移动；若先按A会出菜单）。End→EP无战斗→T22c。
 - T22c：Oswin12,6 HP1(背Eli16)；Legault14,9 23；Hector4,20 4背Lyn4；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4；Darin32。
   敌18：法师群移动到 10,2/9,2 20；6,1 23；7,1 22；0,2 19；0,1 19；2,1 25；0,3 21；4,5 20；1,9 23… 存 ch19_r8_029_t22c.sav。
+
+
+### R677-682 r8 T102：回 022_t18 换序：先 Oswin Javelin(34→29)、再 Eli Vulnerary(6→16) → T19d（同 024_t19 局面，乱数序不同）
+- 022_t18 读档时注意：存档带 Eli “已选中(0x1)”态（OCR 空屏）→ 先 B 取消再 L循环选人。
+- T18：Oswin Javelin 命中 34→29；Eli Item→Vulnerary→Use 6→16；End→EP Darin Handaxe 打 Oswin（19 HP 未损）→T19d。
+- T19d：Eli13,4 16；Oswin12,4 19；Darin27；Legault14,9 23；Hector4,20 4背Lyn4；Lowen4,21 22；Sain3,21 21；Kent5,21 7；Wil9,17 4。存 ch19_r8_030_t19d.sav。
