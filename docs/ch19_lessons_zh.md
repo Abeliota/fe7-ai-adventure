@@ -361,3 +361,9 @@
 - 改：Eli命中后**直接End**→EP：Darin(Silver lance)杀Wil；Poison lance敌人打Legault(升Lv13)→Thunder敌人再打→Legault死；Thunder打Eli miss；Darin 9→12。
 - T23：只剩 Eli5, Kent16, Sain21(+Hector/Lyn/Merlinus)，Darin12。估计此分支难了。
 - 已回载 019_t22.sav。
+
+### R346-347 r6 T22困境 → 回看全队档015
+- T22(019)只剩 Eli5/Kent16/Legault9/Wil1/Sain21：Darin14。Eli打5伤→9；之后Legault(26%)/Wil(52%)都miss。T22无法一回合杀(Darin14；可用伤害 Eli5+Legault3+Wil2+Kent0=10)。
+- 决定尝试回退到**015_t19b.sav**（T19中：Oswin11,3预览攻击前；全员存活：Eli5,Hector3,Lowen24,Oswin6,Sain21,Kent16,Legault18,Wil1）。
+- 分析：Darin在T19为31，回血+3/回合到34封顶。全队可用伤害 Lowen12?+Sain8+Oswin6+Legault3+Wil2+Eli5。但相邻格只有3个(12,3/11,2/13,2)，4个近战(Sain,Legault,Eli,Lowen)放不下 → 需某人从远程格打(Oswin Javelin/Wil弓/或用Dropped Wil)。
+- 待办：在015下重新布置 T19-T22 的站位（Sain从5,19→6,15→7,10→10,7→12,3；Eli→12,5→11,2/13,2等），凑齐34伤击杀。
