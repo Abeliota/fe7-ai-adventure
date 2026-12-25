@@ -1431,3 +1431,8 @@
 - T24 中盘：Oswin Jav 29→24；Eli 12,3 Rapier 24→20；Kent/Sain/Wil Wait、Hector Up→A(Wait) → EP：Darin Silver lance 85% → Eli 6→0 → GAME OVER（Darin23）。
 - 回载 095_t24（T24 起点：Eli6@11,3、Oswin16@12,4、Darin29）。
 - 规律：只要 Eli 在 Darin 邻格（12,3）结束回合，EP 必被 Silver lance 打。
+
+
+### R1211-1216 r8 T278：096_t25 上 Kent 也走不动（movement 整体失灵）→ 该档≈死档 → 回 095_t24
+- T25（096_t25）：Eli 走不动已确认；这轮试 Kent → 同样 menu []。
+- → 回 095_t24（T24 起点）。
