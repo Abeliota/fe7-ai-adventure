@@ -1251,3 +1251,8 @@
 - T21b：Lowen 11,3 → Rescue → Right 切「Eiwood」→ 背上（Lowen 0x51, Eli 0x23）；再 A→Wait 确认 Lowen 0x52；Kent/Sain/Wil wait→End。
 - EP：Darin Silver lance 70%/20伤 → Legault 7→0 阵亡；Thunder(69%) 打 Lowen（22→22? 或已回）；→ T22。
 - T22：Lowen11,3 22背Eli16；Oswin12,4 16；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin29。存 ch19_r8_082_t22.sav。
+
+
+### R1043-1048 r8 T200：T22 — Oswin Javelin MISS；waits→End→EP：Handaxe+Thunder 打 Lowen 22→2 → T23（Darin32）
+- T22：Oswin Javelin MISS；Lowen/Kent/Sain/Wil/Hector Wait → End → EP：Darin Handaxe + Thunder(69%) 打 Lowen → 22→2（背着的 Eli 仍在）→ T23。
+- T23：Lowen11,3 2（背Eli16）；Oswin12,4 16；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin32。存 ch19_r8_083_t23.sav。
