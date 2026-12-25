@@ -1511,3 +1511,14 @@
 - T11 尝试 B：Lyn Wait → End（不前进）→ EP：**飞马 E9 到 3,21 打死 Lyn → GAME OVER**（E2 也没了）。
 - 结论：T11 结束时飞马一定会来打 Lyn（HP4 一碰就死）。T10 那次没来只是暂时的。
 - 已回载 ch19_r9_002_t10.sav。下轮思路：T11 必须在 EP 前解决飞马或让 Lyn 被背/离开射程（如用 Hector/Kent Drop 后再 Rescue、或 Lyn 退到森林里减命中、或出手用 Mani Katti 打飞马博 88% 命中+暴击 28%）。
+
+
+## R1227+ r9 T11 关键突破：预测屏 Right 切目标 → 杀 Steel lance 飞马（第334轮）
+- T11：Lyn 4,21 → 左×3 到 1,21 → Attack → Mani Katti → **预测屏按 Right 切目标**：
+  - Slim lance 飞马(E9 1,20)：Lyn 18/4/7/14x/61/92（我方 7×2=14 杀不掉 18HP；敌方反击 61% 14伤 → 危险）
+  - **Steel lance 飞马(E2 0,21)：Lyn 18/4/13/14x/46/100**（我方 13×2、命中 100；敌方反击 46% 14伤）
+  → 按 Right 切到 Steel lance 目标后 A 确认 → **E2 阵亡（HP0）→ Lyn HP4 存活！**（EXP 90→64… Lv16）
+  → 再按 Left 切回 Slim lance 会被打（之前一次按 Left 后确认，Lyn 被打死）。
+- 之后：把 Lowen→6,12、Oswin→6,13、Wil→6,14 前进 → End → EP：**E9（Slim lance）到 2,21 打死 Lyn（1,21 HP4）→ GAME OVER**。
+- 另：这几次 T11 的 map OCR 变空白（map_hud false），L 循环/方向键都无响应（选中态 0x11 后 L 无效），状态卡住 → 只能回载 T10。
+- 已回载 ch19_r9_002_t10.sav。思路：杀 E2 后如何躲过 E9（或先引 E9 打 Hector：T11 把 Hector(背Sain)移到 2,21 之类；或杀 E2 后直接 End 看 E9 是否打别人）。
