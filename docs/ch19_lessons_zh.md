@@ -1625,3 +1625,13 @@
 - T24：Oswin 6HP@12,4 → **菜单没有 Attack（只有 Item/Wait）** —— 查看 Item：**Thunder 35 | Pure water 2 | Armorslayer 18**（Javelin 已不在/用尽，Thunder 与 Armorslayer 他不能用）→ 只能 Wait → 其余 Wait → EP：**Oswin 阵亡** → T25（Darin 32）。
 - 存 ch19_r9_011_t25.sav（记录用）；**回退 ch19_r9_009_t21.sav**（T21）。
 - ★教训：Oswin 的 Javelin 有耐久（5→…）——打两发后可能用尽；**用完就没有 Attack 选项**。要早做武器补充（Trade/从别人处拿 Javelin 等）。另：T22 命中后 Oswin 仍会被 Darin 反击打到 12HP，T23 再打基本必死。
+
+
+## R1240+ r9 T21→T24 变体（第347轮）：T23 退 12,5 → T24 想再打 → 又无 Attack 选项（Javelin 用尽）
+- T21（009）：Oswin→12,8；Lowen→9,9；其余 wait → EP → T22（Oswin 28@12,8）。
+- T22：Oswin→12,4 → Javelin HIT（34→28）；Lowen→12,7；其余 wait → EP → T23（Oswin 12@12,4、Darin 31）。
+- T23：Oswin 退 12,4→12,5；其余 wait → EP → T24（Darin 34 回满，Oswin 12@12,5）。
+- T24：Oswin 12,5→12,4 → 菜单 **只有 Item/Wait，无 Attack**（背包：Thunder35/Pure water2/0x120e 18用 — Javelin 已不在）→ 无法出手。
+  ★实证：**Oswin 的 Javelin 总共只能打有限次（T22 的 5 用之后，到 T24 已经没了）**；第346轮线里 T22+T23 两发后就没了（所以当时 T24 也无 Attack）。
+- 已回载 ch19_r9_009_t21.sav（T21）。
+- 结论：以现在的配置，Oswin 在 T22 打一发之后，T23 已无力再战（退守→T24 无武器；硬打→MISS/反击死）。此线（r9 重排线）似已走到死胡同。
