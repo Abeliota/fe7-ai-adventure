@@ -1721,3 +1721,26 @@
 ## R1252+ r9 守株待兔线（T25全Wait变体）T28（第370轮）
 - T27 全 Wait → EP → T28：**Oswin 27→9**（10,8）；敌：E1 12,8 19；E2 10,4 22；E11 10,9 19；E12 10,7 21；E13 11,8 22；E14 11,7 19；E18 12,3 21；E22 11,3 19；E17 13,3 19…；Darin 34；敌21。
 - 存 ch19_r9_021_t28.sav。
+
+
+---
+
+## 第19章 r9 全线总结（Round 372）
+
+### 结果
+- **未通关**。第19章（Seize throne / 击杀 Darin）在 r9 整章重打中反复尝试，最远推进到 T28，始终未能击杀 Darin 并让 Eliwood 站上王座 12,2。
+- 存档链：`ch19_r9_001_t7` → `002_t10` → `003_t10` → `004_t11` → `005_t16` → `006_t18` → `007_t20` → `008_t22` → `009_t21`（重排线起点）→ `010_t24` → `011_t25` → `012_t24` → `013_t25` → `014_t27` → `015_t28` → `016_t26` → `017_t27` → `018_t27` → `019_t27` → `020_t27` → `021_t28`。
+
+### 关键教训（r9 阶段）
+1. **Darin 数值**：HP34、每回合 +3 回血、def15、res13、spd8；Silver lance(1格 24伤) / Handaxe(1–2格 14–16伤)。正面 1v1 完全磨不动。
+2. **Oswin 的 Javelin 有耐久**：T22 时显示「5」，实际打 1–2 发后（T24/T25）就没了 → 之后菜单无 Attack（Thunder/Armorslayer 他不能用）。
+3. **Oswin 掉血链**：T22 命中后 28→12（被 Darin 反击）；T23 再打 → MISS/反击 → 6；T24 被围殴 → 0。
+4. **「守株待兔」线**（T21–T23 全 Wait 让敌人靠过来）可行：T24 杀 E2、T25 杀 E9 或 E7、T26 杀 Luna E17；但 **Lowen 9HP 每次都在下一 EP 阵亡**。
+5. **Lyn（Mani Katti 对装甲特效）** 是理论杀器（攻略：Lyn with Mani Katti is very good against him），但她 4HP，孤身走到 11,7 会被围殴死（T25 EP GAME OVER）。
+6. **RN 可变**：T21/T22 走位不同 → T23 的 71% 攻击 MISS/HIT 不同。
+7. **OCR 空白**（map_hud false / menu []）时的处理：按 A 后若菜单不出，先按方向键挪光标再按 A 才会出菜单；或用 A→A 打开菜单。
+8. 敌军增援/位置：T21 20 敌 → T24 23 → T25 24 → T27 21 …；E17 是 Luna、E9 是 Poison lance、E7 是 Steel lance、E2 是 Thunder。
+
+### 结论
+- 以 r9 线的配置（Oswin 的 Javelin 只够 2 发、Lowen 9HP、无治疗、Eli Lv2、Lyn 4HP），第19章**未能通关**。
+- 后续可尝试方向：更早（T16/T11）重新规划，保留 Oswin 的 Javelin 用在 Darin 身上；或设法让 Eli/Lyn/Sain 与 Oswin 同回合集火 Darin（34 血需要 ≥34 伤害：Lyn Mani Katti 13×2 + Eli Rapier 4 + Sain 6 ≈ 36）。
