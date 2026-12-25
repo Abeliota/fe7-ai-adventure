@@ -1230,3 +1230,8 @@
 ### R1013-1018 r8 T194：Hector 的 Wait 按成了 Drop → Lowen 把 Eli 放下 12,3 → 进入 T20c（Darin33）
 - T19f 收尾：Lowen 0x52（背Eli）；Kent/Sain/Wil 0x42；对 Hector（0x11）菜单 Down×3→A 实际选了 Drop → 对话「select which space to drop…」→ 之后出现 T20。
 - T20c：Eli12,3 16(0x2)；Lowen11,3 22(0x42)；Oswin12,4 22(0x0)；Legault11,2 7(0x0)；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin33；新敌 0,2 19、0,1 19、1,2 21… 存 ch19_r8_079_t20c.sav。
+
+
+### R1019-1024 r8 T196：T20c — Oswin Javelin 命中 33→27；Legault 打 Darin27（70%）MISS → 被 Silver lance 反击 7→0 阵亡 → 回 079_t20c
+- T20c：Oswin 12,4 Javelin → 33→27（Silver lance 无反击）；Legault 11,2 Steel sword → forecast「27 | 20 | 0x2 | 70 | 49 | Silver lance」→ **MISS** → 被反击死（HP 0）。
+- 回载 079_t20c。★若 Legault 那一击命中（14×2=28 ≥ 27）就直接过关了，可惜 70% MISS。
