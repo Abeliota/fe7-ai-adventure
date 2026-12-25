@@ -1161,3 +1161,10 @@
 - T22：Eli 12,7→12,3 Rapier 25→21（HP16无损）；Oswin Javelin → MISS（22无损，反击未中）；Lowen/Kent/Sain/Wil Wait；Hector 0x10 → 自动进入 EP。
 - EP：Darin Silver lance 87%/23伤 → Eli 16→0 → GAME OVER。
 - 回载 069_t22。
+
+
+### R941-946 r8 T153：T22「谁都不打、直接 End」→ EP Handaxe 打 Oswin 22→11（Thunder 打 Eli 未果）→ T23b：Eli16/Oswin11/Darin28
+- T22 空过（Eli/Lowen/Kent/Sain/Wil/Hector 全 Wait）→ End。
+- EP：Darin Handaxe 打 Oswin → 22→11；Thunder 打 Eli → 多数 MISS/浅伤 → Eli 16（EXP14）。→ T23b。
+- T23b：Eli12,7 16；Oswin13,3 11；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin28；新敌12,5 19等。存 ch19_r8_071_t23b.sav。
+- 比较：这个 T23b 比 T150 的 T23（Eli6/Oswin5）好 —— 空过让 Thunder 乱数打在别处没那么痛。
