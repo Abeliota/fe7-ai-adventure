@@ -1262,3 +1262,9 @@
 - T23：Lowen/Kent/Sain/Wil Wait；Hector（0x11）菜单 ['Drop','Item','Trade','Wait'] 按 **Up→A** = Wait（0x10→?）→ 自动进入 ENEMY PHASE。
 - EP：Darin Handaxe 打 Lowen（2→0 阵亡）→ T24：Eli11,3 16（已落地）；Oswin12,4 10；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Lowen死/Legault死；Darin34。存 ch19_r8_084_t24.sav。
 - ★ Hector 的 Wait 用 **Up→A** 可以成功（之前 Down×3 是 Drop）。
+
+
+### R1055-1060 r8 T204：084_t24 是在阶段切换瞬间存的（其实是 EP 中）→ 读档后 Eli 被 Flux(69%) 13伤 连击打死 → GAME OVER → 回 083_t23
+- 084_t24 的存档其实是在 EP 过渡瞬间（map 只是一闪）→ 读回后继续 EP：BlackFang|Eliwood HIT 69% 13伤 → Eli 16→0 → GAME OVER。
+- 教训：**「map at」出现时可能还在阶段切换中**，要等稳定（下一轮 player phase banner）再存档。
+- 回载 083_t23（T23：Lowen2背Eli16、Oswin16@12,4、Darin32）。
