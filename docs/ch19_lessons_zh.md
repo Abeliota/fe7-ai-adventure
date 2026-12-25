@@ -1295,3 +1295,8 @@
 - 注意：此时监控循环的 A 连按把 Eli 的菜单点到了 Attack→Rapier→确认 → Darin 85% 24伤 → Eli 死 → GAME OVER（自己搞的）。
 - 教训：**进入我方回合后要立刻停止 A 连按**（先读状态再决定）。
 - 回载 085_t21c。
+
+
+### R1091-1096 r8 T217：T21c waits→End→EP：Silver lance 杀 Legault → 稳到 T22（Eli16@12,3、Lowen22@11,3、Oswin16@12,4、Darin29）
+- 重做 T21c：waits→End→EP→（监视循环只在 battle/dialogue 时按 A，map 一稳就停）→ T22 正常到达。
+- T22：Eli12,3 16；Lowen11,3 22；Oswin12,4 16；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin29。存 ch19_r8_086_t22.sav。
