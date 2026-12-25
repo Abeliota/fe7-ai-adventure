@@ -849,10 +849,10 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch19_r3_001_t1_afterE14.sav",
       "started_at": "2026-12-24T02:23:57+08:00",
-      "latest_checkpoint": "saves/states/ch19_r9_004_t11.sav",
-      "latest_turn": 11,
-      "turns": 10,
-      "summary_zh": "r9 干净重放（从 ch19_r9_001_t7=T8起点）：T8 Wil杀E19/Oswin打E18/Lowen杀E18 → T9 Sain→2,20 Steel lance 杀 Slim飞马E9，Lyn→1,21 Right切目标 杀 Steel飞马E2 → T10 新一批飞马(0,21/1,20)：Sain再杀E9、Lyn再杀E2 → T11 无飞马；试把 Lowen→6,12/Oswin→6,13/Wil→6,14 → EP 里 Lowen 阵亡 → 回载 T11。存 ch19_r9_003_t10 / 004_t11。"
+      "latest_checkpoint": "saves/states/ch19_r9_005_t16.sav",
+      "latest_turn": 16,
+      "turns": 15,
+      "summary_zh": "r9 T12–T16：先 End两次引敌 → T13 Lowen→7,11 打 E10(22→11)，EP E10 攻击被反击杀；T14 Lowen→6,10 杀 E12(9HP)；T15 Oswin→6,12 Javelin 打 E11(20→2)、Lowen→6,11 杀 E11 → T16：Lowen13@6,11(Lv14)、Oswin38@6,12，敌19（E1 6,10 1HP；E7 7,10；E23 7,9…）。未通关。"
     }
   ]
 }
