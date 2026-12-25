@@ -14,9 +14,9 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-25T19:26:12+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `r9 重排线 T24：Oswin12@12,5；Lowen9@12,7；Eli19@6,18；Hector20@6,15；Wil18@6,14；Kent23@6,19；Sain19@2,20；Lyn4@1,21；Darin34@12,2；敌21`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-25T19:42:14+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `r9 重排线 T21（回退）：Oswin37@9,9；Lowen9@8,9；Hector20@6,15；Wil18@6,14；Eli19@6,18；Kent23@6,19；Sain19@2,20；Lyn4@1,21；Darin34@12,2；敌20`。
 
-- **当前**：龙之门（暂译） · 第 24 回合 · `player_phase_start`；恢复点 `saves/states/ch19_r9_010_t24.sav`。
+- **当前**：龙之门（暂译） · 第 21 回合 · `player_phase_start`；恢复点 `saves/states/ch19_r9_009_t21.sav`。
 - **已通关**：19 章（含序章）；进行中 1 章；最终线永久损失 **10**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、多尔克斯（行踪不明（暂译） · 第12回合）、马修（行踪不明（暂译） · 第12回合）、巴特尔（行踪不明（暂译） · 第13回合）、马库斯（行踪不明（暂译） · 第13回合）、疾（行踪不明（暂译） · 第14回合）、塞拉（行踪不明（暂译） · 第14回合）、达茨（恐怖之岛（暂译） · 第9回合）、蕾贝卡（恐怖之岛（暂译） · 第12回合））；正式时间魔法累计 **23** 次（每章上限 5）。
 - **数据规模**：41 位角色 · 573 条语义事件 · 21 条经验 · 271 张精选截图 · 2514 个存档索引 · 54 条时间线。
 - **在线入口**：[冒险档案馆首页](https://abeliota.github.io/fe7-ai-adventure/) · [战役卷宗](https://abeliota.github.io/fe7-ai-adventure/campaign.html) · [英雄名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [时间魔法](https://abeliota.github.io/fe7-ai-adventure/time-magic.html) · [经验库](https://abeliota.github.io/fe7-ai-adventure/experiences.html) · [AI 观察室](https://abeliota.github.io/fe7-ai-adventure/lab.html) · [截图画廊](https://abeliota.github.io/fe7-ai-adventure/gallery.html) · [存档档案](https://abeliota.github.io/fe7-ai-adventure/saves.html) · [角色名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [战地日记](https://abeliota.github.io/fe7-ai-adventure/journal/index.html)。
