@@ -1268,3 +1268,9 @@
 - 084_t24 的存档其实是在 EP 过渡瞬间（map 只是一闪）→ 读回后继续 EP：BlackFang|Eliwood HIT 69% 13伤 → Eli 16→0 → GAME OVER。
 - 教训：**「map at」出现时可能还在阶段切换中**，要等稳定（下一轮 player phase banner）再存档。
 - 回载 083_t23（T23：Lowen2背Eli16、Oswin16@12,4、Darin32）。
+
+
+### R1061-1066 r8 T208：T23 Oswin Javelin MISS(16→10) → Wait → End → EP：Lowen 死、Eli 被 Flux/Thunder 连击 → GAME OVER → 回 083_t23
+- T23：Oswin Javelin MISS → 16→10；Kent/Sain/Wil Wait；Hector Up→A Wait（0x52成功）→ End → EP：Darin Handaxe 杀 Lowen；Flux/Thunder 打 Eli → 死 → GAME OVER。
+- （注意：EP 开始后 map 会一闪而过 — 不要在那种时候存/读档，要等真正的 PLAYER PHASE。）
+- 回载 083_t23。
