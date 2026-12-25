@@ -1225,3 +1225,8 @@
 ### R1007-1012 r8 T189：T18c — Legault杀E22、Oswin Jav MISS(34→28)；Eli不上，Wait→End→EP Handaxe打Oswin 28→22 → T19f（Darin34）
 - T18c：Legault 11,4 杀 E22（EXP11）；Oswin 12,4 Javelin MISS → 34→28；Eli 没上；全员Wait→End→EP：Handaxe 打 Oswin 28→22 → T19f。
 - T19f：Eli12,7 16；Oswin12,4 22；Lowen11,7 22；Legault11,4 7；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin34；E22死。存 ch19_r8_078_t19f.sav。
+
+
+### R1013-1018 r8 T194：Hector 的 Wait 按成了 Drop → Lowen 把 Eli 放下 12,3 → 进入 T20c（Darin33）
+- T19f 收尾：Lowen 0x52（背Eli）；Kent/Sain/Wil 0x42；对 Hector（0x11）菜单 Down×3→A 实际选了 Drop → 对话「select which space to drop…」→ 之后出现 T20。
+- T20c：Eli12,3 16(0x2)；Lowen11,3 22(0x42)；Oswin12,4 22(0x0)；Legault11,2 7(0x0)；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin33；新敌 0,2 19、0,1 19、1,2 21… 存 ch19_r8_079_t20c.sav。
