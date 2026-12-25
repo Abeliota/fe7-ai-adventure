@@ -1355,3 +1355,10 @@
 ### R1151-1156 r8 T244：T22 OCR 失稳（L 循环 30 次找不到 Lowen）→ 重载 092_t22 重置
 - T22 中盘：Oswin Javelin 29→23；之后想选 Lowen（13,2）走位 → L 循环不可靠（OCR 时好时坏、读到 "Lowen-a" 等）→ 未走成。
 - 重载 092_t22（T22 起点）。
+
+
+### R1157-1162 r8 T246：T22 慢速L循环找到 Lowen → 11,3 → Rescue Eli → T23（Darin26，Lowen2背Eli16，Oswin16）
+- T22（092）：Oswin Javelin 29→23；**慢速 L（每次0.8s）** 第3次就找到 Lowen → 选 → D,L,L → 11,3 → menu Rescue（提示直接是 Eiwood）→ 0x51 → A→Wait 0x52；Kent/Sain/Wil/Hector wait → EP。
+- EP：Handaxe+Thunder(69%) 打 Lowen → 22→2 → **PLAYER banner OCR「r2AErriSE」** → T23。
+- T23（093）：Lowen11,3 2（背Eli16）；Oswin12,4 16；Darin26（23+3）。存 ch19_r8_093_t23.sav。
+- ★**慢速 L 循环（每按一次等 0.8 秒再 OCR）能读到 Lowen** —— 快循环会错过。
