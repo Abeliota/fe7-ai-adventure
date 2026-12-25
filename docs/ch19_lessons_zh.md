@@ -1334,3 +1334,8 @@
 - load 091_t24 → 直接 dialogue「Mother...Father」→ Eli HP0 → GAME OVER。
 - 「等到 map 稳定」判据仍不可靠：**哪怕 6 次 map + 2 秒复查，EP 之后仍可能继续**。
 - 回载 089_t23（T23：Lowen2 背Eli16、Oswin16@12,4、Darin32）。
+
+
+### R1133-1138 r8 T236：089_t23 的 EP 必杀 Lowen+Eli → 回退 085_t21c（T21 中盘，player phase）
+- 从 089_t23 打到 End → ENEMY PHASE 全程（约80s）→ Darin杀Lowen、Thunder连击杀Eli → GAME OVER，没出现 PLAYER banner。
+- 回退 085_t21c。
