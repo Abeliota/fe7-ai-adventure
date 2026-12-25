@@ -1800,3 +1800,9 @@
 - T27（025_t27）：**Eli 不动（留 12,9）**；其余 wait → EP → T28：**Lowen 阵亡**（12,7）；Eli 19/19@12,9 未受伤。
 - T28：Eli 12,9→12,8 → Attack E12（12,7，Thunder 20HP）：预测「20 | 11 | 69 | 100」→ 实打 8 伤 → **E12 20→12**；被反击 miss（Eli 19 未掉，升 Lv3 EXP11）→ 其余 wait → EP → **T29：Eli（12,8）阵亡 → GAME OVER**（T29：Eli Lv3 0/20 EXP57）。
 - 回载 ch19_r9_025_t27.sav（T27）。
+
+
+## R1261+ r9 行军线 T27→T29（第382轮）：T27 Eli→13,8；T28 全 Wait（不打 E12）→ T28 EP 仍阵亡 → GAME OVER
+- T27（025_t27）：**Eli 12,9→13,8**；其余 wait → EP → T28：Lowen 阵亡（12,7）；Eli 19/19@13,8。
+- T28：**全部 Wait（不攻击 E12）** → EP → **T29：Eli（13,8）阵亡 → GAME OVER**（T29 读数：Eli Lv3 0/20 EXP47）。
+- 回载 ch19_r9_025_t27.sav。
