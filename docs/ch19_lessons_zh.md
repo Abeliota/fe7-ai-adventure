@@ -1553,3 +1553,11 @@
 - **T15**：Oswin 6,16→6,12（U×4）→ Javelin 打 E11(7,11 HP20) → 18 伤（20→2），Oswin 无损；Lowen 6,10→6,11（D）→ Iron sword 杀 E11（2→0）→ Lowen EXP42；End → EP → **T16**。
 - **T16 起点**：Lowen 13/33 EXP56 @6,11（Lv14）；Oswin 38/39 @6,12；Eli19@6,18；Hector20@5,17；Lyn4@1,21(Lv16)；Sain19@2,20；Kent23@6,19；Wil18@6,17；Merlinus。敌19：E1 6,10 1HP；E7 7,10 25；E23 7,9 25；E14 0,2 26；E13 0,2 17 等。**存 ch19_r9_005_t16.sav**。
 - 教训：T13 起 Lowen 单独行动（在 6,10–7,11）反而活得不错（E10/E12 的反击都没吃大伤）；不要把整队往前推（T11 那次 Lowen 6,12 被围殴死）。
+
+
+## R1231+ r9 T16→T18（第338轮）：杀 Cameron、清 E23；Lowen 退守
+- **T16**：Oswin 7,11→Javelin 打 E23(7,9 HP25)→6HP；**Lowen 打 E1(6,10 HP1) —— 预测显示它就是 Cameron（Halberd）→ 击杀**（Cameron 阵亡）→ End → EP → T17：Lowen 13→9（Lv15 EXP58）。
+- **T17**：Oswin 7,11→7,10（注意：Down 是 y+1，去 7,10 要按 Up！）→ Javelin 杀 E23(6HP)；
+  - Lowen 6,11→6,10 看对 E7(5,10 HP25 Handaxe) 预测：「Lowen 25/9/15/100」 — 怕反击死 → 取消；**Lowen 退到 6,14** → 其余 Wait → End → EP：E7 到 6,12 → **T18**。
+- **T18 起点**：Lowen 9/34 EXP59 @6,14（Lv15）；Oswin 38/39 @7,10；Eli19@6,18；Hector20@5,17；Lyn4@1,21；Sain19@2,20；Kent23@6,19；Wil18@6,17；Merlinus。敌17：E7 6,12 25（Handaxe）；E14 0,2 26；E13 0,2 17；E17 13,3 19；E22 11,3 19；E0 12,2 34 等。存 ch19_r9_006_t18.sav。
+- T18：Lowen(6,13)/Oswin(7,11) 都可打 E7（Javelin 19伤 → 25→6）；Lowen HP9，小心。
