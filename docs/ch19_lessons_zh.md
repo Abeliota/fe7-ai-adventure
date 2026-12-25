@@ -1213,3 +1213,10 @@
 
 ### R995-1000 r8 T176：T19d 试 Wil→12,18 射 E4：E4 23→13 但 Wil HP4 被反击死 → 回 074_t19d
 - T19d：Wil 9,17→12,18（R×3,D）Ironbow → E4 23→13；被反击 → Wil 4→0 阵亡。→ 回 074_t19d。
+
+
+### R1001-1006 r8 T186：重新 load 042_t17 后 movement 恢复 → 重走 T17：Legault 杀E17、Oswin→12,5、Eli→12,7、Lowen→11,7 → T18c（=054_t18b）
+- 042_t17 第二次 load → Legault Up 到12,4成功 → 杀 E17（EXP69）。
+- Oswin 10,7→12,5（R,R,U,U）；Eli 9,9→12,7（U,U,R,R,R）；Lowen 7,10→11,7；Kent/Sain/Wil/Hector Wait → End。
+- → T18c（077_t18c）= 与 054_t18b 相同局面：Oswin34@12,5、Eli16@12,7、Lowen22@11,7、Legault7@12,4、Darin34、E22 11,3 19。
+- ★发现：movement 卡住时，**重新 load 一次同一存档**常常就能恢复（这次第二次 load 就好了）。
