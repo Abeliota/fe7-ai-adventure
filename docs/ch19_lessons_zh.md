@@ -1300,3 +1300,8 @@
 ### R1091-1096 r8 T217：T21c waits→End→EP：Silver lance 杀 Legault → 稳到 T22（Eli16@12,3、Lowen22@11,3、Oswin16@12,4、Darin29）
 - 重做 T21c：waits→End→EP→（监视循环只在 battle/dialogue 时按 A，map 一稳就停）→ T22 正常到达。
 - T22：Eli12,3 16；Lowen11,3 22；Oswin12,4 16；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin29。存 ch19_r8_086_t22.sav。
+
+
+### R1097-1102 r8 T222：T22 Lowen Rescue Eli(0x51)→Wait(0x52)→Oswin Jav MISS→waits→End→EP：Handaxe 打 Lowen → T23（Lowen22背Eli16）
+- T22：Lowen Rescue Eli → A→Wait 0x52；Oswin Javelin MISS（29 未变）；Kent/Sain/Wil/Hector Wait → End → EP：Darin Handaxe 打 Lowen → T23。
+- T23（087）：Lowen11,3 22（背Eli16）；Oswin12,4 16；Darin32；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4。存 ch19_r8_087_t23.sav。
