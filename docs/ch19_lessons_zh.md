@@ -1575,3 +1575,12 @@
 - T21：Oswin 12,8→12,4（U×4）→ Attack Darin：预测「34 | 28 | 59 | Silverlance」→ 确认 → **MISS**（Darin 34 未变）；Darin 的 Silver lance 打不到 range2（无反击）→ End → EP：Darin 反击 Oswin（28→22）→ **T22**。
 - T22 起点：**Oswin 22/39 @12,4**；Darin 34@12,2；其余：Lowen9@6,13；Eli19@6,18；Hector20@5,17；Lyn4@1,21；Sain19@2,20；Kent23@6,19；Wil18@6,17；Merlinus。敌20：E1 10,2 19；E2 9,2 19；E7 6,1 22；E9 7,1 22；E10 0,2 19；E11 0,1 19；E14 0,2 26；E15 2,1 25；E16 0,3 21；E5 1,9 23；E21 4,5 20；E4 14,19 21；E6 14,20 22；E8 20,2 22；E20 21,1 22；E24 16,15 24；E25 17,16 20。存 ch19_r9_008_t22.sav。
 - 注意：Oswin 在 12,4（王座南2格）—— 每回合可 Javelin 打 Darin（59% 命中，6伤），Darin 打不到他（Handaxe? 其实挨了6伤…）。敌人不断从西北涌来（E1/E2/E7/E9/E10/E11）。
+
+
+## R1234+ r9 T22→T24（第341轮）：Oswin 连打 Darin 两回合 MISS，被 Handaxe 反死 → 回载 008_t22
+- T22：Oswin 12,4 Javelin 打 Darin：预测「34 | 22 | 6 | 71 | 44 | Handaxe」→ 确认 → MISS；Darin Handaxe 反击也 MISS（22 不变）。
+  - 此时 Oswin 背包：Javelin 5、Thunder 35、Pure water、Armorslayer 18（**无 Vulnerary**；Armorslayer/Thunder 他不能装备）。
+- End → EP：Darin Handaxe 命中 16 伤 → **Oswin 22→6** → T23。
+- T23：Oswin（HP6）Javelin 再打（Javelin 5→3）→ 又 MISS（Darin 34 未变）→ End → EP：Darin 再打 → **Oswin 6→0 阵亡**（Oswin 不是 Lord，游戏未 GAME OVER，进入 T24，Oswin 已死 0x5）。
+- T24 状态（未存）：Oswin 死；Lowen9@6,13；Eli19@6,18；Hector20@5,17；Lyn4@1,21；Sain19@2,20；Kent23@6,19；Wil18@6,17；敌21（E9 占 12,4 HP22、E7 11,3 22、E10 10,2 19、E11 9,2 19…）→ 损失 Oswin 后基本打不过。
+- **回载 ch19_r9_008_t22.sav（T22，Oswin 22@12,4）**。下轮思路：T22 不要硬拼（两连 MISS + 挨 16 伤）；考虑 ① 先退 Oswin（到 12,5 的 Handaxe 射程外），养伤/引敌；② 让 Lowen/Eli 等慢慢跟上（现在还在 6,13–6,18 那一带，Oswin 孤军 12,4）；③ 或其他单位先杀西北援军（E1 3,0/E2 4,0/E7 9,1/E9 9,3/E10 5,2/E11 5,1 等）再对付 Darin。
