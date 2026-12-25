@@ -1209,3 +1209,7 @@
 ### R989-994 r8 T174：074_t19d 重走 → Oswin Javelin 34→28(Oswin 22)；全员Wait→End → EP Flux 又杀 6血 Eli → GAME OVER → 回 074_t19d
 - 074_t19d：Oswin Javelin → 34→28，Oswin 34→22；waits；End→EP：Silver lance 打 Oswin 22→10，Flux(65%) 打 Eli 6→0 → GAME OVER（Darin31）。
 - 与 T169 完全一致 → 回 074_t19d。
+
+
+### R995-1000 r8 T176：T19d 试 Wil→12,18 射 E4：E4 23→13 但 Wil HP4 被反击死 → 回 074_t19d
+- T19d：Wil 9,17→12,18（R×3,D）Ironbow → E4 23→13；被反击 → Wil 4→0 阵亡。→ 回 074_t19d。
