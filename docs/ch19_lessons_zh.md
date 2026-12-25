@@ -1531,3 +1531,15 @@
 - 观察：T11 的 map OCR 时常空白（要重试 slow_L 或等），状态偶发卡住。
 - 已回载 ch19_r9_002_t10.sav。
 - 若 T11 兜不住：回到 ch19_r9_001_t7.sav（T7）重排 T8–T11（避免「Hector 误救 Sain / Kent 救 Eli」导致 Sain 用不了）。
+
+
+## R1229+ r9 干净线：T8→T11（第336轮）— 飞马被清光！但贪进 Lowen 阵亡
+- 回载 ch19_r9_001_t7.sav（=**T8 起点**：Eli6,18；Hector5,17；Lyn4,21；Lowen5,15；Oswin4,15；Sain5,20；Kent6,19；Wil8,17）。
+- **T8**（不搞乱）：Wil→6,17 Ironbow 杀 E19(6,15 HP5)；Oswin→6,16 Javelin 打 E18（→HP2）；Lowen→6,15 Iron sword 杀 E18；其余 Wait → End。
+- **T9**（干净，没有误救）：飞马 E2 0,21 / E9 1,20 出现。
+  - **Sain→2,20 Steel lance 打 E9（1,20）→ MISS（HP21→19）**；Lyn→1,21 → Right 切 Steel 飞马 E2 → **杀 E2**（HP4 活）→ End → EP（Lyn 活过，升 Lv16）→ **T10**。
+  - ★注意：**EP 后新一批 2 只飞马又在 0,21 / 1,20 出现**（r6 说的「又刷2只飞马」）。
+- **T10**：**Sain 仍在 2,20 → Steel lance 打新 E9 → 命中 19伤 → 杀！**（HP19，EXP87）；**Lyn 1,21 → 打新 E2（0,21，Steel lance；此时唯一目标）→ 杀！**（HP4，EXP64）→ End → EP → T11 无飞马，敌22。
+- **T11**：贪进：Lowen→6,12、Oswin→6,13、Wil→6,14 → End → EP：**E12(6,11) 等把 Lowen 打死**（6,12 HP0，EXP40）→ GAME OVER。
+- 存档：**ch19_r9_003_t10.sav**（T10 干净）、**ch19_r9_004_t11.sav**（T11 起点：Eli19@6,18、Hector20@5,17、Lyn4@1,21、Lowen18@6,15、Oswin38@6,16、Sain19@2,20、Kent23@6,19、Wil18@6,17、Merlinus；敌22）。
+- 已回载 ch19_r9_004_t11.sav。下轮：T11 别急着让 Lowen 上 6,12（会被 E12/E1 等围殴），换更保守的站位/先手打最近敌人。

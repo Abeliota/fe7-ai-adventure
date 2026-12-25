@@ -849,10 +849,10 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch19_r3_001_t1_afterE14.sav",
       "started_at": "2026-12-24T02:23:57+08:00",
-      "latest_checkpoint": "saves/states/ch19_r9_002_t10.sav",
-      "latest_turn": 10,
-      "turns": 9,
-      "summary_zh": "r9 重打（ch19_r2_001_t1 起）至 T10：T1–T7 清掉 E14/E13/E9/E6/E4/E7/E10/E23/E18 等；T8 Wil杀E19、Lowen杀E18；T9 Kent Rescue Eli（背着）、Hector Rescue Sain；EP后T10左下来2飞马(E2 0,21/E9 1,20)。Eli19(被Kent背)、Hector20(背Sain)、Lyn4@4,21、Lowen18@6,15(Lv13)、Oswin38@6,16、Wil18@6,17(Lv8)；Darin34。未通关。"
+      "latest_checkpoint": "saves/states/ch19_r9_004_t11.sav",
+      "latest_turn": 11,
+      "turns": 10,
+      "summary_zh": "r9 干净重放（从 ch19_r9_001_t7=T8起点）：T8 Wil杀E19/Oswin打E18/Lowen杀E18 → T9 Sain→2,20 Steel lance 杀 Slim飞马E9，Lyn→1,21 Right切目标 杀 Steel飞马E2 → T10 新一批飞马(0,21/1,20)：Sain再杀E9、Lyn再杀E2 → T11 无飞马；试把 Lowen→6,12/Oswin→6,13/Wil→6,14 → EP 里 Lowen 阵亡 → 回载 T11。存 ch19_r9_003_t10 / 004_t11。"
     }
   ]
 }
