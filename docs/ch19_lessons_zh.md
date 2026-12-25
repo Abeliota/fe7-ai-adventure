@@ -1487,3 +1487,11 @@
 - T6：Oswin Javelin 打 E18(6,14)→HP2；Sain→5,20 Steel lance 打 E13(4,20)→HP3；Lyn→4,21 Mani Katti 杀 E13；Wil→6,17 Steel bow 打 E19(6,15)→HP5 → End → T7。
 - T7：Oswin→4,15 Javelin 杀 E9(4,13 HP19)；Wil→8,17（Lv8）Steel bow 杀 E2(8,15 HP4) → 其余 Wait → End → T8（进行中）。
 - 存档：`ch19_r9_001_t7.sav`（T7 附近；live 已进 T7 EP/T8）。经验：本条 r9 线基本照 r6 的 T1–T4 路线；E2 那一下要用 Steelbow（Ironbow 只打 10 伤，杀不掉 24 HP 的 E2）。
+
+
+## R1224+ r9 线 T8–T10（2026-12-25 傍晚）
+- T8：Wil→6,17 射杀 E19(6,15 HP5)（用 Ironbow 11伤，命中）；Oswin→6,16 Javelin 打 E18 未死（命中有 76-81%）；Lowen→6,15 Iron sword 杀 E18(6,14 HP2)。
+- ★教训：Oswin 在 6,16 用方向键 Right,Right,Up 走不到（6,15 是敌人 E19 挡路）；改 Down,Right,Right 才到 6,16。
+- T9（混乱中）：Kent 在 6,19 用了 Rescue 把 Eli 背起（Kent 0x52 → 现在是 0x10 背着 Eli 0x21）；Hector→4,20 Rescue 时提示候选显示 Sain → 按 A 背了 Sain（本来想背 Lyn，Lyn 仍在 4,21 HP4）。→ 两位 Lord 都被骑兵背着（都是「被背不受攻击」状态）。
+- T9 EP：左下刷 2 只飞马 E2 0,21 HP18、E9 1,20 HP18 → T10 开始。敌24。
+- T10 起点：Eli19@6,19(被Kent背)、Kent23@6,19、Hector20@4,20(背Sain21)、Lyn4@4,21、Lowen18@6,15(Lv13)、Oswin38@6,16、Wil18@6,17(Lv8)、Merlinus@11,21；Darin34@12,2。存档 ch19_r9_002_t10.sav。

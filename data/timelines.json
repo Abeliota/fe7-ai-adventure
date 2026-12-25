@@ -849,10 +849,10 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch19_r3_001_t1_afterE14.sav",
       "started_at": "2026-12-24T02:23:57+08:00",
-      "latest_checkpoint": "saves/states/ch19_r9_001_t7.sav",
-      "latest_turn": 7,
-      "turns": 6,
-      "summary_zh": "r9 重打（承 ch19_r2_001_t1.sav，T1 起）：T1–T3 按 r6 验证开局（Trade Javelin→Oswin、Iron sword→Lowen、Lyn杀E14/E13、Hector Rescue Lyn、Oswin杀E9/E23、Kent杀E6、Lowen杀E4/E10…）；T4–T7：Oswin杀E7、Lowen杀E10、Sain+Lyn杀E13、Oswin杀E9、Wil杀E2；目前 T7 前后，Eli19@6,18、Oswin38@4,15、Darin34。尚未通关。"
+      "latest_checkpoint": "saves/states/ch19_r9_002_t10.sav",
+      "latest_turn": 10,
+      "turns": 9,
+      "summary_zh": "r9 重打（ch19_r2_001_t1 起）至 T10：T1–T7 清掉 E14/E13/E9/E6/E4/E7/E10/E23/E18 等；T8 Wil杀E19、Lowen杀E18；T9 Kent Rescue Eli（背着）、Hector Rescue Sain；EP后T10左下来2飞马(E2 0,21/E9 1,20)。Eli19(被Kent背)、Hector20(背Sain)、Lyn4@4,21、Lowen18@6,15(Lv13)、Oswin38@6,16、Wil18@6,17(Lv8)；Darin34。未通关。"
     }
   ]
 }
