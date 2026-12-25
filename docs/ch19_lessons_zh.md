@@ -1180,3 +1180,8 @@
 - 进入 EP：Darin Silver lance 87%/23伤 → Eli 16→0 → GAME OVER（Darin24）。
 - 回载 069_t22。
 - 注：T22 不管 Oswin 打不打，EP 都可能被 Silver lance 收 Eli —— 关键还是要在当回合打死他或让 Eli 别站 12,3。
+
+
+### R959-964 r8 T163：071_t23b 全员 Wait 空过 → EP Handaxe+Thunder 杀 Oswin（5血）→ T24b：Oswin死、Darin31
+- T23b（071）：全员 Wait（不攻击）→ 自动进入 EP：Darin Handaxe + Thunder 打 Oswin 5→0 阵亡 → T24b。
+- T24b：Eli12,7 16；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Oswin死/Legault死；Darin31。存 ch19_r8_073_t24b.sav。
