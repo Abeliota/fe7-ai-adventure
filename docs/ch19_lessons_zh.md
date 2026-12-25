@@ -1185,3 +1185,8 @@
 ### R959-964 r8 T163：071_t23b 全员 Wait 空过 → EP Handaxe+Thunder 杀 Oswin（5血）→ T24b：Oswin死、Darin31
 - T23b（071）：全员 Wait（不攻击）→ 自动进入 EP：Darin Handaxe + Thunder 打 Oswin 5→0 阵亡 → T24b。
 - T24b：Eli12,7 16；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Oswin死/Legault死；Darin31。存 ch19_r8_073_t24b.sav。
+
+
+### R965-970 r8 T164：T24b 判定无望（Oswin/Legault都死、Darin31）→ 回载 054_t18b（四人围 Darin、全员存活）重新出发
+- T24b：Eli16@12,7、Lowen22@11,7、Kent7/Sain21/Wil4/Hector4 在东南 — 对 Darin31 输出不够 → 放弃。
+- 回 054_t18b：Oswin34@12,5 / Eli16@12,7 / Lowen22@11,7 / Legault7@12,4；Darin34；E22 11,3 19。
