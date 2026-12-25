@@ -1305,3 +1305,8 @@
 ### R1097-1102 r8 T222：T22 Lowen Rescue Eli(0x51)→Wait(0x52)→Oswin Jav MISS→waits→End→EP：Handaxe 打 Lowen → T23（Lowen22背Eli16）
 - T22：Lowen Rescue Eli → A→Wait 0x52；Oswin Javelin MISS（29 未变）；Kent/Sain/Wil/Hector Wait → End → EP：Darin Handaxe 打 Lowen → T23。
 - T23（087）：Lowen11,3 22（背Eli16）；Oswin12,4 16；Darin32；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4。存 ch19_r8_087_t23.sav。
+
+
+### R1103-1108 r8 T226：从 085_t21c 走 Lowen Rescue Eli → waits → End → EP：Silver lance 杀 Legault → T22（Lowen22背Eli16、Oswin16、Darin29）
+- 085_t21c：Lowen Rescue Eli → Right 切「Eiwood」→ 0x51；A→Wait → 0x52；Kent/Sain/Wil/Hector wait → End。
+- EP：Darin Silver lance 70% → Legault 阵亡 → T22：Lowen11,3 22(0x10)背Eli16(0x21)；Oswin12,4 16；Darin29。存 ch19_r8_088_t22.sav。
