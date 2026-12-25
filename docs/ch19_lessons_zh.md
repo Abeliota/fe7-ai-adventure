@@ -1240,3 +1240,8 @@
 ### R1025-1030 r8 T197：T20c — 先试 Legault 先手（70% MISS→死）；改走 Oswin Javelin 33→27 + 全员Wait → EP Handaxe 打 Legault(25%) 7存活 → T21（Darin30）
 - T20c：Legault先手 → forecast 70% → MISS → 死（回载）。改：Oswin Javelin 33→27；Legault 不打；waits→End→EP：Darin Handaxe 打 Legault(25%) → HP7 存活（NO DAMAGE?）→ T21。
 - T21：Eli12,3 16；Lowen11,3 22；Oswin12,4 22；Legault11,2 7；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin30。存 ch19_r8_080_t21.sav。
+
+
+### R1031-1036 r8 T198：T21 — Oswin Javelin MISS(22→16)；Legault 70% MISS；Eli Rapier 30→26 → T21b 中盘（Darin26）
+- T21：Oswin Javelin → MISS → 22→16；Legault (70%) → MISS（7活）；Eli 12,3 Rapier 30→26（HP16 无损）。
+- 存 ch19_r8_081_t21b.sav：Darin26；Oswin16@12,4；Legault7@11,2；Eli16@12,3；Lowen22@11,3（未动）；Kent/Sain/Wil/Hector 未动。
