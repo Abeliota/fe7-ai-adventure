@@ -849,10 +849,10 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch19_r3_001_t1_afterE14.sav",
       "started_at": "2026-12-24T02:23:57+08:00",
-      "latest_checkpoint": "saves/states/ch19_r9_009_t21.sav",
-      "latest_turn": 21,
-      "turns": 20,
-      "summary_zh": "r9 重排线（从 007_t20 重开）：T20 不冲，Lowen→8,9、Wil→6,14、Hector→6,15，Oswin留9,9；EP无战斗 → T21：Oswin37@9,9；Lowen9@8,9；Hector20@6,15；Wil18@6,14；Eli19@6,18；Kent23@6,19；Sain19@2,20；Lyn4@1,21；敌20。Darin34@12,2。"
+      "latest_checkpoint": "saves/states/ch19_r9_010_t24.sav",
+      "latest_turn": 24,
+      "turns": 23,
+      "summary_zh": "r9 重排线 T21–T24：T21 Oswin 9,9→12,8、Lowen→9,9；T22 Oswin→12,4 Javelin HIT Darin 34→28（59%命中）；Lowen→12,7；EP Darin 打 Oswin 28→12；T23 Oswin 退12,5；T24 Darin 回血到34，Oswin12@12,5、Lowen9@12,7。敌21。"
     }
   ]
 }
