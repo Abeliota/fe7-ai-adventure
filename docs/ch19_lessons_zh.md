@@ -1425,3 +1425,9 @@
 - Lowen 背 Eli 时 Drop 后可用方向键改落点（Left → 10,3；Down → 12,3）。
 - 进入我方回合后**立即停止 A 连按**（T216 曾因监控循环误触 Eli Attack 导致 GAME OVER）。
 - 存档时机：EP 中/阶段切换瞬间存下的档，读回来会继续打（多份「T24/T23」档即因此报废：094_t23、091_t24、090_t24、087_t23 等）。
+
+
+### R1205-1210 r8 T276：T24 中盘（Darin20、Eli6）Wait→End → EP Darin Silver lance 85%/24伤杀 Eli → GAME OVER → 回 095_t24
+- T24 中盘：Oswin Jav 29→24；Eli 12,3 Rapier 24→20；Kent/Sain/Wil Wait、Hector Up→A(Wait) → EP：Darin Silver lance 85% → Eli 6→0 → GAME OVER（Darin23）。
+- 回载 095_t24（T24 起点：Eli6@11,3、Oswin16@12,4、Darin29）。
+- 规律：只要 Eli 在 Darin 邻格（12,3）结束回合，EP 必被 Silver lance 打。
