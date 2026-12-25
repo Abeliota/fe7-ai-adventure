@@ -1204,3 +1204,8 @@
 ### R983-988 r8 T169：T19e Wait→End → EP Silver lance 打 Oswin 22→10、Flux 65% 杀 6血 Eli → GAME OVER → 回 075_t19e
 - T19e：全员Wait→End → EP：Darin Silver lance 打 Oswin（22→10）；Flux(65%) 打 Eli（6→0）→ GAME OVER（Darin31）。
 - 回载 075_t19e（T19e：Darin28；Oswin22@12,3；Eli6@12,7；Lowen22@11,7）。
+
+
+### R989-994 r8 T174：074_t19d 重走 → Oswin Javelin 34→28(Oswin 22)；全员Wait→End → EP Flux 又杀 6血 Eli → GAME OVER → 回 074_t19d
+- 074_t19d：Oswin Javelin → 34→28，Oswin 34→22；waits；End→EP：Silver lance 打 Oswin 22→10，Flux(65%) 打 Eli 6→0 → GAME OVER（Darin31）。
+- 与 T169 完全一致 → 回 074_t19d。
