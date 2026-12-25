@@ -1168,3 +1168,8 @@
 - EP：Darin Handaxe 打 Oswin → 22→11；Thunder 打 Eli → 多数 MISS/浅伤 → Eli 16（EXP14）。→ T23b。
 - T23b：Eli12,7 16；Oswin13,3 11；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin28；新敌12,5 19等。存 ch19_r8_071_t23b.sav。
 - 比较：这个 T23b 比 T150 的 T23（Eli6/Oswin5）好 —— 空过让 Thunder 乱数打在别处没那么痛。
+
+
+### R947-952 r8 T154：T23b — Oswin Javelin 命中 28→23（反击 11→5）；Eli 想走到 12,3 又卡住没动
+- T23b：Oswin 13,3 Javelin → 命中 28→23；被 Handaxe 反击 11→5。
+- Eli 12,7 选中 → U×4 → A → menu [] → 还在12,7（又「选中后不动」）。存 ch19_r8_072_t23c.sav（Eli 选中态）。
