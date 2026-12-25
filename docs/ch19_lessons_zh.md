@@ -1584,3 +1584,13 @@
 - T23：Oswin（HP6）Javelin 再打（Javelin 5→3）→ 又 MISS（Darin 34 未变）→ End → EP：Darin 再打 → **Oswin 6→0 阵亡**（Oswin 不是 Lord，游戏未 GAME OVER，进入 T24，Oswin 已死 0x5）。
 - T24 状态（未存）：Oswin 死；Lowen9@6,13；Eli19@6,18；Hector20@5,17；Lyn4@1,21；Sain19@2,20；Kent23@6,19；Wil18@6,17；敌21（E9 占 12,4 HP22、E7 11,3 22、E10 10,2 19、E11 9,2 19…）→ 损失 Oswin 后基本打不过。
 - **回载 ch19_r9_008_t22.sav（T22，Oswin 22@12,4）**。下轮思路：T22 不要硬拼（两连 MISS + 挨 16 伤）；考虑 ① 先退 Oswin（到 12,5 的 Handaxe 射程外），养伤/引敌；② 让 Lowen/Eli 等慢慢跟上（现在还在 6,13–6,18 那一带，Oswin 孤军 12,4）；③ 或其他单位先杀西北援军（E1 3,0/E2 4,0/E7 9,1/E9 9,3/E10 5,2/E11 5,1 等）再对付 Darin。
+
+
+## R1235+ r9 T22–T24 失败后的「重排线」（第342轮）：回 007_t20，T20 不冲，先把队伍拉上来
+- 尝试1（从 008_t22）：T22 让 Oswin 只 Wait（不攻击）→ EP：Darin Handaxe 命中 10伤 → Oswin 22→12（T23）。
+  T23：Oswin 12HP Javelin 打 Darin → **命中 6伤：Darin 34→29**；Darin 反击命中 → Oswin 12→6 → End → EP：Darin 再打 → **Oswin 阵亡** → T24（Darin 回血到32）。
+- → 回到 ch19_r9_007_t20.sav（T20 起点），改走「不冲、先集结」：
+  - T20：**Lowen 6,13→8,9**（U,U,R,U,U,R）；**Wil 6,17→6,14**；**Hector 5,17→6,15**；Oswin 留 9,9（Wait）；其余 Wait → End → EP 无战斗 → **T21**。
+  - T21 起点：Oswin37@9,9；Lowen9@8,9；Hector20@6,15；Wil18@6,14；Eli19@6,18；Kent23@6,19；Sain19@2,20；Lyn4@1,21；Merlinus；Darin34@12,2；敌20（E1 5,2 19；E2 5,1 19；E7 3,0 22；E9 4,0 23；E17 13,3 19；E22 11,3 19；E10 9,2 19；E11 10,2 19…）。
+  - **存 ch19_r9_009_t21.sav**。
+- 教训总结：Oswin 孤军 12,4 打 Darin 不可行（两个回合都 MISS → 被 Handaxe 反死；即使命中一次也因 HP 不足而被反死）。必须带帮手/攒够血再上。
