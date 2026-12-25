@@ -1328,3 +1328,9 @@
 - **这次耐心等：「map×6 + 2s recheck」→ SETTLED MAP** 后才存 → ch19_r8_091_t24.sav。
 - T24：Eli11,3 9；Oswin12,4 16；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Lowen死；Darin34。
 - 教训：090_t24 又被证明是 mid-EP（读回→Eli被连击→GAME OVER）。这次**等更久（6次map+2秒复查）**再存。
+
+
+### R1127-1132 r8 T231：091_t24 重载后 Eli HP0 → GAME OVER（即使「6次map+2s」后存也还是 mid-EP）→ 回 089_t23
+- load 091_t24 → 直接 dialogue「Mother...Father」→ Eli HP0 → GAME OVER。
+- 「等到 map 稳定」判据仍不可靠：**哪怕 6 次 map + 2 秒复查，EP 之后仍可能继续**。
+- 回载 089_t23（T23：Lowen2 背Eli16、Oswin16@12,4、Darin32）。
