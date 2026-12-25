@@ -1173,3 +1173,10 @@
 ### R947-952 r8 T154：T23b — Oswin Javelin 命中 28→23（反击 11→5）；Eli 想走到 12,3 又卡住没动
 - T23b：Oswin 13,3 Javelin → 命中 28→23；被 Handaxe 反击 11→5。
 - Eli 12,7 选中 → U×4 → A → menu [] → 还在12,7（又「选中后不动」）。存 ch19_r8_072_t23c.sav（Eli 选中态）。
+
+
+### R953-958 r8 T160：069_t22（movement 正常）→ T22：Eli→12,3 Rapier 25→21；Oswin 不打只 Wait → 自动进入 EP → Silver lance 87% 杀 Eli → GAME OVER → 回 069_t22
+- 069_t22：Eli 12,7→12,3（U×4，movement OK!）Rapier 25→21；其余只 Wait（Oswin 未攻击）。
+- 进入 EP：Darin Silver lance 87%/23伤 → Eli 16→0 → GAME OVER（Darin24）。
+- 回载 069_t22。
+- 注：T22 不管 Oswin 打不打，EP 都可能被 Silver lance 收 Eli —— 关键还是要在当回合打死他或让 Eli 别站 12,3。
