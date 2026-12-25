@@ -842,17 +842,17 @@
     {
       "id": "ch19-restart-04",
       "chapter_id": "ch19",
-      "label_zh": "第19章 The Dragon's Gate restart-04（r3_001接续；先Trade补武器、集中承伤、Rescue保Lord；T8全员存活）",
+      "label_zh": "第19章 restart-04 → r9（用户指示整章重打：从 ch19_r2_001_t1 重开）",
       "status": "active",
       "parent_id": "ch19-restart-03",
       "trigger_event_id": "ev-ch19-r4-001",
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch19_r3_001_t1_afterE14.sav",
       "started_at": "2026-12-24T02:23:57+08:00",
-      "latest_checkpoint": "saves/states/ch19_r8_097_t24b.sav",
-      "latest_turn": 24,
-      "turns": 23,
-      "summary_zh": "Ch19 restart-04 r8 线 T24 中盘：Eli 12,3 HP6（已动）、Oswin 12,4 HP16（已动）、Darin 12,2 HP20；Kent7,9 HP7、Sain11,17 HP21、Wil9,17 HP4、Hector4,20 HP4（背 Lyn4）、Merlinus11,21 HP20；Lowen、Legault 阵亡。要点：T23 用 Oswin 预测屏 Left 切目标 Javelin 杀 9,2 Thunder 法师（20×2），EP 后 Eli 6 血存活进 T24；T24 再用 Oswin Javelin 29→24、Eli Rapier 24→20。尚未通关。"
+      "latest_checkpoint": "saves/states/ch19_r9_001_t7.sav",
+      "latest_turn": 7,
+      "turns": 6,
+      "summary_zh": "r9 重打（承 ch19_r2_001_t1.sav，T1 起）：T1–T3 按 r6 验证开局（Trade Javelin→Oswin、Iron sword→Lowen、Lyn杀E14/E13、Hector Rescue Lyn、Oswin杀E9/E23、Kent杀E6、Lowen杀E4/E10…）；T4–T7：Oswin杀E7、Lowen杀E10、Sain+Lyn杀E13、Oswin杀E9、Wil杀E2；目前 T7 前后，Eli19@6,18、Oswin38@4,15、Darin34。尚未通关。"
     }
   ]
 }

@@ -1471,3 +1471,19 @@
 6. 对 Darin：Eli Rapier 4（暴击 12）、Oswin Javelin 5–6、Legault Steel sword 14×2；Lowen 0 伤；Legault 已阵亡后单回合输出不足（Darin 34→26 需要 4–5 次命中，而 Javelin 命中 59–71%、Legault 79% 屡次 MISS）。
 7. 只要 Eli 在 Darin 邻格结束回合，EP 的 Silver lance（85–88%，24 伤）就大概率收掉他；Thunder 法师（64–69%，10–13 伤）会追射程 2 内的 Eli。
 8. 本章真正瓶颈：Darin 的 +3 回血 + 我方命中率过低 + 两名关键单位（Legault、Lowen）在 T23/T24 前已阵亡。
+
+
+---
+
+# R1223+（2026-12-25 傍晚）用户指示：可以整章重打 → r9 新线（从 ch19_r2_001_t1.sav）
+
+- 重新搜集攻略要点：RPGClassics「Darin 不难：2–3 个高防单位同回合一齐打，Lyn 的 Mani Katti 很有效」；中文攻略「先引 Darin 用投斧(Handaxe)，再用破甲系武器（Armorslayer/Mani Katti/Rapier）杀」。
+- r9 从 **`ch19_r2_001_t1.sav`**（T1 全满血：Eli19/Hec26/Lyn26/Lowen31/Oswin38/Sain24/Kent23/Wil25/Merlinus20）重开。
+- T1：Lyn 8,17→6,16 Mani Katti 杀 E14（Lyn 26→13）；Eli→6,18；Lowen→9,19 Trade Iron sword from Sain；Sain→8,18；Kent Trade Javelin→Oswin；Wil Wait → End → T2。
+- T2：Lyn→6,13 Mani Katti 杀 E13（Lyn 13→4）；Hector→6,14→Rescue Lyn；Oswin→6,16 → End → T3（EP：Hector 26→20，Sain 24→21，Lyn 被背无伤）。
+- T3：Oswin Javelin 杀 E9(6,15)；Hector→5,17 Drop Lyn→6,17；Kent→6,19 Steel sword 杀 E6(6,20)；Lowen→7,18；Sain→7,20；Wil→7,21 → End → T4（Oswin 升 Lv20 38/39，Lyn EXP63）。
+- T4：Oswin Javelin 杀 E7(6,15 HP9)；Lowen→5,15 Iron sword 杀 E10(5,16 Steelbow HP20)；Wil→8,17 用 Ironbow 打 E2(8,15)→HP4（未用 Steelbow，差点没杀掉）；Lyn→5,19 → End → T5。
+- T5：Lowen 杀 E4(6,15 HP8)；Oswin Javelin 杀 E23(6,14)；其余 Wait → End → T6。
+- T6：Oswin Javelin 打 E18(6,14)→HP2；Sain→5,20 Steel lance 打 E13(4,20)→HP3；Lyn→4,21 Mani Katti 杀 E13；Wil→6,17 Steel bow 打 E19(6,15)→HP5 → End → T7。
+- T7：Oswin→4,15 Javelin 杀 E9(4,13 HP19)；Wil→8,17（Lv8）Steel bow 杀 E2(8,15 HP4) → 其余 Wait → End → T8（进行中）。
+- 存档：`ch19_r9_001_t7.sav`（T7 附近；live 已进 T7 EP/T8）。经验：本条 r9 线基本照 r6 的 T1–T4 路线；E2 那一下要用 Steelbow（Ironbow 只打 10 伤，杀不掉 24 HP 的 E2）。
