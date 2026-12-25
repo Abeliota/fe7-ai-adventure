@@ -1339,3 +1339,8 @@
 ### R1133-1138 r8 T236：089_t23 的 EP 必杀 Lowen+Eli → 回退 085_t21c（T21 中盘，player phase）
 - 从 089_t23 打到 End → ENEMY PHASE 全程（约80s）→ Darin杀Lowen、Thunder连击杀Eli → GAME OVER，没出现 PLAYER banner。
 - 回退 085_t21c。
+
+
+### R1139-1144 r8 T238：T21c — Lowen 移到 13,2（不 Rescue）→ EP：Silver lance 杀 Legault → 真 PLAYER PHASE（OCR「PCAEr PSE」）→ T22（Darin29）
+- T21c：Lowen 11,3→13,2（R,R,U）→ Wait（0x42）；waits → End → EP：Darin Silver lance 70% 杀 Legault → 之后出现 PLAYER banner（OCR 为「PCAEr PSE」）→ T22：Eli16@12,3；Lowen22@13,2；Oswin16@12,4；Darin29。存 ch19_r8_092_t22.sav。
+- ★OCR 的 PLAYER banner 常是「PCAEr PSE」这种乱码 —— 匹配要用宽松模式（含 'PSE'/'PASE' 等）。
