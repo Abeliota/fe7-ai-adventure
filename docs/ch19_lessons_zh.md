@@ -1245,3 +1245,9 @@
 ### R1031-1036 r8 T198：T21 — Oswin Javelin MISS(22→16)；Legault 70% MISS；Eli Rapier 30→26 → T21b 中盘（Darin26）
 - T21：Oswin Javelin → MISS → 22→16；Legault (70%) → MISS（7活）；Eli 12,3 Rapier 30→26（HP16 无损）。
 - 存 ch19_r8_081_t21b.sav：Darin26；Oswin16@12,4；Legault7@11,2；Eli16@12,3；Lowen22@11,3（未动）；Kent/Sain/Wil/Hector 未动。
+
+
+### R1037-1042 r8 T199：T21b — Lowen Rescue Eli（背上）→ waits → End → EP：Silver lance 70% 杀 Legault；Thunder 打 Lowen → T22（Legault死，Darin29）
+- T21b：Lowen 11,3 → Rescue → Right 切「Eiwood」→ 背上（Lowen 0x51, Eli 0x23）；再 A→Wait 确认 Lowen 0x52；Kent/Sain/Wil wait→End。
+- EP：Darin Silver lance 70%/20伤 → Legault 7→0 阵亡；Thunder(69%) 打 Lowen（22→22? 或已回）；→ T22。
+- T22：Lowen11,3 22背Eli16；Oswin12,4 16；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin29。存 ch19_r8_082_t22.sav。
