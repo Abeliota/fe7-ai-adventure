@@ -1235,3 +1235,8 @@
 ### R1019-1024 r8 T196：T20c — Oswin Javelin 命中 33→27；Legault 打 Darin27（70%）MISS → 被 Silver lance 反击 7→0 阵亡 → 回 079_t20c
 - T20c：Oswin 12,4 Javelin → 33→27（Silver lance 无反击）；Legault 11,2 Steel sword → forecast「27 | 20 | 0x2 | 70 | 49 | Silver lance」→ **MISS** → 被反击死（HP 0）。
 - 回载 079_t20c。★若 Legault 那一击命中（14×2=28 ≥ 27）就直接过关了，可惜 70% MISS。
+
+
+### R1025-1030 r8 T197：T20c — 先试 Legault 先手（70% MISS→死）；改走 Oswin Javelin 33→27 + 全员Wait → EP Handaxe 打 Legault(25%) 7存活 → T21（Darin30）
+- T20c：Legault先手 → forecast 70% → MISS → 死（回载）。改：Oswin Javelin 33→27；Legault 不打；waits→End→EP：Darin Handaxe 打 Legault(25%) → HP7 存活（NO DAMAGE?）→ T21。
+- T21：Eli12,3 16；Lowen11,3 22；Oswin12,4 22；Legault11,2 7；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin30。存 ch19_r8_080_t21.sav。
