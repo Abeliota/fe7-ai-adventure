@@ -1274,3 +1274,8 @@
 - T23：Oswin Javelin MISS → 16→10；Kent/Sain/Wil Wait；Hector Up→A Wait（0x52成功）→ End → EP：Darin Handaxe 杀 Lowen；Flux/Thunder 打 Eli → 死 → GAME OVER。
 - （注意：EP 开始后 map 会一闪而过 — 不要在那种时候存/读档，要等真正的 PLAYER PHASE。）
 - 回载 083_t23。
+
+
+### R1067-1072 r8 T213：T23（Eli已在12,3）Oswin Jav MISS(16→10) → waits → EP：Lowen死、Eli被Flux/Thunder连击 → GAME OVER → 回 083_t23
+- T23：Eli 12,3；Oswin Javelin MISS → 16→10；Kent/Sain/Wil Wait；Hector Up→A → EP；Darin Handaxe 打 Lowen → Lowen死；Flux(64%) 打 Eli → 16→0 → GAME OVER。
+- 回载 083_t23。
