@@ -1641,3 +1641,11 @@
 - T21（009）：Oswin→12,8；Lowen→9,9；Eli→10,17；Wil→6,10；Kent→9,17；Sain→5,17；Hector→7,17 全部成功（同第346轮）。
 - **Lyn 1,21 → 5,19**：光标确实能走到（screen tile 1,9→1,8→2,8→…→5,7，即 1,21→1,20→…→5,19），但按 A 后 menu 不显示（OCR 空白 map_hud false）；折腾几轮后状态混乱 → 回载 009_t21。
 - 另：本轮重新确认 **Oswin 的 Javelin 在 T22 用一发后，T24 就没了**（第347轮）；Lyn 的 Mani Katti（对装甲特效）是对 Darin 的潜在杀器（攻略：Lyn with Mani Katti is very good against him），值得把 Lyn 带到王座边试试。
+
+
+## R1242+ r9 T21→T24 带 Lyn 的北上线（第349轮）：Lyn 成功走到 5,20；T23 攻击 HIT（31→26）但 Oswin 仍被 EP 打死
+- T21：Lyn 1,21→5,20（成功！路径 U,R,R,R,R,U 的变体；OCR 空白时靠 A→A 打开菜单→Wait 确认）；Oswin→12,8；Lowen→9,9；Eli→10,17；Wil→6,10；Kent→9,17；Sain→3,17（5,20 被 Lyn 占了，原 5,17 路径被挡）；Hector→7,17 → EP → T22（Oswin 28@12,8）。
+- T22：Oswin→12,4 → Javelin HIT（34→28）；Lowen→12,7；Lyn→5,20（这次她原地 wait）；其余 wait → EP → T23（Oswin 12@12,4、Darin 31）。
+- T23：Oswin Javelin（71%）→ **HIT！Darin 31→26**；Darin 反击 HIT → Oswin 12→6 → EP：Darin 再打 → **Oswin 阵亡** → T24（Darin 29、Oswin 0x5）。存 ch19_r9_012_t24.sav。
+- ★这次 T23 的命中与第346轮不同（那次 MISS）—— 因为 T21/T22 的走位不同（Lyn/Sain 位置）→ RN 变了。
+- 回载 ch19_r9_009_t21.sav。
