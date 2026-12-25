@@ -1649,3 +1649,13 @@
 - T23：Oswin Javelin（71%）→ **HIT！Darin 31→26**；Darin 反击 HIT → Oswin 12→6 → EP：Darin 再打 → **Oswin 阵亡** → T24（Darin 29、Oswin 0x5）。存 ch19_r9_012_t24.sav。
 - ★这次 T23 的命中与第346轮不同（那次 MISS）—— 因为 T21/T22 的走位不同（Lyn/Sain 位置）→ RN 变了。
 - 回载 ch19_r9_009_t21.sav。
+
+
+## R1243+ r9 T21→T26 带 Lyn 突进（第350轮）：Lyn 一路 5,20→6,16→6,11→9,9→11,7；T25 EP Lyn+Lowen 双亡 → GAME OVER
+- T21：同前（Oswin→12,8；Lowen→9,9；Lyn→5,20；Eli→10,17；Wil→6,10；Kent→9,17；Sain→3,17；Hector→7,17）→ EP → T22。
+- T22：Oswin→12,4 Javelin HIT（34→28）；Lowen→12,7；**Lyn 5,20→6,16**（经 OCR 空白处理：A 后菜单不出→按 Down 挪光标→A 才出菜单→选 Wait）→ EP → T23（Oswin 12@12,4，Darin 31）。
+- T23：Oswin Javelin（71%）→ **HIT（31→26）**；反击 HIT → Oswin 12→6；**Lyn 6,16→6,11**（U×5）→ 其余 wait → EP：Oswin 阵亡 → T24（Darin 29）。
+- T24：**Lyn 6,11→9,9**（路径 R,U,U,R,R,U）→ 其余 wait → EP → T25：Lowen 9@12,7（EXP92）；敌 E7 12,6 HP10、E9 12,5 23、E10 12,4 19、E11 12,3 19；Darin 32。
+- T25：**Lyn 9,9→11,7**（U,U,R,R）→ wait → EP：**Lyn（11,7）与 Lowen（12,7）双双阵亡 → GAME OVER**（T26 读数：Lyn 0/27、Lowen 0/34、Oswin 0/39）。
+- ★教训：Lyn 4HP 走到 11,7（Darin 前排）→ EP 被围殴致死；单靠 Lyn 一人接近是送死，需要配合/引开敌人。
+- 已回载 ch19_r9_009_t21.sav（T21）。
