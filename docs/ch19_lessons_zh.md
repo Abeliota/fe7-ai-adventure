@@ -1609,3 +1609,10 @@
   - Trade UI 走法（实测）：选 Lowen → 菜单 Trade → 选 Oswin → 进入 trade 屏（"Lowen | Oswin | ..."）→ **Right 切到对方列 → Down×3 → A → A**（转来 Thunder）→ **Down → A → A**（转来 Armorslayer）→ B 回菜单 → Wait。
 - 其余 7 人 Wait → End → EP：**Oswin（12HP @12,5）被 E7(12,4)/E10(11,4)/E11(12,3) 等围殴 → 阵亡**；T25：Oswin 死；Lowen 9@12,6（持 Armorslayer）；敌 21（E7 12,4 22；E11 12,3 19；E10 11,4 19；E1 9,1 22；E2 9,3 23；E9 5,2 19；E12 5,1 19；E13 3,0 22；E14 4,0 22；E15 2,1 25；E16 0,3 21；E5 1,9 23；E21 4,5 20；E4 14,19 21；E6 14,20 22；E8 20,2 22；E20 21,1 22；E24 16,15 24；E25 17,16 20；E3 1,2 21；E0 12,2 34）。
 - → **已回载 ch19_r9_010_t24.sav**（T24 起点）。教训：T24 拿到 Armorslayer 后 Oswin 12,5 仍被敌群围殴死 —— 要么 T24 先撤 Oswin（如退回 13,5 一带/让 Lowen 顶），要么 T24 别把所有人 Wait（用 Eli/Kent 等杀/吓退 E7/E10/E11 等）。
+
+
+## R1238+ r9 T24 再试（第345轮）：Trade Armorslayer 后 Oswin(12HP) 在 12,4 仍被敌群围死 → 回退 009_t21
+- T24（从 010_t24）：重复 Trade（Lowen 拿 Armorslayer）→ 让 Oswin 12,5→12,4 → **菜单里没有 Attack（只有 Item/Wait）**（原因不明：可能 Javelin 命中/射程…）→ 按到 Wait → 其余 Wait → End → EP：**Oswin 12→0 阵亡**（E7 11,4 / E10 11,3 / E11 10,4 等群攻）。T25：Oswin 死。
+- 此前（第344轮）：T24 trade 后 Oswin 留 12,5 → 同样被 E7 12,4 / E10 11,4 / E11 12,3 围死。
+- ★结论：**T24 的 Oswin 12 HP 在 12,4–12,5 都会被敌群（E7/E10/E11…）围殴致死** → 要么在更早一点（如 T21）就避免 Oswin 掉到 12HP，要么 T24 必须把 Oswin 撤到更远（如 13,5+）或先清掉那几只。
+- 已回退 **ch19_r9_009_t21.sav**（T21：Oswin37@9,9、Lowen9@8,9，队伍集结完成）。
