@@ -1321,3 +1321,10 @@
 - T23（089）：Oswin → Attack → A（武器）→ 预测显示 Darin → **按 Left 切到「BlackFang | Thunder」** → 确认 → 20×2 杀 10,4 法师（EXP255）→ 再 waits→End→EP：Darin Handaxe + BlackFang 打 Lowen → Lowen 2→0 阵亡 → T24。
 - T24（090）：Eli11,3 16；Oswin12,4 16；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Lowen死/Legault死；Darin34。存 ch19_r8_090_t24.sav。
 - ★发现（重要）：**Attack 后的预测屏可以按 Left/Right 在多个目标间切换**（之前一直默认打 Darin）。
+
+
+### R1121-1126 r8 T230：重做 T23 → Oswin 杀 Thunder 法师 → EPSettled → T24：Eli 9@11,3、Oswin 16@12,4、Darin 34（Lowen死）
+- 重载 089_t23 → Oswin Attack→Left切目标→Thunder法师(20×2) → waits → Hector Wait → EP：Darin Handaxe 杀 Lowen；Thunder(64%) 打 Eli → 16→9 → 稳定到 T24。
+- **这次耐心等：「map×6 + 2s recheck」→ SETTLED MAP** 后才存 → ch19_r8_091_t24.sav。
+- T24：Eli11,3 9；Oswin12,4 16；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Lowen死；Darin34。
+- 教训：090_t24 又被证明是 mid-EP（读回→Eli被连击→GAME OVER）。这次**等更久（6次map+2秒复查）**再存。
