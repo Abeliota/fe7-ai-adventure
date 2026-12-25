@@ -1616,3 +1616,12 @@
 - 此前（第344轮）：T24 trade 后 Oswin 留 12,5 → 同样被 E7 12,4 / E10 11,4 / E11 12,3 围死。
 - ★结论：**T24 的 Oswin 12 HP 在 12,4–12,5 都会被敌群（E7/E10/E11…）围殴致死** → 要么在更早一点（如 T21）就避免 Oswin 掉到 12HP，要么 T24 必须把 Oswin 撤到更远（如 13,5+）或先清掉那几只。
 - 已回退 **ch19_r9_009_t21.sav**（T21：Oswin37@9,9、Lowen9@8,9，队伍集结完成）。
+
+
+## R1239+ r9 T21→T25 新尝试（第346轮）：全队北上前压 + Oswin 连打两发 MISS → T24 无可用武器 → 阵亡
+- T21（009）：Oswin 9,9→12,8；Lowen 8,9→9,9；**Eli 6,18→10,17；Wil 6,14→6,10；Kent 6,19→9,17；Sain 2,20→5,17；Hector 6,15→7,17**；Lyn 留 1,21 → EP：E17/E22 来攻死，Oswin 37→28 → T22。
+- T22：Oswin 12,8→12,4 → Javelin **HIT：Darin 34→28**（59%）；Lowen→12,7；Wil→6,7（升 Lv9 HP18/27）；Sain→6,12 → EP：Darin 打 Oswin 28→12；Wil 在 6,7 也打了仗（升级）→ T23（Darin 31）。
+- T23：Oswin（12HP）Javelin 再打 Darin：71% 命中 → **MISS**；Darin 反击 → Oswin 12→6 → EP：Darin 再打 → 6→…存活到 T24（6HP，Darin 29）。
+- T24：Oswin 6HP@12,4 → **菜单没有 Attack（只有 Item/Wait）** —— 查看 Item：**Thunder 35 | Pure water 2 | Armorslayer 18**（Javelin 已不在/用尽，Thunder 与 Armorslayer 他不能用）→ 只能 Wait → 其余 Wait → EP：**Oswin 阵亡** → T25（Darin 32）。
+- 存 ch19_r9_011_t25.sav（记录用）；**回退 ch19_r9_009_t21.sav**（T21）。
+- ★教训：Oswin 的 Javelin 有耐久（5→…）——打两发后可能用尽；**用完就没有 Attack 选项**。要早做武器补充（Trade/从别人处拿 Javelin 等）。另：T22 命中后 Oswin 仍会被 Darin 反击打到 12HP，T23 再打基本必死。
