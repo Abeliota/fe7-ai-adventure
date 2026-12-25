@@ -1344,3 +1344,9 @@
 ### R1139-1144 r8 T238：T21c — Lowen 移到 13,2（不 Rescue）→ EP：Silver lance 杀 Legault → 真 PLAYER PHASE（OCR「PCAEr PSE」）→ T22（Darin29）
 - T21c：Lowen 11,3→13,2（R,R,U）→ Wait（0x42）；waits → End → EP：Darin Silver lance 70% 杀 Legault → 之后出现 PLAYER banner（OCR 为「PCAEr PSE」）→ T22：Eli16@12,3；Lowen22@13,2；Oswin16@12,4；Darin29。存 ch19_r8_092_t22.sav。
 - ★OCR 的 PLAYER banner 常是「PCAEr PSE」这种乱码 —— 匹配要用宽松模式（含 'PSE'/'PASE' 等）。
+
+
+### R1145-1150 r8 T240：T22 不小心把 Eli 的 Attack 确认了 → Darin 85%/24伤 → Eli 死 → GAME OVER → 回 092_t22
+- T22：Oswin Javelin 命中 29→23；Eli 的预测显示 Silver lance（24伤/85%）→ 想退出；但按 B 从预测屏退到武器屏、再按 A 又进了预测屏 → 一连串 A 最终确认了攻击 → Darin HIT 85% → Eli 16→0 → GAME OVER。
+- 教训：**在对话/预测屏/武器屏时不要连按 A 或 L**；退出要按 B 直到 map（无菜单）再操作。
+- 回载 092_t22（T22：Eli16@12,3、Lowen22@13,2、Oswin16@12,4、Darin29）。
