@@ -1279,3 +1279,8 @@
 ### R1067-1072 r8 T213：T23（Eli已在12,3）Oswin Jav MISS(16→10) → waits → EP：Lowen死、Eli被Flux/Thunder连击 → GAME OVER → 回 083_t23
 - T23：Eli 12,3；Oswin Javelin MISS → 16→10；Kent/Sain/Wil Wait；Hector Up→A → EP；Darin Handaxe 打 Lowen → Lowen死；Flux(64%) 打 Eli → 16→0 → GAME OVER。
 - 回载 083_t23。
+
+
+### R1073-1078 r8 T214：T23 线确认死路 → 回退 080_t21（T21：Legault活、Lowen22、Oswin22、Eli16、Darin30）
+- 083_t23 的两条路（Eli在11,3/12,3）均在 EP 被 Flux/Thunder 连击打死 → 回退。
+- 回载 080_t21 作为恢复点。
