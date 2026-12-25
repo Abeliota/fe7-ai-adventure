@@ -1402,3 +1402,26 @@
 - T24：Eli 12,7（已退）；Oswin 12,4→13,4→Wait；waits → EP：Poison lance 打 Oswin（13,4），Thunder 追到 Eli（12,7）→ 6→0 → GAME OVER。
 - 撤退没用：法师（射程2）会追上来。
 - 回 095_t24（T24起点）。
+
+
+---
+
+## 阶段整理（2026-12-25，Round 275 之后）
+
+**当前状态（r8 线 / ch19-restart-04，T24 中盘，未通关）**
+- 存档：`saves/states/ch19_r8_097_t24b.sav`（Eli 12,3 HP6 EXP60 已动；Oswin 12,4 HP16 已动；Darin 12,2 HP20；Kent 7,9 HP7；Sain 11,17 HP21；Wil 9,17 HP4；Hector 4,20 HP4 背 Lyn4；Merlinus 11,21 HP20；Lowen、Legault 阵亡）。
+- 可重试的干净点：`095_t24`（T24 起点：Eli6@11,3、Oswin16@12,4、Darin29）→ `093_t23` → `092_t22` → `085_t21c` → `080_t21` → `077_t18c` → `054_t18b`。
+
+**r8 线要点（T19–T24）**
+1. T19–T22：Eli/Oswin/Lowen/Legault 四人轮番与 Darin（每回合 +3 回血、Silver lance 24 伤/85–88%、Handaxe 15 伤）拉锯；`085_t21c` 是 T21 中盘（Darin26、Legault 7、Oswin16、Eli16、Lowen22）。
+2. T23（`093_t23`）：**Oswin Attack → 预测屏 Left 切目标**（BlackFang Thunder，9,2 HP19）→ Javelin 20×2 击杀（EXP255）→ EP 后 **Eli 只掉到 6 血存活** → 真 PLAYER PHASE banner → T24。
+3. T24（`095_t24`）：Oswin Javelin 29→24；Eli 12,3 Rapier 24→20（当前）。T24 时 Oswin 射程内已无 Thunder 法师（Left 只切到 Poison lance，0 伤）；T24 变体（Eli退12,7 + Oswin退13,4）被 Thunder 追死（GAME OVER）。
+
+**关键教训（本轮新增/确认）**
+- Attack 预测屏按 Left/Right 可在多目标间切换（这是 T23 能先杀 Thunder 法师的原因）。
+- 「map 出现」≠ 轮到我方：行动结束后的 map 只是 ENEMY PHASE 前的停顿；要等 PLAYER PHASE banner（OCR 常乱码成「PLAYER PASE」「PCAEr PSE」「r2AErriSE」等）。
+- OCR 不稳时：按 B/方向键挪光标或重新 load 同一存档常能恢复；**慢速 L 循环（每次 L 后等 ~0.8s 再 OCR）** 能找到 Lowen 这种一闪而过的名字。
+- Hector 背 Lyn 时的 Wait = 菜单里 **Up→A**（Down×3 会误选 Drop）。
+- Lowen 背 Eli 时 Drop 后可用方向键改落点（Left → 10,3；Down → 12,3）。
+- 进入我方回合后**立即停止 A 连按**（T216 曾因监控循环误触 Eli Attack 导致 GAME OVER）。
+- 存档时机：EP 中/阶段切换瞬间存下的档，读回来会继续打（多份「T24/T23」档即因此报废：094_t23、091_t24、090_t24、087_t23 等）。

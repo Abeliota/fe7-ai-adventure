@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-24T03:20:39+08:00",
+  "updated_at": "2026-12-25T11:10:47+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -849,10 +849,10 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch19_r3_001_t1_afterE14.sav",
       "started_at": "2026-12-24T02:23:57+08:00",
-      "latest_checkpoint": "saves/states/ch19_r4_013_t11.sav",
-      "latest_turn": 11,
-      "turns": 10,
-      "summary_zh": "Ch19 restart-04 T11起点（红27；全员存活）：Eli6,16 HP1被Kent6,16 HP2背；Hector6,18 HP16被Lowen6,18 HP22背；Lyn6,17 HP4被Sain6,17 HP22背；Oswin6,14 HP37；Wil12,21 HP7。T9 Trade Steel lance给Oswin→Steel lance杀E10；Kent从Eli取Vulnerary；T10 Kent用Vulnerary→13、Oswin杀E19治疗、Lowen杀E18、Sain6,17挡飞马；T10 EP Kent被打至2并升Lv8，全员进T11。T11新威胁E13 5,16 HP8、E28 5,17 HP19、E10 0,21新飞马；尚未通关。"
+      "latest_checkpoint": "saves/states/ch19_r8_097_t24b.sav",
+      "latest_turn": 24,
+      "turns": 23,
+      "summary_zh": "Ch19 restart-04 r8 线 T24 中盘：Eli 12,3 HP6（已动）、Oswin 12,4 HP16（已动）、Darin 12,2 HP20；Kent7,9 HP7、Sain11,17 HP21、Wil9,17 HP4、Hector4,20 HP4（背 Lyn4）、Merlinus11,21 HP20；Lowen、Legault 阵亡。要点：T23 用 Oswin 预测屏 Left 切目标 Javelin 杀 9,2 Thunder 法师（20×2），EP 后 Eli 6 血存活进 T24；T24 再用 Oswin Javelin 29→24、Eli Rapier 24→20。尚未通关。"
     }
   ]
 }

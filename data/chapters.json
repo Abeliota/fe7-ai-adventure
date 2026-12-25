@@ -685,11 +685,63 @@
     "report_md": null,
     "highlights": null,
     "next_chapter": null,
-    "notes_zh": "Ch19 The Dragon's Gate 新线ch19-restart-02（承接ch18-restart-01通关，8人+Ninian；旧ch19-main-1/ch19-restart-01因Rapier耗尽+Eliwood阵亡标superseded）。T1起点：Eliwood6,19 Forest HP19/19 Lv2 EXP50（Rapier33/Mine1/Vulnerary1）；Lowen5,18 HP31/31 Lv12；Hector6,17 HP26/26 Lv8 EXP47（Longsword18）；Oswin7,18 HP38/38 Lv19 EXP72（Thunder35/Pure water2）；Lyn8,17 HP26/26 Lv15 EXP6（Mani Katti21/Red gem1/Horseslayer16/Longbow20）；Sain9,18 HP24/24 Lv9 EXP39；Kent7,19 HP23/23 Lv7 EXP61；Wil8,19 HP25/25 Lv7 EXP75；Ninian（P8推测）11,21 HP20/20 Lv7 EXP255无物品。目标Seize throne；红26初始（含E0 12,2 HP34 Lv5等）。旧线情报：Legault（Steel Sword+Lockpick）T2左上(0,1)→T4(11,2)可Talk招募；Member Card+秘密商店；正常可上14人但我们只有9。",
+    "notes_zh": "Ch19 The Dragon's Gate 新线ch19-restart-02（承接ch18-restart-01通关，8人+Ninian；旧ch19-main-1/ch19-restart-01因Rapier耗尽+Eliwood阵亡标superseded）。T1起点：Eliwood6,19 Forest HP19/19 Lv2 EXP50（Rapier33/Mine1/Vulnerary1）；Lowen5,18 HP31/31 Lv12；Hector6,17 HP26/26 Lv8 EXP47（Longsword18）；Oswin7,18 HP38/38 Lv19 EXP72（Thunder35/Pure water2）；Lyn8,17 HP26/26 Lv15 EXP6（Mani Katti21/Red gem1/Horseslayer16/Longbow20）；Sain9,18 HP24/24 Lv9 EXP39；Kent7,19 HP23/23 Lv7 EXP61；Wil8,19 HP25/25 Lv7 EXP75；Ninian（P8推测）11,21 HP20/20 Lv7 EXP255无物品。目标Seize throne；红26初始（含E0 12,2 HP34 Lv5等）。旧线情报：Legault（Steel Sword+Lockpick）T2左上(0,1)→T4(11,2)可Talk招募；Member Card+秘密商店；正常可上14人但我们只有9。 【r8 线整理 2026-12-25】ch19-restart-04 续打至 T24（未通关）：T19–T24 与 Darin 拉锯；T23 用 Oswin 预测屏 Left 切目标 Javelin 杀 9,2 Thunder 法师（20×2），EP 后 Eli 6 血存活进 T24；T24：Oswin Javelin 29→24、Eli Rapier 24→20，现 Darin 20、Eli 6/21、Oswin 16/39，Lowen、Legault 阵亡。存档 ch19_r8_097_t24b.sav。经验全文见 docs/ch19_lessons_zh.md。",
     "mvp": null,
     "mvp_basis": null,
     "best_decision": null,
     "biggest_mistake": null,
-    "luckiest": null
+    "luckiest": null,
+    "summary_zh": "r8 线（ch19-restart-04）T1 起重打，目前停在 T24 中盘（未通关）。T19–T24 与 Darin（HP34、每回合 +3、Silver lance 24 伤/85–88%、Handaxe 15 伤）拉锯；T23 用 Oswin 预测屏 Left 切目标 Javelin 杀 9,2 Thunder 法师（20×2），EP 后 Eli 6 血存活进 T24；T24 再以 Oswin Javelin 29→24、Eli Rapier 24→20，现 Darin 20。Lowen、Legault 已阵亡。",
+    "notes": "【r8 T24 中盘】Eli12,3 HP6（已动）；Oswin12,4 HP16（已动）；Darin12,2 HP20；Kent7,9 HP7；Sain11,17 HP21；Wil9,17 HP4；Hector4,20 HP4（背 Lyn4）；Merlinus11,21 HP20；Lowen、Legault 阵亡。存档 ch19_r8_097_t24b.sav；可重试点 ch19_r8_095_t24.sav（T24 起点）。",
+    "story_summary_zh": [
+      "r8 线承接 ch18 通关重打 Ch19（ch19-restart-04，T1 起），目标 Seize throne；T19 抵达 Darin 王座前，与其反复拉锯。",
+      "T19–T22：Eli / Oswin / Lowen / Legault 轮番贴近 Darin 磨血；Darin 每回合 +3 回血，Silver lance 24 伤（85–88%）、Handaxe 15 伤；我方 Javelin 命中 59–71% 屡次 MISS。",
+      "T23（093_t23）：Oswin Attack 预测屏按 Left 切目标 → BlackFang Thunder（9,2 HP19）→ Javelin 20×2 击杀（EXP255）→ EP 后 Eli 6 血存活 → PLAYER PHASE banner → T24。",
+      "T24（095_t24）：Oswin Javelin 29→24；Eli 12,3 Rapier 24→20（现 Darin 20、Eli 6/21、Oswin 16/39）。Lowen、Legault 已阵亡。"
+    ],
+    "prebattle_plan_zh": [
+      "全章目标：Seize throne——打通到王座、击破 Darin。",
+      "对 Darin 的伤害来源只有：Eli Rapier 4（暴击 12）、Oswin Javelin 5–6、Legault Steel sword 14×2（Legault 已阵亡）；Lowen 伤害 0。",
+      "先清 Thunder 法师（Oswin Javelin 对法师 20×2 可秒杀）以减少 EP 伤害，再回头磨 Darin。",
+      "Eli 不要以「站在 Darin 邻格」的状态结束回合（Silver lance 85–88% / 24 伤）。"
+    ],
+    "deployment_zh": [
+      "T24 中盘存活：Eliwood 12,3 HP6（已动）／Oswin 12,4 HP16（已动）／Kent 7,9 HP7／Sain 11,17 HP21／Wil 9,17 HP4／Hector 4,20 HP4（背 Lyn4）／Merlinus 11,21 HP20。",
+      "已阵亡：Lowen、Legault（以及更早的永久损失）。"
+    ],
+    "key_decisions": [
+      {
+        "turn": 22,
+        "decision_zh": "T22：Oswin Javelin 打 Darin 29→23 后，Lowen 走到 11,3 用 Rescue 把 Eli 背起（切目标到 Eiwood）",
+        "rationale_zh": "Eli 若站在 Darin 邻格结束回合会被 Silver lance 85–88% 击杀",
+        "expected_zh": "保住 Eli，等下一回合再磨 Darin",
+        "outcome_zh": "成功：Eli 被背起；EP 后进入 T23（093_t23，Darin26、Lowen2背Eli16）"
+      },
+      {
+        "turn": 23,
+        "decision_zh": "T23：Oswin Attack 预测屏按 Left 切目标 → BlackFang Thunder（9,2 HP19），Javelin 20×2 击杀；其余全员 Wait",
+        "rationale_zh": "Thunder 法师伤害 10–13 且 64–69% 命中，是 Eli 6 血的死因；Oswin 的 Javelin 对法师 20×2 可秒杀且不反击",
+        "expected_zh": "先减一只 Thunder 法师，让 Eli 活过 EP",
+        "outcome_zh": "成功：击杀 9,2 法师（EXP255）；EP 后 Eli 6 血存活，出现 PLAYER PHASE banner → T24（095_t24）"
+      },
+      {
+        "turn": 24,
+        "decision_zh": "T24：Oswin Javelin 打 Darin（29→24）→ Eli 11,3→12,3 Rapier（24→20）",
+        "rationale_zh": "Darin 24 血，Eli 6 血还能赌一手 Rapier；此时 Darin 是 Handaxe 态（反击 15 伤/约 40%）",
+        "expected_zh": "把 Darin 压到 20 血，留待下一回合收尾",
+        "outcome_zh": "Eli 命中 24→20、HP6 未损（EXP60）；现 T24 中盘，Eli/Oswin 已动，余 Kent/Sain/Wil/Hector 可动"
+      }
+    ],
+    "plan_vs_result_zh": [
+      "计划「T23 先杀 Thunder 法师救 Eli」→ 成功：Eli 16→6 存活进入 T24。",
+      "计划「T24 退 Eli 到 12,7 并让 Oswin 退 13,4」→ 失败：Thunder 法师追到 12,7，Eli 6→0，GAME OVER（回退 095_t24）。",
+      "计划「T24 只退 Eli、Oswin 继续 Javelin」→ 部分成功：Oswin 阵亡、Eli 存活进入 T25（096_t25，Darin27）；但 096_t25 读档后 movement/OCR 失灵。",
+      "当前（T24 中盘）：Darin 20、Eli 6/21、Oswin 16/39；Lowen、Legault 已阵亡，尚未通关。"
+    ],
+    "next_chapter_plan_zh": [
+      "从 T24 当前状态继续：Eli/Oswin 已动 → 用 Kent/Sain/Wil Wait、Hector Up→A(Wait) → End 看 EP。",
+      "或回 095_t24（T24 起点）重排：优先处理剩下的 Thunder 法师（10,2 / 9,2 等），别让 Eli 6 血暴露。",
+      "更长线：可回 093_t23 / 092_t22 / 085_t21c / 080_t21 / 077_t18c / 054_t18b 等干净点重排。"
+    ]
   }
 ]
