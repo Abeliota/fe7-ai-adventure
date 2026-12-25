@@ -1744,3 +1744,11 @@
 ### 结论
 - 以 r9 线的配置（Oswin 的 Javelin 只够 2 发、Lowen 9HP、无治疗、Eli Lv2、Lyn 4HP），第19章**未能通关**。
 - 后续可尝试方向：更早（T16/T11）重新规划，保留 Oswin 的 Javelin 用在 Darin 身上；或设法让 Eli/Lyn/Sain 与 Oswin 同回合集火 Darin（34 血需要 ≥34 伤害：Lyn Mani Katti 13×2 + Eli Rapier 4 + Sain 6 ≈ 36）。
+
+
+## R1253+ r9「行军线」（第373轮）：T21 走 x6 走廊北上 —— Eli 到 6,14→6,10、Kent 6,16→6,11、Wil 6,7；T23 攻击 Darin 又 MISS
+- T21（009）：Hector→7,17；Wil→6,10；**Eli→6,14**；Kent→6,16；Sain→3,17；Lyn→5,20；Oswin→12,8；Lowen→9,9 → EP → T22（Oswin 28@12,8）。
+- T22：**Wil→6,7；Eli→6,10**（A 后菜单空白时按 Down 挪光标再 A 出菜单→Wait）；**Kent→6,11**；Lowen→12,7；**Oswin→12,4 → Javelin HIT（34→28）**；其余 wait → EP → T23。
+- T23：Oswin 12@12,4；Darin 31；**Eli 19@6,10；Kent 23@6,11；Wil 18/27@6,7（Lv9）；Lowen 9@12,7**；Hector 20@7,17；Sain 19@3,17；Lyn 4@5,20；敌19（E1 3,0 22；E2 4,0 21；E7 9,1 22；E9 9,3 23；E10 5,2 19；E11 5,1 19；E13 0,2 17；E14 0,2 26；E15 2,1 25；E16 0,3 21；E3 1,2 21；E5 1,9 23；E21 4,5 20…）。
+- T23：Oswin 打 Darin（71%）→ **MISS** → 被反击 12→6。BFS：Oswin 还能打 E7(9,1)/E9(9,3)；Wil 能打 E5(1,9)；Eli/Kent 暂无目标。
+- 存 ch19_r9_022_t23.sav。
