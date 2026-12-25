@@ -1766,3 +1766,11 @@
 - T25：Lowen 12,7→12,8；**Eli 11,8→12,7**（此处菜单有 Attack！可打 E7 12,6 10HP 等 —— 但脚本按到 Wait，错过）；Kent 10,8→11,7；其余 wait → EP → **T26：Eli（12,7）阵亡 → GAME OVER**。
 - ★教训：Eli 站 12,7 时菜单有 Attack（能打 E7 12,6 10HP）——下次别急着 Wait。
 - 回载 ch19_r9_009_t21.sav。
+
+
+## R1256+ r9 行军线 T24→T27 重做（第376轮）：Eli 在 T25 击杀 E7、T27 击杀 E1（升 Lv3）；Kent 阵亡
+- 从 023_t24 重做：T24 Oswin Wait；Eli→11,8；Kent→10,8；其余 wait → EP → T25（Oswin 阵亡，Darin 32）。
+- T25：Lowen 12,7→12,8；**Eli 11,8→12,7 → Attack E7（Steel lance 10HP）→ 14×2 → 击杀 E7**（EXP 51→98）；**Kent 10,8→12,6 → Attack E9（Poison lance 11HP）→ 3×2 → E9 5HP；Kent 被反击 23→16** → 其余 wait → EP → T26：**Kent 阵亡**（12,6）；Eli 19→…（T26 EP 后 Lv3 HP5）；Darin 34；E9 12,5 7；E10 12,4 19；E12 11,4 20；E13 11,3 19；E14 9,1 22；E17 9,3 21；E2 12,3 21。
+- T27：**Eli（12,7，5HP）→ Attack E1（12,6，8HP，Steel lance）→ 14×2 → 击杀 E1**（EXP 54）。Lowen 9@12,8；Wil 18/27@6,7；Hector 20@7,17；Sain 19@3,17；Lyn 4@5,20；Oswin/Kent 已亡。
+- 存 ch19_r9_024_t27.sav。
+- ★注意：BFS 攻击选项计算时漏了「原地不动直接攻击」的情形（Eli 在 12,7 直接打 12,6 的 E1）—— 要包含 t==(sx,sy)。
