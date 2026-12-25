@@ -1195,3 +1195,7 @@
 ### R971-976 r8 T167：054_t18b 两次 MISS 后空过 → EP Silver lance 杀 Legault；Flux打Eli 16→6 → T19d（Darin34）
 - T18b：Oswin Javelin MISS、Legault MISS（34没掉）；全员Wait→EP：Darin Silver lance 71%杀 Legault；Flux 打 Eli 16→6 → T19d。
 - T19d：Eli12,7 6；Oswin12,3 34；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin34。存 ch19_r8_074_t19d.sav。
+
+
+### R977-982 r8 T168：T19d — Oswin（12,3）Javelin 命中 34→28（Silver lance 反击 34→22）
+- T19d：Oswin 12,3 Javelin：forecast「34 | 34 | 12 | 71 | 59」→ 命中 34→28；被 Silver lance 反击 34→22 → 现 Darin28/Oswin22/Eli6@12,7。存 ch19_r8_075_t19e.sav。
