@@ -1441,3 +1441,33 @@
 ### R1217-1222 r8 T290：T24 第四变体（Eli退12,7 + Oswin 不打）→ EP Oswin 死 → T25（Eli6@12,7、Darin32、Oswin亡）→ 回 095_t24
 - T24（095）：Eli 12,7；Oswin 只 Wait（无攻击）；waits → EP：Darin Handaxe、Poison lance、Thunder 连打 Oswin → Oswin 阵亡；Eli 安全 → T25（同 096_t25 局面）。
 - 回载 095_t24（T24 起点）。
+
+
+---
+
+## 终章归档（2026-12-25，Round 330 前）
+
+**结论：第19章尚未通关。** 本会话在 ch19-restart-04（r8 线，T1 起重打）上推进到 **T24 中盘**，最终回载 `ch19_r8_095_t24.sav`（T24 起点）。
+
+**最后状态（`095_t24`）**
+- 我方：Eli 11,3 HP6｜Oswin 12,4 HP16｜Kent 7,9 HP7｜Sain 11,17 HP21｜Wil 9,17 HP4｜Hector 4,20 HP4（背 Lyn4）｜Merlinus 11,21 HP20
+- 阵亡：Lowen、Legault
+- 敌方：Darin 12,2 HP29（General，每回合 +3 回血；Silver lance 24 伤 85–88%；Handaxe 15 伤）；敌 22 只（含 Thunder 法师 10,2 / 9,2 / 9,3 等）
+
+**可达的最高进度：T24（`095_t24`，Eli 6 血、Oswin 16）**
+- T23（`093_t23`）：Oswin 预测屏 Left 切目标 → Javelin 20×2 杀 9,2 Thunder 法师 → EP 后 Eli 6 血存活 → 真 PLAYER PHASE → T24
+- T24：Oswin Javelin 29→24；Eli 12,3 Rapier 24→20 → 但 EP 里 Darin Silver lance 85% 收掉 Eli（GAME OVER）
+- 其他 T24 走法（Eli 退 12,7 + Oswin 打/不打/退 13,4）→ Oswin 阵亡 → T25（`096_t25`，该档 movement 失灵、读来即死路）
+
+**可重试的干净存档点**
+`095_t24`（T24 起点）→ `093_t23`（T23：Lowen 2 背 Eli16，Oswin16，Darin26）→ `092_t22`（T22）→ `085_t21c`（T21 中盘）→ `080_t21`（T21 起点）→ `077_t18c`/`054_t18b`（T18b 四人围 Darin34）→ `042_t17` → `016_t14` → … → `ch19_r2_001_t1.sav`（T1 全满血）
+
+**全程关键教训（ch19 综合）**
+1. Attack 预测屏按 Left/Right 可在多目标间切换；Oswin Javelin 对 Thunder 法师是 20×2（可秒杀）。
+2. 「map 出现」≠轮到我方：要等 PLAYER PHASE banner；EP 中/阶段切换瞬间存的档，读回来会继续打完。
+3. OCR 不稳时的对策：按 B/方向键挪光标；重新 load 同一档；**慢速 L 循环（每次 0.8s）**；用 HP 串匹配。
+4. Hector（背 Lyn）的 Wait = 菜单 Up→A；Down×3 会误选 Drop。Lowen Drop Eli 后可用方向键改落点。
+5. 进入我方回合后不要连按 A（曾误触 Eli Attack → GAME OVER）。
+6. 对 Darin：Eli Rapier 4（暴击 12）、Oswin Javelin 5–6、Legault Steel sword 14×2；Lowen 0 伤；Legault 已阵亡后单回合输出不足（Darin 34→26 需要 4–5 次命中，而 Javelin 命中 59–71%、Legault 79% 屡次 MISS）。
+7. 只要 Eli 在 Darin 邻格结束回合，EP 的 Silver lance（85–88%，24 伤）就大概率收掉他；Thunder 法师（64–69%，10–13 伤）会追射程 2 内的 Eli。
+8. 本章真正瓶颈：Darin 的 +3 回血 + 我方命中率过低 + 两名关键单位（Legault、Lowen）在 T23/T24 前已阵亡。
