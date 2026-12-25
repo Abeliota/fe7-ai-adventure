@@ -849,10 +849,10 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch19_r3_001_t1_afterE14.sav",
       "started_at": "2026-12-24T02:23:57+08:00",
-      "latest_checkpoint": "saves/states/ch19_r9_007_t20.sav",
-      "latest_turn": 20,
-      "turns": 19,
-      "summary_zh": "r9 T18–T20：T18 Oswin→7,11 Javelin 打 E7(25→6)，Lowen→6,13 杀 E7 → 无目标；T19 Oswin→9,9（U,U,R,R）前出；EP后 T20 增援 E1 0,2 HP19 / E2 0,1 HP19 出现，敌18。Oswin37@9,9；Lowen9@6,13；Darin34。"
+      "latest_checkpoint": "saves/states/ch19_r9_008_t22.sav",
+      "latest_turn": 22,
+      "turns": 21,
+      "summary_zh": "r9 T20–T22：Oswin 9,9→12,8；EP 里 E17/E22 来攻被反杀（Oswin37→28）→ T21 Oswin→12,4，Javelin 打 Darin 34（59%→MISS，无反击）→ End → EP：Darin 反击 Oswin 28→22；T22。Oswin22@12,4；Darin34@12,2；敌20（NW 援军 E1 10,2/E2 9,2/E7 6,1/E9 7,1/E10 0,2/E11 0,1…）。"
     }
   ]
 }

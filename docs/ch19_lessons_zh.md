@@ -1568,3 +1568,10 @@
 - **T19**：无目标。**Oswin 7,11→9,9**（Up,Up,Right,Right；mov4）前出；其余 Wait → End → EP：**新増援 E1 0,2 HP19、E2 0,1 HP19**（敌 18）→ **T20**。
 - ★OCR 坑：Eliwood 被 OCR 成「Efwood」→ slow_L('Eli') 找不到；用 'Efwood' 或直接按 A 选中即可。
 - 已存 ch19_r9_007_t20.sav（T20 起点：Oswin37@9,9；Lowen9@6,13；Eli19@6,18；Hector20@5,17；Lyn4@1,21；Sain19@2,20；Kent23@6,19；Wil18@6,17；Merlinus；敌18：E0 12,2 34；E17 13,3 19；E22 11,3 19；E1 0,2 19；E2 0,1 19 等）。
+
+
+## R1233+ r9 T20→T22（第340轮）：Oswin 杀到 Darin 面前（12,4）— 首次 Javelin MISS
+- T20：Oswin 9,9→12,8（U,R,R,R）→ 其余 Wait → End → EP：E17/E22 来攻 Oswin（37→28），被 Oswin 反击打死（敌 18→18，E17/E22 消失）→ **T21**。
+- T21：Oswin 12,8→12,4（U×4）→ Attack Darin：预测「34 | 28 | 59 | Silverlance」→ 确认 → **MISS**（Darin 34 未变）；Darin 的 Silver lance 打不到 range2（无反击）→ End → EP：Darin 反击 Oswin（28→22）→ **T22**。
+- T22 起点：**Oswin 22/39 @12,4**；Darin 34@12,2；其余：Lowen9@6,13；Eli19@6,18；Hector20@5,17；Lyn4@1,21；Sain19@2,20；Kent23@6,19；Wil18@6,17；Merlinus。敌20：E1 10,2 19；E2 9,2 19；E7 6,1 22；E9 7,1 22；E10 0,2 19；E11 0,1 19；E14 0,2 26；E15 2,1 25；E16 0,3 21；E5 1,9 23；E21 4,5 20；E4 14,19 21；E6 14,20 22；E8 20,2 22；E20 21,1 22；E24 16,15 24；E25 17,16 20。存 ch19_r9_008_t22.sav。
+- 注意：Oswin 在 12,4（王座南2格）—— 每回合可 Javelin 打 Darin（59% 命中，6伤），Darin 打不到他（Handaxe? 其实挨了6伤…）。敌人不断从西北涌来（E1/E2/E7/E9/E10/E11）。
