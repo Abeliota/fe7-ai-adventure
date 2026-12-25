@@ -1561,3 +1561,10 @@
   - Lowen 6,11→6,10 看对 E7(5,10 HP25 Handaxe) 预测：「Lowen 25/9/15/100」 — 怕反击死 → 取消；**Lowen 退到 6,14** → 其余 Wait → End → EP：E7 到 6,12 → **T18**。
 - **T18 起点**：Lowen 9/34 EXP59 @6,14（Lv15）；Oswin 38/39 @7,10；Eli19@6,18；Hector20@5,17；Lyn4@1,21；Sain19@2,20；Kent23@6,19；Wil18@6,17；Merlinus。敌17：E7 6,12 25（Handaxe）；E14 0,2 26；E13 0,2 17；E17 13,3 19；E22 11,3 19；E0 12,2 34 等。存 ch19_r9_006_t18.sav。
 - T18：Lowen(6,13)/Oswin(7,11) 都可打 E7（Javelin 19伤 → 25→6）；Lowen HP9，小心。
+
+
+## R1232+ r9 T18→T20（第339轮）：清 E7，Oswin 前出 9,9；T20 增援 0,1/0,2 出现
+- **T18**：Oswin 7,10→7,11 → Javelin 打 E7(6,12 HP25)→6，Oswin 38→37（敌反1伤）；Lowen 6,14→6,13 → Iron sword 杀 E7（6→0，HP9 无损）→ EP 无战斗 → T19。
+- **T19**：无目标。**Oswin 7,11→9,9**（Up,Up,Right,Right；mov4）前出；其余 Wait → End → EP：**新増援 E1 0,2 HP19、E2 0,1 HP19**（敌 18）→ **T20**。
+- ★OCR 坑：Eliwood 被 OCR 成「Efwood」→ slow_L('Eli') 找不到；用 'Efwood' 或直接按 A 选中即可。
+- 已存 ch19_r9_007_t20.sav（T20 起点：Oswin37@9,9；Lowen9@6,13；Eli19@6,18；Hector20@5,17；Lyn4@1,21；Sain19@2,20；Kent23@6,19；Wil18@6,17；Merlinus；敌18：E0 12,2 34；E17 13,3 19；E22 11,3 19；E1 0,2 19；E2 0,1 19 等）。

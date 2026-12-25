@@ -849,10 +849,10 @@
       "rollback_turn": 1,
       "rollback_checkpoint": "saves/states/ch19_r3_001_t1_afterE14.sav",
       "started_at": "2026-12-24T02:23:57+08:00",
-      "latest_checkpoint": "saves/states/ch19_r9_006_t18.sav",
-      "latest_turn": 18,
-      "turns": 17,
-      "summary_zh": "r9 T16–T18：T16 Oswin→7,11 Javelin 打 E23(25→6)、Lowen 杀 Cameron/E1(6,10 HP1)；T17 Oswin→7,10 杀 E23、Lowen 退 6,14；EP E7(Handaxe) 到 6,12；T18：Lowen9@6,14(Lv15)、Oswin38@7,10，敌17（E7 6,12 HP25；Darin34）。"
+      "latest_checkpoint": "saves/states/ch19_r9_007_t20.sav",
+      "latest_turn": 20,
+      "turns": 19,
+      "summary_zh": "r9 T18–T20：T18 Oswin→7,11 Javelin 打 E7(25→6)，Lowen→6,13 杀 E7 → 无目标；T19 Oswin→9,9（U,U,R,R）前出；EP后 T20 增援 E1 0,2 HP19 / E2 0,1 HP19 出现，敌18。Oswin37@9,9；Lowen9@6,13；Darin34。"
     }
   ]
 }
