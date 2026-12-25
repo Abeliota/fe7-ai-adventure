@@ -1367,3 +1367,10 @@
 ### R1163-1168 r8 T252：T23 — Lowen Drop Eli 到 10,3 → OCR 空白，A→['Wait'] 恢复 → waits → EP：Lowen 死、Eli 被 Thunder 连击 → GAME OVER → 回 093_t23
 - T23（093）：Oswin Javelin MISS → 16→10；Lowen Drop → Left → Eli 落在 10,3；OCR 空白后按 A→['Wait']（确认的是 Lowen 0x42）→ OCR 恢复；waits→EP：Darin Handaxe 杀 Lowen；Thunder 连击 Eli（即便 10,3 也被够到）→ GAME OVER。
 - 回载 093_t23。
+
+
+### R1169-1174 r8 T257：T22 不 Rescue 全员 Wait →（Merlinus 0x0 卡住）→ 回合推进 → T23（094）：Darin26、Eli16@12,3、Lowen22@13,2、Oswin16@12,4
+- T22（092 中盘 Darin23）：Lowen/Kent/Sain/Wil/Hector Wait（Hector 0x52）；等 150s 没 EP。
+- 检查 flags：**Merlinus 0x0** → 去选 Merlinus 时发现回合已推进、flags 全 0。
+- T23（094）：Eli12,3 16；Lowen13,2 22；Oswin12,4 16；Darin26；敌 10,2 19、9,2 19、6,1 22、7,1 23、0,2 19、0,1 19 等。存 ch19_r8_094_t23.sav。
+- ★这次 T23 Lowen 是 22 血（不是 2）—— 而且 Eli 在 12,3、Lowen 在 13,2（都在 Darin 相邻）。
