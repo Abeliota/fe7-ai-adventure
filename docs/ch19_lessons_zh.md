@@ -1288,3 +1288,10 @@
 
 ### R1079-1084 r8 T215：回 080_t21 换顺序「Eli先 30→26；Legault 70% MISS；Oswin Jav MISS(22→16)」→ T21c 中盘
 - T21：Eli Rapier 30→26（HP16）；Legault 70% → MISS（7活）；Oswin Javelin MISS → 22→16。存 ch19_r8_085_t21c.sav（Darin26、Eli16、Legault7、Oswin16、Lowen22@11,3）。
+
+
+### R1085-1090 r8 T216：T21c 全员Wait→End → EP：Silver lance 70% 杀 Legault；Thunder 打 Lowen → 进了 T22（我方回合）—— 但我的监控循环连按 A 误触 Eli 攻击 → 被 Silver lance 85% 反杀 → GAME OVER → 回 085_t21c
+- T21c: waits → End → EP: Legault 被 Silver lance 杀；Thunder(55%) 打 Lowen → 进入 T22。
+- 注意：此时监控循环的 A 连按把 Eli 的菜单点到了 Attack→Rapier→确认 → Darin 85% 24伤 → Eli 死 → GAME OVER（自己搞的）。
+- 教训：**进入我方回合后要立刻停止 A 连按**（先读状态再决定）。
+- 回载 085_t21c。
