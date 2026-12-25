@@ -1190,3 +1190,8 @@
 ### R965-970 r8 T164：T24b 判定无望（Oswin/Legault都死、Darin31）→ 回载 054_t18b（四人围 Darin、全员存活）重新出发
 - T24b：Eli16@12,7、Lowen22@11,7、Kent7/Sain21/Wil4/Hector4 在东南 — 对 Darin31 输出不够 → 放弃。
 - 回 054_t18b：Oswin34@12,5 / Eli16@12,7 / Lowen22@11,7 / Legault7@12,4；Darin34；E22 11,3 19。
+
+
+### R971-976 r8 T167：054_t18b 两次 MISS 后空过 → EP Silver lance 杀 Legault；Flux打Eli 16→6 → T19d（Darin34）
+- T18b：Oswin Javelin MISS、Legault MISS（34没掉）；全员Wait→EP：Darin Silver lance 71%杀 Legault；Flux 打 Eli 16→6 → T19d。
+- T19d：Eli12,7 6；Oswin12,3 34；Lowen11,7 22；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin34。存 ch19_r8_074_t19d.sav。
