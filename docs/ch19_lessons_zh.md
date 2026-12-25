@@ -1374,3 +1374,9 @@
 - 检查 flags：**Merlinus 0x0** → 去选 Merlinus 时发现回合已推进、flags 全 0。
 - T23（094）：Eli12,3 16；Lowen13,2 22；Oswin12,4 16；Darin26；敌 10,2 19、9,2 19、6,1 22、7,1 23、0,2 19、0,1 19 等。存 ch19_r8_094_t23.sav。
 - ★这次 T23 Lowen 是 22 血（不是 2）—— 而且 Eli 在 12,3、Lowen 在 13,2（都在 Darin 相邻）。
+
+
+### R1175-1180 r8 T258：094_t23 又是 mid-EP（load 后 Eli 被 Silver lance 85% 杀）→ GAME OVER → 回 093_t23
+- 094_t23 读出来 → dialogue Mother…Father → Silver lance 85%/24伤 → Eli 死 → GAME OVER。
+- 即那次「回合推进到 T23」其实仍处于 EP 过渡中（flags 归零不代表进入我方回合）。
+- 回到 093_t23（T23：Lowen2背Eli16，Oswin16，Darin26）。
