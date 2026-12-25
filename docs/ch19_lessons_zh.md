@@ -1436,3 +1436,8 @@
 ### R1211-1216 r8 T278：096_t25 上 Kent 也走不动（movement 整体失灵）→ 该档≈死档 → 回 095_t24
 - T25（096_t25）：Eli 走不动已确认；这轮试 Kent → 同样 menu []。
 - → 回 095_t24（T24 起点）。
+
+
+### R1217-1222 r8 T290：T24 第四变体（Eli退12,7 + Oswin 不打）→ EP Oswin 死 → T25（Eli6@12,7、Darin32、Oswin亡）→ 回 095_t24
+- T24（095）：Eli 12,7；Oswin 只 Wait（无攻击）；waits → EP：Darin Handaxe、Poison lance、Thunder 连打 Oswin → Oswin 阵亡；Eli 安全 → T25（同 096_t25 局面）。
+- 回载 095_t24（T24 起点）。
