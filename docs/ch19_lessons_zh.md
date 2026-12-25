@@ -1669,3 +1669,11 @@
 - T25 起点：Oswin 32@9,8；Lowen9@8,9；Eli19@6,18；Hector20@6,15；Lyn4@1,21；Sain19@2,20；Kent23@6,19；Wil18@6,14；Darin34@12,2；敌24（E7 12,6 22；E9 12,7 23；E10 12,5 19；E11 12,4 19；E12 9,1 21；E13 9,3 22；E17 13,3 19；E22 11,3 19…）。
 - T25：BFS：Oswin 可到 (11,7)/(10,7) 打 E7/E9；Lowen 可到 (11,7) 打 E9。尝试 Oswin→11,7 时又遇 OCR 空白（menu []）未果。
 - 存 **ch19_r9_013_t25.sav**（T25，Oswin 选中态）。
+
+
+## R1245+ r9 守株待兔线 T25→T27（第352轮）：Oswin 连杀 E9、打残 E7；Lowen 阵亡；T27 Oswin 13HP 无武器
+- T25：Oswin 11,7 → 预测屏 Right 切目标 → **杀 E9（Poison lance 23HP）**（E9 0）；**Lowen 8,9→12,7 打 E7（Steel lance 22HP）：6×2=12 → E7 10HP；被反击 9→1 HP** → EP：**Lowen 阵亡**（12,7），Oswin 32→22（11,7）→ T26。
+- T26：Oswin 11,7→12,8 → 想打 E7（12,6 10HP）→ **菜单只有 Item/Wait（Javelin 又没了——T25 那一发之后用完）** → Wait → EP：Oswin 22→13 → T27。
+- T27：Oswin 13@12,8（无武器）；敌：E7 13,8 10；E22 14,8 19；E12 12,6 21；E13 12,5 22；E14 12,3 19；E1 12,4 19；E2 9,1 22；E18 9,3 21…（敌20）；Darin 34。Lowen 已亡。
+- 存 ch19_r9_014_t27.sav。
+- ★「守株待兔」线有效果（T24 杀 E2、T25 杀 E9），但 Oswin 的 Javelin 依然只够 2 发；Lowen 1HP 被反死。
