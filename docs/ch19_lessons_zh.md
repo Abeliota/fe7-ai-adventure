@@ -1284,3 +1284,7 @@
 ### R1073-1078 r8 T214：T23 线确认死路 → 回退 080_t21（T21：Legault活、Lowen22、Oswin22、Eli16、Darin30）
 - 083_t23 的两条路（Eli在11,3/12,3）均在 EP 被 Flux/Thunder 连击打死 → 回退。
 - 回载 080_t21 作为恢复点。
+
+
+### R1079-1084 r8 T215：回 080_t21 换顺序「Eli先 30→26；Legault 70% MISS；Oswin Jav MISS(22→16)」→ T21c 中盘
+- T21：Eli Rapier 30→26（HP16）；Legault 70% → MISS（7活）；Oswin Javelin MISS → 22→16。存 ch19_r8_085_t21c.sav（Darin26、Eli16、Legault7、Oswin16、Lowen22@11,3）。
