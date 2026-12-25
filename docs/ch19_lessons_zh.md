@@ -1380,3 +1380,9 @@
 - 094_t23 读出来 → dialogue Mother…Father → Silver lance 85%/24伤 → Eli 死 → GAME OVER。
 - 即那次「回合推进到 T23」其实仍处于 EP 过渡中（flags 归零不代表进入我方回合）。
 - 回到 093_t23（T23：Lowen2背Eli16，Oswin16，Darin26）。
+
+
+### R1181-1186 r8 T261：★T23（093）Oswin Left切目标 Javelin 杀 9,2 Thunder 法师（20×2）→ EP：Lowen死、Eli 被打到6血存活 → PLAYER banner → T24（095，Eli6@11,3、Oswin16@12,4、Darin29）
+- T23（093）：Oswin Attack→Left → BlackFang Thunder(9,2 HP19) → 20×2 击杀（EXP255）→ waits → EP：Lowen死（Darin+Thunder）；Eli 被打到 6 血**存活** → 「PLAYER PASE」banner → T24。
+- T24（095）：Eli11,3 6；Oswin12,4 16；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Lowen死；Darin29。存 ch19_r8_095_t24.sav。
+- ★这次是因为先杀了 Thunder 法师（少一只），Eli 才活下来（6血）。
