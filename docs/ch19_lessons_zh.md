@@ -1199,3 +1199,8 @@
 
 ### R977-982 r8 T168：T19d — Oswin（12,3）Javelin 命中 34→28（Silver lance 反击 34→22）
 - T19d：Oswin 12,3 Javelin：forecast「34 | 34 | 12 | 71 | 59」→ 命中 34→28；被 Silver lance 反击 34→22 → 现 Darin28/Oswin22/Eli6@12,7。存 ch19_r8_075_t19e.sav。
+
+
+### R983-988 r8 T169：T19e Wait→End → EP Silver lance 打 Oswin 22→10、Flux 65% 杀 6血 Eli → GAME OVER → 回 075_t19e
+- T19e：全员Wait→End → EP：Darin Silver lance 打 Oswin（22→10）；Flux(65%) 打 Eli（6→0）→ GAME OVER（Darin31）。
+- 回载 075_t19e（T19e：Darin28；Oswin22@12,3；Eli6@12,7；Lowen22@11,7）。
