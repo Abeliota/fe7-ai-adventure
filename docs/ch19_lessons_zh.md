@@ -1220,3 +1220,8 @@
 - Oswin 10,7→12,5（R,R,U,U）；Eli 9,9→12,7（U,U,R,R,R）；Lowen 7,10→11,7；Kent/Sain/Wil/Hector Wait → End。
 - → T18c（077_t18c）= 与 054_t18b 相同局面：Oswin34@12,5、Eli16@12,7、Lowen22@11,7、Legault7@12,4、Darin34、E22 11,3 19。
 - ★发现：movement 卡住时，**重新 load 一次同一存档**常常就能恢复（这次第二次 load 就好了）。
+
+
+### R1007-1012 r8 T189：T18c — Legault杀E22、Oswin Jav MISS(34→28)；Eli不上，Wait→End→EP Handaxe打Oswin 28→22 → T19f（Darin34）
+- T18c：Legault 11,4 杀 E22（EXP11）；Oswin 12,4 Javelin MISS → 34→28；Eli 没上；全员Wait→End→EP：Handaxe 打 Oswin 28→22 → T19f。
+- T19f：Eli12,7 16；Oswin12,4 22；Lowen11,7 22；Legault11,4 7；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Darin34；E22死。存 ch19_r8_078_t19f.sav。
