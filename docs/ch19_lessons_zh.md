@@ -1386,3 +1386,8 @@
 - T23（093）：Oswin Attack→Left → BlackFang Thunder(9,2 HP19) → 20×2 击杀（EXP255）→ waits → EP：Lowen死（Darin+Thunder）；Eli 被打到 6 血**存活** → 「PLAYER PASE」banner → T24。
 - T24（095）：Eli11,3 6；Oswin12,4 16；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Lowen死；Darin29。存 ch19_r8_095_t24.sav。
 - ★这次是因为先杀了 Thunder 法师（少一只），Eli 才活下来（6血）。
+
+
+### R1187-1192 r8 T263：T24（095）Oswin Jav 29→24；waits→EP：Darin Handaxe 15伤 杀 6血 Eli → GAME OVER → 回 095_t24
+- T24：Oswin Javelin 29→24（Left 切换只看到 Poison lance 0伤目标 → 打 Darin）；Eli/Kent/Sain/Wil/Hector wait → EP：Darin Handaxe 15伤 → Eli 6→0；Thunder 也打 → GAME OVER。
+- 回 095_t24（T24起点：Eli6@11,3、Oswin16@12,4、Darin29）。
