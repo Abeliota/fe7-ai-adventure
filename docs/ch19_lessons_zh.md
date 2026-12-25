@@ -1256,3 +1256,9 @@
 ### R1043-1048 r8 T200：T22 — Oswin Javelin MISS；waits→End→EP：Handaxe+Thunder 打 Lowen 22→2 → T23（Darin32）
 - T22：Oswin Javelin MISS；Lowen/Kent/Sain/Wil/Hector Wait → End → EP：Darin Handaxe + Thunder(69%) 打 Lowen → 22→2（背着的 Eli 仍在）→ T23。
 - T23：Lowen11,3 2（背Eli16）；Oswin12,4 16；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Legault死；Darin32。存 ch19_r8_083_t23.sav。
+
+
+### R1049-1054 r8 T203：T23 —— Hector 用 Up→A 成功 Wait → ENEMY PHASE：Darin Handaxe 杀 Lowen（2血）→ T24（Lowen死、Darin34）
+- T23：Lowen/Kent/Sain/Wil Wait；Hector（0x11）菜单 ['Drop','Item','Trade','Wait'] 按 **Up→A** = Wait（0x10→?）→ 自动进入 ENEMY PHASE。
+- EP：Darin Handaxe 打 Lowen（2→0 阵亡）→ T24：Eli11,3 16（已落地）；Oswin12,4 10；Kent7,9 7；Sain11,17 21；Wil9,17 4；Hector4,20 4背Lyn4；Lowen死/Legault死；Darin34。存 ch19_r8_084_t24.sav。
+- ★ Hector 的 Wait 用 **Up→A** 可以成功（之前 Down×3 是 Drop）。
