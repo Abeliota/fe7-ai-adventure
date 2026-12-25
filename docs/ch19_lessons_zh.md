@@ -1522,3 +1522,12 @@
 - 之后：把 Lowen→6,12、Oswin→6,13、Wil→6,14 前进 → End → EP：**E9（Slim lance）到 2,21 打死 Lyn（1,21 HP4）→ GAME OVER**。
 - 另：这几次 T11 的 map OCR 变空白（map_hud false），L 循环/方向键都无响应（选中态 0x11 后 L 无效），状态卡住 → 只能回载 T10。
 - 已回载 ch19_r9_002_t10.sav。思路：杀 E2 后如何躲过 E9（或先引 E9 打 Hector：T11 把 Hector(背Sain)移到 2,21 之类；或杀 E2 后直接 End 看 E9 是否打别人）。
+
+
+## R1228+ r9 T11 后续尝试（第335轮）
+- 复现：T11 Lyn→1,21 → Attack → Right → A → **杀 E2（HP0）**，Lyn HP4@1,21、EXP64、0x2。 
+- 尝试：杀 E2 后把 **Hector(背Sain)移到 2,20**（与 E9 1,20 相邻，想引它打 Hector）→ Wait → End → EP：**E9 还是打了 Lyn（1,21）→ 阵亡 GAME OVER**。
+- 之前也试过杀 E2 后前进 Lowen/Oswin/Wil → 同样 E9 杀 Lyn。
+- 观察：T11 的 map OCR 时常空白（要重试 slow_L 或等），状态偶发卡住。
+- 已回载 ch19_r9_002_t10.sav。
+- 若 T11 兜不住：回到 ch19_r9_001_t7.sav（T7）重排 T8–T11（避免「Hector 误救 Sain / Kent 救 Eli」导致 Sain 用不了）。
