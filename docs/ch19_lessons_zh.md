@@ -1774,3 +1774,9 @@
 - T27：**Eli（12,7，5HP）→ Attack E1（12,6，8HP，Steel lance）→ 14×2 → 击杀 E1**（EXP 54）。Lowen 9@12,8；Wil 18/27@6,7；Hector 20@7,17；Sain 19@3,17；Lyn 4@5,20；Oswin/Kent 已亡。
 - 存 ch19_r9_024_t27.sav。
 - ★注意：BFS 攻击选项计算时漏了「原地不动直接攻击」的情形（Eli 在 12,7 直接打 12,6 的 E1）—— 要包含 t==(sx,sy)。
+
+
+## R1257+ r9 行军线 T27（第377轮）：Eli 5HP 已行动（攻击E1后），退不了 → EP 被打死 → GAME OVER
+- T27（024_t27）：Eli 已行动（0x2，杀 E1 后）；Lowen 12,8→12,9；Hector/Sain/Lyn/Wil wait → EP：**Eli（12,7，5HP）阵亡 → GAME OVER**（T28 读数：Eli 0/20，Oswin/Kent 已亡）。
+- 教训：Eli 5HP 时**不要贪那一刀**（杀 E1 后行动结束，无法撤退）；或先让 Lowen 挡位。
+- 回载 ch19_r9_024_t27.sav（T27，Eli 已杀 E1 后的状态）。
