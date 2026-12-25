@@ -1362,3 +1362,8 @@
 - EP：Handaxe+Thunder(69%) 打 Lowen → 22→2 → **PLAYER banner OCR「r2AErriSE」** → T23。
 - T23（093）：Lowen11,3 2（背Eli16）；Oswin12,4 16；Darin26（23+3）。存 ch19_r8_093_t23.sav。
 - ★**慢速 L 循环（每按一次等 0.8 秒再 OCR）能读到 Lowen** —— 快循环会错过。
+
+
+### R1163-1168 r8 T252：T23 — Lowen Drop Eli 到 10,3 → OCR 空白，A→['Wait'] 恢复 → waits → EP：Lowen 死、Eli 被 Thunder 连击 → GAME OVER → 回 093_t23
+- T23（093）：Oswin Javelin MISS → 16→10；Lowen Drop → Left → Eli 落在 10,3；OCR 空白后按 A→['Wait']（确认的是 Lowen 0x42）→ OCR 恢复；waits→EP：Darin Handaxe 杀 Lowen；Thunder 连击 Eli（即便 10,3 也被够到）→ GAME OVER。
+- 回载 093_t23。
