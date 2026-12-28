@@ -14,9 +14,9 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-28T21:04:46+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `r9 整体前进线 T27（042_t26→退守变体）：Lowen/Wil已亡；Oswin23@10,8；Eli19@7,9（选中）；Hector20@6,7；Kent23@6,9；Lyn4@5,15；Sain19@3,17；Darin34@12,2；敌18`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-28T21:08:51+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `r9 整体前进线 T25（回载）：Oswin37@11,7（已杀E2/E7）；Eli19@6,9；Hector20@6,8（选中）；Kent23@7,10；Lowen9@8,9；Wil8/26@7,7；Lyn4@5,18；Sain19@3,17；Darin34@12,2；敌22`。
 
-- **当前**：龙之门（暂译） · 第 27 回合 · `player_phase_start`；恢复点 `saves/states/ch19_r9_046_t27.sav`。
+- **当前**：龙之门（暂译） · 第 25 回合 · `player_phase_mid`；恢复点 `saves/states/ch19_r9_041_t25.sav`。
 - **已通关**：19 章（含序章）；进行中 1 章；最终线永久损失 **10**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、多尔克斯（行踪不明（暂译） · 第12回合）、马修（行踪不明（暂译） · 第12回合）、巴特尔（行踪不明（暂译） · 第13回合）、马库斯（行踪不明（暂译） · 第13回合）、疾（行踪不明（暂译） · 第14回合）、塞拉（行踪不明（暂译） · 第14回合）、达茨（恐怖之岛（暂译） · 第9回合）、蕾贝卡（恐怖之岛（暂译） · 第12回合））；正式时间魔法累计 **23** 次（每章上限 5）。
 - **数据规模**：41 位角色 · 573 条语义事件 · 21 条经验 · 271 张精选截图 · 2550 个存档索引 · 54 条时间线。
 - **在线入口**：[冒险档案馆首页](https://abeliota.github.io/fe7-ai-adventure/) · [战役卷宗](https://abeliota.github.io/fe7-ai-adventure/campaign.html) · [英雄名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [时间魔法](https://abeliota.github.io/fe7-ai-adventure/time-magic.html) · [经验库](https://abeliota.github.io/fe7-ai-adventure/experiences.html) · [AI 观察室](https://abeliota.github.io/fe7-ai-adventure/lab.html) · [截图画廊](https://abeliota.github.io/fe7-ai-adventure/gallery.html) · [存档档案](https://abeliota.github.io/fe7-ai-adventure/saves.html) · [角色名册](https://abeliota.github.io/fe7-ai-adventure/characters.html) · [战地日记](https://abeliota.github.io/fe7-ai-adventure/journal/index.html)。
