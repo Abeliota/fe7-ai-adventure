@@ -155,3 +155,16 @@
 - **待解谜团**：Lyn 无可用武器；即使把 Iron sword 装备上（Inventory 中排首位）在 E1 旁边仍不见 Attack 选项；Horseslayer（枪）/Longbow（弓）不可装备。
 - **存档**：`ch20_021_t9c.sav`（已回载，T9 中盘、E1 已死、E8 尚存、Eli 未动）为当前基；`022_t9d.sav`（E1+E8 死、Eli 被 Sain 背起，但输入死锁）作参考；`019_t9.sav`（T9 起始）。
 - **下轮思路**：从 021 出发，Eli 不杀 E8 而是后续配合 — 例如让 Eli / Sain / Oswin 形成"Oswin 肉盾站 (6,7)"的阵型，重点处理 **E5(Hand axe)/E10(Poison lance)/E9**；或先把 Nils 从 Oswin 背上放下来（Drop），Nils 的 Elixir×3、Ninis's Grace（Dance）可大幅增强续航/再动。
+
+
+## R1309 第20章 T9→T10（Round 32/256）：★破解 Rescue 输入死锁（必须选残留菜单的 Wait）；T9 完整过到 T10；T10 两种打法
+- **★★ Rescue 死锁真相**：Rescue 完成后游戏会回到救援者的动作菜单（此时只剩 `Wait` 一项）。**必须再按 A 选一次 Wait** 才能结束其行动、恢复地图输入**。之前按 B 关掉这个菜单才导致"方向键能移光标但 A/Start 全无响应"。验证：`ch20_022_t9d.sav` 载入→A 出现 ['Wait'] 菜单→再 A 选中 Wait→Sain f=0x52→之后 Lyn/Hector 都能正常被 L 选中。→ **Rescue 是可用的保命手段**（配合选用 Wait 收尾）。
+- **T9 完整流程（成功）**：021_t9c（Oswin 已杀 E1）→ Eli→(8,8) Rapier 杀 E8（Eli 19→14，EXP94）→ Sain→(8,9) Rescue Eli → **按 A 选 Wait**（Sain 0x52 背 Eli 0x23）→ Hector Wait → Lyn Wait → T9 EP：
+  - 我方结果：**Hector 8→5（中 3 伤）、其余无伤**（Sain 19 无伤、Lyn 28 无伤、Oswin 39）→ **T10 起点 **ch20_023_t10.sav****。
+  - 敌方新位置：E10(5,8)、E9(5,6)、E5(7,7)、E2(9,7)、E4(10,7)、E3(10,3)；新援 E1 22@(22,7)、E8 23@(22,6)（两慢速重装）；E17(1,9) 靠近。
+- **T10 尝试 1（记录）**：**Oswin Steel lance 打 E5**：预测伤害 23 / 命中 61%（斧克枪 → -1 威力 -15 命中；E5 24HP 差 1 点打不死）→ 命中→**E5 剩 1HP**（Oswin 39 无伤，E5 反击 0）。**Sain→(7,8) Iron sword 100% 命中补刀杀 E5**（Sain 19）。**Lyn→(2,10)**（估算后只有 E9/E10 能打到她）、Hector 原地 Wait → T10 EP：
+  - 结果：**Hector 5→1HP**（E2/E10 的 3+1 伤）、**Sain 19→12（升 Lv10，HP上限25）**、Lyn 28 无伤、Oswin 39 无伤。→ T11 起点：Eli14 被背 @8,9、Hector1 被背 @5,7、Lyn28@2,10、Oswin39@6,7、Sain12@7,8；敌 E2 20@7,7、E4 24@8,8、E9 23@4,7、E10 23@5,6、E7 26@10,8、E3 21@10,3…
+- **T10 尝试 2（失败）**：同一开局，Oswin 仍把 E5 打剩 1HP，但**不补刀 E5**，改让 Sain→(9,8) 用 Iron sword 打 E2（预测 13 伤害/88% 命中；弓手贴身不能反击）→ E2 20→7HP；Lyn→(2,10)；Hector Wait → T10 EP：**Hector 5→0 阵亡 → GAME OVER**（因 E5 未死，同时 E2/E5/E10 都打他）。
+- **T10 安全性计算**：对 Hector（def12，5HP）逐个候选格算"能造成正伤害的敌人"：最安全的可达格也只有 E2(3)+E5(3)+E10(1) 共 7 伤（>5HP）；没有任何可达格能让他完全不受伤 → 必须靠击杀/吸收来保他。E5(24HP) 的 Hand axe 对 Hector 3 伤、E2(Steel bow) 3 伤、E10(Poison lance)1 伤（E9/E4 对 Hector 0 伤）。
+- **当前基**：**ch20_023_t10.sav**（T10 起点）。参考：021_t9c（T9 中盘）、022_t9d（救完 Eli 后，需按 A 选 Wait 才能继续）、019_t9（T9 起点）。
+- **下轮思路**：T10 需要更优解 —— 例如先**在 T10 用 Sain Trade 把 Iron sword 交给 Lyn**（让她以后能打，但耗 Sain 行动）、或**用 Nils 的 Elixir/Ninis's Grace**（需 Oswin Drop Nils）；或评估是否让 Eli 在 T9 前就被背着等别的打法；核心矛盾：Oswin 一击 23 打不死 24HP 的 E5，Hector 5HP 却同时受 E2/E5/E10 骚扰。
