@@ -17,3 +17,10 @@
 - **★操作教训**：本作光标移动键（桥的 hold=3 帧）会一次走 2 格！(Oswin 从 (5,6) 按 Right×1 → 实际到 (7,6))。→ 移动时按 1 次方向键就够 2 格；且 **(8,6)/(9,6) 等村庄地块不可走**（蓝色移动范围不含），Oswin 从 (7,6) 往右走不通，要绕。
 - **T2 起点**：Nils 6/14@(7,7)；Oswin 39@(7,6)；Eli 19@(7,8)；Hector 26@(6,7)；Lyn 28@(4,7)；Sain 24@(8,7)（空手）；Kent 24@(5,8)；Wil 27@(7,9)；Merlinus 21@(2,7)。敌 E7(9,7)、E9(8,8) 已贴身。
 - 存档：ch20_004_t2.sav。
+
+- **R1292 T2→T3 两次 GAME OVER（Eliwood 阵亡）**：
+  - 尝试1：T2 Oswin Rescue Nils（flag 0x12，Nils 0x21 被背）；Wil Iron bow 双击杀 E9(8,8)（22→0，Wil 升 Lv10）；Eli 原地未动 → T2 EP：**Eli 19→1HP**（E1 Steel sword 10 + E8 Lightning 8）→ T3 Eli 撤到 (6,8) 仍被 E7/E10/E12/E11 围攻 → **T3 EP Eli 阵亡（GAME OVER）**，Sain 也阵亡。
+  - 尝试2：T3 Eli 撤到 (6,8)，Wil 杀 E1(8,8)（升 Lv10）→ 同样 T3 EP 被 4 个法师围杀 → GAME OVER。
+  - ★教训：**第20章的法师（Lightning/Flux 1-2格，mov 5）非常危险；Eliwood 只有 19HP/res1，一旦进范围必死**。→ T2 起必须让 Eli 退到法师够不到的地方（至少距敌 7-8 格），或者先把法师清掉；别让 Eli 在 (7,8) 这种前沿位置。
+  - ★另一发现：**第20章需要等所有可行动单位（包括背着 Nils 的 Oswin）都行动后才会进入 EP**（Oswin 0x10 也要 Wait）。
+  - 已回载 ch20_004_t2.sav（T2 起点，全员存活）。
