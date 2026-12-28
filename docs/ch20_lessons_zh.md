@@ -119,3 +119,26 @@
 - T6 EP：仅 **Merlinus 21→11HP**（E11 残血在 (2,8) 贴身打了 Merlinus），其余我方无人掉血（Kent 在背上也没掉血、毒伤本回合未致死）。
 - **T7 起点（ch20_015_t7.sav）**：我方 Eli 19/20@(9,8)、Hector 26@(10,7)（背 Kent 8/25）、Lyn 28/29@(4,7)、Oswin 39@(5,6)（背 Nils 6/14，Nils 带 Elixir×3）、Sain 19/24@(7,6)（Iron lance）、Merlinus **11/21@(2,7)**；敌 17：**E11 10HP@(2,8)**（贴 Merlinus，**T7 第一优先集火秒掉保护 Merlinus**）、E1 20@(16,7)、E8 20@(17,7)、E5 24@(19,10)、E7 26@(19,11)、Boss 42@(24,13)。
 - T7 思路：用 Eli（Rapier 对骑兵特效）/Lyn/Oswin 迅速杀掉 (2,8) 的 10HP E11 保 Merlinus；Oswin 可 Drop 下 Nils 或把 Nils 的 Elixir 交给 Eli/Sain；Sain 拿 Iron lance 上前与 Eli 一起挡东边从 x=16-19 过来的敌军（E1/E8/E5/E7）。
+
+
+## R1307 第20章 T8 反复推演（Round 30/256）：多种 T8 方案与关键机制发现
+- **T8 起点（ch20_016_t8.sav）**：Eli19/20@(8,8)、Hector17/26@(10,7)背Kent、Lyn28/29@(7,7)（无剑）、Oswin39@(3,7)背Nils、Sain19@(7,6)（Iron lance+Iron sword）、Merlinus 2/21@(2,7)。敌17：E11 10@(1,7)、E1 20@(12,7)、E8 20@(13,7)、E3 21@(10,3)、E5 24@(16,8)、E10 23@(18,7)…
+- **关键发现/坑**：
+  1. **动作菜单里按 B = 撤销移动**（单位回到原位，可重新移动；X光/补刀前注意）。此前在 (11,7) 菜单按 B 后，Lyn 回到 (7,7)，导致误以为“Lyn 不能攻击”。
+  2. **菜单 option 列表可能漏项**（如 Hector 带人时菜单有 Support/Drop/Item/Trade/Wait，OCR 只读 Item/Trade/Wait）→ 选到错的项会开 Trade/Support 等界面；**用“Up 一次绕到最后一项 + A”来选 Wait 更可靠**。
+  3. **商店购物会消耗整回合**（Sain 买 Iron sword 后 f=0x41，只剩 Wait）；Trade 后的 Warp 等也耗行动。
+  4. **背人中的单位不可被 Rescue**（Sain Aid16 对 Hector Con13 本可救，但 Hector 背着 Kent 时救援候选里只有 Lyn）→ 必须先由 Hector Drop Kent（耗其行动），再由 Sain Rescue Horse（成功：Sain 0x51 背 Hector 0x23）。
+  5. **Merlinus 阵亡不是 GAME OVER**（HP 0、f=0x5，游戏继续）。但会损失运输队。
+  6. **B 在无选中、无菜单的地图上什么都不做**；地图菜单是空手按 A 或 Start 打开（不是 B）。
+  7. **镜头偏移**：本章镜头固定 oy=4（屏幕行 = 地图 y − 4）；ox=0 时屏幕=地图 x。读取 `0x02029C90` 的 16 位像素坐标 /16 得光标屏幕格。
+  8. **L 键循环有时失效/名字 OCR 读不出**（如 Oswin→“0swin”、空白），此时改用光标坐标+内存 flag 驱动。
+  9. **武器**：Lyn 不可装备 Horseslayer（长枪）与 Longbow（弓），Iron sword 可装备（装备后物品列表会把该武器排到第一项）；但装备 Iron sword 后站在 E1 旁菜单仍无 Attack（未解）。
+  10. **阵亡/背人/被背 flag**：0x4=阵亡；0x10=背人；0x20=被背；0x40=已行动；0x2=已移动/被放下；0x1 与选中/行动相关。
+- **T8 失败方案记录**：
+  - A. `017_t8b→018_t8c`：Sain 先把 Iron sword 交易给 Lyn 并等待；Oswin Javelin 杀 E11 成功；**Eli→(11,7) Rapier 击杀 E1（12×2，被反击 7→12HP）→ T8 EP 被 E8 Shine(7)+E10 Poison lance 夹击阵亡 → GAME OVER**。
+  - B. 从中断读 016 重来，Oswin 杀 E11；Eli→(5,8)、Hector→(6,8)、Lyn→(5,9)、Sain→(4,7) 全撤；**T8 EP 只有 E1(8,8)/E8(8,7) 打了 Hector（17→8），其余无伤**；但 T9 E1/E8 已贴脸、E10 到 (11,7)、E5 到 (11,8)，Hector 8HP 成集火目标。
+  - C. 从中断读 016，Hector→(5,7)（仅 E1 能打到）、其余同上 → T8 EP：Merlinus(2HP) 被 E17 杀，Hector 17→8；T9 得 `ch20_019_t9.sav`。
+- **T9（从 019_t9）**：Hector 菜单选 Drop，把 Kent 放在 (5,6)（Hector f=0x2、Kent 0x2）；然后选 Sain(4,7) → Rescue → 候选 Hector(Con13 ≤ Aid16) → A 确认：**Sain 背起 Hector（0x51/0x23）**。
+- ★★ **异常**：完成 Sain 的 Rescue 后，地图光标仍能用方向键移动，但 **A/B/Start 全部无响应**（光标处即使有单位/空格也选不中、打不开菜单）；不是 OCR 问题，内存 flags 也不再变化。已确认此前 019_t9 起始状态 A 正常，Drop 后 A 仍正常，**是 Rescue 完成后进入的状态**。无法解除，已回载 **ch20_019_t9.sav**。下轮需绕开“Sain Rescue Hector”（或先做别的动作再试；或改让 Hector 用别的求生方式）。
+- **当前存档**：`ch20_019_t9.sav`（T9 起点，Merlinus 阵亡，Hector 8/26 背 Kent，E1/E8 贴身）。参考：016_t8（T8 起点）、017_t8b、018_t8c（Oswin 杀 E11 后）、020_t9b（Rescue 后卡输入状态）。
+- **T9 计划（下轮）**：Oswin（39HP def16 res7）当肉盾：移动到 (6,7) Steel lance 杀 E1（17+10−1=26 ≥20）；Eli 保持 (5,8) 或后撤；Lyn 无武器只能退；Sain 找安全格；Hector 用 Drop 放 Kent 后自己找安全格（或先别 Rescue）。避免让 Eli 挨 E10/E5 的合击。
