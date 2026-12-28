@@ -2010,3 +2010,15 @@
 - 047_t26（Hector 7@9,9；Oswin 28@11,7；Javelin 2）→ Hector 9,9→10,8（R,U）→ Oswin 打 E11（12,6 19HP）→ 击杀（Javelin 1）→ 其余 wait → EP → **T27：Hector 阵亡（10,8）→ GAME OVER**（敌：E9 10,9 23；E10 12,8 19；E12 12,6 22；E13 12,7 10；E1 12,5 19；E2 9,1 23…）。
 - ★Hector 7HP 退到 10,8 仍被围死（E9 10,9 等）；Hector 一死即 GAME OVER。
 - 回载 ch19_r9_041_t25.sav。
+
+
+## R1286+ r9「整体前进」线 Round 10/256：新路线 —— 回 009_t21，Oswin 先回撤取 Sain 的 Steel lance（22发）→ T31 已杀 6 敌，Lowen 阵亡
+- **关键机制发现**：
+  1. **Trade UI**：A 拿起物品（光标跳到对方空位），再按 A 放下；B 取消。要拿对方物品先按 Right 移到对方列。
+  2. **使用过的武器会排到背包首位** → 反击自动用"第一件可用武器"。Oswin 先把 Steel lance 设为第一，则 1 格反击用它，2 格才用 Javelin。
+  3. **Oswin 不能用 Halberd（0x25）**（武器列表只出现 Javelin/Steel lance）→ 别再把 Halberd 当"破甲枪"。
+  4. **Sain 的 0x16 = Steel lance（22发）**，是 Oswin 唯一可用的长枪补给；Sain 从南边(2,20)经 y20→x5 列→(5,15) 约 2-3 回合可送到。
+  5. (6,10) 是 0x0c 道路，移动消耗 2 —— 从 (9,9) 到 (6,10) 需 5 步，mov4 的 Oswin 走不到（只能到 (6,9)）。
+- 本线走法：T21 Lowen→(4,9)；Oswin→(6,9)；Hector→(4,15)；Wil→(6,16)；Sain→(5,20)；T22 Oswin→(6,12)；Sain→(5,15)；T23 Oswin→(6,15) Trade 取 Sain 的 Steel lance（Sain 空手）；T24 Oswin→(6,11)，Wil→(6,14)，Eli→(6,16)，Kent→(6,18) → EP **Lowen 阵亡(4,9)**（被 E1 Thunder 打）；T25 Oswin→(6,10) 用 Steel lance 杀 E1；EP 反击杀 E2；T26 杀 E2(6,13)；T27→(6,10) 杀 E10；EP 反击杀 E7/E9/E11；T28→(6,12) 杀 E9；T29→(6,10) 杀 E14；EP 反击杀 E12/E13/E18；T30→(6,12) 杀 E13；EP 反击杀 E19(部分)；**T31：Oswin 35@6,12；Steel lance 10；Javelin 7；敌 16**（E19 7,9 23；E23 7,10 22；E17 13,3；E22 11,3；E15 2,1；E16 0,3；E3 1,2；E21 4,5；E5 1,9；E8 20,2；E20 21,1；E4/E6/E24/E25 远处 + Darin 34@12,2）。
+- 教训：Oswin 站 (6,10) 时敌人可经 x7 列（7,10→7,11→7,12→6,12→6,13）绕过他去打后排（Wil 被打到 4HP）；站 (6,12) 时 (7,12) 仍相邻，(6,12) 能堵住 x7 通路。Wil 每回合被磨血，需要尽快结束战斗或后撤。
+- 存档：ch19_r9_048_t31.sav。
