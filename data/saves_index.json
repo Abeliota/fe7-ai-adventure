@@ -1,17 +1,17 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-29T02:49:21+08:00",
+  "generated_at": "2026-12-29T02:53:26+08:00",
   "current_recovery": "saves/states/ch20_004_t2.sav",
   "summary": {
-    "total_files": 2562,
-    "total_bytes": 360635772,
-    "tracked_files": 2561,
-    "tracked_bytes": 360481865,
-    "unique_sha256": 2548,
+    "total_files": 2563,
+    "total_bytes": 360781599,
+    "tracked_files": 2562,
+    "tracked_bytes": 360635772,
+    "unique_sha256": 2549,
     "duplicate_groups": 13,
     "duplicate_wasted_bytes": 1435290,
     "by_chapter": {
-      "unknown": 49,
+      "unknown": 50,
       "ch10": 310,
       "ch11": 56,
       "ch12": 43,
@@ -29081,8 +29081,22 @@
       "timeline_id": "main",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-29T02:47:55.228898+08:00"
+    },
+    {
+      "id": "save-30d50ea9aa10",
+      "path": "saves/states/ch20_008_t3.sav",
+      "kind": "state",
+      "sha256": "a288a0873d914b9bc1faa678a3d904f441dba90d509d4c93df1cd5e6fd35fd8a",
+      "bytes": 145827,
+      "chapter_id": null,
+      "turn": 3,
+      "timeline_id": "main",
+      "purpose": "checkpoint",
+      "status": "historical",
+      "tracked": false,
+      "observed_mtime": "2026-12-29T02:53:23.601066+08:00"
     },
     {
       "id": "save-625d777ffcd0",
@@ -35752,7 +35766,7 @@
       "id": "save-26819ae4d0c8",
       "path": "saves/gba/FE7.sav",
       "kind": "gba_save",
-      "sha256": "846b7bb8f08f2d55f4f305104794307d3bc1ea408199be51d027a1695dcfcffa",
+      "sha256": "f43558f8fb858da76aeb239a8a35b618c8911f3536d96eeb50b8a8d7fdd73f55",
       "bytes": 32768,
       "chapter_id": null,
       "turn": null,
@@ -35760,7 +35774,7 @@
       "purpose": "checkpoint",
       "status": "historical",
       "tracked": true,
-      "observed_mtime": "2026-12-29T02:48:58.844000+08:00"
+      "observed_mtime": "2026-12-29T02:52:50.153000+08:00"
     },
     {
       "id": "save-1af20c5bafc7",
