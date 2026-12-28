@@ -142,3 +142,16 @@
 - ★★ **异常**：完成 Sain 的 Rescue 后，地图光标仍能用方向键移动，但 **A/B/Start 全部无响应**（光标处即使有单位/空格也选不中、打不开菜单）；不是 OCR 问题，内存 flags 也不再变化。已确认此前 019_t9 起始状态 A 正常，Drop 后 A 仍正常，**是 Rescue 完成后进入的状态**。无法解除，已回载 **ch20_019_t9.sav**。下轮需绕开“Sain Rescue Hector”（或先做别的动作再试；或改让 Hector 用别的求生方式）。
 - **当前存档**：`ch20_019_t9.sav`（T9 起点，Merlinus 阵亡，Hector 8/26 背 Kent，E1/E8 贴身）。参考：016_t8（T8 起点）、017_t8b、018_t8c（Oswin 杀 E11 后）、020_t9b（Rescue 后卡输入状态）。
 - **T9 计划（下轮）**：Oswin（39HP def16 res7）当肉盾：移动到 (6,7) Steel lance 杀 E1（17+10−1=26 ≥20）；Eli 保持 (5,8) 或后撤；Lyn 无武器只能退；Sain 找安全格；Hector 用 Drop 放 Kent 后自己找安全格（或先别 Rescue）。避免让 Eli 挨 E10/E5 的合击。
+
+
+## R1308 第20章 T9（Round 31/256）：Oswin 杀 E1、Eli 杀 E8；但 Eli 不救→被集火 GAME OVER；救 Eli→Rescue 输入死锁；回载 021_t9c
+- **从 ch20_019_t9.sav（T9 起点）**：
+  - **Oswin →(6,7)，Steel lance 击杀 E1**（预测：Oswin 26 伤害/86% 命中 vs E1 20HP；E1 叶 Shine 2 伤害/81%）→ 命中成功，Oswin 39/39 无伤，E1 归零。存档 **ch20_021_t9c.sav**（T9 中盘，Oswin acted）。
+  - **Eli →(7,7) 或 (8,8)，Rapier 击杀 E8**（11×2=22 ≥20，命中 100%；E8 Lightning 反击 5 → Eli 19→14，EXP94）→ 存 **ch20_022_t9d.sav**（同时还做了 Sain→(8,9) Rescue Eli）。
+- **实验 A（不救 Eli）**：从 021 走 Eli→(8,8) 杀 E8，然后 Sain/Lyn/Hector 待命 → T9 EP：**Eli 被集火阵亡（HP0/20 (8,8)）→ GAME OVER**。用 ROM 移动力+射程核过：Eli 所在的 (7,7)/(8,8) 同时落入 **E3(Shine)、E5(Hand axe 1-2)、E9、E10(Poison lance)、E2(弓)** 的 mov+rng 范围内（Eli 14HP 扛不住）。
+- **实验 B（救 Eli）**：Sain→(8,9) 后 Rescue Eli 成功（Sain 0x51 背 Eli 0x23）→ **又出现"方向键可移光标，但 A/Start 完全无响应"**（与 T9 开头 Sain 背 Hector 那次一模一样的死锁；按下 A 曾在 Sain 格弹出过只剩 ['Wait'] 的菜单，之后再也没有反应）。回载 022 重现；确认不是 OCR、不是 emulator 按键队列（queue 0，frame 在走）。
+- **结论**：**本章的 Rescue 动作后输入死锁（原因未明）**。本轮回避 Rescue；也发现 T9 我方没有可达的"完全安全格"（遍历地图：敌方合计 mov+rng 覆盖全场，Hector/Eli/Lyn/Sain 可达的 "safe" 候选都是空集）→ 只能靠击杀或硬扛。
+- **敌情/武器补充**（由 ROM 读出）：E5 武器 0x28 为 Hand axe 类射程 1-2；E9/E10 武器 0x18 射程 1（Poison lance，mt4 hit65）；E8 用 Lightning（对 Hector res4 仅 3 伤），E3 用 Shine；E3/E5 的威胁范围恰好覆盖 E8 周围所有可站格（(7,7)(9,7)(8,6)(8,8)）。
+- **待解谜团**：Lyn 无可用武器；即使把 Iron sword 装备上（Inventory 中排首位）在 E1 旁边仍不见 Attack 选项；Horseslayer（枪）/Longbow（弓）不可装备。
+- **存档**：`ch20_021_t9c.sav`（已回载，T9 中盘、E1 已死、E8 尚存、Eli 未动）为当前基；`022_t9d.sav`（E1+E8 死、Eli 被 Sain 背起，但输入死锁）作参考；`019_t9.sav`（T9 起始）。
+- **下轮思路**：从 021 出发，Eli 不杀 E8 而是后续配合 — 例如让 Eli / Sain / Oswin 形成"Oswin 肉盾站 (6,7)"的阵型，重点处理 **E5(Hand axe)/E10(Poison lance)/E9**；或先把 Nils 从 Oswin 背上放下来（Drop），Nils 的 Elixir×3、Ninis's Grace（Dance）可大幅增强续航/再动。
