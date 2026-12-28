@@ -181,3 +181,17 @@
   - 这些"伤害总和"都是上界；实际 AI 只打一部分目标（例：023 线1 中 Hector 只吃 4 伤）。
 - **当前基**：已回载 **ch20_023_t10.sav**（T10 起点，Hector5/Sain19）。备选：**024_t10b**、**025_t10c**（Hector6 的两个 T9 变体）。
 - **下轮方向**：T10（023）必须杀 E5（否则被 Hand axe 追击致死）；可用组合：Oswin Steel lance 23+ Sain 补刀；或先让 Sain 走到 (7,15) 躲、但这回合就没人补刀 E5 → 不行。可能需要从更早（T8/T9 或更前）根本性重排，或先让 Nils 落地用 Elixir/Ninis's Grace；也可考虑把 Lyn 的武器问题（在 021/T9 让 Sain Trade Iron sword 给她、并确认能否真的攻击）作为突破口。
+
+
+## R1311 第20章 T9 再换站位 → T10d（Round 34/256）：Hector 7/26 变好但 Sain 5/25；Sain 阵亡换 Eli/Hector 4HP
+- **T9 分支 C（自 021_t9c）**：Eli→(8,8) Rapier 杀 E8（同前，Eli 19→14）；**Sain→(7,8) 背起 Eli**（改在 (7,8) 而不是 (8,9)）；结尾同理要按 A 选残留菜单的 Wait；Hector/Lyn Wait → T9 EP。
+  - 结果：**Hector 8→7（只吃 1 伤，比之前的 5 好很多）**；但 **Sain 19→5（背 Eli）**；Lyn 28 无伤；Oswin 39。→ 新存档 **ch20_026_t10d.sav**（T10d）：Eli14被背@7,8、Hector7@5,7、Lyn28@5,9、Oswin39@6,7、Sain5/25@7,8；敌：E10 11@8,8（被 Sain 反击过）、E9 23@5,6、E5 24@9,8、E2 20@9,7、E4 24@10,7、E3 21@10,3、E7 26@15,8、E1 22@25,7、E8 21@25,6…
+  - **结论**：换站位只是把伤害从 Hector 转到了 Sain（T9 那次 E10 跑去打 Sain，被 Iron sword 反击成 11HP）。三个 T9 变体的 T10 起点对比：023(Hector5/Sain19)、024(Hector6/Sain4)、025(Hector6/Sain11)、026(Hector7/Sain5)。
+- **T10d 尝试**：
+  1. 计算 Sain(5HP) 的安全格为 (6,14)/(7,15)（预期仅 E10 4 伤），但 **try_move 实际“stayed”——地形阻挡走不到**（(7,15)、(6,14) 都试了）。
+  2. **Oswin→(8,9) Steel lance 打 E10(11HP)**：预测 19 伤害/76% 命中（E10 反击显示 Mt0）→ **未命中**（E10 仍 11HP，Oswin 39）。
+  3. **Sain(7,8) 用 Iron lance 打 E10（12 伤害/76% 命中，E10 11HP）** → **命中击杀 E10**（Sain 5HP 无伤）。随后 Hector、Lyn 待命 → T10 EP：
+     - **Sain 阵亡（0/25）**；**Eli 从背人状态被放下、活着 4/20 @(7,8)**（★新发现：**背人的单位阵亡时，被背的单位不会死，会掉在相邻/原格存活**）；**Hector 4/26**（-3）；**Oswin 36/39**（-3）；Lyn 28 无伤。**未 GAME OVER**（Sain 非领主）。
+     - 保存 **ch20_027_t11.sav**（T11 起点：Eli 4/20@7,8、Hector 4/26@5,7 背Kent、Lyn 28@5,9、Oswin 36@8,9 背Nils；敌 E9 12@7,7、E4 9@8,8、E2 20@9,8、E5 24@7,6、E7 26@10,8…）。两位领主仅 4HP，判断难以继续。
+- **当前基**：已回载 **ch20_023_t10.sav**（T10 起点，Hector5/Sain19）。新增备选：**026_t10d**、**027_t11**（另有 024_t10b、025_t10c）。
+- **下轮方向**：三个 T9 站位变体都只是把伤害在 Hector/Sain 间挪动。可能需要换到 T8 或更早重排（例如让 Sain 在 T8 就先把 Iron sword 交易给 Lyn、或让 Nils 落下用 Elixir/Ninis's Grace）。`027_t11` 里 Eli/Hector 各 4HP 且 Sain 已亡，基本是死路。
