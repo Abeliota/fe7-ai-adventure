@@ -14,7 +14,7 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-29T03:20:18+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `第20章 T5：Wil阵亡；Nils1/14@7,7；Eli19/19@7,8（已用Elixir×2→剩1）；Hector26@6,7（Iron axe45）；Oswin39@7,6；Sain13@8,7；Kent24@5,8；Lyn28@4,7；敌18（E1 21@25,8、E10 20@25,5 新出现；E7 21@9,7；E8 21@8,8；E11 24@8,9；E12 24@7,10；Boss42@24,13）`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2026-12-29T03:23:35+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `第20章 T5（回载）：Eli19@7,8（选中）；Hector26@6,7（Iron axe45）；Oswin39@7,6；Sain13@8,7；Kent24@5,8；Lyn28@4,7；Nils1@7,7；Merlinus21@2,7；Wil阵亡；敌18`。
 
 - **当前**：龙之门（暂译） · 第 5 回合 · `player_phase_start`；恢复点 `saves/states/ch20_011_t5.sav`。
 - **已通关**：19 章（含序章）；进行中 1 章；最终线永久损失 **10**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、多尔克斯（行踪不明（暂译） · 第12回合）、马修（行踪不明（暂译） · 第12回合）、巴特尔（行踪不明（暂译） · 第13回合）、马库斯（行踪不明（暂译） · 第13回合）、疾（行踪不明（暂译） · 第14回合）、塞拉（行踪不明（暂译） · 第14回合）、达茨（恐怖之岛（暂译） · 第9回合）、蕾贝卡（恐怖之岛（暂译） · 第12回合））；正式时间魔法累计 **23** 次（每章上限 5）。
