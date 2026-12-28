@@ -195,3 +195,19 @@
      - 保存 **ch20_027_t11.sav**（T11 起点：Eli 4/20@7,8、Hector 4/26@5,7 背Kent、Lyn 28@5,9、Oswin 36@8,9 背Nils；敌 E9 12@7,7、E4 9@8,8、E2 20@9,8、E5 24@7,6、E7 26@10,8…）。两位领主仅 4HP，判断难以继续。
 - **当前基**：已回载 **ch20_023_t10.sav**（T10 起点，Hector5/Sain19）。新增备选：**026_t10d**、**027_t11**（另有 024_t10b、025_t10c）。
 - **下轮方向**：三个 T9 站位变体都只是把伤害在 Hector/Sain 间挪动。可能需要换到 T8 或更早重排（例如让 Sain 在 T8 就先把 Iron sword 交易给 Lyn、或让 Nils 落下用 Elixir/Ninis's Grace）。`027_t11` 里 Eli/Hector 各 4HP 且 Sain 已亡，基本是死路。
+
+
+## R1312 第20章 T8-T10 新线（Round 35/256）★★让 Nils 落地 + 南撤：T9 全员无伤；Nils Dance 让 Oswin 一回合双杀 E8/E1！
+- **T8 新流程（从 016_t8）**：
+  - **Oswin→(6,7) 后 Drop Nils**：放大镜确认 Nils 实际落在 **ch20_006 记错了… 实际落点 (6,8)**（drop 光标可选项只有 (6,8)/(5,7)；最后确认结果为 (6,8)）。Oswin f=0x2、Nils f=0x2（本回合均不可再动）。
+  - **Eli→(7,10)**（Wait；安全格）；**Hector→(8,10)**（Wait，那里只受 E1 9 伤）；Lyn 留 (7,7)、Sain 留 (7,6)（往南的格子全在房屋/树林后面，try_move 全部“stayed”）。
+  - **T8 EP 结果：Eli/Hector/Lyn/Oswin/Sain 全部无伤！！** 只有 Nils 6→1、Merlinus 2→1（被 E1/E17 等打）→ **T9 起点 = ch20_028_t9e.sav**：Eli19/20@(7,10)、Hector17/26@(8,10)背Kent、Lyn28@(7,7)、Oswin39@(6,7)、Sain19@(7,6)、Nils 1/14@(6,8)、Merlinus 1/21@(2,7)；敌：E1 20@(8,8)、E8 20@(8,7)、E3 21@(10,3)、E5 24@(12,7)、E9 23@(7,4)、E10 23@(11,7)、E11 10@(2,8)、E2 20@(16,7)、E4 24@(17,7)、E7 26@(19,9)…
+- **★T9 连环：Oswin Javelin 杀 E8 → Nils Dance 刷新 Oswin → Oswin Steel lance 杀 E1**：
+  - Oswin（在 (6,7)）**Javelin 打 E8(8,7)**：预测 **21×2 伤害、命中 91%**（E8 Lightning 对 Oswin res7=0 伤）→ 命中击杀，Oswin 39。→ 存 **ch20_029_t9f.sav**。
+  - **Nils（1HP 在 (6,8)，紧邻 Oswin）→ 菜单 Dance（Ninis's Grace 15→14）→ 目标选 Oswin（A）** → **Oswin f 0x2→0x0（刷新，可再动）**。
+  - **Oswin→(7,8) 后 Steel lance 打 E1(8,8)**：预测 **26×2、命中 100%**（E1 Shine 反击 2×2=4）→ 命中击杀。→ E1、E8 **一回合双杀**，Oswin 仍 39/39！Oswin f=0x2。
+  - 剩余 Eli/Hector/Sain/Lyn 动作：用脚本按"敌伤害总和"排序试 `try_move`——**只有 Hector 成功走到 (5,8)**（总伤 2）；Eli/Lyn/Sain 试了≤8 的候选格全不可达（南面全被房屋/树林挡住），只好原地 Wait。
+  - **T9 EP**：**Eli 19/20（无伤）、Hector 17/26（无伤）、Lyn 28 无伤、Oswin 39 无伤、Sain 19→11（-8）**；**Nils（1HP）阵亡（0/14）**、Merlinus 阵亡。→ **T10 起点 = ch20_030_t10e.sav**
+- **T10 起点（ch20_030_t10e.sav）**：Eli 19/20@(7,10)；Hector 17/26@(5,8)（背 Kent 8）；Lyn 28/29@(7,7)；Oswin 39@(7,8)（已无乘客）；Sain 11/24@(7,6)；Nils、Merlinus 阵亡。敌 16：E1 22@(25,7)（增援）、E8 21@(25,6)、E2 20@(9,7)、E4 24@(10,7)、E5 24@(8,7)、E3 21@(10,3)、E9 23@(2,6)、E10 23@(6,9)、E11 10@(6,7)、E7 26@(15,8)、E13 21@(20,3)、E14 22@(24,1)、E15 21@(21,6)、E16 21@(3,0)、E17 20@(0,12)、E6 25@(24,11)、Boss 42@(24,13)。
+- **对比**：此前 023_t10 是 Eli14（被背）、Hector5、Sain19；现在是 **Eli19、Hector17、Oswin39、Lyn28、Sain11** → 两个领主状态大幅改善（Hector 从 5→17），只是少了 Nils（已用 Dance 一次后猝死）与 Merlinus。
+- **下轮建议**：T10 从 030_t10e 继续。可先看能否用 Oswin（无乘客、可自由行动） Steel lance/Javelin 清 E5(8,7)/E2(9,7)/E10(6,9)/E11(6,7)（E5 24HP、def3；E10 23HP；E11 10HP）；Eli Rapier（19HP）对付 E11(10HP 骑兵？)/E2 弓等。别再让 Hector/Eli 挨集火；南面地形是房子，不要指望南撤。
