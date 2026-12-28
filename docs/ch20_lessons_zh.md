@@ -94,3 +94,11 @@
 ## R1304 第20章 T5 起点（Round 26/256 收尾）
 - T5 起点（ch20_013_t5.sav）：Eli Lv3 19/20@(5,8)；Hector 26@(7,7)；Lyn Lv18 28/29@(6,7)；Oswin 39@(7,6)（背 Nils 6/14，Nils 仍有 Ninis's Grace 15 + Elixir×3）；Sain 19@(8,7)（无武器）；Kent 21@(7,8)；Wil 4/27@(4,7)；Merlinus 21@(2,7)；金币 9330G；敌 16。
 - T5 计划：**Lyn 杀 E11(24@4,8)**（Mani Katti 36 伤害；E11 反击约 10）；**Wil →(3,7) Steel bow 打 E10(11@4,6)**（7×2=14，若两下都中即杀；弓不被反击）；**Oswin →(9,6) Steel lance 打 E4(25@9,7)**（23 伤害，E4 反击 0）；**Kent →(9,8) 收 E4**；Eli/Hector/Sain 原地。若敌方仍不攻击则 T5 后局势大好；若恢复攻击，则需优先 E10/E11/E2/E4。
+
+## R1305 第20章 T5（Round 27/256）：Wil 用 Steel bow 杀 E10；Kent 打残 E4；T5 EP 敌方恢复攻击——**Wil 阵亡**；发现 **Mani Katti 已用尽**
+- **重大发现：Lyn 的 Mani Katti 已不在物品栏**（T5 查内存：Lyn 物品=Red gem / Horseslayer 16 / Longbow 20 / Orion's Bolt / Torch 5）→ T4 杀 E1 后 Mani Katti 用尽（之前只看到 "16" 可能是耐久）。**现在 Lyn 只能用 Horseslayer（对骑兵特效）/ Longbow / Torch**。教训：武器耐久要盯紧，Lyn 的核心武器已没了。
+- T5：**Wil →(3,7) Steel bow 打 E10**（7×2=14 ≥ 11 ✓ 击杀，Wil 升 Lv10 4/28）；**Kent →(9,8) Armorslayer 打 E4**（25→13，E4 反击 Poison axe：Kent 21→16，**Kent 中毒**，EXP6）；Lyn →(7,8)（**该位置对 E2 距离 4，对 E4 距离 3 但菜单无 Attack**——Longbow 射程 2-3 也没给 Attack，原因待查；也许 Longbow 只能打 2-3 但 E4 在 (9,7) 距离=3 应该可以，可疑）；Eli/Hector/Oswin/Sain 等待。
+- T5 EP：**敌方恢复了攻击！** **E11(3,6) 杀 Wil（4HP）**；E4/E2 打 Kent（16→8）；其余 0 伤害。→ **T3 EP/T4 EP 的"0 伤害"只是巧合/目标问题，不能依赖**。
+- T6 起点（ch20_014_t6.sav）：Eli 19/20@(5,8)；Hector 26@(7,7)；Lyn 28/29@(7,8)；Oswin 39@(7,6)（背 Nils 6）；Sain 19/24@(8,7)；Kent 8/25@(9,8)（中毒）；**Wil 阵亡**；敌 17：E11 24@(3,6)、E4 1@(10,8)、E2 22@(11,8)、E3 21@(10,3)、E1 20@(21,7)、E5 24@(19,5)、E7 26@(19,6)、E8 20@(20,5)、E9 23@(25,1)、E10 23@(25,14)、Boss 42@(24,13)。
+- ★教训：**4HP 的 Wil 站在 (3,7) 会被 E11(4,8) 直接杀掉**——Wil 攻击后无法再移动；应该在 T5 让 Wil 攻击 E11（从 (3,9)? hmm）或先杀 E11 再让 Wil 动；或干脆让 Wil 远离。
+- T6 计划：杀 E11(24@3,6)（Lyn Horseslayer 对骑兵 16×2=32 或 Eli+others）、收 E4(1HP@10,8)、E2(22@11,8)；Kent 中毒 8HP 需后撤/治疗。
