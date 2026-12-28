@@ -1999,3 +1999,8 @@
 ## R1283+ r9 整体前进线 T27→T28（Round 6/256）：Eli 打 E10（19→10，Eli 19→8）、Oswin 用最后一发 Javelin 杀 E10 → T27 EP Eli 阵亡 → GAME OVER
 - 046_t27（T27 起点）：Eli→9,8 打 E10（9,7，19HP）：预测 11 伤 → 实打 9（19→10），被反 19→8；Oswin 10,8 打 E10（10HP，Javelin 最后一发）→ 击杀（Javelin 0）→ 其余 wait → EP → **T28：Eli 阵亡（9,8）→ GAME OVER**（T28 读数：Eli 0/19、Lowen/Wil 已亡）。
 - 回载 ch19_r9_041_t25.sav（T25 中盘）。
+
+
+## R1284+ r9 整体前进线 T25→T26（Round 7/256）：Hector 被移动到 9,9（原本想移 Eli）→ EP 被打到 7HP
+- 041_t25 → T25：本想 Eli→9,8，但 slow_L 没找到 Eliwood（OCR），A 选中的是 Hector（6,8，菜单含 Rescue）→ 移动 Right×3,Down → **Hector 到 9,9**（Wait）→ EP → T26：**Hector 20→7 HP（9,9，EXP51）**；Oswin 28@11,7；其余同前（Eli 19@6,9；Lowen 9@8,9；Wil 8/26@7,7；Kent 23@7,10；Lyn 4@5,18；Sain 19@3,17）；敌20。
+- 存 ch19_r9_047_t26.sav。
