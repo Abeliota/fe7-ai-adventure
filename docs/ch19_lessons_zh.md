@@ -2004,3 +2004,9 @@
 ## R1284+ r9 整体前进线 T25→T26（Round 7/256）：Hector 被移动到 9,9（原本想移 Eli）→ EP 被打到 7HP
 - 041_t25 → T25：本想 Eli→9,8，但 slow_L 没找到 Eliwood（OCR），A 选中的是 Hector（6,8，菜单含 Rescue）→ 移动 Right×3,Down → **Hector 到 9,9**（Wait）→ EP → T26：**Hector 20→7 HP（9,9，EXP51）**；Oswin 28@11,7；其余同前（Eli 19@6,9；Lowen 9@8,9；Wil 8/26@7,7；Kent 23@7,10；Lyn 4@5,18；Sain 19@3,17）；敌20。
 - 存 ch19_r9_047_t26.sav。
+
+
+## R1285+ r9 整体前进线 T26→T27（Round 8–9/256）：Hector 退 10,8 仍被打死 → GAME OVER
+- 047_t26（Hector 7@9,9；Oswin 28@11,7；Javelin 2）→ Hector 9,9→10,8（R,U）→ Oswin 打 E11（12,6 19HP）→ 击杀（Javelin 1）→ 其余 wait → EP → **T27：Hector 阵亡（10,8）→ GAME OVER**（敌：E9 10,9 23；E10 12,8 19；E12 12,6 22；E13 12,7 10；E1 12,5 19；E2 9,1 23…）。
+- ★Hector 7HP 退到 10,8 仍被围死（E9 10,9 等）；Hector 一死即 GAME OVER。
+- 回载 ch19_r9_041_t25.sav。
