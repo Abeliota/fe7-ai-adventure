@@ -81,3 +81,16 @@
   - T5（011_t5）分析：Eli 19HP@(7,8) 在 T5 EP 会被 E7(9,7) 8 + E11(8,9) 10 + E12(7,10) 12 ≈30 伤（即使 Oswin 先 Javelin 杀 E8）；退到 (5,9) 也仍在 E7/E8/E11/E12 的合计 36 伤内 → **T5 的 Eli 无处可逃、必死**。
   - 结论：**必须从更早回合改变站位**（T2/T3/T4），避免 Eli 在 T4-T5 时处在 (7,8) 这种被四面夹击的位置；并尽早用 Oswin(Steel lance/Javelin)、Hector(Iron axe)、Lyn、Kent 清掉贴身的法师与枪兵。
   - 已回载 **ch20_004_t2.sav**（T2 起点，全员存活，金币 9600G）。
+
+## R1302 第20章 T3（Round 26/256）：用 ROM 数据确认职业 mov 与武器射程；T3 清掉 E8/E12/E7，Wil 撤到 (4,7) 存活
+- **新工具/情报（重要）**：单位结构 +4 是指向 ROM 职业数据的指针（可经 read_mem 读 ROM），**职业 mov 在 class+0x12**；玩家：Eli/Hector/Lyn/Wil/Nils=5，Oswin=4，Sain/Kent=7，Merlinus=0；敌方：E1/E12 骑兵 mov7，E10/E11 骑兵 mov7，E2/E14 弓手 mov5 射程2，法师 E3/E7/E8/E13/E15/E16/E17 mov5 射程1-2，E4/E5/E6 mov5，Boss mov6。武器表在 ROM 0x0CA92BE，stride 0x24（物品 id j 在 +0x24*(j+1)）：+14 耐久、+15 威力、+16 命中、+17 重量、+18 暴击、+19 射程（0x11 近战、0x12 1-2、0x22 弓2、0x23 弓2-3）。E10=Steel lance(mt10)，E11 武器 0x18(mt4)，E2 弓 0x2f，E4/E5/E6/E7 斧 0x22/0x28/0x26，Boss 0x21(mt15)+0x2d(Steel bow)。
+- T3（自 ch20_012_t3.sav 起）：**Kent →(9,7) Armorslayer 双击杀 E8**（13×2，Kent 24→21，EXP96）；**Eli →(6,8) Rapier 杀 E12**（12 伤害，无反击，EXP99）；**Lyn →(6,10) Mani Katti 杀 E7**（无反击，28HP）；**Wil →(4,7) 后撤（活下来了，4HP）**；其余等待 → T3 EP：**我方 0 伤害**（敌只移动不攻击：E1→(5,7)、E10→(8,6)、E11→(8,8)、E4→(13,7)、E2→(14,7)；E7 槽位出现新敌 26HP@(23,0)）。
+- ★操作教训：**菜单里在顶项按 Up 会绕到底项（Wait）**——不要用"Up×N 到顶"；用 OCR 的 menu_options 索引 + 实际菜单顺序（如 Hector 在 (7,7) 有 Rescue/Take/Item/Trade/Wait 五项，OCR 会漏掉 Take）。**B 取消后光标回到菜单顶项**。**按 A 在不可达格子上不会有任何反应**（可用来探测可达性）。地形（村庄/建筑）严重限制移动：Wil 到不了 (6,6)/(7,5)/(8,5)；Kent 到不了 (8,5)；Lyn 到不了 (4,9)。
+
+## R1303 第20章 T4（Round 26/256）：Oswin 打残 E10、Eli+Lyn 杀 E1；T4 EP 我方仍 0 伤害；敌 E10/E11 夹住 Wil
+- T4：**Oswin（Javelin）打 E10**（24→11）；**Hector →(7,7) Wait**（无武器，靠 def12 当"最近目标"坦克）；**Wil 原地 Wait（4,7）**；**Kent →(7,8) Wait**（误按成 Wait）；**Eli →(5,8) Rapier 打 E1**（25→13，E1 反击未命中，Eli 升 Lv3 19/20，EXP11）；**Lyn →(6,7) Mani Katti 杀 E1**（Eli 已削到 13，Lyn 一击 22，无反击，Lyn 升 Lv18 28/29，EXP10）；Sain Wait → T4 EP：**我方 0 伤害**；敌：E10(11)→(4,6)、E11(24)→(4,8)（把 Wil 夹在 (4,7)）、E2→(10,7)、E4→(9,7)；新敌占 E1 槽 20HP@(25,8)、E8 槽 20HP@(25,5)、E7 槽 26HP@(22,4)（**敌方空槽会被增援复用**）。
+- ★观察：T2 EP 敌方有攻击（Wil 27→4、Sain 24→19），但 **T3 EP、T4 EP 敌方全部只移动不攻击（我方 0 伤害，即使 E10/E11 已贴身 4HP 的 Wil）**——需要在 T5 再验证（若成立，可大胆前压；若只是巧合，则 T5 要优先处理贴身的 E10/E11）。
+
+## R1304 第20章 T5 起点（Round 26/256 收尾）
+- T5 起点（ch20_013_t5.sav）：Eli Lv3 19/20@(5,8)；Hector 26@(7,7)；Lyn Lv18 28/29@(6,7)；Oswin 39@(7,6)（背 Nils 6/14，Nils 仍有 Ninis's Grace 15 + Elixir×3）；Sain 19@(8,7)（无武器）；Kent 21@(7,8)；Wil 4/27@(4,7)；Merlinus 21@(2,7)；金币 9330G；敌 16。
+- T5 计划：**Lyn 杀 E11(24@4,8)**（Mani Katti 36 伤害；E11 反击约 10）；**Wil →(3,7) Steel bow 打 E10(11@4,6)**（7×2=14，若两下都中即杀；弓不被反击）；**Oswin →(9,6) Steel lance 打 E4(25@9,7)**（23 伤害，E4 反击 0）；**Kent →(9,8) 收 E4**；Eli/Hector/Sain 原地。若敌方仍不攻击则 T5 后局势大好；若恢复攻击，则需优先 E10/E11/E2/E4。
