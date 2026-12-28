@@ -42,3 +42,15 @@
 - **R1296 T2 第4次尝试（Wil 撤退版）→ T3**：T2：Eli→(5,9)；Oswin Rescue Nils；**Wil→(5,10) 撤退（不攻击）**；其余等待 → T2 EP：**Eli 19→5HP**（E9(6,8) Lightning + E1(7,7) Steel sword）；Wil 23/27、Sain 24/24 无伤。T3 敌：E1(7,7)25、E9(6,8)22、E7(7,9)21、E8(9,8)21、E12(10,7)24、E11(14,7)24 等 → **Eli(5HP@5,9) 仍在 E9/E7 射程2内**。
   - ★结论：**第20章开局我方太挤、法师太密，Eli 19HP 无论怎么走都会在 2-3 回合内被打到 1-5HP**；必须优先「一次清掉贴身的 2-3 个法师」或「让 Eli 彻底撤到后排（并有人挡刀）」，否则反复 GAME OVER。
   - 已存 ch20_008_t3.sav（T3，Eli 5HP），回载 ch20_004_t2.sav。
+
+
+## R1297 第20章 T2→T3（Round 21/256）：★Nils 身上有 Elixir×3；Oswin 买 Iron axe 交给 Nils；T3 Wil 杀 E9
+- **重大发现：Nils（OCR 显示为 Ninian）随身带 Elixir ×3（0x6c，3发）**——可用于给 Eli 补血！Nils 物品：Ninis's Grace 15 / Elixir 3 / Iron axe 45。
+- T2 操作：
+  1. Oswin 在 Armory（7,6）：**Item → Thunder → Discard（选 Yes）** 腾出格子 → **买 Iron axe（270G；金币 9600→9330G）**（注意：货架第4项是 Iron axe 270，第5项 Hand axe 300；光标用 Down 逐项确认价格文字）。
+  2. **Nils → Dance（Ninis's Grace）→ 目标 Oswin**：Oswin 刷新（0x42→0x0）。
+  3. **Oswin（再动）→ Trade → 把 Iron axe 交给 Nils**（Nils 现持：Ninis's Grace15 / Elixir3 / Iron axe45）；Oswin Wait。
+  4. 其余等待 → EP：**Eli 19→13（只掉6）**、Wil 27/27 无伤、Nils 6/14。
+- T3：敌 E1 25@(8,9)、E7 21@(9,7)、E8 21@(9,8)、E9 22@(8,8)、E12 24@(10,7)、E11 24@(12,9)…；**Wil Iron bow 双击杀 E9(8,8)**（22→0；Wil 27→23）。
+- 存档：ch20_009_t3b.sav（T3 中盘，Wil 已行动）。
+- 下一步：Nils 把 **Elixir 给 Eli**（相邻 (7,7)/(7,8)）→ Eli 回满；**Iron axe 给 Hector**（Nils 与 Hector (6,7) 相邻）→ Hector 有武器；再清 E1/E7/E8/E12。
