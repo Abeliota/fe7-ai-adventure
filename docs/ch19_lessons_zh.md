@@ -1953,3 +1953,13 @@
 - 最终停在 T26 `ch19_r9_040_t26.sav`：Oswin、Lowen 已亡；Eli 19@6,17；Hector 20@6,14；Wil 18@6,12；Kent 23@6,18；Lyn 4@1,21；Sain 19@2,20；Darin 34@12,2；敌 21。
 - 全部存档链：`ch19_r9_001_t7` … `ch19_r9_040_t26`（详见 `data/saves_index.json`）。
 - 关键未解：Oswin 的 Javelin（5 发）与 Lowen 的 13→10 HP 是瓶颈；Darin 34HP + 3 回血需要「同回合多单位集火」或 Armorslayer/Mani Katti 等特效武器，但一直没能凑齐。
+
+
+## R1277+ r9「整体前进」线（用户新指示：部队不要脱节，整体前进，最后让能破防的人出手）（Round 431+）
+- 从 009_t21（T21）重来，**Oswin 不再独自前出**，全队一起沿 x6 走廊北上：
+  - T21：Wil→6,10；Hector→6,11；Eli→6,14；Kent→6,16；Sain→3,17；Lyn→5,20；Oswin/Lowen 原地 wait → EP → T22。
+  - T22：Wil→6,7；Hector→6,8；Kent→6,15；Lyn→5,18；Eli 6,14 未动；Sain 3,17 → EP → T23。
+  - T23：Eli→6,10；Kent→6,11；Wil→7,7；Hector 6,8 → EP → T24。
+  - T24：**Oswin 9,9→9,8 打 E2（10,7，19HP，20 伤）→ 击杀 E2**（Oswin 37 无损；Javelin 6）→ EP → T25。
+  - T25：**Oswin 9,8→11,7 打 E7（12,6，22HP，13×2）→ 击杀 E7**（Javelin 4）；Eli→6,9；Kent→7,10 → 其余 wait → 存 ch19_r9_041_t25.sav。
+- T25 状态：Oswin 37@11,7；Eli 19@6,9；Hector 20@6,8（选中 0x1）；Kent 23@7,10；Lowen 9@8,9；Wil 8/26@7,7；Lyn 4@5,18；Sain 19@3,17；Darin 34@12,2；敌22（E9 12,7 23；E10 12,5 19；E11 12,4 19；E12 9,1 22；E13 9,3 22；E17 13,3 19；E22 11,3 19；E1 5,2 19；E2 3,0 23；E14 5,1 19；E18 4,0 22；E15 2,1 25；E16 0,3 21；E3 1,2 21；E5 1,9 23；E21 4,5 20…）。
