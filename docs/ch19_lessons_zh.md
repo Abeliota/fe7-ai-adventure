@@ -1912,3 +1912,22 @@
 ## R1274+ r9 重开线 031_t21「Trade Armorslayer」尝试（Round 410）
 - 重载 031_t21 → T21 撤退+推进 → T22：Oswin 10,4 杀 E1（20 伤，87%）→ 想让 Lowen 到 10,5 与 Oswin 相邻做 Trade —— **10,5 是墙（0x1a）**！Lowen 从 9,8（mov6）也到不了 9,4/11,4/10,3 任何一个 Oswin 邻格（BFS：top 只到 12,5/12,6/9,7…）。
 - → 本回合 Trade 做不成；Lowen 停 9,8（已取消选择）。存 ch19_r9_038_t22.sav（T22 中盘：Oswin 23@10,4 已杀 E1；Lowen 13@9,8；Darin 34；敌19）。
+
+
+---
+
+## 第19章 r9「重开线」总结（Round 413）
+
+- 用户授权「从更早的存档重开」后，从 `005_t16`（T16）重打：T16→T21（省下 1 发 Javelin）→ `031_t21`。
+- 从 `031_t21` 试了 6+ 种走法：
+  1. T21 直接打 Darin（MISS，71%）→ 被反 23→17 → T23 阵亡。
+  2. T21 退 12,5 + 全员 Wait → T23 命中 34→29 → T24 阵亡。
+  3. T21 退 + 推进 → T22 杀 E1 → T23 杀 E2 + Darin→29 → T24 杀 E9 → T25 阵亡。
+  4. T21 退 + 推进 → T22 杀 E1 → T23 杀 E2（不攻击 Darin 省 Javelin）→ T24 无 Javelin（EP 反击耗光）。
+  5. `036_t24` → Lowen 杀 E10 后被反 4HP → T25 阵亡。
+  6. T22 想「Lowen 与 Oswin 相邻 Trade Armorslayer」→ 10,5 是墙，到不了邻格。
+- **核心结论**：
+  - Oswin 的 Javelin 只有 5 发（T21 时），**主动攻击 + EP 反击都会消耗**；用完后只剩 Thunder/Armorslayer（他不能用）→ 无 Attack。
+  - Lowen（13–10 HP）在 T24–T25 一被反击就死；Eli 的 Rapier 只有 4 伤。
+  - Darin 34 HP + 每回合 +3 回血，靠单点输出无法突破。
+- 当前停在 T22 中盘 `ch19_r9_038_t22.sav`：Oswin 23@10,4（已杀 E1）；Lowen 13@9,8；Darin 34@12,2；敌19。
