@@ -7,3 +7,8 @@
 - 地图：28 列 × 17 行村庄（房屋/道路/树林）；我方在左侧中部，敌人右侧/上方。
 - 存档：ch20_002_t1.sav（T1 起点）、ch20_001_prep.sav（准备画面）。
 - 待办：熟悉地图与敌兵种（未读敌方武器/职业数据）；先摸清 Boss Oleg 位置与增援；利用 Ninian 的再动（Dance）。
+
+- **R1290 T1 中盘**：发现村庄里 **(7,6) 是 Armory（武器店）**！金币 **10000G**，货架：Iron sword 460｜Iron lance 360｜Javelin 400｜Iron axe 270｜Hand axe 300（等）。→ **Oswin 走到 (7,6) 进店，买了 Javelin(20发) 400G（金币→9600G）**，Oswin 背包：Javelin3/Steel lance5/Thunder35/Pure water2/Javelin20。
+  - ★重要：**Hector 可用斧（Iron axe 270 / Hand axe 300）→ 能给他买武器！Sain 空手 → Iron lance 360。** 后面可让其他单位来 (7,6) 买装备。
+  - 注意：单位索引在 ch20 变了（0 Eli,1 Hector,2 Lyn,3 Oswin,4 Sain,5 Kent,6 Wil,7 Merlinus,8 Ninian(未上场),21 Nils）→ 读内存别再用旧的 ch19 索引。
+  - 存档：ch20_003_t1b.sav（T1 中盘：Oswin 已行动）。
