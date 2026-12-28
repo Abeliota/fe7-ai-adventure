@@ -102,3 +102,20 @@
 - T6 起点（ch20_014_t6.sav）：Eli 19/20@(5,8)；Hector 26@(7,7)；Lyn 28/29@(7,8)；Oswin 39@(7,6)（背 Nils 6）；Sain 19/24@(8,7)；Kent 8/25@(9,8)（中毒）；**Wil 阵亡**；敌 17：E11 24@(3,6)、E4 1@(10,8)、E2 22@(11,8)、E3 21@(10,3)、E1 20@(21,7)、E5 24@(19,5)、E7 26@(19,6)、E8 20@(20,5)、E9 23@(25,1)、E10 23@(25,14)、Boss 42@(24,13)。
 - ★教训：**4HP 的 Wil 站在 (3,7) 会被 E11(4,8) 直接杀掉**——Wil 攻击后无法再移动；应该在 T5 让 Wil 攻击 E11（从 (3,9)? hmm）或先杀 E11 再让 Wil 动；或干脆让 Wil 远离。
 - T6 计划：杀 E11(24@3,6)（Lyn Horseslayer 对骑兵 16×2=32 或 Eli+others）、收 E4(1HP@10,8)、E2(22@11,8)；Kent 中毒 8HP 需后撤/治疗。
+
+## R1306 第20章 T6→T7（Round 30/256）：杀 E2、E4，Oswin 打残 E11 至 10HP，Sain 获 Iron lance，Hector 背 Kent；我方主战力零阵亡（除此前 Wil）
+- 新增可靠操作辅助 `tools/tmp/tctl.py`（后续回合务必复用）：
+  - `select_unit(idx)`：L 键轮询（按 OCR 名字匹配）找到单位 idx → 设内部坐标 CX=该单位内存坐标 → A 选中并用 flag `0x1` 验证。
+  - `try_move(idx,tx,ty)`：从 CX 按固定步长（`g.press(k,3,35,0)` 每次 1 格）移动 → A → 校验单位内存坐标确实到 (tx,ty) 且菜单打开；失败则安全按 B 退回。
+  - **关键坑总结**：① 地图空档按 **B 会打开地图菜单（Unit/Status/Options/End）**，切勿盲按 B；② OCR 会把右下角地形框（如 `['Armory']`）放进 `menu_options`，单元素非 End/Wait 且 screen_type=='map' 时应忽略；③ 阵亡单位 flag=`0x5`（含 bit 1），已行动还有 `0x41/0x42/0x52/0x10`（含 bit `0x40`），判断“当前已选中未行动”只能用 `f==1`（或 f==0x11）；④ 移动菜单选错按 B 会把单位退回原位、光标也弹回单位位置（跨进程不要复用 CX 初值，必须重新 select_unit 由 L 键定 CX）。
+- **武器情报**：**Lyn 不能装备 Horseslayer（游戏提示 You can’t equip this weapon，它是枪/矛系）**；Lyn 的 Mani Katti 已用尽；给 Lyn 装 **Longbow** 后，在距 E11 (3,6) 距离 2 的格子（(5,6)、(4,7)）**均不出现 Attack 选项**（原因未明，疑与装备/射程判定有关，下轮可在其他距离 2-3 格复测或换 Eli/其他人打）。
+- **购物**：在商店菜单按 B 一次取消价格提示会回到 Yes/No 框，再按 B 容易直接退出商店或退到地图菜单；购物后单位 flag 变 `0x41`（已行动，不能再 Trade）。
+- **T6 战果**：
+  - **Kent →(11,7) Steel sword 打 E2(11,8)**：Kent 双击（1x2）12×2=24 ≥ 22，**击杀 E2**；弓手近身不反击，Kent 无伤（仍 8/25，中毒但 EP 后仍 8/25，没毒死）。
+  - **Eliwood →(9,8) Rapier 杀 E4（1HP@10,8）**：E4→0，Eli 无反击损伤，EXP54。
+  - **Oswin（背 Nils）→(5,6) Javelin 打 E11(3,6)**：24→**10HP**，距离 2 不被反击，Oswin 39HP 无损（Oswin 移出后武器店 (7,6) 空出）。
+  - **Sain →(7,6) 进武器店**：买到 **Iron lance（0x14，耐久 45）**，花了 360G（**金币 9600→9240G**）。Sain 装备 Iron lance 可正常作战。
+  - **Hector →(10,7) Rescue Kent**：Hector Aid12 ≥ Kent Con9 → **Hector 成功背起 Kent（Kent 0x21 在 (10,7)，8HP 脱离前线）**。
+- T6 EP：仅 **Merlinus 21→11HP**（E11 残血在 (2,8) 贴身打了 Merlinus），其余我方无人掉血（Kent 在背上也没掉血、毒伤本回合未致死）。
+- **T7 起点（ch20_015_t7.sav）**：我方 Eli 19/20@(9,8)、Hector 26@(10,7)（背 Kent 8/25）、Lyn 28/29@(4,7)、Oswin 39@(5,6)（背 Nils 6/14，Nils 带 Elixir×3）、Sain 19/24@(7,6)（Iron lance）、Merlinus **11/21@(2,7)**；敌 17：**E11 10HP@(2,8)**（贴 Merlinus，**T7 第一优先集火秒掉保护 Merlinus**）、E1 20@(16,7)、E8 20@(17,7)、E5 24@(19,10)、E7 26@(19,11)、Boss 42@(24,13)。
+- T7 思路：用 Eli（Rapier 对骑兵特效）/Lyn/Oswin 迅速杀掉 (2,8) 的 10HP E11 保 Merlinus；Oswin 可 Drop 下 Nils 或把 Nils 的 Elixir 交给 Eli/Sain；Sain 拿 Iron lance 上前与 Eli 一起挡东边从 x=16-19 过来的敌军（E1/E8/E5/E7）。
