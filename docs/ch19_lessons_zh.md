@@ -2022,3 +2022,18 @@
 - 本线走法：T21 Lowen→(4,9)；Oswin→(6,9)；Hector→(4,15)；Wil→(6,16)；Sain→(5,20)；T22 Oswin→(6,12)；Sain→(5,15)；T23 Oswin→(6,15) Trade 取 Sain 的 Steel lance（Sain 空手）；T24 Oswin→(6,11)，Wil→(6,14)，Eli→(6,16)，Kent→(6,18) → EP **Lowen 阵亡(4,9)**（被 E1 Thunder 打）；T25 Oswin→(6,10) 用 Steel lance 杀 E1；EP 反击杀 E2；T26 杀 E2(6,13)；T27→(6,10) 杀 E10；EP 反击杀 E7/E9/E11；T28→(6,12) 杀 E9；T29→(6,10) 杀 E14；EP 反击杀 E12/E13/E18；T30→(6,12) 杀 E13；EP 反击杀 E19(部分)；**T31：Oswin 35@6,12；Steel lance 10；Javelin 7；敌 16**（E19 7,9 23；E23 7,10 22；E17 13,3；E22 11,3；E15 2,1；E16 0,3；E3 1,2；E21 4,5；E5 1,9；E8 20,2；E20 21,1；E4/E6/E24/E25 远处 + Darin 34@12,2）。
 - 教训：Oswin 站 (6,10) 时敌人可经 x7 列（7,10→7,11→7,12→6,12→6,13）绕过他去打后排（Wil 被打到 4HP）；站 (6,12) 时 (7,12) 仍相邻，(6,12) 能堵住 x7 通路。Wil 每回合被磨血，需要尽快结束战斗或后撤。
 - 存档：ch19_r9_048_t31.sav。
+
+
+## R1287+ r9 新线 T31→T45（Round 11/256）：打到 Darin 面前，但**王座 Darin 太硬**（def18/34HP/每回合+3），Oswin 的 Javelin 只能 2 格磨 6 伤且会被 Hand axe 反 6，最终只剩 1HP 被迫后撤
+- 本段过程：T31→T45 依次清掉 E19/E23/E10/E17/E22 等，把 Darin 从 34 磨到 18-21 但始终差一口气。
+- **Darin 数据（实测）**：HP34、def≈18（含王座加成）、每回合回血 +3；武器 Silver lance(1格，对 Oswin 12 伤、对 Kent 23 伤、对 Lyn 25 伤) + Hand axe(1-2格，对 Oswin 6 伤)。**反击 1 格用 Silver lance，2 格用 Hand axe（会随上次使用武器切换）**。
+- **我方对 Darin 伤害**：Oswin Steel lance 9（命中约 49%）、Javelin 6（约 44-59%）；Kent Armorslayer 4（命中 47%，且会被 23 伤反击打死）；Lyn Mani Katti 8×2=16（命中 ~93%，但会被 25 伤反击秒）；Eli Rapier 4（会被秒）。
+  → **能安全出手的只有 Oswin（2格无反击或 1格吃 6 伤）；Lyn 只能做最后一击（Darin HP≤16 时）**。
+- **关键教训**：
+  1. Darin 王座 def 太高，Kent/Eli 的"特效武器"伤害只有 4，完全不够；**只有 Lyn 的 Mani Katti（双击 16）有爆发**。
+  2. Oswin 的 Javelin 每次攻击/反击都耗 1 发（T31 时 5 发，T45 已 4 发）；**Javelin 用光后 Oswin 只剩 Steel lance（1格）**。
+  3. Oswin 在 (12,4)/(12,3) 等距 Darin ≤2 格的位置，EP 必被 Darin 打（6 或 12 伤）；**19HP 只能撑 2-3 个回合**，没有回复手段（Eli 的 Vulnerary 已用掉）。
+  4. 尝试过让 Kent/Lyn/Eli 直接上 → 都会被反击秒杀（Kent 23HP 吃 23 伤正好 0；Eli 19HP 吃 23 伤死；Lyn 4HP 吃 25 伤死）→ 不可行。
+  5. 失败分支：T46 Oswin(1HP) 用 Javelin 打 Darin → 未命中(44%)→ 被反击死（Oswin 阵亡），已回载 049_t44 → 再退到 T45 存 051_t45。
+- **下一步思路**：先用 Oswin 在 2 格把 Darin 磨到 ≤16（每回合 6 伤，但需承受 EP 6 伤），再让 Lyn 最后一击；需要计算好 Oswin 血量（≥7 才能吃一次 6 伤反击）与 Javelin 耐久，或想办法先给 Oswin 补血/补枪（Sain 空手、Eli 有 Rapier）。
+- 存档：ch19_r9_051_t45.sav（T45：Oswin 7@11,2 选中；Darin 28@12,2；Eli 4@11,7；Kent 23@11,4；Lyn 4@12,5）。
