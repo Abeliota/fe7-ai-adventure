@@ -1851,3 +1851,14 @@
   4. Darin 34HP + 每回合 +3 回血；我方单回合最大输出（Oswin 13×2 / Eli 14×2 / Lyn Mani Katti 等）无法同回合凑齐。
 - **当前状态**：T27（`ch19_r9_030_t27.sav`），Oswin/Lowen 已亡；Eli 19@6,14；Kent 23@6,11；Wil 8/27@6,7；Hector 20@7,17；Sain 19@3,17；Lyn 4@5,20；Darin 34@12,2；敌 19。
 - 目标未完成；第19章 r9 线未能通关。
+
+
+## R1267+ r9 重开线：从 005_t16 重打（用户授权，第392+轮之后）
+- 检查：武器**没有全坏**——Eliwood Rapier33、Lyn Mani Katti12、Kent Steel sword23、Wil Steel bow29、Lowen Iron sword27+Halberd18、Sain 22用、Hector Longsword18（剑，Hector 不能用）等都在。Oswin 的 Javelin 在 T16 时 10 发、T21 时 7 发，用完即消失（他只剩 Thunder/Pure water/Armorslayer，均不能用→无 Attack）。
+- 从 **005_t16**（T16 起点）重打：
+  - T16：Lowen 杀 Cameron（E1 6,10 1HP）→ Oswin→7,12 打 E23（7,9 25HP）**MISS**（Javelin 10→9）→ EP → T17：E7 6,9 6HP；E23 5,10 25。
+  - T17：Lowen→6,10 杀 E7（6HP）→ EXP84；Oswin→7,10 Javelin 打 E23 → 19 伤（25→6），Javelin 9→8 → EP → T18。
+  - T18：Lowen→5,10 杀 E23（6HP）→ Lv16 EXP11；Oswin→9,8；其余 wait → EP → T19。
+  - T19：Oswin→12,8；其余 wait → EP：E17/E22 来攻死（Oswin 38→29，Javelin 8→6）→ T20。
+  - T20：Oswin 12,8→12,4 → Javelin 打 Darin：59% → **HIT 34→28**（Javelin 6→5）→ 其余 wait → EP：Darin 反击 29→23 → **T21**：Oswin 23@12,4；Darin 31@12,2；敌18（E1 5,2 19；E2 5,1 19；E7 3,0 22；E9 4,0 21；E14 0,2 26；E15 2,1 25；E16 0,3 21；E3 1,2 21；E5 1,9 23；E21 4,5 20；E4 14,19；E6 14,20；E8 20,2；E20 21,1；E24 16,15；E25 17,16）。
+  - 存 ch19_r9_031_t21.sav。
