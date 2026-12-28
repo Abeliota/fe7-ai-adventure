@@ -33,3 +33,8 @@
 - **T4 起点**：Eli 5@(6,10)（**危险**：E1 13HP@(6,9) 贴身、E7 1HP@(7,10)、E8 21HP@(8,10)）；Oswin 39@(7,6) 背 Nils；Kent 13@(6,8)；Sain 19@(8,7)；Hector 26@(6,7)；Lyn 28@(4,7)；**Wil 阵亡**；敌 17（E2 22@14,7；E4 25@13,7；E10 24@9,7；E11 19@7,8；新 E9 27@23,0；Boss 42@24,13）。
 - ★教训：Wil 在 T2 杀 E9 后必被 E12/E7 打残 → T3 必死；**第20章必须尽早让 Hector/Sain 拿武器（斧/枪）分担输出**，不能只靠 Oswin/Kent/Eli。
 - 存档：ch20_006_t4.sav。
+
+- **R1295 T4：Lyn 杀 E1、Eli 杀 E7，但 T4 EP 被 E8(8,10) Lightning 打死 → GAME OVER**
+  - T4：Lyn(5,9) Mani Katti 双击杀 E1(6,9)（12×2）；Eli(6,10) Rapier 杀 E7(7,10)（1HP）→ T4 EP：**E8(8,10) 用 Lightning 打 Eli(5HP) → 阵亡 → GAME OVER**。
+  - ★教训：T3 让 Eli 从 (5,9) 前压到 (6,10) 打 E7 是致命的（T3 EP 已掉到 5HP；T4 还在 E8 射程 2 内）。**Eli 5HP 时绝不能留在任何法师射程内**；T3 应让 Eli 原地 (5,9) 或更后，用 Lyn/Kent/Oswin 处理 E7/E8/E1。
+  - 已回载 **ch20_004_t2.sav**（T2 起点）。
