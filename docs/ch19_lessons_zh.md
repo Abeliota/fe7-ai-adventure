@@ -1988,3 +1988,9 @@
 - T26：Oswin 打 E10（12,6 19HP）：87% → **MISS**（Javelin 2→1）→ 其余 wait → EP → T27：Oswin 22@11,7；Javelin 1（EP 反击后）；敌18（E13 12,7 10HP…）。
 - T27：**Kent 7,10→12,8 打 E13（12,7 10HP）→ 击杀**（Kent 23→16）；Oswin 无 Javelin（菜单 Item/Wait）→ 全 wait → EP → **T28：Kent 阵亡（12,8）；Oswin 22→16**。
 - T28 状态：Oswin 16@11,7；Eli 19@6,9；Hector 20@6,8；Lyn 4@5,18；Sain 19@3,17；Wil 8/26@7,7；Lowen/Kent 亡；Darin 34@12,2；敌17（E1 13,7 19；E2 11,3 23；E10 12,6 19；E12 12,7 16；E14 12,8 19；E18 11,4 22…）。存 ch19_r9_045_t28.sav。
+
+
+## R1282+ r9 整体前进线 T25→T27（Round 5/256）：T25 Lowen 打 E9 后阵亡；T26 退守 → T27 Wil 阵亡
+- 041_t25 → T25 Lowen 打 E9（23→3，Lowen 7HP）→ EP → T26：Lowen 阵亡（12,8）；Oswin 28@11,7；Javelin 2；敌19。
+- T26：Oswin→10,8（退）；Eli→7,9；Kent→6,9；Hector→6,7；Lyn→5,15；其余 wait → EP → **T27：Oswin 28→23（10,8）；Wil 阵亡（7,7）**；敌18（E1 12,4 19；E2 9,1 23；E10 9,7 19；E12 12,5 22；E13 12,7 22；E14 12,3 19；E18 9,3 22…）。
+- T27 状态：Oswin 23@10,8；Eli 19@7,9（选中 0x1）；Hector 20@6,7；Kent 23@6,9；Lyn 4@5,15；Sain 19@3,17；Lowen/Wil 亡；Darin 34@12,2；敌18。存 ch19_r9_046_t27.sav。
