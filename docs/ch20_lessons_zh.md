@@ -28,3 +28,8 @@
 - **R1293 T2 重打（Eli 撤退版）→ T3 局面**：T2：**Eli→(5,9)**（用 hold=2 短按 Left/Right，逐格走；光标停在 (4,9) 不可走格时用 Right 退回 (5,9)）；**Oswin Rescue Nils**（0x12）；**Wil Iron bow 杀 E9(8,8)**（22→0）；其余等待 → T2 EP：**Eli 未受伤（19/19）**；**Wil 23→4HP**（被 E12 7,8 Steel lance + E7 7,10 Lightning 打）→ T3：Wil 4HP@(7,9) 被 E12(7,8)、E1(8,9)、E7(7,10)、E8(9,8) 包围（E1 mov6、E7/E8 法师 mov5 射程2）→ **Wil 必死**。
   - ★教训：**Wil 在 (7,9) 攻击后无法再移动，会被 E12/E7 打残**；T2 要么先清掉 E7(9,7)（本回合无人能及），要么让 Wil 先退（例如 (5,10) 一带，距 E7/E9 较远）再图。
   - 已存 T3 局面 ch20_005_t3.sav（Wil 4HP，不乐观），并回载 **ch20_004_t2.sav**。
+
+- **R1294 T2→T4（第3次 T2）**：T2 Eli→(5,9)；Oswin Rescue Nils；Wil 杀 E9 → T2 EP Wil 23→4；T3：Oswin Javelin 打 E12（24→8）、Kent→(6,8) 杀 E12（Kent 24→13，升 Lv9）、Eli→(6,10) 打 E7（21→1，Eli 19→11）→ T3 EP：**Wil 阵亡**（4HP 被 E1/E8 围），**Eli 11→5**。
+- **T4 起点**：Eli 5@(6,10)（**危险**：E1 13HP@(6,9) 贴身、E7 1HP@(7,10)、E8 21HP@(8,10)）；Oswin 39@(7,6) 背 Nils；Kent 13@(6,8)；Sain 19@(8,7)；Hector 26@(6,7)；Lyn 28@(4,7)；**Wil 阵亡**；敌 17（E2 22@14,7；E4 25@13,7；E10 24@9,7；E11 19@7,8；新 E9 27@23,0；Boss 42@24,13）。
+- ★教训：Wil 在 T2 杀 E9 后必被 E12/E7 打残 → T3 必死；**第20章必须尽早让 Hector/Sain 拿武器（斧/枪）分担输出**，不能只靠 Oswin/Kent/Eli。
+- 存档：ch20_006_t4.sav。
