@@ -2037,3 +2037,25 @@
   5. 失败分支：T46 Oswin(1HP) 用 Javelin 打 Darin → 未命中(44%)→ 被反击死（Oswin 阵亡），已回载 049_t44 → 再退到 T45 存 051_t45。
 - **下一步思路**：先用 Oswin 在 2 格把 Darin 磨到 ≤16（每回合 6 伤，但需承受 EP 6 伤），再让 Lyn 最后一击；需要计算好 Oswin 血量（≥7 才能吃一次 6 伤反击）与 Javelin 耐久，或想办法先给 Oswin 补血/补枪（Sain 空手、Eli 有 Rapier）。
 - 存档：ch19_r9_051_t45.sav（T45：Oswin 7@11,2 选中；Darin 28@12,2；Eli 4@11,7；Kent 23@11,4；Lyn 4@12,5）。
+
+
+## ★★★ R1288+ 第19章通关！（Round 12/256）★★★
+**Chapter 19 (Dragon's Gate) CLEARED!**
+
+### 通关路线（从 ch19_r9_051_t45.sav 起）
+1. **T45**：Oswin(7HP@11,2) → (11,3)，用 **Javelin 打 Darin（2格，无反击）** → Darin 28→22；EP：Darin 用 Hand axe 反击 Oswin（7→1），Oswin 反击未命中；Darin 回血到 25。
+2. **T46**：**Kent → (12,3)，Armorslayer 打 Darin：8 伤（命中 77%）→ Darin 25→17**；Darin 反击 14 → Kent 23→9。
+3. **T46**：**Lyn → (13,2)，Mani Katti 双击 11×2 = 22 伤（命中 96%）→ Darin 17→0 击杀！**（Lyn 升 Lv17，HP 4/28）
+   - ★关键发现：**Darin 的实际 def 是 15（不是 18）**：Kent 的 Armorslayer 打 **8**、Lyn 的 Mani Katti 双击 **11×2 = 22**（远高于此前估计的 16）。→ **Lyn 只要 Darin ≤22 就能一击必杀（无反击）**。
+4. **T46**：Eli → (12,4) 靠近王座；T47：Kent 让路 → (13,3)；**Eli → (12,2) → Seize → 第19章结局剧情** → Chapter 20: New Resolve 准备画面。
+
+### 复盘要点
+- **Oswin 的 Steel lance/Javelin 伤害只有 9/6**（def 15 而非 18），命中约 49%/44-59%，且会被 Darin 反击 6（Hand axe）或 12（Silver lance）。
+- **Darin 的反击武器随其"上次使用武器"切换**：Silver lance 在首位时 2 格不能反击（Javelin 攻击安全）；Hand axe 在首位时 1/2 格都反击 6 伤。
+- **Kent 的 Armorslayer 打 8 伤、命中 77%，可承受一次 14 伤反击**（23HP→9），是唯一能"反复削血"的非 Oswin 单位。
+- **Lyn 的 Mani Katti 双击 11×2=22 是最终杀手锏**（命中 96%）；她只有 4HP，必须在 Darin ≤22 时作为最后一击。
+- 最终击杀链：Oswin Javelin 磨（28→22）→ Kent Armorslayer（25→17）→ Lyn Mani Katti（17→0）。
+- 本章节前后共 ~450+ 轮（含 r2-r9 多条线）；r9 线（009_t21 起，回撤取 Sain 的 Steel lance）为通关线。
+
+### 通关存档
+- **ch20_001_prep.sav** = Chapter 20 准备画面（Pick units，Defeat Oleg）。
