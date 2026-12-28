@@ -1981,3 +1981,10 @@
 ## R1280+ r9「整体前进」线 T26 重做（Round 3/256）：先做别的移动再让 Lowen 打 E22 → 结果相同（E22 5HP，Lowen 阵亡）
 - 回 041_t25 → T25 wait → T26：Eli→7,9；Kent→6,9；Hector→6,7；Oswin→10,8；Lyn→5,15 → **Lowen 8,9→12,8 打 E22（12,7，19HP）**：预测 14×2 100%（敌反击命中 50%）→ 实打 14（19→5）→ **被 Flux 反击死（9→0）**。结果与上轮相同（RN 未变）。
 - 存 ch19_r9_044_t26.sav。
+
+
+## R1281+ r9 整体前进线 T25→T28（Round 4/256）：T25 Lowen 先打 E9（→3HP，Lowen 7HP）→ T26 Oswin 只剩 2 发 Javelin（打 E10 MISS→1）→ T27 Kent 杀 E13 → T28 Lowen/Kent 阵亡
+- 041_t25（T25 中盘）→ **Lowen 8,9→12,8 打 E9（12,7，23HP）**：预测 5×2 → 实打 20（23→3），被反 9→7 → T25 其余 wait → EP → T26：Oswin 37→28（11,7）；Javelin 2；Lowen 7@12,8；敌19。
+- T26：Oswin 打 E10（12,6 19HP）：87% → **MISS**（Javelin 2→1）→ 其余 wait → EP → T27：Oswin 22@11,7；Javelin 1（EP 反击后）；敌18（E13 12,7 10HP…）。
+- T27：**Kent 7,10→12,8 打 E13（12,7 10HP）→ 击杀**（Kent 23→16）；Oswin 无 Javelin（菜单 Item/Wait）→ 全 wait → EP → **T28：Kent 阵亡（12,8）；Oswin 22→16**。
+- T28 状态：Oswin 16@11,7；Eli 19@6,9；Hector 20@6,8；Lyn 4@5,18；Sain 19@3,17；Wil 8/26@7,7；Lowen/Kent 亡；Darin 34@12,2；敌17（E1 13,7 19；E2 11,3 23；E10 12,6 19；E12 12,7 16；E14 12,8 19；E18 11,4 22…）。存 ch19_r9_045_t28.sav。
