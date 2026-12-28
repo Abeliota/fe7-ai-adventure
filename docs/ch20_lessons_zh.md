@@ -168,3 +168,16 @@
 - **T10 安全性计算**：对 Hector（def12，5HP）逐个候选格算"能造成正伤害的敌人"：最安全的可达格也只有 E2(3)+E5(3)+E10(1) 共 7 伤（>5HP）；没有任何可达格能让他完全不受伤 → 必须靠击杀/吸收来保他。E5(24HP) 的 Hand axe 对 Hector 3 伤、E2(Steel bow) 3 伤、E10(Poison lance)1 伤（E9/E4 对 Hector 0 伤）。
 - **当前基**：**ch20_023_t10.sav**（T10 起点）。参考：021_t9c（T9 中盘）、022_t9d（救完 Eli 后，需按 A 选 Wait 才能继续）、019_t9（T9 起点）。
 - **下轮思路**：T10 需要更优解 —— 例如先**在 T10 用 Sain Trade 把 Iron sword 交给 Lyn**（让她以后能打，但耗 Sain 行动）、或**用 Nils 的 Elixir/Ninis's Grace**（需 Oswin Drop Nils）；或评估是否让 Eli 在 T9 前就被背着等别的打法；核心矛盾：Oswin 一击 23 打不死 24HP 的 E5，Hector 5HP 却同时受 E2/E5/E10 骚扰。
+
+
+## R1310 第20章 T10 再探（Round 33/256）：发现 Hector res=0；T9 换 Hector 站位得 024/025 两个 T10 分支
+- **数值修正（重要）**：**Hector 的 res 是 0**（不是 4），def 12。所以魔法（E3 Shine 9 伤、E16/E17 7 伤、E15 7 伤等）打 Hector 是接近满额伤害；之前用 res4 估算的都作废。用修正后的数据重算"可达格子的敌人伤害总和"（上界，不等于实际被集火；AI 会挑目标）。
+- **T10（从 023_t10 = 上一轮 T10 起点）尝试 3**：**Oswin→(8,7) Steel lance 杀 E2**（22 伤害 ≥20，命中；Oswin 39 无伤）→ **Sain→(6,8) 用 Iron lance 打 E10**（预测 12 伤/76% 命中；E10 反击 5/55%）命中：**E10 23→11**、Sain 19→14 → Lyn→(2,10)、Hector Wait → T10 EP：**Hector 阵亡（5→0）→ GAME OVER**（E5 还活着：Hand axe 3 伤，而且被追击；E2 已死也没救回来）。→ 说明 T10 必须**先杀 E5**。
+- **从 T9（022_t9d，Wait 解锁后 Hector 未动）换 Hector 站位**：
+  - **分支 A：Hector→(4,7)**（按 T9 的敌人算"伤害总和"最低 1）→ T9 EP：**Hector 8→6、但 Sain 19→4**（E10 被打到 11HP——它去打了 Sain 被 Iron sword 反击）→ **ch20_024_t10b.sav**：Eli14被背@8,9、Hector6@4,7、Lyn28@5,9、Oswin39@6,7、Sain4/25@8,9；敌：E9 23@4,6、E10 11@9,9、E5 24@9,8、E2 20@9,7、E4 24@10,7…（Sain 4HP 背着 Eli 极危险）。
+  - **分支 B：Hector→(5,6)** → T9 EP：**Hector 8→6、Sain 19→11** → **ch20_025_t10c.sav**：Hector6@5,6、Sain11/24@8,9（背 Eli14）、Lyn28@5,9、Oswin39@6,7；敌：E9 23@5,5、E10 23@6,6（都贴着 Hector）、E5 24@9,8、E2 20@9,7、E4 24@10,7、E3 21@10,3…
+  - 计算：025 中 Hector 最佳可达格伤害总和仍是 8（E10 1 + E17 7）；024 中是 7（E17 7）；023 中是 10（E2 3+E4 3+E5 3+E10 1）。→ **T10 若不能杀死攻击者，Hector 怎么走都危险**。
+  - **Sain 的退路**：在 023/025 里 Sain(mov7) 都能走到 **(7,15) 或 (8,16)**（计算"伤害总和 0"的完全安全格）——可以背 Eli14 躲进去！但 T10 若 Sain 去躲，则只剩 Oswin 一人出手（杀不掉 E5 24HP）。
+  - 这些"伤害总和"都是上界；实际 AI 只打一部分目标（例：023 线1 中 Hector 只吃 4 伤）。
+- **当前基**：已回载 **ch20_023_t10.sav**（T10 起点，Hector5/Sain19）。备选：**024_t10b**、**025_t10c**（Hector6 的两个 T9 变体）。
+- **下轮方向**：T10（023）必须杀 E5（否则被 Hand axe 追击致死）；可用组合：Oswin Steel lance 23+ Sain 补刀；或先让 Sain 走到 (7,15) 躲、但这回合就没人补刀 E5 → 不行。可能需要从更早（T8/T9 或更前）根本性重排，或先让 Nils 落地用 Elixir/Ninis's Grace；也可考虑把 Lyn 的武器问题（在 021/T9 让 Sain Trade Iron sword 给她、并确认能否真的攻击）作为突破口。

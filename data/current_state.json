@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-29T06:41:23+08:00",
-  "observed_at": "2026-12-29T06:41:23+08:00",
+  "updated_at": "2026-12-29T06:52:19+08:00",
+  "observed_at": "2026-12-29T06:52:19+08:00",
   "mode": "playing",
-  "status_label": "第20章 T10（T9 已过：Eli 14/20 由 Sain 背、Hector 5/26 背 Kent）：Oswin39@6,7背Nils6；Sain19/24@8,9；Lyn28/29@5,9（无武器）；Hector5/26@5,7；E1/E8已死；E5 24@7,7、E9 23@5,6、E10 23@5,8、E2 20@9,7、E4 24@10,7、E3 21@10,3；敌16（新 E1 22@22,7、E8 23@22,6 增援）；Merlinus阵亡；金币8780G",
+  "status_label": "第20章 T10（回载）：Eli14/20被Sain背@8,9；Hector5/26@5,7背Kent；Lyn28/29@5,9无武器；Oswin39@6,7背Nils；Sain19/24@8,9；E5 24@7,7、E9 23@5,6、E10 23@5,8、E2 20@9,7、E4 24@10,7、E3 21@10,3；敌16；Merlinus阵亡；金币8780G；备选分支存档：024_t10b（Hector6/Sain4）、025_t10c（Hector6/Sain11）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
