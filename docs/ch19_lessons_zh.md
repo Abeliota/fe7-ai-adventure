@@ -1880,3 +1880,12 @@
 - T23：Oswin 12,5→12,4 → Javelin 打 Darin：**HIT 34→29**；反击 HIT → Oswin 12→6（Javelin 3→2）→ 其余 wait → EP → **T24：Oswin 阵亡（12,4）**；Darin 32。
 - T24 状态：Eli 19@6,18；Hector 20@5,17；Lowen 13@5,10；Wil 18@6,17；Kent 23@6,19；Sain 19@2,20；Lyn 4@1,21；Oswin 亡；Darin 32@12,2；敌21（E7 11,3 22；E9 12,4 21；E10 10,2 19；E11 9,2 20；E12 0,2 19；E13 0,1 20；E14 0,2 26；E15 2,1 25；E16 0,3 21；E3 1,2 21；E5 1,9 23；E21 4,5 20…）。
 - 存 ch19_r9_033_t24.sav。
+
+
+## R1270+ r9 重开线 031_t21「撤退+推进」变体（Round 397）：T22 杀 E1，T23 杀 E2、Darin 34→29，T24 杀 E9 → T25 Oswin 阵亡
+- 重载 031_t21 → T21：Oswin→12,5（退）；Lowen→9,8；Wil→6,12；Hector→6,14；Eli→6,17；Kent→6,18 → EP → T22（Oswin 23@12,5；Darin 34；敌20）。
+- T22：**Oswin 10,4 → 打 E1（10,2，19HP，20伤，87%）→ 击杀 E1**；Lowen→12,5；其余 wait → EP → T23。
+- T23：**Lowen 12,4 → 杀 E2（11,4，19HP，14×2）**；**Oswin 11,3 → 打 Darin：HIT 34→29**，被反击 23→17（Javelin 3）→ 其余 wait → EP → T24：Oswin 11@11,3；Lowen 13@12,4；Darin 32；E9 10,3 8HP。
+- T24：**Lowen 10,4 → 杀 E9（8HP）**；Oswin 11,3 → **菜单无 Attack（Javelin 用尽：T23 EP 反击后 3→0）** → wait → EP → **T25：Oswin 阵亡（11,3）**；Lowen 13→10（10,4）；Darin 34。
+- T25 状态：Lowen 10@10,4；Eli 19@6,17；Hector 20@6,14；Wil 18@6,12；Kent 23@6,18；Lyn 4@1,21；Sain 19@2,20；Oswin 亡；Darin 34@12,2；敌21（E10 10,3 19；E11 10,2 20；E12 9,3 22；E1 9,1 22；E2 5,2 20；E7 5,1 19；E9 3,0 21；E13 4,0 21；E14 0,2 26；E15 2,1 25；E16 0,3 21；E3 1,2 21；E5 1,9 23；E21 4,5 20…）。
+- 存 ch19_r9_034_t25.sav。
