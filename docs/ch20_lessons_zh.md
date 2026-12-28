@@ -12,3 +12,8 @@
   - ★重要：**Hector 可用斧（Iron axe 270 / Hand axe 300）→ 能给他买武器！Sain 空手 → Iron lance 360。** 后面可让其他单位来 (7,6) 买装备。
   - 注意：单位索引在 ch20 变了（0 Eli,1 Hector,2 Lyn,3 Oswin,4 Sain,5 Kent,6 Wil,7 Merlinus,8 Ninian(未上场),21 Nils）→ 读内存别再用旧的 ch19 索引。
   - 存档：ch20_003_t1b.sav（T1 中盘：Oswin 已行动）。
+
+- **R1291 T1→T2**：**Nils 的再动是 "Dance"**（用 Ninian 的 Ninis's Grace 15 发）→ T1 Nils→(7,7) Dance Oswin（Oswin 刷新可再动）；T1 其余等待 → EP：敌推进（E7 9,7 21HP；E9 8,8 22HP；E1 12,7；E8 13,9；E12 13,7），**Nils 被法师打 14→6HP**。
+- **★操作教训**：本作光标移动键（桥的 hold=3 帧）会一次走 2 格！(Oswin 从 (5,6) 按 Right×1 → 实际到 (7,6))。→ 移动时按 1 次方向键就够 2 格；且 **(8,6)/(9,6) 等村庄地块不可走**（蓝色移动范围不含），Oswin 从 (7,6) 往右走不通，要绕。
+- **T2 起点**：Nils 6/14@(7,7)；Oswin 39@(7,6)；Eli 19@(7,8)；Hector 26@(6,7)；Lyn 28@(4,7)；Sain 24@(8,7)（空手）；Kent 24@(5,8)；Wil 27@(7,9)；Merlinus 21@(2,7)。敌 E7(9,7)、E9(8,8) 已贴身。
+- 存档：ch20_004_t2.sav。
