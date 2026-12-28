@@ -54,3 +54,12 @@
 - T3：敌 E1 25@(8,9)、E7 21@(9,7)、E8 21@(9,8)、E9 22@(8,8)、E12 24@(10,7)、E11 24@(12,9)…；**Wil Iron bow 双击杀 E9(8,8)**（22→0；Wil 27→23）。
 - 存档：ch20_009_t3b.sav（T3 中盘，Wil 已行动）。
 - 下一步：Nils 把 **Elixir 给 Eli**（相邻 (7,7)/(7,8)）→ Eli 回满；**Iron axe 给 Hector**（Nils 与 Hector (6,7) 相邻）→ Hector 有武器；再清 E1/E7/E8/E12。
+
+
+## R1298 第20章 T3→T4（Round 22/256）：Nils 把 Elixir 交给 Eli、Eli 用 Elixir 回满（13→19）；T3 EP 后 Eli 3HP
+- **Trade 选目标要用方向键**：Nils 的 Trade → 伙伴界面（默认 Oswin）→ 按 **Down×2 选到 Eliwood**（OCR 显示 "Eiwood | Rapier 33 | Mine 1"）→ A → 交易界面（Ninian | Eliwood）。
+- T3：Nils → Trade → 给 Eli **Elixir**（Eli 物品：Rapier33 / Mine1 / **Elixir 3**）；**Eli 用 Elixir：13→19HP 回满**（Elixir 3→2）。Nils 剩：Ninis's Grace 15 / Iron axe 45。
+- T3 其余等待 → EP：**Eli 19→3HP**（E1 Steel sword + E7 Shine）、**Sain 24→13**、**Wil 23→13**；Nils 6/14 未受伤。
+- **T4 起点**：Eli 3@(7,8)；Sain 13@(8,7)；Wil 13@(7,9)；Oswin 39@(7,6)；Hector 26@(6,7)；Lyn 28@(4,7)；Kent 24@(5,8)；Nils 6@(7,7)；Merlinus 21@(2,7)；金币 9330G；敌 17。
+- 存档：ch20_010_t4.sav。
+- **推送问题已解决**：git 直连 github.com 会 reset/超时（ping 也不通），但本机有代理 **127.0.0.1:7890**（IE 代理设置）→ `git config http.proxy http://127.0.0.1:7890` + `git config https.proxy ...` 后 push 成功（95f1911d..75dd9be0）。以后直接 `git push origin main` 即可。
