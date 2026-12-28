@@ -1862,3 +1862,12 @@
   - T19：Oswin→12,8；其余 wait → EP：E17/E22 来攻死（Oswin 38→29，Javelin 8→6）→ T20。
   - T20：Oswin 12,8→12,4 → Javelin 打 Darin：59% → **HIT 34→28**（Javelin 6→5）→ 其余 wait → EP：Darin 反击 29→23 → **T21**：Oswin 23@12,4；Darin 31@12,2；敌18（E1 5,2 19；E2 5,1 19；E7 3,0 22；E9 4,0 21；E14 0,2 26；E15 2,1 25；E16 0,3 21；E3 1,2 21；E5 1,9 23；E21 4,5 20；E4 14,19；E6 14,20；E8 20,2；E20 21,1；E24 16,15；E25 17,16）。
   - 存 ch19_r9_031_t21.sav。
+
+
+## R1268+ r9 重开线 T21→T25（第393+轮）：T21 攻击 MISS；T23 杀 E2；T24 杀 E9；但 T24 EP Lowen+Wil 阵亡
+- T21：Oswin Javelin 打 Darin → **MISS**；被反击 23→17 → EP 17→11 → T22（Darin 34）。
+- T22：Oswin 再打 → **MISS**；被反击 11→5。其余：Lowen→12,5；Eli→6,15；Hector→6,13；Wil→8,9；Kent→6,16 → EP → T23：Oswin 阵亡（12,4）；Darin 29（被 Oswin 反击打掉 5）。
+- T23：Lowen→12,4 → **杀 E2（11,4 Thunder 19HP，14×2）**；Wil→11,8；Hector→6,10；Eli→6,14；Kent→5,15 → EP → T24：Lowen 13→1（12,4）；Darin 32；E9 11,4 9HP。
+- T24：Wil→12,5 → 打 E9（4×2 → 9→1）；Lowen 原地打 E9 → **杀 E9**（Lowen EXP69）→ 其余 wait → EP → **T25：Lowen 阵亡（12,4）、Wil 阵亡（12,5）**；Darin 34；敌21（E1 12,4 19；E7 11,4 22；E11 12,3 19；E12 9,1 23；E13 9,3 22；E2 5,2 19；E9 3,0 21；E10 4,0 21；E14 5,1 19…）。
+- T25 状态：Eli 19@6,14；Hector 20@6,10；Kent 23@5,15；Lyn 4@1,21；Sain 19@2,20；Oswin/Lowen/Wil 已亡。存 ch19_r9_032_t25.sav。
+- ★教训：T22 两发 Javelin 全 MISS（71%/59%）+ 挨 6 伤两回合，Oswin 5HP 送掉；Lowen 1HP 站 12,4 被围死；Wil 12,5 也被围死。→ 回 031_t21 或更早再试。
