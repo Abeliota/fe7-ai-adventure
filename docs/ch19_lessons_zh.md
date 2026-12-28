@@ -1994,3 +1994,8 @@
 - 041_t25 → T25 Lowen 打 E9（23→3，Lowen 7HP）→ EP → T26：Lowen 阵亡（12,8）；Oswin 28@11,7；Javelin 2；敌19。
 - T26：Oswin→10,8（退）；Eli→7,9；Kent→6,9；Hector→6,7；Lyn→5,15；其余 wait → EP → **T27：Oswin 28→23（10,8）；Wil 阵亡（7,7）**；敌18（E1 12,4 19；E2 9,1 23；E10 9,7 19；E12 12,5 22；E13 12,7 22；E14 12,3 19；E18 9,3 22…）。
 - T27 状态：Oswin 23@10,8；Eli 19@7,9（选中 0x1）；Hector 20@6,7；Kent 23@6,9；Lyn 4@5,15；Sain 19@3,17；Lowen/Wil 亡；Darin 34@12,2；敌18。存 ch19_r9_046_t27.sav。
+
+
+## R1283+ r9 整体前进线 T27→T28（Round 6/256）：Eli 打 E10（19→10，Eli 19→8）、Oswin 用最后一发 Javelin 杀 E10 → T27 EP Eli 阵亡 → GAME OVER
+- 046_t27（T27 起点）：Eli→9,8 打 E10（9,7，19HP）：预测 11 伤 → 实打 9（19→10），被反 19→8；Oswin 10,8 打 E10（10HP，Javelin 最后一发）→ 击杀（Javelin 0）→ 其余 wait → EP → **T28：Eli 阵亡（9,8）→ GAME OVER**（T28 读数：Eli 0/19、Lowen/Wil 已亡）。
+- 回载 ch19_r9_041_t25.sav（T25 中盘）。
