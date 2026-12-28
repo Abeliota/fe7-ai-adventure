@@ -63,3 +63,11 @@
 - **T4 起点**：Eli 3@(7,8)；Sain 13@(8,7)；Wil 13@(7,9)；Oswin 39@(7,6)；Hector 26@(6,7)；Lyn 28@(4,7)；Kent 24@(5,8)；Nils 6@(7,7)；Merlinus 21@(2,7)；金币 9330G；敌 17。
 - 存档：ch20_010_t4.sav。
 - **推送问题已解决**：git 直连 github.com 会 reset/超时（ping 也不通），但本机有代理 **127.0.0.1:7890**（IE 代理设置）→ `git config http.proxy http://127.0.0.1:7890` + `git config https.proxy ...` 后 push 成功（95f1911d..75dd9be0）。以后直接 `git push origin main` 即可。
+
+
+## R1299 第20章 T4→T5（Round 23/256）：Wil 杀 E1、Oswin 杀 E10、Eli 用 Elixir 回满、Hector 拿到 Iron axe；T4 EP Wil 阵亡
+- T4 操作：**Wil Iron bow 杀 E1(8,8)**（13→0）；**Nils → Trade → Left 选 Hector → 给 Iron axe**（Hector：Longsword18 / **Iron axe45** ✓）；**Eli 用 Elixir（3→19 回满，剩 2）**；**Oswin Steel lance 杀 E10(8,6)**（24→0，Oswin 无伤）；其余等待。
+- T4 EP：**Wil 阵亡**（13HP 被 E11(8,9)+E12(7,10) 夹击）；**Nils 6→1HP**（E7 Shine）；Eli 19/19 未受伤。
+- **T5 起点**：Eli 19/19@(7,8)（选中 0x1）；Hector 26@(6,7)（Iron axe 45）；Oswin 39@(7,6)；Sain 13@(8,7)；Kent 24@(5,8)；Lyn 28@(4,7)；Merlinus 21@(2,7)；**Nils 1/14@(7,7)**；**Wil 阵亡**；敌 18（**E1 21@(25,8)、E10 20@(25,5) 似为新出现/增援**；E7 21@(9,7)；E8 21@(8,8)；E11 24@(8,9)；E12 24@(7,10)；E2 22@(11,7)；E4 25@(10,7)；Boss 42@(24,13)）。
+- 存档：ch20_011_t5.sav。
+- ★教训：Wil 13HP 在 (7,9) 攻击后必被 E11+E12 夹死；**应先让 Wil 撤离再打**，或先清 E11/E12。Hector 已拿到 Iron axe，下回合可参与输出。
