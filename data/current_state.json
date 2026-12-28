@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-29T02:28:12+08:00",
-  "observed_at": "2026-12-29T02:28:12+08:00",
+  "updated_at": "2026-12-29T02:36:41+08:00",
+  "observed_at": "2026-12-29T02:36:41+08:00",
   "mode": "playing",
-  "status_label": "第20章 T2（回载，全员存活）：Nils6@7,7；Oswin39@7,6；Eli19@7,8；Hector26@6,7；Lyn28@4,7；Sain24@8,7；Kent24@5,8；Wil27@7,9；Merlinus21@2,7；敌18（E7 21@9,7；E9 22@8,8贴身）",
+  "status_label": "第20章 T2（回载，全员存活）：Nils6@7,7；Oswin39@7,6；Eli19@7,8；Hector26@6,7；Lyn28@4,7；Sain24@8,7；Kent24@5,8；Wil27@7,9；Merlinus21@2,7；敌18",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",
