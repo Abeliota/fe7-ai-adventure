@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-29T07:50:45+08:00",
-  "observed_at": "2026-12-29T07:50:45+08:00",
+  "updated_at": "2026-12-29T08:21:23+08:00",
+  "observed_at": "2026-12-29T08:21:23+08:00",
   "mode": "playing",
-  "status_label": "第20章 T11（新线，Nils/Sain/Merlinus阵亡）：Eli19/20@7,10；Hector17/26@4,7背Kent8；Lyn28/29@7,7；Oswin36/39@9,8；敌13：E5 24@8,8、E7 4@10,8、E9 11@6,7、E3 21@10,3、E1 22@22,7、E8 21@22,6、E13 21@20,3、E14 22@24,1、E15 21@21,6、E16 21@3,0、E17 20@0,12、E6 25@24,11、Boss 42@24,13；金币8780G",
+  "status_label": "第20章 T11（回载，Nils/Sain/Merlinus阵亡）：Eli19/20@7,10（Lv3）；Hector17/26@4,7背Kent8；Lyn28/29@7,7；Oswin36/39@9,8（Steel lance仅1发/Javelin19）；敌13：E5 24@8,8、E7 4@10,8、E9 11@6,7、E3 21@10,3、E1 22@22,7、E8 21@22,6、E13 21@20,3、E14 22@24,1、E15 21@21,6、E16 21@3,0、E17 20@0,12、E6 25@24,11、Boss 42@24,13",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch15_02_t1_player.sav",
   "chapter_id": "ch19",

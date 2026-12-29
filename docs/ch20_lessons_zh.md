@@ -223,3 +223,17 @@
 - **T11 可打**：E7(4HP) 紧贴 Oswin 的 (9,8)（Steel lance 可秒）；E9(11HP) 可让 Oswin→(6,8) Steel lance（18 伤害）秒；E5(24HP) 紧贴 Oswin，Steel lance 23 差 1 点（可先用 Eli Rapier 打 10 再收）；E3 远程魔法。
   注意 Eli 的位置 (7,10) 被 E5/E7/E9 威胁（E7 4HP 也能打 9 伤），要优先处理。
 - **当前基**：**ch20_032_t11b.sav**（T11 起点，敌 13，两个领主 19/17 HP）。参考：030_t10e（T10 起点）、028_t9e、029_t9f。
+
+
+## R1314 第20章 T11→T16（Round 37/256）：连杀 E5/E7/E9/E1/E4，但 **Eli 中了毒** 每回合掉血，T15 EP 被 E2(1HP) 一箭射死 → GAME OVER
+- **T11（从 032_t11b）**：
+  - **Oswin→(8,7)，Steel lance 打 E5(8,8)**：预测 23 伤/75% 命中（E5 反击 0 伤/56%）→ 命中，**E5 阵亡**（显示 hp0，可能暴击或伤害足够），Oswin 36 无伤。
+  - **Eli→(9,8)，Rapier 打 E7(10,8)**（4HP）：预测 10 伤、命中 100% → **E7 阵亡**，Eli 19 无伤。
+  - Hector、Lyn 待命 → T11 EP：**Eli 19→8**（被打掉 11，并升 Lv4 EXP14）；Oswin 36→34；Hector 17、Lyn 28 无伤。
+- **T12**：**Oswin 用最后一发 Steel lance（18 伤/90%）杀 E9(8HP)** → **E9 阵亡，Steel lance 用完（此后只剩 Javelin 19）**；Eli→(5,8) 撤；EP：Eli 8→6、Oswin 34→32。
+- **T13**：Oswin 想去 (9,4)/(9,5)/(8,4)/(8,3)/(9,3) 打 E3——**全部“stayed”（北面大房子挡路，走不上去）**；全员原地待命 → EP：Eli 6→4、Oswin 32→31。
+- **T14**：**Oswin（在 (8,7)）Javelin 打 E1(10,7)**（目标选择→E1；22 伤害/95% 命中，E1 22HP）→ **E1 阵亡**，Oswin 31 无伤；**Lyn→(7,10)**（该格 0 威胁）；Eli/Hector 待命 → T14 EP：**E8 阵亡、E2 20→1HP、E4 23→5HP**（都在打 Oswin 后被 Javelin 反击）；**Eli 4→1HP**。
+- **T15**：**Oswin Javelin 杀 E4(5HP)**（目标 E4 Steel sword，18 伤/100%）→ E4 阵亡；其余待命 → T15 EP：**E2（1HP）移动到 (6,9) 后一箭射死 Eli（1HP）→ GAME OVER**（Eli HP0/20@(5,8)）。
+- **★★中毒（Poison）发现**：Eli 自 T11 EP 起 HP 每回合持续掉（19→8→6→4→1→0），**T11 EP 被 E9（武器 0x18 = Poison lance）击中后中毒**；此后每回合开头掉 2~3HP（与治疗无关），队伍**没有解毒药/回复手段（Nils 死了，Elixir 随他消失）**。→ **Eli/Hector 这类领主绝不能挨 Poison lance（E9/E10/E11 的 0x18 武器）的刀；否则即使没被当场打死也会慢性死亡**。
+- **回载**：**ch20_032_t11b.sav**（T11 起点；Eli 19 未中毒）。本轮新存档：033_t13、034_t15（都通向上面这条死路，留作参考）。
+- **下轮想法**：T11 先**杀 E9（11HP，Oswin→(6,8) Steel lance 18 伤）**，让 E7（4HP）留给 Eli 或用别的办法——避免 Eli 被 E9 的毒枪打中。可考虑：Oswin 杀 E9 → E5 24HP 暂留（E5 Hand axe 对 Eli 10 伤，Eli 19 能扛 1 下）→ Eli 待在某些位置/或杀 E7；需重新计算 T11 EP。
