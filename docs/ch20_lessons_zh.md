@@ -329,3 +329,24 @@
 - 随后 Eli/Hector/Lyn 待命 → **T16 EP：E4 从 (5,10) 移到 (5,12)，打 Eli（10 伤）→ Eli 9→0 阵亡 → GAME OVER**（Hector 2HP 也同时在 E4 的射程内——AI 按“能击杀”挑目标，选了 Eli）。
 - **结论**：T13→T16 这条线在 T16 无法同时保住 Eli(9HP) 与 Hector(2HP)：两者都在 E4(5,10) 的 reach8 内，且用 mov5 走不到任何安全格（此前算过：Eli 的 (0,14) 走不到）。
 - **回载**：`ch20_036_t13c.sav`（T13 起点）。
+
+## R1323 第20章 T12→T26（Round 46/256）：从 032_t11b 重打的新线一路清到敌剩5！Eli/Hector/Lyn 都活着
+- 回载 **032_t11b.sav**（T11 起点），按上一轮结果从 T12 继续：
+  - **T12**：Oswin Javelin 杀 E7（4HP，68%命中这次中了）；Eli→(9,13)、Hector/Lyn 待命 → T12 EP：E17 打 Eli（7伤，Eli 14→9），E5 移到 (5,6) → T13。
+  - **T13**：Oswin→(5,7) 用 **Steel lance** 打 E5（23伤/75%命中）→ E5 1HP；**Eli→(8,13) Rapier 杀 E17**（12×2、100%）→ 敌12 → T14：Eli 4、Hector 11、Lyn 28、Oswin 30。
+  - **T14**：Oswin 原地（5,7）**Javelin 收掉 E5（1HP）**；Lyn→(2,7)；Eli/Hector 待命 → T15：Oswin 28、敌10。
+  - **T15**：Oswin→(6,7) Javelin 杀 E8（13×2、95%；Oswin 26）；Eli→(3,13)；Hector→(0,7)；Lyn→(3,7) → EP：E2 移到 (5,7) 打 Lyn（28→17），E4 移到 (4,7) 打 Oswin（26→24）→ T16。
+  - **T16**：Oswin Javelin 打 E4（17伤/100%，射程2不吃反击）→ E4 6HP；Eli→(0,12)（0伤安全格）；Hector 待命 → EP：E2 打 Lyn（17→6），E4 打 Oswin（24→21）→ T17。
+  - **T17**：**Oswin Javelin 杀 E4**（6HP，17伤/100%）→ 敌8；Eli/Hector/Lyn 待命 → EP：E2 打 Oswin（21→20）→ T18。
+  - **T18**：Oswin Javelin 打 E2（18伤/85%）→ E2 1HP；之后 EP 里 E2 攻击 Oswin 被反击 → **E2 阵亡**，敌7 → T19（Oswin 20、Lyn 6）。
+  - **T19**：Oswin（6,7）原地 Javelin 打 E2（此时 E2 还在）……实际上 E2 已在 T18 EP 死。T19 存档 042_t19 显示 Oswin 在 (3,7) 背着 Lyn —— 见下。
+  - **T18 补救关键**：第一次从 T17 重打时 Lyn 在 (3,7) 被 E2 打死 GAME OVER → 回载 041_t17 重来：**Oswin→(3,7) 用 Rescue 背起 Lyn**（菜单 Rescue→选 Lyn→A），Lyn 被背在身上安全。
+  - **T20**：Oswin（背着 Lyn）→(3,6) **Visit 村庄** → 得到 **Restore staff（10次）**；注意 Visit 后 Oswin 仍可行动（菜单又出现），要再选 Wait 才结束回合。
+  - **T21**：Oswin→(2,7) 用 Drop 把 Lyn 放到 (3,7)；T22：Lyn→(1,7) 让路、Oswin→(6,7)；T23：Oswin→(10,7)；T24：Oswin→(13,6) → EP：E3（10,3）主动打 Oswin（2伤，18）被 Javelin 反击杀；T25：Oswin→(16,7) → EP：E15（21,6）打 Oswin 被反击杀。
+  - **T26 起点（已存 043_t26）**：Eli4/20@(0,12)、Hector11/26@(0,7)背Kent、Lyn6/29@(1,7)、Oswin18/39@(16,7)，Javelin 7次；**敌5**：E13 21@(20,3)魔法、E14 22@(24,1)弓、E6 25@(24,11)斧、E16 21@(3,0)魔法、Boss 42@(24,13)（0x21 mt15射程1 + 钢弓射程2；对 Oswin：钢弓9伤/近战15伤）；金币8780G。
+- **教训/发现**：
+  - 我方三名领主（Eliwood/Hector/Lyn）任一阵亡 → **GAME OVER**（Lyn 6HP 被打死时确认）。
+  - 本关北侧/西侧被山挡住：Oswin 从 (3,6) 只能沿第7行向东；从 (10,7) 只能往东/南；到 (13,6) 后可北上到 (13,2)/(14,3) 等。
+  - **魔法师型敌人（E3/E15 等）会原地等到 Oswin 进入其射程（2格）才主动攻击**，被 Oswin 的 Javelin 反击直接反杀（E3、E15 都是这样死的）。
+  - 村庄 Visit 不消耗行动（可再行动）；Rescue 后 Oswin 仍可攻击（但命中下降：Javelin 对 E2 85%→67%）。
+  - 无回复道具（Eli 的 0x79=Mine 地雷；Lyn 的是 Red Gem/Horseslayer/Longbow/Orion's Bolt/Torch）；Oswin 的 0x4f=Restore 杖（用不了）。Boss 42HP 且会用钢弓反击，Oswin 18HP 目前打不过，需要想办法（先杀 E6、或找地形/道具）。
