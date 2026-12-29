@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "id": "state-2026-12-24T0315-ch19r4t11",
-  "updated_at": "2026-12-29T13:21:11+08:00",
+  "updated_at": "2026-12-29T13:21:37+08:00",
   "observed_at": "2026-12-29T13:21:11+08:00",
   "mode": "playing",
   "status_label": "第20章 T26（新线，从032_t11b重打）：Eli4/20@0,12；Hector11/26@0,7背Kent；Lyn6/29@1,7；Oswin18/39@16,7（Javelin7次、Thunder、Pure water2、Restore10）；敌5：E13 21@20,3、E14 22@24,1、E6 25@24,11、E16 21@3,0、Boss 42@24,13；金币8780G",
@@ -359,7 +359,7 @@
     "【256最终尝试T10】Wil→Ironbow打E27(6,18 HP19)至HP3（Wil EXP36）；End→T10 EP：E27 Slim lance打Wil（HP15→10）；Lowen被Steel lance打但HP7存活；Oswin6,12 HP6被Armorslayer等集火但未死（HP6）；**Eli6,16 HP1被E2 Longbow(8,15)射杀**→GAME OVER。回载T10 018最佳档。最终轮结束，目标未完成：最佳进度Ch19 restart-03 T10起点（红31；全员存活，但全员极残；Boss Darin未击破）。",
     "【整理 2026-12-25】r8 线 T24 中盘：Eli 6/21@12,3（已动），Oswin 16/39@12,4（已动），Darin 20@12,2；Lowen、Legault 阵亡。当前存档 ch19_r8_097_t24b.sav。"
   ],
-  "recovery_point_sha256": "9545164c238a69f7bba9c118577a4a68f717e36ffcdeb847e3314b5688089f0a",
+  "recovery_point_sha256": "ed78cc854033068049a7ccfdfcc9810ccff3517712236e7ef6ec605c86188695",
   "enemy_scanned_count": 22,
   "enemy_inferred_remaining": 22,
   "enemy_hud_left_ocr": null,

@@ -1,12 +1,12 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-29T13:21:13+08:00",
+  "generated_at": "2026-12-29T13:21:39+08:00",
   "current_recovery": "saves/states/ch20_043_t26.sav",
   "summary": {
     "total_files": 2598,
-    "total_bytes": 366047834,
-    "tracked_files": 2592,
-    "tracked_bytes": 365169734,
+    "total_bytes": 366054529,
+    "tracked_files": 2598,
+    "tracked_bytes": 366054529,
     "unique_sha256": 2584,
     "duplicate_groups": 13,
     "duplicate_wasted_bytes": 1435290,
@@ -29515,7 +29515,7 @@
       "timeline_id": "main",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-29T10:47:36.498153+08:00"
     },
     {
@@ -29529,7 +29529,7 @@
       "timeline_id": "main",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-29T10:54:13.982929+08:00"
     },
     {
@@ -29543,7 +29543,7 @@
       "timeline_id": "main",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-29T11:32:46.944184+08:00"
     },
     {
@@ -29557,7 +29557,7 @@
       "timeline_id": "main",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-29T11:48:29.125971+08:00"
     },
     {
@@ -29571,22 +29571,22 @@
       "timeline_id": "main",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-29T12:07:19.095270+08:00"
     },
     {
       "id": "save-cebf64331549",
       "path": "saves/states/ch20_043_t26.sav",
       "kind": "state",
-      "sha256": "9545164c238a69f7bba9c118577a4a68f717e36ffcdeb847e3314b5688089f0a",
-      "bytes": 138665,
+      "sha256": "ed78cc854033068049a7ccfdfcc9810ccff3517712236e7ef6ec605c86188695",
+      "bytes": 145360,
       "chapter_id": null,
       "turn": 26,
       "timeline_id": "ch19-restart-04",
       "purpose": "current_recovery",
       "status": "current",
-      "tracked": false,
-      "observed_mtime": "2026-12-29T13:21:10.868102+08:00"
+      "tracked": true,
+      "observed_mtime": "2026-12-29T13:21:37.790630+08:00"
     },
     {
       "id": "save-625d777ffcd0",
