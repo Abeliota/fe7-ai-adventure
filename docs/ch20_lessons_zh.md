@@ -350,3 +350,9 @@
   - **魔法师型敌人（E3/E15 等）会原地等到 Oswin 进入其射程（2格）才主动攻击**，被 Oswin 的 Javelin 反击直接反杀（E3、E15 都是这样死的）。
   - 村庄 Visit 不消耗行动（可再行动）；Rescue 后 Oswin 仍可攻击（但命中下降：Javelin 对 E2 85%→67%）。
   - 无回复道具（Eli 的 0x79=Mine 地雷；Lyn 的是 Red Gem/Horseslayer/Longbow/Orion's Bolt/Torch）；Oswin 的 0x4f=Restore 杖（用不了）。Boss 42HP 且会用钢弓反击，Oswin 18HP 目前打不过，需要想办法（先杀 E6、或找地形/道具）。
+
+## R1324 第20章 T26→T27（Round 47/256）：重启 mGBA（35.4→59.8fps）；T26 Oswin 东进(20,7)，EP 反杀 E13，敌剩 4
+- **重启**：用户反馈卡顿；重启前 mGBA 标题 35.4 fps，8765 端口有 CLOSE_WAIT/FIN_WAIT_2 堆积。按流程：关闭 mGBA → cua 重新启动 → Ctrl+O 载入 `roms/FE7.gba` → 工具(T)→脚本…→ dofile bridge → 运行 → `fe7ctl.py load ch20_043_t26.sav`。重启后 **59.8 fps**，桥正常。
+- **T26**：Oswin→(20,7) 待命；Eli/Hector/Lyn 待命 → EP：E13（20,3）来打 Oswin（1伤，18→17）被 Javelin 反击杀 → **敌剩 4**：E6 25@(24,11)、E14 22@(24,1)、E16 21@(3,0)、Boss 42@(24,13)。
+- **注意**：`fe7game.py cursor-move --to` 用的是屏幕像素坐标，相机会随光标滚动；按“世界坐标-相机偏移”推算出 (24,13) 后光标停在 Plain 且无单位，说明相机偏移会变，**不能**简单用屏幕格推世界格。用光标扫 (10..14,4..9) 区域也没看到敌人（可能扫的是别的世界格）。Boss 的实际显示位置待查。
+- **Boss 分析**：Boss 42HP def12，武器 0x21（mt15、射程1、hit70）+ Steel bow（mt9、射程2）；对 Oswin（def16）：钢弓 9 伤、近战 15 伤；Oswin 17HP 最多吃 1-2 下，Javelin 11 伤要 4 下 → 目前硬拼打不过。若站 +2 DEF 地形（砦/门）则钢弓 7 伤，18HP 可吃 2 下（17→10→3），仍差一下；若有更强枪（Steel/Silver lance，15-19 伤，3 下）或回复药，胜算大增。**下一步找商店/村庄/砦**。
