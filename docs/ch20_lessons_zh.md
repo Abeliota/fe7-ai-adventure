@@ -321,3 +321,11 @@
   - **单位菜单（Attack/Item/Trade/Wait）是环绕的**：从顶项按 Up 会绕到 **Wait**；要选顶项就**别按方向键**（菜单打开时光标就在 Attack 顶上）。
   - 稳妥做法：进任何菜单前先 cua 截屏看光标；或进菜单后直接按 A 选默认（顶项）然后核对 wlist/fc 的 OCR 是否与预期一致，不一致就 B 退出重来。
 - **回载**：`ch20_036_t13c.sav`（T13 起点）。上一轮 (R1319/R1320) 的结论仍作数：`[13]=0x40` 非中毒；036 线的 Eli HP 稳定（9）。
+
+
+## R1322 第20章 T13→T16 再走（Round 45/256）：T16 正确流程击杀 E2；但 EP 中 E4 杀 Eli → GAME OVER
+- 重演（036_t13c）：T13 Oswin→(6,7) Javelin E7（68%）这次的 RNG 又 miss 了 → T13 EP 里 E7 被反击死；T14：此时 try_move(3,5,10) 第一次返回 None（疑似选人瞬时问题），重试成功；Oswin Javelin E5→5HP，Eli→(5,12) Rapier 杀 E5；T15：Oswin→(7,8) Javelin E8（95%）→击杀；到 T16：Eli 9@(5,13)、Hector 2@(4,7)、Lyn 28@(4,10)、Oswin 27@(7,8)；敌 10（E1 22@5,7、E2 19@6,7、E4 24@5,10、E3 21@10,3…）。
+- **T16 正确执行菜单**：Oswin→(6,8) → 菜单 A（Attack，不按方向键）→ 武器列表 **Down**（不是 B）→ Steel lance → 预测 **22 伤/90%** → 确认 → **E2 阵亡**（Oswin 27 无伤）。
+- 随后 Eli/Hector/Lyn 待命 → **T16 EP：E4 从 (5,10) 移到 (5,12)，打 Eli（10 伤）→ Eli 9→0 阵亡 → GAME OVER**（Hector 2HP 也同时在 E4 的射程内——AI 按“能击杀”挑目标，选了 Eli）。
+- **结论**：T13→T16 这条线在 T16 无法同时保住 Eli(9HP) 与 Hector(2HP)：两者都在 E4(5,10) 的 reach8 内，且用 mov5 走不到任何安全格（此前算过：Eli 的 (0,14) 走不到）。
+- **回载**：`ch20_036_t13c.sav`（T13 起点）。
