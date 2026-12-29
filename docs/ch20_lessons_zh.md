@@ -373,3 +373,11 @@
 - **Boss 附近地形**：Boss (24,13)=Plain；周围 Forest：(22,13)、(23,11)、(25,12)；x=21 列 y=10..14 是 Fence（不可通行）；Boss reach7 / E6 reach6 会主动接近攻击。
 - **现状（已存 045_t29，T29 起点）**：Eli 4/20@(1,9) Rapier28/Mine1/**Light Rune1**；Hector 11/26@(7,6) Longsword18/**Javelin20**；Lyn 6/29@(1,7)；Oswin 17/39@(20,7) Javelin6/Thunder35/Pure water2/Restore10/0x3f30；金币 **8380G**；敌4：E6 25@(24,11)、E14 22@(24,1)、E16 21@(3,0)、Boss 42@(24,13)。
 - **Boss 战思路**：无回复药；Oswin 17HP 最多吃 1 下（弓9/斧14-15）。可在 Forest (22,13) 用 Javelin 远程打（Boss 弓反击 46%命中），但 Boss 会移动贴身；Light Rune 可挡一格。需要小心规划或靠 RNG 重试。
+
+## R1327 第20章 T29→T33（Round 49-50/256）：Trade 成功（Oswin 双 Javelin 26次）；Kent 被转到 Oswin 背上后 Drop；敌人大举推进
+- **T29**：Hector→(11,7)（想去看 House (11,11)，走不到）；T30：Hector→(16,7)、Oswin→(17,7) 相邻。
+- **T31 Trade**：Hector 菜单 → Trade → 选交易对象（左右可切换 Oswin 和被背着的 Kent）→ A 确认 → 交易画面（左 Hector：Longsword18/Javelin20；右 Oswin：Javelin6/Thunder35/Pure water2/Restore10/Shine30）。**Oswin 背包满（5件）时直接给 Javelin 无效**；先把光标移到右边（按 Right）选 Thunder 按 A → **Thunder 给了 Hector，同时 Hector 的 Javelin20 自动到了 Oswin**（Oswin 现在 Javelin 6 + 20 共 26 次）。交易时 **Kent 被转到 Oswin 背上**（Kent 活着：Steelsword21/Armorslayer13/Red gem/Silverbow20/Antitoxin3）；Oswin 菜单实际有 **Drop/Give/Item/Trade/Wait**（OCR 只读到后三项）→ Drop 把 Kent 放到 (18,7)。
+- **Kent 中毒**：T31 后 HP 8→5→2（每回合 -3）。
+- **T32**：Oswin→(21,7)（离 Boss 9 格、E6 7 格，原以为安全）→ **EP 敌人大举推进**：Boss (24,13)→(23,8)、E6 (24,11)→(23,7)、E14 (24,1)→(22,3)（E16 未动）。说明敌人会主动向最近的我方单位推进（不止在射程内才动）。
+- **T33 起点（已存 047_t33）**：Eli4@(1,9)、Hector11@(16,7)、Lyn6@(1,7)、Oswin17@(21,7)、Kent2@(18,7)中毒；敌：Boss42@(23,8)、E6 25@(23,7)、E14 22@(22,3)、E16 21@(3,0)。
+- **Boss 战现状**：Boss 42HP def12，Javelin 11伤要 4 下（80%命中）；Boss 弓9伤（46%森林）/斧14伤（31%森林）；Oswin 17HP 最多吃 1 下。E6 会补 2 伤。
