@@ -362,3 +362,14 @@
 - 结论：**Boss（mov6、射程1、攻击31）与 E6（mov5、攻击18）不是原地不动的守卫，会主动接近攻击**；Oswin 17HP 在 Boss 的 reach7 / E6 的 reach6 范围内会被夹击致死。已回载 044_t27。
 - 之前“看不到敌人”是因为相机滚动后 `status.screen_tile` 只是屏幕坐标，用它推算世界坐标会错位（误以为 (24,13) 是空地）；敌人确实在内存坐标 (24,13)/(24,11)/(24,1)/(3,0)。
 - 下步思路：① 先找商店/村庄买或拿回复药（Vulnerary 等）再打 Boss；② 或用森林/砦地形 +2DEF、拉长 Boss 移动路线逐个击破 E6 再打 Boss；③ Boss 42HP、Oswin Javelin 11 伤要 4 下，每回合被反击 9（弓）/15（斧），需要回复或让 Boss 打不中。
+
+## R1326 第20章 T27→T29（Round 48/256）：找到 Armory(7,6)/Vendor(7,12)/第二村庄(1,9)→Light Rune；买 Javelin；发现 E16 会移动
+- **商店/村庄位置（光标读地形确认）**：`(7,6)=Armory`（卖 Iron sword 460G、Iron lance 360G、Javelin 400G、Iron axe 270G、Hand axe 300G）；`(7,12)=Vendor`（卖 Heal 600G、Mend 1000G、Fire 560G、Thunder 700G、Lightning 630G —— **没有 Vulnerary/回复药**）；`(3,6)=Village`（已访问得 Restore）；**`(1,9)=Village`（Eli 访问得 Light Rune）**；`(11,11)=House`、`(16,6)=Arena`、`(19,1)/(20,1)/(17,10)/(18,10)/(17,11)/(18,11)/(16,11)=Ruins`。
+- **T27**：Eli→(1,9) Visit → **Light Rune（1次，0x7a）**；Hector→(4,7)；Lyn/Oswin 待命 → T28。
+- **T28**：Hector→(7,6) Armory 买 **Javelin 400G**（金币 8780→8380；买到的 Javelin 在 Hector 背包里，要给 Oswin 得 Trade）；Eli/Lyn/Oswin 待命 → T29。
+  - **商店退出**：选 Shop → 对话 → 商品列表（光标在列表上时 Down 选物品，A → “400 gold. That sound fair? Yes/No” → A 确认 Yes）→ B 退出对话 → 回到地图时单位**仍在店格**，需再按 B 回到“Buy/Sell”再 B 回地图；**回到地图后如果又按 B 会把移动取消**（单位弹回出发格），要改用 Wait。
+  - **E16（3,0）是移动的**：T28 曾把 Hector 放到 (5,3)（离 (3,0) 5 格 ≤ reach7）→ E16 移到 (5,1) 打 7 伤（Hector res0，11→4），且 Hector 移动范围内没有格子能逃出 reach7 → 必死；已回载。**安全格：离 (3,0) 的曼哈顿距离 >7**（如 (4,7) dist8、(7,6) dist10、(1,9) dist11）。
+  - Hector 从 (7,6) 的可达格只到东南（(5,5),(5,6),(3,7)…(11,7),(5,8)…(8,10)），**到不了北边的 House (7,2)**（被建筑/墙挡）。
+- **Boss 附近地形**：Boss (24,13)=Plain；周围 Forest：(22,13)、(23,11)、(25,12)；x=21 列 y=10..14 是 Fence（不可通行）；Boss reach7 / E6 reach6 会主动接近攻击。
+- **现状（已存 045_t29，T29 起点）**：Eli 4/20@(1,9) Rapier28/Mine1/**Light Rune1**；Hector 11/26@(7,6) Longsword18/**Javelin20**；Lyn 6/29@(1,7)；Oswin 17/39@(20,7) Javelin6/Thunder35/Pure water2/Restore10/0x3f30；金币 **8380G**；敌4：E6 25@(24,11)、E14 22@(24,1)、E16 21@(3,0)、Boss 42@(24,13)。
+- **Boss 战思路**：无回复药；Oswin 17HP 最多吃 1 下（弓9/斧14-15）。可在 Forest (22,13) 用 Javelin 远程打（Boss 弓反击 46%命中），但 Boss 会移动贴身；Light Rune 可挡一格。需要小心规划或靠 RNG 重试。
