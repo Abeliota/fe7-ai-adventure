@@ -394,3 +394,8 @@
   - Boss 被打后会追 Oswin（mov 6）。Oswin 17HP 只要保持 **每回合都打一下、然后被 Boss 贴身打一下** 会很快死（15 伤→剩 2→再 1）。
   - 想法：用 **Hector（11HP）或 Eli 的 Light Rune / Mine（地雷）** 帮忙拖延/卡位；或者 Oswin 打完后退到森林（AVO+20）让 Boss 命中降至 ~41%；或者用 **Pure water 无帮助**；或者 **先让 Hector/Eli 走到 Boss 附近当诱饵**（但 11HP/4HP 一碰就死）。
   - 状态：T33 回载（047_t33）→ 需重新设计 T33-T37 的 Boss 战。
+
+## R1329 第20章 Boss 战 T33→T37 再试（Round 57-60/256）：森林原地打 Boss；Oswin 最终死于 EP（死路，回载 047_t33）
+- T33：Oswin→(23,6) 攻击 Boss（42→32）；EP：E6/E14 被反击死；Boss 32@(20,7)。T34：Hector→(11,7)、其余待命 → EP Boss 32@(23,7) 回到 Oswin 旁边（Oswin 17@(23,6)）。T35：Oswin 原地待命（不打）→ EP 后进入 T36：Oswin 17@(23,6)、Boss 32@(22,6) 相邻。
+- **T36：Oswin 森林原地攻击 Boss**（预测 Oswin 10 伤/65%，Boss 反击 15 伤/61%）→ 命中：Boss 42→**22**；Boss 反击命中：Oswin 17→**2**。其余三人待命 → EP：Boss 攻击 Oswin 命中 → **Oswin 阵亡**（8→0）；Boss 22@(23,7)。只剩 Eli 4HP / Hector 11HP / Lyn 6HP → 无人能破 Boss（Hector 的 Longsword/Thunder 都用不了；Lyn 无武器；Eli Rapier 伤害极低）→ 死路。已存档 `ch20_052_t37_deadend.sav` 并回载 `ch20_047_t33.sav`。
+- **R1329 教训**：从 T33 起 Oswin 17HP 最多挨 1 下 Boss（15 伤）；要在 Boss 22 血→0 前不被连续命中，需要 Boss 连续 miss（61%命中→miss 39%）。另外 Eli 的 Rapier 对 Boss（def12）只能打 1-2 伤，Hector/Lyn 无可用武器（Hector 是斧系：Longsword 是剑、Thunder 是书，都不能用）——**击败 Oleg 只能靠 Oswin 的 Javelin，且需要赌 Boss 的 axe 打不中**。
