@@ -579,3 +579,19 @@
 - **T11-LYN 计划（下轮）**：Lyn 在 (7,6) 直接可打 E5(7,7)（＝>铁剑 14×2=28 杀 24HP ✓✓）；或 Lyn→(6,8) 可杀 E4 14HP（8×2=16 ✓）；Oswin 也可杀 E5（(8,7)/(7,8) Steel lance 24 杀）。**问题：Sain 2HP 被 E9(5)/E10(5)/E7(7)/E4/E5 都能杀**；T11 可用「Lyn→(7,10) 打 E9→7HP + Oswin→(8,11) 补刀杀 E9」或先杀 E5/E4，但 Sain 仍被多个敌人贴住；需靠击杀/引开降低威胁或接受 Sain 阵亡（用掉 1/1 而 Kent 还活着）。
 - **更好的做法（下轮优先）**：**从 T8 提前准备**——T8 让 Lyn 丢弃 Torch（用她本来也没用的行动）；T9 让 **Lyn 移动到 (7,6) 买 Iron sword**（T9 其他照 T9-G：Oswin 杀 E1、Eli→(5,12)、Sain→(5,13) Rescue Eli、Kent→(1,12)）；这样 **T10 时 Lyn 已经带剑且可以立即攻击**（T10 可杀 E10 5HP@(6,10)（Lyn→(6,9)）/ E5 / E4 / E2 / E8 / E17 等），彻底改变 T10/T11 的威胁结构！
 - ★**监控事故教训**：monitor 的 "timeout" 期间若还在对话/菜单界面按 A，会误入商店并**乱买东西**（本次在 Vendor 花掉 8800G→70G；Sain 正站在 Vendor (7,12) 上！）。**必须**：1) 只在明确是战斗/对话/关卡过场时按 A；检测到 T11（map+HUD+flags 正常）就立即停手；2) 或者干脆在 End Turn 前保存（=T10 结束/EP 前存点），之后只按固定次数 A 过 EP；3) 不要长时间空跑 monitor。
+
+
+## R1343 第20章重打（Round 74/256）：提前给 Lyn 备剑——T7 完成（丢弃 Torch）并存档 `ch20_r2_015_t8prep.sav`；End Turn 游标/支援对话反复卡住
+- 目标：让 Lyn 在 T9 之前拿到 Iron sword，这样 T10 就能参战。路线：**T7 丢 Torch → T8 让位购剑 → T9 Lyn 可杀 E8 → T10 起 Lyn 战斗**。
+- 事实核查：
+  - T7 起点（ch20_r2_002_t7.sav）：Eli 19@(7,9)、Hector 26@(5,6) 背 Wil、Lyn 28@(6,9)、Oswin 38/39 毒@(8,8) 背 Nils、Sain 11@(7,10)、Kent 8@(6,8)、Merlinus 21@(2,7)；金币 9600G。敌：E1 20@(16,7)、E8 20@(17,7)、E2 20@(23,0)、E4 24@(22,14)、E5 24@(19,10)、E7 26@(19,11)、E9 23@(18,1)、E10 23@(22,10)、E17 20@(0,12) 等 16 敌。
+  - **T7 已完成并保存：`ch20_r2_015_t8prep.sav`**（T7 动作已执行、尚未 End）：Oswin 在 (8,8) 原地 **Drop Nils → (7,8)** ✓（先 A(Drop) → 提示 "Select which space to drop the unit into." → Left → A）；**Kent 用 Antitoxin**（Use；3→2 次，已解毒，HP8）✓；**Lyn 丢弃 Torch** ✓（菜单 ['Support','Item','Trade','Wait'] → 选 Item（是第 2 项，要 Down×1）→ 物品列表第 5 项 Torch → A → ['Use','Discard'] → 选 Discard → 确认框显示 ['Use','Trade','No']（实际 Yes/No 被 OCR 弄乱）→ **Up 选 Yes → A** → Torch 消失，Lyn 物品变 4 件：Red gem 1/Horseslayer 16/Longbow 20/Orion's Bolt 1）✓。金币 9600（没买铁斧，省 270；Hector 已有 Iron axe 18）。
+  - 该状态在 T7 玩家回合末尾（Eli/Hector/…/Lyn 已待命），**下轮只需 End Turn** 即可进入 T8（对照 ch20_r2_003_t8：Eli 19@(7,9)、Hector 26@(5,6)、Lyn 28@(6,9)、Oswin 37@(8,8)、Sain 10@(7,10)、Kent 5@(6,8)、Nils 6@(7,8)）。
+  - 注意：**015 的文件名带 t8prep 但内容是 T7 末尾**；`ch20_r2_014_t9lynprep.sav` 是从 T8 走位后的 T9 起点（Torch 尚未丢；用不上可忽略）。
+- T8 计划（下轮）：Hector 在 (5,6)（不挡 (7,6)）；**Lyn (6,9)→(7,6) 进 Armory 买 Iron sword（460G；9330→8870G）** —— 已实测：Hector 不在 (7,6) 时 Lyn 可达 (7,6) 且菜单 ['Armory','Item','Wait'] ✓；然后 Nils→(3,7)、Sain→(6,10)、Oswin→(11,8)、Kent→(5,9)，Eli 留 (7,9)；EP → T9。
+- T9 计划：**Lyn (7,6) 直接攻击相邻的 E8 (7,7)**（Iron sword 15×2=30 杀 20HP；E8 反击 4 伤）✓；**Oswin (11,8)→(9,8) 攻击 E1 (8,8)**（26×2 杀）✓；Eli→(5,12)；Sain→(5,13) Rescue Eli；Kent→(1,12)；EP → T10（此时 E8/E1 已死，Lyn 带剑在 (7,6)，可 T10 参战）。
+- ★**UI/脚本教训（本轮踩坑）**：
+  1. 单位菜单选项顺序随上下邻人变化：如 Lyn 在 (6,9) 的菜单可能是 ['Support','Item','Trade','Wait']，**Item 不是第一项**！要用 OCR 的 menu_options 找 'Item' 的索引再按 Down×index + A。
+  2. **使用道具/丢弃后残留菜单**：屏幕变 map 且 HUD 消失/OCR 空白时，要按 **A**（出现 ['Wait'] 再 A）恢复，按 B 无效。（clean 函数必须处理这种状态）
+  3. **A 键乱按会触发支援对话**（Eliwood/Lyn "Lady Lyndis..."）——普通对话，按 A 看完即可，但会打断 End Turn 流程。
+  4. **End Turn 失败**：地图上按 Right+A 有时打开的是单位菜单 ['Status','Options','Suspend']（无 End）→ 需要移动游标（Down/Right）再 A，直到 menu 含 'End'，然后 **Up → A**。本轮多次在此处卡住，导致 T7 已做的动作反复浪费；建议：End Turn 用「每步读 menu_options，含 End 才 Up+A」的循环。

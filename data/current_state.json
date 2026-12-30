@@ -244,7 +244,8 @@
     "后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20；Eliwood HP21/21）；本档案 current_state 仍按准备画面快照记录。",
     "Round 71 研究：T10-G 仍为官方 current（0 阵亡）。新增 ch20_r2_007_t11k.sav（EP 前存点，load 后 EP 自动跑→T11：Sain 3HP、E2/E17 死、0 阵亡）；T10-G 的 K3 线曾得到 T11：Sain 8HP@(6,13)、Hector 19@(5,7)、Oswin 33@(9,8)、Kent 2@(0,12)、E4 24@(5,9)、E5 24@(11,8)、E7 4@(10,8)、E8 20@(4,7)、E9 23@(7,9)、E10 5@(6,10)（E2/E17 死，0 阵亡），但重跑不稳定。",
     "Round 72：K4 线（T10-G→T11-K4→T12-K4）到达 T12：仅 Kent 阵亡（1/1，规则内），Sain 1HP@(7,12) 背 Eli，E2/E17 已死，E4 已死；T12 起点 15→16 敌（T11 增援 E2 19@(23,14)、E4 23@(22,0)、E1 21@(18,7)、E11 21@(18,6)）。存档 ch20_r2_010_t11k4.sav（T11-K4 起点）与 ch20_r2_011_t12k4.sav（T12-K4 起点）。官方 current 仍为 T10-G（0 阵亡）。",
-    "Round 73：★发现商店可买武器并给 Lyn 买到 Iron sword（Iron sword 460G；金币 8870G）。新存档 ch20_r2_012_t10lyn.sav（T10-G + Lyn 带剑@(7,6)）与 ch20_r2_013_t11lyn.sav（T11-LYN：0 阵亡、Kent 存活；Sain 2HP@(7,12)、Hector 8、Oswin 32、Lyn 28@(7,6)；E4 14@(5,8)、E5 24@(7,7)、E7 4@(10,8)、E8 20@(3,7)、E9 23@(7,11)、E10 5@(6,12)；E2/E17 死；注意 013 因监控误买金币只剩 70G，建议从 012 重做）。官方 current 仍 T10-G。"
+    "Round 73：★发现商店可买武器并给 Lyn 买到 Iron sword（Iron sword 460G；金币 8870G）。新存档 ch20_r2_012_t10lyn.sav（T10-G + Lyn 带剑@(7,6)）与 ch20_r2_013_t11lyn.sav（T11-LYN：0 阵亡、Kent 存活；Sain 2HP@(7,12)、Hector 8、Oswin 32、Lyn 28@(7,6)；E4 14@(5,8)、E5 24@(7,7)、E7 4@(10,8)、E8 20@(3,7)、E9 23@(7,11)、E10 5@(6,12)；E2/E17 死；注意 013 因监控误买金币只剩 70G，建议从 012 重做）。官方 current 仍 T10-G。",
+    "Round 74：为让 Lyn 在 T9 前拿剑，从 T7 重走：T7 完成 Drop Nils(7,8)、Kent 解毒、Lyn 丢 Torch（金币 9600），存 ch20_r2_015_t8prep.sav（T7 动作完、未 End；文件名带 t8prep 但内容是 T7 末尾）。下轮 End Turn → T8 Lyn→(7,6) 买 Iron sword → T9 Lyn 杀 E8 + Oswin 杀 E1 → T10 Lyn 可参战。官方 current 仍 T10-G。"
   ],
   "recovery_point_sha256": "beae37b907f10e150ec57cef2d0b0d034ad7a39189b971bb1f5ca0ac3b3b123e",
   "enemy_scanned_count": 17,
@@ -353,7 +354,12 @@
     "【重打·Lyn】带 Iron sword 的 Lyn Lv18（str12 skl17 spd20）双击：对 E5 14×2=28（杀）、E8 15×2=30（杀）、E2 12×2=24（杀）、E10 8×2=16（杀）、E9 8×2=16（23→7）、E4 8×2=16、E17 16×2=32（杀）。购物/丢弃消耗该单位行动。",
     "【重打】ch20_r2_012_t10lyn.sav = T10-G + Lyn 已购物带剑（(7,6)，金币 8870G，其他未动）。从它走 K4 线 T10 → T11-LYN（0 阵亡）：Sain 2HP@(7,12)、Hector 8@(5,7)、Oswin 32@(9,8)、Lyn 28@(7,6)、Kent 2@(0,12)、Nils 6@(0,7)；敌 E4 14@(5,8)、E5 24@(7,7)、E7 4@(10,8)、E8 20@(3,7)、E9 23@(7,11)、E10 5@(6,12)…E2/E17 死。",
     "【重打】监控事故：monitor timeout 期间对 dialogue/menu 反复按 A 会误入商店乱买（Sain 站在 Vendor (7,12) 上 → 花 8800G）。End Turn 前先存档（EP 前存点）只按固定次数 A 过 EP 最稳；发现 map+HUD 正常就立刻停。",
-    "【重打】下轮优先：从 T8 开始准备——T8 Lyn 丢 Torch；T9 Lyn→(7,6) 买 Iron sword（其余照 T9-G：Oswin 杀 E1、Eli→(5,12)、Sain→(5,13) Rescue Eli、Kent→(1,12)）；这样 T10 起 Lyn 可直接参战（T10 可杀 E10/E5/E4/E2/E8/E17）。"
+    "【重打】下轮优先：从 T8 开始准备——T8 Lyn 丢 Torch；T9 Lyn→(7,6) 买 Iron sword（其余照 T9-G：Oswin 杀 E1、Eli→(5,12)、Sain→(5,13) Rescue Eli、Kent→(1,12)）；这样 T10 起 Lyn 可直接参战（T10 可杀 E10/E5/E4/E2/E8/E17）。",
+    "【重打·UI】单位菜单选项顺序不固定（如 Lyn (6,9) 菜单为 [\"Support\",\"Item\",\"Trade\",\"Wait\"]，Item 在第 2 项）→ 必须用 OCR menu_options 找索引再 Down×index+A。",
+    "【重打·UI】使用道具/丢弃后残留菜单：map 且 HUD False/OCR 空时按 A（出现 [\"Wait\"] 再 A）恢复；B 无效。",
+    "【重打·UI】反覆按 A 会触发支援对话（Eliwood/Lyn \"Lady Lyndis...\"），看完即可但会打断 End Turn。",
+    "【重打·UI】地图 Right+A 可能开到单位菜单 [\"Status\",\"Options\",\"Suspend\"]（无 End）→ 移动游标再 A 直到 menu 含 \"End\"，再 Up→A；本轮多次在此卡住。",
+    "【重打·T7/T8】T7 已做：Oswin Drop Nils→(7,8)；Kent 用 Antitoxin；Lyn 丢 Torch（确认框 Up→Yes；物品变 4 件）。存 ch20_r2_015_t8prep.sav（T7 动作完成未 End，下轮只需 End Turn 进 T8）。T8：Hector 在 (5,6) → Lyn (6,9)→(7,6) 买 Iron sword 460G（9330→8870）；T9：Lyn 杀 E8(7,7)、Oswin 杀 E1(8,8)。"
   ],
   "chapter": 20
 }
