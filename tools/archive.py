@@ -271,6 +271,11 @@ def index_saves() -> dict:
             lower = name.lower()
             if rel == recovery:
                 purpose = "current_recovery"; status = "current"
+                # The recovery save belongs to the chapter being played now.
+                # Its filename may still carry the previous chapter number
+                # (e.g. ch20_054_cleared.sav = Ch.20 end / Ch.21 opening).
+                if cur.get("chapter_id"):
+                    cid = cur["chapter_id"]
             elif "prep" in lower or "preparation" in lower:
                 purpose = "preparation"; status = "historical"
             elif any(k in lower for k in ("clear", "post_seize", "at_gate", "seize_ready", "boss_down", "boss_defeated", "victory", "ending")):

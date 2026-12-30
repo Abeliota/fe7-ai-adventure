@@ -1,10 +1,10 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-30T11:55:08+08:00",
+  "updated_at": "2026-12-30T12:40:58+08:00",
   "game_progress": {
-    "chapters_cleared": 20,
+    "chapters_cleared": 21,
     "chapters_in_progress": 1,
-    "final_permanent_losses": 14,
+    "final_permanent_losses": 15,
     "formal_time_magic_total": 23,
     "ordinary_undo_count": null,
     "ordinary_undo_note_zh": "未逐条标记，无法给出全量；只列有证据的类别/例子，见 data/time_magic.json"
@@ -212,12 +212,22 @@
     },
     {
       "chapter_id": "ch20",
+      "status": "cleared",
+      "turns": 35,
+      "play_time": "70:57.37",
+      "survivors": 4,
+      "party_total": 9,
+      "permanent_deaths": 5,
+      "formal_time_magic_used": null
+    },
+    {
+      "chapter_id": "ch21",
       "status": "in_progress",
       "turns": null,
       "play_time": null,
       "survivors": null,
       "party_total": null,
-      "permanent_deaths": 4,
+      "permanent_deaths": 0,
       "formal_time_magic_used": null
     }
   ],

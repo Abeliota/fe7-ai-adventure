@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-ch20-t33",
-  "updated_at": "2026-12-29T23:38:32+08:00",
-  "observed_at": "2026-12-29T23:38:32+08:00",
+  "id": "state-ch21-intro",
+  "updated_at": "2026-12-30T12:39:47+08:00",
+  "observed_at": "2026-12-30T12:39:47+08:00",
   "mode": "playing",
-  "status_label": "第20章 T33（回载，Boss战）：Eli4/20@1,9；Hector11/26@16,7；Lyn6/29@1,7；Oswin17/39@21,7(Javelin6+20)；Kent2/25@18,7(中毒)；敌4：Boss Oleg 42@23,8、E6 25@23,7(Hammer)、E14 22@22,3、E16 21@3,0；金币8380G",
+  "status_label": "第21章 准备画面（Defend Nils）：Pick 0 more units 4/4——Eliwood Lv3 20/20 EXP99（Rapier28/Mine1/Light Rune1）、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39；敌6：E0 34@6,5、E1 36@5,3、E2 41@3,3、E3 45@4,4、E4 38@5,1、E5 44@4,2；恢复点 ch21_001_prep.sav",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch20_047_t33.sav",
-  "chapter_id": "ch20",
-  "chapter_title_zh": "新的决心（暂译）",
+  "source": "mGBA live observation + saves/states/ch21_001_prep.sav",
+  "chapter_id": "ch21",
+  "chapter_title_zh": "亲情的羁绊（暂译）",
   "story": "艾利乌德篇",
-  "turn": 33,
-  "phase": "player_phase_start",
-  "objective_zh": "Defeat Oleg（击败Oleg）",
-  "progress_zh": "第20章 New Resolve（Defeat Oleg）进行中，T33 回载起点（ch20_047_t33.sav）。R1289 从第19章通关进入 T1；T1–T33 多次重打，Wil（T4 EP）、Nils/Merlinus（T9 EP）、Sain（T10 EP）先后永久阵亡。Oswin 已击杀 E7/E17/E5/E8/E4/E2/E3/E15 等，并在 T33 尝试中反击击杀 E6/E14、将 Boss 从 42 打到 32；随后 Oswin 于 T36 EP 阵亡，已回载 T33。当前敌剩 4：Boss Oleg 42@(23,8)、E6 25@(23,7)（Hammer）、E14 22@(22,3)、E16 21@(3,0)；金币 8380G。",
-  "recovery_point": "saves/states/ch20_047_t33.sav",
-  "recovery_point_description": "第20章 T33 起点（回载，Boss 战）：Eliwood Lv3 4/20@(1,9) EXP99；Hector Lv8 11/26@(16,7) EXP53；Lyn Lv18 6/29@(1,7) EXP17；Oswin Lv20 17/39@(21,7)；Kent Lv9 2/25@(18,7)（中毒）；敌剩 4：Boss Oleg 42@(23,8)（Warrior，Silver Axe/Steel Bow）、E6 25@(23,7)（Hammer）、E14 22@(22,3)、E16 21@(3,0)；金币 8380G。",
-  "previous_stable_checkpoint": "saves/states/ch20_046_t32.sav",
+  "turn": 0,
+  "phase": "preparation",
+  "objective_zh": "Defend Nils（保护Nils）",
+  "progress_zh": "第20章 New Resolve 已通关（Defeat Oleg）：T33 从 047_t33 回载后，Oswin 在 (23,6) 森林 2 格外打 Boss（42→32），EP 反击击杀 E6/E14；T34 Boss 在迷雾外打不到，等 EP 被 Boss 打（17→2）+ 反击（32→22）；T35 原地打（22→12），Boss 反击落空，EP 反击致死 → 章节通关；章末存档菜单 Ch.20: New Resolve 70:57.37。现进入 Ch.21 Kinship's Bond：开场对话（“Jaffar.”）→ 准备画面（Pick 0 more units 4/4，目标 Defend Nils），停在准备画面/待部署，尚未开始 T1；准备存档 ch21_001_prep.sav。",
+  "recovery_point": "saves/states/ch21_001_prep.sav",
+  "recovery_point_description": "Ch.21 Kinship's Bond 准备画面存档（ch21_001_prep.sav）：Pick 0 more units 4/4；可选 Eliwood Lv3 20/20 EXP99（Rapier28/Mine1/Light Rune1）、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39（均满血）；目标 Defend Nils（保护Nils）；敌 6：E0 34@(6,5)、E1 36@(5,3)、E2 41@(3,3)、E3 45@(4,4)、E4 38@(5,1)、E5 44@(4,2)。Ch.20 章末存档为 ch20_054_cleared.sav（章末存档菜单 Ch.20: New Resolve 70:57.37）。",
+  "previous_stable_checkpoint": "saves/states/ch20_054_cleared.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,13 +24,10 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 3,
-      "hp": 4,
+      "hp": 20,
       "max_hp": 20,
       "exp": 99,
-      "pos": [
-        1,
-        9
-      ],
+      "pos": "待部署",
       "acted": false,
       "status": "Rapier28/Mine1/Light Rune1"
     },
@@ -38,114 +35,104 @@
       "character_id": "hector",
       "name_zh": "赫克托耳",
       "level": 8,
-      "hp": 11,
+      "hp": 26,
       "max_hp": 26,
-      "exp": 53,
-      "pos": [
-        16,
-        7
-      ],
+      "exp": null,
+      "pos": "待部署",
       "acted": false,
-      "status": "Longsword18/Thunder35（均不可用）"
+      "status": "待部署；满血"
     },
     {
       "character_id": "lyn",
       "name_zh": "琳",
       "level": 18,
-      "hp": 6,
+      "hp": 29,
       "max_hp": 29,
-      "exp": 17,
-      "pos": [
-        1,
-        7
-      ],
+      "exp": null,
+      "pos": "待部署",
       "acted": false,
-      "status": "无可用武器；Torch5/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1"
+      "status": "待部署；满血"
     },
     {
       "character_id": "oswin",
       "name_zh": "奥斯温",
       "level": 20,
-      "hp": 17,
+      "hp": 39,
       "max_hp": 39,
       "exp": null,
-      "pos": [
-        21,
-        7
-      ],
+      "pos": "待部署",
       "acted": false,
-      "status": "Javelin6+Javelin20、Pure water2、Restore10、Shine30"
-    },
-    {
-      "character_id": "kent",
-      "name_zh": "肯特",
-      "level": 9,
-      "hp": 2,
-      "max_hp": 25,
-      "exp": null,
-      "pos": [
-        18,
-        7
-      ],
-      "acted": false,
-      "status": "中毒；Steelsword21/Armorslayer13/Red gem/Silverbow20/Antitoxin3"
+      "status": "待部署；满血"
     }
   ],
-  "enemies_remaining": 4,
-  "enemy_boss": "E0 Oleg @23,8 HP42（Warrior，Silver Axe/Steel Bow）",
+  "enemies_remaining": 6,
+  "enemy_boss": null,
   "enemy_positions": [
     [
-      23,
-      8,
-      42
+      6,
+      5,
+      34
     ],
     [
-      23,
-      7,
-      25
-    ],
-    [
-      22,
+      5,
       3,
-      22
+      36
     ],
     [
       3,
-      0,
-      21
+      3,
+      41
+    ],
+    [
+      4,
+      4,
+      45
+    ],
+    [
+      5,
+      1,
+      38
+    ],
+    [
+      4,
+      2,
+      44
     ]
   ],
   "next_actions_zh": [
-    "从 T33 起点重排 Boss 战：Oswin 站距离 2 用 Javelin 打 Boss（Boss 不反击，但下一回合会移动贴身）；贴身会被 Silver axe 反击 15 伤，Oswin 17HP 最多挨 1 下。",
-    "先处理 E6 25@(23,7)（Hammer）：Oswin Javelin 13×2、命中约 76%，击杀后无伤；避免被 Boss 与 E6 夹击。",
-    "Kent 2/25 中毒（每回合 -3），需远离前线或用 Antitoxin；Eli/Hector/Lyn 无有效输出，本战只能靠 Oswin 的 Javelin。"
+    "准备画面已确认 Pick 0 more units 4/4（Eliwood/Hector/Lyn/Oswin）；按 START Fight 进入 Ch21 T1。",
+    "目标 Defend Nils（保护Nils）；先确认 Nils 的初始位置与防守路线，并侦察敌 6 的武器/兵种（E0 34@(6,5)、E1 36@(5,3)、E2 41@(3,3)、E3 45@(4,4)、E4 38@(5,1)、E5 44@(4,2)）。",
+    "确认 Merlinus/Ninian 是否可用（名单中 Sain/Kent/Wil/Merlinus/Nils 与阵亡记录并存，flag 0x9/0xd 混合；Merlinus 待确认）。"
   ],
   "uncertainties": [
-    "Boss Oleg 42HP/def12：Oswin Javelin 单发约 10–11 伤，需 4 下；Silver axe 近战反击 15 伤，Oswin 17HP 最多挨 1 下（森林可降命中）。",
-    "Kent 2/25 中毒每回合 -3HP；Lyn 无可用武器；Hector 的 Longsword/Thunder 均不可用；Eli Rapier 对 Boss 仅 1–2 伤。",
-    "E16 21@(3,0) 会移动（reach 7），需保持距离；Boss 与 E6 会主动向最近的我方单位推进。"
+    "Ch21 目标已由准备画面确认为 Defend Nils（保护Nils）；敌 6 的武器/兵种与增援机制尚未侦察。",
+    "Ch21 名单里 Sain 25/25、Kent 25/25、Wil 28/28、Merlinus 21/21、Ninian 34/34、Nils 14/14 与第20章阵亡记录并存（flag 0x9/0xd 混合）；Sain/Wil/Kent/Nils 已在本章阵亡，Merlinus 是否永久损失待确认。",
+    "Ch21 敌 6 的坐标来自内存（E0 34@(6,5)、E1 36@(5,3)、E2 41@(3,3)、E3 45@(4,4)、E4 38@(5,1)、E5 44@(4,2)）；Boss/增援未确认。"
   ],
   "evidence": {
-    "ch20_t33": "saves/states/ch20_047_t33.sav",
-    "ch20_t33_oswin_vs_oleg_shot": "screenshots/highlights/ch20/ch20_t33_oswin_vs_oleg.png",
-    "ch20_t32": "saves/states/ch20_046_t32.sav",
-    "ch20_t37_deadend": "saves/states/ch20_052_t37_deadend.sav"
+    "ch21_prep": "saves/states/ch21_001_prep.sav",
+    "ch20_cleared": "saves/states/ch20_054_cleared.sav",
+    "ch20_t34": "saves/states/ch20_053_t34.sav",
+    "ch20_boss_shot": "screenshots/highlights/ch20/ch20_t33_oswin_vs_oleg.png",
+    "ch21_prep_shot": "screenshots/highlights/ch21/ch21_prep_defend_nils.png",
+    "ch21_opening_shot": "screenshots/highlights/ch21/ch21_opening_dialogue.png"
   },
   "notes": [
-    "第20章 T33 起点（回载 ch20_047_t33.sav）：Eliwood Lv3 4/20@(1,9) EXP99（Rapier28/Mine1/Light Rune1）；Hector Lv8 11/26@(16,7) EXP53（Longsword18/Thunder35，均不可用）；Lyn Lv18 6/29@(1,7) EXP17（无可用武器：Torch5/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）；Oswin Lv20 17/39@(21,7)（Javelin6+Javelin20、Pure water2、Restore10、Shine30）；Kent Lv9 2/25@(18,7)（中毒；Steelsword21/Armorslayer13/Red gem/Silverbow20/Antitoxin3）。",
-    "敌剩 4：Boss Oleg 42@(23,8)（Warrior，Silver Axe/Steel Bow）、E6 25@(23,7)（Hammer）、E14 22@(22,3)、E16 21@(3,0)；金币 8380G。",
-    "本章永久损失：Sain、Wil、Merlinus、Nils（均非领主，未触发 GAME OVER）；T33 尝试中 Oswin 于 T36 EP 阵亡后已回载 047_t33。",
-    "本关机制：迷雾（Fog of War）+ 增援（T3/4/5/6/9/11）+ 两家 Armory、两家 Vendor + 4 村庄。完整经验见 docs/ch20_lessons_zh.md。"
+    "第20章已通关（T35，Defeat Oleg）：T33 回载 047_t33 后，Oswin 在 (23,6) 森林 2 格外打 Boss（42→32），EP 反击击杀 E6/E14；T34 Boss 在迷雾外打不到，等 EP 被 Boss 打（17→2）+ 反击（32→22）；T35 原地打（22→12），Boss 反击落空，EP 反击致死；章末存档菜单 Ch.20: New Resolve 70:57.37。",
+    "第20章结果：存活 4/9（Eliwood Lv3 20/20、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39）；永久损失 Sain、Wil、Merlinus、Nils、Kent。",
+    "当前在 Ch.21 Kinship's Bond 准备画面（Pick 0 more units 4/4，目标 Defend Nils），准备存档 ch21_001_prep.sav；Ch.20 章末存档 ch20_054_cleared.sav。",
+    "Ch21 准备画面可选 4 人满血：Eliwood Lv3 20/20 EXP99（Rapier28/Mine1/Light Rune1）、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39；敌 6（E0 34@6,5、E1 36@5,3、E2 41@3,3、E3 45@4,4、E4 38@5,1、E5 44@4,2）。",
+    "Ch21 名单中另有 Sain 25/25、Kent 25/25、Wil 28/28、Merlinus 21/21、Ninian 34/34、Nils 14/14（flag 0x9/0xd 混合）；Sain/Wil/Kent/Nils 已阵亡，Merlinus 待确认。"
   ],
-  "recovery_point_sha256": "66cc21078cca9a367f1f3e828b1b2cffd8e3553b9e332f0d3b6c1d4b46c5cde4",
-  "enemy_scanned_count": 4,
-  "enemy_inferred_remaining": 4,
+  "recovery_point_sha256": "8c97958ac84a42887783659c4f7ba85fa5d24ee7f1071b4594ca87976387c35e",
+  "enemy_scanned_count": 6,
+  "enemy_inferred_remaining": 6,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "第20章 T33 起点：已扫描/推断敌剩 4（Boss Oleg 42@23,8、E6 25@23,7、E14 22@22,3、E16 21@3,0）。",
-  "recovery_timeline_id": "ch20-restart-01",
-  "timeline_id": "ch20-restart-01",
+  "enemy_count_note_zh": "第21章准备画面：内存坐标敌 6（E0 34@6,5、E1 36@5,3、E2 41@3,3、E3 45@4,4、E4 38@5,1、E5 44@4,2）。",
+  "recovery_timeline_id": "ch21-restart-01",
+  "timeline_id": "ch21-restart-01",
   "green_allies": [],
-  "green_ally_note_zh": "无（Ninian 本章未上场；Nils 已阵亡）",
+  "green_ally_note_zh": "无（Ninian 34/34 出现在 Ch21 名单，未部署；Nils 已阵亡）",
   "permanent_losses": [
     "dorcas",
     "matthew",
@@ -158,24 +145,25 @@
     "sain",
     "wil",
     "merlinus",
-    "nils"
+    "nils",
+    "kent"
   ],
   "failed_attempt_permanent_losses": [],
   "restart_of": null,
   "green_losses": [],
   "failures_zh": [
-    "T33→T37 再试：T36 森林原地攻击 Boss，Boss 反击命中（Oswin 17→2），EP 再被命中，Oswin 阵亡；只剩 Eli 4HP / Hector 11HP / Lyn 6HP，无人能破 Boss → 死路；已存 ch20_052_t37_deadend.sav 并回载 ch20_047_t33.sav。"
+    "T33→T37 再试：T36 森林原地打 Boss 失败、Oswin 阵亡 → 死路，回载 T33；最终线从 T33 起按 R1330 流程（T33 森林距离 2 → T34 等 EP 反击 → T35 反击收尾）通关。"
   ],
   "formal_time_magic_current_attempt": 0,
-  "recon_zh": "第20章 T33 起点：敌 4——Boss Oleg 42@(23,8)（Warrior，Silver Axe/Steel Bow）、E6 25@(23,7)（Hammer）、E14 22@(22,3)、E16 21@(3,0)；金币 8380G。Oswin 17/39@(21,7) 是唯一有效输出（Javelin 6+20）；Boss 与 E6 会主动追击。",
+  "recon_zh": "第21章准备画面：目标 Defend Nils（保护Nils）；敌 6——E0 34@(6,5)、E1 36@(5,3)、E2 41@(3,3)、E3 45@(4,4)、E4 38@(5,1)、E5 44@(4,2)（内存坐标）。我方可选 4 人满血待部署（Eliwood/Hector/Lyn/Oswin，4/4）；Sain、Wil、Merlinus、Nils、Kent 已在第20章阵亡；Merlinus 待确认。",
   "remaining_time_magic_note": "本会话以项目内存档/内存为权威；不依赖时间魔法计数。",
   "status": "in_progress",
   "reserve_units": [],
-  "fallback_checkpoint": "saves/states/ch20_046_t32.sav",
+  "fallback_checkpoint": "saves/states/ch20_054_cleared.sav",
   "run_rules": [
-    "【第20章】当前线 ch20-restart-01，回载点 ch20_047_t33.sav；Sain、Wil、Merlinus、Nils 已永久阵亡（非领主，未 GAME OVER）。",
-    "第20章机制：迷雾（Fog of War）+ 增援（T3/4/5/6/9/11）+ 两家 Armory、两家 Vendor + 4 村庄。",
-    "Boss Oleg：42HP/def12，Silver axe（近战 15 伤）+ Steel bow；距离 2 用 Javelin 时 Boss 不反击。Oswin 17HP 最多挨 1 下，需先处理 E6 25@(23,7)（Hammer）并避免被夹击。"
+    "【第21章】当前线 ch21-restart-01，恢复点 ch21_001_prep.sav（Ch.21 准备画面）；Ch.20 章末存档 ch20_054_cleared.sav。",
+    "第20章已通关，存活 4/9；永久损失 Sain、Wil、Merlinus、Nils、Kent；第21章名单中出现的 Sain/Kent/Wil/Merlinus/Nils 需按阵亡记录核对（Merlinus 待确认）。",
+    "第21章目标 Defend Nils（保护Nils）；准备画面 4/4 人；敌 6 坐标为内存读取，武器/兵种与增援未知。"
   ],
   "formal_time_magic_used": 0,
   "saved_by_16x_restart": [
@@ -186,10 +174,11 @@
     "rebecca"
   ],
   "lessons_zh": [
-    "第20章法师（Lightning/Flux 射程 1–2、mov5）对 Eliwood 极危险；Eli 19HP/res1 进范围易被集火。",
-    "Oswin 是本章核心：Javelin 距离 2 打 Boss 时 Boss 不反击；贴身会被 Silver axe 反击 15 伤，17HP 只能挨 1 下。",
-    "Hector 的 Longsword/Thunder 均不可用（斧系），Lyn 无可用武器，Eli Rapier 对 Boss 仅 1–2 伤；击败 Oleg 只能靠 Oswin 的 Javelin。",
-    "Kent 中毒每回合 -3HP；Sain、Wil、Merlinus、Nils 已永久阵亡；T33 尝试中 Oswin 阵亡后回载 047_t33。"
+    "第20章 Boss 战：Oswin 站森林、距离 2 用 Javelin 打 Oleg，Boss 不反击；等 EP Boss 贴身时靠反击与下一回合输出收尾。",
+    "第20章有迷雾（Fog of War）：目标必须在回合开始时处于视野内（约 3 格）才可选中；T34 Boss 在视野外时打不到，应等其 EP 靠近。",
+    "Oswin 17HP 只能挨 Boss 一斧（15 伤）：T34 被砍到 2HP 后，T35 先手 22→12、Boss 反击落空，EP 反击致死完成通关。",
+    "第20章存活 Eliwood、Hector、Lyn、Oswin（4/9）；Sain、Wil、Merlinus、Nils、Kent 阵亡；章末存档 70:57.37。",
+    "第21章准备画面确认 4/4 人，目标 Defend Nils；Eliwood 带 Rapier28/Mine1/Light Rune1，EXP99。"
   ],
-  "chapter": 20
+  "chapter": 21
 }
