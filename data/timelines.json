@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-31T03:23:13+08:00",
+  "updated_at": "2026-12-31T03:41:32+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -878,13 +878,13 @@
       "label_zh": "第20章 New Resolve restart-02（用户新规每场最多战损1人；自 ch20_013_t5 起 T5→T9 全员存活，进行中）",
       "status": "active",
       "started_at": "2026-12-31T03:23:13+08:00",
-      "latest_checkpoint": "saves/states/ch20_r2_004_t9.sav",
-      "latest_turn": 9,
-      "turns": 8,
+      "latest_checkpoint": "saves/states/ch20_r2_005_t10.sav",
+      "latest_turn": 10,
+      "turns": 9,
       "save_prefixes": [
         "ch20_r2_"
       ],
-      "summary_zh": "第20章重打（ch20-restart-02）：用户指示「每场最多只能战损一人」，作废旧 ch20-restart-01（4阵亡）及之后 Ch21/Ch22 进度。自 ch20_013_t5.sav（T5 起点，全员9人存活）重打：T5 击杀 E10/E11/E2 并救下 Wil（Hector 背起）；T6 杀 E2/E4（得 Antitoxin）；T7 放下 Nils、Hector 买 Iron axe、Kent 解毒；T8 迷雾无法攻击→全员避 E1/E8、Nils→(3,7)、Oswin 前压(11,8)；T9 起点（ch20_r2_004_t9.sav）全员 9 人存活（Eli 7/20、Hector 26/26、Lyn 28/29、Oswin 36/39中毒、Sain 8/24中毒、Kent 5/25已解毒、Wil 4/28被背、Merlinus 21/21、Nils 6/14）。T9 尝试1导致 Sain 阵亡 → 已回载 T9 起点（当前 0 阵亡）。完整经验见 docs/ch20_lessons_zh.md R1336。",
+      "summary_zh": "第20章重打（ch20-restart-02）：用户指示「每场最多只能战损一人」，作废旧 ch20-restart-01（4阵亡）及之后 Ch21/Ch22 进度。自 ch20_013_t5.sav（T5 起点，全员9人存活）重打：T5 击杀 E10/E11/E2 并救下 Wil（Hector 背起）；T6 杀 E2/E4（得 Antitoxin）；T7 放下 Nils、Hector 买 Iron axe、Kent 解毒；T8 迷雾无法攻击→全员避 E1/E8、Nils→(3,7)、Oswin 前压(11,8)；T9 起点（ch20_r2_004_t9.sav）全员 9 人存活（Eli 7/20、Hector 26/26、Lyn 28/29、Oswin 36/39中毒、Sain 8/24中毒、Kent 5/25已解毒、Wil 4/28被背、Merlinus 21/21、Nils 6/14）。T9 尝试1导致 Sain 阵亡 → 已回载 T9 起点（当前 0 阵亡）。完整经验见 docs/ch20_lessons_zh.md R1336。 T9 方案 T9-E（Oswin 杀 E1；Eli→(5,12)、Sain→(5,13) Rescue 背起 Eli；Kent→(4,13)）→ T9 EP 全员存活 → T10 起点 ch20_r2_005_t10.sav（0 阵亡）。",
       "source": "real_play_mgba",
       "confidence": "high"
     },
