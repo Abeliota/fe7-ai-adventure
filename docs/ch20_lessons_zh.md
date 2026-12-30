@@ -435,3 +435,24 @@
   - **T5：Oswin（10,3）Javelin 打 (11,4) 的 E2**（19 伤/70%命中，距离2敌人不反击）→ E2 25→**6**；再让 **Isadora（11,5）攻击 E2**（Silversword 22×2，命中100%，敌 6HP）→ **击杀 E2**。
 - **T6**：Eliwood 升 **Lv4**（HP 7/21）、Hector 22/26、Lyn 29、Oswin 39、Isadora 28、Merlinus 21；敌 19。**在 (11,4) 的敌人是 Heath（Wyvern Rider，28HP，Javelin）——攻略说 Eliwood 可 Talk 说服加入**（不要杀他！）。Heath 堵在走廊，导致 Hector 无法移动、Eliwood 也暂时够不到（(11,3) 被 Hector 占着）。
 - 存档 ch21_005_t6.sav（T6 起点）。
+
+
+## R1335 第21章 CLEARED！（Round 67/256）：Defend Nils 11 回合通关；Ch.22 The Nabata 开始
+- **结果**：第21章 Kinship's Bond（Defend Nils）**通关**。章末存档菜单 "Ch.21: Kinship's Bond 77:58.16" → 地图卡 "The Nabata Desert" → Ch.22 开场 → **Ch.22 准备画面（Chapter22，目标 Defeat enemy）**。存档 `ch21_009_cleared.sav`（章末）、`ch22_001_prep.sav`（Ch.22 准备）。
+- **存活 5 人**：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23。**本章阵亡**：Isadora（T9 EP 在 (11,5) 被围杀）、Heath（T9/T10 EP 在前线阵亡）、Nils 是绿色 NPC（守住 ✓）。
+- **第21章地图要点（实测）**：顶部房间 x8-13,y0-2（Nils 在 (10,1)）；走廊 (10,3)(11,3) → (10,4)(11,4) Floor → 楼梯 (10,5)(11,5) Stairs → 下层 (10,6)(11,6)(12,6) Floor。**"Brace" 地形（(9,4)(9,5)(12,4)(12,5)）是柱子/墙，不可通行** → 走廊就是 2 格宽，敌人只能从 (10,5)/(11,5) 攻击 (10,4)/(11,4)。
+- **敌方兵种（实测/内存）**：E11/E18/E2/E16 = **Archer（Steel Bow，射程2，22-24HP，str6）**；E1 = **Nomad（Iron Bow，move 7）**；E6/E8/E14 = Merc（E6 带 Hammer，E8 7HP 残血）；E10 = Knight（Steel Lance，spd0，22HP，def10）；E4/E20 = **Wyvern Rider（Steel Lance，move 7 飞行，24HP）**；E6/E9/E12/E13/E14/E15 = Mage（Fire，射程2，str5）；E7 = Shaman（Flux? 20 发）；E5 = Thief（Iron Sword+Lockpick，会偷东西）；Boss E0 = Eubans（Paladin 38HP，Spear 射程1-2）。
+- **★ 保护 Eliwood（7HP）的站位**：**(11,1) 安全**——离楼梯 4 格（弓箭射不到），E20 从 (14,7) 飞 7 格也到不了 (11,1) 的相邻格（(11,2)=8、(10,2)=9、(12,1)=8、(11,0)=10）。(11,2) 会被 E20 经 (11,3) 贴脸杀；(11,3) 会被 (11,5) 的弓箭手射；(10,2)/(9,2) 等后排若走廊失守也会被弓箭手摸到。**Eliwood 必须退到 (11,1)**。
+- **★ 保护 Nils（10HP@(10,1)）**：必须同时堵住 (10,4)（或 (10,3)）、(11,4)、(11,3) 三个格子——否则弓箭手会走到 (10,3)/(9,2) 射 Nils（10 伤）或 Eliwood。Oswin（def16 res7 39HP）是唯一可靠肉盾：Steel Bow 打他 0 伤、Fire 打他 3 伤；Hector（def12 res0）被 Fire 打 10、被 E20 打 8；**Heath（28HP def10 res1）会被集火（Fire 9 伤 + 弓 5 + 近战 7）秒掉，不要依赖他坦**。
+- **★ 通关线（从 `ch21_006_t9.sav` 起）**：
+  - T9：Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、**Lyn→(10,0)**（避免与 Eliwood 相邻）、Hector 原地待命 → EP：Heath 阵亡、E11 被反击杀；T10 起点：Oswin 34@(10,4)、Eliwood 7@(11,2)、Hector 17@(9,2)、Lyn 29@(10,0)，敌 E10 8@(11,5)、E18 22@(11,6)、E20 24@(17,11)。
+  - T10：**Eliwood→(11,1)**、**Hector→(11,3)**、**Oswin 在 (10,4) 用 Javelin 打 (11,5) 的 E10（13×2、97% 命中，无反击）击杀**、Lyn 待命 → EP（E20 到 (14,7)）。
+  - T11（HUD "Last Turn"）：Eliwood 7@(11,1)、Hector 17@(11,3)、Oswin 34@(10,4)、Lyn 29@(10,0)；全员待命 → EP：E20→(11,4) 打 Hector 8、E18 射 Hector 3、法师打 Oswin 3~6 → **全员存活 → 章节通关**（章末存档 Ch.21 77:58.16）。
+- **★ 踩坑记录（都已回载重来）**：
+  1. T3 让 Oswin 离开 (10,3) 去杀 1HP 的 E1 → 堵口空 → Nils 被杀 → GAME OVER。
+  2. T9 第一版：Eliwood 留在 (11,2)、Oswin (11,4)、Heath (10,4) → T9 EP 里 E11 走到 (11,5) 用 Steel Bow 射 (11,3) 的 Eliwood（10 伤）→ GAME OVER。
+  3. T9 第二版（Heath→(11,4)、Oswin→(10,4)）：Heath 被集火阵亡；T10 时 E20 从 (17,11)→(14,7)，T11 EP 从 (14,7)→(11,3) 贴脸杀 (11,2) 的 Eliwood → GAME OVER。
+  4. **怪状态**：某次 T10 让 Eliwood 与 Lyn 相邻并待命后，进入 T11 时 Eliwood flag=0x12（背着 Lyn + 已动）、Lyn flag=0x21（被背），两人都无法选中/移动（L 循环会跳过被背单位；A 打开地图菜单）。救援/背人机制在实战中会让人物卡住，**避免让需要行动的人与 Lyn 相邻时用菜单第一项是 Rescue 的 Wait**（可疑触发点：Up+Wait）。后来把 Lyn 放到 (10,0) 就正常了。
+  5. **Merlinus（Transporter）无法选中/移动**：按 A 会打开地图菜单；他也不会阻止回合自动结束（所有可行动单位行动完就自动进 EP）。
+  6. **L 键**：选中单位时按 L 会打开 **Transporter 补给画面（Give/Take，与 Merlinus 的仓库交换物品）**——仓库里有 **Mani Katti ×8**（Lyn 终于能拿到武器，但本次没用上）。
+- **Ch.22 准备画面**：Chapter22 / Preparations / 目标 **Defeat enemy**；Pick Units / Trade / Fortune / Check Map / Save。当前阵容：Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。下一轮开始 Ch.22（The Nabata，沙漠章）。

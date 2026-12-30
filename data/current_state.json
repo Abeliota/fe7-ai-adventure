@@ -1,32 +1,32 @@
 {
   "schema_version": "2.0.0",
   "id": "state-ch21-intro",
-  "updated_at": "2026-12-30T14:22:51+08:00",
-  "observed_at": "2026-12-30T14:22:51+08:00",
+  "updated_at": "2026-12-30T16:22:30+08:00",
+  "observed_at": "2026-12-30T16:22:30+08:00",
   "mode": "playing",
-  "status_label": "第21章 T6/11（Defend Nils）：Eliwood Lv4 7/21@11,2；Hector22/26@11,3；Lyn29/29@11,1；Oswin39/39@10,3；Merlinus21/21@8,2；Isadora28/28@11,5；Nils(绿)10/10@10,1；敌19：E13 Heath28@11,4（Wyvern Rider，Javelin，可Eliwood说服）、E6 6@10,6、E1 21@10,15、E4 21@11,16、E15 9@14,11、E3 18@6,21、E8 25@10,18、E10 22@10,14、E11 24@8,14、E12 22@11,14、E14 26@11,11、E16 22@5,13、E17 24@17,18、E18 22@20,12、E19 26@16,13、Boss E0 38@10,21 等",
+  "status_label": "第22章 准备画面（Chapter22，目标 Defeat enemy）：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23（待部署）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch21_001_prep.sav",
-  "chapter_id": "ch21",
-  "chapter_title_zh": "亲情的羁绊（暂译）",
+  "chapter_id": "ch22",
+  "chapter_title_zh": "活着的传说（Living Legend，暂译）",
   "story": "艾利乌德篇",
-  "turn": 6,
-  "phase": "player_phase_start",
-  "objective_zh": "Defend Nils（保护Nils）",
-  "progress_zh": "第20章 New Resolve 已通关（Defeat Oleg）：T33 从 047_t33 回载后，Oswin 在 (23,6) 森林 2 格外打 Boss（42→32），EP 反击击杀 E6/E14；T34 Boss 在迷雾外打不到，等 EP 被 Boss 打（17→2）+ 反击（32→22）；T35 原地打（22→12），Boss 反击落空，EP 反击致死 → 章节通关；章末存档菜单 Ch.20: New Resolve 70:57.37。现进入 Ch.21 Kinship's Bond：开场对话（“Jaffar.”）→ 准备画面（Pick 0 more units 4/4，目标 Defend Nils），停在准备画面/待部署，尚未开始 T1；准备存档 ch21_001_prep.sav。",
-  "recovery_point": "saves/states/ch21_005_t6.sav",
-  "recovery_point_description": "Ch.21 Kinship's Bond 准备画面存档（ch21_001_prep.sav）：Pick 0 more units 4/4；可选 Eliwood Lv3 20/20 EXP99（Rapier28/Mine1/Light Rune1）、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39（均满血）；目标 Defend Nils（保护Nils）；敌 6：E0 34@(6,5)、E1 36@(5,3)、E2 41@(3,3)、E3 45@(4,4)、E4 38@(5,1)、E5 44@(4,2)。Ch.20 章末存档为 ch20_054_cleared.sav（章末存档菜单 Ch.20: New Resolve 70:57.37）。",
-  "previous_stable_checkpoint": "saves/states/ch20_054_cleared.sav",
+  "turn": 0,
+  "phase": "prep_screen",
+  "objective_zh": "Defeat enemy（击败所有敌人）",
+  "progress_zh": "第21章 Kinship's Bond 已通关（Defend Nils 守住 11 回合）：从 ch21_006_t9.sav 起，T9 Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)；T10 Eliwood→(11,1)、Hector→(11,3)、Oswin Javelin 击杀 E10；T11（Last Turn）全员待命，EP 后通关。章末存档 Ch.21: Kinship's Bond 77:58.16 → 地图卡 The Nabata Desert → Ch.22 开场对白 → Ch.22 准备画面（Defeat enemy）。",
+  "recovery_point": "saves/states/ch22_001_prep.sav",
+  "recovery_point_description": "Ch.22 准备画面存档（ch22_001_prep.sav）：Chapter22 / Preparations / 目标 Defeat enemy；Pick Units / Trade / Fortune / Check Map / Save。阵容：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23。上一章：Ch.21 Kinship's Bond 已通关（Defend Nils 11 回合），章末存档 ch21_009_cleared.sav（Ch.21 77:58.16）。",
+  "previous_stable_checkpoint": "saves/states/ch21_009_cleared.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
     {
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
-      "level": 3,
-      "hp": 20,
-      "max_hp": 20,
-      "exp": 99,
+      "level": 4,
+      "hp": 21,
+      "max_hp": 21,
+      "exp": 0,
       "pos": "待部署",
       "acted": false,
       "status": "Rapier28/Mine1/Light Rune1"
@@ -37,7 +37,7 @@
       "level": 8,
       "hp": 26,
       "max_hp": 26,
-      "exp": null,
+      "exp": 57,
       "pos": "待部署",
       "acted": false,
       "status": "待部署；满血"
@@ -48,10 +48,10 @@
       "level": 18,
       "hp": 29,
       "max_hp": 29,
-      "exp": null,
+      "exp": 17,
       "pos": "待部署",
       "acted": false,
-      "status": "待部署；满血"
+      "status": "待部署；无可用武器（可用仓库 Mani Katti）"
     },
     {
       "character_id": "oswin",
@@ -59,50 +59,31 @@
       "level": 20,
       "hp": 39,
       "max_hp": 39,
-      "exp": null,
+      "exp": 255,
       "pos": "待部署",
       "acted": false,
-      "status": "待部署；满血"
+      "status": "Javelin19/Shine30 等"
+    },
+    {
+      "character_id": "merlinus",
+      "name_zh": "梅里纳斯",
+      "level": 9,
+      "hp": 23,
+      "max_hp": 23,
+      "exp": 255,
+      "pos": "待部署",
+      "acted": false,
+      "status": "Transporter"
     }
   ],
-  "enemies_remaining": 6,
+  "enemies_remaining": null,
   "enemy_boss": null,
-  "enemy_positions": [
-    [
-      6,
-      5,
-      34
-    ],
-    [
-      5,
-      3,
-      36
-    ],
-    [
-      3,
-      3,
-      41
-    ],
-    [
-      4,
-      4,
-      45
-    ],
-    [
-      5,
-      1,
-      38
-    ],
-    [
-      4,
-      2,
-      44
-    ]
-  ],
+  "enemy_positions": [],
   "next_actions_zh": [
-    "准备画面已确认 Pick 0 more units 4/4（Eliwood/Hector/Lyn/Oswin）；按 START Fight 进入 Ch21 T1。",
-    "目标 Defend Nils（保护Nils）；先确认 Nils 的初始位置与防守路线，并侦察敌 6 的武器/兵种（E0 34@(6,5)、E1 36@(5,3)、E2 41@(3,3)、E3 45@(4,4)、E4 38@(5,1)、E5 44@(4,2)）。",
-    "确认 Merlinus/Ninian 是否可用（名单中 Sain/Kent/Wil/Merlinus/Nils 与阵亡记录并存，flag 0x9/0xd 混合；Merlinus 待确认）。"
+    "Ch.22 准备画面：确认 Pick Units（Eliwood/Hector/Lyn/Oswin 已选 4 人；Merlinus 是否自动部署待确认），按 START Fight 进入 T1。",
+    "目标 Defeat enemy（击败所有敌人）——注意这是沙漠章（The Nabata），可能有隐藏道具/沙地地形；先侦察敌兵种、武器、增援与 Boss。",
+    "本章可用的战力：Eliwood Lv4（Rapier）、Hector Lv8、Lyn Lv18（无可用武器，可用 L 键 Transporter 从仓库取 Mani Katti×8）、Oswin Lv20（Javelin/Shine）、Merlinus Lv9。",
+    "注意：Hector 会中毒（每回合掉血，未解）；Lyn 可用补给画面拿 Mani Katti；避免让单位背着/被背而卡住。"
   ],
   "uncertainties": [
     "Ch21 目标已由准备画面确认为 Defend Nils（保护Nils）；敌 6 的武器/兵种与增援机制尚未侦察。",
@@ -124,15 +105,15 @@
     "Ch21 准备画面可选 4 人满血：Eliwood Lv3 20/20 EXP99（Rapier28/Mine1/Light Rune1）、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39；敌 6（E0 34@6,5、E1 36@5,3、E2 41@3,3、E3 45@4,4、E4 38@5,1、E5 44@4,2）。",
     "Ch21 名单中另有 Sain 25/25、Kent 25/25、Wil 28/28、Merlinus 21/21、Ninian 34/34、Nils 14/14（flag 0x9/0xd 混合）；Sain/Wil/Kent/Nils 已阵亡，Merlinus 待确认。"
   ],
-  "recovery_point_sha256": "11a39273ce3ff93758b82f259b9b89122d583a4d33bd4acb7070584f691ec340",
-  "enemy_scanned_count": 6,
-  "enemy_inferred_remaining": 6,
+  "recovery_point_sha256": "87dc52df6fabf765270747c7e19dcf3bb06cbb89f648e26893e962e2f6ca12af",
+  "enemy_scanned_count": 0,
+  "enemy_inferred_remaining": 0,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "第21章准备画面：内存坐标敌 6（E0 34@6,5、E1 36@5,3、E2 41@3,3、E3 45@4,4、E4 38@5,1、E5 44@4,2）。",
-  "recovery_timeline_id": "ch21-restart-01",
-  "timeline_id": "ch21-restart-01",
+  "enemy_count_note_zh": "Ch.22 准备画面：敌人坐标待 T1 开始后扫描（当前为准备画面，敌方单位未上场）。",
+  "recovery_timeline_id": "ch22-prep",
+  "timeline_id": "ch22-prep",
   "green_allies": [],
-  "green_ally_note_zh": "无（Ninian 34/34 出现在 Ch21 名单，未部署；Nils 已阵亡）",
+  "green_ally_note_zh": "Ch.22 准备画面：暂无绿色友军信息（T1 后确认）。",
   "permanent_losses": [
     "dorcas",
     "matthew",
@@ -144,26 +125,29 @@
     "rebecca",
     "sain",
     "wil",
-    "merlinus",
-    "nils",
-    "kent"
+    "kent",
+    "isadora",
+    "heath"
   ],
   "failed_attempt_permanent_losses": [],
   "restart_of": null,
   "green_losses": [],
   "failures_zh": [
-    "T33→T37 再试：T36 森林原地打 Boss 失败、Oswin 阵亡 → 死路，回载 T33；最终线从 T33 起按 R1330 流程（T33 森林距离 2 → T34 等 EP 反击 → T35 反击收尾）通关。"
+    "第21章 T3：Oswin 离开 (10,3) 杀 E1 → 堵口空 → Nils 被杀 GAME OVER，回载 T2。",
+    "第21章 T9 第一版：Eliwood 留 (11,2) → 被 (11,5) 的弓箭手射杀 GAME OVER，回载 T9。",
+    "第21章 T9 第二版：Heath 在 (11,4) 被集火阵亡；T11 EP E20 飞到 (11,3) 杀 (11,2) 的 Eliwood → GAME OVER，回载 T9。",
+    "第21章通关线（ch21_006_t9 起）：T9 Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)；T10 Eliwood→(11,1)、Hector→(11,3)、Oswin 杀 E10；T11 全员待命 → 通关。"
   ],
   "formal_time_magic_current_attempt": 0,
-  "recon_zh": "第21章准备画面：目标 Defend Nils（保护Nils）；敌 6——E0 34@(6,5)、E1 36@(5,3)、E2 41@(3,3)、E3 45@(4,4)、E4 38@(5,1)、E5 44@(4,2)（内存坐标）。我方可选 4 人满血待部署（Eliwood/Hector/Lyn/Oswin，4/4）；Sain、Wil、Merlinus、Nils、Kent 已在第20章阵亡；Merlinus 待确认。",
+  "recon_zh": "Ch.22 准备画面（Chapter22 / Defeat enemy）：阵容 Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23。上一章阵亡：Isadora、Heath。",
   "remaining_time_magic_note": "本会话以项目内存档/内存为权威；不依赖时间魔法计数。",
   "status": "in_progress",
   "reserve_units": [],
-  "fallback_checkpoint": "saves/states/ch20_054_cleared.sav",
+  "fallback_checkpoint": "saves/states/ch21_009_cleared.sav",
   "run_rules": [
-    "【第21章】当前线 ch21-restart-01，恢复点 ch21_001_prep.sav（Ch.21 准备画面）；Ch.20 章末存档 ch20_054_cleared.sav。",
-    "第20章已通关，存活 4/9；永久损失 Sain、Wil、Merlinus、Nils、Kent；第21章名单中出现的 Sain/Kent/Wil/Merlinus/Nils 需按阵亡记录核对（Merlinus 待确认）。",
-    "第21章目标 Defend Nils（保护Nils）；准备画面 4/4 人；敌 6 坐标为内存读取，武器/兵种与增援未知。"
+    "【第22章】当前线 ch22-prep，恢复点 ch22_001_prep.sav（Ch.22 准备画面）；Ch.21 章末存档 ch21_009_cleared.sav；第21章起点 ch21_002_t1.sav，T9 起 ch21_006_t9.sav。",
+    "第21章已通关（Defend Nils 11 回合，77:58.16）；存活 Eliwood、Hector、Lyn、Oswin、Merlinus（5 人）；Isadora、Heath 阵亡。",
+    "第22章目标 Defeat enemy；沙漠章 The Nabata；敌兵种/增援/Boss 待 T1 侦察。"
   ],
   "formal_time_magic_used": 0,
   "saved_by_16x_restart": [
@@ -178,7 +162,13 @@
     "第20章有迷雾（Fog of War）：目标必须在回合开始时处于视野内（约 3 格）才可选中；T34 Boss 在视野外时打不到，应等其 EP 靠近。",
     "Oswin 17HP 只能挨 Boss 一斧（15 伤）：T34 被砍到 2HP 后，T35 先手 22→12、Boss 反击落空，EP 反击致死完成通关。",
     "第20章存活 Eliwood、Hector、Lyn、Oswin（4/9）；Sain、Wil、Merlinus、Nils、Kent 阵亡；章末存档 70:57.37。",
-    "第21章准备画面确认 4/4 人，目标 Defend Nils；Eliwood 带 Rapier28/Mine1/Light Rune1，EXP99。"
+    "第21章准备画面确认 4/4 人，目标 Defend Nils；Eliwood 带 Rapier28/Mine1/Light Rune1，EXP99。",
+    "第21章：走廊 2 格宽 (10,4)/(11,4)，楼梯 (10,5)/(11,5)，两侧 Brace 是柱子不可通行。",
+    "第21章：Eliwood 7HP 必须站 (11,1)（离楼梯 4 格、E20 飞不到相邻）；(11,2) 会被 E20 经 (11,3) 杀。",
+    "第21章：保护 Nils 要同时堵 (10,4)/(11,4)/(11,3)；弓箭手会走到 (10,3)/(9,2) 射 Nils。",
+    "第21章：Oswin（def16 res7）是唯一可靠肉盾；Heath（res1）会被法师集火秒。",
+    "第21章：Merlinus 不能选中/移动；选中单位按 L 打开 Transporter 补给画面（仓库 Mani Katti×8）。",
+    "第21章：别让要行动的人与 Lyn 相邻时触发 Rescue（Eliwood 背 Lyn 后两人都卡住不能动）。"
   ],
-  "chapter": 21
+  "chapter": 22
 }
