@@ -11,7 +11,7 @@
     "duplicate_groups": 13,
     "duplicate_wasted_bytes": 1435290,
     "by_chapter": {
-      "unknown": 94,
+      "unknown": 93,
       "ch10": 310,
       "ch11": 56,
       "ch12": 43,
@@ -31,7 +31,8 @@
       "ch07": 84,
       "ch08": 194,
       "ch09": 84,
-      "prologue": 2
+      "prologue": 2,
+      "ch20": 1
     },
     "local_backups_untracked": {
       "files": 1965,
@@ -29636,9 +29637,9 @@
       "kind": "state",
       "sha256": "66cc21078cca9a367f1f3e828b1b2cffd8e3553b9e332f0d3b6c1d4b46c5cde4",
       "bytes": 145189,
-      "chapter_id": null,
+      "chapter_id": "ch20",
       "turn": 33,
-      "timeline_id": "ch19-restart-04",
+      "timeline_id": "ch20-restart-01",
       "purpose": "current_recovery",
       "status": "current",
       "tracked": true,

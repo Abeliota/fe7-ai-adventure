@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-25T11:10:47+08:00",
+  "updated_at": "2026-12-30T11:55:00+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -853,6 +853,19 @@
       "latest_turn": 24,
       "turns": 23,
       "summary_zh": "r9 重排线 T21–T24：T21 Oswin 9,9→12,8、Lowen→9,9；T22 Oswin→12,4 Javelin HIT Darin 34→28（59%命中）；Lowen→12,7；EP Darin 打 Oswin 28→12；T23 Oswin 退12,5；T24 Darin 回血到34，Oswin12@12,5、Lowen9@12,7。敌21。"
+    },
+    {
+      "id": "ch20-restart-01",
+      "chapter_id": "ch20",
+      "label_zh": "第20章 New Resolve restart-01（R1289 开局 → T33 回载，Boss 战）",
+      "status": "active",
+      "started_at": "2026-12-29T01:42:08+08:00",
+      "latest_checkpoint": "saves/states/ch20_047_t33.sav",
+      "latest_turn": 33,
+      "turns": 32,
+      "summary_zh": "第20章 New Resolve（Defeat Oleg）进行中：R1289 从第19章通关进入 T1（敌18、Boss Oleg 42@(24,13)）；T1–T33 多次重打，Wil（T4 EP）、Nils/Merlinus（T9 EP）、Sain（T10 EP）先后永久阵亡。Oswin 以 Javelin/Steel lance 击杀 E7/E17/E5/E8/E4/E2/E3/E15 等；T33 起点敌剩 4：Boss Oleg 42@(23,8)、E6 25@(23,7)（Hammer）、E14 22@(22,3)、E16 21@(3,0)；金币 8380G。T33→T37 再试中 Oswin 于 T36 EP 阵亡，已回载 ch20_047_t33.sav；当前 T33 起点：Eliwood Lv3 4/20@(1,9)、Hector Lv8 11/26@(16,7)、Lyn Lv18 6/29@(1,7)、Oswin Lv20 17/39@(21,7)、Kent Lv9 2/25@(18,7)（中毒）。完整经验见 docs/ch20_lessons_zh.md。",
+      "source": "real_play_mgba",
+      "confidence": "high"
     }
   ]
 }

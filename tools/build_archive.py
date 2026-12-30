@@ -195,10 +195,11 @@ def hero_quote():
     return f'<blockquote class="quote">“{e(txt)}”<small>{e(speaker)} · {e(ch.get("title_zh", ""))} · 中文译文（英文原句见剧情百科）</small></blockquote>'
 
 
-def latest_highlight():
-    if not LATEST:
+def highlight_for(ch):
+    """Pick the best real screenshot for a chapter, or None if it has none."""
+    if not ch:
         return None
-    shots = [s for s in SHOTS if s["chapter_id"] == LATEST["id"]]
+    shots = [s for s in SHOTS if s["chapter_id"] == ch["id"]]
     if not shots:
         return None
     # prefer combat forecast / boss / clear shots, else first real shot
@@ -207,6 +208,10 @@ def latest_highlight():
             if s.get("category") == cat:
                 return s
     return shots[0]
+
+
+def latest_highlight():
+    return highlight_for(LATEST)
 
 
 # ---------------------- index ----------------------
@@ -234,9 +239,14 @@ def build_index():
     recent_ev_html = "".join(
         f'<div class="ev"><div class="when">{e(CH_BY[x["chapter_id"]]["title_zh"])} · {("第"+str(x["turn"])+"回合") if x.get("turn") else "回合未知"} · {e(event_type_label(x["type"]))}</div><div class="what">{e(x["title_zh"])}</div><p>{e(x["summary_zh"])}</p><div class="meta"><a href="{event_anchor(x)}">时间线：{e(x.get("timeline_id"))}</a></div></div>'
         for x in recent_events)
-    hero_shot = latest_highlight()
+    # The hero follows the chapter being played right now. Only when the
+    # in-progress chapter has no real screenshot yet do we fall back to the
+    # most recently cleared chapter.
+    cur_hero_shot = highlight_for(CUR_CH)
+    hero_ch = CUR_CH if cur_hero_shot else LATEST
+    hero_shot = cur_hero_shot or latest_highlight()
     if hero_shot:
-        hero_panel = f'<div class="hero-panel"><a href="chapters/{e(LATEST["id"])}.html"><img src="{e(hero_shot["file"])}" alt="{e(hero_shot["caption_zh"][:100])}"></a><div class="cap"><strong>{e(chapter_display(LATEST))} · {e(LATEST["title_zh"])}。</strong> {e(hero_shot["caption_zh"])}</div></div>'
+        hero_panel = f'<div class="hero-panel"><a href="chapters/{e(hero_ch["id"])}.html"><img src="{e(hero_shot["file"])}" alt="{e(hero_shot["caption_zh"][:100])}"></a><div class="cap"><strong>{e(chapter_display(hero_ch))} · {e(hero_ch["title_zh"])}。</strong> {e(hero_shot["caption_zh"])}</div></div>'
     else:
         hero_panel = '<div class="hero-panel"><div class="cap">暂无最新截图；等待真实游玩补充。</div></div>'
 

@@ -734,6 +734,73 @@
       ],
       "confidence": "high",
       "timeline_id": "ch18-restart-01"
+    },
+    {
+      "id": "loss-ch20-wil-t4",
+      "chapter_id": "ch20",
+      "turn": 4,
+      "phase": "enemy_phase",
+      "character_id": "wil",
+      "cause_zh": "第20章 T4 敌方阶段：Wil 13HP@(7,9) 被 E11(8,9)+E12(7,10) 夹击阵亡；T4 攻击后未能撤离，接受本章第 1 名永久损失。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "本章永久损失 1/4（Sain、Wil、Merlinus、Nils）；均为非领主，未触发 GAME OVER。",
+      "evidence": [
+        "saves/states/ch20_010_t4.sav",
+        "saves/states/ch20_011_t5.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch20-restart-01"
+    },
+    {
+      "id": "loss-ch20-nils-t9",
+      "chapter_id": "ch20",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "nils",
+      "cause_zh": "第20章 T9 敌方阶段：Nils 1HP@(7,7) 被 E7 Shine 击杀（0/14）；Nils 的 Elixir×3 随其阵亡消失。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "本章永久损失 2/4；Nils 为本章可操作单位，阵亡不触发 GAME OVER。",
+      "evidence": [
+        "saves/states/ch20_029_t9f.sav",
+        "saves/states/ch20_030_t10e.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch20-restart-01"
+    },
+    {
+      "id": "loss-ch20-merlinus-t9",
+      "chapter_id": "ch20",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "merlinus",
+      "cause_zh": "第20章 T9 敌方阶段：Merlinus HP0 阵亡（运输队损失；不触发 GAME OVER）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "本章永久损失 3/4；运输队不可用。",
+      "evidence": [
+        "saves/states/ch20_030_t10e.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch20-restart-01"
+    },
+    {
+      "id": "loss-ch20-sain-t10",
+      "chapter_id": "ch20",
+      "turn": 10,
+      "phase": "enemy_phase",
+      "character_id": "sain",
+      "cause_zh": "第20章 T10 敌方阶段：Sain 11/24@(7,6) 被集火阵亡（HP11→0）；非领主，未触发 GAME OVER。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "本章永久损失 4/4；此后队伍仅剩 Eliwood/Hector/Lyn/Oswin/Kent。",
+      "evidence": [
+        "saves/states/ch20_030_t10e.sav",
+        "saves/states/ch20_032_t11b.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch20-restart-01"
     }
   ],
   "ordinary_undo": {
@@ -3111,5 +3178,5 @@
       "recorded_at": "2026-12-23T00:34:49+08:00"
     }
   ],
-  "updated_at": "2026-12-23T06:32:03+08:00"
+  "updated_at": "2026-12-30T11:55:00+08:00"
 }
