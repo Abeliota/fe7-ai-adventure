@@ -564,3 +564,18 @@
   - T12 危机：Sain 1HP，E9(5)/E10(5)/E5(6)/E7(7) 任一命中即死；E9 23HP@(8,12) 在 Oswin mov4 范围外（(5,8)→(6,11)/(6,10) 都够不到 E9）→ 只能杀 E10（Oswin→(6,11)）或 E5（Oswin→(5,10)?→(6,10)），希望 E9 等未命中；非常危险。
 - ★**监控教训补充**：OCR 在回合切换瞬间可能返回空白 → 我的 monitor 对 "map 且 OCR 空" 会按 A，结果**选中了 Sain**（flags 0x51，Sain 被选中状态）并卡住（response: map/hud False/OCR ''，B 无效，按 A 两次才恢复）。**以后：map 且 OCR 空时应先截图或等待，不要盲目按 A；恢复方法：按 A → 出现 Wait/菜单 → 再 A。**（本次靠 A×2 恢复，Sain 变成已待命 0x52。）
 - T9-H 的 T10-H 存档里 Nils 已死（1/1）→ 若要用该线，T11 之后不能再死任何人。
+
+
+## R1342 第20章重打（Round 73/256）：★重大发现——商店可以买武器！给 Lyn 买 Iron sword，Lyn 成为双击主力；★带剑 Lyn 的 T10 → T11-LYN（0 阵亡）
+- **商店机制（新发现，关键）**：地图上有 Armory (7,6) 与 Vendor (7,12)（还有村庄道具）。单位移动到 (7,6) 后菜单出现「Armory」→ 选它进入商店（可选 Buy/Sell）：
+  - Armory 卖：**Iron sword 460G（46 耐久）**、Iron lance 360、Javelin 400、Iron axe 270、Hand axe 300。
+  - Vendor (7,12) 卖：Heal 600、Fire 560 等（本队无人可用杖/魔法）。
+  - **Lyn 的物品**：Red gem 1、Horseslayer 16、Longbow 20、Orion's Bolt 1、Torch 5——全是她用不了的（Lyn 只能用剑，且无剑 → 此前一直无武器）！  
+  - **操作**：先腾格子——Lyn 的 Item 菜单 → Torch →（Down 选 Discard）→ A → 确认框（默认光标在 No！）→ **按 Up 选 Yes → A** → Torch 丢弃（Lyn 剩 4 格）。然后 Lyn 移动到 (7,6) → A(Armory) → A → A → A（"What would you like?" 买列表，默认 Iron sword）→ A（"460 gold. That sounds fair? Yes/No"，默认 Yes）→ A → **金币 9330→8870G，Lyn 获得 Iron sword（0x1，46 次）**。购物/丢弃会结束该单位行动（当回合不能再动）。
+- **Lyn 带 Iron sword 的战斗力（Lv18 str12 skl17 spd20，Iron sword mt5 hit90）**：对 E4(def9) **8×2=16**；对 E5(def3) **14×2=28（可杀 24HP）**；对 E8(def2) **15×2=30（杀 20HP）**；对 E2(def5) **12×2=24（杀 20HP）**；对 E9/E10(def9) **8×2=16（杀 E10 5HP、打 E9 23→7）**；对 E17(def1) **16×2=32（杀）**；对杂兵(马甲骑士 def10/11)约 7×2。命中极高（skl17+Iron sword90）。
+- **带剑 Lyn 的 T10（K4 线）**：存档 `ch20_r2_012_t10lyn.sav` = **T10-G 起点 + Lyn 已完成购物**（Lyn 2/5 在 (7,6) 持 Iron sword、flag 0x2；金币 8870G；其他单位未动；E2 20@(9,7)、E17 20@(0,13) 等原样）。
+  随后：Hector→(5,7) 打 E8（MISS，E8 留 20HP）；Oswin(9,8) 杀 E2；Kent→(0,12) 杀 E17；Nils→(0,7)；Sain→(7,12) → T10 EP → **T11-LYN（0 阵亡！Kent 2HP 存活）**（存档 `ch20_r2_013_t11lyn.sav`，注：该档被监控误按 A 在 Vendor 买了东西，金币 70G，建议从 012 重做）。
+- **T11-LYN 状态（确定性复现）**：Eli 7@(7,12) 被 Sain 背；**Sain 2/24@(7,12)**；Hector 8/26@(5,7) 背 Wil；Oswin 32/39(毒)@(9,8)；**Lyn 28/29@(7,6) 持 Iron sword**；Kent 2/25@(0,12)；Merlinus 21/21@(2,7)；Nils 6/14@(0,7)。敌 15：**E4 14@(5,8)**（T10 EP 攻击 Hector 被 Iron axe 反击 10）、**E5 24@(7,7)**、**E7 4@(10,8)**、**E8 20@(3,7)**、**E9 23@(7,11)**、**E10 5@(6,12)**、E3 21@(10,3)、E1 21@(22,7)、E11 21@(22,6)、E6 25@(24,11)、E13–E16、Boss E0 42@(24,13)；E2/E17 已死。（T10 EP 中 E9+E10 合计打了 Sain 6 伤 → 8→2。）
+- **T11-LYN 计划（下轮）**：Lyn 在 (7,6) 直接可打 E5(7,7)（＝>铁剑 14×2=28 杀 24HP ✓✓）；或 Lyn→(6,8) 可杀 E4 14HP（8×2=16 ✓）；Oswin 也可杀 E5（(8,7)/(7,8) Steel lance 24 杀）。**问题：Sain 2HP 被 E9(5)/E10(5)/E7(7)/E4/E5 都能杀**；T11 可用「Lyn→(7,10) 打 E9→7HP + Oswin→(8,11) 补刀杀 E9」或先杀 E5/E4，但 Sain 仍被多个敌人贴住；需靠击杀/引开降低威胁或接受 Sain 阵亡（用掉 1/1 而 Kent 还活着）。
+- **更好的做法（下轮优先）**：**从 T8 提前准备**——T8 让 Lyn 丢弃 Torch（用她本来也没用的行动）；T9 让 **Lyn 移动到 (7,6) 买 Iron sword**（T9 其他照 T9-G：Oswin 杀 E1、Eli→(5,12)、Sain→(5,13) Rescue Eli、Kent→(1,12)）；这样 **T10 时 Lyn 已经带剑且可以立即攻击**（T10 可杀 E10 5HP@(6,10)（Lyn→(6,9)）/ E5 / E4 / E2 / E8 / E17 等），彻底改变 T10/T11 的威胁结构！
+- ★**监控事故教训**：monitor 的 "timeout" 期间若还在对话/菜单界面按 A，会误入商店并**乱买东西**（本次在 Vendor 花掉 8800G→70G；Sain 正站在 Vendor (7,12) 上！）。**必须**：1) 只在明确是战斗/对话/关卡过场时按 A；检测到 T11（map+HUD+flags 正常）就立即停手；2) 或者干脆在 End Turn 前保存（=T10 结束/EP 前存点），之后只按固定次数 A 过 EP；3) 不要长时间空跑 monitor。

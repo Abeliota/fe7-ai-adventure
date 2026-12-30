@@ -243,7 +243,8 @@
     "当前在 Ch.22 The Nabata / Living Legend 准备画面（Chapter22 / Preparations；目标 Defeat enemy）；恢复点 ch22_001_prep.sav；5 人待部署（Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255）。",
     "后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20；Eliwood HP21/21）；本档案 current_state 仍按准备画面快照记录。",
     "Round 71 研究：T10-G 仍为官方 current（0 阵亡）。新增 ch20_r2_007_t11k.sav（EP 前存点，load 后 EP 自动跑→T11：Sain 3HP、E2/E17 死、0 阵亡）；T10-G 的 K3 线曾得到 T11：Sain 8HP@(6,13)、Hector 19@(5,7)、Oswin 33@(9,8)、Kent 2@(0,12)、E4 24@(5,9)、E5 24@(11,8)、E7 4@(10,8)、E8 20@(4,7)、E9 23@(7,9)、E10 5@(6,10)（E2/E17 死，0 阵亡），但重跑不稳定。",
-    "Round 72：K4 线（T10-G→T11-K4→T12-K4）到达 T12：仅 Kent 阵亡（1/1，规则内），Sain 1HP@(7,12) 背 Eli，E2/E17 已死，E4 已死；T12 起点 15→16 敌（T11 增援 E2 19@(23,14)、E4 23@(22,0)、E1 21@(18,7)、E11 21@(18,6)）。存档 ch20_r2_010_t11k4.sav（T11-K4 起点）与 ch20_r2_011_t12k4.sav（T12-K4 起点）。官方 current 仍为 T10-G（0 阵亡）。"
+    "Round 72：K4 线（T10-G→T11-K4→T12-K4）到达 T12：仅 Kent 阵亡（1/1，规则内），Sain 1HP@(7,12) 背 Eli，E2/E17 已死，E4 已死；T12 起点 15→16 敌（T11 增援 E2 19@(23,14)、E4 23@(22,0)、E1 21@(18,7)、E11 21@(18,6)）。存档 ch20_r2_010_t11k4.sav（T11-K4 起点）与 ch20_r2_011_t12k4.sav（T12-K4 起点）。官方 current 仍为 T10-G（0 阵亡）。",
+    "Round 73：★发现商店可买武器并给 Lyn 买到 Iron sword（Iron sword 460G；金币 8870G）。新存档 ch20_r2_012_t10lyn.sav（T10-G + Lyn 带剑@(7,6)）与 ch20_r2_013_t11lyn.sav（T11-LYN：0 阵亡、Kent 存活；Sain 2HP@(7,12)、Hector 8、Oswin 32、Lyn 28@(7,6)；E4 14@(5,8)、E5 24@(7,7)、E7 4@(10,8)、E8 20@(3,7)、E9 23@(7,11)、E10 5@(6,12)；E2/E17 死；注意 013 因监控误买金币只剩 70G，建议从 012 重做）。官方 current 仍 T10-G。"
   ],
   "recovery_point_sha256": "beae37b907f10e150ec57cef2d0b0d034ad7a39189b971bb1f5ca0ac3b3b123e",
   "enemy_scanned_count": 17,
@@ -347,7 +348,12 @@
     "【重打 K4 线】T10-G：Hector→(5,7) 打 E8 在这条 RNG 线会 MISS（E8 留 20HP）；Oswin 秒 E2、Kent 杀 E17 成功。Sain→(7,12) → T10 EP 仅 Kent 被 E10 追杀阵亡（1/1），Sain 8HP 存活 → T11-K4（ch20_r2_010_t11k4.sav）。",
     "【重打】T11-K4：Oswin→(5,8) 打 E4（E4 def9 → 只 dmg18 → 6HP，非 3HP；Oswin 对 E4 命中仅 45%）；Hector 背 Wil mov3 到不了 (4,9)，但能到 (5,10) 补刀 E4（dmg10 杀 6HP）✓。Nils 到 (0,4)/(1,5)/(1,4)/(2,6) 全不可达（留 (0,7)；E10 没追 Nils）。EP 仅 E7 命中 Sain 7 → Sain 1HP 存活 → T12-K4（ch20_r2_011_t12k4.sav）。",
     "【重打】T12-K4 起点 crisis：Sain 1HP 被 E9 23@(8,12)、E10 5@(7,11)、E5 24@(7,10)、E7 4@(7,9) 贴身；E9 23HP 在 Oswin mov4 范围外打不到；T11 新增强援 E2 19@(23,14)、E4 23@(22,0)、E1 21@(18,7)、E11 21@(18,6) 出现。",
-    "【重打】监控：OCR 在回合切换瞬间可能为空 → 我的 monitor 对 \"map 且 OCR 空\" 盲按 A → 选中了 Sain（flag 0x51）并卡住（B 无效；A 两次：先出 Wait 菜单再 A 恢复，Sain 变 0x52 已待命）。以后 map 且 OCR 空时先截图/等待，不盲按 A。"
+    "【重打】监控：OCR 在回合切换瞬间可能为空 → 我的 monitor 对 \"map 且 OCR 空\" 盲按 A → 选中了 Sain（flag 0x51）并卡住（B 无效；A 两次：先出 Wait 菜单再 A 恢复，Sain 变 0x52 已待命）。以后 map 且 OCR 空时先截图/等待，不盲按 A。",
+    "【重打·商店★】地图 Armory (7,6) 可买 Iron sword 460G/Iron lance 360/Javelin 400/Iron axe 270/Hand axe 300；Vendor (7,12) 卖 Heal 600/Fire 560 等（本队无人可用）。Lyn 原物品（Red gem/Horseslayer/Longbow/Orion Bolt/Torch）全不可用 → 丢弃 Torch（Item→Torch→Discard，确认框默认 No 要按 Up→Yes）后，Lyn→(7,6) 买 Iron sword：金币 9330→8870G。",
+    "【重打·Lyn】带 Iron sword 的 Lyn Lv18（str12 skl17 spd20）双击：对 E5 14×2=28（杀）、E8 15×2=30（杀）、E2 12×2=24（杀）、E10 8×2=16（杀）、E9 8×2=16（23→7）、E4 8×2=16、E17 16×2=32（杀）。购物/丢弃消耗该单位行动。",
+    "【重打】ch20_r2_012_t10lyn.sav = T10-G + Lyn 已购物带剑（(7,6)，金币 8870G，其他未动）。从它走 K4 线 T10 → T11-LYN（0 阵亡）：Sain 2HP@(7,12)、Hector 8@(5,7)、Oswin 32@(9,8)、Lyn 28@(7,6)、Kent 2@(0,12)、Nils 6@(0,7)；敌 E4 14@(5,8)、E5 24@(7,7)、E7 4@(10,8)、E8 20@(3,7)、E9 23@(7,11)、E10 5@(6,12)…E2/E17 死。",
+    "【重打】监控事故：monitor timeout 期间对 dialogue/menu 反复按 A 会误入商店乱买（Sain 站在 Vendor (7,12) 上 → 花 8800G）。End Turn 前先存档（EP 前存点）只按固定次数 A 过 EP 最稳；发现 map+HUD 正常就立刻停。",
+    "【重打】下轮优先：从 T8 开始准备——T8 Lyn 丢 Torch；T9 Lyn→(7,6) 买 Iron sword（其余照 T9-G：Oswin 杀 E1、Eli→(5,12)、Sain→(5,13) Rescue Eli、Kent→(1,12)）；这样 T10 起 Lyn 可直接参战（T10 可杀 E10/E5/E4/E2/E8/E17）。"
   ],
   "chapter": 20
 }

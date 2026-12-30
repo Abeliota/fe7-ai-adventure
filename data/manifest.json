@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-31T06:27:35+08:00",
+  "generated_at": "2026-12-31T07:12:27+08:00",
   "current_state_updated_at": "2026-12-31T03:41:32+08:00",
   "generator": "tools/build_archive.py",
   "source_data": {
@@ -21,8 +21,8 @@
       "bytes": 107565
     },
     "current_state.json": {
-      "sha256": "05c4ac680feedeafe5483794505698654295545f7f64e537eff54d48f5f74f59",
-      "bytes": 22005
+      "sha256": "b6461338a34daae1050c4a88514aaa5a37b26d0cd70f140c97dbf74975ecdc1a",
+      "bytes": 24105
     },
     "experience_scenes.json": {
       "sha256": "0bf36f2448bfc0ce2467d23e2fc232a460dbb86a8ccd1324dfecaa8080ef4b45",
@@ -37,12 +37,12 @@
       "bytes": 8091
     },
     "metrics.json": {
-      "sha256": "dc62f662b33b1b376c062bd216f64370411b98f7f3f7fbc37b439a64e9587e07",
+      "sha256": "1d2aee1046309cf09d5b070a44168eb669dcd2e5b05231b5aad0fde55af5e020",
       "bytes": 7940
     },
     "saves_index.json": {
-      "sha256": "865076b8d217b5b51c7012b3c2aa9db7e3d0556b70401685c9cd0dba8dfdc293",
-      "bytes": 1227079
+      "sha256": "95eb3939041271ad7e5691ba75325f75de33c79ed62e007bf62695573b0d1050",
+      "bytes": 1228494
     },
     "screenshots.json": {
       "sha256": "578c87bca6f95e1cc2b1c68b1fd6025cbdacf47417faea65cf81439a34d268db",
@@ -57,8 +57,8 @@
       "bytes": 140078
     },
     "events.jsonl": {
-      "sha256": "84d00b110ea83bf429f29e36461c6723038390029841536b3287629753ac32fa",
-      "bytes": 992345
+      "sha256": "8eae4a0e20a1fe9ab6365285c2259bb9795aed7a3671b29858b26760701224d2",
+      "bytes": 994063
     },
     "experience_usage.jsonl": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -70,11 +70,11 @@
     "cleared": 20,
     "in_progress": 1,
     "characters": 43,
-    "events": 597,
+    "events": 598,
     "experiences": 21,
     "screenshots": 284,
-    "saves": 2631,
-    "saves_unique_sha256": 2617,
+    "saves": 2634,
+    "saves_unique_sha256": 2620,
     "audit_findings": 15,
     "timelines": 58,
     "avatars": 37,
