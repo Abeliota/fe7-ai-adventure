@@ -241,7 +241,8 @@
     "第20章已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37）；存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Nils、Kent（Merlinus HP0 后撤退/存活，非永久损失）。",
     "第21章 Kinship's Bond 已通关（Defend Nils 11 回合；章末存档菜单 Ch.21: Kinship's Bond 77:58.16）；存活 5/9：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23；本章阵亡 Isadora、Heath；Nils 为绿色 NPC，守住未阵亡。",
     "当前在 Ch.22 The Nabata / Living Legend 准备画面（Chapter22 / Preparations；目标 Defeat enemy）；恢复点 ch22_001_prep.sav；5 人待部署（Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255）。",
-    "后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20；Eliwood HP21/21）；本档案 current_state 仍按准备画面快照记录。"
+    "后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20；Eliwood HP21/21）；本档案 current_state 仍按准备画面快照记录。",
+    "Round 71 研究：T10-G 仍为官方 current（0 阵亡）。新增 ch20_r2_007_t11k.sav（EP 前存点，load 后 EP 自动跑→T11：Sain 3HP、E2/E17 死、0 阵亡）；T10-G 的 K3 线曾得到 T11：Sain 8HP@(6,13)、Hector 19@(5,7)、Oswin 33@(9,8)、Kent 2@(0,12)、E4 24@(5,9)、E5 24@(11,8)、E7 4@(10,8)、E8 20@(4,7)、E9 23@(7,9)、E10 5@(6,10)（E2/E17 死，0 阵亡），但重跑不稳定。"
   ],
   "recovery_point_sha256": "beae37b907f10e150ec57cef2d0b0d034ad7a39189b971bb1f5ca0ac3b3b123e",
   "enemy_scanned_count": 17,
@@ -279,7 +280,13 @@
     "（重打 T10 尝试 T10-T）Kent 留 (4,13)、Sain 留 (5,13)、Oswin 杀 E2、Nils→(0,7) → EP Sain+Kent 双亡（2 阵亡超限）→ 回载 T10。",
     "（重打 T10 尝试 T10-W4）Sain→(6,13)、Oswin 杀 E2、Nils→(0,7)、Kent 留 (4,13) → T11 仅 Kent 阵亡（1/1），但 Sain 3HP@(6,13) 被 E9/E10/E17 贴身必死 → 回载 T10。",
     "（重打 T10 尝试 V4，T10-G 线）Oswin→(7,10) 打 E9→5HP；Hector→(5,7) 打 E8→5HP；RNG 调序后 Kent→(0,12) 击杀 E17（Kent 2HP 存活）；Nils→(0,7) → EP Sain 被 E9/E10 夹杀（1 阵亡），Eli 7HP@(5,13) 被 E9/E10 贴身、Hector 5HP → T11 不可持续 → 回载 T10-G（0 阵亡）。",
-    "（重打 T10-G 尝试 V1/V2/V3/V5/V6）仅 1 场或无前置战斗时 RNG 固定 → Kent 均败；V6 中 Hector 背 Wil 移动仅 3 格到不了 (6,11)。"
+    "（重打 T10-G 尝试 V1/V2/V3/V5/V6）仅 1 场或无前置战斗时 RNG 固定 → Kent 均败；V6 中 Hector 背 Wil 移动仅 3 格到不了 (6,11)。",
+    "（T10-G 尝试 VA/VB）V4 序列后 Sain 留(5,13) 或移(7,13) → T10 EP Sain 阵亡、Eli 掉落 → 回载。",
+    "（T10-G 尝试 VD）Sain→(5,11) → T10 EP Sain+Kent 双亡（2 阵亡超限）→ 回载。",
+    "（T10-G 尝试 VC/VE）Sain→(6,13)/(7,12) → T10 EP 仅 Kent 阵亡（1/1），Sain 8HP 存活；T11 被 E2 20@(5,9)、E4 24 等威胁 → 未继续。",
+    "（T10-G 尝试 K1/K2）先 Oswin 秒 E2 再 Hector 打 E8 → Kent 失败（0HP）→ 回载。",
+    "（T10-G 尝试 K3）先 Hector 打 E8、Oswin 秒 E2、Kent 杀 E17 → 成功（E2/E17 死，0 阵亡）；T10 EP 首次得到 Sain 8HP@(6,13) 存活；重跑时 EP 结果有变（Sain 阵亡）。",
+    "（T11K 线）ch20_r2_007_t11k.sav = T10 结束/EP 前存点（monitor 在 EP 开始误判）；load 后 EP 跑出真 T11：Sain 3HP，E9 23@(6,14)、E10 5@(6,12) 贴身 → E9 会杀 Sain → 未继续。"
   ],
   "formal_time_magic_current_attempt": 0,
   "recon_zh": "第20章重打（restart-02）T10 起点（ch20_r2_005_t10.sav）：全员 9 人存活——Eli 7/20@(5,13) 被 Sain 背；Sain 8/24@(5,13) 中毒；Hector 26/26@(5,6) 背 Wil；Lyn 28/29@(6,9)；Oswin 33/39@(9,8) 中毒；Kent 2/25@(4,13)；Merlinus 21/21；Nils 6/14@(3,7)。敌 17（见 enemy_positions），视野内 7 个。",
@@ -328,7 +335,13 @@
     "【重打】E4（cls44 Mercenary/Hero 类）移动力 ≥7（T9→T10 走 7 格，T10→T11 走 5~7 格），会追到 (5,13) 一带威胁 Eli/Sain。",
     "【重打】敌人武器：E8/E15/E16/E17=Lightning(0x3e)（E8 对 Hector(res0) 7伤、对 Eli(res2) 5伤、对 Nils(res4) 3~4伤）；E9/E10=Poison lance(0x18，会下毒)；E1/E11=Iron lance 重甲；E2/E14=Steel bow；E4=Steel sword；E5/E6/E7=Hand axe/Steel axe/Poison axe；Boss=银斧+钢弓。",
     "【重打】T9 起点时 E17(0,12) 在迷雾中不可见（Kent 走到 (1,12) 菜单也无 Attack）——迷雾可见性按回合开始站位判定。T9-G 让 Kent→(1,12) 结束回合，EP 被 E17 打（5→2）后 E17 于 T10-G 现身 (0,13)，Kent 可先手击杀（Steel sword 14×2 命中79%，E17 反击 Lightning 4伤 87%）。",
-    "【重打】T10-G 核心困局：E9 23@(7,9)+E10 5@(6,10) 只有 Oswin 能打（相邻）；Sain 8HP@(5,13) 被两者合计 ≥8伤夹杀（reach6 覆盖 Sain 全部可达格）。T10 必须设法先杀/引开 E9/E10 之一；否则 Sain 阵亡（1/1）后 T11 Eli 7HP 被 5HP 毒枪兵贴身且走不出 E9 reach，Hector 5HP 被 E8 91% 杀 → 不可持续。"
+    "【重打】T10-G 核心困局：E9 23@(7,9)+E10 5@(6,10) 只有 Oswin 能打（相邻）；Sain 8HP@(5,13) 被两者合计 ≥8伤夹杀（reach6 覆盖 Sain 全部可达格）。T10 必须设法先杀/引开 E9/E10 之一；否则 Sain 阵亡（1/1）后 T11 Eli 7HP 被 5HP 毒枪兵贴身且走不出 E9 reach，Hector 5HP 被 E8 91% 杀 → 不可持续。",
+    "【重打 T10-G】敌人元组=(索引,x,y,HP)。E2 是 20HP 弓兵（Steel bow），可杀 8HP Sain(8伤)/7HP Eli(11伤)；E9/E10 是 Poison lance 兵（6伤/毒）。",
+    "【重打 T10-G】Sain 落点实验（V4 线）：留(5,13)或(7,13)→T10 EP Sain 阵亡；→(6,13)或(7,12)→仅 Kent 阵亡（1/1）Sain 存活；→(5,11)→Sain+Kent 双亡。T10 EP 后 Sain 血线是关键：Sain ≤6HP 时 E9/E10/E4 等任一命中即死。",
+    "【重打 T10-G】K 方案：先 Hector 打 E8 再 Oswin 秒 E2（Steel lance 22 92%）再 Kent 打 E17 → Kent 成功（E2/E17 死，0 阵亡）。顺序反了（先 Oswin 秒 E2 再 Hector）Kent 就失败 —— RNG 对\"战斗顺序/是否一击秒杀（少反击掷骰）\"敏感。",
+    "【重打 T10-G】敌方 EP 结果重跑不一定一致（K3 两次：一次 Sain 存活、一次 Sain 阵亡）→ 需要重试取好结果。",
+    "【重打】monitor 误判：End Turn 后 EP 开始瞬间（flags 清0、map 显示）就会被当成\"下一玩家回合\"；应确认敌人已移动/保持等待。ch20_r2_007_t11k.sav 即为此类 EP 前存点；加载后 EP 自动跑，到达真 T11（Sain 3HP、E9 23@(6,14)、E10 5@(6,12)、E2/E17 死、0 阵亡）。",
+    "【重打】T11 该状态（Sain 3HP）：E9 23HP@(6,14) 贴 Sain，6 伤 ≥3HP 可杀；E9 23HP 一轮打不死（Oswin 18/6 伤、Kent 6 伤）→ 需要 T10 结束时 Sain HP 更高或 E9 已死。"
   ],
   "chapter": 20
 }
