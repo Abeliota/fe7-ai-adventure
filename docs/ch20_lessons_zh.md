@@ -414,3 +414,9 @@
 - 章末存档菜单后进入 Ch.21 开场剧情（Jaffar/Nino/Nils 等对白）→ **Ch.21 Preparations 画面**：标题 "Chapter 21"，目标 **Defend Nils**，菜单 Pick Units / Trade / Fortune / Check Map / Save（START: Fight!）。
 - 存档：`saves/states/ch21_001_prep.sav`。下一章敌人 6 个（内存：E0 34HP@(6,5)、E1 36@(5,3)、E2 41@(3,3)、E3 45@(4,4)、E4 38@(5,1)、E5 44@(4,2)）；我方名单（255,x 待部署，满血）：Eliwood Lv3 20/20、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39（另 Sain/Kent/Wil/Merlinus/Ninian/Nils 在名单里，flag 0x9/0xd 混合）。
 - 下一步：Ch.21 部署（Pick Units）→ 开始新章节。
+
+## R1332 Ch.21 Kinship's Bond T1 起点（Defend Nils）
+- 部署：只可选 4 人（Eliwood/Hector/Lyn/Oswin）+ 自动部署 Merlinus（Deploy Merlinus 提示→A）。
+- T1 地图（已存档 ch21_002_t1.sav）：Eliwood Lv3 20/20@(11,2)（Rapier28/Mine1/Light Rune1）；Hector Lv8 26/26@(9,1)（Longsword18/Thunder35，均不可用）；Lyn Lv18 29/29@(11,1)（无可用武器，Torch5/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）；Oswin Lv20 39/39@(12,1)（Javelin3+20、Pure water2、Restore10、Shine30）；Merlinus Lv8 21/21@(8,2)。
+- 敌 14：E0 38@(10,21)、E1 24@(10,19)、E2 25@(4,11)、E3 26@(18,14)、E4 25@(17,11)、E5 20@(1,17)、E6 26@(3,12)、E7 19@(11,15)、E8 20@(16,14)、E9 20@(5,14)、E10 20@(11,19)、E11 24@(10,15)、E12 24@(21,15)、E13 28@(0,15)。地图比第20章大（y 到 21）。
+- 目标：Defend Nils（保护 Nils）。Nils/Ninian 未在场上（名单 0xd）。
