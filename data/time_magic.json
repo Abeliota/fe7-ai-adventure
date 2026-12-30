@@ -734,108 +734,6 @@
       ],
       "confidence": "high",
       "timeline_id": "ch18-restart-01"
-    },
-    {
-      "id": "loss-ch20-wil-t4",
-      "chapter_id": "ch20",
-      "turn": 4,
-      "phase": "enemy_phase",
-      "character_id": "wil",
-      "cause_zh": "第20章 T4 敌方阶段：Wil 13HP@(7,9) 被 E11(8,9)+E12(7,10) 夹击阵亡；T4 攻击后未能撤离，接受本章第 1 名永久损失。",
-      "reloaded": false,
-      "counted_formal": false,
-      "later_note_zh": "本章永久损失 1/4（Sain、Wil、Nils、Kent）；均为非领主，未触发 GAME OVER。",
-      "evidence": [
-        "saves/states/ch20_010_t4.sav",
-        "saves/states/ch20_011_t5.sav"
-      ],
-      "confidence": "high",
-      "timeline_id": "ch20-restart-01"
-    },
-    {
-      "id": "loss-ch20-nils-t9",
-      "chapter_id": "ch20",
-      "turn": 9,
-      "phase": "enemy_phase",
-      "character_id": "nils",
-      "cause_zh": "第20章 T9 敌方阶段：Nils 1HP@(7,7) 被 E7 Shine 击杀（0/14）；Nils 的 Elixir×3 随其阵亡消失。",
-      "reloaded": false,
-      "counted_formal": false,
-      "later_note_zh": "本章永久损失 2/4；Nils 为本章可操作单位，阵亡不触发 GAME OVER。",
-      "evidence": [
-        "saves/states/ch20_029_t9f.sav",
-        "saves/states/ch20_030_t10e.sav"
-      ],
-      "confidence": "high",
-      "timeline_id": "ch20-restart-01"
-    },
-    {
-      "id": "loss-ch20-sain-t10",
-      "chapter_id": "ch20",
-      "turn": 10,
-      "phase": "enemy_phase",
-      "character_id": "sain",
-      "cause_zh": "第20章 T10 敌方阶段：Sain 11/24@(7,6) 被集火阵亡（HP11→0）；非领主，未触发 GAME OVER。",
-      "reloaded": false,
-      "counted_formal": false,
-      "later_note_zh": "本章永久损失 3/4；此后队伍仅剩 Eliwood/Hector/Lyn/Oswin/Kent。",
-      "evidence": [
-        "saves/states/ch20_030_t10e.sav",
-        "saves/states/ch20_032_t11b.sav"
-      ],
-      "confidence": "high",
-      "timeline_id": "ch20-restart-01"
-    },
-    {
-      "id": "loss-ch20-kent-t34",
-      "chapter_id": "ch20",
-      "turn": 34,
-      "phase": "player_phase_start",
-      "character_id": "kent",
-      "cause_zh": "第20章 T34 回合开始：Kent 2/25@(18,7) 中毒毒发 -3HP → HP0 阵亡（T33 EP 后；R1330 记作 T33 毒发）。",
-      "reloaded": false,
-      "counted_formal": false,
-      "later_note_zh": "本章永久损失 4/4（Sain、Wil、Nils、Kent）；均为非领主，未触发 GAME OVER。",
-      "evidence": [
-        "saves/states/ch20_047_t33.sav",
-        "saves/states/ch20_053_t34.sav"
-      ],
-      "confidence": "high",
-      "timeline_id": "ch20-restart-01"
-    },
-    {
-      "id": "loss-ch21-isadora-t9",
-      "chapter_id": "ch21",
-      "turn": 9,
-      "phase": "enemy_phase",
-      "character_id": "isadora",
-      "cause_zh": "第21章 T9 敌方阶段：Isadora 在 (11,5) 被围杀阵亡（第21章自动加入，28/28）。",
-      "reloaded": false,
-      "counted_formal": false,
-      "later_note_zh": "本章永久损失 1/2（Isadora、Heath）；均为非领主，未触发 GAME OVER。",
-      "evidence": [
-        "saves/states/ch21_006_t9.sav",
-        "saves/states/ch21_008_t11.sav"
-      ],
-      "confidence": "high",
-      "timeline_id": "ch21-restart-01"
-    },
-    {
-      "id": "loss-ch21-heath-t9",
-      "chapter_id": "ch21",
-      "turn": 9,
-      "phase": "enemy_phase",
-      "character_id": "heath",
-      "cause_zh": "第21章 T9 敌方阶段：Heath 在 (11,4) 前线被集火阵亡（Wyvern Rider，28HP，Javelin；可被 Eliwood 说服加入）。",
-      "reloaded": false,
-      "counted_formal": false,
-      "later_note_zh": "本章永久损失 2/2（Isadora、Heath）；均为非领主，未触发 GAME OVER。",
-      "evidence": [
-        "saves/states/ch21_006_t9.sav",
-        "saves/states/ch21_008_t11.sav"
-      ],
-      "confidence": "high",
-      "timeline_id": "ch21-restart-01"
     }
   ],
   "ordinary_undo": {
@@ -1975,9 +1873,117 @@
       "attempt_outcome": "superseded_by_restart",
       "voided_by_restart": "ch16x-restart-01",
       "voided_at": "2026-12-23T00:34:49+08:00"
+    },
+    {
+      "id": "loss-ch20-wil-t4",
+      "chapter_id": "ch20",
+      "turn": 4,
+      "phase": "enemy_phase",
+      "character_id": "wil",
+      "cause_zh": "第20章 T4 敌方阶段：Wil 13HP@(7,9) 被 E11(8,9)+E12(7,10) 夹击阵亡；T4 攻击后未能撤离，接受本章第 1 名永久损失。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "本章永久损失 1/4（Sain、Wil、Nils、Kent）；均为非领主，未触发 GAME OVER。",
+      "evidence": [
+        "saves/states/ch20_010_t4.sav",
+        "saves/states/ch20_011_t5.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch20-restart-01",
+      "note_zh": "旧线 ch20-restart-01 / ch21-restart-01 阵亡；用户新规后重打，不计入当前永久损失。"
+    },
+    {
+      "id": "loss-ch20-nils-t9",
+      "chapter_id": "ch20",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "nils",
+      "cause_zh": "第20章 T9 敌方阶段：Nils 1HP@(7,7) 被 E7 Shine 击杀（0/14）；Nils 的 Elixir×3 随其阵亡消失。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "本章永久损失 2/4；Nils 为本章可操作单位，阵亡不触发 GAME OVER。",
+      "evidence": [
+        "saves/states/ch20_029_t9f.sav",
+        "saves/states/ch20_030_t10e.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch20-restart-01",
+      "note_zh": "旧线 ch20-restart-01 / ch21-restart-01 阵亡；用户新规后重打，不计入当前永久损失。"
+    },
+    {
+      "id": "loss-ch20-sain-t10",
+      "chapter_id": "ch20",
+      "turn": 10,
+      "phase": "enemy_phase",
+      "character_id": "sain",
+      "cause_zh": "第20章 T10 敌方阶段：Sain 11/24@(7,6) 被集火阵亡（HP11→0）；非领主，未触发 GAME OVER。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "本章永久损失 3/4；此后队伍仅剩 Eliwood/Hector/Lyn/Oswin/Kent。",
+      "evidence": [
+        "saves/states/ch20_030_t10e.sav",
+        "saves/states/ch20_032_t11b.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch20-restart-01",
+      "note_zh": "旧线 ch20-restart-01 / ch21-restart-01 阵亡；用户新规后重打，不计入当前永久损失。"
+    },
+    {
+      "id": "loss-ch20-kent-t34",
+      "chapter_id": "ch20",
+      "turn": 34,
+      "phase": "player_phase_start",
+      "character_id": "kent",
+      "cause_zh": "第20章 T34 回合开始：Kent 2/25@(18,7) 中毒毒发 -3HP → HP0 阵亡（T33 EP 后；R1330 记作 T33 毒发）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "本章永久损失 4/4（Sain、Wil、Nils、Kent）；均为非领主，未触发 GAME OVER。",
+      "evidence": [
+        "saves/states/ch20_047_t33.sav",
+        "saves/states/ch20_053_t34.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch20-restart-01",
+      "note_zh": "旧线 ch20-restart-01 / ch21-restart-01 阵亡；用户新规后重打，不计入当前永久损失。"
+    },
+    {
+      "id": "loss-ch21-isadora-t9",
+      "chapter_id": "ch21",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "isadora",
+      "cause_zh": "第21章 T9 敌方阶段：Isadora 在 (11,5) 被围杀阵亡（第21章自动加入，28/28）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "本章永久损失 1/2（Isadora、Heath）；均为非领主，未触发 GAME OVER。",
+      "evidence": [
+        "saves/states/ch21_006_t9.sav",
+        "saves/states/ch21_008_t11.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch21-restart-01",
+      "note_zh": "旧线 ch20-restart-01 / ch21-restart-01 阵亡；用户新规后重打，不计入当前永久损失。"
+    },
+    {
+      "id": "loss-ch21-heath-t9",
+      "chapter_id": "ch21",
+      "turn": 9,
+      "phase": "enemy_phase",
+      "character_id": "heath",
+      "cause_zh": "第21章 T9 敌方阶段：Heath 在 (11,4) 前线被集火阵亡（Wyvern Rider，28HP，Javelin；可被 Eliwood 说服加入）。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "本章永久损失 2/2（Isadora、Heath）；均为非领主，未触发 GAME OVER。",
+      "evidence": [
+        "saves/states/ch21_006_t9.sav",
+        "saves/states/ch21_008_t11.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch21-restart-01",
+      "note_zh": "旧线 ch20-restart-01 / ch21-restart-01 阵亡；用户新规后重打，不计入当前永久损失。"
     }
   ],
-  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。 第16章追加：ch16-restart-05 Turn9 Eliwood阵亡GAME OVER后，按授权第6次从章首重开ch16-restart-07（正式5/5不重置，全局23）。 第16章追加：ch16-restart-07 Turn9 Serra阵亡后，按授权第7次从章首重开ch16-restart-08（正式5/5不重置，全局23）。 用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。 用户2026-12-21指示：“每次从章首重试时，更新时间魔法的可用次数。”本尝试ch16-restart-08恢复可用5次；Turn23敌阶段Lowen阵亡、Turn24 Rebecca攻击红22时被Flux反击阵亡后，使用其中1次正式时间魔法读回Turn23起点ch16_162重做（Lowen/Rebecca均存活）；当前尝试已用1/5、剩余4。 用户2026-12-21进一步指示：“你记住你现在这一关卡的经验，然后上网查一查这一关的攻略，然后重启这一章，刷新时间魔法的次数，尝试完成这一章。”→已整理实战经验并查阅外部攻略（reports/ch16_guide.md；RPGClassics/IGN/FireEmblemWiki等），从第16章Turn1起点开启新尝试ch16-restart-09（第10次章首尝试/第9次章首重试）；按新规刷新本尝试正式时间魔法可用次数为5（used0/remaining5）；历史全局23不抹去。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”新线ch16-restart-09刷新5次；Turn11首次尝试中Bartre阵亡后，使用本尝试第1次时间魔法（rtm-ch16-09-01）读回Turn11起点ch16_190重做，保住Bartre；当前尝试已用1/5、剩余4。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”restart-09刷新5次；rtm-ch16-09-01回Turn11救Bartre（用1）；Turn16第一次Eliwood在9,14阵亡→GAME OVER，用rtm-ch16-09-02读回Turn16起点ch16_202重做（用2）；当前尝试已用2/5、剩余3。 用户2026-12-21新规：每次章首重试刷新正式时间魔法可用次数为5。restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre（用1）；rtm-ch16-09-02回Turn16救Eliwood（用2）；Turn26 Eliwood在6,11被红5 Flux击杀→GAME OVER，用rtm-ch16-09-03读回Turn26起点ch16_228重做（用3）；当前已用3/5、剩余2。 ch16-restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre；rtm-ch16-09-02回Turn16救Eliwood；rtm-ch16-09-03回Turn26救Eliwood（红5 Flux）；rtm-ch16-09-04回Turn38救Hector（红7 Flux，Hector阵亡→GAME OVER）；当前已用4/5、剩余1；历史全局23保留。 ch16-restart-09刷新5次已全部用完：rtm-ch16-09-01回Turn11救Bartre；-02回Turn16救Eliwood；-03回Turn26救Eliwood（红5 Flux）；-04回Turn38救Hector（红7 Flux GAME OVER）；-05回Turn39救Eliwood（红2 Steelbow GAME OVER）；当前已用5/5、剩余0；正式全局23保留。 restart-10：第11次章首尝试，因restart-09 Turn47残阵6人无远程+时间魔法耗尽无法收尾而重启；按用户“每次章首重试刷新时间魔法可用次数”规则刷新5次（0用5剩）；restart-09已用5次封存，历史全局23不重置。 restart-11：restart-10 GAME OVER且5/5用尽后章首重试；按用户规则刷新5次（0用5剩）；历史全局23不重置。 restart-11：rtm-ch16-11-01（Turn11重做；误以为Serra有Heal staff结果她只剩Vulnerary）；当前已用1/5、剩4；历史全局23保留。",
+  "rule_addendum_zh": "用户2026-12-20指示：“如果时间魔法用尽，就从这一章的开始重试。”据此在第15章正式时间魔法5/5用尽并GAME OVER后，从第15章 Turn1 起点开启新重试线 ch15-restart-01；正式时间魔法计数不重置（total仍18；ch15 used5/5 remaining0），本次章节重开不计正式回档。 2026-12-21（本地时间）：第16章Turn1首次尝试Eliwood阵亡GAME OVER→正式回档Turn1起点（tm-ch16-01，ch16 used1/5，全局19）。 第16章追加：Turn2误触End Turn致Serra阵亡→tm-ch16-02（used2，global20）；Turn3 Serra被射杀→tm-ch16-03（used3，global21）；Turn3重打Rebecca杀红17、Guy携Serra成功。 第16章：正式5/5用尽后（tm-ch16-04/05），按用户授权从Turn1起点重开ch16-restart-01；正式不重置，全局23。 第16章追加：ch16-restart-01 Turn3 Rebecca阵亡后，按授权第二次从章首重开ch16-restart-02（正式5/5不重置，全局23）。 第16章追加：ch16-restart-02 Turn9 Guy/Serra/Dorcas阵亡后，按授权第3次从章首重开ch16-restart-03（正式5/5不重置，全局23）。 第16章追加：ch16-restart-03 Turn8 Rebecca阵亡后，按授权第4次从章首重开ch16-restart-04（正式5/5不重置，全局23）。 第16章追加：ch16-restart-04 Turn9 Guy阵亡后，按授权第5次从章首重开ch16-restart-05（正式5/5不重置，全局23）。 第16章追加：ch16-restart-05 Turn9 Eliwood阵亡GAME OVER后，按授权第6次从章首重开ch16-restart-07（正式5/5不重置，全局23）。 第16章追加：ch16-restart-07 Turn9 Serra阵亡后，按授权第7次从章首重开ch16-restart-08（正式5/5不重置，全局23）。 用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。 用户2026-12-21指示：“每次从章首重试时，更新时间魔法的可用次数。”本尝试ch16-restart-08恢复可用5次；Turn23敌阶段Lowen阵亡、Turn24 Rebecca攻击红22时被Flux反击阵亡后，使用其中1次正式时间魔法读回Turn23起点ch16_162重做（Lowen/Rebecca均存活）；当前尝试已用1/5、剩余4。 用户2026-12-21进一步指示：“你记住你现在这一关卡的经验，然后上网查一查这一关的攻略，然后重启这一章，刷新时间魔法的次数，尝试完成这一章。”→已整理实战经验并查阅外部攻略（reports/ch16_guide.md；RPGClassics/IGN/FireEmblemWiki等），从第16章Turn1起点开启新尝试ch16-restart-09（第10次章首尝试/第9次章首重试）；按新规刷新本尝试正式时间魔法可用次数为5（used0/remaining5）；历史全局23不抹去。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”新线ch16-restart-09刷新5次；Turn11首次尝试中Bartre阵亡后，使用本尝试第1次时间魔法（rtm-ch16-09-01）读回Turn11起点ch16_190重做，保住Bartre；当前尝试已用1/5、剩余4。 用户2026-12-21：“每次从章首重试时，更新时间魔法的可用次数。”restart-09刷新5次；rtm-ch16-09-01回Turn11救Bartre（用1）；Turn16第一次Eliwood在9,14阵亡→GAME OVER，用rtm-ch16-09-02读回Turn16起点ch16_202重做（用2）；当前尝试已用2/5、剩余3。 用户2026-12-21新规：每次章首重试刷新正式时间魔法可用次数为5。restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre（用1）；rtm-ch16-09-02回Turn16救Eliwood（用2）；Turn26 Eliwood在6,11被红5 Flux击杀→GAME OVER，用rtm-ch16-09-03读回Turn26起点ch16_228重做（用3）；当前已用3/5、剩余2。 ch16-restart-09刷新5次：rtm-ch16-09-01回Turn11救Bartre；rtm-ch16-09-02回Turn16救Eliwood；rtm-ch16-09-03回Turn26救Eliwood（红5 Flux）；rtm-ch16-09-04回Turn38救Hector（红7 Flux，Hector阵亡→GAME OVER）；当前已用4/5、剩余1；历史全局23保留。 ch16-restart-09刷新5次已全部用完：rtm-ch16-09-01回Turn11救Bartre；-02回Turn16救Eliwood；-03回Turn26救Eliwood（红5 Flux）；-04回Turn38救Hector（红7 Flux GAME OVER）；-05回Turn39救Eliwood（红2 Steelbow GAME OVER）；当前已用5/5、剩余0；正式全局23保留。 restart-10：第11次章首尝试，因restart-09 Turn47残阵6人无远程+时间魔法耗尽无法收尾而重启；按用户“每次章首重试刷新时间魔法可用次数”规则刷新5次（0用5剩）；restart-09已用5次封存，历史全局23不重置。 restart-11：restart-10 GAME OVER且5/5用尽后章首重试；按用户规则刷新5次（0用5剩）；历史全局23不重置。 restart-11：rtm-ch16-11-01（Turn11重做；误以为Serra有Heal staff结果她只剩Vulnerary）；当前已用1/5、剩4；历史全局23保留。 【2026-12-31 用户新规】每场最多只能战损1人；第20章因此重打（ch20-restart-02），T5→T9 全员存活。",
   "chapter_restarts": [
     {
       "id": "restart-ch15-01",
@@ -2585,6 +2591,17 @@
         "saves/states/ch16_408_t1_restart12.sav"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "restart-ch20-02",
+      "chapter_id": "ch20",
+      "attempt_index": 2,
+      "authorized_by_zh": "用户2026-12-31指示：「第20章重打吧，我不同意这么高的战损，我希望每场最多只能战损一人」",
+      "reason_zh": "旧线 ch20-restart-01 永久阵亡 Sain/Wil/Nils/Kent 共4人，超出新规（每场最多1人）；整章回载 T5 起点重打。",
+      "from_timeline_id": "ch20-restart-01",
+      "new_timeline_id": "ch20-restart-02",
+      "from_checkpoint": "saves/states/ch20_013_t5.sav",
+      "new_checkpoint": "saves/states/ch20_r2_004_t9.sav"
     }
   ],
   "retry_refill_policy_zh": "用户2026-12-21指示：“对了，每次从章首重试时，更新时间魔法的可用次数。”→自本条起，每次从章首重试的新尝试恢复该章的正式时间魔法可用额度为 5 次（本尝试 ch16-restart-08：已用0/上限5/剩余5）；此前已消耗的正式次数（ch16 5次、全局23次）保留为历史记录，不抹去；重试并非正式回档。已为 ch16-restart-01…08 补记重试额度5次；当前线 ch16-restart-08 可用5次。",
@@ -3213,5 +3230,5 @@
       "recorded_at": "2026-12-23T00:34:49+08:00"
     }
   ],
-  "updated_at": "2026-12-30T16:47:25+08:00"
+  "updated_at": "2026-12-31T03:23:13+08:00"
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-30T16:47:25+08:00",
+  "updated_at": "2026-12-31T03:23:13+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -858,12 +858,12 @@
       "id": "ch20-restart-01",
       "chapter_id": "ch20",
       "label_zh": "第20章 New Resolve restart-01（R1289 开局 → T35 通关，CLEARED）",
-      "status": "final",
+      "status": "superseded",
       "started_at": "2026-12-29T01:42:08+08:00",
       "latest_checkpoint": "saves/states/ch20_054_cleared.sav",
       "latest_turn": 35,
       "turns": 34,
-      "summary_zh": "第20章 New Resolve（Defeat Oleg）已通关（ch20-restart-01）：R1289 从第19章通关进入 T1（敌18、Boss Oleg 42@(24,13)）；T1–T33 多次重打，Wil（T4 EP）、Nils/Merlinus（T9 EP）、Sain（T10 EP）先后永久阵亡。T33 回载 047_t33 后，Oswin 在 (23,6) 森林 2 格外 Javelin 打 Boss（42→32），EP 反击击杀 E6/E14；T34 Boss 在迷雾外打不到，等 EP 被 Boss 打（17→2）+ 反击（32→22）；T35 原地打（22→12），Boss 反击落空，EP 反击致死 → 章节通关；Kent 于 T33 EP 后毒发阵亡。章末存档菜单 Ch.20: New Resolve 70:57.37 → Ch.21 Kinship's Bond 开场。结果：存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Merlinus、Nils、Kent；存档 ch20_054_cleared.sav。完整经验见 docs/ch20_lessons_zh.md。",
+      "summary_zh": "第20章 New Resolve（Defeat Oleg）已通关（ch20-restart-01）：R1289 从第19章通关进入 T1（敌18、Boss Oleg 42@(24,13)）；T1–T33 多次重打，Wil（T4 EP）、Nils/Merlinus（T9 EP）、Sain（T10 EP）先后永久阵亡。T33 回载 047_t33 后，Oswin 在 (23,6) 森林 2 格外 Javelin 打 Boss（42→32），EP 反击击杀 E6/E14；T34 Boss 在迷雾外打不到，等 EP 被 Boss 打（17→2）+ 反击（32→22）；T35 原地打（22→12），Boss 反击落空，EP 反击致死 → 章节通关；Kent 于 T33 EP 后毒发阵亡。章末存档菜单 Ch.20: New Resolve 70:57.37 → Ch.21 Kinship's Bond 开场。结果：存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Merlinus、Nils、Kent；存档 ch20_054_cleared.sav。完整经验见 docs/ch20_lessons_zh.md。【已作废】用户2026-12-31指示：第20章战损过高（4人）不可接受、每场最多只能战损1人 → 整章重打（ch20-restart-02），旧线阵亡记录转入失败尝试历史。",
       "source": "real_play_mgba",
       "confidence": "high",
       "ended_at": "2026-12-30T12:32:44+08:00",
@@ -873,10 +873,26 @@
       ]
     },
     {
+      "id": "ch20-restart-02",
+      "chapter_id": "ch20",
+      "label_zh": "第20章 New Resolve restart-02（用户新规每场最多战损1人；自 ch20_013_t5 起 T5→T9 全员存活，进行中）",
+      "status": "active",
+      "started_at": "2026-12-31T03:23:13+08:00",
+      "latest_checkpoint": "saves/states/ch20_r2_004_t9.sav",
+      "latest_turn": 9,
+      "turns": 8,
+      "save_prefixes": [
+        "ch20_r2_"
+      ],
+      "summary_zh": "第20章重打（ch20-restart-02）：用户指示「每场最多只能战损一人」，作废旧 ch20-restart-01（4阵亡）及之后 Ch21/Ch22 进度。自 ch20_013_t5.sav（T5 起点，全员9人存活）重打：T5 击杀 E10/E11/E2 并救下 Wil（Hector 背起）；T6 杀 E2/E4（得 Antitoxin）；T7 放下 Nils、Hector 买 Iron axe、Kent 解毒；T8 迷雾无法攻击→全员避 E1/E8、Nils→(3,7)、Oswin 前压(11,8)；T9 起点（ch20_r2_004_t9.sav）全员 9 人存活（Eli 7/20、Hector 26/26、Lyn 28/29、Oswin 36/39中毒、Sain 8/24中毒、Kent 5/25已解毒、Wil 4/28被背、Merlinus 21/21、Nils 6/14）。T9 尝试1导致 Sain 阵亡 → 已回载 T9 起点（当前 0 阵亡）。完整经验见 docs/ch20_lessons_zh.md R1336。",
+      "source": "real_play_mgba",
+      "confidence": "high"
+    },
+    {
       "id": "ch21-restart-01",
       "chapter_id": "ch21",
       "label_zh": "第21章 Kinship's Bond restart-01（Ch.20 通关后进入 → T11 通关，CLEARED）",
-      "status": "final",
+      "status": "superseded",
       "started_at": "2026-12-30T12:21:55+08:00",
       "latest_checkpoint": "saves/states/ch21_009_cleared.sav",
       "latest_turn": 11,
@@ -884,7 +900,7 @@
       "save_prefixes": [
         "ch21_"
       ],
-      "summary_zh": "第21章 Kinship's Bond（Defend Nils）已通关（ch21-restart-01）：T1 4 人（Eliwood/Hector/Lyn/Oswin）+ Merlinus 部署，Isadora 自动加入，Nils 为绿色 NPC 10/10@(10,1)；敌 14，Boss Eubans 38@(10,21)。T9 起从 ch21_006_t9.sav 走通关线：Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)；T9 EP Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T10 Eliwood→(11,1)、Hector→(11,3)、Oswin Javelin 杀 E10；T11（HUD Last Turn）全员待命，EP 后守住 Nils 通关。章末存档菜单 Ch.21: Kinship's Bond 77:58.16 → 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 准备画面。结果：存活 5/9（Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23）；本章阵亡 Isadora、Heath；Nils 为绿色 NPC，守住未阵亡。失败尝试：T3 Oswin 离开 (10,3) → Nils 被杀 GAME OVER；T9 两次 Eliwood 在 (11,2) 被弓箭手/飞龙杀 GAME OVER。完整经验见 docs/ch20_lessons_zh.md。",
+      "summary_zh": "第21章 Kinship's Bond（Defend Nils）已通关（ch21-restart-01）：T1 4 人（Eliwood/Hector/Lyn/Oswin）+ Merlinus 部署，Isadora 自动加入，Nils 为绿色 NPC 10/10@(10,1)；敌 14，Boss Eubans 38@(10,21)。T9 起从 ch21_006_t9.sav 走通关线：Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)；T9 EP Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T10 Eliwood→(11,1)、Hector→(11,3)、Oswin Javelin 杀 E10；T11（HUD Last Turn）全员待命，EP 后守住 Nils 通关。章末存档菜单 Ch.21: Kinship's Bond 77:58.16 → 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 准备画面。结果：存活 5/9（Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23）；本章阵亡 Isadora、Heath；Nils 为绿色 NPC，守住未阵亡。失败尝试：T3 Oswin 离开 (10,3) → Nils 被杀 GAME OVER；T9 两次 Eliwood 在 (11,2) 被弓箭手/飞龙杀 GAME OVER。完整经验见 docs/ch20_lessons_zh.md。【已作废】第20章按新规重打（ch20-restart-02）后，Ch21/Ch22 旧线进度一并作废，待重打通关后重打。",
       "source": "real_play_mgba",
       "confidence": "high",
       "ended_at": "2026-12-30T16:47:25+08:00",
@@ -894,7 +910,7 @@
       "id": "ch22-prep",
       "chapter_id": "ch22",
       "label_zh": "第22章 The Nabata / Living Legend（Ch.21 通关后进入；准备画面）",
-      "status": "active",
+      "status": "superseded",
       "started_at": "2026-12-30T16:18:30+08:00",
       "latest_checkpoint": "saves/states/ch22_001_prep.sav",
       "latest_turn": 0,
@@ -902,7 +918,7 @@
       "save_prefixes": [
         "ch22_"
       ],
-      "summary_zh": "第21章 Kinship's Bond 已通关（Defend Nils 11 回合；章末存档菜单 Ch.21: Kinship's Bond 77:58.16），存活 5/9（Eliwood、Hector、Lyn、Oswin、Merlinus）；本章阵亡 Isadora、Heath，Nils 为绿色 NPC 守住。→ 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 开场 → 准备画面（Chapter22 / Preparations；目标 Defeat enemy）。准备画面 5 人待部署（满血）：Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。准备存档 ch22_001_prep.sav；后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20）。",
+      "summary_zh": "第21章 Kinship's Bond 已通关（Defend Nils 11 回合；章末存档菜单 Ch.21: Kinship's Bond 77:58.16），存活 5/9（Eliwood、Hector、Lyn、Oswin、Merlinus）；本章阵亡 Isadora、Heath，Nils 为绿色 NPC 守住。→ 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 开场 → 准备画面（Chapter22 / Preparations；目标 Defeat enemy）。准备画面 5 人待部署（满血）：Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。准备存档 ch22_001_prep.sav；后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20）。【已作废】第20章按新规重打（ch20-restart-02）后作废，待重打。",
       "source": "real_play_mgba",
       "confidence": "high"
     }

@@ -2119,8 +2119,8 @@
         "琳篇"
       ],
       "biography_zh": "凯林的骑士，肯特的搭档；轻浮但可靠的前排。",
-      "current_status": "defeated",
-      "status_note_zh": "第20章 T10 EP 阵亡；永久损失。",
+      "current_status": "active",
+      "status_note_zh": "第20章重打 restart-02（用户新规每场最多战损1人）中存活（T9 起点 ch20_r2_004_t9.sav）；旧线阵亡已作废。",
       "ai_evaluation_zh": "琳篇多次关键击破，尤其 Ch7 反击击破 Heintz。",
       "development_zh": "当前未在艾利乌德篇队伍中，不记为阵亡。",
       "snapshots": [
@@ -2192,8 +2192,8 @@
         "琳篇"
       ],
       "biography_zh": "凯林的骑士，严谨守礼；赛因的搭档。",
-      "current_status": "defeated",
-      "status_note_zh": "第20章 T34 回合开始毒发阵亡；永久损失。",
+      "current_status": "active",
+      "status_note_zh": "第20章重打 restart-02（用户新规每场最多战损1人）中存活（T9 起点 ch20_r2_004_t9.sav）；旧线阵亡已作废。",
       "ai_evaluation_zh": "最终线活着；旧线阵亡仅作为废弃时间线历史保留。",
       "development_zh": "曾因 Turn2 阵亡成为 Ch8 第1次正式时间魔法；重排后存活至终章。",
       "snapshots": [
@@ -2346,8 +2346,8 @@
         "琳篇"
       ],
       "biography_zh": "旅途中加入的弓手；谨慎的远程输出。",
-      "current_status": "defeated",
-      "status_note_zh": "第20章 T4 EP 阵亡；永久损失。",
+      "current_status": "active",
+      "status_note_zh": "第20章重打 restart-02（用户新规每场最多战损1人）中存活（T9 起点 ch20_r2_004_t9.sav）；旧线阵亡已作废。",
       "ai_evaluation_zh": "Ch3 在遗迹上四箭击破 Migal。",
       "development_zh": "未在艾利乌德篇当前队。",
       "snapshots": [],
@@ -2466,8 +2466,8 @@
         "琳篇"
       ],
       "biography_zh": "能吹奏再动之曲的吟游诗人；不能战斗但能用 Play 让队友再动。",
-      "current_status": "defeated",
-      "status_note_zh": "第20章 T9 EP 阵亡；永久损失。第21章作为绿色 NPC 在 (10,1) 出现并被守住（未阵亡）。",
+      "current_status": "active",
+      "status_note_zh": "第20章重打 restart-02（用户新规每场最多战损1人）中存活（T9 起点 ch20_r2_004_t9.sav）；旧线阵亡已作废。",
       "ai_evaluation_zh": "Ch7 起与琳同行；用 Play 创造再动。",
       "development_zh": "未在艾利乌德篇当前队。",
       "snapshots": [],
@@ -3249,8 +3249,8 @@
         "艾利乌德篇"
       ],
       "biography_zh": "第21章自动加入的圣骑士（Silversword 等）；T9 EP 在 (11,5) 被围杀。",
-      "current_status": "defeated",
-      "status_note_zh": "第21章自动加入（28/28@(12,6)）；T9 EP 在 (11,5) 被围杀阵亡；本章永久损失。",
+      "current_status": "standby",
+      "status_note_zh": "第21章尚未在新规下重打（旧线 ch21-restart-01 阵亡已作废）；待第20章重打通关后重打。",
       "ai_evaluation_zh": "",
       "development_zh": "",
       "snapshots": [],
@@ -3273,8 +3273,8 @@
         "艾利乌德篇"
       ],
       "biography_zh": "第21章可被 Eliwood 说服加入的飞龙骑士（28HP，Javelin）；T9 EP 前线阵亡。",
-      "current_status": "defeated",
-      "status_note_zh": "第21章可被 Eliwood 说服加入（Wyvern Rider，28HP，Javelin）；T9 EP 前线阵亡；本章永久损失。",
+      "current_status": "standby",
+      "status_note_zh": "第21章尚未在新规下重打（旧线 ch21-restart-01 阵亡已作废）；待第20章重打通关后重打。",
       "ai_evaluation_zh": "",
       "development_zh": "",
       "snapshots": [],

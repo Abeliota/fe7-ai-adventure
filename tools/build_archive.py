@@ -202,6 +202,12 @@ def highlight_for(ch):
     shots = [s for s in SHOTS if s["chapter_id"] == ch["id"]]
     if not shots:
         return None
+    # prefer screenshots of the timeline currently being played (e.g. a replay/redo)
+    cur_tl = CUR.get("recovery_timeline_id") or CUR.get("timeline_id")
+    if cur_tl:
+        for s in shots:
+            if s.get("timeline_id") == cur_tl:
+                return s
     # prefer combat forecast / boss / clear shots, else first real shot
     for cat in ("战斗预测", "Boss击破", "通关", "升级", "剧情/战场"):
         for s in shots:

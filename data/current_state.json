@@ -1,35 +1,35 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-ch22-prep",
-  "updated_at": "2026-12-30T16:47:25+08:00",
-  "observed_at": "2026-12-30T16:22:30+08:00",
+  "id": "state-ch20-redo-t9",
+  "updated_at": "2026-12-31T03:16:50+08:00",
+  "observed_at": "2026-12-31T03:16:50+08:00",
   "mode": "playing",
-  "status_label": "第22章 准备画面（Chapter22，目标 Defeat enemy）：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23（待部署）",
+  "status_label": "第20章重打中（新规：每场最多战损1人）：T9 起点，全员9人存活（Eli 7/20、Hector 26/26、Lyn 28/29、Oswin 36/39中毒、Sain 8/24中毒、Kent 5/25已解毒、Wil 4/28被背、Merlinus 21/21、Nils 6/14）；重打 T5→T9 0 阵亡",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch22_001_prep.sav",
-  "chapter_id": "ch22",
-  "chapter_title_zh": "活着的传说（Living Legend，暂译）",
+  "source": "mGBA live observation + saves/states/ch20_r2_004_t9.sav",
+  "chapter_id": "ch20",
+  "chapter_title_zh": "新的决心（暂译）",
   "story": "艾利乌德篇",
-  "turn": 0,
-  "phase": "prep_screen",
-  "objective_zh": "Defeat enemy（击败所有敌人）",
-  "progress_zh": "第21章 Kinship's Bond 已通关（Defend Nils 守住 11 回合）：从 ch21_006_t9.sav 起，T9 Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)；T10 Eliwood→(11,1)、Hector→(11,3)、Oswin Javelin 击杀 E10；T11（Last Turn）全员待命，EP 后通关。章末存档 Ch.21: Kinship's Bond 77:58.16 → 地图卡 The Nabata Desert → Ch.22 开场对白 → Ch.22 准备画面（Defeat enemy）。后续已按 START Fight 进入 T1 并保存 ch22_002_t1.sav（HUD Left 20）；本快照仍按准备画面记录。",
-  "recovery_point": "saves/states/ch22_001_prep.sav",
-  "recovery_point_description": "Ch.22 准备画面存档（ch22_001_prep.sav）：Chapter22 / Preparations / 目标 Defeat enemy；Pick Units / Trade / Fortune / Check Map / Save。阵容（待部署，满血）：Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。上一章：Ch.21 Kinship's Bond 已通关（Defend Nils 11 回合），章末存档 ch21_009_cleared.sav（Ch.21 77:58.16）。后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20；Eliwood HP21/21）。",
-  "previous_stable_checkpoint": "saves/states/ch21_009_cleared.sav",
+  "turn": 9,
+  "phase": "player_phase_start",
+  "objective_zh": "Defeat Oleg（击败 Oleg）",
+  "progress_zh": "按用户新规「每场最多战损1人」重打第20章：作废原 ch20-restart-01 线（4 阵亡 Sain/Wil/Nils/Kent），从 ch20_013_t5.sav（T5 起点，全员9人存活）重打。T5→T8 全员存活（0 阵亡），已到 T9 起点 ch20_r2_004_t9.sav：T5 Wil/Kent/Eli 杀 E10/E11/E2，Hector 背 Wil，Oswin 杀 E10；T6 Oswin 打残/杀 E4、Kent 杀 E2（得 Antitoxin）、Eli 收 E4；T7 Oswin 放下 Nils、Hector 买 Iron axe(270G)、Kent 解毒；T8 因迷雾无法攻击，全员避 E1/E8 并撤 Nils→(3,7)，Oswin 前压 (11,8)，EP 后全员存活（Eli 7、Oswin 36、Sain 8、Kent 5）。T9 尝试1（Oswin 杀 E1、Sain 背 Eli、Hector 打 E8）导致 Sain 阵亡 → 已回载 T9 起点，保留 0 阵亡进度。",
+  "recovery_point": "saves/states/ch20_r2_004_t9.sav",
+  "recovery_point_description": "第20章重打（restart-02）T9 起点存档：全员 9 人存活。Eli 7/20@(7,9)、Hector 26/26@(5,6)背Wil(Lv9 4/28)、Lyn 28/29@(6,9)、Oswin 36/39@(11,8)中毒、Sain 8/24@(6,10)中毒、Kent 5/25@(5,9)已解毒（Antitoxin 剩2）、Wil 4/28、Merlinus 21/21@(2,7)、Nils 6/14@(3,7)；金币 9330G；敌 16（可见 E1 20@(8,8)、E8 20@(7,7)、E9 23@(11,6)、E10 5@(11,9)、E5 24@(13,8)；另 E2 20@(16,7)、E4 24@(17,7)、E3 21@(10,3)、E7 26@(19,9)、Boss 42@(24,13) 等）。",
+  "previous_stable_checkpoint": "saves/states/ch20_r2_003_t8.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
     {
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
-      "level": 4,
-      "hp": 21,
-      "max_hp": 21,
-      "exp": 0,
-      "pos": "待部署",
+      "level": 3,
+      "hp": 7,
+      "max_hp": 20,
+      "exp": 94,
+      "pos": "(7,9)",
       "acted": false,
-      "status": "Rapier28/Mine1/Light Rune1"
+      "status": "Rapier29/Mine1；存活"
     },
     {
       "character_id": "hector",
@@ -37,53 +37,184 @@
       "level": 8,
       "hp": 26,
       "max_hp": 26,
-      "exp": 57,
-      "pos": "待部署",
+      "exp": 49,
+      "pos": "(5,6)",
       "acted": false,
-      "status": "待部署；满血"
+      "status": "Iron axe45/Longsword18；背着 Wil"
     },
     {
       "character_id": "lyn",
       "name_zh": "琳",
       "level": 18,
-      "hp": 29,
+      "hp": 28,
       "max_hp": 29,
-      "exp": 17,
-      "pos": "待部署",
+      "exp": 10,
+      "pos": "(6,9)",
       "acted": false,
-      "status": "待部署；无可用武器（可用仓库 Mani Katti）"
+      "status": "无可用武器（Torch5/Horseslayer16/Longbow20/Orion Bolt1/Red gem1）"
     },
     {
       "character_id": "oswin",
       "name_zh": "奥斯温",
       "level": 20,
-      "hp": 39,
+      "hp": 36,
       "max_hp": 39,
       "exp": 255,
-      "pos": "待部署",
+      "pos": "(11,8)",
       "acted": false,
-      "status": "Javelin19/Shine30 等"
+      "status": "Steel lance3/Javelin20/Thunder35/Pure water2；中毒"
+    },
+    {
+      "character_id": "sain",
+      "name_zh": "赛因",
+      "level": 9,
+      "hp": 8,
+      "max_hp": 24,
+      "exp": 93,
+      "pos": "(6,10)",
+      "acted": false,
+      "status": "空手；中毒"
+    },
+    {
+      "character_id": "kent",
+      "name_zh": "肯特",
+      "level": 8,
+      "hp": 5,
+      "max_hp": 25,
+      "exp": 43,
+      "pos": "(5,9)",
+      "acted": false,
+      "status": "Steel sword21/Armorslayer14/Silver bow20/Red gem1/Antitoxin2；已解毒"
+    },
+    {
+      "character_id": "wil",
+      "name_zh": "威尔",
+      "level": 9,
+      "hp": 4,
+      "max_hp": 28,
+      "exp": 0,
+      "pos": "(5,6)",
+      "acted": false,
+      "status": "被 Hector 背着（Steel bow28/Iron bow25/Torch5/0x69×1）"
     },
     {
       "character_id": "merlinus",
-      "name_zh": "梅林努斯",
-      "level": 9,
-      "hp": 23,
-      "max_hp": 23,
+      "name_zh": "梅里纳斯",
+      "level": 8,
+      "hp": 21,
+      "max_hp": 21,
       "exp": 255,
-      "pos": "待部署",
+      "pos": "(2,7)",
       "acted": false,
       "status": "Transporter"
+    },
+    {
+      "character_id": "nils",
+      "name_zh": "尼尔斯",
+      "level": 1,
+      "hp": 6,
+      "max_hp": 14,
+      "exp": 24,
+      "pos": "(3,7)",
+      "acted": false,
+      "status": "Ninis's Grace14/Elixir3；已安全撤到(3,7)"
     }
   ],
-  "enemies_remaining": null,
-  "enemy_boss": null,
-  "enemy_positions": [],
+  "enemies_remaining": 16,
+  "enemy_boss": {
+    "name": "Oleg",
+    "hp": 42,
+    "max_hp": 42,
+    "pos": "(24,13)",
+    "note": "42HP def12 银斧(0x21)+Steel bow(0x2d)"
+  },
+  "enemy_positions": [
+    [
+      8,
+      8,
+      20
+    ],
+    [
+      7,
+      7,
+      20
+    ],
+    [
+      11,
+      6,
+      23
+    ],
+    [
+      11,
+      9,
+      5
+    ],
+    [
+      13,
+      8,
+      24
+    ],
+    [
+      16,
+      7,
+      20
+    ],
+    [
+      17,
+      7,
+      24
+    ],
+    [
+      10,
+      3,
+      21
+    ],
+    [
+      19,
+      9,
+      26
+    ],
+    [
+      24,
+      11,
+      25
+    ],
+    [
+      24,
+      13,
+      42
+    ],
+    [
+      20,
+      3,
+      21
+    ],
+    [
+      24,
+      1,
+      22
+    ],
+    [
+      21,
+      6,
+      21
+    ],
+    [
+      3,
+      0,
+      21
+    ],
+    [
+      0,
+      12,
+      20
+    ]
+  ],
   "next_actions_zh": [
-    "Ch.22 准备画面已确认 5 人（Eliwood/Hector/Lyn/Oswin/Merlinus）；后续已按 START Fight 进入 T1（ch22_002_t1.sav，HUD Left 20）；本档案 current_state 仍按准备画面快照记录。",
-    "目标 Defeat enemy（击败所有敌人）——沙漠章（The Nabata）；先侦察敌兵种、武器、增援与 Boss。",
-    "本章可用战力：Eliwood Lv4（Rapier）、Hector Lv8、Lyn Lv18（可用 L 键 Transporter 从仓库取 Mani Katti×8）、Oswin Lv20（Javelin/Shine）、Merlinus Lv9。",
-    "注意：Hector 会中毒（每回合掉血，未解）；Lyn 可用补给画面拿 Mani Katti；避免让单位背着/被背而卡住。"
+    "从 ch20_r2_004_t9.sav（T9 起点）继续，目标：第20章在「最多再阵亡 0 人」下通关（若最终仅 1 人阵亡仍在用户规则内，但优先 0）。",
+    "T9 关键威胁：E1 20@(8,8) 与 E8 20@(7,7) 的 reach7 覆盖 Eli 整个 mov5 球，Eli 7HP 必须被背起（Sain/他人 Rescue）或先把 E1/E8 杀掉；E9 23@(11,6)、E10 5@(11,9)、E5 24@(13,8) 也都能打到 Eli；Kent 5HP 需远离 E1/E10/E17。",
+    "候选方案：Oswin→(10,8) Javelin 杀 E10（5HP）；Sain→(7,10) Rescue Eli；Kent 撤到安全格（如 (2,10)/(3,11)），Hector 留在 E8 射程内吃伤害/或用 Iron axe 打 E8（T9 曾 15 伤 91% 打到 E8 5HP）；之后 T10 再杀 E8/E1。",
+    "注意：使用道具后残留的 Wait 菜单必须按 A 确认（不要按 B），否则会进入 HUD 消失/按键无反应的类死锁状态；迷雾下敌人可见性按回合开始站位判定（移动后不刷新）。"
   ],
   "uncertainties": [
     "Ch.22 准备画面尚未进入 T1：敌数/兵种/位置未侦察；后续 ch22_002_t1.sav 的 HUD 显示 Left 20（敌 20），但未扫描位置。",
@@ -107,15 +238,15 @@
     "当前在 Ch.22 The Nabata / Living Legend 准备画面（Chapter22 / Preparations；目标 Defeat enemy）；恢复点 ch22_001_prep.sav；5 人待部署（Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255）。",
     "后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20；Eliwood HP21/21）；本档案 current_state 仍按准备画面快照记录。"
   ],
-  "recovery_point_sha256": "87dc52df6fabf765270747c7e19dcf3bb06cbb89f648e26893e962e2f6ca12af",
-  "enemy_scanned_count": 0,
-  "enemy_inferred_remaining": null,
+  "recovery_point_sha256": "abff723fe2a5d32d0a1b8e7081939f7bc68af2020e5d3caa5225c0c4c07b1abf",
+  "enemy_scanned_count": 16,
+  "enemy_inferred_remaining": 16,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Ch.22 准备画面：敌数/位置未侦察（尚未进入 T1）；后续 T1 起点 ch22_002_t1.sav 的 HUD 显示 Left 20。",
-  "recovery_timeline_id": "ch22-prep",
-  "timeline_id": "ch22-prep",
+  "enemy_count_note_zh": "第20章重打 T9 起点：内存敌 16——视野内 E1 20@(8,8)、E8 20@(7,7)、E9 23@(11,6)、E10 5@(11,9)、E5 24@(13,8)；另 E2 20@(16,7)、E4 24@(17,7)、E3 21@(10,3)、E7 26@(19,9)、E6 25@(24,11)、E11 22@(25,6)、E13 21@(20,3)、E14 22@(24,1)、E15 21@(21,6)、E16 21@(3,0)、E17 20@(0,12)、Boss E0 42@(24,13)。",
+  "recovery_timeline_id": "ch20-restart-02",
+  "timeline_id": "ch20-restart-02",
   "green_allies": [],
-  "green_ally_note_zh": "Ch.22 准备画面：暂无绿色友军信息（T1 后确认）。",
+  "green_ally_note_zh": "无（重打线 Nils 为我方可控舞者，存活 6/14@(3,7)）",
   "permanent_losses": [
     "dorcas",
     "matthew",
@@ -124,33 +255,33 @@
     "serra",
     "guy",
     "dart",
-    "rebecca",
+    "rebecca"
+  ],
+  "failed_attempt_permanent_losses": [
     "sain",
     "wil",
     "nils",
-    "kent",
-    "isadora",
-    "heath"
+    "kent"
   ],
-  "failed_attempt_permanent_losses": [],
-  "restart_of": null,
+  "restart_of": "ch20-restart-01",
   "green_losses": [],
   "failures_zh": [
-    "第21章 T3：Oswin 离开 (10,3) 杀 E1 → 堵口空 → Nils 被杀 GAME OVER，回载 T2。",
-    "第21章 T9 第一版：Eliwood 留 (11,2) → 被 (11,5) 的弓箭手射杀 GAME OVER，回载 T9。",
-    "第21章 T9 第二版：Heath 在 (11,4) 被集火阵亡；T11 EP E20 飞到 (11,3) 杀 (11,2) 的 Eliwood → GAME OVER，回载 T9。",
-    "第21章通关线（ch21_006_t9 起）：T9 Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)；T10 Eliwood→(11,1)、Hector→(11,3)、Oswin 杀 E10；T11 全员待命 → 通关。"
+    "（第20章旧线 ch20-restart-01，已作废）Wil 于 T4/T5 阵亡；Nils 于 T9 EP 阵亡；Sain 于 T10 EP 阵亡；Kent 于 T33 EP 毒发阵亡 → 共 4 永久损失（用户不接受，重打）。",
+    "（第20章重打 restart-02，T8）第一次 T8 让 Nils 留在 (7,8) 用 Dance 未撤 → EP 被 E1+E8 集火阵亡 → 回载 T8 重来，改为 Nils→(3,7) 安全格。",
+    "（第20章重打 restart-02，T9 尝试1）Oswin 杀 E1、Sain 背 Eli、Hector 打 E8(→5HP) → EP 中 Sain 阵亡（被 E9/E10 打+毒）、Kent 5→2、Eli 掉落在 (7,10) 7HP → 回载 ch20_r2_004_t9.sav（保留 T5→T9 0阵亡）。"
   ],
   "formal_time_magic_current_attempt": 0,
-  "recon_zh": "Ch.22 准备画面（Chapter22 / Defeat enemy）：阵容 Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23。上一章阵亡：Isadora、Heath；Nils 为绿色 NPC 守住；Merlinus 实际存活。后续 T1 已存 ch22_002_t1.sav（HUD Left 20）。",
+  "recon_zh": "第20章重打（restart-02）T9 起点（ch20_r2_004_t9.sav）：全员 9 人存活——Eli Lv3 7/20@(7,9)、Hector Lv8 26/26@(5,6)背Wil、Lyn Lv18 28/29@(6,9)、Oswin Lv20 36/39@(11,8)中毒、Sain Lv9 8/24@(6,10)中毒、Kent Lv8 5/25@(5,9)已解毒、Wil Lv9 4/28被背、Merlinus Lv8 21/21@(2,7)、Nils Lv1 6/14@(3,7)。金币 9330G；Iron axe 在 Hector 身上（45 发）。敌 16（见 enemy_positions），视野内 E1/E8/E9/E10/E5。",
   "remaining_time_magic_note": "本会话以项目内存档/内存为权威；不依赖时间魔法计数。",
   "status": "in_progress",
   "reserve_units": [],
-  "fallback_checkpoint": "saves/states/ch21_009_cleared.sav",
+  "fallback_checkpoint": "saves/states/ch20_013_t5.sav",
   "run_rules": [
-    "【第22章】当前线 ch22-prep，恢复点 ch22_001_prep.sav（Ch.22 准备画面）；Ch.21 章末存档 ch21_009_cleared.sav；第21章起点 ch21_002_t1.sav，T9 起 ch21_006_t9.sav。",
-    "第21章已通关（Defend Nils 11 回合，77:58.16）；存活 Eliwood、Hector、Lyn、Oswin、Merlinus（5 人）；Isadora、Heath 阵亡；Nils 为绿色 NPC 守住未阵亡；Merlinus 实际存活（Ch20 HP0 后撤退）。",
-    "第22章目标 Defeat enemy；沙漠章 The Nabata；敌兵种/增援/Boss 待 T1 侦察（ch22_002_t1.sav 已存，HUD Left 20）。"
+    "【新规·用户指示】每场最多只能战损 1 人；第20章重新打（restart-02），旧 ch20-restart-01 线与后续 Ch21/Ch22 进度作废，需重打并通过。",
+    "【第20章重打】恢复点 saves/states/ch20_r2_004_t9.sav（T9 起点，全员9人存活，0阵亡）；起点 ch20_013_t5.sav（T5，全员存活）；分回合档 ch20_r2_001_t6 / r2_002_t7 / r2_003_t8 / r2_004_t9。",
+    "本关机制：迷雾（视野约3格，目标可见性按回合开始时站位判定，移动后不刷新）；增援 T3/4/5/6/9/11；Boss Oleg 42HP@(24,13)。",
+    "关键操作：使用道具后残留 Wait 菜单必须按 A 确认（按 B 会进入 HUD 消失/按键无反应状态）；地图菜单空档 A 打开，Up 环绕到 End+A 可结束回合；战斗菜单 B 取消移动，Up 从顶项绕到 Wait。",
+    "Antitoxin：E2 与 E4 被击杀时掉落（0x6e×3；进击杀者背包或运输队）；Kent 已用掉 1 次（剩 2 次）。"
   ],
   "formal_time_magic_used": 0,
   "saved_by_16x_restart": [
@@ -174,7 +305,12 @@
     "第21章：别让要行动的人与 Lyn 相邻时触发 Rescue（Eliwood 背 Lyn 后两人都卡住不能动）。",
     "第21章通关：Defend Nils 11 回合；T9 EP Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T11 全员待命守住 Nils；章末 77:58.16。",
     "第21章：T3 Oswin 离开 (10,3) 杀 E1 → Nils 被杀 GAME OVER；堵口一格都不能松。",
-    "第21章：Merlinus 是运输队，不能选中/移动，HP0 后撤退但实际存活（Ch22 仍在队）。"
+    "第21章：Merlinus 是运输队，不能选中/移动，HP0 后撤退但实际存活（Ch22 仍在队）。",
+    "第20章重打：使用道具后残留 Wait 菜单须按 A 确认，否则 B 会进入 HUD 消失/按键无响应的类死锁。",
+    "第20章迷雾：目标可见性按回合开始时站位计算（移动后不刷新）；T8 时 E1(11,7)/E8(12,7) 不在视野内无法攻击，只能走位。",
+    "第20章：E8(7,7) 的 reach7 覆盖 Eli 整个 mov5 球（dist(T,E8)≤7 对 Eli 可达格恒成立）→ 低血 Eli 必须被背起或先杀 E8。",
+    "第20章：E1/E8 会优先攻击可击杀目标（如 4-5HP 的 Wil/Kent/Nils/7HP Eli）；把残血单位移出 reach 或背起。",
+    "第20章：E2/E4 掉落 Antitoxin；Boss/Oleg 数据与旧线相同。"
   ],
-  "chapter": 22
+  "chapter": 20
 }
