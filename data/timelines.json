@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-30T12:39:47+08:00",
+  "updated_at": "2026-12-30T16:47:25+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -875,16 +875,34 @@
     {
       "id": "ch21-restart-01",
       "chapter_id": "ch21",
-      "label_zh": "第21章 Kinship's Bond restart-01（Ch.20 通关后进入；开场对话/待部署）",
-      "status": "active",
+      "label_zh": "第21章 Kinship's Bond restart-01（Ch.20 通关后进入 → T11 通关，CLEARED）",
+      "status": "final",
       "started_at": "2026-12-30T12:21:55+08:00",
-      "latest_checkpoint": "saves/states/ch21_001_prep.sav",
-      "latest_turn": 0,
-      "turns": 0,
+      "latest_checkpoint": "saves/states/ch21_009_cleared.sav",
+      "latest_turn": 11,
+      "turns": 10,
       "save_prefixes": [
         "ch21_"
       ],
-      "summary_zh": "第20章 New Resolve 已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37），存活 Eliwood、Hector、Lyn、Oswin（4/9）；本章阵亡 Sain、Wil、Merlinus、Nils、Kent。现进入 Ch.21 Kinship's Bond：开场对话（“Jaffar.”）→ 准备画面（Pick 0 more units 4/4），停在准备画面/待部署。可选 4 人满血：Eliwood Lv3 20/20 EXP99（Rapier28/Mine1/Light Rune1）、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39；目标 Defend Nils（保护Nils）；敌 6（内存坐标）：E0 34@(6,5)、E1 36@(5,3)、E2 41@(3,3)、E3 45@(4,4)、E4 38@(5,1)、E5 44@(4,2)。准备存档 ch21_001_prep.sav；Ch.20 章末存档 ch20_054_cleared.sav。",
+      "summary_zh": "第21章 Kinship's Bond（Defend Nils）已通关（ch21-restart-01）：T1 4 人（Eliwood/Hector/Lyn/Oswin）+ Merlinus 部署，Isadora 自动加入，Nils 为绿色 NPC 10/10@(10,1)；敌 14，Boss Eubans 38@(10,21)。T9 起从 ch21_006_t9.sav 走通关线：Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)；T9 EP Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T10 Eliwood→(11,1)、Hector→(11,3)、Oswin Javelin 杀 E10；T11（HUD Last Turn）全员待命，EP 后守住 Nils 通关。章末存档菜单 Ch.21: Kinship's Bond 77:58.16 → 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 准备画面。结果：存活 5/9（Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23）；本章阵亡 Isadora、Heath；Nils 为绿色 NPC，守住未阵亡。失败尝试：T3 Oswin 离开 (10,3) → Nils 被杀 GAME OVER；T9 两次 Eliwood 在 (11,2) 被弓箭手/飞龙杀 GAME OVER。完整经验见 docs/ch20_lessons_zh.md。",
+      "source": "real_play_mgba",
+      "confidence": "high",
+      "ended_at": "2026-12-30T16:47:25+08:00",
+      "outcome_zh": "CLEARED（Defend Nils，11 回合）"
+    },
+    {
+      "id": "ch22-prep",
+      "chapter_id": "ch22",
+      "label_zh": "第22章 The Nabata / Living Legend（Ch.21 通关后进入；准备画面）",
+      "status": "active",
+      "started_at": "2026-12-30T16:18:30+08:00",
+      "latest_checkpoint": "saves/states/ch22_001_prep.sav",
+      "latest_turn": 0,
+      "turns": 0,
+      "save_prefixes": [
+        "ch22_"
+      ],
+      "summary_zh": "第21章 Kinship's Bond 已通关（Defend Nils 11 回合；章末存档菜单 Ch.21: Kinship's Bond 77:58.16），存活 5/9（Eliwood、Hector、Lyn、Oswin、Merlinus）；本章阵亡 Isadora、Heath，Nils 为绿色 NPC 守住。→ 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 开场 → 准备画面（Chapter22 / Preparations；目标 Defeat enemy）。准备画面 5 人待部署（满血）：Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。准备存档 ch22_001_prep.sav；后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20）。",
       "source": "real_play_mgba",
       "confidence": "high"
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-23T11:27:01+08:00",
+  "updated_at": "2026-12-30T16:47:25+08:00",
   "characters": [
     {
       "id": "eliwood",
@@ -17,7 +17,7 @@
       ],
       "biography_zh": "费雷侯爵艾尔巴特之子，为寻找失踪的父亲踏上旅程；队伍的核心与压制点。",
       "current_status": "active",
-      "status_note_zh": "第15章 restart-04 Turn80敌方阶段在(11,1) HP4被(15,1)HP20敌击杀HP0（“Mother...Father. Please... forgive me...”）→GAME OVER；restart-04失败；已按授权从章首重开restart-05 Turn1（Eliwood3,3 HP18 EXP0）。",
+      "status_note_zh": "Ch22 准备画面：Lv4 HP21/21 EXP0；Rapier28/Mine1/Light Rune1；待部署。",
       "ai_evaluation_zh": "低等级但必须保命；用细剑对骑兵/重甲特效创造补刀机会。",
       "development_zh": "还在成长期；与马库斯、罗文等老骑士的等级差明显，后续要让他多拿安全 EXP，不能只当移动的压制点。",
       "snapshots": [
@@ -1070,7 +1070,7 @@
       ],
       "biography_zh": "奥斯迪亚侯爵之弟，艾利乌德的挚友；持专用斧沃夫拜尔（对重甲/骑兵特效）。",
       "current_status": "active",
-      "status_note_zh": "restart-04 Turn35 起点：Lv4 HP18/22 EXP94，位于(3,3)，未行动。",
+      "status_note_zh": "Ch22 准备画面：Lv8 HP26/26 EXP57；待部署。",
       "ai_evaluation_zh": "Ch13 的破局 MVP：在(2,11)用沃夫拜尔两次命中，把 HP27/Def13 的博伊斯打到 1；之后靠罗文 Rescue 活下来。",
       "development_zh": "低等级但关键；Lv2→3 近在眼前。需要养成先回血再上前、保留伤药的习惯。",
       "snapshots": [
@@ -1198,7 +1198,7 @@
       ],
       "biography_zh": "奥斯迪亚的重甲骑士；本局 Lv9，高防御的前排。",
       "current_status": "active",
-      "status_note_zh": "restart-04 Turn79 起点：Lv12 HP22/31 EXP65，位于(23,10)，未行动；右侧死路。",
+      "status_note_zh": "Ch22 准备画面：Lv20 HP39/39 EXP255；Javelin/Shine 等；待部署。",
       "ai_evaluation_zh": "高等级重甲，适合卡位与吸收伤害；因 EXP 价值低，优先让低等级角色收头。",
       "development_zh": "第15章Turn1前出至(7,4)，敌方阶段遭Lahus Javelin攻击无伤（DMG0），反击命中13使Lahus HP22→9，EXP27→35。",
       "snapshots": [
@@ -2030,8 +2030,8 @@
         "琳篇"
       ],
       "biography_zh": "洛卡族最后的少女，琳篇主角；后与艾利乌德合流。",
-      "current_status": "standby",
-      "status_note_zh": "第15章 Turn6敌方阶段绿色领主形态HP8/23被击破→GAME OVER；正式回档至Turn1起点后HP23/23存活（绿色友军，槽11，21,14）。",
+      "current_status": "active",
+      "status_note_zh": "Ch22 准备画面：Lv18 HP29/29 EXP17；待部署；可用 L 键 Transporter 从仓库取 Mani Katti。",
       "ai_evaluation_zh": "琳篇的成长核心；Mani Katti 是关键输出。",
       "development_zh": "当前未在艾利乌德篇队伍中，不记为阵亡。",
       "snapshots": [
@@ -2119,8 +2119,8 @@
         "琳篇"
       ],
       "biography_zh": "凯林的骑士，肯特的搭档；轻浮但可靠的前排。",
-      "current_status": "standby",
-      "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
+      "current_status": "defeated",
+      "status_note_zh": "第20章 T10 EP 阵亡；永久损失。",
       "ai_evaluation_zh": "琳篇多次关键击破，尤其 Ch7 反击击破 Heintz。",
       "development_zh": "当前未在艾利乌德篇队伍中，不记为阵亡。",
       "snapshots": [
@@ -2192,8 +2192,8 @@
         "琳篇"
       ],
       "biography_zh": "凯林的骑士，严谨守礼；赛因的搭档。",
-      "current_status": "standby",
-      "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中（不是阵亡）。旧时间线曾在 Ch8 Turn2 阵亡，已因正式时间魔法被改写，不计入最终线。",
+      "current_status": "defeated",
+      "status_note_zh": "第20章 T34 回合开始毒发阵亡；永久损失。",
       "ai_evaluation_zh": "最终线活着；旧线阵亡仅作为废弃时间线历史保留。",
       "development_zh": "曾因 Turn2 阵亡成为 Ch8 第1次正式时间魔法；重排后存活至终章。",
       "snapshots": [
@@ -2346,8 +2346,8 @@
         "琳篇"
       ],
       "biography_zh": "旅途中加入的弓手；谨慎的远程输出。",
-      "current_status": "standby",
-      "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
+      "current_status": "defeated",
+      "status_note_zh": "第20章 T4 EP 阵亡；永久损失。",
       "ai_evaluation_zh": "Ch3 在遗迹上四箭击破 Migal。",
       "development_zh": "未在艾利乌德篇当前队。",
       "snapshots": [],
@@ -2466,8 +2466,8 @@
         "琳篇"
       ],
       "biography_zh": "能吹奏再动之曲的吟游诗人；不能战斗但能用 Play 让队友再动。",
-      "current_status": "standby",
-      "status_note_zh": "琳篇最终线存活；当前未在艾利乌德篇队伍中。",
+      "current_status": "defeated",
+      "status_note_zh": "第20章 T9 EP 阵亡；永久损失。第21章作为绿色 NPC 在 (10,1) 出现并被守住（未阵亡）。",
       "ai_evaluation_zh": "Ch7 起与琳同行；用 Play 创造再动。",
       "development_zh": "未在艾利乌德篇当前队。",
       "snapshots": [],
@@ -3226,9 +3226,57 @@
       ],
       "biography_zh": "随军运输队，管理 convoy；Ch19 在 P8 11,21 登场。",
       "current_status": "active",
-      "status_note_zh": "Ch19 T1起在 P8 11,21 HP20/20 Lv7 EXP255；非战斗运输队；可用 Supply/存取物品，不可攻击。",
+      "status_note_zh": "Ch20 HP0 后撤退但实际存活（非永久损失）；Ch21 随队；Ch22 准备画面 Lv9 HP23/23 EXP255。",
       "ai_evaluation_zh": "后勤单位；用于存取/管理物品，保护其不必要。",
       "development_zh": "Ch19 全程随队。",
+      "snapshots": [],
+      "evaluations": [],
+      "development_plans": []
+    },
+    {
+      "id": "isadora",
+      "name_zh": "伊莎多拉",
+      "name_en": "Isadora",
+      "aliases": [
+        "Isadora"
+      ],
+      "role": "playable",
+      "class_zh": "圣骑士",
+      "class_en": "Paladin",
+      "first_met_chapter": "ch21",
+      "join_chapter": "ch21",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "第21章自动加入的圣骑士（Silversword 等）；T9 EP 在 (11,5) 被围杀。",
+      "current_status": "defeated",
+      "status_note_zh": "第21章自动加入（28/28@(12,6)）；T9 EP 在 (11,5) 被围杀阵亡；本章永久损失。",
+      "ai_evaluation_zh": "",
+      "development_zh": "",
+      "snapshots": [],
+      "evaluations": [],
+      "development_plans": []
+    },
+    {
+      "id": "heath",
+      "name_zh": "希斯",
+      "name_en": "Heath",
+      "aliases": [
+        "Heath"
+      ],
+      "role": "playable",
+      "class_zh": "飞龙骑士",
+      "class_en": "Wyvern Rider",
+      "first_met_chapter": "ch21",
+      "join_chapter": "ch21",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "第21章可被 Eliwood 说服加入的飞龙骑士（28HP，Javelin）；T9 EP 前线阵亡。",
+      "current_status": "defeated",
+      "status_note_zh": "第21章可被 Eliwood 说服加入（Wyvern Rider，28HP，Javelin）；T9 EP 前线阵亡；本章永久损失。",
+      "ai_evaluation_zh": "",
+      "development_zh": "",
       "snapshots": [],
       "evaluations": [],
       "development_plans": []
