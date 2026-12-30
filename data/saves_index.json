@@ -1,13 +1,13 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-31T03:41:34+08:00",
+  "generated_at": "2026-12-31T04:52:46+08:00",
   "current_recovery": "saves/states/ch20_r2_005_t10.sav",
   "summary": {
-    "total_files": 2625,
-    "total_bytes": 369877735,
-    "tracked_files": 2624,
-    "tracked_bytes": 369728036,
-    "unique_sha256": 2611,
+    "total_files": 2626,
+    "total_bytes": 370028190,
+    "tracked_files": 2625,
+    "tracked_bytes": 369877735,
+    "unique_sha256": 2612,
     "duplicate_groups": 13,
     "duplicate_wasted_bytes": 1435290,
     "by_chapter": {
@@ -23,7 +23,7 @@
       "ch18": 198,
       "ch19": 430,
       "ch01": 21,
-      "ch20": 59,
+      "ch20": 60,
       "ch21": 9,
       "ch22": 2,
       "ch02": 15,
@@ -29812,8 +29812,22 @@
       "timeline_id": "ch20-restart-02",
       "purpose": "current_recovery",
       "status": "current",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2026-12-31T03:40:41.587199+08:00"
+    },
+    {
+      "id": "save-7c9d18fcb3f0",
+      "path": "saves/states/ch20_r2_006_t10g.sav",
+      "kind": "state",
+      "sha256": "961b8a730ee083bd773b71a5e41c1ab3866b388a5222c0c5988fa0f4e55ad97c",
+      "bytes": 150455,
+      "chapter_id": "ch20",
+      "turn": 10,
+      "timeline_id": "ch20-restart-02",
+      "purpose": "checkpoint",
+      "status": "historical",
+      "tracked": false,
+      "observed_mtime": "2026-12-31T04:32:29.120075+08:00"
     },
     {
       "id": "save-5ef449fe96a9",
@@ -36637,7 +36651,7 @@
       "id": "save-26819ae4d0c8",
       "path": "saves/gba/FE7.sav",
       "kind": "gba_save",
-      "sha256": "7c7bb813092b93e0b3e191789e54632b1d0b9e61677a75640cc110a4ecf8f2bd",
+      "sha256": "b68ebd990bbfed78d921b8dc8137d3e942957be2025f9663468766717d002dc6",
       "bytes": 32768,
       "chapter_id": null,
       "turn": null,
@@ -36645,7 +36659,7 @@
       "purpose": "checkpoint",
       "status": "historical",
       "tracked": true,
-      "observed_mtime": "2026-12-31T03:39:13.601000+08:00"
+      "observed_mtime": "2026-12-31T04:50:46.982000+08:00"
     },
     {
       "id": "save-1af20c5bafc7",

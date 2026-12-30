@@ -271,12 +271,15 @@
   "restart_of": "ch20-restart-01",
   "green_losses": [],
   "failures_zh": [
-    "（第20章旧线 ch20-restart-01，已作废）Wil 于 T4/T5 阵亡；Nils 于 T9 EP 阵亡；Sain 于 T10 EP 阵亡；Kent 于 T33 EP 毒发阵亡 → 共 4 永久损失（用户不接受，重打）。",
-    "（第20章重打 restart-02，T8）第一次 T8 让 Nils 留在 (7,8) 用 Dance 未撤 → EP 被 E1+E8 集火阵亡 → 回载 T8 重来，改为 Nils→(3,7) 安全格。",
-    "（第20章重打 restart-02，T9 尝试1）Oswin 杀 E1、Sain 背 Eli、Hector 打 E8(→5HP) → EP 中 Sain 阵亡（被 E9/E10 打+毒）、Kent 5→2、Eli 掉落在 (7,10) 7HP → 回载 ch20_r2_004_t9.sav（保留 T5→T9 0阵亡）。",
-    "（第20章重打 T9 尝试1/2）Sain 在 (5,11) 被 E10 命中(5)+毒发(-3) 阵亡 → 回载 T9。",
-    "（第20章重打 T9 尝试3）Eli 2HP@(5,12) 被 E8/E10/E9/E17 围住 → 回载 T9。",
-    "（第20章重打 T9-E，成功）Oswin 杀 E1；Eli→(5,12) 再由 Sain→(5,13) Rescue 背起；Kent→(4,13) → T9 EP 全员存活 → T10 起点 ch20_r2_005_t10.sav。"
+    "（第20章旧线 ch20-restart-01，已作废）Wil T4/T5；Nils T9 EP；Sain T10 EP；Kent T33 EP 毒发 → 4 永久损失（用户不接受，重打）。",
+    "（重打 T8）Nils 留 (7,8) 被 E1+E8 集火阵亡 → 回载 T8，Nils→(3,7)。",
+    "（重打 T9 尝试1/2）Sain 在 (5,11) 被 E10 命中+毒发阵亡 → 回载 T9。",
+    "（重打 T9 尝试3）Eli 2HP@(5,12) 被 E8/E10/E9/E17 围住 → 回载 T9。",
+    "（重打 T9-E，成功）Oswin 杀 E1；Eli→(5,12)；Sain→(5,13) Rescue Eli；Kent→(4,13) → T10（ch20_r2_005_t10.sav，0 阵亡）。",
+    "（重打 T10 尝试 T10-T）Kent 留 (4,13)、Sain 留 (5,13)、Oswin 杀 E2、Nils→(0,7) → EP Sain+Kent 双亡（2 阵亡超限）→ 回载 T10。",
+    "（重打 T10 尝试 T10-W4）Sain→(6,13)、Oswin 杀 E2、Nils→(0,7)、Kent 留 (4,13) → T11 仅 Kent 阵亡（1/1），但 Sain 3HP@(6,13) 被 E9/E10/E17 贴身必死 → 回载 T10。",
+    "（重打 T10 尝试 V4，T10-G 线）Oswin→(7,10) 打 E9→5HP；Hector→(5,7) 打 E8→5HP；RNG 调序后 Kent→(0,12) 击杀 E17（Kent 2HP 存活）；Nils→(0,7) → EP Sain 被 E9/E10 夹杀（1 阵亡），Eli 7HP@(5,13) 被 E9/E10 贴身、Hector 5HP → T11 不可持续 → 回载 T10-G（0 阵亡）。",
+    "（重打 T10-G 尝试 V1/V2/V3/V5/V6）仅 1 场或无前置战斗时 RNG 固定 → Kent 均败；V6 中 Hector 背 Wil 移动仅 3 格到不了 (6,11)。"
   ],
   "formal_time_magic_current_attempt": 0,
   "recon_zh": "第20章重打（restart-02）T10 起点（ch20_r2_005_t10.sav）：全员 9 人存活——Eli 7/20@(5,13) 被 Sain 背；Sain 8/24@(5,13) 中毒；Hector 26/26@(5,6) 背 Wil；Lyn 28/29@(6,9)；Oswin 33/39@(9,8) 中毒；Kent 2/25@(4,13)；Merlinus 21/21；Nils 6/14@(3,7)。敌 17（见 enemy_positions），视野内 7 个。",
@@ -286,10 +289,10 @@
   "fallback_checkpoint": "saves/states/ch20_r2_004_t9.sav",
   "run_rules": [
     "【新规·用户指示】每场最多只能战损 1 人；第20章重新打（restart-02），旧 ch20-restart-01 线与后续 Ch21/Ch22 进度作废，需重打并通过。",
-    "【第20章重打】恢复点 saves/states/ch20_r2_004_t9.sav（T9 起点，全员9人存活，0阵亡）；起点 ch20_013_t5.sav（T5，全员存活）；分回合档 ch20_r2_001_t6 / r2_002_t7 / r2_003_t8 / r2_004_t9。",
-    "本关机制：迷雾（视野约3格，目标可见性按回合开始时站位判定，移动后不刷新）；增援 T3/4/5/6/9/11；Boss Oleg 42HP@(24,13)。",
-    "关键操作：使用道具后残留 Wait 菜单必须按 A 确认（按 B 会进入 HUD 消失/按键无反应状态）；地图菜单空档 A 打开，Up 环绕到 End+A 可结束回合；战斗菜单 B 取消移动，Up 从顶项绕到 Wait。",
-    "Antitoxin：E2 与 E4 被击杀时掉落（0x6e×3；进击杀者背包或运输队）；Kent 已用掉 1 次（剩 2 次）。"
+    "【第20章重打】当前恢复点 saves/states/ch20_r2_006_t10g.sav（T10-G 起点，全员9人存活，0阵亡）；起点 ch20_013_t5.sav；分回合档 ch20_r2_001_t6 / 002_t7 / 003_t8 / 004_t9 / 005_t10（T9-E线）/ 006_t10g（T9-G线）。",
+    "【新机制发现】Nils 有 Dance（再动）；重载存档 RNG 固定（需先用别的战斗调序）；背人降低移动力；E4 mov≥7；E8/E17=Lightning、E9/E10=Poison lance。",
+    "本关机制：迷雾（视野约3~5格，可见性按回合开始站位判定，移动后不刷新）；增援 T3/4/5/6/9/11；Boss Oleg 42HP@(24,13)。",
+    "关键操作：使用道具/Rescue 后残留 Wait 菜单必须按 A 确认（按 B 会进入 HUD 消失/按键无反应状态）；地图菜单空档 A 打开，Up 环绕到 End+A 可结束回合；战斗菜单 B 取消移动，Up 从顶项绕到 Wait。"
   ],
   "formal_time_magic_used": 0,
   "saved_by_16x_restart": [
@@ -318,7 +321,14 @@
     "第20章迷雾：目标可见性按回合开始时站位计算（移动后不刷新）；T8 时 E1(11,7)/E8(12,7) 不在视野内无法攻击，只能走位。",
     "第20章：E8(7,7) 的 reach7 覆盖 Eli 整个 mov5 球（dist(T,E8)≤7 对 Eli 可达格恒成立）→ 低血 Eli 必须被背起或先杀 E8。",
     "第20章：E1/E8 会优先攻击可击杀目标（如 4-5HP 的 Wil/Kent/Nils/7HP Eli）；把残血单位移出 reach 或背起。",
-    "第20章：E2/E4 掉落 Antitoxin；Boss/Oleg 数据与旧线相同。"
+    "第20章：E2/E4 掉落 Antitoxin；Boss/Oleg 数据与旧线相同。",
+    "【重打 T9-G/T10-G】Nils 有 Dance（再动相邻友军一次）——此前一直未用；Nils 另带 Elixir×3（可 Trade 给队友回满血）。",
+    "【重打】重载存档后 RNG 状态固定：相同操作重试 15 次结果全同（Kent 0HP / E17 6HP）；要先做 1~2 场别的战斗消耗 RNG 才能改变关键战斗结果（RNG manipulation）。",
+    "【重打】背人（Rescue）降低移动力：Hector 背 Wil 只能走 3 格（原 5）；Sain 背 Eli 可达格仅 6 格。Hector 背人时在 (5,11) 菜单无 Attack（因射程内无敌人）属正常。",
+    "【重打】E4（cls44 Mercenary/Hero 类）移动力 ≥7（T9→T10 走 7 格，T10→T11 走 5~7 格），会追到 (5,13) 一带威胁 Eli/Sain。",
+    "【重打】敌人武器：E8/E15/E16/E17=Lightning(0x3e)（E8 对 Hector(res0) 7伤、对 Eli(res2) 5伤、对 Nils(res4) 3~4伤）；E9/E10=Poison lance(0x18，会下毒)；E1/E11=Iron lance 重甲；E2/E14=Steel bow；E4=Steel sword；E5/E6/E7=Hand axe/Steel axe/Poison axe；Boss=银斧+钢弓。",
+    "【重打】T9 起点时 E17(0,12) 在迷雾中不可见（Kent 走到 (1,12) 菜单也无 Attack）——迷雾可见性按回合开始站位判定。T9-G 让 Kent→(1,12) 结束回合，EP 被 E17 打（5→2）后 E17 于 T10-G 现身 (0,13)，Kent 可先手击杀（Steel sword 14×2 命中79%，E17 反击 Lightning 4伤 87%）。",
+    "【重打】T10-G 核心困局：E9 23@(7,9)+E10 5@(6,10) 只有 Oswin 能打（相邻）；Sain 8HP@(5,13) 被两者合计 ≥8伤夹杀（reach6 覆盖 Sain 全部可达格）。T10 必须设法先杀/引开 E9/E10 之一；否则 Sain 阵亡（1/1）后 T11 Eli 7HP 被 5HP 毒枪兵贴身且走不出 E9 reach，Hector 5HP 被 E8 91% 杀 → 不可持续。"
   ],
   "chapter": 20
 }

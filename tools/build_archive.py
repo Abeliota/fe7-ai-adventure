@@ -205,7 +205,7 @@ def highlight_for(ch):
     # prefer screenshots of the timeline currently being played (e.g. a replay/redo)
     cur_tl = CUR.get("recovery_timeline_id") or CUR.get("timeline_id")
     if cur_tl:
-        for s in shots:
+        for s in reversed(shots):
             if s.get("timeline_id") == cur_tl:
                 return s
     # prefer combat forecast / boss / clear shots, else first real shot
