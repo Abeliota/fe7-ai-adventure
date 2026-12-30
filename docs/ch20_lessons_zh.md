@@ -428,3 +428,10 @@
 - **T1 操作**：Oswin→(10,3)、Hector→(11,3)，Eli/Lyn 待命（Eli 仍在 (11,2)）；Merlinus/Isadora 用地图菜单 **End** 结束回合（注意：tctl 的 select_unit 槽位名字表对不上 ch21 新阵容——slot4 现在是 Merlinus 不是 Sain，slot22=Isadora；L 键会开地图菜单；地图菜单 Unit/Status/Options/Suspend/End，按 Up 到 End 再 A 可强制结束回合）。
 - **T2 起点（已存 ch21_003_t2.sav）**：全员满血，敌 14 已推进：E1 24@(10,12)、E10 20@(11,12)、E7 19@(11,15)、E11 24@(8,14)、E2 25@(6,14)、E6 26@(5,13)、E9 20@(5,14)、E13 28@(4,12)、E5 20@(0,12)、E4 25@(16,11)、E8 20@(14,11)、E3 26@(16,12)、E12 24@(17,12)、Boss E0 38@(10,21)。
 - **攻略要点**：Rath（T2 出现在右方，Lyn 说服可加入）、Heath（Eliwood 说服）、Isadora 自动加入；宝箱 10000G/Brave Axe；秘密商店（Elixir/Torch 等）；增援多波。
+
+## R1334 第21章 T2→T6（Round 66/256）：★堵口一松 Nils 就被杀；T5 用 Isadora 击杀 E2；Heath 可说服
+- **T3 大失误**：Oswin 从 (10,3) 下到 (10,5) 杀 1HP 的 E1 → 堵口空出 (10,3) → 敌方回合敌人涌进房间杀 Nils（10HP）→ **GAME OVER**。回载 ch21_003_t2.sav。**教训：Defend Nils 的堵口一格都不能松；Oswin/Hector 在 (10,3)/(11,3) 时必须原地。**
+- **T3 重打（原地不动，End）**：敌人推进/增援 → T4 敌 17。T4 End → T5：Hector 26→24（被打 2）；**E2 25HP（Merc，Poison axe）冲到 (11,4)**。
+  - **T5：Oswin（10,3）Javelin 打 (11,4) 的 E2**（19 伤/70%命中，距离2敌人不反击）→ E2 25→**6**；再让 **Isadora（11,5）攻击 E2**（Silversword 22×2，命中100%，敌 6HP）→ **击杀 E2**。
+- **T6**：Eliwood 升 **Lv4**（HP 7/21）、Hector 22/26、Lyn 29、Oswin 39、Isadora 28、Merlinus 21；敌 19。**在 (11,4) 的敌人是 Heath（Wyvern Rider，28HP，Javelin）——攻略说 Eliwood 可 Talk 说服加入**（不要杀他！）。Heath 堵在走廊，导致 Hector 无法移动、Eliwood 也暂时够不到（(11,3) 被 Hector 占着）。
+- 存档 ch21_005_t6.sav（T6 起点）。
