@@ -399,3 +399,18 @@
 - T33：Oswin→(23,6) 攻击 Boss（42→32）；EP：E6/E14 被反击死；Boss 32@(20,7)。T34：Hector→(11,7)、其余待命 → EP Boss 32@(23,7) 回到 Oswin 旁边（Oswin 17@(23,6)）。T35：Oswin 原地待命（不打）→ EP 后进入 T36：Oswin 17@(23,6)、Boss 32@(22,6) 相邻。
 - **T36：Oswin 森林原地攻击 Boss**（预测 Oswin 10 伤/65%，Boss 反击 15 伤/61%）→ 命中：Boss 42→**22**；Boss 反击命中：Oswin 17→**2**。其余三人待命 → EP：Boss 攻击 Oswin 命中 → **Oswin 阵亡**（8→0）；Boss 22@(23,7)。只剩 Eli 4HP / Hector 11HP / Lyn 6HP → 无人能破 Boss（Hector 的 Longsword/Thunder 都用不了；Lyn 无武器；Eli Rapier 伤害极低）→ 死路。已存档 `ch20_052_t37_deadend.sav` 并回载 `ch20_047_t33.sav`。
 - **R1329 教训**：从 T33 起 Oswin 17HP 最多挨 1 下 Boss（15 伤）；要在 Boss 22 血→0 前不被连续命中，需要 Boss 连续 miss（61%命中→miss 39%）。另外 Eli 的 Rapier 对 Boss（def12）只能打 1-2 伤，Hector/Lyn 无可用武器（Hector 是斧系：Longsword 是剑、Thunder 是书，都不能用）——**击败 Oleg 只能靠 Oswin 的 Javelin，且需要赌 Boss 的 axe 打不中**。
+
+
+## R1330 第20章通关！（Round 61-64/256）：★迷雾（Fog of War）+ 通关流程
+- **★特殊机制确认：本关有迷雾（Fog of War）**——敌方单位只在我方视野内可见/可选为目标；视野约 3 格，且**在玩家回合开始时按当时站位计算**（移动后不会立刻刷新）。所以“Boss 看不见/打不到”不是 bug：距离 >3 时看不到；距离 ≤2 可打（例：T33 从 (23,6) 打 (23,8) 的 Boss ✓；T34 Boss 在 (20,7)，Oswin 到 (20,6) 相邻也打不到——因为该回合开始时 Boss 在视野外）。→ 想打 Boss 必须**回合开始时**就在它 3 格内（或下回合它自己靠近）。
+- **攻略情报（第20章 New Resolve）**：敌方增援 T3/4/5/6/9/11；Boss Oleg：HP42 STR16 SKL9 SPD7 DEF12 RES7 LUC3 MOV6，Silver Axe（射程1）+ Steel Bow（用不了？实测距离2不反击）+ 掉落 Hero Crest；地图有 2 家 Armory（第2家卖 Steel Sword/Lance/Axe/Bow）和 2 家 Vendor（第2家卖 **Vulnerary 300G**/Door Key/Pure Water/Antitoxin）；4 个村庄：Restore(3,6)、Light Rune(1,9)、Elysian Whip、Wyrmslayer；Ninian 自动加入（我方未上场）；有 Torch（Lyn 有5次）可扩大视野。
+- **通关流程（T33 回载 047_t33 起）**：
+  - T33：Oswin→(23,6) 森林，Javelin 打 Boss（Right 切目标）10伤/65% → **Boss 42→32**（距离2不反击）。其余待命 → EP：E6/E14 来打 Oswin 被反击杀（敌剩2）；Boss 移到 (20,7)。Kent 毒发阵亡。
+  - T34：Hector→(11,7)（远离 Boss 7 格）；Oswin 在 (23,6) 待命（Boss 在视野外打不到）→ EP：Boss 移到 (23,7) 打 Oswin 15伤（17→2），被反击 10 → **Boss 32→22**。
+  - T35：Oswin 原地（森林）Javelin 打 Boss（65%/10伤）→ **Boss 22→12**，Boss 反击落空（Oswin 2血存活）。Eli/Hector/Lyn 待命 → EP：Boss 攻击 Oswin 被反击（Javelin 10伤）→ **Boss 阵亡**（敌0）→ 章节结束剧情 → 章末存档菜单（Ch.20: New Resolve，70:57.37）→ Ch.21 Kinship's Bond 开场。
+- **结果**：第20章 **CLEARED**。存活：Eliwood、Hector、Lyn、Oswin（4人）；本章阵亡：Sain、Wil、Merlinus、Nils、Kent。存档 ch20_054_cleared.sav（章末/Ch.21 开场）。
+
+## R1331 第20章通关后：Ch.21 Kinship's Bond 开场 → 部署画面
+- 章末存档菜单后进入 Ch.21 开场剧情（Jaffar/Nino/Nils 等对白）→ **Ch.21 Preparations 画面**：标题 "Chapter 21"，目标 **Defend Nils**，菜单 Pick Units / Trade / Fortune / Check Map / Save（START: Fight!）。
+- 存档：`saves/states/ch21_001_prep.sav`。下一章敌人 6 个（内存：E0 34HP@(6,5)、E1 36@(5,3)、E2 41@(3,3)、E3 45@(4,4)、E4 38@(5,1)、E5 44@(4,2)）；我方名单（255,x 待部署，满血）：Eliwood Lv3 20/20、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39（另 Sain/Kent/Wil/Merlinus/Ninian/Nils 在名单里，flag 0x9/0xd 混合）。
+- 下一步：Ch.21 部署（Pick Units）→ 开始新章节。
