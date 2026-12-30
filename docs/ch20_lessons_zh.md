@@ -420,3 +420,11 @@
 - T1 地图（已存档 ch21_002_t1.sav）：Eliwood Lv3 20/20@(11,2)（Rapier28/Mine1/Light Rune1）；Hector Lv8 26/26@(9,1)（Longsword18/Thunder35，均不可用）；Lyn Lv18 29/29@(11,1)（无可用武器，Torch5/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）；Oswin Lv20 39/39@(12,1)（Javelin3+20、Pure water2、Restore10、Shine30）；Merlinus Lv8 21/21@(8,2)。
 - 敌 14：E0 38@(10,21)、E1 24@(10,19)、E2 25@(4,11)、E3 26@(18,14)、E4 25@(17,11)、E5 20@(1,17)、E6 26@(3,12)、E7 19@(11,15)、E8 20@(16,14)、E9 20@(5,14)、E10 20@(11,19)、E11 24@(10,15)、E12 24@(21,15)、E13 28@(0,15)。地图比第20章大（y 到 21）。
 - 目标：Defend Nils（保护 Nils）。Nils/Ninian 未在场上（名单 0xd）。
+
+## R1333 第21章 T1→T2（Round 65/256）：Defend Nils（11回合）开局
+- **目标**：Defend Nils（守住 11 回合）或击败 Boss Eubans（Paladin 38HP@(10,21)，Spear，STR14 DEF12 RES14 SPD9 MOV8）。**HUD 显示 Turn1/11 → Turn2/11**。
+- **我方**：Eliwood20/20@(11,2)、Hector26/26@(9,1)→(11,3)、Lyn29/29@(11,1)、Oswin39/39@(12,1)→(10,3)、Merlinus21/21@(8,2)；**Isadora 自动加入**（28/28@(12,6)，蓝色）；**Nils 是绿色 NPC，10/10@(10,1)**，另有 2 名绿色友军 22/22@(10,6)/(11,6)。
+- **地形**：顶部房间 x8-13,y0-2；唯一通道是 2 格宽走廊 (10,3)(11,3)(10,4)(11,4) 通向下层。**策略：Oswin(10,3)+Hector(11,3) 堵走廊口**，后面 Eli/Lyn 支援，Nils 在 (10,1) 后面。
+- **T1 操作**：Oswin→(10,3)、Hector→(11,3)，Eli/Lyn 待命（Eli 仍在 (11,2)）；Merlinus/Isadora 用地图菜单 **End** 结束回合（注意：tctl 的 select_unit 槽位名字表对不上 ch21 新阵容——slot4 现在是 Merlinus 不是 Sain，slot22=Isadora；L 键会开地图菜单；地图菜单 Unit/Status/Options/Suspend/End，按 Up 到 End 再 A 可强制结束回合）。
+- **T2 起点（已存 ch21_003_t2.sav）**：全员满血，敌 14 已推进：E1 24@(10,12)、E10 20@(11,12)、E7 19@(11,15)、E11 24@(8,14)、E2 25@(6,14)、E6 26@(5,13)、E9 20@(5,14)、E13 28@(4,12)、E5 20@(0,12)、E4 25@(16,11)、E8 20@(14,11)、E3 26@(16,12)、E12 24@(17,12)、Boss E0 38@(10,21)。
+- **攻略要点**：Rath（T2 出现在右方，Lyn 说服可加入）、Heath（Eliwood 说服）、Isadora 自动加入；宝箱 10000G/Brave Axe；秘密商店（Elixir/Torch 等）；增援多波。
