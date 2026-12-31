@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-31T18:05:30+08:00",
+  "updated_at": "2026-12-31T18:25:37+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -936,7 +936,7 @@
       "save_prefixes": [
         "ch21_r2_"
       ],
-      "summary_zh": "第21章重打（ch21-restart-02）准备画面：Ch.20 重打（0 阵亡）通关后进入；8/8 部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils）；敌 13，Boss Eubans 38@(10,21)；目标 Defend Nils（守 11 回合）。旧 ch21-restart-01（Isadora/Heath 阵亡）作废。 【Round 84】T1 布阵（Nils→(11,0)、Oswin→(10,3)、Hector→(11,3)、Kent→(12,2)、Wil→(10,2)）；T5 Oswin Javelin 杀 E2；T6 Isadora 自动加入（28/28 蓝军）→(11,5)；T8 Isadora 撤回 (12,1)；T9 Oswin 杀 E14 + Isadora 杀 E15；T10 Oswin 打残 E11 + Isadora 杀 E16；T11 (Last Turn) Isadora 7/28 撤到 (12,1)，全员待命 → EP 全存活 → **CLEARED**（章末 Ch.21: Kinship's Bond 75:40.18）。结果 0 永久阵亡、10/10 存活。→ Ch.22 The Nabata 开场 → Ch.22 准备（ch22_r2_001_prep.sav，9/9）。",
+      "summary_zh": "第21章重打（ch21-restart-02）准备画面：Ch.20 重打（0 阵亡）通关后进入；8/8 部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils）；敌 12，Boss Eubans 38@(10,21)；目标 Defend Nils（守 11 回合）。旧 ch21-restart-01（Isadora/Heath 阵亡）作废。 【Round 84】T1 布阵（Nils→(11,0)、Oswin→(10,3)、Hector→(11,3)、Kent→(12,2)、Wil→(10,2)）；T5 Oswin Javelin 杀 E2；T6 Isadora 自动加入（28/28 蓝军）→(11,5)；T8 Isadora 撤回 (12,1)；T9 Oswin 杀 E14 + Isadora 杀 E15；T10 Oswin 打残 E11 + Isadora 杀 E16；T11 (Last Turn) Isadora 7/28 撤到 (12,1)，全员待命 → EP 全存活 → **CLEARED**（章末 Ch.21: Kinship's Bond 75:40.18）。结果 0 永久阵亡、10/10 存活。→ Ch.22 The Nabata 开场 → Ch.22 准备（ch22_r2_001_prep.sav，9/9）。",
       "source": "real_play_mgba",
       "confidence": "high",
       "ended_at": "2026-12-31T15:37:48+08:00",
@@ -966,13 +966,13 @@
       "label_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）restart-01（Ch.22 重打通关后进入；准备画面 9/9 含 Hawkeye）",
       "status": "active",
       "started_at": "2026-12-31T17:54:24+08:00",
-      "latest_checkpoint": "saves/states/ch23_r2_004_t2.sav",
-      "latest_turn": 2,
-      "turns": 1,
+      "latest_checkpoint": "saves/states/ch23_r2_005_t3b.sav",
+      "latest_turn": 3,
+      "turns": 2,
       "save_prefixes": [
         "ch23_r2_"
       ],
-      "summary_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）准备画面：第22章重打通关（1 阵亡 Sain）后进入；9/9 部署（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye；Merlinus 未上阵）；敌 18（E0 Lloyd 41@(7,3)、E1 29@(7,10) 等）；目标 Defeat Lloyd。 【Round 88】T1：Hawkeye→(3,19)、Oswin→(4,19)、Lyn→(1,18)、Hector→(4,18)（另 5 人 Wait 失误被退回）；T1 EP：E6→(4,16)、E10→(5,17)、E3→(5,15)、E4→(6,14)、E2→(16,19)；Hector 被魔法 17 伤 → 9/26；E9 消失 → T2（004_t2，敌 17）。",
+      "summary_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）准备画面：第22章重打通关（1 阵亡 Sain）后进入；9/9 部署（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye；Merlinus 未上阵）；敌 18（E0 Lloyd 41@(7,3)、E1 29@(7,10) 等）；目标 Defeat Lloyd。 【Round 88】T1：Hawkeye→(3,19)、Oswin→(4,19)、Lyn→(1,18)、Hector→(4,18)（另 5 人 Wait 失误被退回）；T1 EP：E6→(4,16)、E10→(5,17)、E3→(5,15)、E4→(6,14)、E2→(16,19)；Hector 被魔法 17 伤 → 9/26；E9 消失 → T2（004_t2，敌 17）。 【Round 89】T2 首版因自动 EP 时机致 Kent 阵亡（作废 005_t3）；T2 修正版：Isadora 杀 Lightning 法师、Lyn 杀 Shine 法师、Hawkeye 打 E3 miss（47/50）、Hector→(2,20)、Wil→(2,19)、Kent 留 (4,21)、Nils 最后（Up+A→自动 EP）；T2 EP：E3/E4 反击死（Isadora 17/30）、E2 死、E5→(16,11)4HP；T3b 起点（005_t3b，敌 12，0 新阵亡）。",
       "source": "real_play_mgba",
       "confidence": "high"
     }

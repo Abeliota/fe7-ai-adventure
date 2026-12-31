@@ -785,7 +785,7 @@
     "plan_vs_result_zh": null,
     "next_chapter_plan_zh": [
       "Ch.21 Kinship's Bond（Defend Nils）重打开始：准备画面 8/8 部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils）→ START Fight 进 T1；旧 ch21 经验（docs R1333-R1335）：2 格宽走廊（(10,3)/(11,3)/(10,4)/(11,4)）必须堵死；Oswin 站 (10,4)/(10,3) 当肉盾；Hector (11,3)；Lyn 可经 Merlinus（L 键 Give/Take）拿 Mani Katti ×8；Nils 这次是我方单位（14HP@(10,3)）。",
-      "Ch.21 敌 13（准备画面扫描）：Boss Eubans 38@(10,21)、E1 24@(10,19)、E2 26@(4,11)、E3 26@(18,14)、E4 26@(17,11)、E5 19@(1,17)、E6 26@(3,12)、E7 19@(11,15)、E8 19@(16,14)、E9 20@(5,14)、E10 20@(11,19)、E11 24@(10,15)、E12 25@(21,15)。",
+      "Ch.21 敌 12（准备画面扫描）：Boss Eubans 38@(10,21)、E1 24@(10,19)、E2 26@(4,11)、E3 26@(18,14)、E4 26@(17,11)、E5 19@(1,17)、E6 26@(3,12)、E7 19@(11,15)、E8 19@(16,14)、E9 20@(5,14)、E10 20@(11,19)、E11 24@(10,15)、E12 25@(21,15)。",
       "新规「每场最多 1 阵亡」下重打 Ch21、Ch22。"
     ],
     "mvp": "oswin",
@@ -814,7 +814,7 @@
     "report_md": null,
     "highlights": null,
     "next_chapter": "ch22",
-    "notes_zh": "第21章 Kinship's Bond（Defend Nils）已通关（T11，11 回合；章末存档菜单 Ch.21: Kinship's Bond 77:58.16）→ 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 准备画面。通关线从 ch21_006_t9.sav 起：T9 Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)、Hector 原地；EP Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T10 Eliwood→(11,1)（避开弓箭手/飞龙）、Hector→(11,3)、Oswin 在 (10,4) Javelin 杀 (11,5) 的 E10（13×2、97%）；T11（HUD Last Turn）全员待命，EP 后守住 Nils 通关。结果：存活 5/9：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23；本章阵亡 Isadora、Heath；Nils 为绿色 NPC（守住未阵亡）。机制：走廊 2 格宽 (10,4)/(11,4)、楼梯 (10,5)/(11,5)，两侧 Brace 是柱子不可通行；敌方有 Archer（Steel Bow 射程 2）、Nomad（Iron Bow，move 7）、Wyvern Rider（move 7 飞行）、Mage（Fire）、Knight、Merc、Thief、Boss Eubans（Paladin 38HP Spear）。失败尝试：T3 Oswin 离开 (10,3) → Nils 被杀 GAME OVER；T9 两次 Eliwood 在 (11,2) 被弓箭手/飞龙杀 GAME OVER。完整经验见 docs/ch20_lessons_zh.md。 【已被第20章重打取代】旧线 ch21-restart-01（Isadora+Heath 阵亡）随第20章按新规重打而作废；待 Ch20 重打通关后重打第21章（目标：每场最多战损1人）。 【Round 83】新规重打（ch21-restart-02）开始：Ch.20 重打通关（0 阵亡）后进入 Ch.21 准备画面（ch21_r2_014_prep.sav）；8/8 部署：Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils；敌 13（Boss Eubans 38@(10,21)）。旧 ch21-restart-01（利益 Isadora/Heath 阵亡）作废/待重打。 【Round 84 NEW】重打（ch21-restart-02）通关：0 永久阵亡（9 上阵 + Merlinus 全存活，Isadora 存活）；T11 Last Turn 守满 11 回合，章末 75:40.18。旧线（Isadora、Heath 阵亡）作废。",
+    "notes_zh": "第21章 Kinship's Bond（Defend Nils）已通关（T11，11 回合；章末存档菜单 Ch.21: Kinship's Bond 77:58.16）→ 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 准备画面。通关线从 ch21_006_t9.sav 起：T9 Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)、Hector 原地；EP Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T10 Eliwood→(11,1)（避开弓箭手/飞龙）、Hector→(11,3)、Oswin 在 (10,4) Javelin 杀 (11,5) 的 E10（13×2、97%）；T11（HUD Last Turn）全员待命，EP 后守住 Nils 通关。结果：存活 5/9：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23；本章阵亡 Isadora、Heath；Nils 为绿色 NPC（守住未阵亡）。机制：走廊 2 格宽 (10,4)/(11,4)、楼梯 (10,5)/(11,5)，两侧 Brace 是柱子不可通行；敌方有 Archer（Steel Bow 射程 2）、Nomad（Iron Bow，move 7）、Wyvern Rider（move 7 飞行）、Mage（Fire）、Knight、Merc、Thief、Boss Eubans（Paladin 38HP Spear）。失败尝试：T3 Oswin 离开 (10,3) → Nils 被杀 GAME OVER；T9 两次 Eliwood 在 (11,2) 被弓箭手/飞龙杀 GAME OVER。完整经验见 docs/ch20_lessons_zh.md。 【已被第20章重打取代】旧线 ch21-restart-01（Isadora+Heath 阵亡）随第20章按新规重打而作废；待 Ch20 重打通关后重打第21章（目标：每场最多战损1人）。 【Round 83】新规重打（ch21-restart-02）开始：Ch.20 重打通关（0 阵亡）后进入 Ch.21 准备画面（ch21_r2_014_prep.sav）；8/8 部署：Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils；敌 12（Boss Eubans 38@(10,21)）。旧 ch21-restart-01（利益 Isadora/Heath 阵亡）作废/待重打。 【Round 84 NEW】重打（ch21-restart-02）通关：0 永久阵亡（9 上阵 + Merlinus 全存活，Isadora 存活）；T11 Last Turn 守满 11 回合，章末 75:40.18。旧线（Isadora、Heath 阵亡）作废。",
     "summary_zh": "第21章重打（ch21-restart-02）CLEARED：T1→T11（守满 11 回合，HUD Last Turn），0 永久阵亡（9 人上阵：Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils/Isadora 全存活 + Merlinus 未上阵存活）。T1 布阵（Nils→(11,0)、Oswin→(10,3)、Hector→(11,3)、Kent→(12,2)、Wil→(10,2)）；T5 Oswin Javelin 杀 E2；T6 Isadora 自动加入（蓝军 28/28）→ 上去 (11,5) 堵口；T8 撤回房间；T9 Oswin 杀 E14（12×2/97%）、Isadora 杀 E15（15×2/92%）；T10 Oswin 打残 E11（→5HP）、Isadora 杀 E16；T11（Last Turn）Isadora 7/28 撤到 (12,1)，全员待命 → EP 全存活 → CLEARED。章末存档菜单 Ch.21: Kinship's Bond 75:40.18（旧线 77:58.16）。旧线 ch21-restart-01（Isadora/Heath 阵亡）作废。",
     "notes": "【CLEARED】第21章通关（Defend Nils，11 回合）；章末存档 ch21_009_cleared.sav（章末存档菜单 Ch.21: Kinship's Bond 77:58.16）；Ch.22 准备存档 ch22_001_prep.sav。存活 5/9：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23。永久损失：Isadora、Heath；Nils 为绿色 NPC，守住未阵亡。",
     "story_summary_zh": [
@@ -901,7 +901,7 @@
     "title_en": "Four-Fanged Offense",
     "status": "in_progress",
     "objective_zh": "Defeat Lloyd（击败 Lloyd）",
-    "turns": 2,
+    "turns": 3,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -911,23 +911,23 @@
     "report_md": null,
     "highlights": null,
     "next_chapter": null,
-    "notes_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）重打开始：Ch.22 重打通关（1 阵亡 Sain；9/10 存活）后进入；准备画面 9/9 部署（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/**Hawkeye**；Merlinus 未上阵）；敌 18（E0 41@(7,3) cls76 lv12 = Lloyd；E1 29@(7,10) cls84 lv15 等）。存档 ch23_r2_002_prep.sav。 【Round 88 T1→T2】T1 推进：Hawkeye→(3,19)、Oswin→(4,19)、Lyn→(1,18)、Hector→(4,18)（另 5 人因 Wait 菜单失误被退回原位）；T1 EP：E6→(4,16)、E10→(5,17)、E3→(5,15)、E4→(6,14)、E2→(16,19)；Hector 被魔法打 17 伤 → 9/26；E9 消失。T2 起点 ch23_r2_004_t2.sav。",
-    "summary_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）准备画面：第22章重打通关（1 阵亡 Sain）→ Athos 剧情 → Ch.23 开场（Biran；Four Fangs Lloyd/Linus；Nino）→ Preparations（Defeat Lloyd，Pick 0 more units 9/9）。部署：Eliwood Lv4 21/21@(2,22)（Rapier28/Mine1/Afa's Drops1）、Hector Lv8 26/26@(2,20)（Iron axe18）、Lyn Lv20 30/30@(1,21)（Iron sword26/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）、Oswin Lv20 39/39@(3,21)（Thunder35/Elixir1；无枪）、Kent Lv9 25/25@(4,21)（Steel sword18/Armorslayer14/Silver bow20/Red gem1/Antitoxin2）、Wil Lv10 28/28@(0,22)（Steel bow26/Iron bow25/Torch5/0x69×1）、Nils Lv1 14/14@(3,22)（Ninis's Grace15/Pure water2）、Isadora Lv2 29/29@(5,22)（Iron sword11/Silver sword18/0x5a×1）、Hawkeye Lv4 50/50@(1,23)（0x24×20）；Merlinus Lv11 24/24 未上阵。敌 18：Lloyd 41@(7,3)、E1 29@(7,10)、E2 30@(16,20)、E3 26@(6,12)、E4 25@(8,12)、E5 25@(15,7)、E6 23@(3,16)、E7 22@(6,4)、E8 22@(8,4)、E9 23@(15,12)、E10 23@(5,16)、E11 27@(2,4)、E12 26@(1,5)、E13 27@(2,6)、E14 22@(18,3)、E15 22@(16,3)、E16 23@(10,1)、E17 22@(13,9)。 【Round 88】T1→T2：我方 4 人前移（Hawkeye (3,19)、Oswin (4,19)、Lyn (1,18)、Hector (4,18)）；敌 E6/E10/E3/E4/E2 推进；Hector 9/26；E9 消失。T2 起点 ch23_r2_004_t2.sav。",
+    "notes_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）重打开始：Ch.22 重打通关（1 阵亡 Sain；9/10 存活）后进入；准备画面 9/9 部署（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/**Hawkeye**；Merlinus 未上阵）；敌 18（E0 41@(7,3) cls76 lv12 = Lloyd；E1 29@(7,10) cls84 lv15 等）。存档 ch23_r2_002_prep.sav。 【Round 88 T1→T2】T1 推进：Hawkeye→(3,19)、Oswin→(4,19)、Lyn→(1,18)、Hector→(4,18)（另 5 人因 Wait 菜单失误被退回原位）；T1 EP：E6→(4,16)、E10→(5,17)、E3→(5,15)、E4→(6,14)、E2→(16,19)；Hector 被魔法打 17 伤 → 9/26；E9 消失。T2 起点 ch23_r2_004_t2.sav。 【Round 89 T2→T3b】T2 首版（Kent→(5,17)）因全员待命触发自动 EP 与脚本冲突、Kent 被 E3 杀（2 阵亡不合规）→ 作废 ch23_r2_005_t3。T2 修正版：Isadora→(5,16) 杀 Lightning 法师（21×2/100%）、Lyn→(4,17) 杀 Shine 法师（15×2/100%）、Hawkeye→(4,15) 打 E3 miss（47/50）、Hector→(2,20)、Wil→(2,19)、Kent 留 (4,21)、Nils 最后（自动 EP）；T2 EP：E3/E4 被反击死（Isadora 17/30），E2 也死，E5→(16,11) 4HP；T3b 起点（ch23_r2_005_t3b.sav）敌 12，0 新阵亡。",
+    "summary_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）准备画面：第22章重打通关（1 阵亡 Sain）→ Athos 剧情 → Ch.23 开场（Biran；Four Fangs Lloyd/Linus；Nino）→ Preparations（Defeat Lloyd，Pick 0 more units 9/9）。部署：Eliwood Lv4 21/21@(2,22)（Rapier28/Mine1/Afa's Drops1）、Hector Lv8 26/26@(2,20)（Iron axe18）、Lyn Lv20 30/30@(1,21)（Iron sword26/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）、Oswin Lv20 39/39@(3,21)（Thunder35/Elixir1；无枪）、Kent Lv9 25/25@(4,21)（Steel sword18/Armorslayer14/Silver bow20/Red gem1/Antitoxin2）、Wil Lv10 28/28@(0,22)（Steel bow26/Iron bow25/Torch5/0x69×1）、Nils Lv1 14/14@(3,22)（Ninis's Grace15/Pure water2）、Isadora Lv2 29/29@(5,22)（Iron sword11/Silver sword18/0x5a×1）、Hawkeye Lv4 50/50@(1,23)（0x24×20）；Merlinus Lv11 24/24 未上阵。敌 18：Lloyd 41@(7,3)、E1 29@(7,10)、E2 30@(16,20)、E3 26@(6,12)、E4 25@(8,12)、E5 25@(15,7)、E6 23@(3,16)、E7 22@(6,4)、E8 22@(8,4)、E9 23@(15,12)、E10 23@(5,16)、E11 27@(2,4)、E12 26@(1,5)、E13 27@(2,6)、E14 22@(18,3)、E15 22@(16,3)、E16 23@(10,1)、E17 22@(13,9)。 【Round 88】T1→T2：我方 4 人前移（Hawkeye (3,19)、Oswin (4,19)、Lyn (1,18)、Hector (4,18)）；敌 E6/E10/E3/E4/E2 推进；Hector 9/26；E9 消失。T2 起点 ch23_r2_004_t2.sav。 【Round 89】T2 修正版：击杀 E10（Lightning）/E6（Shine）两法师；T2 EP 反击杀 E3/E4（Isadora 17/30）、E2 死；T3b 起点敌 12（ch23_r2_005_t3b.sav）；0 新阵亡。",
     "notes": "",
     "story_summary_zh": [
       "Ch.22 CLEARED（1 阵亡 Sain；9/10 存活；章末 76:23.14）→ 章末 Athos 长剧情（Hawkeye 加入；Pent & Louise 同行去 Bern；Heaven Seal 交 Hawkeye；Pherae 母亲场景）→ Ch.23 Four-Fanged Offense 开场（Biran；Nino/Lloyd/Linus；Linus 去报信，Lloyd 迎战）→ Ch.23 Preparations。"
     ],
     "prebattle_plan_zh": null,
     "deployment_zh": [
-      "T2 起点：Eliwood Lv4 21/21@(2,22)、Hector Lv8 9/26@(4,18)（⚠）、Lyn Lv20 30/30@(1,18)、Oswin Lv20 39/39@(4,19)、Kent Lv9 25/25@(4,21)、Wil Lv10 28/28@(0,22)、Nils Lv1 14/14@(3,22)、Isadora Lv2 29/29@(5,22)、Hawkeye Lv4 50/50@(3,19)、Merlinus Lv11 24/24@(7,24)。",
-      "永久阵亡：无（Ch.22 的 Sain 已计入）。"
+      "T3b 起点：Eliwood Lv4 21/21@(2,22)、Hector Lv8 9/26@(2,20)（⚠）、Lyn Lv20 30/30@(4,17)、Oswin Lv20 39/39@(4,19)（无枪）、Kent Lv9 25/25@(4,21)、Wil Lv10 28/28@(2,19)、Nils Lv1 14/14@(3,22)、Isadora Lv3 17/30@(5,16)、Hawkeye Lv4 47/50@(4,15)、Merlinus Lv11 24/24@(7,24)。",
+      "Ch.23 永久阵亡：无（Sain 的阵亡属 Ch.22）。"
     ],
     "key_decisions": null,
     "plan_vs_result_zh": null,
     "next_chapter_plan_zh": [
-      "T2（ch23_r2_004_t2.sav）：保护 9HP Hector（退后）；迎击推进来的 E6 23@(4,16)、E10 23@(5,17)（法师类，射程2）、E3 26@(5,15)、E4 25@(6,14)（剑士）、E2 30@(16,19)；用 Hawkeye(50)/Oswin(39)/Isadora(29)/Kent(25)/Lyn(30)/Wil(28)。",
-      "目标 Defeat Lloyd（E0 41@(7,3)）；是否需全灭待实测。E1 29@(7,10) Lv15 是强敌。",
-      "每场 ≤1 阵亡（Ch.22 已用 1：Sain）。"
+      "T3b（ch23_r2_005_t3b.sav）：敌 12——E0 Lloyd 41@(7,3)、E1 29@(7,10)、E5 4@(16,11)、E7 22@(6,4)、E8 22@(8,4)、E11 27@(2,4)、E12 26@(1,5)、E13 27@(2,6)、E14 22@(18,3)、E15 22@(16,3)、E16 23@(10,1)、E17 22@(13,9)。",
+      "我方前排：Isadora 17@(5,16)、Hawkeye 47@(4,15)、Lyn 30@(4,17)、Oswin 39@(4,19)；Hector 9 留后；Kent 25@(4,21)。E1 Lv15 将靠近；目标击杀 Lloyd 41@(7,3)（或先清近敌）。",
+      "每场 ≤1 阵亡；Ch.23 目前 0 阵亡。"
     ],
     "mvp": null,
     "mvp_basis": null,
