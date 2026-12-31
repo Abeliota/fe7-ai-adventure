@@ -817,3 +817,23 @@
   a) **救 Wil**：让 Wil 远离 Jasmine（沙地走 2 格）或 **让 Isadora/Oswin Rescue Wil**（Isadora 在 (13,2)；Wil (12,3) 不相邻；可先让 Isadora→(12,4) 再下回合 Rescue？）；或直接干掉 Jasmine（36HP：Isadora 19 + Lyn? + Hector? 沙地难凑）。
   b) **保 Pent**：要么我们（或 RNG）让 Pent 不挨 Paul 的 Brave axe；要么在 T5 干掉 Paul 周边 Bandit（E3 27@(0,2)、E4 20@(4,2)、E2 26@(4,15)）——太远；或者回载 T3/T4 调 RNG/位置，使 T4 EP 后 Paul 直接死/不反击（Paul 若死，NPC 继续打 Bandit，Pent 仍需 6HP+不被 Bandit 摸到）；也试试 **Talk（Eliwood 对 Pent？）** 或让 Pent 被 NPC 同伴（Hawkeye/Louise）挡住。
   c) 若无法保 Pent：需从更早（T3 或 T4）重排大量 RNG；注意 Pent 是「蓝发紫袍」那位。
+
+
+## R1356 第22章重打（Round 87/256）：★★ 第22章 The Nabata / Living Legend **CLEARED**！T1→T6（Left 20→0），仅 1 阵亡（Sain）；Pent 存活、Wil 存活
+- **起点**：`ch22_r2_006_t5b.sav`（T5b，Left 5：Paul 13@(6,2)、Jasmine 36@(12,5)、E2 26@(4,15)、E3 27@(0,2)、E4 20@(4,2)；我方 Eli 9 被 Oswin 背@(13,3)、Hector 13@(15,2)、Lyn 20@(14,7)、Kent 16@(17,2)、Wil 10@(12,3)、Isadora 16@(13,2)、Nils 14@(18,6)、Merlinus 23）。
+- **★通关走法（Variant B：只让 Isadora 出手、Wil 待命）**：
+  1. **Isadora (13,2)→(12,4) Attack Jasmine**：Silver sword 19 伤/85%（Jasmine 36HP vs Isadora 16HP；Jasmine 反击 Hand axe 15 伤/33%）→ **Jasmine 36→17**；Isadora **升级 Lv2（16/29）**（反击未命中）。
+  2. **Wil 原地待命（不攻击）**；Hector/Lyn/Oswin/Kent/Nils 待命；End。
+  3. **T5 EP（重放记录）**：① `Pent | Paul | 26 | 13` → `Pent | Paul | 26` → Paul 遗言「I can't believe we lost, Brother… It's a tragedy, Jasmine.」→ **Paul 阵亡，Pent 26HP 未受伤**（Paul 的 Brave axe 未造成伤害）；
+     ② `Isadora | Jasmine | 16 | 12` → **Jasmine 攻击 Isadora 被 Silver sword 反击 → Jasmine 阵亡**（遗言「I got hit, but it feels gooood... These people are too strong, Paul.」）；
+     ③ `Pent | Bandit | 26 | 27` → … → **Pent 存活**（被 Bandit 打伤：26→12 左右，但没死）；NPC 同伴与反击清掉其余 Bandit（E2/E3/E4）；
+     ④ **enemies=[] → Left 0 → 第22章 CLEARED**！（Player Phase → 剧情：Pent「That's about it, eh? Say, Eliwood?」→ Hawkeye「I'm Hawkeye, defender of this desert.」→「The master is waiting. Follow me.」→ Archsage **Athos** 长对白：Scouring/八神将/Nergal/Shrine of Seals/Hawkeye 加入/Pent & Louise 加入 → Pherae 场景（母亲）→ 待续）。
+- **结果**：**Sain 阵亡（T3 EP，1/1 规则内）**；其余 9 人存活：Eliwood Lv4 9/21（被 Oswin 背）、Hector Lv8 13/26、Lyn Lv20 20/30、Oswin Lv20 39/39（无枪）、Kent Lv9 16/25、**Wil Lv10 10/28**、Nils Lv1 14/14、**Isadora Lv2 16/29**、Merlinus Lv11 23/24。**NPC：Pent 存活（26→12）、Hawkeye/Pent/Louise 加入剧情**。
+- **★关键教训（RNG 与玩家阶段行动）**：
+  - 同一存档（006_t5b）下试了两条 T5 线：
+    - **Variant A**：Isadora→(12,4) 攻 Jasmine + **Wil→(13,4) 射 Jasmine**：Wil 命中/被反击：Jasmine 死后 Wil 被反 10 伤→10HP Wil 阵亡（遗言「That's it. I'm finished..」）；同样清关（enemies=[]、Pent 26 存活）但 **2 阵亡（Sain+Wil）→ 不合规**。
+    - **Variant B**：只 Isadora 攻击，**Wil 待命** → 全部存活（Wil 10/28）✓ 采用。
+    → **FE7 RNG 序列：玩家阶段的战斗/行动会改变随后的 NPC 与敌方阶段结果**；重载同一存档 = 同一起点，改行动即可改 RNG 走向（上轮 T5 试验线是 Pent 被 Paul 反 20 后 6HP 被 Bandit 杀 → GAME OVER；本轮只多了一次 Isadora 战斗就把 Paul 的命中/伤害「转」掉了）。
+  - **不要在同一回合对已残血（10HP）的弓手做会被反击的攻击**：Wil 射 Jasmine（Hand axe range2 会反击 10 伤）→ 直接阵亡；让坦克/医生位先手（Isadora 16HP 有 Silver sword 反击杀）。
+  - 沙地移动 2/格 → 灵活反应空间小；提前 1-2 回合布阵很重要（T4 重排仍是关键）。
+- **存档链**：006_t5b（T5b）→ 006_t5bB_preEP（T5 出手后 EP 前）→ 007_t6B（T5 EP 清关后/剧情）→ ch22_r2_030/031/032_story → ch23_r2_001_prep（story/后续）。

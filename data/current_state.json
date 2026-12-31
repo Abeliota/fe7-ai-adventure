@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-ch22-restart-02-t5b",
-  "updated_at": "2026-12-31T17:04:59+08:00",
-  "observed_at": "2026-12-31T17:04:59+08:00",
+  "id": "state-ch22-restart-02-cleared",
+  "updated_at": "2026-12-31T17:46:01+08:00",
+  "observed_at": "2026-12-31T17:46:01+08:00",
   "mode": "playing",
-  "status_label": "第22章重打（ch22-restart-02）T5b：Left 5（Paul 13@(6,2)、Jasmine 36@(12,5)、E2 26@(4,15)、E3 27@(0,2)、E4 20@(4,2)）；★NPC Pent 阵亡=GAME OVER（须保护）；Sain 已阵亡（1/1 名额用满，不可再死人）；Wil 10/28、Isadora 16/28、Hector 13/26、Lyn 20/30、Eli 9/21 被 Oswin 背",
+  "status_label": "第22章重打（ch22-restart-02）CLEARED：T1→T6（Left 20→0），1 阵亡（Sain）、9/10 存活（Wil 10/28、Isadora 升 Lv2）；NPC Pent 存活；章末 Athos 长剧情 → Ch.23 Four-Fanged Offense 开场（Biran/Shrine of Seals 剧情进行中）",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch22_r2_006_t5b.sav",
+  "source": "mGBA live observation + saves/states/ch23_r2_000_story.sav",
   "chapter_id": "ch22",
   "chapter_title_zh": "活着的传说（暂译）",
   "story": "艾利乌德篇",
-  "turn": 5,
-  "phase": "player_phase_start",
+  "turn": 6,
+  "phase": "chapter_end_story",
   "objective_zh": "Defeat enemy（击败所有敌人）",
-  "progress_zh": "Ch.22 T3→T5：T3 杀 E9/E17/E16（Left 7）；T3 EP Sain 阵亡、NPC 杀 E8/E2/E4/E5 → T4 Left 3；T4 待命→T5 Left 5（Paul 47→13，增援 E2/E3/E4）；T5 推进线因 NPC Pent 阵亡 GAME OVER（诊断确认 Pent 死=GAME OVER）；T4 重排→T5b：Jasmine 36@(12,5) 打 Wil 28→10；Paul 13@(6,2)。",
-  "recovery_point": "saves/states/ch22_r2_006_t5b.sav",
-  "recovery_point_description": "第22章重打 T5b（ch22_r2_006_t5b.sav）：HUD Left 5。Eliwood Lv4 9/21 被 Oswin 背@(13,3)；Hector Lv8 13/26@(15,2)；Lyn Lv20 20/30@(14,7)；Oswin Lv20 39/39@(13,3)（背 Eli；无可用枪）；Kent Lv9 16/25@(17,2)；Wil Lv10 10/28@(12,3)；Nils Lv1 14/14@(18,6)；Isadora Lv1 16/28@(13,2)；Merlinus Lv10 23/23@(21,2)；Sain 已阵亡。敌 5：E0 Paul 13@(6,2)（Brave axe 类 0x24×20）、E1 Jasmine 36@(12,5)（Hand axe）、E2 26@(4,15)、E3 27@(0,2)、E4 20@(4,2)（Thunder）。",
-  "previous_stable_checkpoint": "saves/states/ch22_r2_006_t5b.sav",
+  "progress_zh": "第22章重打（ch22-restart-02）T1→T6 CLEARED（1 永久阵亡 Sain；9/10 存活）：T5 通关线 Variant B——Isadora→(12,4) Silver sword 攻 Jasmine（19/85% → 36→17；升 Lv2 16/29）、Wil 待命；T5 EP：Pent 杀 Paul（26 未伤）、Jasmine 攻 Isadora 被反击杀、Pent 撑住 Bandit、余敌全灭 → enemies=[] → CLEARED（章末存档菜单 Ch.22: Living Legend 76:23.14 → Ch.23: Four-Fanged Offense 77:10.02）。随后 Athos/Pent/Louise/Hawkeye 长剧情与 Pherae 场景，现进入 Ch.23 开场（Bern/Biran、Shrine of Seals）。",
+  "recovery_point": "saves/states/ch23_r2_000_story.sav",
+  "recovery_point_description": "Ch.23 Four-Fanged Offense 开场剧情中（ch23_r2_000_story.sav）：第22章重打已 CLEARED（1 阵亡 Sain；9/10 存活：Eliwood Lv4 9/21 被 Oswin 背、Hector Lv8 13/26、Lyn Lv20 20/30、Oswin Lv20 39/39（无枪）、Kent Lv9 16/25、Wil Lv10 10/28、Nils Lv1 14/14、Isadora Lv2 16/29、Merlinus Lv11 23/24）。故事进度：Hawkeye 引见 Archsage Athos（Scouring/八神将/Nergal/Shrine of Seals）；Hawkeye/Pent/Louise 随行；Pherae 母亲场景；Ch.23 开场（Bern/Biran、Prince Zephiel 典礼十天后、Shrine of Seals 情报）。",
+  "previous_stable_checkpoint": "saves/states/ch22_r2_007_t6B.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -29,7 +29,7 @@
       "exp": 0,
       "pos": "(13,3)",
       "acted": false,
-      "status": "被 Oswin 背着（Rapier28/Mine1）；Lv4"
+      "status": "被 Oswin 背着（Rapier28/Mine1）"
     },
     {
       "character_id": "hector",
@@ -65,17 +65,6 @@
       "status": "背着 Eliwood；无可用枪（Thunder35/Elixir1）"
     },
     {
-      "character_id": "sain",
-      "name_zh": "赛因",
-      "level": 9,
-      "hp": 0,
-      "max_hp": 24,
-      "exp": 94,
-      "pos": "(18,6)",
-      "acted": true,
-      "status": "★阵亡（T3 EP 被 E8 钢弓射杀）"
-    },
-    {
       "character_id": "kent",
       "name_zh": "肯特",
       "level": 9,
@@ -95,7 +84,7 @@
       "exp": 0,
       "pos": "(12,3)",
       "acted": false,
-      "status": "Steel bow27、Iron bow25、Torch5、0x69×1；★10HP"
+      "status": "Steel bow27、Iron bow25、Torch5、0x69×1；10HP"
     },
     {
       "character_id": "nils",
@@ -106,76 +95,53 @@
       "exp": 24,
       "pos": "(18,6)",
       "acted": false,
-      "status": "Ninis's Grace15/Pure water2（自由）"
+      "status": "Ninis's Grace15/Pure water2"
     },
     {
       "character_id": "isadora",
       "name_zh": "伊莎多拉",
-      "level": 1,
+      "level": 2,
       "hp": 16,
-      "max_hp": 28,
-      "exp": 47,
-      "pos": "(13,2)",
+      "max_hp": 29,
+      "exp": 0,
+      "pos": "(12,4)",
       "acted": false,
-      "status": "Iron sword13、Silver sword18、0x5a×1；16HP"
+      "status": "Iron sword13、Silver sword18、0x5a×1；Lv2 16/29"
+    },
+    {
+      "character_id": "merlinus",
+      "name_zh": "梅里纳斯",
+      "level": 11,
+      "hp": 23,
+      "max_hp": 24,
+      "exp": 0,
+      "pos": "(21,2)",
+      "acted": false,
+      "status": "Transporter；Lv11 23/24"
     }
   ],
-  "enemies_remaining": 5,
-  "enemy_boss": {
-    "name": "Paul（E0 47→13HP@(6,2)）& Jasmine（E1 46→36HP@(12,5)）",
-    "hp": 13,
-    "max_hp": 47,
-    "pos": "(6,2)",
-    "note": "Paul 0x24×20（Brave axe 类：二连 10-13×2，曾打 Pent 20-26）；Jasmine Hand axe（打 Wil 22、Isadora 15）"
-  },
-  "enemy_positions": [
-    [
-      6,
-      2,
-      13
-    ],
-    [
-      12,
-      5,
-      36
-    ],
-    [
-      4,
-      15,
-      26
-    ],
-    [
-      0,
-      2,
-      27
-    ],
-    [
-      4,
-      2,
-      20
-    ]
-  ],
+  "enemies_remaining": 0,
+  "enemy_boss": null,
+  "enemy_positions": [],
   "next_actions_zh": [
-    "当前恢复点 = saves/states/ch22_r2_006_t5b.sav（T5b，HUD Left 5；clean）。敌 5：Paul 13@(6,2)、Jasmine 36@(12,5)、E2 26@(4,15)、E3 27@(0,2)、E4 20@(4,2)。",
-    "T5 必须同时：① 不让 Jasmine 杀 10HP Wil（她 22 伤；现 Wil 与 Jasmine 距离 2）；② 不让 Pent 阵亡（Pent 26HP 在 ~(5,2) 附近；Paul 的 Brave axe 反伤会把 Pent 打到 6HP，随后 27HP Bandit 补刀 → GAME OVER）。",
-    "可选方案：A) 先用 Isadora→(12,4) 打 Jasmine（19 伤/85% → 36→17；Jasmine 反击 15/33% → Isadora 16→1 风险）；再用 Lyn/Hector（沙地难）或 Wil 补刀；或 Rescue Wil（Isadora 现在 (13,2) 与 Wil (12,3) 斜邻不相邻——可 Isadora→(12,4)/Wil→(13,2)? 检查 Rescue/Take）。B) 回载 005_t4 或 004_t3 改位置/RNG：例如 T4 让 Isadora 更靠左（(13,2) 已是其沙地极限；可试 T3 时让 Isadora 停 (15,2) 等更近起点）、或让某人挡住 Jasmine 路线、或让 Wil 一开始就远离 (12,3)。C) 让 Pent 不挨 Paul 反击：例如 T5 先把 Paul 打到/引走？我们够不到 (6,2)；或调 RNG 让 Paul 打空。",
-    "若 Pent 仍死：尝试更早回载（T3 或 T4）多试几种 RNG/站位；并考虑「Eliwood 与 Pent 相邻能否 Talk」。",
-    "注意：每场 ≤1 阵亡；Sain 已用掉名额。Ch.22 通关后继续 Ch.23+。"
+    "当前恢复点 = saves/states/ch23_r2_000_story.sav（Ch.23 Four-Fanged Offense 开场剧情中；按 A 推进至 Ch.23 准备画面/部署）。",
+    "到达 Ch.23 准备画面后：在 chapters.json 新增 ch23 条目（id ch23、number 23、title 等；补齐必需字段）、timelines 新增 ch23-restart-01、events 新条目；再记录准备画面敌情/部署。",
+    "Ch.23 注意：新规每场 ≤1 阵亡；队伍状况：Eli 9/21（被 Oswin 背）、Hector 13/26、Lyn 20/30、Oswin 39（无枪！）、Kent 16/25、Wil 10/28、Nils 14/14、Isadora 16/29、Merlinus 23/24；Sain 阵亡（永久）；Hawkeye/Pent/Louise 可能成为友军/可用（待确认）。",
+    "Oswin 仍无可用枪；若有商店/道具则优先补给。"
   ],
   "uncertainties": [
-    "NPC 援军（Pent/Louise/Hawkeye 等）的位置/HP 未读内存（不在玩家/敌方槽位）；仅知 Pent 26HP 起。Pent 死亡=GAME OVER（已两次验证）。",
-    "Jasmine 的移动力/索敌范围与 E2/E3/E4 的具体类型待 T5 实测；Paul 是否守备不动待确认（T4→T5 一直 (6,2)）。",
-    "如何阻止 Pent 阵亡尚未找到确定性解（需调 RNG/站位或快速杀 Paul 周边 Bandit）。"
+    "Ch.23 准备画面/敌情/部署名单未到（还在开场剧情）；Hawkeye/Pent/Louise 是否可用待确认。",
+    "Sain 已在 Ch.22 永久阵亡（1/1 规则内）；此后每场同样 ≤1 阵亡。"
   ],
   "evidence": {
+    "ch22_redo_cleared": "saves/states/ch22_r2_007_t6B.sav",
     "ch22_redo_t5b": "saves/states/ch22_r2_006_t5b.sav",
-    "ch22_redo_t5b_preEP": "saves/states/ch22_r2_006_t5bpreEP.sav",
-    "ch22_redo_t5_first": "saves/states/ch22_r2_006_t5.sav",
-    "ch22_redo_t4_preEP": "saves/states/ch22_r2_005_t4preEP.sav",
-    "ch22_redo_t4": "saves/states/ch22_r2_005_t4.sav",
-    "ch22_t4_shot": "screenshots/highlights/ch22/ch22_r2_t4.png",
-    "ch22_t5b_shot": "screenshots/highlights/ch22/ch22_r2_t5b.png",
-    "ch22_pent_fall_shot": "screenshots/highlights/ch22/ch22_r2_t5_pent_fall.png"
+    "ch22_redo_t5b_preEP_B": "saves/states/ch22_r2_006_t5bB_preEP.sav",
+    "ch22_redo_t5bA_preEP": "saves/states/ch22_r2_006_t5bA_preEP.sav",
+    "ch22_redo_t6A_two_deaths": "saves/states/ch22_r2_007_t6A.sav",
+    "ch23_story": "saves/states/ch23_r2_000_story.sav",
+    "ch22_clear_shot": "screenshots/highlights/ch22/ch22_r2_t6_clear_story.png",
+    "ch22_isa_shot": "screenshots/highlights/ch22/ch22_r2_t5_isa_vs_jasmine.png"
   },
   "notes": [
     "第20章已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37）；存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Nils、Kent（Merlinus HP0 后撤退/存活，非永久损失）。",
@@ -201,19 +167,23 @@
     "Round 85：Ch.22 重打 T1→T3（Left 20→10）。T1 EP NPC 友军杀 7；T2 我方杀 E6（Lyn 12×2/100%）与 E7（Wil 11+Eli 13+Isadora 19×2）；Sain Rescue Nils、Oswin Rescue Eli（Eli 9/21、升级 Lv4）；T2 EP Sain 5/24、Hector 13/26。当前停在 T3 起点 ch22_r2_004_t3.sav（clean）。详见 docs/ch20_lessons_zh.md R1354。",
     "Round 85 存档：ch22_r2_002_t1（T1 起点）、003_t2（T2 起点）、003_t2b（T2 攻击后）、003_t2preEP、004_t3（T3 起点）。",
     "Round 86：Ch.22 T3→T5b（Left 7→3→5）。Sain 阵亡（1/1，T3 EP 被 E8 射杀）；T4 重排→T5b（006_t5b）：Jasmine 36@(12,5)、Paul 13@(6,2)、E2 26@(4,15)、E3 27@(0,2)、E4 20@(4,2)；Isadora 16@(13,2)、Wil 10@(12,3)、Oswin 39@(13,3)背Eli、Lyn 20@(14,7)、Hector 13@(15,2)、Kent 16@(17,2)、Nils 14@(18,6)。★发现 NPC Pent 阵亡 = GAME OVER（两次实测）。T5 试验线已作废（GAME OVER）。详见 docs/ch20_lessons_zh.md R1355。",
-    "Round 86 存档：005_t4（T4 起点）、006_t5（首版 T5）、006_t5b（T5b，当前）、006_t5bpreEP（T5 试验 EP 前）、007_t6（作废=标题画面）、007_t6test（作废=GAME OVER 后）。"
+    "Round 86 存档：005_t4（T4 起点）、006_t5（首版 T5）、006_t5b（T5b，当前）、006_t5bpreEP（T5 试验 EP 前）、007_t6（作废=标题画面）、007_t6test（作废=GAME OVER 后）。",
+    "Round 87（重大）：第22章重打（ch22-restart-02）CLEARED！T1→T6（Left 20→0），1 永久阵亡（Sain，1/1 规则内），9/10 存活（Wil 10/28 活下来、Isadora 升 Lv2 16/29）；NPC Pent 存活。T5 通关线 Variant B（Isadora 攻 Jasmine 36→17；Wil 待命）→ EP：Pent 杀 Paul（26 未伤）、Jasmine 被 Isadora 反击杀、Pent 撑住 Bandit、余敌全灭。章末 76:23.14 → Ch.23 Four-Fanged Offense（77:10.02）开场（Athos/Hawkeye/Pent/Louise 剧情 → Bern/Biran）。详见 docs/ch20_lessons_zh.md R1356。",
+    "Round 87 存档：006_t5b（T5b）、006_t5bB_preEP、007_t6B（清关后）、030-033_story、ch23_r2_000_story（Ch.23 开场剧情，当前恢复点）；作废：007_t6A（Variant A 2 阵亡线）、007_t6（标题）、007_t6test。"
   ],
-  "recovery_point_sha256": "ca7c36cce87ef0d2acb50506d8f9aa0104d0e346aca18e5f43a5502af6b546f3",
-  "enemy_scanned_count": 5,
-  "enemy_inferred_remaining": 5,
+  "recovery_point_sha256": "81b967aeb230dd9927a3d1d5dea78a7347077a15d613a08596610039e8bf2db0",
+  "enemy_scanned_count": 0,
+  "enemy_inferred_remaining": 0,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "T5b 敌 5（HUD Left 5）：E0 Paul 13@(6,2)、E1 Jasmine 36@(12,5)、E2 26@(4,15)、E3 27@(0,2)、E4 20@(4,2)。",
+  "enemy_count_note_zh": "第22章重打 CLEARED：enemies=[]（HUD Left 0）。",
   "recovery_timeline_id": "ch22-restart-02",
   "timeline_id": "ch22-restart-02",
   "green_allies": [
-    "pent"
+    "pent",
+    "hawkeye",
+    "louise"
   ],
-  "green_ally_note_zh": "★NPC 援军 Pent（26HP，蓝发紫袍）等：Pent 阵亡 = GAME OVER（两次实测）；NPC 会主动杀敌（T1 EP 杀 7、T3 EP 杀 4、T4 EP 打 Paul 47→13）。",
+  "green_ally_note_zh": "NPC 援军 Pent/Hawkeye/Louise 在 Ch.22 章末存活并随行（Pent 阵亡=GAME OVER，Ch.22 已两次验证）。",
   "permanent_losses": [
     "dorcas",
     "matthew",
@@ -246,11 +216,11 @@
     "（T11K 线）ch20_r2_007_t11k.sav = T10 结束/EP 前存点（monitor 在 EP 开始误判）；load 后 EP 跑出真 T11：Sain 3HP，E9 23@(6,14)、E10 5@(6,12) 贴身 → E9 会杀 Sain → 未继续。"
   ],
   "formal_time_magic_current_attempt": 0,
-  "recon_zh": "Ch.22 T5b：HUD Left 5。我方见 party（Sain 阵亡）；敌 5（Paul 13@(6,2)、Jasmine 36@(12,5)、E2 26@(4,15)、E3 27@(0,2)、E4 20@(4,2)）。砂地移动 2/格；(13,3) 等为 Sand。",
+  "recon_zh": "Ch.22 CLEARED（1 阵亡 Sain；9/10 存活）。当前在 Ch.23 Four-Fanged Offense 开场剧情中（ch23_r2_000_story.sav）；Ch.23 准备画面/敌情待继续推进后记录。",
   "remaining_time_magic_note": "本会话以项目内存档/内存为权威；不依赖时间魔法计数。",
-  "status": "in_progress",
+  "status": "cleared",
   "reserve_units": [],
-  "fallback_checkpoint": "saves/states/ch22_r2_006_t5b.sav",
+  "fallback_checkpoint": "saves/states/ch22_r2_007_t6B.sav",
   "run_rules": [
     "【新规·用户指示】每场最多只能战损 1 人；第20章重新打（restart-02），旧 ch20-restart-01 线与后续 Ch21/Ch22 进度作废，需重打并通过。",
     "【第20章重打】当前恢复点 saves/states/ch20_r2_006_t10g.sav（T10-G 起点，全员9人存活，0阵亡）；起点 ch20_013_t5.sav；分回合档 ch20_r2_001_t6 / 002_t7 / 003_t8 / 004_t9 / 005_t10（T9-E线）/ 006_t10g（T9-G线）。",
@@ -263,7 +233,9 @@
     "【Ch.21 重打 CLEARED】ch21-restart-02：T1→T11（Last Turn）守满 11 回合，0 永久阵亡（10/10 存活，含 Isadora）；章末 75:40.18；旧 ch21-restart-01（Isadora/Heath 阵亡）作废。",
     "【Ch.22 重打】ch22-restart-02：自 ch22_r2_001_prep.sav 起；9/9 部署（Eli/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils/Isadora；Merlinus 未上阵）；敌 20；目标 Defeat enemy；须 ≤1 阵亡；旧 ch22-prep 作废。",
     "【Ch.22 重打（进行中）】ch22-restart-02：T1→T3 起始（ch22_r2_004_t3.sav，Left 10）；目标全歼 20 敌；须 ≤1 阵亡。",
-    "【Ch.22 重打（进行中）】ch22-restart-02：T5b（ch22_r2_006_t5b.sav，Left 5）；Sain 已阵亡（1/1 名额）；★NPC Pent 阵亡 = GAME OVER；目标全歼 5 敌（Paul/Jasmine/E2/E3/E4）。"
+    "【Ch.22 重打（进行中）】ch22-restart-02：T5b（ch22_r2_006_t5b.sav，Left 5）；Sain 已阵亡（1/1 名额）；★NPC Pent 阵亡 = GAME OVER；目标全歼 5 敌（Paul/Jasmine/E2/E3/E4）。",
+    "【Ch.22 重打 CLEARED】ch22-restart-02：T1→T6（Left 20→0），1 永久阵亡（Sain）；9/10 存活；NPC Pent 存活；章末 76:23.14。Variant A（2 阵亡）作废。",
+    "【Ch.23 即将开始】Four-Fanged Offense（77:10.02）：待到达准备画面后新增 ch23 条目/时间线并记录；每场 ≤1 阵亡。"
   ],
   "formal_time_magic_used": 0,
   "saved_by_16x_restart": [
@@ -360,7 +332,11 @@
     "【Ch22 ★NPC Pent 阵亡 = GAME OVER】T5 EP 重放：「Pent vs Paul」→「Urrg… Let my guard down…」→ GAME OVER；第二次：Pent 杀 Paul（→6HP）后被 27HP Bandit 杀 → GAME OVER。Pent 是蓝发紫袍 NPC；必须保其存活。",
     "【Ch22 沙地】沙地移动消耗 2/格（Sain 背 Nils 撤退 (13,5) 失败；Nils (18,6)→(14,6) 失败；Lyn (14,7)→(12,6) 失败；Kent (17,2)→(11,2) 失败）；Plain 行（如 y=2 的 x13-20）可走 6 格。",
     "【Ch22 敌方】E0=Paul（47→13HP@(6,2)，0x24 Brave axe 类二连 10-13×2；打 Pent 20-26）；E1=Jasmine（46→36HP@(12,5)，Hand axe：打 Wil 22、Isadora 15[33%命中]）；E2 26@(4,15)、E3 27@(0,2)、E4 20@(4,2)（Thunder 法师）。Jasmine 是移动型（T4 EP 从 (11,6)→(12,5) 主动攻击 Wil）。",
-    "【Ch22 死亡名额】Sain 于 T3 EP 阵亡（被 E8 射杀）→ 1/1 名额已满，之后不能再死任何人（含 Wil 10HP 要防 Jasmine 22 伤）。"
+    "【Ch22 死亡名额】Sain 于 T3 EP 阵亡（被 E8 射杀）→ 1/1 名额已满，之后不能再死任何人（含 Wil 10HP 要防 Jasmine 22 伤）。",
+    "【Ch22 通关 ★】T5 通关线 Variant B：Isadora→(12,4) Silver sword 攻 Jasmine（19/85% → 36→17；升 Lv2 16/29），Wil 待命 → T5 EP：Pent 杀 Paul（26 未伤）、Jasmine 攻 Isadora 被反击杀、Pent 撑住 Bandit、余敌全灭 → enemies=[] → CLEARED（1 阵亡 Sain，9/10 存活；章末 76:23.14）。",
+    "【Ch22 RNG 教训】同存档不同玩家阶段行动 → 改变 NPC/敌方阶段结果：Variant A（+Wil 射 Jasmine，被 Hand axe 反击 10 杀）→ 2 阵亡（Sain+Wil）不合规；Variant B（只 Isadora 出手）→ 1 阵亡通关。→ 关键回合可故意只打「安全的一击」调 RNG。",
+    "【Ch22 NPC Pent】Pent 阵亡=GAME OVER（两次实测）；留住 Pent 的办法：让他别被 Paul 的 Brave axe 打残（RNG：Paul 的命中/伤害被转掉）+ 别让 Bandit 补刀。",
+    "【下章】Ch.23 Four-Fanged Offense（Ch.23: 77:10.02）；需在 chapters.json 新增 ch23 条目（当前 archive 只有到 ch22）；Hawkeye/Pent/Louise 章末加入（随行）。"
   ],
   "chapter": 22
 }

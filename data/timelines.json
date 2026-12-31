@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-31T17:04:59+08:00",
+  "updated_at": "2026-12-31T17:46:01+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -946,17 +946,19 @@
       "id": "ch22-restart-02",
       "chapter_id": "ch22",
       "label_zh": "第22章 The Nabata / Living Legend restart-02（新规每场最多战损1人；Ch.21 重打通关后进入；准备画面 9/9 部署）",
-      "status": "active",
+      "status": "final",
       "started_at": "2026-12-31T15:37:48+08:00",
-      "latest_checkpoint": "saves/states/ch22_r2_006_t5b.sav",
-      "latest_turn": 5,
-      "turns": 4,
+      "latest_checkpoint": "saves/states/ch22_r2_007_t6B.sav",
+      "latest_turn": 6,
+      "turns": 5,
       "save_prefixes": [
         "ch22_r2_"
       ],
-      "summary_zh": "第22章重打（ch22-restart-02）准备画面：Ch.21 重打（0 阵亡）通关后进入；9/9 部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils/Isadora；Merlinus 未上阵）；敌 20（E0 47@(6,2)、E1 46@(11,6) 等）；目标 Defeat enemy。旧 ch22 存档作废。 【Round 85】T1 待命 → EP NPC 友军击杀 7 敌（Left 20→13）；T2 击杀 E6（Lyn 12×2/100%）与 E7（Wil 11+Eli 13+Isadora 19×2）（Left→11）；Sain Rescue Nils、Oswin Rescue 9HP Eli；T2 EP Sain 5/24、Hector 13/26；T3 起点（ch22_r2_004_t3.sav）Left 10：E8 24@(19,7)、E9 14@(20,2)、E16 20@(17,1)、E17 21@(17,7) 贴脸 + E0 47@(6,2)、E1 46@(11,6)、E2 26@(2,15)、E3 26@(6,6)、E4 26@(0,4)、E5 20@(5,5)。 【Round 86】T3 杀 E9/E17/E16（Left 7）；T3 EP Sain 阵亡（1/1），Nils 落地存活；NPC 杀 E8/E2/E4/E5 → T4 Left 3；T4 待命→T5：Paul 47→13、增援 E2 26@(4,15)/E3 27@(0,2)/E4 20@(4,2)、Left 5；T5 推进线 EP → GAME OVER（★NPC Pent 阵亡=GAME OVER，已诊断）；T4 重排 → T5b（006_t5b）：Jasmine 36@(12,5)（Wil 28→10）、Paul 13@(6,2)；T5 试验（不动）→ Pent 杀 Paul 后 6HP 被 Bandit 杀 + Jasmine 杀 Wil → GAME OVER（已回载 006_t5b）。",
+      "summary_zh": "第22章重打（ch22-restart-02）准备画面：Ch.21 重打（0 阵亡）通关后进入；9/9 部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils/Isadora；Merlinus 未上阵）；敌 20（E0 47@(6,2)、E1 46@(11,6) 等）；目标 Defeat enemy。旧 ch22 存档作废。 【Round 85】T1 待命 → EP NPC 友军击杀 7 敌（Left 20→13）；T2 击杀 E6（Lyn 12×2/100%）与 E7（Wil 11+Eli 13+Isadora 19×2）（Left→11）；Sain Rescue Nils、Oswin Rescue 9HP Eli；T2 EP Sain 5/24、Hector 13/26；T3 起点（ch22_r2_004_t3.sav）Left 10：E8 24@(19,7)、E9 14@(20,2)、E16 20@(17,1)、E17 21@(17,7) 贴脸 + E0 47@(6,2)、E1 46@(11,6)、E2 26@(2,15)、E3 26@(6,6)、E4 26@(0,4)、E5 20@(5,5)。 【Round 86】T3 杀 E9/E17/E16（Left 7）；T3 EP Sain 阵亡（1/1），Nils 落地存活；NPC 杀 E8/E2/E4/E5 → T4 Left 3；T4 待命→T5：Paul 47→13、增援 E2 26@(4,15)/E3 27@(0,2)/E4 20@(4,2)、Left 5；T5 推进线 EP → GAME OVER（★NPC Pent 阵亡=GAME OVER，已诊断）；T4 重排 → T5b（006_t5b）：Jasmine 36@(12,5)（Wil 28→10）、Paul 13@(6,2)；T5 试验（不动）→ Pent 杀 Paul 后 6HP 被 Bandit 杀 + Jasmine 杀 Wil → GAME OVER（已回载 006_t5b）。 【Round 87 CLEARED】T5 通关线 Variant B：Isadora→(12,4) 攻 Jasmine（19/85% → 36→17；Isadora 升 Lv2 16/29），Wil 待命；T5 EP：Pent 杀 Paul（26 未伤）、Jasmine 攻 Isadora 被反杀、Pent 撑住 Bandit；NPC/反击清掉 E2/E3/E4 → enemies=[] → CLEARED（1 阵亡 Sain；Wil 10/28 存活）。★Pent 阵亡=GAME OVER；RNG 随玩家阶段战斗改变（Variant A：+Wil 攻击 → Wil 被反死，2 阵亡不合规，弃）。章末 Hawkeye/Athos/Shrine of Seals 长剧情 → Ch.23。",
       "source": "real_play_mgba",
-      "confidence": "high"
+      "confidence": "high",
+      "ended_at": "2026-12-31T17:46:01+08:00",
+      "outcome_zh": "CLEARED：T5 EP 全灭敌 5（Left 20→0）；1 永久阵亡（Sain，1/1 规则内）；9/10 存活；NPC Pent 存活。"
     }
   ]
 }
