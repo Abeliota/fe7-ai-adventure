@@ -4,7 +4,7 @@
   "updated_at": "2026-12-31T21:17:42+08:00",
   "observed_at": "2026-12-31T21:17:42+08:00",
   "mode": "playing",
-  "status_label": "第24章 T3 起点（Survive Turn 3/11）：T2 杀 E20/E16，但 EP Eli 21→7/21⚠、Hector 26→12/26⚠、Wil 29→16/29⚠；敌 19 合围（E19 28@(11,16) 贴 Wil/Oswin/Merlinus；E7 29@(12,18)；E18 27@(14,17)；E21 22@(8,10)、E22 25@(7,9)、E4 21@(13,10)、E10 26@(15,9)、E11 23@(15,10) 压上；E6/E13/E14 重现）",
+  "status_label": "第24章 T3 起点（Survive Turn 3/11）：T2 杀 E20/E16，但 EP Eli 21→7/21⚠、Hector 26→12/26⚠、Wil 29→16/29⚠；敌 19 合围；★新确认 Louise(28@(10,11)) 与 Pent(33@(11,11)) 加入；★Eli 不可选(flag 0x2)",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch24_r2_005_t3.sav",
   "chapter_id": "ch24",
@@ -129,6 +129,28 @@
       "pos": "(12,16)",
       "acted": false,
       "status": "运输队；25/25（E19 贴脸⚠）"
+    },
+    {
+      "character_id": "louise",
+      "name_zh": "露易丝",
+      "level": 4,
+      "hp": 28,
+      "max_hp": 28,
+      "exp": 0,
+      "pos": "(10,11)",
+      "acted": false,
+      "status": "Silver bow 20、White gem 1；新加入"
+    },
+    {
+      "character_id": "pent",
+      "name_zh": "潘特",
+      "level": 6,
+      "hp": 33,
+      "max_hp": 33,
+      "exp": 0,
+      "pos": "(11,11)",
+      "acted": false,
+      "status": "0x39×30（魔法）、0x4d×15（Recover 杖）；新加入"
     }
   ],
   "enemies_remaining": 19,
@@ -237,9 +259,10 @@
     ]
   ],
   "next_actions_zh": [
-    "当前恢复点 = saves/states/ch24_r2_005_t3.sav（Ch.24 T3 起点，Survive Turn3/11，敌 19；Eli 7/21、Hector 12/26、Wil 16/29 重伤）。",
-    "T3：先撤 Eli/Hector/Wil 到安全格（远离 E21 22@(8,10)、E22 25@(7,9)、E4 21@(13,10)、E10 26@(15,9)、E11 23@(15,10) 与 E19/E7/E18）；Isadora→(10,17) Short spear 打 E19 28@(11,16)（2 格、无反击）；Hawkeye→(12,19) 打 E7 29@(12,18)（Killer axe 20×2/100% 可击杀）；Lyn 原地打 E21 (8,10)；Kent 待命/补位。",
-    "继续 Survive 到 Turn 11（HUD Turn 3/11）；Hector 死 = GAME OVER；每场 ≤1 永久阵亡（Ch.24 目前 0）。"
+    "当前恢复点 = saves/states/ch24_r2_005_t3.sav（Ch.24 T3 起点，Survive Turn3/11，敌 19）。",
+    "T3 方案 A：Lyn 原地杀 E21；Louise→(12,11) 杀 E4；Hawkeye→(12,19) 打 E7；Isadora→(10,17) Short spear 打 E19；Pent 治疗 Hector/打 E11；Hector 退 (12,12)；接受 Eli(7HP 不可动) 的风险（E11 Lightning 17 可杀他 → 若被集火可能 GAME OVER）。",
+    "若 T3 失败/风险过高：回载 ch24_r2_004_t2.sav 重打 T2（Lyn 先杀 E21 保 Eli 满血 21；再调整 Hector/Wil），然后按 T3 FC 稳杀。",
+    "继续 Survive 到 Turn 11；Eli/Hector 死=GAME OVER；每场 ≤1 永久阵亡（目前 0）。"
   ],
   "uncertainties": [
     "Ch.24 通关条件：Survive —— HUD Turn1/11；是否需撑到 Turn 11 结束（或更早/更晚）待实测。",
@@ -255,7 +278,8 @@
     "ch23_clear_story": "saves/states/ch24_r2_000_story.sav",
     "ch24_t2": "saves/states/ch24_r2_004_t2.sav",
     "ch24_t3": "saves/states/ch24_r2_005_t3.sav",
-    "ch24_t3_shot": "screenshots/highlights/ch24/ch24_r2_t3.png"
+    "ch24_t3_shot": "screenshots/highlights/ch24/ch24_r2_t3.png",
+    "ch24_t3_recon_shot_eli": "screenshots/observations/ch21r2_eli_sel_test.png"
   },
   "notes": [
     "第20章已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37）；存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Nils、Kent（Merlinus HP0 后撤退/存活，非永久损失）。",
@@ -291,7 +315,8 @@
     "Round 89：Ch.23 T9b 重打→T12：Isadora Short spear 三连击击破 Lloyd（41→24→7→0；升 Lv5/Lv6）→ **Ch.23 Four-Fanged Offense CLEARED**（T1→T12，0 阵亡，10/10 存活，77:10.02）；章末 Pent/Louise 剧情 → Ch.24 Unfulfilled Heart 开场剧情中（ch24_r2_000_story.sav）。详见 docs R1360。",
     "Round 90：Ch.23 CLEARED 后推进章末剧情 → Ch.24 Unfulfilled Heart 开场 → 准备 9/9（全员满血）→ T1（HUD Survive Turn1/11，敌 23，新我方弓手 slot22 疑 Louise）；存档 ch24_r2_003_t1.sav。详见 R1361。",
     "Round 90 (续)：Ch.24 T1 全员待命 End → T2（004_t2）：EP 无人被攻击、全员满血；敌 23→18（5 敌消失），多敌逼近（E16@(8,16)、E19@(7,17)、E20@(7,19) 等）。",
-    "Round 91：Ch.24 T2→T3（005_t3）：Hawkeye 杀 E20、Isadora Short spear 杀 E16；EP Eli 7/21、Hector 12/26、Wil 16/29 重伤；敌 19 合围（E19@(11,16)、E7@(12,18)、E18@(14,17)、E21@(8,10) 等）；Kent/P22 因选人失败空过 T2。详见 R1362。"
+    "Round 91：Ch.24 T2→T3（005_t3）：Hawkeye 杀 E20、Isadora Short spear 杀 E16；EP Eli 7/21、Hector 12/26、Wil 16/29 重伤；敌 19 合围（E19@(11,16)、E7@(12,18)、E18@(14,17)、E21@(8,10) 等）；Kent/P22 因选人失败空过 T2。详见 R1362。",
+    "Round 92：T3 侦察——Louise & Pent 确认加入；Eli T3 不可选（flag 0x2，7/21）；FC 锁定：Lyn 必杀 E21、Louise 必杀 E4、Hawkeye 72% 打 E7、Isadora 打 E19。未行动，保留 005_t3。详见 R1363。"
   ],
   "recovery_point_sha256": "b9f93538307eece224316ad20ac16e99832c2f532f1c03db14b558b9bffb405a",
   "enemy_scanned_count": 19,
@@ -480,7 +505,10 @@
     "【Ch24 风险】Hector 26/26 但仍是 GAME OVER 条件；Nils 14HP、Merlinus 25HP、新弓手 28HP 需保护；先用 Hawkeye 50 / Oswin 39 / Isadora 32 / Lyn 30 顶前线。",
     "【Ch24 T2→T3】击杀 E20（Hawkeye→(8,19)：20×2/100%/crit52）与 E16（Isadora→(8,18) Short spear：20×2/72%，敌不可反击）；但 T2 EP：Eliwood 21→7、Hector 26→12、Wil 29→16（重伤）。教训：上方 E21(6,10) 流亡法师/E22(4,10)/E4/E10/E11 会压上；下方 E19(7,17)→(11,16)、E7(10,20)→(12,18)、E18→(14,17) 会贴 Wil/Oswin/Merlinus。",
     "【Ch24 选人 Bug/教训】L 循环按 HP 回退时，若两单位 HP 相同（Hector/Kent 都 26/26）会误配 → Kent select(4) 打到 Hector；anchor 用已行动单位（Eliwood）会导致 L 循环找不到（只绕可行动单位）→ 位置式选人需用**尚未行动**的单位做 anchor（Nils/Kent），或先选别人。",
-    "【Ch24 T3 计划】① 先撤 Eli（7HP）/Hector（12HP）/Wil（16HP）到安全格；② Isadora→(10,17) Short spear 打 E19（2 格、无反击）；③ Hawkeye→(12,19) 打 E7（Killer axe 20×2/100% 可击杀）；④ Lyn 原地打 E21(8,10) 或与 P22 配合；⑤ Kent 待命；Nils 可 Dance 关键单位。"
+    "【Ch24 T3 计划】① 先撤 Eli（7HP）/Hector（12HP）/Wil（16HP）到安全格；② Isadora→(10,17) Short spear 打 E19（2 格、无反击）；③ Hawkeye→(12,19) 打 E7（Killer axe 20×2/100% 可击杀）；④ Lyn 原地打 E21(8,10) 或与 P22 配合；⑤ Kent 待命；Nils 可 Dance 关键单位。",
+    "【Ch24 T3 侦察】Louise（slot22，Lv4 28/28@(10,11)，Silver bow 20、White gem）与 Pent（slot23，Lv6 33/33@(11,11)，0x39×30 魔法 + 0x4d×15 Recover 杖）已在队中——L 循环可见。",
+    "【Ch24 ★Eli 不可选】T3 时 Eliwood slot0 flag=0x2（HP 7/21@(10,10)，物品多 0x89×1）；不在 L 循环、光标 (10,10) 按 A 只出地图菜单（Unit/Status/Options/Suspend/End）→ 不能行动。原因未知（剧情/隐藏状态或异常）。",
+    "【Ch24 T3 FC】Lyn 原地 13×2/100% 必杀 E21(22HP Elfire)；Louise→(12,11) 23×2/100% 必杀 E4(21HP Flux)；Hawkeye→(12,19) 25×2/72%/crit52 打 E7(29HP)；Isadora→(10,17) Short spear 打 E19(28HP)（敌不可反击）；Kent→(11,18) 可打 E7；Hector 可达 (12,12)/(11,12)。E11(23@15,10)/E10(26@15,9)/E22(25@7,9) 威胁 Eli(7)/Hector(12)。"
   ],
   "chapter": 24
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-31T20:41:08+08:00",
+  "updated_at": "2026-12-31T21:33:43+08:00",
   "characters": [
     {
       "id": "eliwood",
@@ -3300,6 +3300,54 @@
       "biography_zh": "第22章章末随 Athos 剧情加入（“I am Hawkeye, defender of this desert.”）；第23章 Four-Fanged Offense 起作为我方上阵：Lv4 50/50HP、Killer axe。第23章重打（ch23-restart-01）：T1→T12 全程存活（Lv4→Lv5，T12 时 31/50）；T10 试打曾站 (8,3) 被 Lloyd EP 18×2 反杀，已回载 011_t9b 重打，不计永久阵亡。",
       "current_status": "active",
       "status_note_zh": "第23章 CLEARED：Lv5 31/50，存活；随队进入 Ch.24。",
+      "ai_evaluation_zh": "",
+      "development_zh": "",
+      "snapshots": [],
+      "evaluations": [],
+      "development_plans": []
+    },
+    {
+      "id": "louise",
+      "name_zh": "露易丝",
+      "name_en": "Louise",
+      "aliases": [
+        "Louise"
+      ],
+      "role": "playable",
+      "class_zh": "狙击手",
+      "class_en": "Sniper",
+      "first_met_chapter": "ch22",
+      "join_chapter": "ch24",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "第22章作为绿色 NPC 友军（与 Pent 一行）出现；第24章 Unfulfilled Heart 作为我方加入（slot 22）：Lv4 28/28、Silver bow 20、White gem 1，位于 (10,11)。",
+      "current_status": "active",
+      "status_note_zh": "Ch.24 T3 时 Lv4 28/28@(10,11)；Silver bow 23×2 100% 可稳杀 E4 (13,10)。",
+      "ai_evaluation_zh": "",
+      "development_zh": "",
+      "snapshots": [],
+      "evaluations": [],
+      "development_plans": []
+    },
+    {
+      "id": "pent",
+      "name_zh": "潘特",
+      "name_en": "Pent",
+      "aliases": [
+        "Pent"
+      ],
+      "role": "playable",
+      "class_zh": "贤者（Mage General）",
+      "class_en": "Mage General",
+      "first_met_chapter": "ch22",
+      "join_chapter": "ch24",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "第22章作为绿色 NPC 友军出现；第24章 Unfulfilled Heart 作为我方加入（slot 23）：Lv6 33/33、0x39×30（魔法书）+ 0x4d×15（Recover 杖）；位于 (11,11)。",
+      "current_status": "active",
+      "status_note_zh": "Ch.24 T3 时 Lv6 33/33@(11,11)；可治疗/施法。",
       "ai_evaluation_zh": "",
       "development_zh": "",
       "snapshots": [],

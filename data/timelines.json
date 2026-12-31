@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-31T21:17:42+08:00",
+  "updated_at": "2026-12-31T21:33:43+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -990,7 +990,7 @@
       "save_prefixes": [
         "ch24_r2_"
       ],
-      "summary_zh": "第24章 Unfulfilled Heart（Survive 11 回合）：Ch.23 CLEARED（0 阵亡、10/10，77:10.02）后进入。准备画面 9/9（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye；Merlinus 自动；全员满血，Hector 26、Kent 26、Isadora 32、Hawkeye 50）。T1：HUD「Survive | Turn1/11」；敌 23（E0 60/43@(2,2) cls24 boss 级；E16 29@(8,14)、E5 29@(8,23)、E7 29@(10,22) 近处；余分布四周）；新我方弓手 slot22（Lv4 28/28@(10,11)、Silver bow 20、White gem 1，疑 Louise）。存档 ch24_r2_003_t1.sav。 【T1→T2】全员待命 End：EP 无人被攻击、全员满血；敌推进（E16→(8,16)、E19→(7,17)、E20→(7,19)、E21→(6,10)、E22→(4,10) 等）；E1/E6/E9/E13/E14 消失；T2 起点（004_t2，敌 18）。 【T2→T3】T2：Hawkeye 杀 E20、Isadora Short spear 杀 E16；Kent/P22 选人失败；EP：Eli 7/21、Hector 12/26、Wil 16/29 重伤；E4/E10/E11/E21/E22 压上；E19→(11,16)、E7→(12,18)、E18→(14,17)；E6/E13/E14 重现；T3 起点（005_t3，敌 19）。"
+      "summary_zh": "第24章 Unfulfilled Heart（Survive 11 回合）：Ch.23 CLEARED（0 阵亡、10/10，77:10.02）后进入。准备画面 9/9（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye；Merlinus 自动；全员满血，Hector 26、Kent 26、Isadora 32、Hawkeye 50）。T1：HUD「Survive | Turn1/11」；敌 23（E0 60/43@(2,2) cls24 boss 级；E16 29@(8,14)、E5 29@(8,23)、E7 29@(10,22) 近处；余分布四周）；新我方弓手 slot22（Lv4 28/28@(10,11)、Silver bow 20、White gem 1，疑 Louise）。存档 ch24_r2_003_t1.sav。 【T1→T2】全员待命 End：EP 无人被攻击、全员满血；敌推进（E16→(8,16)、E19→(7,17)、E20→(7,19)、E21→(6,10)、E22→(4,10) 等）；E1/E6/E9/E13/E14 消失；T2 起点（004_t2，敌 18）。 【T2→T3】T2：Hawkeye 杀 E20、Isadora Short spear 杀 E16；Kent/P22 选人失败；EP：Eli 7/21、Hector 12/26、Wil 16/29 重伤；E4/E10/E11/E21/E22 压上；E19→(11,16)、E7→(12,18)、E18→(14,17)；E6/E13/E14 重现；T3 起点（005_t3，敌 19）。 【T3 侦察】Louise（slot22，弓）与 Pent（slot23，魔法+Recover 杖）加入；Eliwood T3 不可选（flag 0x2，7/21）；FC：Lyn 原地 13×2/100% 杀 E21；Louise→(12,11) 23×2/100% 杀 E4；Hawkeye→(12,19) 25×2/72% 打 E7；Isadora→(10,17) Short spear 打 E19。"
     }
   ]
 }

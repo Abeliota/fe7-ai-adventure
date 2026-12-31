@@ -956,3 +956,26 @@
     - 我方：**Eli 7/21@(10,10)⚠**、**Hector 12/26@(11,10)⚠**、Lyn 30@(9,10)、Oswin 39@(10,16)（无武器）、Kent 26@(9,17)、**Wil 16/29@(11,17)⚠**、Nils 14@(12,17)、Isadora 32/32@(8,18)、Hawkeye 50/50@(8,19)、Merlinus 25@(12,16)、P22 28@(10,11)。
     - 敌 19：E0 60@(2,2)、E2 28@(3,1)、E3 28@(1,1)、E4 21@(13,10)、E5 29@(8,21)、E6 28@(20,24)、E7 29@(12,18)、E8 28@(20,13)、E10 26@(15,9)、E11 23@(15,10)、E12 22@(1,6)、E13 22@(14,24)、E14 26@(13,24)、E15 25@(17,22)、E17 22@(18,23)、E18 27@(14,17)、E19 28@(11,16)、E21 22@(8,10)、E22 25@(7,9)。
   - **★教训/下轮计划**：① Eli（7HP）/Hector（12HP）/Wil（16HP）必须先撤到安全格（远离 E21/E22/E4/E10/E11 与 E19/E7/E18）；② 先清贴脸近敌：**Isadora→(10,17) Short spear 打 E19（2 格、无反击）**、**Hawkeye→(12,19) 打 E7（Killer axe 20×2/100%，可击杀）**；Lyn 原地打 E21（(8,10) 相邻）或配合 P22；③ Kent/Wil/Oswin 的 select 失败教训：**同名/同 HP 时 L 循环会误配（Eliwood/Hector/Kent 满血 26 等）→ 需要位置式选人（anchor 用“尚未行动”的单位，如 Nils/Kent）**；④ 每场 ≤1 永久阵亡（Ch.24 目前 0）；Eli 7HP/Hector 12HP 绝不能被打死（Hector 死=GAME OVER）。
+
+
+## R1363 第24章 T3 侦察（Round 92/256）：**Louise 与 Pent 加入**；**Eliwood 在本回合不可选（flag 0x2，L 循环无他）**；关键 FC 数据
+- **新我方单位确认（L 循环 + 内存 dump，`ch24_r2_005_t3.sav`）**：
+  - **slot 22 = Louise（露易丝）**：Lv4 28/28、cls232、@(10,11)、**Silver bow 20、White gem 1**；FC 面板名字 “Louise”。（此前代号 P22）
+  - **slot 23 = Pent（潘特）**：Lv6 33/33、cls52、@(11,11)、**0x39×30（火/暗魔法书？）+ 0x4d×15（Recover 杖 15 发？）**；L 循环显示 “Pent HP33/33”。
+  - L 循环顺序（T3）：Hector → Lyn → Oswin → Kent → Wil → Nils → Isadora → Hawkeye → Merlinus → **Louise** → **Pent** →（回到 Hector）。
+  - **★Eliwood 不在 L 循环里**：slot0 flag **0x2**（7/21@(10,10)）、光标移到 (10,10) 按 A 出现的是**地图菜单 Unit/Status/Options/Suspend/End**（无单位可选）。→ T3 里 Eliwood **不能行动**（原因未知：可能是剧情/状态“暂离/隐藏”机制，或 flag 0x2 的异常；另注意他的物品多了一个 **0x89×1**，未知物品）。
+  - T3 时全员：Eli 7/21@(10,10)〔0x2，不可选〕、Hector 12/26@(11,10)、Lyn 30/30@(9,10)、Oswin 39/39@(10,16)、Kent 26/26@(9,17)、Wil 16/29@(11,17)、Nils 14/14@(12,17)、Isadora 32/32@(8,18)、Hawkeye 50/50@(8,19)、Merlinus 25/25@(12,16)、Louise 28/28@(10,11)、Pent 33/33@(11,11)。
+- **T3 探测到的关键攻击预测（FC 面板数字，已对齐截图）**：
+  - **Lyn 原地 (9,10) 打 E21 22HP@(8,10)（Black Fang / Elfire 法师）**：Lyn 13×2、命中 100%、暴击 9；E21 伤害 14、命中 38%、暴击 0 → **必定击杀 E21**（13+13=26≥22，双保险 100% 命中）。
+  - **Louise (10,11)→(12,11) 用 Silver bow 打 E4 21HP@(13,10)（Black Fang / Flux 法师）**：Louise 23×2、命中 100%、暴击 14；E4 伤害 0、命中 9%、暴击 0 → **必定击杀 E4**。
+  - **Louise→(9,11) 也能打 E21**（Silver bow 23×2 级别；E21 对 Louise 伤害仅 2×2、命中 36%）——E21 可二选一。
+  - **Hawkeye (8,19)→(12,19) 打 E7 29HP@(12,18)（Black Fang / Steel axe）**：Hawkeye 25×2、命中 72%、暴击 52%；E7 伤害 6、命中 35% → 约 73% 击杀（两击 50≥29；若只中一击则 E7 剩 4HP）。
+  - **Isadora (8,18)→(10,17) 用 Short spear（2 格）打 E19 28HP@(11,16)（Black Fang / Iron lance）**：E19 不可反击（“--”）；E19 对 Isadora 伤害 1×2、命中 81%、暴击 7%；Isadora 伤害/命中待截图细读（约 20×2 / 72%+）→ 可击杀（两击 40≥28）。
+  - **Kent→(11,18) 菜单有 Attack**（可打 E7；Steel sword 武器列表）。**Kent→(10,17) 不可达**；（初始探测显示 (11,18) 可达）。
+  - **Hector 可达**：(12,12) ✓、(11,12) ✓；**(12,13)/(11,13) 不可达**。**Eliwood 各向撤退格探测全部 select FAIL**（因不可选）。
+  - **E22 25HP@(7,9)（Black Fang / Steel lance）**：威胁半径约 6（mov 4-5 + 近战）；**E11 23HP@(15,10)（0x3f×30 法师，Lightning/Shine 类）**、**E10 26HP@(15,9)（lv5，0x39×30）** 仍在；这三个是 Eli(7HP)/Hector(12HP) 的致命威胁（若命中 14-17 伤即死）。
+- **T3 的困境/下轮策略**：
+  - 若 T3 照打：可稳杀 E21（Lyn 原地）与 E4（Louise→(12,11)）；但 E11/E10 对 Eli(7HP)/Hector(12HP) 是致死威胁（E11 Lightning ~17 伤；E10 若为法师 ~8-14 伤），E22（Steel lance ~11-13）也够杀 Eli；而 Eli **不能移动**，无法自保。
+  - 备选：**回载 `ch24_r2_004_t2.sav` 重打 T2**：例如 T2 让 Lyn 提前击杀 E21（避免 Eli 被 Elfire 打 14 伤），并调整 Hector/Wil 站位；T3 开始 Eli 满血（21）后再用 Lyn/Louise/Pent 处理 E21/E4/E11，Eli 至少能挨 1-2 下。
+  - 或 T3 直接尝试：Lyn 杀 E21；Louise 杀 E4；Pent（Recover 杖/魔法）治疗 Hector 或攻击 E11；Hawkeye→(12,19) 打 E7；Isadora→(10,17) 打 E19；Hector 退 (12,12)；寄望 AI 不集火 Eli。
+  - 每场 ≤1 永久阵亡（Ch.24 目前 0）；Hector 死=GAME OVER；Eli 死=GAME OVER。
