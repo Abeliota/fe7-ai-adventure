@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-ch20-redo-t18armed",
-  "updated_at": "2026-12-31T11:04:41+08:00",
-  "observed_at": "2026-12-31T11:04:41+08:00",
+  "id": "state-ch20-redo-t19b",
+  "updated_at": "2026-12-31T11:18:46+08:00",
+  "observed_at": "2026-12-31T11:18:46+08:00",
   "mode": "playing",
-  "status_label": "第20章重打中（新规：每场最多战损1人）：T18 起点（回退点）——0 阵亡、9 人存活；敌 5：Boss 42@(24,13)（未触发）、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)；Lyn 13 持剑@(20,7)、Oswin 17(毒)@(20,9)、Hector 26@(20,8) 背 Wil",
+  "status_label": "第20章重打中（新规：每场最多战损1人）：T19（新接战线）——0 阵亡、9 人存活；Boss 42@(22,10) 单独南下，E6 25@(24,11)/E14 22@(24,1) 原地未动；Hector 26@(22,8) 背 Wil、Oswin 17@(22,7)、Lyn 13@(20,7)（在 Boss 7 格内，需先撤）、Kent 8@(12,8)",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch20_r2_026_t18armed.sav",
+  "source": "mGBA live observation + saves/states/ch20_r2_032_t19probe.sav",
   "chapter_id": "ch20",
   "chapter_title_zh": "新的决心（暂译）",
   "story": "艾利乌德篇",
-  "turn": 18,
+  "turn": 19,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Oleg（击败 Oleg）",
-  "progress_zh": "第20章重打（restart-02）：T13→T18 推进（E1/E2/E4/E5/E7/E8/E17 已死；E6/Boss/E14/E3/E16 尚存）；T19/T20/T21 尝试中：T19-v2 能到 T20/T21 但 T21 死局（Boss 32@(20,8) 贴 5HP Hector）；T19-v3 因 E14+Boss 连击致 Hector 阵亡。**官方 current 回退到 T18 起点（026_t18armed）重新规划 Boss 战**。",
-  "recovery_point": "saves/states/ch20_r2_026_t18armed.sav",
-  "recovery_point_description": "第20章重打（restart-02）T18 起点（回退点）：0 阵亡、9 人存活。Eli 7/20@(5,13) 被 Sain(2/24) 背；Hector 26/26@(20,8) 背 Wil(4/28)；Lyn 13/29@(20,7)（Iron sword 39）；Oswin 17/39 中毒@(20,9)（Javelin）；Kent 8/25@(8,9)；Merlinus 21/21@(2,7)；Nils 6/14@(0,7)；金币 9140G。敌 5：Boss E0 42@(24,13)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)。",
-  "previous_stable_checkpoint": "saves/states/ch20_r2_027_t19armed.sav",
+  "progress_zh": "第20章重打（restart-02）：回退 T18 后走 T18-P1（Oswin→(22,7)、Hector→(22,8)、Lyn 留 (20,7)、Kent→(12,8)）→ EP Boss 从 (24,13) 南下 (22,10)、E6/E14 未动 → T19（032_t19probe.sav）：0 阵亡、9 人存活、敌 5。",
+  "recovery_point": "saves/states/ch20_r2_032_t19probe.sav",
+  "recovery_point_description": "第20章重打（restart-02）T19（新接战线）：0 阵亡、9 人存活。Eli 7/20@(5,13) 被 Sain(2/24) 背；Hector 26/26@(22,8) 背 Wil(4/28)；Oswin 17/39 中毒@(22,7)（Javelin）；Lyn 13/29@(20,7)；Kent 8/25@(12,8)；Merlinus 21/21@(2,7)；Nils 6/14@(0,7)；金币 9140G。敌 5：Boss E0 42@(22,10)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)。",
+  "previous_stable_checkpoint": "saves/states/ch20_r2_026_t18armed.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -38,7 +38,7 @@
       "hp": 26,
       "max_hp": 26,
       "exp": 49,
-      "pos": "(20,8)",
+      "pos": "(22,8)",
       "acted": false,
       "status": "Iron axe/Longsword18；背着 Wil；背人移动 3 格"
     },
@@ -51,7 +51,7 @@
       "exp": 10,
       "pos": "(20,7)",
       "acted": false,
-      "status": "Iron sword 39（★商店购得）；Red gem1/Horseslayer16/Longbow20/Orion Bolt1；13HP"
+      "status": "Iron sword 39；Red gem1/Horseslayer16/Longbow20/Orion Bolt1；13HP"
     },
     {
       "character_id": "oswin",
@@ -60,7 +60,7 @@
       "hp": 17,
       "max_hp": 39,
       "exp": 255,
-      "pos": "(20,9)",
+      "pos": "(22,7)",
       "acted": false,
       "status": "Javelin 18；中毒；17HP"
     },
@@ -82,7 +82,7 @@
       "hp": 8,
       "max_hp": 25,
       "exp": 43,
-      "pos": "(8,9)",
+      "pos": "(12,8)",
       "acted": false,
       "status": "Steel sword21/Armorslayer14/Silver bow20/Red gem1/Antitoxin2"
     },
@@ -93,7 +93,7 @@
       "hp": 4,
       "max_hp": 28,
       "exp": 0,
-      "pos": "(20,8)",
+      "pos": "(22,8)",
       "acted": false,
       "status": "被 Hector 背着（Steel bow28/Iron bow25/Torch5/0x69×1）"
     },
@@ -130,8 +130,8 @@
   },
   "enemy_positions": [
     [
-      24,
-      13,
+      22,
+      10,
       42
     ],
     [
@@ -156,11 +156,11 @@
     ]
   ],
   "next_actions_zh": [
-    "官方 current 已回退到 ch20_r2_026_t18armed.sav（T18 起点，0 阵亡）：Lyn 13@(20,7)、Oswin 17(毒)@(20,9)、Hector 26@(20,8) 背 Wil、Kent 8@(8,9)、Eli 7 被 Sain 2 背@(5,13)、Nils 6@(0,7)、Merlinus 21；敌 5：Boss 42@(24,13)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)。",
-    "⚠ 别再重蹈：T18 若直接把 Lyn 送到 (22,8) 会触发 Boss 从 (24,13) 北移 (24,8)；随后 T19-v2→T20→T21 是死局（T21 Boss 32@(20,8) 贴 5HP Hector；T19-v3 则 E14 先射 7 + Boss 斧 19 秒 Hector）。",
-    "T18 新思路：先不触发 Boss。① Oswin→(22,7)（可达，距 Boss (24,13) 8 格，不在 Boss 7 格范围）；② 先处理 E6 25@(24,11)（Lyn 13×2=26 可杀，需走到相邻；E6 不动/只在自身射程内反击）→ 再处理 E14 22@(24,1) → 最后 Boss 42@(24,13)（静止守卫：只在 1-2 格内打；让它追/或布阵磨：Oswin Javelin 12（钢弓反 9）、Hector Iron axe 5（银斧反 19）、Lyn 10（仅 Boss≤5HP 先手安全杀））。",
-    "Boss 数据：42HP def12；银斧 vs Lyn27/Hector19/Oswin15；钢弓 vs Lyn21/Hector13/Oswin9；E14 钢弓 vs Lyn15/Hector7/Oswin3。Oswin 17HP 只能吃一弓(9→8)或一斧(15→2)；Hector 26 吃一斧→7、吃一弓→13；Lyn 13 一碰即死。",
-    "存档/回退：026_t18armed（current）；027_t19armed（T19，Boss 已北移）；029_t20boss2；030_t21boss（死局）；028/031 为 Hector 阵亡线（勿用）。"
+    "从 ch20_r2_032_t19probe.sav（T19，0 阵亡）继续：**T19 先把 Lyn 撤到距 Boss ≥8 格**（如 (16,7)/(17,7)/(16,8)——Boss (22,10) reach7）；Lyn 13HP 被 Boss 任一攻击即死。",
+    "Boss 42@(22,10)：距 Hector (22,8)=2（弓 13）、Oswin (22,7)=3（弓 9）。可选：Oswin→(21,9)（距 Boss 2 格）Javelin 打 Boss（12 → 30；Boss 弓 9 → Oswin 8）；Hector 在 Boss 只剩 ≤? 时再来；E6 25@(24,11)、E14 22@(24,1) 仍在原地未动（可暂忽略）。",
+    "血量账：Oswin 17 吃一弓→8（再吃即死）；Hector 26 吃一弓→13/一斧→7（再吃即死）；Lyn 13 一碰即死；Boss 银斧 27/19/15（Lyn/Hector/Oswin）、钢弓 21/13/9。我方：Oswin Javelin 12、Hector Iron axe 5、Lyn Iron sword 5×2=10（仅 Boss≤5HP 时安全先手杀）、Kent Steel sword 3、Wil Steel bow 6（4HP 被背，若放下射 Boss 会被反死）。",
+    "Boss 42HP 需磨：例如 Oswin 12 + 12（第 2 次可能被弓反死=1 阵亡额度）+ Hector 5 + Lyn 10（收尾）= 39 还差 3，需 Kent/Wil 补刀或让 Boss 多次反击落空；可考虑 Oswin 站森林（若附近有）降 Boss 命中。",
+    "回退：026_t18armed（T18 起点）、027_t19armed（旧 T19：Boss 42@(24,8)）、029_t20boss2、030_t21boss（死局）、032_t19probe（当前 U）。勿用 028/031（Hector 阵亡线）。"
   ],
   "uncertainties": [
     "Ch.22 准备画面尚未进入 T1：敌数/兵种/位置未侦察；后续 ch22_002_t1.sav 的 HUD 显示 Left 20（敌 20），但未扫描位置。",
@@ -192,13 +192,14 @@
     "Round 77 ★：官方 current 推进到 T19（ch20_r2_027_t19armed.sav）：0 阵亡、9 人存活、敌只剩 4（Boss 42@(24,8)、E14 22@(22,3)、E3 21@(10,3)、E16 21@(3,0)），E6 已死。只需击杀 Boss 即通关（Defeat Oleg）。存档 025_t17armed、026_t18armed、027_t19armed。",
     "Round 78 ★：T19 用 Oswin Rescue Lyn 保命、Hector 退 (19,8) 避开 E14 连击 → T20 起点（029_t20boss2.sav）：0 阵亡、9 人存活、敌 4；Boss 42→32（Oswin 反击）、Oswin 17→8（Boss 钢弓）、Boss 移到 (24,7)、E14→(23,6)。028_t20boss 为 Hector 死亡线作废。",
     "Round 79：T20 走位 Oswin 背 Lyn→(18,7)、Hector 诱饵 → T21（030_t21boss.sav）：0 阵亡、9 人存活、敌 4（Boss 32@(20,8)、E14 22@(20,7)、E3 21@(10,3)、E16 21@(3,0)）；Hector 5HP@(19,8) 贴 Boss、Oswin 8 背 Lyn@(18,7) → 局面极危；回退点 027_t19armed / 026_t18armed。",
-    "Round 80：T19-v3 因 E14+Boss 连击致 Hector 阵亡（031 作废）；确认 T21(030) 死局；官方 current 回退到 026_t18armed（T18 起点，0 阵亡、敌 5：Boss 42@(24,13)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)）。"
+    "Round 80：T19-v3 因 E14+Boss 连击致 Hector 阵亡（031 作废）；确认 T21(030) 死局；官方 current 回退到 026_t18armed（T18 起点，0 阵亡、敌 5：Boss 42@(24,13)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)）。",
+    "Round 81：回退 T18 后走 T18-P1（Oswin→(22,7)、Hector→(22,8)、Lyn 留 (20,7)、Kent→(12,8)）→ Boss 单独南下 (22,10)，E6/E14 未动 → 新 T19（032_t19probe.sav）：0 阵亡、9 人存活、敌 5（Boss 42@(22,10)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)）；Hector 26@(22,8) 背 Wil、Oswin 17@(22,7)、Lyn 13@(20,7)（在 Boss 7 格内需撤）、Kent 8@(12,8)。"
   ],
-  "recovery_point_sha256": "b3b1232791366e7df6241e778544dc81194d82be114edc0bea3e2688496df358",
+  "recovery_point_sha256": "53a109b0eec2a3ed2108761742938b4ddacc1bf2a2d55948380a0379977bae6e",
   "enemy_scanned_count": 5,
   "enemy_inferred_remaining": 5,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "第20章重打 T18 起点（回退点）：内存敌 5——Boss E0 42@(24,13)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)。",
+  "enemy_count_note_zh": "第20章重打 T19（032）：内存敌 5——Boss E0 42@(22,10)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)。",
   "recovery_timeline_id": "ch20-restart-02",
   "timeline_id": "ch20-restart-02",
   "green_allies": [],
@@ -239,11 +240,11 @@
     "（T11K 线）ch20_r2_007_t11k.sav = T10 结束/EP 前存点（monitor 在 EP 开始误判）；load 后 EP 跑出真 T11：Sain 3HP，E9 23@(6,14)、E10 5@(6,12) 贴身 → E9 会杀 Sain → 未继续。"
   ],
   "formal_time_magic_current_attempt": 0,
-  "recon_zh": "第20章重打 T18 起点（026_t18armed.sav，回退点）：0 阵亡、9 人存活。Eli 7 被 Sain(2) 背@(5,13)；Hector 26@(20,8) 背 Wil；Lyn 13@(20,7)（Iron sword）；Oswin 17 毒@(20,9)；Kent 8@(8,9)；Merlinus 21@(2,7)；Nils 6@(0,7)。敌 5（见 enemy_positions）。金币 9140G。",
+  "recon_zh": "第20章重打 T19（032_t19probe.sav）：0 阵亡、9 人存活。Hector 26@(22,8) 背 Wil；Oswin 17 毒@(22,7)；Lyn 13@(20,7)；Kent 8@(12,8)；Eli 7 被 Sain 2 背@(5,13)；Merlinus 21@(2,7)；Nils 6@(0,7)。敌 5（见 enemy_positions），Boss 单独在 (22,10)（距 Lyn 5 格，T19 必须先让 Lyn 撤到距 Boss ≥8）。",
   "remaining_time_magic_note": "本会话以项目内存档/内存为权威；不依赖时间魔法计数。",
   "status": "in_progress",
   "reserve_units": [],
-  "fallback_checkpoint": "saves/states/ch20_r2_027_t19armed.sav",
+  "fallback_checkpoint": "saves/states/ch20_r2_026_t18armed.sav",
   "run_rules": [
     "【新规·用户指示】每场最多只能战损 1 人；第20章重新打（restart-02），旧 ch20-restart-01 线与后续 Ch21/Ch22 进度作废，需重打并通过。",
     "【第20章重打】当前恢复点 saves/states/ch20_r2_006_t10g.sav（T10-G 起点，全员9人存活，0阵亡）；起点 ch20_013_t5.sav；分回合档 ch20_r2_001_t6 / 002_t7 / 003_t8 / 004_t9 / 005_t10（T9-E线）/ 006_t10g（T9-G线）。",
@@ -326,7 +327,10 @@
     "【重打】要从更早规划 Boss 战：让 Oswin（17HP，挨一斧剩 2）与 Hector 交替当肉盾、注意 E14 弓手对 Hector 7 伤可和 Boss 19 伤连击秒 26HP；Lyn 13HP 只能收 Boss≤5HP 的先手刀或被背着。",
     "【重打 T19 失败线】T19-v3：Oswin→(22,7) Rescue Lyn + Hector→(22,8) → EP E14 先射 Hector 7（26→19）+ Boss 斧 19 → Hector 0 阵亡（Lord 死）；031 作废。结论：Hector 在 Boss/E14 可及处会被 7+19 连击秒杀（26HP），必须退到 E14 7 格射程外（如 (19,8)）。",
     "【重打】T19-v2→T20(029)→T20-a(Oswin→(18,7), Hector 留 (19,8))→T21(030) 为死局：T21 Boss 32@(20,8) 与 E14 22@(20,7) 贴我方，Hector 5 与 Boss 相邻（斧 19 杀，Lord 死）；Oswin 8 背 Lyn 在 Boss 弓 9/E14 3 射程内，Oswin 死则 Lyn 掉落被 E14 15 杀 → GAME OVER。",
-    "【重打】官方 current 回退到 026_t18armed（T18 起点）：Boss 42@(24,13) 尚未被触发、E6 25@(24,11)、E14 22@(24,1)、E3/E16；Lyn 13@(20,7) 安全（距 Boss 10 格）、Oswin 17@(20,9)、Hector 26@(20,8)。新思路：先不把 Lyn 送进 Boss 7 格触发线；先 Oswin→(22,7)（距 Boss 8 格）、处理 E6/E14，最后布阵磨 Boss（Oswin Javelin 12/反 9、Hector 斧 5/反 19、Lyn 收 ≤5HP）。"
+    "【重打】官方 current 回退到 026_t18armed（T18 起点）：Boss 42@(24,13) 尚未被触发、E6 25@(24,11)、E14 22@(24,1)、E3/E16；Lyn 13@(20,7) 安全（距 Boss 10 格）、Oswin 17@(20,9)、Hector 26@(20,8)。新思路：先不把 Lyn 送进 Boss 7 格触发线；先 Oswin→(22,7)（距 Boss 8 格）、处理 E6/E14，最后布阵磨 Boss（Oswin Javelin 12/反 9、Hector 斧 5/反 19、Lyn 收 ≤5HP）。",
+    "【重打 T18-P1→T19 U】T18：Oswin→(22,7)、Hector→(22,8)、Lyn 留 (20,7)、Kent→(12,8) → EP Boss 从 (24,13) 单独南下到 (22,10)；E6 25@(24,11)、E14 22@(24,1) 原地不动 → T19（032_t19probe.sav）：0 阵亡、9 人存活、敌 5。",
+    "【重打】Boss 会主动追 7 格内目标（此时它会离开 (24,13)）；E6/E14 仍是守卫不动。T19 时 Boss (22,10) 距 Lyn (20,7) 5 格 → 必须先把 Lyn 撤到距 Boss ≥8（如 (16,7)/(17,7)/(16,8)）。",
+    "【重打】Boss 战血账：Oswin 17 吃一弓→8、一斧→2；Hector 26 吃一弓→13、一斧→7；Lyn 13 一碰即死。Boss 42HP def12：Oswin Javelin 12、Hector Iron axe 5、Lyn Iron sword 5×2=10（仅 Boss≤5HP 时安全先手杀）、Kent 3、Wil Steel bow 6（4HP，射 Boss 会被反死）。"
   ],
   "chapter": 20
 }

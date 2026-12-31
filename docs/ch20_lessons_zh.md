@@ -687,3 +687,12 @@
   - ③ Boss 42@(24,13) 是静止守卫（只在武器射程 1-2 内打），**可先布阵**：让 **Oswin 站森林/或距 2（Javelin 12 伤，Boss 钢弓 9 反伤）**、Hector 距 2/1 反击 5 伤（19 反伤）…；Lyn 留到最后收 Boss ≤5HP 的先手刀。
   - ④ 也可考虑用 Oswin 的 Javelin 与 Hector 的 Iron axe **交替磨 Boss**（Oswin 17HP 吃两下弓（9+9=18）会死→小心；吃一弓后 8HP，下一击前需撤/换 Hector 顶）。
   - 回退点：026_t18armed（T18）；027_t19armed（T19：Boss 已移到 (24,8)、E14 22@(22,3)、Lyn 在 (22,8) 危险）；029_t20boss2（T20，Oswin 8 背 Lyn）；030_t21boss（T21，死局）。028/031 为 Hector 死亡线（勿用）。
+
+
+## R1350 第20章重打（Round 81/256）：T18-P1 主动迎 Boss——**Boss 单独南下 (22,10)，E6/E14 原地不动！→ T19（032）**
+- 从回退点 026_t18armed 走 **T18-P1**：**Oswin→(22,7)**（距 Boss 8 格、范围外）；**Hector→(22,8)**（距 Boss 7 格 → 触发 Boss）；**Lyn 留 (20,7)**（距 Boss 10 格，安全）；Kent→(12,8)。
+- T18 EP：**Boss 从 (24,13) 南下到 (22,10)**（朝 Hector 来）；**E6 25@(24,11) 与 E14 22@(24,1) 都没动**（继续当守卫）；Hector 26 与 Oswin 17 均未受伤（Boss 似乎没打中/未打）；→ **T19（ch20_r2_032_t19probe.sav）**：敌 5——**Boss E0 42@(22,10)**、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)。
+- **T19 起点（032）**：Eli 7/20 被 Sain 2 背@(5,13)；**Hector 26/26@(22,8) 背 Wil**；**Oswin 17/39(毒)@(22,7)**（Javelin）；**Lyn 13/29@(20,7)**；**Kent 8/25@(12,8)**；Merlinus 21@(2,7)；Nils 6@(0,7)；金币 9140G。0 阵亡、9 人存活。
+- **T19 形势**：**Boss 42@(22,10) 距 Lyn (20,7) 5 格 → 在 Boss reach7 内 → T19 必须先把 Lyn 撤远**（如 →(16,7)/(17,7)/(16,8)：距 Boss ≥8）。Boss 距 Hector (22,8)=2（弓 13，不致死）、距 Oswin (22,7)=3（弓 9）。
+  - 可选：① Oswin→(21,9)（距 Boss 2 格）Javelin 打 Boss（12 → 30；Boss 弓 9 → Oswin 8）；Hector 伺机；② 若 Oswin 继续挨打会死（8HP<9）——可用 Oswin 当一次牺牲（1 阵亡允许）换 12 伤，之后 Boss 30 仍难（Hector 5/次、Lyn 10 仅≤5HP 安全）；③ 也可以先退开再让 Boss 追（Boss 会追向 Hector/Oswin），躲避 E6/E14。
+- 重要：**Boss 会主动追向它 7 格内的目标**；**E6/E14 目前确实不动**；只要 Lyn 不在 Boss 7 格内、Boss 就会优先找 Oswin/Hector。
