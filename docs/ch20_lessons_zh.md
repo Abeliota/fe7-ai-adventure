@@ -1111,3 +1111,20 @@
   5. **T3f = 目前最佳规则内状态**（1 阵亡 Nils，Hector 7/26，Eli 21@(6,23)，E14@(11,15)，E19@(15,20)，E7@(3,21)，E9@(3,19)）。T3 需：Pent Physic 治 Hector 7→21 + 让 Hector 避开 E14/E19/E7/E9 集火：候选 (4,19)（脱 E14/E19，但 E9 邻 16 + E7 可到 16 → 若两者都打会死）、(4,20)/(5,18)/(5,19)/(6,18) 等均在 E7/E9 或 E14 射程；需实测/尝试（或让 E7 像 T2 那样咬 Kent/Wil）。
   6. **备选下轮思路**：① T2 不保护 Nils（1 阵亡、Hector 7）→ 从 T3f 继续；② T1 重打：Eli→(6,23)、Kent→(5,21)（避 E7 首击）、Nils (8,23) 用纯水（T1 EP E19 只移动不攻击）→ T2 起点更好（Kent 26 不需治、Eli 已安全）；③ T2 中让 E14/E19 目标改为别人（如把 Hector 移出它们射程不可能；或给 Nils 纯水同时让 Hector 有更高伤害目标——无）。
 - **存档**：T2 起点 `ch25_r2_002_t2.sav`（current）；备选 T3c/T3d/T3f（1 阵亡 Nils，T3f 最佳：Eli (6,23)）；作废 T3e/T3g/T3i（GAME OVER，Hector/Eli 阵亡）。v3/v4/v5b 的 preEP：`002_t2v3_preEP`、`002_t2v4_preEP`、`002_t2v5b_preEP`。
+
+
+## R1372 第25章 机制考证（Round 100/256）：**Pale Flower of Darkness（Kenneth 路线）——★雪暴（Snowstorm）天气是周期性开关的！**；另有 Harken/Karel 第 10 回合增援、飞龙/法师增援、宝箱；T2 v6 → T3j（Kent 死 1、Nils 活、Hector 7）
+- **外部资料（fireemblemwiki / fireemblemwod / 中文攻略）**：
+  - 章节 = **第25章 黑暗的白花（Pale Flower of Darkness）Kenneth 版**（艾篇 25 / 赫篇 27）；目标 Seize throne；败北条件 Eliwood/Hector/Lyn 任一死亡；分支：魔法系（Serra/Erk/Priscilla/Lucius）经验 ≥ 物理系（Dorcas/Bartre/Guy/Raven）→ Kenneth 版（我们就是）。
+  - **★雪暴（Snowstorm）**：无雾战；仅影响**室外**移动——**步兵/游牧民每格 2；骑马单位（除游牧民）每格 3**；室内（Floor 等）不受影响；本来就有移动消耗的室外格（森林/山）不额外增加（森林仍按 2）。**雪会周期性停/下**（"stops or starts every fifth turn, until turn 30 when it resumes"；fireemblemwod 列出：下雪回合 1,2,3,4；10-14；20-24；30+ → 即 5,6,7,8,9 停、15-19 停、25-29 停）。**Normal 模式 Nils 会在两次变化前一回合预告**："It's snowing... You can move without hindrance indoors, but outside... your progress will be impeded. ... the enemy will attack from afar with magic. Move with caution."（Nils Augury）。
+    - **实测本档**：T3j（第3回合起）雪仍在：Lyn (5,20)→(4,17) ✗、Hector (6,19)→(4,20) ✗、Eli (6,23)→(4,22) ✗、Hector→(4,19) ✓ → 雪至少持续到第3回合（与 FE7 Legacy PDF 的 Normal "T3 雪停" 不符；更接近 wod 的 1-4 下雪 → 第5回合起停雪、第10回合再下）。
+  - **Kenneth**：Bishop Lv13，41 HP，Aura，**不移动**，站王座（Seize 点）。
+  - **增援（艾篇/Kenneth）**：第2回合：2 Wyvern Rider（Steel lance）自中西部角落（已见 E25 28@(0,8)、E26 29@(0,10)）；第3-4回合：再 2 Wyvern Rider（自起点附近/上方）；第4-5回合：东侧阶梯 +Mage(Thunder) +Monk(Lightning)；第6-7回合：Shaman(Flux)+Mage；第8-9回合：Thief（不战斗，开箱/门后逃向北阶梯）+Mage 等。→ **飞龙不受雪影响**（Augury 提示"能飞会有利"）。
+  - **Harken/Karel（第 10 回合）**：Kenneth 版——**第 9 回合结束前击破 {Sage(Elfire E9), Bishop(Purge/Shine E14), Druid(Nosferatu/Eclipse)} 中至少 2 个 → Karel 出现**（NPC Swordmaster Lv8 31HP Wo Dao；Eliwood/Lyn 可说得的）；**否则 Harken 出现**（敌方 Hero Lv8 38HP Brave sword；Eliwood/Hector/Oswin/Isadora（还有 Marcus/Lowen）可说得）。→ 若想收 Harken（Brave sword），前 9 回合别杀 2 个以上这三个；且第 10 回合要有人靠近他说得（他是"敌方"）。Karel 则反之。
+  - **宝箱**：左上=Guiding Ring、中间=Blue Gem、右下=Talisman（需 Chest key（Sage 掉落）或盗贼 Lockpick）；**掉落**：Bolting（Bolting 法师，Normal）、Aura（Kenneth）、Speedwings 等。
+  - **→ 战略含义**：雪停的回合（预计第 5/6 回合起，或据 wod 第 5 回合起）我方可以正常移动 → 应在雪停前**保存实力/守势**，雪停后（T5/T6-T9）快速推进、击杀 E19（Bolting，4 发）/E14（Purge，4 发）与 E9/E23 等，再直取 Kenneth。
+- **本轮实测（Round 100）**：
+  - **T3（从 T3f）首试（`t175_t3.py`，作废 GAME OVER）**：Pent Physic 治 Hector 7→**26（Physic 治疗量约 19，直接满血）**✓；Hector→(4,19) ✓；do_end → EP：**Hector 0/26 阵亡（E9 (3,19)→(3,20) 16 伤 + E23 (4,14)→(3,18) Thunder 14 伤 = 30 > 26）+ Kent 0/26（E7 crit/或 13+13）→ GAME OVER**（T4a 作废；E7 (3,21) 未动、E9 (3,20)、E19 (13,19)、E14 (10,15)、E23 (3,18)、E25→(3,8)、E26→(3,10)；新出现 (27,1,0,31,92)、(28,2,0,31,92)）。
+  - **T2 v6（`t176_t2v6.py`，`002_t2`→`003_t3j.sav`）**：Eli→(6,23) ✓；Nils 原地 (8,23) 用 Pure water ✓（flag 0x2、2→1）；**Kent 留在 (3,21) 13 不治不动**；Pent 待命；do_end → EP：**Kent 0/26 阵亡（1 阵亡，规则允许）**（E7/E9 击杀）；**Hector 26→7**（E14 (10,15)→(11,15) 19 伤）；**Nils 14/14 存活 ✓（Pure water 生效）**；Eli 21 ✓；其余满 → **T3j（27 敌：E19 22@(11,19)（移近！）、E14 27@(11,15)、E7 28@(2,20)、E9 28@(3,19)、E23 21@(4,14)、E24 22@(2,14)、E25 28@(0,8)、E26 29@(0,10)、E5 (7,9)、E6 (8,10)、E8 (6,10)、E21 (16,22)、E22 (18,22)…）**。
+  - **T3j = 目前最佳备选（1 阵亡 Kent、Nils 活、Hector 7、Eli 21@(6,23)）**。T3 问题：雪仍在下 → Hector 从 (6,19) 2 步内所有格都在 E19 (11,19) 射程 10 与 E14 (11,15) 射程 10 内（(4,19) 距 (11,19)=7、(5,18) 7、(6,17) 7、(8,19) 4 等）→ E19 22 + E14 19 连击必杀 26HP Hector（除非 E19/E14 改打别人，如打 Nils（PW 后 11 伤）或未命中）。T3 需在雪停前想办法：让 E19/E14 的靶子变成别人、或拖到雪停。
+  - 已验证：Physic 单次治疗约 +19（7→26 满）；Hector 5 步内 2 步可达 (4,19)；(4,20)/(4,22)/(4,17) 在雪中不可达。

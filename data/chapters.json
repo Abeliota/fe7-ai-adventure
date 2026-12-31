@@ -980,8 +980,8 @@
     "story": "艾利乌德篇",
     "kind": "main",
     "number": "25",
-    "title_zh": "黎明前的战斗（暂译）",
-    "title_en": "Battle Before Dawn",
+    "title_zh": "黑暗的白花",
+    "title_en": "Pale Flower of Darkness",
     "status": "in_progress",
     "objective_zh": "Seize throne（占领王座）",
     "turns": 2,
@@ -994,7 +994,7 @@
     "report_md": null,
     "highlights": null,
     "next_chapter": null,
-    "notes_zh": "第25章（Seize throne）重打开始（ch25-restart-01）：第24章 CLEARED（0 阵亡、12/12 存活）后，章末剧情（Jaffar/Nino 暗杀 Zephiel；Eliwood 一行被围等）→ Ch.25 准备画面「Chapter25 / Preparations / Seize throne / Pick 0 more units 11/11」（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye/Louise/Pent + Merlinus 自动 Lv13 26/26）；T1：HUD「Seize throne」；敌 25（E0 41@(21,4) cls228 lv13；E19 22@(15,20) Bolting 类 0x3a×5；多 Thunder 法师 cls140；左中 E7 28@(3,16) Short spear、E9 28@(3,14)；上方 E5/E6/E8 Steel lance (6-8,3-4)；右下 E21/E22；左上 E15 法杖+E16/E17）。存档 ch25_r2_001_t1.sav。 【Round 98 T1→T2→T3 首版】T1：Nils→(8,23)（仍处 Bolting 射程）；Isadora/Lyn 打 E7 全部因雪地不可达；EP E7→(3,19) 打 Kent 26→13；E19→(14,19)。T2 首版（作废 003_t3）：Kent 撤不开；Lyn→(4,19) 打 E7 仅 2 伤；EP 2 阵亡：Kent（E7/E9 夹击 13HP 死）、Nils（E19 Bolting 14HP 死）→ 违规回载 002_t2。★雪地 2/格；E19 Bolting 射程 3-10；E7 高防（Lyn 2 伤）；新敌 E25/E26@(0,8)/(0,10)。下轮 T2：Nils Pure water、Pent Physic 治 Kent、Kent 撤/杀 E7-E9。 【Round 98 续 T2 重打】v1b：Pent Physic 治 Kent 13→26；Kent→(5,21)；Nils→(7,23)；EP：Nils 死（E19→(13,19) 打 10 格）、Hector 7（E14→(11,15) 19 伤）→ T3c（1 阵亡）。v1c：Nils 原地纯水失败（菜单需再按 A）→ T3d。v1d：纯水生效（Nils 14/14, flag 0x2, 2→1）→ EP：Eli 21→0 被 E19 (15,20) 秒杀（Bolting ≥21 伤）→ GAME OVER（T3e 作废）；Nils 存活 ✓。结论：Eli 在 E19 射程内会被秒；Nils 纯水可活；E14 射程约 9 打 Hector 19；下轮 T2 v3：Eli→(6,23)、Hector→(4,19)/(4,20)、Nils 纯水、Kent Physic→26→(5,21)。 【Round 99 T2 v3/v4/v5b】Eli→(6,23) ✓（Forest，距 E19/E14 ≥12 脱射程）；E14 射程=10；纯水 Nils 存活（14/14）但 E14 19→Hector 7 + E19 22 杀 Hector → GAME OVER（T3g/T3i 作废）；不加纯水则 Nils 死（1 阵亡）+Hector 7 → T3f（Eli (6,23) 安全，27 敌）。下轮：从 T3f 继续（治 Hector 7→21 + 避 E14/E19/E7/E9 集火）或 T1 重打优化。",
+    "notes_zh": "第25章（Seize throne）重打开始（ch25-restart-01）：第24章 CLEARED（0 阵亡、12/12 存活）后，章末剧情（Jaffar/Nino 暗杀 Zephiel；Eliwood 一行被围等）→ Ch.25 准备画面「Chapter25 / Preparations / Seize throne / Pick 0 more units 11/11」（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye/Louise/Pent + Merlinus 自动 Lv13 26/26）；T1：HUD「Seize throne」；敌 25（E0 41@(21,4) cls228 lv13；E19 22@(15,20) Bolting 类 0x3a×5；多 Thunder 法师 cls140；左中 E7 28@(3,16) Short spear、E9 28@(3,14)；上方 E5/E6/E8 Steel lance (6-8,3-4)；右下 E21/E22；左上 E15 法杖+E16/E17）。存档 ch25_r2_001_t1.sav。 【Round 98 T1→T2→T3 首版】T1：Nils→(8,23)（仍处 Bolting 射程）；Isadora/Lyn 打 E7 全部因雪地不可达；EP E7→(3,19) 打 Kent 26→13；E19→(14,19)。T2 首版（作废 003_t3）：Kent 撤不开；Lyn→(4,19) 打 E7 仅 2 伤；EP 2 阵亡：Kent（E7/E9 夹击 13HP 死）、Nils（E19 Bolting 14HP 死）→ 违规回载 002_t2。★雪地 2/格；E19 Bolting 射程 3-10；E7 高防（Lyn 2 伤）；新敌 E25/E26@(0,8)/(0,10)。下轮 T2：Nils Pure water、Pent Physic 治 Kent、Kent 撤/杀 E7-E9。 【Round 98 续 T2 重打】v1b：Pent Physic 治 Kent 13→26；Kent→(5,21)；Nils→(7,23)；EP：Nils 死（E19→(13,19) 打 10 格）、Hector 7（E14→(11,15) 19 伤）→ T3c（1 阵亡）。v1c：Nils 原地纯水失败（菜单需再按 A）→ T3d。v1d：纯水生效（Nils 14/14, flag 0x2, 2→1）→ EP：Eli 21→0 被 E19 (15,20) 秒杀（Bolting ≥21 伤）→ GAME OVER（T3e 作废）；Nils 存活 ✓。结论：Eli 在 E19 射程内会被秒；Nils 纯水可活；E14 射程约 9 打 Hector 19；下轮 T2 v3：Eli→(6,23)、Hector→(4,19)/(4,20)、Nils 纯水、Kent Physic→26→(5,21)。 【Round 99 T2 v3/v4/v5b】Eli→(6,23) ✓（Forest，距 E19/E14 ≥12 脱射程）；E14 射程=10；纯水 Nils 存活（14/14）但 E14 19→Hector 7 + E19 22 杀 Hector → GAME OVER（T3g/T3i 作废）；不加纯水则 Nils 死（1 阵亡）+Hector 7 → T3f（Eli (6,23) 安全，27 敌）。下轮：从 T3f 继续（治 Hector 7→21 + 避 E14/E19/E7/E9 集火）或 T1 重打优化。 【Round 100 ★机制考证】第25章 = 黑暗的白花（Pale Flower of Darkness，Kenneth 版）。★雪暴：室外步兵 2/格、骑马 3/格（室内不受影响；森林不额外加）；雪周期性停/下（wod：下雪回合 1-4、10-14、20-24、30+；实测 T3 仍在下雪 → 预计第 5 回合起停雪，5-9 晴）。Kenneth（Bishop lv13 41HP Aura 不移动，王座 (21,4)）。增援：T2/T3-4 飞龙×2（不受雪影响）、T4-5/T6-7 法师、T8-9 盗贼；第10回合 Harken/Karel（第9回合结束前杀 {Sage E9, Bishop E14, Druid} ≥2 → Karel NPC；否则 Harken 敌方 Hero 可用 Eliwood/Hector/Oswin/Isadora 说得）。T3 首试 GAME OVER（Hector 26 被 E9 16 + E23 14 杀；T4a 作废）；T2 v6 → T3j（Kent 死 1、Nils 纯水活、Hector 7、Eli (6,23)）。",
     "summary_zh": "【进行中】Ch.25（Seize throne）：敌 25、多法师 + Bolting 远程；我方 11/11 + Merlinus 全员满血；目标 Seize throne（占领王座）；待侦察王座位置与打法。",
     "story_summary_zh": "Ch.24 章末：Jaffar/Nino 受命暗杀 Prince Zephiel（Nino 是 Sonia 之女）；Sonia 命 Kenneth 看守 “item”；Eliwood 一行潜入黑之牙据点被围，需击败“他”并破坏结界；随后 Ch.25 开场（Seize throne）。",
     "prebattle_plan_zh": "目标 Seize throne：保护低魔防单位（Hector/Oswin/Kent/Wil/Merlinus/Eli），用 Pent(Elfire/Physic)、Hawkeye、Isadora、Louise、Lyn 推进；先侦察王座位置、Bolting 射程、E0 身份与敌军 AI。每场 ≤1 阵亡。",
@@ -1005,9 +1005,9 @@
     "key_decisions": [],
     "plan_vs_result_zh": "（待进行）",
     "next_chapter_plan_zh": [
-      "方案 A（推荐）：回载 ch25_r2_003_t3f.sav（1 阵亡 Nils，规则允许；Eli 21@(6,23) Forest、Hector 7/26@(6,19)、E14 27@(11,15)、E19 22@(15,20)、E7 28@(3,21)、E9 28@(3,19)，27 敌）：T3 Pent Physic 治 Hector 7→21；Hector 移至 (4,19)（距 E14/E19 均 ≥11 脱双远程；仅 E9 邻(16)+E7 可到(16)——若 E7 咬 Kent/Wil 则 Hector 存活 5/26）；其余待命 → do_end 观察。",
-      "方案 B：回载 ch25_r2_002_t2.sav 重打 T2（v6）：Eli→(6,23)、Kent→(5,21)+Physic→26、Nils 不保护（让其被 E19 杀 = 1 阵亡）→ 同样到 T3f 类状态；或 T1 重打：Eli→(6,23)、Kent→(5,21)、Nils→(8,23)+Pure water（T1 EP E19 只移动）→ T2 起点更好。",
-      "★E14 与 E19 射程都=10；集火低 HP/可击杀目标；Eli 必须距其 ≥11（(6,23) 安全）；Hector 无法靠移动脱双远程，只能靠别人吸引或让 Nils 当靶。每场 ≤1 阵亡。"
+      "利用雪暴机制：**雪停前（T3-T4）以保命为主，雪停后（预计 T5-T9 晴）正常移动再推进**。方案 A（推荐）：回载 ch25_r2_003_t3j.sav（1 阵亡 Kent；Nils 14 活、Hector 7、Eli 21@(6,23)；E19 22@(11,19)、E14 27@(11,15)、E7 28@(2,20)、E9 28@(3,19)…）：T3 Pent Physic 治 Hector 7→26；Hector 尽量移到 (4,19) 等（但 E19/E14 均能打到他 → 需 E19/E14 改靶：如 Nils（Pure water 后 11 伤）或未命中）；若 T3 撑过 → T4 → T5 雪停后正常推进。",
+      "方案 B：从 T2 起点（002_t2）重打，目标 0 阵亡：Kent 治 26 并移到 E7/E9 打不到处、Eli→(6,23)、Nils 纯水、Hector 尽量避开 E19/E14 连击；或让 Nils 当靶（1 阵亡）→ 走 T3f 线。",
+      "中后期：雪停回合（5-9）快速推进击杀 E19（Bolting 4 发）/E14（Purge 4 发）/E9/E23 等；第 9 回合结束前决定 Harken/Karel（想收 Harken 就别杀 ≥2 个 {Sage, Bishop, Druid}；想收 Karel 就杀 ≥2）；第 10 回合派人说得；之后杀 Kenneth 41HP（Aura，不移动）→ Eliwood 占 (21,4) Seize。每场 ≤1 阵亡。"
     ],
     "mvp": null,
     "mvp_basis": null,

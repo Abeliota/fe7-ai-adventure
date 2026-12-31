@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2027-01-01T02:49:19+08:00",
+  "updated_at": "2027-01-01T03:19:30+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -1006,7 +1006,7 @@
       "save_prefixes": [
         "ch25_r2_"
       ],
-      "summary_zh": "第25章（Seize throne）：第24章 CLEARED（0 阵亡、12/12）后章末剧情（Jaffar/Nino 暗杀 Zephiel；Eliwood 一行被围）→ 准备画面 11/11（+Merlinus Lv13 26/26）；T1：HUD「Seize throne」；敌 25（E0 41@(21,4) cls228 lv13；E19 22@(15,20) Bolting 0x3a×5；多 Thunder 法师 cls140；Steel lance 骑兵等）；全员满血；存档 ch25_r2_001_t1.sav。 【Round 98】T1：Nils→(8,23)、E7 打 Kent 26→13（雪地 2/格使打法受限）→ T2（002_t2，Kent 13/26，敌 25：E7 28@(3,19)、E19 22@(14,19) 等）。T2 首版（作废 003_t3）：Kent 撤不开、Lyn 打 E7 仅 2 伤；EP 2 阵亡（Kent 被 E7/E9 夹击、Nils 被 E19 Bolting）→ 回载 T2。 【Round 98 续】T2 重打 v1b/v1c/v1d：Physic 治 Kent 13→26 ✓、Kent→(5,21) ✓、Nils 纯水生效 ✓；EP 探索：Nils (7,23) 仍被 E19 (13,19) 10 格击杀（1 阵亡 → T3c/T3d 备选）；E19 (15,20) 对 Eli 21 一击 ≥21 → GAME OVER（T3e）；E14 (11,15) 打 Hector 19。下轮 T2 v3：Eli→(6,23)、Hector→(4,19)/(4,20) 脱射程、Nils 纯水。 【Round 99】T2 v3/v4/v5b：Eli→(6,23) 成功脱射程 ✓；E14 射程=10；纯水使 Nils 存活但 E14+E19 集火杀 Hector（GAME OVER T3g/T3i）；不加纯水 Nils 死（1 阵亡）+Hector 7 → T3f（Eli (6,23) 安全，27 敌，E19 (15,20)、E14 (11,15)）。"
+      "summary_zh": "第25章（Seize throne）：第24章 CLEARED（0 阵亡、12/12）后章末剧情（Jaffar/Nino 暗杀 Zephiel；Eliwood 一行被围）→ 准备画面 11/11（+Merlinus Lv13 26/26）；T1：HUD「Seize throne」；敌 25（E0 41@(21,4) cls228 lv13；E19 22@(15,20) Bolting 0x3a×5；多 Thunder 法师 cls140；Steel lance 骑兵等）；全员满血；存档 ch25_r2_001_t1.sav。 【Round 98】T1：Nils→(8,23)、E7 打 Kent 26→13（雪地 2/格使打法受限）→ T2（002_t2，Kent 13/26，敌 25：E7 28@(3,19)、E19 22@(14,19) 等）。T2 首版（作废 003_t3）：Kent 撤不开、Lyn 打 E7 仅 2 伤；EP 2 阵亡（Kent 被 E7/E9 夹击、Nils 被 E19 Bolting）→ 回载 T2。 【Round 98 续】T2 重打 v1b/v1c/v1d：Physic 治 Kent 13→26 ✓、Kent→(5,21) ✓、Nils 纯水生效 ✓；EP 探索：Nils (7,23) 仍被 E19 (13,19) 10 格击杀（1 阵亡 → T3c/T3d 备选）；E19 (15,20) 对 Eli 21 一击 ≥21 → GAME OVER（T3e）；E14 (11,15) 打 Hector 19。下轮 T2 v3：Eli→(6,23)、Hector→(4,19)/(4,20) 脱射程、Nils 纯水。 【Round 99】T2 v3/v4/v5b：Eli→(6,23) 成功脱射程 ✓；E14 射程=10；纯水使 Nils 存活但 E14+E19 集火杀 Hector（GAME OVER T3g/T3i）；不加纯水 Nils 死（1 阵亡）+Hector 7 → T3f（Eli (6,23) 安全，27 敌，E19 (15,20)、E14 (11,15)）。 【Round 100】T3 从 T3f 首试 GAME OVER（Hector 治 26 移 (4,19) 被 E9 16+E23 14 杀；T4a 作废）。T2 v6（Kent 13 不动不治、Nils 纯水、Eli (6,23)）→ T3j（1 阵亡 Kent、Nils 活、Hector 7、E19 (11,19)）。★机制：第25章=黑暗的白花（Kenneth版）；雪暴周期性停/下（预计 T5 起停雪 5-9 晴）；步兵 2/格、骑马 3/格；T10 Harken/Karel（T9 前杀 Sage/Bishop/Druid ≥2 → Karel）。"
     }
   ]
 }
