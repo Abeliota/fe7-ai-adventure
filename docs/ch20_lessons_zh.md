@@ -640,3 +640,20 @@
   - Boss 伤害：银斧 vs Oswin(def16)=15（Oswin 17HP→2HP 存活）、vs Hector(def12)=19（26→7 存活）、vs Lyn=27（13HP 必死）；钢弓 vs Oswin=9、vs Hector=13、vs Lyn=21。
   - 方案：① 用 **Oswin/Hector 顶在 Boss 射程内当肉盾**（各能挨一下），Lyn 退到 Boss 打不到或不可达处；② Boss 42HP：Oswin Javelin 约 12（可在距 2 反击）、Hector Iron axe 约 5、Lyn Iron sword 约 10（5×2；贴脸会被银斧反杀——需 Boss 被 Oswin/Hector 卡住或计算好）；Kent Steel sword 约 3×?；约需 3-4 回合磨；③ 注意 Oswin 每回合毒 -2~-3，17HP 吃一斧 15 伤后只剩 2HP 极危险，可能需要先让 Oswin 站森林/或换 Hector 顶；④ E14 22@(22,3) 弓手 & 两后方法师是流窜威胁，注意 Lyn/Hector 被射。
   - 注意：从 (20,9)/(20,8) 向右走不了（Oswin/Hector 'stayed'，可能栅栏/墙堵路）；Lyn 能到 (22,8)。下一轮先探明可走格。
+
+
+## R1347 第20章重打（Round 78/256）：T19 危机——★Rescue 背起 Lyn 保命；E14+Boss 连击曾杀 Hector（028 线作废）→ 修正后 **T20**（Boss 42→32，Oswin 8HP）
+- **T19 起点（027_t19armed）**：Lyn 13@(22,8)（距 Boss (24,8) 2 格 → 钢弓 21 伤可杀！）；Oswin 17(毒)@(20,9)；Hector 26@(20,8)；Kent 8@(8,9)。
+- **★T19 解法：Rescue 背起 Lyn**——探明 **Oswin (20,9)→(22,7) 可达（Lyn 正上方），菜单有 Rescue**（Aid 13 ≥ Lyn Con 5）→ 背起后 Lyn 不再是敌方目标 ✓。**T19-v1（028 线，失败）**：只做 Oswin→(22,7) Rescue Lyn，Hector 留 (20,8) → T19 EP：**E14（22,3）弓手飞射 Hector（26→19）**，随后 **Boss 从 (24,8) 移动+银斧（19 伤）补刀 → Hector 阵亡**（出现遗言 "No! Not here! Not now!"；Lord 死）→ **028 存档作废**（别用）。
+- **T19-v2（成功，029）**：Oswin→(22,7) Rescue Lyn；**Hector→(19,8)**（退出 E14 的 7 格射程：E14 (22,3)→(19,8) dist 8>7）→ End。
+  - T19 EP：**Boss（24,8）攻击 Oswin（钢弓 9 伤：17→8）**；Oswin 用 Javelin 反击 12 → **Boss 42→32**；Boss 移到 (24,7)。E14 移到 (23,6)。（E3/E16 不动。）
+  - 其他怪事：T20 时 Eli 7/20 被放在 (5,12)（0x0，未背）、Sain 2/24@(5,13)——可能上一回合 EP 里发生掉落/或存档时机；两人都活着，暂且不管。
+- **T20 起点（ch20_r2_029_t20boss2.sav，新官方 current；0 阵亡、9 人存活）**：
+  - Eli 7/20@(5,12)（未背、可行动）；Sain 2/24@(5,13)；**Oswin 8/39（毒）@(22,7) 背着 Lyn 13/29**；**Hector 26/26@(19,8) 背 Wil(4/28)**；Kent 8/25@(8,9)；Merlinus 21@(2,7)；Nils 6@(0,7)；金币 9140G。
+  - 敌 4：**Boss E0 32@(24,7)**；**E14 22@(23,6)**（弓手）；E3 21@(10,3)；E16 21@(3,0)。
+- **T20 分析（下轮）**：
+  - Boss 32HP def12、银斧+钢弓；伤害：银斧 vs Oswin 15 / Hector 19 / Lyn 27 / Eli? / ；钢弓 vs Oswin 9 / Hector 13 / Lyn 21 / E14 约 12。
+  - **Oswin 只剩 8HP**：Boss 钢弓 9 伤 ≥8HP → Boss 可击杀 Oswin（旁边是 Lyn 13；E14 (23,6) 距 Oswin (22,7) 2 格）。若什么都不做，T20 EP Boss 大概率射杀 Oswin（1 阵亡允许但损失主力肉盾 & Lyn 掉落）。
+  - 可选：① **Oswin 主动 Javelin 打 Boss（12 → Boss 20）**，但 Boss 反击钢弓 9 → Oswin 8→-1 阵亡（Oswin 死、Boss 20、Lyn 掉落 (22,7) 13HP）→ 之后 Boss 20HP 仍难杀（Lyn 贴脸会被银斧反杀；Hector 追不上）——需另想办法；② Oswin 带 Lyn 往左退（mov4 最多走到 dist≤6 格，仍在 Boss reach7 内，Boss 可能追）；③ 用 Hector/Kent/Eli 做诱饵或卡位；④ 也许回退 027（T19）换别的 T19 走法（如不救 Lyn 而让 Boss 打 Oswin/Hector？但 Lyn 13 会被 Boss 杀）。
+  - **教训**：Boss 会「移动+攻击」；**E14（弓手）会先削血，再由 Boss 补刀杀 26HP 的 Hector**——要警惕弓手+Boss 的连击；Lord 死 = GAME OVER/必须回载。
+  - 重要：**Lyn 13HP 被 Boss 一击即死**（银斧 27/钢弓 21）→ 她只能打「Boss≤5HP」的收尾刀或完全安全时；Oswin 17HP 只能挨一斧（剩 2）、Hector 26HP 只能挨一斧（剩 7）。
