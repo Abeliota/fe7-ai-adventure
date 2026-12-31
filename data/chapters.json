@@ -901,7 +901,7 @@
     "title_en": "Four-Fanged Offense",
     "status": "in_progress",
     "objective_zh": "Defeat Lloyd（击败 Lloyd）",
-    "turns": 3,
+    "turns": 9,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -911,23 +911,23 @@
     "report_md": null,
     "highlights": null,
     "next_chapter": null,
-    "notes_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）重打开始：Ch.22 重打通关（1 阵亡 Sain；9/10 存活）后进入；准备画面 9/9 部署（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/**Hawkeye**；Merlinus 未上阵）；敌 18（E0 41@(7,3) cls76 lv12 = Lloyd；E1 29@(7,10) cls84 lv15 等）。存档 ch23_r2_002_prep.sav。 【Round 88 T1→T2】T1 推进：Hawkeye→(3,19)、Oswin→(4,19)、Lyn→(1,18)、Hector→(4,18)（另 5 人因 Wait 菜单失误被退回原位）；T1 EP：E6→(4,16)、E10→(5,17)、E3→(5,15)、E4→(6,14)、E2→(16,19)；Hector 被魔法打 17 伤 → 9/26；E9 消失。T2 起点 ch23_r2_004_t2.sav。 【Round 89 T2→T3b】T2 首版（Kent→(5,17)）因全员待命触发自动 EP 与脚本冲突、Kent 被 E3 杀（2 阵亡不合规）→ 作废 ch23_r2_005_t3。T2 修正版：Isadora→(5,16) 杀 Lightning 法师（21×2/100%）、Lyn→(4,17) 杀 Shine 法师（15×2/100%）、Hawkeye→(4,15) 打 E3 miss（47/50）、Hector→(2,20)、Wil→(2,19)、Kent 留 (4,21)、Nils 最后（自动 EP）；T2 EP：E3/E4 被反击死（Isadora 17/30），E2 也死，E5→(16,11) 4HP；T3b 起点（ch23_r2_005_t3b.sav）敌 12，0 新阵亡。",
-    "summary_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）准备画面：第22章重打通关（1 阵亡 Sain）→ Athos 剧情 → Ch.23 开场（Biran；Four Fangs Lloyd/Linus；Nino）→ Preparations（Defeat Lloyd，Pick 0 more units 9/9）。部署：Eliwood Lv4 21/21@(2,22)（Rapier28/Mine1/Afa's Drops1）、Hector Lv8 26/26@(2,20)（Iron axe18）、Lyn Lv20 30/30@(1,21)（Iron sword26/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）、Oswin Lv20 39/39@(3,21)（Thunder35/Elixir1；无枪）、Kent Lv9 25/25@(4,21)（Steel sword18/Armorslayer14/Silver bow20/Red gem1/Antitoxin2）、Wil Lv10 28/28@(0,22)（Steel bow26/Iron bow25/Torch5/0x69×1）、Nils Lv1 14/14@(3,22)（Ninis's Grace15/Pure water2）、Isadora Lv2 29/29@(5,22)（Iron sword11/Silver sword18/0x5a×1）、Hawkeye Lv4 50/50@(1,23)（0x24×20）；Merlinus Lv11 24/24 未上阵。敌 18：Lloyd 41@(7,3)、E1 29@(7,10)、E2 30@(16,20)、E3 26@(6,12)、E4 25@(8,12)、E5 25@(15,7)、E6 23@(3,16)、E7 22@(6,4)、E8 22@(8,4)、E9 23@(15,12)、E10 23@(5,16)、E11 27@(2,4)、E12 26@(1,5)、E13 27@(2,6)、E14 22@(18,3)、E15 22@(16,3)、E16 23@(10,1)、E17 22@(13,9)。 【Round 88】T1→T2：我方 4 人前移（Hawkeye (3,19)、Oswin (4,19)、Lyn (1,18)、Hector (4,18)）；敌 E6/E10/E3/E4/E2 推进；Hector 9/26；E9 消失。T2 起点 ch23_r2_004_t2.sav。 【Round 89】T2 修正版：击杀 E10（Lightning）/E6（Shine）两法师；T2 EP 反击杀 E3/E4（Isadora 17/30）、E2 死；T3b 起点敌 12（ch23_r2_005_t3b.sav）；0 新阵亡。",
+    "notes_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）重打开始：Ch.22 重打通关（1 阵亡 Sain；9/10 存活）后进入；准备画面 9/9 部署（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/**Hawkeye**；Merlinus 未上阵）；敌 18（E0 41@(7,3) cls76 lv12 = Lloyd；E1 29@(7,10) cls84 lv15 等）。存档 ch23_r2_002_prep.sav。 【Round 88 T1→T2】T1 推进：Hawkeye→(3,19)、Oswin→(4,19)、Lyn→(1,18)、Hector→(4,18)（另 5 人因 Wait 菜单失误被退回原位）；T1 EP：E6→(4,16)、E10→(5,17)、E3→(5,15)、E4→(6,14)、E2→(16,19)；Hector 被魔法打 17 伤 → 9/26；E9 消失。T2 起点 ch23_r2_004_t2.sav。 【Round 89 T2→T3b】T2 首版（Kent→(5,17)）因全员待命触发自动 EP 与脚本冲突、Kent 被 E3 杀（2 阵亡不合规）→ 作废 ch23_r2_005_t3。T2 修正版：Isadora→(5,16) 杀 Lightning 法师（21×2/100%）、Lyn→(4,17) 杀 Shine 法师（15×2/100%）、Hawkeye→(4,15) 打 E3 miss（47/50）、Hector→(2,20)、Wil→(2,19)、Kent 留 (4,21)、Nils 最后（自动 EP）；T2 EP：E3/E4 被反击死（Isadora 17/30），E2 也死，E5→(16,11) 4HP；T3b 起点（ch23_r2_005_t3b.sav）敌 12，0 新阵亡。 【Round 90 T3→T9b】T3 EP：E1 攻 Hawkeye 被反击剩 8HP；E2/E3 新敌。T4：Isadora→(7,14) Short spear 杀 E1（升 Lv4 17/31）；新法师 E1@(7,16)。T5：Lyn 杀后排法师；Hawkeye 打 E2 miss；EP 反击杀 E3、E2→6HP。T6：Isadora 原地杀 E2；EP 新 E2/E3 出现在 (10,6)/(10,5)。T7：Hawkeye→(8,6) 升 Lv5 33/50、Lyn→(7,8)；EP：E7/E8/E11/E12 消失、Lloyd 旁出新敌 (7,5)/(8,5)、E13→15HP@(6,8) 攻 Lyn、左侧后排出现 E5 法师/E6 剑士 (0,15)/(0,16)。T8 首版 GAME OVER：Hector 9HP 在 (2,20) 被 E5 法师 17 伤杀。T8 重打：Hector→(2,21)、Wil→(4,20) 安全；Hawkeye 杀 E1、Lyn 打 E13 剩 3HP；EP Lyn 23/30、Oswin 37/39、E5→(4,14)、E6→(4,17)。T9b：Lyn 杀 E2(1HP)；Kent 打 E6(22→10)；Hawkeye→(8,3) 探测 Lloyd FC（Lloyd 18×2/100%/crit8 vs Hawkeye 21/31%/crit36）；EP Lloyd 击杀 Hawkeye+被反击到 20HP，Nils 4HP、Lyn 14、Kent 12 → T10 试打作废（回载 011_t9b）。",
+    "summary_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）准备画面：第22章重打通关（1 阵亡 Sain）→ Athos 剧情 → Ch.23 开场（Biran；Four Fangs Lloyd/Linus；Nino）→ Preparations（Defeat Lloyd，Pick 0 more units 9/9）。部署：Eliwood Lv4 21/21@(2,22)（Rapier28/Mine1/Afa's Drops1）、Hector Lv8 26/26@(2,20)（Iron axe18）、Lyn Lv20 30/30@(1,21)（Iron sword26/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）、Oswin Lv20 39/39@(3,21)（Thunder35/Elixir1；无枪）、Kent Lv9 25/25@(4,21)（Steel sword18/Armorslayer14/Silver bow20/Red gem1/Antitoxin2）、Wil Lv10 28/28@(0,22)（Steel bow26/Iron bow25/Torch5/0x69×1）、Nils Lv1 14/14@(3,22)（Ninis's Grace15/Pure water2）、Isadora Lv2 29/29@(5,22)（Iron sword11/Silver sword18/0x5a×1）、Hawkeye Lv4 50/50@(1,23)（0x24×20）；Merlinus Lv11 24/24 未上阵。敌 18：Lloyd 41@(7,3)、E1 29@(7,10)、E2 30@(16,20)、E3 26@(6,12)、E4 25@(8,12)、E5 25@(15,7)、E6 23@(3,16)、E7 22@(6,4)、E8 22@(8,4)、E9 23@(15,12)、E10 23@(5,16)、E11 27@(2,4)、E12 26@(1,5)、E13 27@(2,6)、E14 22@(18,3)、E15 22@(16,3)、E16 23@(10,1)、E17 22@(13,9)。 【Round 88】T1→T2：我方 4 人前移（Hawkeye (3,19)、Oswin (4,19)、Lyn (1,18)、Hector (4,18)）；敌 E6/E10/E3/E4/E2 推进；Hector 9/26；E9 消失。T2 起点 ch23_r2_004_t2.sav。 【Round 89】T2 修正版：击杀 E10（Lightning）/E6（Shine）两法师；T2 EP 反击杀 E3/E4（Isadora 17/30）、E2 死；T3b 起点敌 12（ch23_r2_005_t3b.sav）；0 新阵亡。 【Round 90】T3→T9b：多波增援；T8 首版 GAME OVER（Hector 被 E5 mage 杀）；T8 重打 0 阵亡到 T9b（Hawkeye Lv5 33/50 等）；确认 Lloyd 可攻击（41HP Silver sword；18×2/100%）但 EP 会主动攻击相邻者；T9b 试打 Hawkeye 被 Lloyd 杀（已回载）。",
     "notes": "",
     "story_summary_zh": [
       "Ch.22 CLEARED（1 阵亡 Sain；9/10 存活；章末 76:23.14）→ 章末 Athos 长剧情（Hawkeye 加入；Pent & Louise 同行去 Bern；Heaven Seal 交 Hawkeye；Pherae 母亲场景）→ Ch.23 Four-Fanged Offense 开场（Biran；Nino/Lloyd/Linus；Linus 去报信，Lloyd 迎战）→ Ch.23 Preparations。"
     ],
     "prebattle_plan_zh": null,
     "deployment_zh": [
-      "T3b 起点：Eliwood Lv4 21/21@(2,22)、Hector Lv8 9/26@(2,20)（⚠）、Lyn Lv20 30/30@(4,17)、Oswin Lv20 39/39@(4,19)（无枪）、Kent Lv9 25/25@(4,21)、Wil Lv10 28/28@(2,19)、Nils Lv1 14/14@(3,22)、Isadora Lv3 17/30@(5,16)、Hawkeye Lv4 47/50@(4,15)、Merlinus Lv11 24/24@(7,24)。",
-      "Ch.23 永久阵亡：无（Sain 的阵亡属 Ch.22）。"
+      "T9b 起点（ch23_r2_011_t9b.sav）：Eliwood Lv4 21/21@(2,22)、Hector Lv8 9/26@(2,21)、Lyn Lv20 23/30@(7,8)、Oswin Lv20 37/39@(6,14)、Kent Lv10 17/26@(5,17)（T9b 后）、Wil Lv10 28/28@(4,20)、Nils Lv1 14/14@(3,22)、Isadora Lv4 14/31@(6,13)、Hawkeye Lv5 33/50@(8,4)、Merlinus Lv11 24/24@(7,24)。",
+      "Ch.23 永久阵亡：无（T10 试打 Hawkeye 阵亡已回载，不计）。"
     ],
     "key_decisions": null,
     "plan_vs_result_zh": null,
     "next_chapter_plan_zh": [
-      "T3b（ch23_r2_005_t3b.sav）：敌 12——E0 Lloyd 41@(7,3)、E1 29@(7,10)、E5 4@(16,11)、E7 22@(6,4)、E8 22@(8,4)、E11 27@(2,4)、E12 26@(1,5)、E13 27@(2,6)、E14 22@(18,3)、E15 22@(16,3)、E16 23@(10,1)、E17 22@(13,9)。",
-      "我方前排：Isadora 17@(5,16)、Hawkeye 47@(4,15)、Lyn 30@(4,17)、Oswin 39@(4,19)；Hector 9 留后；Kent 25@(4,21)。E1 Lv15 将靠近；目标击杀 Lloyd 41@(7,3)（或先清近敌）。",
-      "每场 ≤1 阵亡；Ch.23 目前 0 阵亡。"
+      "回载 saves/states/ch23_r2_011_t9b.sav 重打 T9b：Lyn 原地杀 E2(1HP)；Kent→(5,17) 打 E6；Wil 射残 E6；Isadora 不要站到 Lloyd 相邻格——改向 (8,4)/(7,5) 靠拢准备用 Short spear 2 格打 Lloyd；Hawkeye 留在 (8,4)/(8,3) 下方 2 格（不邻 Lloyd）。",
+      "目标：用 2 格射程（Isadora Short spear、Wil Steel bow）磨 Lloyd 41HP，近战仅在能一击击杀（或 HP≥37 抗 18×2）时出手；绝不在 EP 结束时与 Lloyd 相邻（Lloyd 18×2=36、hit 100）。",
+      "同时清 E5 mage 23@(4,14)/E6 22@(4,17)/E3 22@(9,8)/E4 23@(10,5) 等增援；保护 Hector(9HP)、Nils(14)、Wil、Eli；每场 ≤1 阵亡（Ch.23 目前 0 永久阵亡）。"
     ],
     "mvp": null,
     "mvp_basis": null,

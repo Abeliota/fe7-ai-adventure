@@ -887,3 +887,26 @@
   - **T3b 我方**：Eli 21/21@(2,22)、Hector 9/26@(2,20)、Lyn 30@(4,17)、Oswin 39@(4,19)、Kent 25@(4,21)、Wil 28@(2,19)、Nils 14/14@(3,22)、**Isadora 17/30@(5,16)**、**Hawkeye 47/50@(4,15)**、Merlinus 24@(7,24)。
   - **T3b 敌 12**：E0 Lloyd 41@(7,3)、**E1 29@(7,10)**、E5 4@(16,11)、E7 22@(6,4)、E8 22@(8,4)、E11 27@(2,4)、E12 26@(1,5)、E13 27@(2,6)、E14 22@(18,3)、E15 22@(16,3)、E16 23@(10,1)、E17 22@(13,9)。
   - 下轮 T3b：前排 Isadora 17、Hawkeye 47、Lyn 30、Oswin 39（无枪）；E1 29@(7,10) Lv15 将靠近；目标仍是击杀 Lloyd 41@(7,3)；0 新阵亡（Ch.23 尚无阵亡）。
+
+
+## R1359 第23章重打（Round 90/256）：T3→T9b（多波增援）；T8 首版 GAME OVER（Hector 被后排法师杀）；确认 Lloyd 可攻击但极危险（T10 试打 Hawkeye 阵亡→回载）
+- **T3→T4**：Hawkeye→(6,12) 等待；EP：E1 (7,10)→(7,12) 攻击 Hawkeye（47→43），被反击 → E1 29→**8HP**；同时新敌 **E2 27@(8,5)**、**E3 23@(7,5)**（cls164、Slim sword）出现，原 E5（4HP@(16,11)）消失。
+- **T4（`ch23_r2_006_t4.sav`→`..._t4mid/t4preEP`）**：Isadora (5,16)→**(7,14)** 用 **Short spear（射程2，不被反击）** 打 E1：伤害 20、命中 91%、暴击 7% → 击杀；Isadora 升 **Lv4 17/31**。Hawkeye→(6,11)、Lyn→(6,15)、Oswin→(5,17)、Kent→(4,19)；Wil 的 L 循环选人失败（OCR 找不到名字）→ 略过。EP：E2→(7,9)、E3→(7,8)；E16 (10,1)→(11,1)；**新法师 E1 23@(7,16)** 出现在我方身后！
+- **T5**：Lyn→(7,15) 用 Iron sword 打后排 mage E1@(7,16)（Shine；FC 13×2、100%）→ **击杀**。Hawkeye→(7,10) 打 E2（27HP Slim sword）：FC 24 伤/54%/暴击52% → **未命中**。Isadora→(6,14)。EP：E2→(6,13) 打 Isadora（-3 → 14/31），被 Short spear 反击 → **E2 27→6**；E3→(6,10) 打 Hawkeye（0/1×2），被反击 → **E3 死**（Hawkeye 43→41）。
+- **T6**：Isadora (6,14)**原地**用 Silver sword 击杀 6HP 的 E2@(6,13) ✓。Hawkeye 想打 E3 但已死（(7,9)/(7,7)/(8,8) 均无 Attack）→ 退回 (7,10) 未行动。Lyn→(6,12)、Oswin→(6,16)、Kent→(5,17)。EP：E1 27@(4,0)（cls192、Iron axe）→(5,2)；**新 E2 22@(10,6)（Iron sword）与 E3 22@(10,5)（Lightning 法师）** 出现。
+- **T7（`009_t7.sav`→`010_t8.sav`）**：Hawkeye→(8,6)、Lyn→(7,8)、Isadora→(6,13)、Oswin→(6,14)、Kent→(7,14)。**EP 大变动**：
+  - **Hawkeye 41→33、升 Lv5**（EP 中至少击杀一敌），侧后大乱：**E7(6,4)/E8(8,4)/E11(2,4)/E12(1,5) 消失**；出现 **E4 22@(7,5)（Steel sword）、E2 25@(8,5) Lv15（Slim sword）**；
+  - **E13 27@(2,6)→15HP@(6,8)**（cls28、Steel lance）并攻击 Lyn（未命中；Lyn 反击 12）；
+  - **★左侧后排出现 E5 23@(0,15)（Lightning 法师）与 E6 22@(0,16)（Steel sword）**——增援从左边来包抄。
+- **★谜之现象（Attack 菜单缺失）**：T7 时 Hawkeye 站 **(8,5)**（与 “E8 22@(8,4)” 相邻）菜单只有 Item/Wait，**没有 Attack**；T8 时 Isadora 能走到 **(1,15)**、**(2,15)**（(2,15) 是民家，菜单有 Visit），紧邻 **E5(0,15)**、或距 E5 两格（Short spear 射程 2）却同样**没有 Attack**。但 E5/E6 在 EP 确实会行动并杀人。→ 推测：这类“侧后增援”在玩家阶段不可被攻击（EP 才激活/正式上场），或存在未明状态位（敌方记录 offset 0x0E：新出现/刚移动过的多为 0x40，但这不能完整解释，E13 是 0x00 仍会攻击）。
+- **★T8 首版 = GAME OVER（作废）**：T8 站 T7 的位置：Lyn 原地打 E13（15HP）→**只打掉 12 伤剩 3HP**；Hawkeye→(8,4) 打 E1（27HP cls192 Iron axe）：26×2、86%、暴击52% → **击杀**（Hawkeye 33/50 未伤）；Oswin→(5,16)、Kent→(5,17)。**EP：后方 E5 法师 (0,15)→(0,20)，Lightning 打 9HP 的 Hector (2,20) 17 伤 → Hector 0/26 阵亡 → 立刻 GAME OVER（GBA 重启回标题/“2004 Nintendo Presents”）**。同 EP：Lyn 17/30（被 E13/E2 打 13）、E4 被反击死、E2 1HP@(7,7)、E13 死、E3 22@(9,8)。→ **教训：在 FE7 艾利乌德篇 Hector 阵亡 = GAME OVER；9HP 的 Hector 必须待在 E5 法师（mov 5 + 射程 2 = 7 格威胁）够不到的格子**。
+- **T8 重打（`010_t8b...`/`011_t9b.sav` 采用）**：同样先杀 E13（剩3HP）与 E1（Hawkeye→(8,4) 击杀）；**Hector→(2,21)**（距 E5 ≥8 格，安全）、**Wil→(4,20)**（距 E5 9 格/E6 8 格）；Isadora/Oswin/Kent 原地待命。EP：**E5 法师→(4,14) 打 Oswin（-2 → 37/39）**、**E6→(4,17)**；E13 攻 Lyn（Lyn 30→23，被反击死）；E2 攻击后剩 1HP@(7,7)。**全员存活 ✓**。
+  - **T9b 起点（`ch23_r2_011_t9b.sav`，敌 10）**：Eliwood 21/21@(2,22)；Hector 9/26@(2,21)；Lyn 23/30@(7,8)；Oswin 37/39@(6,14)；Kent 25/25@(7,14)；Wil 28/28@(4,20)；Nils 14/14@(3,22)；Isadora 14/31@(6,13)；Hawkeye Lv5 33/50@(8,4)；Merlinus 24/24@(7,24)。
+  - 敌 10：**E0 Lloyd 41@(7,3)**、E1 23@(10,6) cls164、E2 1@(7,7)、E3 22@(9,8) 法师、E4 23@(10,5) 法师、E5 23@(4,14) 法师、E6 22@(4,17)、E14 22@(18,3)、E15 **1@(16,3)**（莫名 1HP）、E16 23@(11,1) 弓。
+- **T9b 行动（`011_t9b_preEP.sav`）**：Lyn 原地击杀 1HP E2 ✓；**Isadora→(5,14) 不可达**（停在 (6,13) 未行动）；Kent→(5,17) 打 E6：Steel sword 12 伤 → **E6 22→10**，Kent 被反 8（25→17）→ 升 Lv10 17/26；Wil→(4,19) 探测 E6（Steel bow 15 伤/71%）未确认；**Hawkeye→(8,3) 探测 Lloyd FC**：见下。
+- **★★Lloyd 情报（关键！）**：Hawkeye 站 **(8,3)** 时菜单有 Attack，目标是 **Lloyd（41HP、Silver sword）**：预测 **Lloyd 伤害 18×2、命中 100、暴击 8；Hawkeye 伤害 21（Killer axe）、命中 31%、暴击 36**。
+  - → Lloyd **可被攻击**（之前 (7,4) 只是自动选中了 E4）。
+  - Hawkeye 没有出手（探测后 B 掉；改 move_wait 到 (8,3) 待命）。
+  - **T9b EP：Lloyd 主动攻击相邻的 Hawkeye (8,3)**：18×2 → **Hawkeye 33→0 阵亡（flag 0x5）**；Hawkeye 的 31% 反击命中一次 → **Lloyd 41→20**。同 EP：Nils 14→4（E6 10HP@(3,21) 打 Nils 10 伤）、Lyn 23→14、Kent 17→12；E5→(4,16)；E1/E14 消失；E15 1@(12,2)；E16 未动。
+  - **T10 试打（`ch23_r2_012_t10.sav`，作废）**：Hawkeye 阵亡（本关第 1 名，但属违规试打，**已决定回载 011_t9b.sav 重打 T9b，不计入永久阵亡**）。
+  - **★教训**：**绝不要在 EP 结束时让任何单位（含 Hawkeye）留在 Lloyd 相邻格**——Lloyd 的反击/主动攻击是 18×2=36 伤害、近 100% 命中，可秒杀 33HP 的 Hawkeye；要打 Lloyd 必须用 **2 格射程（Isadora Short spear / Wil Steel bow）**，Lloyd（Silver sword 射程 1）不能反击；或先让单位满血（≥37HP，如 Hawkeye 吃 Oswin 的 Elixir 到 50）再贴身。

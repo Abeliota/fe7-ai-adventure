@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-ch23-restart-01-t3b",
-  "updated_at": "2026-12-31T18:25:37+08:00",
-  "observed_at": "2026-12-31T18:25:37+08:00",
+  "id": "state-ch23-restart-01-t9b",
+  "updated_at": "2026-12-31T20:13:12+08:00",
+  "observed_at": "2026-12-31T20:13:12+08:00",
   "mode": "playing",
-  "status_label": "第23章 T3b 起点（敌 12，0 新阵亡）：两法师 E10/E6 已杀、E3/E4/E2 死；Isadora 17/30、Hawkeye 47/50、Hector 9/26；E1 29@(7,10) 将靠近；Lloyd 41@(7,3)",
+  "status_label": "第23章 T9b 起点（敌 10）：Hawkeye Lv5 33/50；Lloyd 41@(7,3) 可攻击但危险（18×2/100%）；E5 mage 23@(4,14)、E6 22@(4,17)、E2 1HP@(7,7)；Ch.23 永久阵亡 0（T10 试打 Hawkeye 阵亡已作废回载）",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch23_r2_005_t3b.sav",
+  "source": "mGBA live observation + saves/states/ch23_r2_011_t9b.sav",
   "chapter_id": "ch23",
   "chapter_title_zh": "四牙来袭（暂译）",
   "story": "艾利乌德篇",
-  "turn": 3,
+  "turn": 9,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Lloyd（击败 Lloyd）",
-  "progress_zh": "Ch.23：准备（9/9）→T1（4 人前移）→T2：Isadora 杀 Lightning 法师、Lyn 杀 Shine 法师；T2 EP 反击杀 E3/E4/E2（Isadora 17/30）；→T3b（敌 13，HUD Defeat Lloyd）。T2 首版因自动 EP 时机致 Kent 阵亡（作废）。",
-  "recovery_point": "saves/states/ch23_r2_005_t3b.sav",
-  "recovery_point_description": "第23章 T3b 起点（ch23_r2_005_t3b.sav，HUD Defeat Lloyd）：Eliwood Lv4 21/21@(2,22)；Hector Lv8 9/26@(2,20)⚠；Lyn Lv20 30/30@(4,17)；Oswin Lv20 39/39@(4,19)（无枪）；Kent Lv9 25/25@(4,21)；Wil Lv10 28/28@(2,19)；Nils Lv1 14/14@(3,22)；Isadora Lv3 17/30@(5,16)；Hawkeye Lv4 47/50@(4,15)；Merlinus Lv11 24/24@(7,24)。敌 13：E0 Lloyd 41@(7,3)、E1 29@(7,10)、E5 4@(16,11)、E7 22@(6,4)、E8 22@(8,4)、E11 27@(2,4)、E12 26@(1,5)、E13 27@(2,6)、E14 22@(18,3)、E15 22@(16,3)、E16 23@(10,1)、E17 22@(13,9)。",
-  "previous_stable_checkpoint": "saves/states/ch23_r2_004_t2.sav",
+  "progress_zh": "Ch.23：准备→T1→T2（杀两法师+EP反击）→T3b→T3→T4→T5→T6→T7→T8 首版 GAME OVER（Hector 被后排 mage 杀）→T8 重打安全（Hector→2,21、Wil→4,20）→T9b：Lyn 杀 E2、Kent 打 E6 至 10HP、Hawkeye→(8,3) 探测 Lloyd FC（Lloyd 41HP Silver sword 18×2/100%/crit8；Hawkeye 21 伤/31%/crit36）；T9b→T10 试打 Hawkeye 被 Lloyd 反杀（回载）。",
+  "recovery_point": "saves/states/ch23_r2_011_t9b.sav",
+  "recovery_point_description": "第23章 T9b 起点（ch23_r2_011_t9b.sav，HUD「Defeat Lloyd」）：Eliwood Lv4 21/21@(2,22)；Hector Lv8 9/26@(2,21)；Lyn Lv20 23/30@(7,8)；Oswin Lv20 37/39@(6,14)；Kent Lv9 25/25@(7,14)；Wil Lv10 28/28@(4,20)；Nils Lv1 14/14@(3,22)；Isadora Lv4 14/31@(6,13)；Hawkeye Lv5 33/50@(8,4)；Merlinus Lv11 24/24@(7,24)。敌 10：E0 Lloyd 41@(7,3)（Silver sword）、E1 23@(10,6) cls164、E2 1@(7,7)、E3 22@(9,8) mage、E4 23@(10,5) mage、E5 23@(4,14) mage、E6 22@(4,17)、E14 22@(18,3)、E15 1@(16,3)、E16 23@(11,1) 弓。",
+  "previous_stable_checkpoint": "saves/states/ch23_r2_010_t8.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -38,31 +38,31 @@
       "hp": 9,
       "max_hp": 26,
       "exp": 53,
-      "pos": "(2,20)",
+      "pos": "(2,21)",
       "acted": false,
-      "status": "Iron axe 18；★9HP"
+      "status": "Iron axe 18；★9HP（Hector 阵亡=GAME OVER）"
     },
     {
       "character_id": "lyn",
       "name_zh": "琳",
       "level": 20,
-      "hp": 30,
+      "hp": 23,
       "max_hp": 30,
       "exp": 255,
-      "pos": "(4,17)",
+      "pos": "(7,8)",
       "acted": false,
-      "status": "Iron sword 24 等"
+      "status": "Iron sword 22 等"
     },
     {
       "character_id": "oswin",
       "name_zh": "奥斯温",
       "level": 20,
-      "hp": 39,
+      "hp": 37,
       "max_hp": 39,
       "exp": 255,
-      "pos": "(4,19)",
+      "pos": "(6,14)",
       "acted": false,
-      "status": "★Thunder 35、Elixir 1（无可用枪）"
+      "status": "Thunder 35、Elixir 1（无可用枪）"
     },
     {
       "character_id": "kent",
@@ -71,7 +71,7 @@
       "hp": 25,
       "max_hp": 25,
       "exp": 90,
-      "pos": "(4,21)",
+      "pos": "(7,14)",
       "acted": false,
       "status": "Steel sword18、Armorslayer14、Silver bow20、Red gem1、Antitoxin2"
     },
@@ -82,7 +82,7 @@
       "hp": 28,
       "max_hp": 28,
       "exp": 59,
-      "pos": "(2,19)",
+      "pos": "(4,20)",
       "acted": false,
       "status": "Steel bow26、Iron bow25、Torch5、0x69×1"
     },
@@ -100,27 +100,27 @@
     {
       "character_id": "isadora",
       "name_zh": "伊莎多拉",
-      "level": 3,
-      "hp": 17,
-      "max_hp": 30,
+      "level": 4,
+      "hp": 14,
+      "max_hp": 31,
       "exp": 0,
-      "pos": "(5,16)",
+      "pos": "(6,13)",
       "acted": false,
-      "status": "Silver sword18 等；Lv3 17/30"
+      "status": "Silver sword 6、Short spear 16 等；Lv4 14/31；★可 2 格 Short spear 打 Lloyd"
     },
     {
       "character_id": "hawkeye",
       "name_zh": "霍克艾",
-      "level": 4,
-      "hp": 47,
+      "level": 5,
+      "hp": 33,
       "max_hp": 50,
-      "exp": 0,
-      "pos": "(4,15)",
+      "exp": 36,
+      "pos": "(8,4)",
       "acted": false,
-      "status": "Killer axe 20；47/50"
+      "status": "Killer axe 12；Lv5 33/50；★贴身 Lloyd 会被 18×2 反杀"
     }
   ],
-  "enemies_remaining": 12,
+  "enemies_remaining": 10,
   "enemy_boss": {
     "name": "Lloyd",
     "hp": 41,
@@ -135,39 +135,34 @@
       41
     ],
     [
-      7,
       10,
-      29
-    ],
-    [
-      16,
-      11,
-      4
-    ],
-    [
       6,
-      4,
-      22
+      23
     ],
     [
+      7,
+      7,
+      1
+    ],
+    [
+      9,
       8,
-      4,
       22
     ],
     [
-      2,
-      4,
-      27
-    ],
-    [
-      1,
+      10,
       5,
-      26
+      23
     ],
     [
-      2,
-      6,
-      27
+      4,
+      14,
+      23
+    ],
+    [
+      4,
+      17,
+      22
     ],
     [
       18,
@@ -177,24 +172,19 @@
     [
       16,
       3,
-      22
+      1
     ],
     [
-      10,
+      11,
       1,
       23
-    ],
-    [
-      13,
-      9,
-      22
     ]
   ],
   "next_actions_zh": [
-    "当前恢复点 = saves/states/ch23_r2_005_t3b.sav（Ch.23 T3b 起点，敌 13，HUD Defeat Lloyd，0 新阵亡）。",
-    "T3b 前排：Isadora 17/30@(5,16)（Silver sword）、Hawkeye 47/50@(4,15)（Killer axe）、Lyn 30@(4,17)、Oswin 39@(4,19)（无枪）；Hector 9 留 (2,20)；Kent 25@(4,21)、Wil 28@(2,19)、Nils 14@(3,22)、Eli 21@(2,22)。",
-    "敌：E1 29@(7,10) 将靠近（Lv15 Steel sword）；E5 4@(16,11)；E7/E8 22@(6,4)/(8,4)；E11-13 27/26/27@(2,4)/(1,5)/(2,6)；E14/E15 22@(18,3)/(16,3)；E16 23@(10,1)；E17 22@(13,9)；Lloyd 41@(7,3)。",
-    "目标 Defeat Lloyd（杀 E0 即通关？待实测）；也可先清近敌（E1/E7/E8…）。Hawkeye 50HP 主坦；注意 Isadora 17HP 别被围；每场 ≤1 阵亡（Ch.23 目前 0）。"
+    "回载 saves/states/ch23_r2_011_t9b.sav 重打 T9b（不要再用 Hawkeye 站 (8,3) 探测/待命）。",
+    "T9b：Lyn 原地杀 E2(1HP@7,7)；Kent→(5,17) 打 E6；Wil→(4,19) 射 E6（Steel bow 15 伤）收掉 10HP E6；Isadora 从 (6,13) 向 (8,4)/(7,5) 靠拢（Short spear 2 格打 Lloyd）；Hawkeye 留 (8,4) 或退 1 格，不邻 Lloyd。",
+    "后续：用 Isadora(Short spear)/Wil(Steel bow) 2 格射 Lloyd（41HP）；近战只在能一击杀或 HP≥37 时出手；别让 EP 结束时有人与 Lloyd 相邻。目标杀 E0 即通关（Defeat Lloyd）。",
+    "Ch.23 永久阵亡 0（T10 试打 Hawkeye 阵亡已回载，不计）；每场 ≤1 阵亡。"
   ],
   "uncertainties": [
     "Ch.23 通关条件：Defeat Lloyd（击杀 E0 41@(7,3)）——是否还需全灭待实测。",
@@ -202,11 +192,11 @@
     "Pent/Louise 未上阵（名单中 Pent P21 cls68 lv3 36HP flag 0x9；Louise 待确认）；Hawkeye 已上阵（slot8）。"
   ],
   "evidence": {
-    "ch23_restart_01_t3b": "saves/states/ch23_r2_005_t3b.sav",
-    "ch23_restart_01_t2b_preEP": "saves/states/ch23_r2_004_t2b_preEP.sav",
-    "ch23_restart_01_t2": "saves/states/ch23_r2_004_t2.sav",
-    "ch23_t3_shot": "screenshots/highlights/ch23/ch23_r2_t3.png",
-    "ch23_t2_isa_shot": "screenshots/highlights/ch23/ch23_r2_t2_isa_vs_lightning.png"
+    "ch23_restart_01_t9b": "saves/states/ch23_r2_011_t9b.sav",
+    "ch23_restart_01_t9b_preEP": "saves/states/ch23_r2_011_t9b_preEP.sav",
+    "ch23_t10_trial_dead": "saves/states/ch23_r2_012_t10.sav",
+    "ch23_t9_lloyd_fc_shot": "screenshots/highlights/ch23/ch23_r2_lloyd_fc.png",
+    "ch23_t8_shot": "screenshots/highlights/ch23/ch23_r2_t8.png"
   },
   "notes": [
     "第20章已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37）；存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Nils、Kent（Merlinus HP0 后撤退/存活，非永久损失）。",
@@ -237,13 +227,14 @@
     "Round 87 存档：006_t5b（T5b）、006_t5bB_preEP、007_t6B（清关后）、030-033_story、ch23_r2_000_story（Ch.23 开场剧情，当前恢复点）；作废：007_t6A（Variant A 2 阵亡线）、007_t6（标题）、007_t6test。",
     "Round 88：Ch.23 Four-Fanged Offense（Defeat Lloyd）开始——剧情（Athos→Ch.23 开场）→ 准备画面（ch23_r2_002_prep.sav，9/9 部署：+Hawkeye；Eli 满血+Afa's Drops；Merlinus 未上阵；敌 17，E0 Lloyd 41@(7,3)）。chapters.json 新增 ch23 条目；timelines 新增 ch23-restart-01；events 新增 ev-ch23-restart-01-001。详见 docs/ch20_lessons_zh.md R1357。",
     "Round 88：Ch.23 Four-Fanged Offense 开始→T1→T2。T1：Hawkeye(3,19)、Oswin(4,19)、Lyn(1,18)、Hector(4,18) 前移；T1 EP E6→(4,16)、E10→(5,17)、E3→(5,15)、E4→(6,14)、E2→(16,19)；Hector 被魔法打 17→9/26；E9 消失 → T2（ch23_r2_004_t2.sav，敌 17）。教训：Wait 用 Up 绕末项+校验。",
-    "Round 89：Ch.23 T2 修正版→T3b（ch23_r2_005_t3b.sav，敌 13，0 新阵亡）：Isadora 杀 Lightning 法师、Lyn 杀 Shine 法师；T2 EP E3/E4 反击死（Isadora 17/30）、E2 死、E5→4HP@(16,11)；首版 005_t3 因自动 EP 时机致 Kent 阵亡（作废）。详见 docs/ch20_lessons_zh.md R1358。"
+    "Round 89：Ch.23 T2 修正版→T3b（ch23_r2_005_t3b.sav，敌 13，0 新阵亡）：Isadora 杀 Lightning 法师、Lyn 杀 Shine 法师；T2 EP E3/E4 反击死（Isadora 17/30）、E2 死、E5→4HP@(16,11)；首版 005_t3 因自动 EP 时机致 Kent 阵亡（作废）。详见 docs/ch20_lessons_zh.md R1358。",
+    "Round 90：Ch.23 T3→T9b（多波增援）；T8 首版 GAME OVER（E5 mage 杀 Hector）；T8 重打 0 阵亡到 T9b（ch23_r2_011_t9b.sav，Hawkeye Lv5 33/50，敌 10）；T9b→T10 试打：Hawkeye 站 (8,3) 被 Lloyd EP 18×2 反杀（已回载 011_t9b，作废 T10）；确认 Lloyd 可攻击且 18×2/100%。详见 R1359。"
   ],
-  "recovery_point_sha256": "a89c18108b3a25e3ac452fbb660e3fe58b9c9e921da22f3eae293b3d27ac6468",
-  "enemy_scanned_count": 12,
-  "enemy_inferred_remaining": 12,
+  "recovery_point_sha256": "817e6fe20a8be06bd5969791156a36f2851bf5c27274e079129aa653a61c2b5b",
+  "enemy_scanned_count": 10,
+  "enemy_inferred_remaining": 10,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "Ch.23 T3b 起点（HUD Defeat Lloyd）：敌 12——E0 Lloyd 41@(7,3)、E1 29@(7,10)、E5 4@(16,11)、E7 22@(6,4)、E8 22@(8,4)、E11 27@(2,4)、E12 26@(1,5)、E13 27@(2,6)、E14 22@(18,3)、E15 22@(16,3)、E16 23@(10,1)、E17 22@(13,9)。（E2/E3/E4/E6/E9/E10 已死。）",
+  "enemy_count_note_zh": "Ch.23 T9b（HUD Defeat Lloyd）：敌 10——E0 Lloyd 41@(7,3)（Silver sword；FC 18×2/100%/crit8，Hawkeye 对其 21 伤/31%/crit36）；E1 23@(10,6)；E2 1@(7,7)；E3 22@(9,8)；E4 23@(10,5)；E5 23@(4,14)；E6 22@(4,17)；E14 22@(18,3)；E15 1@(16,3)；E16 23@(11,1)。（E13/E7/E8/E11/E12/E1旧/E4旧/E5旧/E6旧等已消失或替换。）",
   "recovery_timeline_id": "ch23-restart-01",
   "timeline_id": "ch23-restart-01",
   "green_allies": [],
@@ -286,7 +277,7 @@
   "reserve_units": [
     "merlinus"
   ],
-  "fallback_checkpoint": "saves/states/ch23_r2_004_t2.sav",
+  "fallback_checkpoint": "saves/states/ch23_r2_010_t8.sav",
   "run_rules": [
     "【新规·用户指示】每场最多只能战损 1 人；第20章重新打（restart-02），旧 ch20-restart-01 线与后续 Ch21/Ch22 进度作废，需重打并通过。",
     "【第20章重打】当前恢复点 saves/states/ch20_r2_006_t10g.sav（T10-G 起点，全员9人存活，0阵亡）；起点 ch20_013_t5.sav；分回合档 ch20_r2_001_t6 / 002_t7 / 003_t8 / 004_t9 / 005_t10（T9-E线）/ 006_t10g（T9-G线）。",
@@ -303,7 +294,8 @@
     "【Ch.22 重打 CLEARED】ch22-restart-02：T1→T6（Left 20→0），1 永久阵亡（Sain）；9/10 存活；NPC Pent 存活；章末 76:23.14。Variant A（2 阵亡）作废。",
     "【Ch.23 即将开始】Four-Fanged Offense（77:10.02）：待到达准备画面后新增 ch23 条目/时间线并记录；每场 ≤1 阵亡。",
     "【Ch.23 重打】ch23-restart-01：自 ch23_r2_002_prep.sav 起（9/9 部署含 Hawkeye）；目标 Defeat Lloyd；敌 17；每场 ≤1 阵亡。",
-    "【Ch.23 重打进行中】ch23-restart-01：T3b（ch23_r2_005_t3b.sav，敌 13，0 新阵亡）；★全员待命自动进 EP；每场 ≤1 阵亡。"
+    "【Ch.23 重打进行中】ch23-restart-01：T3b（ch23_r2_005_t3b.sav，敌 13，0 新阵亡）；★全员待命自动进 EP；每场 ≤1 阵亡。",
+    "【Ch.23 重打续】ch23-restart-01：T9b（ch23_r2_011_t9b.sav，敌 10，0 永久阵亡；T10 试打 Hawkeye 阵亡已回载）；★Hector 阵亡=GAME OVER；★不要与 Lloyd 相邻结束回合；用 2 格射程打 Lloyd；每场 ≤1 阵亡。"
   ],
   "formal_time_magic_used": 0,
   "saved_by_16x_restart": [
@@ -412,7 +404,11 @@
     "【Ch23 T1 EP】敌 E6/E10（cls60，0x3f/0x3e 法书类，射程 2）与 E3/E4/E2 主动推进；Hector 被魔法打 17 伤（26→9）→ 9HP 危险；E9 23@(15,12) 消失（不明）。其余守备不动。",
     "【Ch23 ★自动 EP 坑】所有可行动单位都待命 → 立即自动进入 EP（Merlinus 不阻止）。最后一名（Nils）的 Wait 要留到最后、之前先存 preEP；按下后直接 advance()，别再 flag 校验/重试/clean。T2 首版因 Nils 的 Up+A 已触发 EP、脚本却继续 B/存/do_end → 把 EP 搅乱且 Kent(25HP@(5,17)) 被 E3 杀（2 阵亡违规→作废 005_t3）。",
     "【Ch23 T2 打法】Isadora→(5,16) Silver sword 杀 Lightning 法师（21×2/100%）；Lyn→(4,17) Iron sword 杀 Shine 法师（15×2/100%）；Hawkeye→(4,15) Killer axe 打 E3（23×2/77%/暴击52%）→ 本 RNG 下 miss（47/50）；Hector→(2,20) 退后；Kent 留 (4,21)。T2 EP：E3/E4 冲前被反击死（Isadora 17/30），E2 也死，E5 变 4HP@(16,11)。",
-    "【Ch23 注意】E1 29@(7,10) Lv15（Black Fang Steel sword）是强敌，将靠近；E5 4@(16,11) 残血；Lloyd 41@(7,3)；其余 Brigand(22HP) 群在 (6,4)/(8,4)/(18,3)/(16,3)/(13,9) 等。"
+    "【Ch23 注意】E1 29@(7,10) Lv15（Black Fang Steel sword）是强敌，将靠近；E5 4@(16,11) 残血；Lloyd 41@(7,3)；其余 Brigand(22HP) 群在 (6,4)/(8,4)/(18,3)/(16,3)/(13,9) 等。",
+    "【Ch23 ★Hector 阵亡=GAME OVER】T8 首版：9HP Hector 在 (2,20) 被后排 E5 法师（(0,15) 起，mov5+Long range2=7 格威胁）Lightning 17 伤击杀 → 直接 GAME OVER（GBA 重启回标题）。必须把 Hector 放到敌法师够不到的格子（如 (2,21)，距 (0,15) 8 格）。",
+    "【Ch23 ★Lloyd 不是幻影，但极危险】T9b 在 (8,3) 可 Attack Lloyd（41HP、Silver sword、dmg 18×2、hit 100、crit 8）；Hawkeye(33HP) Killer axe 21 伤/31% 命中/36 暴击。**EP 结束时不能让任何单位与 Lloyd 相邻**（Lloyd 会主动 18×2 攻击，Hawkeye 33→0 阵亡）。用 2 格射程（Isadora Short spear / Wil Steel bow）攻击，Lloyd 无法反击。",
+    "【Ch23 增援/谜机制】每回合会有敌人从 Lloyd 周边（如 (7,5)/(8,5)/(10,5)/(10,6) 的 Slim sword/Steel sword/法师）与左侧后方（(0,15) 法师、(0,16) 剑士）出现；E1/E2/... 槽位被复用。部分新敌（如 T8 的 E5(0,15)/E6(0,16)）在玩家阶段站到相邻格也没有 Attack 选项（疑为 EP 才激活的伏兵）；但它们在 EP 会真的行动杀人。",
+    "【Ch23 T9b 关键数据】Ellwood 21@(2,22)、Hector 9@(2,21)、Lyn 23@(7,8)、Oswin 37@(6,14)、Kent 25@(7,14)、Wil 28@(4,20)、Nils 14@(3,22)、Isadora 14@(6,13)、Hawkeye 33@(8,4)。E2 1HP@(7,7)、E5 mage 23@(4,14)、E6 22@(4,17)、E3 22@(9,8)、E4 23@(10,5)、E1 23@(10,6)、E14 22@(18,3)、E15 1@(16,3)、E16 23@(11,1)。"
   ],
   "chapter": 23
 }
