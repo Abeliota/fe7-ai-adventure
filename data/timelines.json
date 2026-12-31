@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2027-01-01T04:29:06+08:00",
+  "updated_at": "2027-01-01T05:00:14+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -1014,13 +1014,13 @@
       "label_zh": "第25章 黑暗的白花（Kenneth 版）restart-02（用户指示「查攻略后这章重打」；从 T1 重开；save_prefix ch25_r3_）",
       "status": "active",
       "started_at": "2027-01-01T04:29:06+08:00",
-      "latest_checkpoint": "saves/states/ch25_r3_002_t2.sav",
-      "latest_turn": 2,
-      "turns": 2,
+      "latest_checkpoint": "saves/states/ch25_r3_003_t3.sav",
+      "latest_turn": 3,
+      "turns": 3,
       "save_prefixes": [
         "ch25_r3_"
       ],
-      "summary_zh": "第25章 restart-02（用户指示重打；查攻略后）。攻略：Bolting 魔道士（E19，右下门，(15,20)）与 Purge Bishop（E14）射程 3-10 各 4 发；雪停后总攻；Kenneth 魔防高用物理打；T9 前杀 ≥2 魔法高位 → Karel 否则 Harken；分一队进建筑拿宝箱（T8-9 盗贼来偷）。r3 T1（t184）：Eli→(6,23)；Nils→(8,23)；Kent 未动（L.select(4) 误配 Hector）→ EP E7→(3,19) 打 Kent 26→13；E19→(14,19)；E14→(10,15) → r3 T2（ch25_r3_002_t2.sav）：Eli 21@(6,23)、Hector 26@(6,19)、Lyn 30@(5,20)、Kent 13/26@(3,21)⚠、Nils 14@(8,23)、Pent 33（Physic 10）；敌 25（E7 (3,19)、E9 (3,14)、E14 (10,15)、E19 (14,19)）。"
+      "summary_zh": "第25章 restart-02（用户指示重打；查攻略后）。攻略：Bolting 魔道士（E19，右下门，(15,20)）与 Purge Bishop（E14）射程 3-10 各 4 发；雪停后总攻；Kenneth 魔防高用物理打；T9 前杀 ≥2 魔法高位 → Karel 否则 Harken；分一队进建筑拿宝箱（T8-9 盗贼来偷）。r3 T1（t184）：Eli→(6,23)；Nils→(8,23)；Kent 未动（L.select(4) 误配 Hector）→ EP E7→(3,19) 打 Kent 26→13；E19→(14,19)；E14→(10,15) → r3 T2（ch25_r3_002_t2.sav）：Eli 21@(6,23)、Hector 26@(6,19)、Lyn 30@(5,20)、Kent 13/26@(3,21)⚠、Nils 14@(8,23)、Pent 33（Physic 10）；敌 25（E7 (3,19)、E9 (3,14)、E14 (10,15)、E19 (14,19)）。 【Round 103】r3 T2（t185）：Physic 治 Kent→26；Nils 纯水；Kent 移动失败（anchor 误配 Merlinus）→ EP：Hector 7（E14 (11,15) 19）、Nils 14 活（纯水）、Kent 26 活、Eli 21 → r3 T3（003_t3，0 阵亡，27 敌：E7 (2,20)、E9 (3,19)、E14 (11,15)、E19 (15,20)、E21 (16,22)、E22 (18,22)、E25 (0,8)、E26 (0,10)…）。r3 T3 首试/v3（t186/t187）：Physic 治 Hector 26；Eli→(4,23)；EP：E14 (11,15)→(10,13) 19 → Hector 7；E19 (15,20)→(11,19) 22 杀；Kent 0（E7→(1,21)）→ GAME OVER ×2（r3_004_t4、r3_004_t4v3 作废）。下轮 T3 v4：Lyn→(5,21)（修 Wait 判定）、Hector→(5,20)（仅 E19 可打 → 4 活）。"
     }
   ]
 }

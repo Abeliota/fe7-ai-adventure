@@ -1158,3 +1158,17 @@
     - **路线 A（0 阵亡尝试）**：Pent Physic 治 Kent 13→26；Kent→(5,21)；Nils 用 Pure water（+7 res）；其余待命 → EP 看 E14/E19 目标（风险：E14 19 + E19 22 = 41 > 26 → Hector 死，v4 已验证 T3g GAME OVER）。可试变体：Hector 留 (6,19) / 移 (6,20)/(5,19)（均仍在 E14/E19 射程 10 内）。
     - **路线 B（1 阵亡）**：Kent 留 13 不治 → E7/E9 杀 Kent（1 阵亡），Nils 纯水存活 → 与 r2 T3j 相同走势（T3 治 Hector 26、Eli→(4,23)、Hector 留 (6,19) → T4b）；T4 问题：E14 19 + E19 22 连击杀 Hector（除非 E14 miss / 改靶）。
   - **关键认知**：E14 的 Purge 每次对 Hector 19 伤、对低魔防者最痛（选 Hector）；E19 的 Bolting 22 伤，优先击杀（Hector 7 → 必杀）→ **只要 E14 打中 Hector，E19 就会补刀**。要保 Hector：E14 必须未命中/改靶（约 40-50%），或让 E19 打别人（如带纯水 Nils 11 伤、或更低 HP 的靶子）；或者**尽快推进到第 5 回合雪停**，用正常移动避开/击杀双狙击手（他们各只剩 3 发）。
+
+
+## R1375 第25章 restart-02（Round 103/256）：**r3 T2 → r3 T3（0 阵亡！Hector 7、Kent 26 活、Nils 14 活（纯水）、Eli 21@(6,23)）**；r3 T3 两版（治 Hector 26 + Eli→(4,23)）均 **GAME OVER（Hector 被 E14 19 + E19 22 补刀、Kent 被打死）**
+- **r3 T2（`t185_r3t2.py`，`ch25_r3_002_t2`→`ch25_r3_003_t3.sav`）**：Pent (5,23) Staff→Physic→**Kent 13→26** ✓（target0 '13/26'）；**Kent 移动失败**（`sel_pos(4,3,21)` 用 anchor=1/Hector：`L.select(1)` 因 HP 26/26 与 Merlinus/Kent 相同 → 误配 Merlinus → FAIL；Kent 留 (3,21) 26）；**Nils 原地 Item→Pure water→Use ✓**（flag 0x2、2→1、+7 res）。do_end → EP：
+  - **Hector 26→7**（E14 (10,15)→(11,15) 19 伤）；**Nils 14/14 存活 ✓（纯水）**；**Kent 26 ✓ 未死**（E7→(2,20) 打他未果/未命中）；Eli 21 ✓；Lyn 30 ✓；其余满 → **r3 T3（27 敌、0 阵亡）**：E7 28@**(2,20)**、E9 28@**(3,19)**、E14 27@**(11,15)**、E19 22@**(15,20)**、E23 21@(4,14)、E24 22@(2,14)、E25 29@(0,8)、E26 28@(0,10)、E5 29@(7,9)、E6 28@(8,10)、E8 29@(6,10)、E21 28@(16,22)、E22 30@(18,22)、E10 23@(10,8)、E13 23@(13,9)、E18 23@(12,13)、E11 22@(19,16)、E12 22@(20,16)、E20 23@(16,20)、E1 22@(21,6)、E2 22@(20,10)、E3 23@(22,10)、E4 22@(21,10)、E15 25@(2,2)、E16 21@(1,2)、E17 21@(3,2)、E0 41@(21,4)。
+- **r3 T3 首试（`t186_r3t3.py`，→`r3_004_t4.sav`，作废 GAME OVER）**：Physic 治 Hector 7→**26 满** ✓；Eli (6,23)→**(4,23)** ✓（脱 E19）；do_end → EP：**E14 (11,15)→(10,13) 打 Hector 19 → 7；E19 (15,20)→(11,19) 22 → 杀 Hector（0/26）；且 Kent 0/26（被打死/可能 E7 crit）→ GAME OVER**。敌推进：E7 (2,20)→(1,21)；E9 (3,19)→(4,19)；E21→(12,22)、E22→(14,22)；E25→(3,8)、E26→(3,10)；新 E27/E28 31@(1,0)/(2,0)（cls92）；30 敌。
+- **r3 T3 v3（`t187_r3t3v3.py`，→`r3_004_t4v3.sav`，作废 GAME OVER）**：Physic 治 Hector→26 ✓；**Lyn→(5,21) 失败**（OCR 把菜单写成 'Wait.'，`'Wait' in parts` 为 False → choose_wait_verify 回退 → Lyn 仍 (5,20)）；Hector→(5,20) 因 Lyn 占着而不可达 → Hector 仍 (6,19)；do_end → 同样 **Hector 0 + Kent 0 → GAME OVER**（同样 E14→(10,13)、E19→(11,19)）。
+- **工具教训**：
+  1. **`'Wait' in parts` 不可靠**：OCR 会把菜单项写成 `'Wait.'`/`'Wait,'`/`'Waie'` → 漏判导致回退（Lyn 没移成）。应改用「token 以 'wait' 开头」或直接 Up+A（Wait 是菜单最后一项）+ 验 flag 0x40。
+  2. **`L.select(idx)`/anchor 会因同 HP 误配**：r3 T2 中 `L.select(1)`（Hector 26/26）匹配到 Merlinus（也 26/26）→ FAIL；Kent 26/26 与 Hector 同 HP → `L.select(4)` 误选 Hector。**attacked/acted 单位不能被 L.select 找到**（t171 教训）。→ 用**唯一 HP 的 anchor**（Lyn 30/30、Oswin 39/39、Wil 29/29）或 sel_pos 带位置 + 检查 pos。
+  3. `L.select(2)`（Lyn，30/30 唯一）可作稳定 anchor（实测 ✓ "found:seize throne,plain,lyn"）。
+- **下轮 r3 T3 方案（重载 `ch25_r3_003_t3.sav`，0 阵亡）**：
+  - **v4**：① Pent Physic 治 Hector 7→26；② **Lyn (5,20)→(5,21)**（用修好的 Wait 判定；安全：距 E9 (3,19)=4、E7 (2,20)=4、E14=12、E19=11）；③ **Hector (6,19)→(5,20)**（2 步雪地 ✓ 4≤5；在 (5,20) 仅 E19 (15,20) 能打（dist 10，22 伤：26→4 ✓ 活），E14 距 11 打不到 ✓，E9/E7 距 3 打不到 ✓）；④ 其余待命 → do_end：期望 Hector 4 存活、E19 浪费 1 发；Kent 则需避开 E7/E9（Kent 26@(3,21) 被 E7 13+E9? 威胁；可 d 或移 (5,21)?? Lyn 占了；让 Kent 留 (3,21) 或移 (2,21)/(1,21)：E7 (2,20) 仍可打…）→ 若撑过 T3 → T4 → **T5 雪停**。
+  - 备选：Hector→(4,19)（脱 E14/E19，但 E9 16 + E7/E23 风险，T4a 曾死）+ 用 Lyn/Wil 攻击 E9 压制（但 E9 反击会打残，且 E9 会补刀残血者）。
