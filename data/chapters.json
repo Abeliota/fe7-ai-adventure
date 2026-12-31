@@ -933,5 +933,44 @@
     "best_decision": "用 Isadora 的 Short spear 在 (7,5) 安全 2 格输出 Lloyd（FC 反击栏 “--”），全程无被反击风险；先清 E6/E5/E16 保 Nils/Eli/Hector。",
     "biggest_mistake": "T8 首版让 9HP 的 Hector 停在 (2,20)，被后排 E5 法师 Lightning 17 伤击杀 → GAME OVER（重打后 Hector→(2,22) 解决）；T9b 试打让 Hawkeye 停 (8,3) 与 Lloyd 相邻被 EP 18×2 反杀（回载解决）。",
     "luckiest": "T10-T12 三发 Short spear（55% 命中）全部命中，1HP E2 / 1HP E1 / 1HP E15 的残局处理顺利。"
+  },
+  {
+    "id": "ch24",
+    "order": 24,
+    "story": "艾利乌德篇",
+    "kind": "main",
+    "number": "24",
+    "title_zh": "未竟之心（暂译）",
+    "title_en": "Unfulfilled Heart",
+    "status": "in_progress",
+    "objective_zh": "Survive（存活 11 回合；HUD Turn1/11）",
+    "turns": 1,
+    "turns_source": "observed",
+    "play_time": null,
+    "survivors": null,
+    "party_total": 11,
+    "permanent_losses": [],
+    "report_html": null,
+    "report_md": null,
+    "highlights": null,
+    "next_chapter": null,
+    "notes_zh": "第24章 Unfulfilled Heart（未竟之心，暂译）重打开始（ch24-restart-01）：第23章 CLEARED（0 阵亡、10/10 存活；77:10.02）后进入章末剧情 → Ch.24 开场（Bern 王宫、Fire Emblem 失窃、Zephiel/Guinivere/Murdock、Vaida 来袭）。准备画面：Pick 0 more units 9/9（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye；Merlinus 自动；全员满血）。T1：HUD「Survive | Turn1/11」；敌 23（E0 60/43@(2,2) cls24 boss 级、E16 29@(8,14)、E5 29@(5 侧)、E7 29@(10,22) 等）；新我方弓手 slot22（Lv4 28/28@(10,11)、Silver bow 20、White gem 1，疑 Louise）。存档 ch24_r2_003_t1.sav。",
+    "summary_zh": "【进行中】Ch.24 Unfulfilled Heart：Survive（Turn1/11）；敌 23 四周包围；我方 9/9 + Merlinus + 新弓手；目标稳守 11 回合、0-1 阵亡。",
+    "story_summary_zh": "第23章后：Pent/Louise 带回 Queen Hellene 的任务（“We have until the morning of the tenth day from today.”）；Ch.24 开场：Bern 王宫、Fire Emblem 失窃（Sonia：“It is secreted within the Black Fang fortress…”）、Zephiel 与父王/Guinivere/Murdock 剧情；Nils 被 Vaida（“Light green hair, crimson eyes… lost toys”）盯上，Vaida 宣战：“It's playtime! … The palace has promised to stay out of this!”。",
+    "prebattle_plan_zh": "目标 Survive 11 回合：以 Hawkeye(50)/Oswin(39)/Isadora(32)/Lyn(30)/Kent(26)/Wil(29) 组成防线；Hector(26)/Nils(14)/Merlinus(25)/新弓手(28) 在后保护；先侦察 E16/E5/E7 等近敌是否主动进攻，再决定打/守；每场 ≤1 阵亡。",
+    "deployment_zh": [
+      "T1 部署：Eliwood Lv4 21/21@(10,10)、Hector Lv8 26/26@(11,10)、Lyn Lv20 30/30@(9,10)、Oswin Lv20 39/39@(10,16)、Kent Lv10 26/26@(9,17)、Wil Lv11 29/29@(11,17)、Nils Lv1 14/14@(12,17)、Isadora Lv6 32/32@(10,18)、Hawkeye Lv5 50/50@(9,19)、Merlinus Lv12 25/25@(12,16)、新弓手 slot22 Lv4 28/28@(10,11)。",
+      "Ch.24 永久阵亡：0（待继续）。"
+    ],
+    "key_decisions": [],
+    "plan_vs_result_zh": "（待进行）",
+    "next_chapter_plan_zh": [
+      "T1：侦察 E16(8,14)/E5(8,23)/E7(10,22) 等敌 AI（守/攻），布阵；以后稳守到 Turn 11 通关。"
+    ],
+    "mvp": null,
+    "mvp_basis": null,
+    "best_decision": null,
+    "biggest_mistake": null,
+    "luckiest": null
   }
 ]

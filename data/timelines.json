@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-31T20:41:08+08:00",
+  "updated_at": "2026-12-31T20:59:08+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -977,6 +977,20 @@
       "confidence": "high",
       "outcome": "cleared",
       "final_checkpoint": "saves/states/ch23_r2_014_t12.sav"
+    },
+    {
+      "id": "ch24-restart-01",
+      "chapter_id": "ch24",
+      "label_zh": "第24章 Unfulfilled Heart（Survive）restart-01（Ch.23 重打通关后进入；准备画面 9/9 + Merlinus + 新弓手 slot22；全员满血）",
+      "status": "active",
+      "started_at": "2026-12-31T20:59:08+08:00",
+      "latest_checkpoint": "saves/states/ch24_r2_003_t1.sav",
+      "latest_turn": 1,
+      "turns": 1,
+      "save_prefixes": [
+        "ch24_r2_"
+      ],
+      "summary_zh": "第24章 Unfulfilled Heart（Survive 11 回合）：Ch.23 CLEARED（0 阵亡、10/10，77:10.02）后进入。准备画面 9/9（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye；Merlinus 自动；全员满血，Hector 26、Kent 26、Isadora 32、Hawkeye 50）。T1：HUD「Survive | Turn1/11」；敌 23（E0 60/43@(2,2) cls24 boss 级；E16 29@(8,14)、E5 29@(8,23)、E7 29@(10,22) 近处；余分布四周）；新我方弓手 slot22（Lv4 28/28@(10,11)、Silver bow 20、White gem 1，疑 Louise）。存档 ch24_r2_003_t1.sav。"
     }
   ]
 }
