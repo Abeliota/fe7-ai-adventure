@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2027-01-01T04:05:12+08:00",
+  "updated_at": "2027-01-01T04:29:06+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -998,7 +998,7 @@
       "id": "ch25-restart-01",
       "chapter_id": "ch25",
       "label_zh": "第25章（Seize throne）restart-01（Ch.24 重打通关后进入；准备画面 11/11 + Merlinus 自动）",
-      "status": "active",
+      "status": "abandoned",
       "started_at": "2027-01-01T00:02:32+08:00",
       "latest_checkpoint": "saves/states/ch25_r2_004_t4b.sav",
       "latest_turn": 4,
@@ -1006,7 +1006,21 @@
       "save_prefixes": [
         "ch25_r2_"
       ],
-      "summary_zh": "第25章（Seize throne）：第24章 CLEARED（0 阵亡、12/12）后章末剧情（Jaffar/Nino 暗杀 Zephiel；Eliwood 一行被围）→ 准备画面 11/11（+Merlinus Lv13 26/26）；T1：HUD「Seize throne」；敌 25（E0 41@(21,4) cls228 lv13；E19 22@(15,20) Bolting 0x3a×5；多 Thunder 法师 cls140；Steel lance 骑兵等）；全员满血；存档 ch25_r2_001_t1.sav。 【Round 98】T1：Nils→(8,23)、E7 打 Kent 26→13（雪地 2/格使打法受限）→ T2（002_t2，Kent 13/26，敌 25：E7 28@(3,19)、E19 22@(14,19) 等）。T2 首版（作废 003_t3）：Kent 撤不开、Lyn 打 E7 仅 2 伤；EP 2 阵亡（Kent 被 E7/E9 夹击、Nils 被 E19 Bolting）→ 回载 T2。 【Round 98 续】T2 重打 v1b/v1c/v1d：Physic 治 Kent 13→26 ✓、Kent→(5,21) ✓、Nils 纯水生效 ✓；EP 探索：Nils (7,23) 仍被 E19 (13,19) 10 格击杀（1 阵亡 → T3c/T3d 备选）；E19 (15,20) 对 Eli 21 一击 ≥21 → GAME OVER（T3e）；E14 (11,15) 打 Hector 19。下轮 T2 v3：Eli→(6,23)、Hector→(4,19)/(4,20) 脱射程、Nils 纯水。 【Round 99】T2 v3/v4/v5b：Eli→(6,23) 成功脱射程 ✓；E14 射程=10；纯水使 Nils 存活但 E14+E19 集火杀 Hector（GAME OVER T3g/T3i）；不加纯水 Nils 死（1 阵亡）+Hector 7 → T3f（Eli (6,23) 安全，27 敌，E19 (15,20)、E14 (11,15)）。 【Round 100】T3 从 T3f 首试 GAME OVER（Hector 治 26 移 (4,19) 被 E9 16+E23 14 杀；T4a 作废）。T2 v6（Kent 13 不动不治、Nils 纯水、Eli (6,23)）→ T3j（1 阵亡 Kent、Nils 活、Hector 7、E19 (11,19)）。★机制：第25章=黑暗的白花（Kenneth版）；雪暴周期性停/下（预计 T5 起停雪 5-9 晴）；步兵 2/格、骑马 3/格；T10 Harken/Karel（T9 前杀 Sage/Bishop/Druid ≥2 → Karel）。 【Round 101】T3 从 T3j（t179）：Physic 治 Hector→26；Eli→(4,23) 脱射程；Hector 留 (6,19) → EP 仅 Lyn 30→14（E9→(4,19)）；Hector 26、Nils 14、Eli 21 ✓ → T4b（004_t4b，28 敌，1 阵亡 Kent）。T4b 实测雪仍在下（第4回合）→ 预计 T5 雪停。T4 v2（t182）：Physic 治 Lyn→30；Lyn→(6,22)/Wil→(6,20) 不可达 → E14 19 + E19 (14,19)→(10,19) 22 杀 Hector → GAME OVER（005_t5b 作废）。T4 v3 方案：Lyn→(5,21)（安全）、Wil→(3,22)/(2,21)、Hector 留 (6,19) 或 →(5,19)。"
+      "summary_zh": "第25章（Seize throne）：第24章 CLEARED（0 阵亡、12/12）后章末剧情（Jaffar/Nino 暗杀 Zephiel；Eliwood 一行被围）→ 准备画面 11/11（+Merlinus Lv13 26/26）；T1：HUD「Seize throne」；敌 25（E0 41@(21,4) cls228 lv13；E19 22@(15,20) Bolting 0x3a×5；多 Thunder 法师 cls140；Steel lance 骑兵等）；全员满血；存档 ch25_r2_001_t1.sav。 【Round 98】T1：Nils→(8,23)、E7 打 Kent 26→13（雪地 2/格使打法受限）→ T2（002_t2，Kent 13/26，敌 25：E7 28@(3,19)、E19 22@(14,19) 等）。T2 首版（作废 003_t3）：Kent 撤不开、Lyn 打 E7 仅 2 伤；EP 2 阵亡（Kent 被 E7/E9 夹击、Nils 被 E19 Bolting）→ 回载 T2。 【Round 98 续】T2 重打 v1b/v1c/v1d：Physic 治 Kent 13→26 ✓、Kent→(5,21) ✓、Nils 纯水生效 ✓；EP 探索：Nils (7,23) 仍被 E19 (13,19) 10 格击杀（1 阵亡 → T3c/T3d 备选）；E19 (15,20) 对 Eli 21 一击 ≥21 → GAME OVER（T3e）；E14 (11,15) 打 Hector 19。下轮 T2 v3：Eli→(6,23)、Hector→(4,19)/(4,20) 脱射程、Nils 纯水。 【Round 99】T2 v3/v4/v5b：Eli→(6,23) 成功脱射程 ✓；E14 射程=10；纯水使 Nils 存活但 E14+E19 集火杀 Hector（GAME OVER T3g/T3i）；不加纯水 Nils 死（1 阵亡）+Hector 7 → T3f（Eli (6,23) 安全，27 敌，E19 (15,20)、E14 (11,15)）。 【Round 100】T3 从 T3f 首试 GAME OVER（Hector 治 26 移 (4,19) 被 E9 16+E23 14 杀；T4a 作废）。T2 v6（Kent 13 不动不治、Nils 纯水、Eli (6,23)）→ T3j（1 阵亡 Kent、Nils 活、Hector 7、E19 (11,19)）。★机制：第25章=黑暗的白花（Kenneth版）；雪暴周期性停/下（预计 T5 起停雪 5-9 晴）；步兵 2/格、骑马 3/格；T10 Harken/Karel（T9 前杀 Sage/Bishop/Druid ≥2 → Karel）。 【Round 101】T3 从 T3j（t179）：Physic 治 Hector→26；Eli→(4,23) 脱射程；Hector 留 (6,19) → EP 仅 Lyn 30→14（E9→(4,19)）；Hector 26、Nils 14、Eli 21 ✓ → T4b（004_t4b，28 敌，1 阵亡 Kent）。T4b 实测雪仍在下（第4回合）→ 预计 T5 雪停。T4 v2（t182）：Physic 治 Lyn→30；Lyn→(6,22)/Wil→(6,20) 不可达 → E14 19 + E19 (14,19)→(10,19) 22 杀 Hector → GAME OVER（005_t5b 作废）。T4 v3 方案：Lyn→(5,21)（安全）、Wil→(3,22)/(2,21)、Hector 留 (6,19) 或 →(5,19)。 【Round 102】用户指示查攻略后重打：restart-01 停用（保留 004_t4b 为 fallback）；新开 ch25-restart-02。"
+    },
+    {
+      "id": "ch25-restart-02",
+      "chapter_id": "ch25",
+      "label_zh": "第25章 黑暗的白花（Kenneth 版）restart-02（用户指示「查攻略后这章重打」；从 T1 重开；save_prefix ch25_r3_）",
+      "status": "active",
+      "started_at": "2027-01-01T04:29:06+08:00",
+      "latest_checkpoint": "saves/states/ch25_r3_002_t2.sav",
+      "latest_turn": 2,
+      "turns": 2,
+      "save_prefixes": [
+        "ch25_r3_"
+      ],
+      "summary_zh": "第25章 restart-02（用户指示重打；查攻略后）。攻略：Bolting 魔道士（E19，右下门，(15,20)）与 Purge Bishop（E14）射程 3-10 各 4 发；雪停后总攻；Kenneth 魔防高用物理打；T9 前杀 ≥2 魔法高位 → Karel 否则 Harken；分一队进建筑拿宝箱（T8-9 盗贼来偷）。r3 T1（t184）：Eli→(6,23)；Nils→(8,23)；Kent 未动（L.select(4) 误配 Hector）→ EP E7→(3,19) 打 Kent 26→13；E19→(14,19)；E14→(10,15) → r3 T2（ch25_r3_002_t2.sav）：Eli 21@(6,23)、Hector 26@(6,19)、Lyn 30@(5,20)、Kent 13/26@(3,21)⚠、Nils 14@(8,23)、Pent 33（Physic 10）；敌 25（E7 (3,19)、E9 (3,14)、E14 (10,15)、E19 (14,19)）。"
     }
   ]
 }
