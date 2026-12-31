@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
   "id": "state-ch25-restart-01-t2",
-  "updated_at": "2027-01-01T05:13:39+08:00",
-  "observed_at": "2027-01-01T05:13:39+08:00",
+  "updated_at": "2027-01-01T05:27:15+08:00",
+  "observed_at": "2027-01-01T05:27:15+08:00",
   "mode": "playing",
-  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-02 T3 起点（ch25_r3_003_t3.sav，0 阵亡）：Hector 7、Kent 26@(3,21)、Nils 14 活（纯水）、Eli 21@(6,23)；27 敌；r3 T3 三版（t186/t187/t188）均 GAME OVER（T3 起 E14 (10,15) 19 + E19 (11,19) 22 杀 26HP Hector；Kent 被 E7+E9 双打）→ T3 无安全格",
+  "status_label": "第25章 黑暗的白花（Kenneth 版）——r3 T3 起点（ch25_r3_003_t3.sav，0 阵亡）为恢复点；T3 四版全灭（E14 19 + E19 22 杀 Hector；E7+E9 杀 Kent）；E14 对 Hector 5/5 命中；fallback r2 004_t4b（1 阵亡 Kent）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch25_r2_002_t2.sav",
   "chapter_id": "ch25",
@@ -299,9 +299,9 @@
     ]
   ],
   "next_actions_zh": [
-    "r3 T3 三版 GAME OVER（t186/t187/t188）。下轮：① **回 r3 T2（ch25_r3_002_t2.sav，0 阵亡）改路线**：用 anchor=2（Lyn 30/30 唯一 HP）或贴位核对：Pent Physic 治 Kent 13→26；**Kent (3,21)→(5,21)**（距 E7 (2,20)=3、E9 (3,19)=4 → 安全）；Nils 原地 Item→Pure water；Eli 已在 (6,23)；Hector 留 (6,19) → do_end：观察 E19/E14 打谁（期望 E19→Nils（纯水 11 伤→3）/E14→Hector（19→7））；若 E19→Hector 22 → E14 补刀 → GAME OVER（再换变体）。",
-    "② T3（从 r3 T3）：试 RNG 变体（不同行动顺序/走位）争取 E14 或 E19 miss；或试 Hector 留 (6,19) 不治满/治满等；Hector 无法靠走位脱 E14+E19。",
-    "③ 或放弃 r3、回 r2 的 ch25_r2_004_t4b.sav（1 阵亡 Kent，Hector 26 满，Lyn 14/30）继续 T4（Lyn→(5,21)、Wil→(3,22)、Hector 留 (6,19) → 看 E14/E19 是否 miss）。每场 ≤1 阵亡。"
+    "r3 T3 四版全灭（t186–t189）：E14 19 + E19 22 必杀 26HP Hector（E14 对 Hector 5/5 命中）；E7 13 + E9 16 = 29 > 26 必杀 Kent。",
+    "下一步（选一）：① 在 r3 T3（003_t3）试 RNG 变体：改行动顺序/走位/让不同人待命（甚至只让 Pent 治疗 + 其余全待命）→ 看 E14 是否 miss 或 E19 改打纯水 Nils（Nils 14→3）；② 试 r2 的 ch25_r2_004_t4b.sav（1 阵亡 Kent、Hector 26 满、Lyn 14/30、Nils 14）：T4（雪最后回合）：Physic 治 Lyn 30；Lyn→(5,21)；Wil→(3,22)；Hector 留 (6,19) → 看 E14 是否 miss（若 miss → E19 打 Hector 26→4 或打 Nils）→ 撑过 T4 → **T5 雪停** → 正常移动总攻；③ 或「让 Nils 当 E19 靶」（Nils 降到 ≤6 HP 或让其被杀=1 阵亡）保 Hector。",
+    "若撑到 T5 雪停：正常移动 5-7 格：先杀 E19（Bolting 剩 2-3 发）/E14（Purge 剩 2-3 发）/E9/E23/E24；Kenneth 用物理；T9 前定 Karel/Harken；分一队进建筑拿宝箱。每场 ≤1 阵亡。"
   ],
   "uncertainties": [
     "Ch.25 标题 Battle Before Dawn 待确认；Bolting 确切伤害（Nils 14 一发死 → 伤害≥14）；Pure water/Ninis's Grace 效果；敌方 AI（哪些主动）。"
@@ -323,7 +323,8 @@
     "ch25_r3_t2": "saves/states/ch25_r3_002_t2.sav",
     "ch25_fallback_t4b": "saves/states/ch25_r2_004_t4b.sav",
     "ch25_r3_t3": "saves/states/ch25_r3_003_t3.sav",
-    "ch25_r3_t3v4_preEP": "saves/states/ch25_r3_003_t3v4preEP.sav"
+    "ch25_r3_t3v4_preEP": "saves/states/ch25_r3_003_t3v4preEP.sav",
+    "ch25_r3_t3v5_preEP": "saves/states/ch25_r3_003_t3v5preEP.sav"
   },
   "notes": [
     "第20章已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37）；存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Nils、Kent（Merlinus HP0 后撤退/存活，非永久损失）。",
@@ -373,7 +374,8 @@
     "Round 101：T3（t179，从 T3j）：Physic 治 Hector→26；Eli→(4,23)；Hector 留 (6,19) → EP 仅 Lyn 30→14（E9→(4,19)）→ T4b（004_t4b，28 敌，1 阵亡 Kent；Hector 26 满、Nils 活）。T4b 实测雪仍下（第4回合）→ 预计 T5 雪停。T4 v2（t182）：治 Lyn→30；Lyn→(6,22)/Wil→(6,20) 不可达 → E14 19 + E19 (14,19)→(10,19) 22 杀 Hector → GAME OVER（005_t5b 作废）；Eli 21→6。详见 R1373。",
     "Round 102：用户问「攻击范围超大的法师」→ 查攻略：= Bolting E19（(15,20) 右下门前，3-10，4 发）+ Purge Bishop E14（3-10，4 发）；攻略要点：雪停后总攻、分两队拿宝箱（T8-9 盗贼）、Kenneth 魔防高用物理打、T9 前杀 ≥2 魔法高位→Karel 否则 Harken。用户指示重打：ch25-restart-01 → abandoned；新开 ch25-restart-02（ch25_r3_*），r3 T1：Eli→(6,23)、Nils→(8,23)、Kent 未动（L.select(4) 误配 Hector）→ r3 T2（25 敌、0 阵亡、Kent 13）。详见 R1374。",
     "Round 103：r3 T2（t185）→ r3 T3（0 阵亡！Hector 7、Kent 26 活、Nils 14 纯水活、Eli 21@(6,23)；27 敌 E7 (2,20)、E9 (3,19)、E14 (11,15)、E19 (15,20)…）。r3 T3 两版（t186/t187）GAME OVER：E14 (11,15)→(10,13) 19 → Hector 7；E19 (15,20)→(11,19) 22 补刀；Kent 0。教训：OCR Wait. 漏判（Lyn 没移成）、同 HP 误配（L.select）。下轮 T3 v4：Lyn→(5,21)、Hector→(5,20)（仅 E19 打→4 活）。详见 R1375。",
-    "Round 104：r3 T3 v4（t188）：Wait 修好 → Lyn→(5,21) ✓；Physic 治 Hector 26；Hector→(5,20) ✓ → EP：E14 (11,15)→(10,15) 打 (5,20) 10 格 19 + E19 (15,20)→(11,19) 22 → 杀 Hector；Kent 26 被 E7 (1,21) 13 + E9 (3,20) 16 双打杀 → GAME OVER（r3_004_t4b 作废）。★T3 无安全格（E14/E19 覆盖 Hector 全部可达格；安全区左下角雪中到不了）。详见 R1376。"
+    "Round 104：r3 T3 v4（t188）：Wait 修好 → Lyn→(5,21) ✓；Physic 治 Hector 26；Hector→(5,20) ✓ → EP：E14 (11,15)→(10,15) 打 (5,20) 10 格 19 + E19 (15,20)→(11,19) 22 → 杀 Hector；Kent 26 被 E7 (1,21) 13 + E9 (3,20) 16 双打杀 → GAME OVER（r3_004_t4b 作废）。★T3 无安全格（E14/E19 覆盖 Hector 全部可达格；安全区左下角雪中到不了）。详见 R1376。",
+    "Round 105：r3 T3 v5（t189）：Physic 治 Hector 26；Eli→(4,23)；Kent→(2,21) → EP：E14 (11,15)→(10,13) 19 + E19 (15,20)→(14,19) 22 杀 Hector；Kent (2,21) 被 E7 (1,20) 13 + E9 (3,20) 16 双打杀 → GAME OVER（r3_004_t4c 作废）。r3 T3 四版全灭；E14 对 Hector 5/5 命中（~85%+）。详见 R1377。"
   ],
   "recovery_point_sha256": "6a1534adb312b02058cfe4f38f63fca4192f7140f3ce66ff30a6859ffb6b543d",
   "enemy_scanned_count": 27,
@@ -628,7 +630,10 @@
     "【Ch25 ★T3 v3 观察到】E14 在 T3 会从 (11,15) 移到 (10,13)（仍打 10 格到 (6,19)）；E19 从 (15,20) 移到 (11,19)（打 5 格到 (6,19)）。→ 想躲 E14，需距 (10,13)/(10,15)/(11,15) ≥11；(5,20) 距 (10,13)=5+7=12 ✓、(10,15)=11 ✓、(11,15)=11 ✓ 均脱；距 E19 (15,20)=10 → 仅 E19 的 22 伤（26→4 活）。",
     "【Ch25 ★T3 无安全格】T3 起 E14 会到 (10,15)（或 (10,13)）、E19 会到 (11,19)。Hector 从 (6,19) 雪中 2 步可达：(4,19)、(5,19)、(5,20)、(6,20)、(6,21)、(7,18)、(7,19)、(8,19) 等，全部在 (10,15) 或 (11,19) 的射程 10 内：典型 (5,20) 距 (10,15)=10（19 伤，注意 (11,15)→(5,20)=11 但 E14 会移到 (10,15)！）、距 (11,19)=7（22 伤）→ 26 HP 被 19+22 必杀。**能躲开 E14(10,15) 且 E19(11,19) 的只有左下角 (3,21)/(3,22)/(2,21)/(2,22)/(1,21) 等距 ≥11 的格（(3,22)：距 (10,15)=15、距 (11,19)=11 ✓），但 Hector 雪中 2 步到不了。**",
     "【Ch25 ★Kent 26 也会被双打杀】T3：Kent 26@(3,21)：E7 (2,20)→(1,21) 13 + E9 (3,19)→(3,20) 16 = 29 > 26 → 死（t188）。要保 Kent：把 Kent 移到 (5,21)（距 E7 (2,20)=3、距 E9 (3,19)=4 → 都打不到）——需在 T2 移成（r3 T2 时 sel_pos anchor 误配没移成；下次用 anchor=2 Lyn 30/30 或手动 pos 校验）。",
-    "【Ch25 ★r3 T2 关键复盘】r3 T2 的 Kent 移动因 anchor L.select(1) 误配 Merlinus 失败——若当时用正确 anchor：Kent→(5,21) + Physic→Kent 26 + Nils 纯水 + Eli (6,23) + Hector 留 (6,19) → EP 大概率：E14 打 Hector 19（→7）、E19 打 Nils（纯水 11→3）或打 Hector(→4)，→ T3：Kent 26@(5,21)（安全）……"
+    "【Ch25 ★r3 T2 关键复盘】r3 T2 的 Kent 移动因 anchor L.select(1) 误配 Merlinus 失败——若当时用正确 anchor：Kent→(5,21) + Physic→Kent 26 + Nils 纯水 + Eli (6,23) + Hector 留 (6,19) → EP 大概率：E14 打 Hector 19（→7）、E19 打 Nils（纯水 11→3）或打 Hector(→4)，→ T3：Kent 26@(5,21)（安全）……",
+    "【Ch25 ★T3 四版全灭 & 命中率】r3 T3（0 阵亡）四版：t186（Physic→Hector 26；Eli→(4,23)）、t187（只治）、t188（Lyn→(5,21)；Hector→(5,20)）、t189（Eli→(4,23)；Kent→(2,21)）→ 全部 GAME OVER：E14 (11,15)→(10,13) 或 (10,15) 打 Hector 19；E19 (15,20)→(11,19) 或 (14,19) 打 22 杀；Kent 26 被 E7 13 + E9 16 双打杀（无论 (3,21)/(2,21)）。**E14 对 Hector 命中：T2 1/1 + T3 4/4 = 5/5（~85%+）** → 靠 E14 miss 过 T3 不现实；Kent 双打 29>26 也必死。",
+    "【Ch25 ★下一步选择】① RNG 变体重试（改行动顺序/走位/待命）争取 E14 miss 或 E19 改打 Nils（纯水 3）；② 试 r2 的 ch25_r2_004_t4b.sav（1 阵亡 Kent、Hector 26、Lyn 14/30、Nils 14）：T4 雪最后回合（预计）→ 若 E14 miss 则 Hector 26-22=4 活 → 撑过 T4 → **T5 雪停** → 正常移动总攻（先杀 E19 (14-15,19-20) 22HP / E14 27HP / E9 / E23）；③ 「Nils 当 E19 靶」：若 Nils 在 E19 出手前 ≤6 HP（可被击杀且最低），E19 杀 Nils（1 阵亡，允许）→ Hector 7 可活。",
+    "【Ch25 ★T5 雪停后总攻要点】正常移动 5-7 格：Hawkeye (Killer axe)、Isadora (Silver sword)、Lyn、Kent、Wil (Steel bow)、Louise (Silver bow) 先冲 E19/E14/E9/E23；Kenneth（Bishop 41HP Aura 不移动）用物理打（魔防高）；T9 前定 Karel（杀 ≥2 魔法高位）/Harken（否则）；分一队进建筑拿宝箱（T8-9 盗贼）。"
   ],
   "chapter": 25
 }
