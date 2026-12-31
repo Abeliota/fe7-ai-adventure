@@ -1,12 +1,12 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-31T11:18:48+08:00",
-  "current_recovery": "saves/states/ch20_r2_032_t19probe.sav",
+  "generated_at": "2026-12-31T11:26:50+08:00",
+  "current_recovery": "saves/states/ch20_r2_026_t18armed.sav",
   "summary": {
     "total_files": 2653,
     "total_bytes": 374020578,
-    "tracked_files": 2652,
-    "tracked_bytes": 373871939,
+    "tracked_files": 2653,
+    "tracked_bytes": 374020578,
     "unique_sha256": 2639,
     "duplicate_groups": 13,
     "duplicate_wasted_bytes": 1435290,
@@ -30118,8 +30118,8 @@
       "chapter_id": "ch20",
       "turn": 18,
       "timeline_id": "ch20-restart-02",
-      "purpose": "checkpoint",
-      "status": "historical",
+      "purpose": "current_recovery",
+      "status": "current",
       "tracked": true,
       "observed_mtime": "2026-12-31T10:01:24.428662+08:00"
     },
@@ -30202,9 +30202,9 @@
       "chapter_id": "ch20",
       "turn": 19,
       "timeline_id": "ch20-restart-02",
-      "purpose": "current_recovery",
-      "status": "current",
-      "tracked": false,
+      "purpose": "checkpoint",
+      "status": "historical",
+      "tracked": true,
       "observed_mtime": "2026-12-31T11:17:26.522932+08:00"
     },
     {

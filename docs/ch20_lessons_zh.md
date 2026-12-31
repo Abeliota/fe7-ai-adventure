@@ -696,3 +696,18 @@
 - **T19 形势**：**Boss 42@(22,10) 距 Lyn (20,7) 5 格 → 在 Boss reach7 内 → T19 必须先把 Lyn 撤远**（如 →(16,7)/(17,7)/(16,8)：距 Boss ≥8）。Boss 距 Hector (22,8)=2（弓 13，不致死）、距 Oswin (22,7)=3（弓 9）。
   - 可选：① Oswin→(21,9)（距 Boss 2 格）Javelin 打 Boss（12 → 30；Boss 弓 9 → Oswin 8）；Hector 伺机；② 若 Oswin 继续挨打会死（8HP<9）——可用 Oswin 当一次牺牲（1 阵亡允许）换 12 伤，之后 Boss 30 仍难（Hector 5/次、Lyn 10 仅≤5HP 安全）；③ 也可以先退开再让 Boss 追（Boss 会追向 Hector/Oswin），躲避 E6/E14。
 - 重要：**Boss 会主动追向它 7 格内的目标**；**E6/E14 目前确实不动**；只要 Lyn 不在 Boss 7 格内、Boss 就会优先找 Oswin/Hector。
+
+
+## R1351 第20章重打（Round 82/256）：T18-P1 也失败（Hector 被 Boss+E14 连击杀）；032 实为 GAME OVER 线 → current 回退 **026_t18armed（T18）**
+- **032 的真相**：载入 032 后画面是 dialogue，推进 A 后依次出现 **Hector 死亡遗言**："No! Not her... No! Not here! Not now. Forgive me, Eliwood. Tell my brother..." → **GAME OVER**。内存：Hector 0/26 flag 0x5。所以 T18-P1 的 EP 里 **Hector 还是死了**（Boss 银斧 19 + E14 弓 7 连击 = 26 → 0）；上一轮报告读到 26/26 是**战斗动画开始前的旧内存**（monitor "timeout" 时游戏还停在动画/对话中）。
+- **教训（关键）**：`monitor` 返回 map 且 flags 看起来正常时，也可能是在 **EP 战斗动画前的瞬间**/死亡对话前；**保存前必须确认「真的进入下一玩家回合」**（例如：所有敌人已行动完/数据库位置改变；或用「连续两帧 map+HUD 且无对话」且**读到的 HP 与预期一致**；最好是 **End Turn 前存档**（EP 前存点））。本轮多次把「死亡线」当成 T19 存下来（028、031、032 都是）。
+- **T18+ Boss 战至今全部失败**：
+  - 026→027→029→030（T18 旧 → T19-v2 → T20-a → T21）：T21 死局（Boss 32 贴 5HP Hector）。
+  - 026→T19-v3：Hector 被 E14+Boss 连击死（031）。
+  - 026→T18-P1（Oswin→(22,7)、Hector→(22,8)、Lyn 留 (20,7)、Kent→(12,8)）→ Boss 南下 (22,10)（E6/E14 不动）→ EP 中 **Hector 26 被 Boss（斧 19/弓 13）+E14（7）连击死**（032）。→ **Hector 只要在 Boss+E14 能同时打到的位置、且血线被削到可杀，就会在 EP 被连击死**；而 Hector 只有 26HP、吃一斧 19 就 7、吃一弓 13 就 13。
+- **官方 current 回退到 `saves/states/ch20_r2_026_t18armed.sav`（T18 起点，0 阵亡）**：Eli 7 被 Sain 2 背@(5,13)；Hector 26@(20,8) 背 Wil；Lyn 13@(20,7)（Iron sword）；Oswin 17(毒)@(20,9)；Kent 8@(8,9)；Merlinus 21@(2,7)；Nils 6@(0,7)；金币 9140G；敌 5：Boss 42@(24,13)（未触发）、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)。
+- **下一步建议（必须换思路）**：
+  1. **先治疗/强化**：Nils 有 **Elixir×3**（回满血）——但 Nils 在 (0,7) 似乎动不了（需验证是否被卡/或可走）；若能把 Nils 弄到前线给 Oswin/Hector 回满，Boss 战会容易得多（Oswin 39HP 可吃 2 斧/4 弓、Hector 26）。**下轮先测 Nils 能否移动**（(1,7)/(0,8)/(1,8)/(0,6)...）与 Merlinus 的关系。
+  2. **回更早（T7/T8）利用商店**：给 Hector 买 **Hand axe（300G，射程 1-2，可在 Boss 2 格外打，避免被斧反 19 伤 → 只吃钢弓 13）**；给 Sain 买 **Iron lance/Javelin**（Sain 目前空手，2HP 但可做远程 Javelin 输出/诱饵）；给其他人买备用武器/Elixir 类（商店有卖？）。
+  3. 或 **接受 1 阵亡**：让 Oswin 或 Kent 牺牲换伤害/时间，但要保证 Lord 三人 + 之后战线够用。
+  4. 每次 End Turn 前先 `fe7ctl save`（EP 前存点），并只按固定次数 A 过场，避免把死亡线误存为下一回合。
