@@ -997,3 +997,18 @@
   - **T9 起点（`011_t9.sav`，Survive Turn 9/11，敌 14）**：Eli 21/21@(9,11)、**Hector 6/26@(11,10)⚠**、Lyn 30@(7,10)、Oswin 39@(10,16)、Kent 14/26@(9,17)、Wil 16/29@(11,17)、Nils 14@(12,17)、**Isadora Lv7 33/33@(12,18)**、**Hawkeye Lv6 51/51@(13,18)**、Merlinus 25@(12,16)、Louise 28@(12,12)、Pent 33@(12,10)。
   - 敌 14：E0 60@(2,2)、E2 28@(3,1)、E3 28@(1,1)、**E4 28@(11,9)、E5 28@(10,10)、E7 28@(11,11)**（3 骑兵已贴住 Hector：E4 (11,9)/E7 (11,11) 相邻，E5 (10,10) 也在侧）、**E6 28@(2,24)**（新从左下出现）、E8 27@(12,3)、E11 28@(12,5)、E12 22@(1,6)、E13 29@(13,6)、E14 27@(13,4)、E15 25@(17,22)、E17 22@(18,23)。
   - **下轮计划（T9 危机）**：Hector 6HP 被 E4/E5/E7（各 28HP、Sil/Iron lance）围住；需保护/击杀。方案：① 用 Lyn（Iron sword 15×2）、Pent（Elfire 2 格）、Eli（Rapier 对骑兵特效？）、Louise（Silver bow）尝试击杀 2-3 个骑兵；② 或回载 `010_t8.sav` 重打 T8：提前调整站位（如让 Hector 后撤/让 Hawkeye/Isadora 上前接应；或 T8 先杀/打残冲上来的骑兵）避免 T9 被围。目标撑到 Turn 11；Eli/Hector 死=GAME OVER；每场 ≤1 永久阵亡（目前 0）。
+
+
+## R1365 第24章 T9 首版尝试（Round 94/256）：**GAME OVER —— Lyn 15/30 被 E5 打死**；记录骑兵 FC 数据（Rapier 仅 2 伤！）
+- **T9 首版（从 `011_t9.sav` 起，作废：`012_t10.sav` = “FIRE EMBLEM Press START”）**：
+  - **Pent 原地 Physic 治 Hector：6→26/26 满** ✓（Physic 11→10；目标光标 Down 1 次到 Hector）。
+  - **Lyn (7,10)→(9,10) 打 E5（28HP@(10,10)，Iron lance 骑兵）**：FC 面板：Lyn 伤 12、被 E5 打 15（**单发，无追击**）；结果 **E5 28→16、Lyn 30→15**（E5 命中 15）。
+  - **Eli (9,11)→(10,9) 用 Rapier 打 E4（28HP@(11,9)）**：FC：Eli 伤 **2**（Rapier 对这类骑兵**无特效/极低**）、被反 14 → **E4 28→26、Eli 21→7**（亏）。
+  - **Louise (12,12)→(13,11) Silver bow 打 E7（28HP@(11,11)）**：**伤害 14×2=28、命中 100 → 击杀 E7** ✓（Louise 28 无伤）。→ 对 28HP 骑兵：Louise Silver bow 正好 28 伤可稳杀（2 击全中）。
+  - 其余待命；Nils 最后（do_end）→ EP：**Lyn 15HP@(9,10) 被 E5（16HP@(10,10)）15 伤击杀 → Lyn 阵亡（0/30）→ GAME OVER**（“FIRE EMBLEM Press START”）。同 EP：E4 26@(9,9) 移动（未杀 7HP Eli）；E6→(1,23)。→ T10 作废（`012_t10.sav`）。
+- **★骑兵（cls28 28HP Iron/Steel lance）实测数据**：Lyn Iron sword 对其仅 12 伤/单发（E5 打 Lyn 15 单发）；Eli Rapier 仅 2 伤（无效）；Louise Silver bow 14×2=28（可杀）；Hawkeye 对其约 20 伤/单发（T4b 打 E18 得 20/97%/crit52 → 28HP 需两击或暴击）；Pent Elfire 未测（预计 14-18×?）。**Lyn 15HP 时不能再被 15 伤骑兵摸到；Eli 7HP 更不可被 14 伤骑兵摸到。**
+- **教训**：
+  1. T9 首版让 Lyn 站 (9,10)（15HP）打 E5 后仍暴露在 E5 旁 → E5 直接反杀 Lyn；**Lyn 是“领主”之一，Lyn 阵亡同样 = GAME OVER**（与 Eli/Hector 相同！）。
+  2. T9 必须优先**保命**：把 Lyn 撤离骑兵 15 伤范围、Eli 撤离 14 伤范围；用 Pent Physic 把 Hector 治满（26）后，Hector 可抗 1-2 下（26-20=6 仍活；3 下危险）。
+  3. 或**回载 `010_t8.sav` 重打 T8**：T8 时我方全员状态更好（Eli 21、Lyn 30、Hector 12→可治 26、Louise 28、Pent 33），可把 Hector 退到 (12,12)/Louise 退 (13,12)，只让 1 个骑兵在 T8 EP 摸到 Hector（26→~15），T9 再处理；避免 T9 被 3 骑兵 + 后援围杀。
+  4. 下轮：回载 `010_t8.sav` 重打 T8（推荐）或 `011_t9.sav` 重打 T9：Pent 治 Hector→26；Louise 杀 E7（Silver bow 14×2 稳杀）；Lyn/Eli 撤离；再撑 T9/T10 EP → Turn 11 通关。

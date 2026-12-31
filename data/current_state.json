@@ -4,7 +4,7 @@
   "updated_at": "2026-12-31T22:21:28+08:00",
   "observed_at": "2026-12-31T22:21:28+08:00",
   "mode": "playing",
-  "status_label": "第24章 T9 起点（Survive Turn 9/11）：T3 首版 GAME OVER 已回载 T2 重打；一路稳守+Physic 到 T9；⚠Hector 26→6/26（T8 EP 被 2 骑兵合击），E4 28@(11,9)、E5 28@(10,10)、E7 28@(11,11) 贴住；E6 28@(2,24) 新出现；敌 14",
+  "status_label": "第24章 T9 起点（Survive Turn 9/11）——T9 首版 GAME OVER（Lyn 15HP 被 E5 反杀；Lyn/Eli/Hector 皆领主）；已决定回载：推荐 ch24_r2_010_t8.sav 重打 T8（或 011_t9.sav 重打 T9）；敌 14（E4 28@(11,9)、E5 28@(10,10)、E7 28@(11,11) 围住 Hector 6/26；E6 28@(2,24) 新出现）",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch24_r2_011_t9.sav",
   "chapter_id": "ch24",
@@ -13,7 +13,7 @@
   "turn": 9,
   "phase": "player_phase_start",
   "objective_zh": "Survive（存活 11 回合）",
-  "progress_zh": "Ch.24：T1 待命→T2 原版（Eli 7、Hec 12、Wil 16）→T3 首版 GAME OVER（Eli 7HP 不可选被 E22 杀）→回载 T2 重打（Hawkeye 杀 E20、Isadora 杀 E16、Lyn→(7,10) 杀 E21 → Eli 21 满血）→T3b（杀 E22/E4/E11/E7/E19；Eli→(9,11)）→T4b（杀 E18/E10；Physic 治 Hawkeye）→T5（杀 E5/E13；Physic 治 Nils）→T6 待命→T7（杀 E8，Isadora 升 Lv7；顶部新 4 骑兵）→T8（Physic 治 Hector 12→26；EP Hector 26→6 被围）→T9（敌 14，Turn 9/11）。",
+  "progress_zh": "Ch.24：T1 待命→T2 原版→T3 首版 GAME OVER（Eli）→回载 T2 重打→T3b（杀 E22/E4/E11/E7/E19；Eli→(9,11)）→T4b（杀 E18/E10；Physic 治 Hawkeye）→T5（杀 E5/E13；治 Nils）→T6 待命→T7（杀 E8；Isadora Lv7；顶部 4 骑兵）→T8（Physic 治 Hector 12→26；EP Hector 26→6 被围）→T9 首版：Physic 治 Hector→26；Lyn 打 E5→16（Lyn→15）；Eli Rapier 打 E4 仅 2 伤（Eli→7）；Louise 杀 E7；EP E5 反杀 Lyn → GAME OVER（012_t10 作废）→ 回载 010_t8（推荐）重打 T8。",
   "recovery_point": "saves/states/ch24_r2_011_t9.sav",
   "recovery_point_description": "第24章 T9 起点（ch24_r2_011_t9.sav，HUD「Survive | Turn 9/11」）。我方：Eliwood Lv4 21/21@(9,11)、Hector Lv8 6/26@(11,10)⚠、Lyn Lv20 30/30@(7,10)、Oswin Lv20 39/39@(10,16)、Kent Lv10 14/26@(9,17)、Wil Lv11 16/29@(11,17)、Nils Lv1 14/14@(12,17)、Isadora Lv7 33/33@(12,18)（Short spear 6、Silver sword 6）、Hawkeye Lv6 51/51@(13,18)（Killer axe 9）、Merlinus Lv12 25/25@(12,16)、Louise Lv4 28/28@(12,12)（Silver bow 19、White gem）、Pent Lv6 33/33@(12,10)（Elfire 27、Physic 11）。敌 14：E0 60@(2,2)、E2 28@(3,1)、E3 28@(1,1)、E4 28@(11,9)、E5 28@(10,10)、E6 28@(2,24)、E7 28@(11,11)、E8 27@(12,3)、E11 28@(12,5)、E12 22@(1,6)、E13 29@(13,6)、E14 27@(13,4)、E15 25@(17,22)、E17 22@(18,23)。",
   "previous_stable_checkpoint": "saves/states/ch24_r2_010_t8.sav",
@@ -234,9 +234,10 @@
     ]
   ],
   "next_actions_zh": [
-    "当前恢复点 = saves/states/ch24_r2_011_t9.sav（Ch.24 T9 起点，Survive Turn 9/11，敌 14；Hector 6/26 被 E4/E5/E7 三骑兵围住）。",
-    "T9 方案：先探测 FC：Lyn→(10,9)/(12,9)? 打 E4/E5；Pent 原地 Elfire（E4/E5/E7 均距 2）；Eli Rapier 对骑兵；Louise Silver bow；优先击杀 E4 + E7（贴 Hector 的）并尽量杀 E5；若无法全杀 → 回载 ch24_r2_010_t8.sav 重打 T8：Hector 26/26 时改站位（如退 (12,12)/(11,12) 并让 Hawkeye/Isadora 前压接应，或 T8 先打残 1-2 个冲上的骑兵）。",
-    "再撑 T9/T10 EP → Turn 11 即通关（Survive 11 回合；HUD Turn 9/11）。Eli/Hector 死=GAME OVER；每场 ≤1 永久阵亡（目前 0）。"
+    "当前保留恢复点 = saves/states/ch24_r2_011_t9.sav（T9 起点，敌 14）；T10 为 GAME OVER 已作废。",
+    "推荐：回载 saves/states/ch24_r2_010_t8.sav 重打 T8：Pent Physic 治 Hector（12→26）；Hector→(12,12)；Louise→(13,12)；其余待命；→ EP 力争只让 1 骑兵摸 Hector（26→~15）→ T9 再 Physic 治 + Louise 杀 E7 + Lyn/Eli 撤离。",
+    "或回载 011_t9.sav 重打 T9：Pent Physic 治 Hector→26；Louise→(13,11) 杀 E7（14×2=28 稳杀）；Lyn 不站 (9,10) 暴露（先撤离，如 Lyn→(8,12)?），Eli 撤回/撤离（Rapier 对骑兵仅 2 伤，别用）；寄望 Hector 26 抗住 E4/E5 等 1-2 下（26-20=6 仍活）。",
+    "★Lyn/Eli/Hector 任一阵亡 = GAME OVER；每场 ≤1 永久阵亡（Ch.24 目前 0）；再撑 T9/T10 EP → Turn 11 通关。"
   ],
   "uncertainties": [
     "Ch.24 通关条件：Survive —— HUD Turn1/11；是否需撑到 Turn 11 结束（或更早/更晚）待实测。",
@@ -295,7 +296,8 @@
     "Round 90 (续)：Ch.24 T1 全员待命 End → T2（004_t2）：EP 无人被攻击、全员满血；敌 23→18（5 敌消失），多敌逼近（E16@(8,16)、E19@(7,17)、E20@(7,19) 等）。",
     "Round 91：Ch.24 T2→T3（005_t3）：Hawkeye 杀 E20、Isadora Short spear 杀 E16；EP Eli 7/21、Hector 12/26、Wil 16/29 重伤；敌 19 合围（E19@(11,16)、E7@(12,18)、E18@(14,17)、E21@(8,10) 等）；Kent/P22 因选人失败空过 T2。详见 R1362。",
     "Round 92：T3 侦察——Louise & Pent 确认加入；Eli T3 不可选（flag 0x2，7/21）；FC 锁定：Lyn 必杀 E21、Louise 必杀 E4、Hawkeye 72% 打 E7、Isadora 打 E19。未行动，保留 005_t3。详见 R1363。",
-    "Round 93：Ch.24 T3 首版 GAME OVER → 回载 T2 重打（Lyn 先杀 E21）→ T3b→T4b→T5→T6→T7→T8→T9（011_t9，Turn 9/11，敌 14）。Pent（Elfire+Physic 杖）与 Louise（Silver bow）大活跃；Isadora 升 Lv7、Hawkeye 升 Lv6。T9：Hector 6/26 被 E4/E5/E7 三骑兵围住。详见 R1364。"
+    "Round 93：Ch.24 T3 首版 GAME OVER → 回载 T2 重打（Lyn 先杀 E21）→ T3b→T4b→T5→T6→T7→T8→T9（011_t9，Turn 9/11，敌 14）。Pent（Elfire+Physic 杖）与 Louise（Silver bow）大活跃；Isadora 升 Lv7、Hawkeye 升 Lv6。T9：Hector 6/26 被 E4/E5/E7 三骑兵围住。详见 R1364。",
+    "Round 94：T9 首版 GAME OVER——Physic 治 Hector→26；Lyn 打 E5（→16，Lyn 15/30）；Eli Rapier 打 E4 仅 2 伤（Eli 7/21）；Louise 杀 E7（14×2=28 100%）；EP E5 反杀 15HP Lyn → 阵亡 → GAME OVER（012_t10 作废）。★Lyn 也是领主（阵亡=GAME OVER）。下轮回载 010_t8 重打 T8（或 011_t9）。详见 R1365。"
   ],
   "recovery_point_sha256": "7b3d6893276b9d0f6f339c018179c8981f74a912f1b16cf38185e5ba962d994a",
   "enemy_scanned_count": 14,
@@ -492,7 +494,9 @@
     "【Ch24 Pent 的杖】Pent slot23：Elfire（0x39×30，30 发）＋ **Physic（0x4d×15，10 格远程治疗）**；Staff 菜单 → Physic → 目标选择光标（Down 可切换目标，T8 用 Down 1 次选中 Hector）→ 治疗量约 16+。T4b/T5/T7/T8 共 4 次治疗：Hawkeye 46→51、Nils 7→14、Isadora 32→33、Hector 12→26（满）。",
     "【Ch24 Louise 的 Silver bow】Louise（slot22）Silver bow 23×2/100%，可稳杀 E4(21HP)/E10(26HP) 等法师；E4/E11/E10 等 mage 的伤害对 Louise 极低（0-1×2）。",
     "【Ch24 骑兵波】T7 顶部新 4 敌（E4/E5/E7/E10，cls28 28HP Iron/Steel lance）实为 **mov 7 骑兵**（不是重甲）：T8 起迅速贴脸；T8 EP 2 骑兵合击 Hector -20（26→6）。T9 三骑兵（E4 28@(11,9)、E5 28@(10,10)、E7 28@(11,11)）围住 6HP Hector。",
-    "【Ch24 T9 应对】可击杀骑兵者：Lyn Iron sword 15×2（可杀 28HP，需两击）；Pent Elfire（2 格）；Eli Rapier（对骑兵特效，需测 FC）；Louise Silver bow（23×2）。或回载 010_t8 重打 T8 调整站位/先打残骑兵。"
+    "【Ch24 T9 应对】可击杀骑兵者：Lyn Iron sword 15×2（可杀 28HP，需两击）；Pent Elfire（2 格）；Eli Rapier（对骑兵特效，需测 FC）；Louise Silver bow（23×2）。或回载 010_t8 重打 T8 调整站位/先打残骑兵。",
+    "【Ch24 ★Lyn 阵亡=GAME OVER】T9 首版：Lyn 15/30 被 E5（Iron lance 骑兵 16HP）15 伤反杀 → GAME OVER（“FIRE EMBLEM Press START”）。Lyn 与 Eli/Hector 一样是领主，任一阵亡即 GAME OVER。",
+    "【Ch24 骑兵 FC】Lyn Iron sword 对 28HP 骑兵仅 12 伤（单发）；Eli Rapier 仅 2 伤（无特效，别用！）；Louise Silver bow 14×2=28、命中 100（正好稳杀 28HP 骑兵）；Hawkeye 约 20 伤/单发（97%、crit52）；骑兵打 Lyn 15、打 Eli 14（单发）。"
   ],
   "chapter": 24
 }
