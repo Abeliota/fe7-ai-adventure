@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
   "id": "state-ch25-restart-01-t2",
-  "updated_at": "2027-01-01T07:15:06+08:00",
-  "observed_at": "2027-01-01T07:15:06+08:00",
+  "updated_at": "2027-01-01T07:30:59+08:00",
+  "observed_at": "2027-01-01T07:30:59+08:00",
   "mode": "playing",
-  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T5 起点（ch25_r4_005_t5.sav，0 阵亡）：Eli 1/21@(2,23)⚠、Nils 4/14@(8,23)、Hector 26@(6,23)（安全）、Kent 26@(6,22)；31 敌（E7 28@(1,22)、E9 28@(2,21)、E5 29@(7,15)、E6 28@(8,16)、E8 29@(7,14)、E21 28@(9,22)、E22 30@(11,22)、E14 27@(10,15)、E19 22@(15,20)…）；T5 仍下雪（实测）→ T6 可能雪停",
+  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T5 起点（ch25_r4_005_t5.sav，0 阵亡）；T5 两版（t200/t201/t202）皆 GAME OVER（E7+E9 贴左下角 32>21 杀 Eli 或 E19 追；Kent 被 E5/E6 飞龙夹击）→ T5 无可达安全格",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch25_r2_002_t2.sav",
   "chapter_id": "ch25",
@@ -319,9 +319,11 @@
     ]
   ],
   "next_actions_zh": [
-    "T5 v3（回载 saves/states/ch25_r4_005_t5.sav，0 阵亡）：① Pent Physic 治 Eli 1→21 满；② Eli (2,23)→(1,23)（脱 E7/E9/E14/E19）；③ **Kent (6,22)→(7,21)**（2 步；避开 E7/E9 射程；仅 E5/E6 可能打 1 下）；④ **Nils 留 (8,23) 放生（Nils 阵亡 = 1 死亡，规则允许）**；⑤ do_end → T6：先测天气（Lyn→(4,17) 等）：若雪停 → 正常移动 5-7 格总攻！",
-    "雪停后总攻：先杀 E19（(12,19)-ish，22HP，Bolting 剩 2-3 发）/E14（(10,15)，27HP，Purge 剩 2-3 发）/E9（(2,24)）/E23/E24 / 飞龙 E5-E8/E21/E22；物理单位（Hawkeye Killer axe / Isadora Silver sword / Oswin / Kent / Lyn / Wil Steel bow / Louise Silver bow）打 Kenneth（(21,4) 41HP Aura 不移动）→ Eliwood 占 (21,4) Seize。",
-    "T9 前定 Karel（杀 ≥2 魔法高位：E9 Sage / E14 Bishop / Druid）/ Harken（否则，T10 用 Eliwood/Hector/Oswin/Isadora 说得）；分一队进建筑拿宝箱（T8-9 盗贼）。每场 ≤1 阵亡（若 T5 放弃 Nils 则用掉 1）。"
+    "r4 T5 两版全灭（t200/t201/t202）。恢复点 ch25_r4_005_t5.sav（0 阵亡，Eli 1/21@(2,23)⚠、Nils 4@(8,23)、Hector 26@(6,23)、Kent 26@(6,22)、31 敌：E7 28@(1,22)、E9 28@(2,21)、E5 29@(7,15)、E6 28@(8,16)、E8 29@(7,14)、E21 (9,22)、E22 (11,22)、E14 (10,15)、E19 (15,20)…）。",
+    "下一步（试 T4e 变体 / 回 T3c）：① 回 ch25_r4_004_t4e.sav（0 阵亡；Eli 21@(2,23)、Nils 5、Hector 26@(6,23)、Kent 26@(6,22)；E7 28@(1,20)、E9 28@(2,21)、E5 (7,12)…）：T4 改：Physic→Nils 14 之外，让 Eli→(1,23)?? hmm: E7 (1,20) → (1,22) 邻 (1,23) 16 + E9 (2,21)→(1,21) 16 → 32 死 hmm: 同；或 T4: 让 Wil (4,21) Steel bow 打 E9 (2,21)（距 2：14 伤）& Lyn→(4,19)?? hmm: 压制 E9；或让 E7/E9 的靶变成 Wil/Lyn（低 HP 诱饵）hmm。",
+    "② 关键：T5 时 E7 (1,22)+E9 (2,21) 必须被引开（如 T4 有人站 (2,22)/(1,23)/(2,23) 吸引）/或被杀（E9 28HP、E7 28HP）。T4: 我方 Wil (4,21) Steel bow 射 E9（2 格，14 伤）；Lyn (5,20) 可 →(4,21)?? Wil 占；Isadora (5,22) →(4,21)??；hmm: 需实测。",
+    "③ 备选：回 r4 T3c（003_t3c，0 阵亡全员满）：T3 改 Eli→(1,23)?? hmm: dist to E19 (15,20)=14+3=17 ✓ out；hmm: T3: Eli→(1,23)（2 步? (4,23)→(1,23)=3 tiles ✗; 需 (4,23)→(2,23) 2 步）… hmm: T3: Eli→(2,23) (t197) 已做；T4e 后 Eli 1 HP 是 E9 16+4；hmm。",
+    "④ 若 T6 雪停（wiki every fifth turn 正确）：T5 后 T6 起晴 → 正常移动总攻（杀 E19/E14/E9/E23/E24/飞龙 → 物理打 Kenneth → Seize）。每场 ≤1 阵亡。"
   ],
   "uncertainties": [
     "Ch.25 标题 Battle Before Dawn 待确认；Bolting 确切伤害（Nils 14 一发死 → 伤害≥14）；Pure water/Ninis's Grace 效果；敌方 AI（哪些主动）。"
@@ -352,7 +354,8 @@
     "ch25_r4_t4d": "saves/states/ch25_r4_004_t4d.sav",
     "ch25_r4_t3c": "saves/states/ch25_r4_003_t3c.sav",
     "ch25_r4_t4e": "saves/states/ch25_r4_004_t4e.sav",
-    "ch25_r4_t5": "saves/states/ch25_r4_005_t5.sav"
+    "ch25_r4_t5": "saves/states/ch25_r4_005_t5.sav",
+    "ch25_r4_t6c": "saves/states/ch25_r4_006_t6c.sav"
   },
   "notes": [
     "第20章已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37）；存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Nils、Kent（Merlinus HP0 后撤退/存活，非永久损失）。",
@@ -407,7 +410,8 @@
     "Round 106：新开 restart-03（r4 线，save_prefix ch25_r4_）。T1 零伤害（Eli→(6,23)、Hector→(6,21)、Kent→(5,21)、Nils→(8,23)）；T2：Eli→(4,23)、Hector→(6,23)（安全位：脱 E14/E19）、Nils 纯水 → EP：Kent 死（1；E19 22 + E7 13）、Nils→6（E14 8）、Hector 无伤 → r4 T3。T3 首试：治 Nils 14；待命 → E19 (13,19)→(10,19) 22 杀 Eli (4,23) → GAME OVER（r4_004_t4 作废）。★Hector (6,23) 安全位成立；瓶颈 = Eli 21 被 E19 22 追杀（有效半径 15）。详见 R1378。",
     "Round 107：r4 T2 复打（t194）：Kent 已 26@(5,21)（T1 移好）；Pent 选人失败（anchor 误选，无影响）、Kent→(2,21) 失败 → EP：Kent 又死（E19 22 + E7 13）；Nils 6；Hector 无伤 → r4 T3b 同 r4 T3。T3 分析：E19 对 killable {Nils 6, Eli 21} 取最低 HP → 留 Nils 6 需 Kent 活（1 阵亡）；治 Nils 14 → E19 杀 Eli（需 miss ~20%）。⇒ 需 T2 保 Kent + T3 留 Nils 6 当靶 → T4 需 miss → T5 雪停。详见 R1379。",
     "Round 108：r4 T3 v2（t195）：Physic 治 Nils 14；Wil→(3,22)（换 RNG）→ EP：E19 (13,19)→(10,19) 22 杀 Eli (4,23) 再次 → GAME OVER（r4_004_t4d 作废；30 敌）。E19 对 Eli 2/2 命中 → 靠 miss 不现实；唯一可行：Nils 6 当 E19 靶（E19 杀 Nils=1 阵亡）→ 需 T2 保 Kent 活（0 阵亡）。详见 R1380。",
-    "Round 109：r4 大突破——T2c（Kent→(6,22)）EP 零伤害 → T3c（0 阵亡全员满）→ T3：Eli→(2,23) 脱 E19 射程 → T4：Physic→Nils 14；EP Eli→1、Nils→4（0 阵亡）→ T5：Physic→Eli 21；Eli→(1,23)；Nils→(7,23) → EP：Eli 活；Kent & Nils 双亡（2 阵亡违规 → 回载 T5）。T5 实测仍雪 → T6 可能雪停。下轮 T5 v3：Kent→(7,21)、放弃 Nils（1 阵亡）→ T6 测天气总攻。详见 R1381。"
+    "Round 109：r4 大突破——T2c（Kent→(6,22)）EP 零伤害 → T3c（0 阵亡全员满）→ T3：Eli→(2,23) 脱 E19 射程 → T4：Physic→Nils 14；EP Eli→1、Nils→4（0 阵亡）→ T5：Physic→Eli 21；Eli→(1,23)；Nils→(7,23) → EP：Eli 活；Kent & Nils 双亡（2 阵亡违规 → 回载 T5）。T5 实测仍雪 → T6 可能雪停。下轮 T5 v3：Kent→(7,21)、放弃 Nils（1 阵亡）→ T6 测天气总攻。详见 R1381。",
+    "Round 110：r4 T5 v3（t202）：Physic→Eli 21；Eli→(1,23)；Kent→(7,21)；Nils 留 (8,23) → EP：Eli 0/21（E7 (2,24) 16 + E9 (0,24) 16 = 32 > 21）；Kent 0/27（E5 (8,21) 24 + E6 (6,21) 23）→ GAME OVER（r4_006_t6c 作废）。★T5 时 E7 (1,22)/E9 (2,21) 贴左下角：Eli 无可达安全格；Kent 被 E5/E6 飞龙夹击。→ T5 要过需 T4 引开/杀掉 E7/E9。详见 R1382。"
   ],
   "recovery_point_sha256": "e196ac22a8a6a3582ffb0fe018de5e2d3158beaea070f0c732cc47518d8bbc69",
   "enemy_scanned_count": 31,
@@ -681,7 +685,10 @@
     "【Ch25 ★★Eli 安全位 = 距 E19 ≥16】E19 有效半径 15（移 5 + 射程 10）。实测：T3c E19 (15,20) → (2,23) dist 16 脱 ✓；T4e E19 (14,19) → (2,23) dist 16 脱 ✓；T5 E19 (15,20) → (1,23) dist 17 脱 ✓。→ **Eli 在 (2,23)/(1,23) 可站住**（E9/E7 会打他 16+4，但 E19 追不到）。r4 连过 T3/T4/T5 三回合靠的就是 Eli 退到 (2,23)→(1,23)。",
     "【Ch25 ★★r4 突破路线】T2c：Eli→(4,23)；Hector→(6,23)；**Kent→(6,22)（安全位：E7/E9 距 6、E14/E19 距 11）**；Nils 纯水（+7 res）→ EP 零伤害！→ T3c（0 阵亡全员满）；T3：Eli→(2,23)（脱 E19）→ EP 仅 Nils 14→5；→ T4e；T4：Physic→Nils 14 → EP：Eli 21→1（E9 16+4）、Nils→4；0 阵亡 → T5；T5：Physic→Eli 21、Eli→(1,23) → EP：Eli 活；Kent & Nils 死（2 阵亡违规）。",
     "【Ch25 ★★T5 飞龙潮】E5/E6/E8/E21/E22（cls28 Wyvern Rider，Steel lance，mov 7，**不受雪影响**）在 T5 抵达：E5 (7,15)→(6,21) 打 Kent、E6→(8,21)、E8→(4,21)、E21→(8,23)、E22→(9,22)。Kent (6,22) 被 E5（(6,21) 邻，24-18 伤）+ E7（(4,22) 距 2，13）双打 → 死。→ 建议 Kent→(7,21)：E7 (1,22) 距 7、E9 (2,21) 距 5+ → 打不到；仅 E5/E6 可能打 1 下（26-18=8 活）。",
-    "【Ch25 ★天气】T5 仍下雪（t199 实测：Lyn→(4,17) ✗、Oswin→(5,18) ✗、Wil→(4,18) ✗、Eli→(2,20) ✗）→ 与 wod「1-4」不符；wiki「every fifth turn（到 T30）」→ 可能 T6-10 晴。T6 先测天气。"
+    "【Ch25 ★天气】T5 仍下雪（t199 实测：Lyn→(4,17) ✗、Oswin→(5,18) ✗、Wil→(4,18) ✗、Eli→(2,20) ✗）→ 与 wod「1-4」不符；wiki「every fifth turn（到 T30）」→ 可能 T6-10 晴。T6 先测天气。",
+    "【Ch25 ★T5 无可达安全格】T5 起 E7 在 (1,22)、E9 在 (2,21) 紧贴左下角（E7 从 (1,20)→(1,22)、E9 (2,21) 不动）。Eli 从 (2,23) 雪中 2 步可达：(1,23)/(2,23)/(3,23)/(2,22)/(3,22)/(4,23)：全部在 E7+E9 射程内（短枪/Elfire 各 16，合计 32 > 21）或在 E19 (15,20) 的 15 半径内（(3,23) dist 15、(4,23) dist 14 → E19 移 5 到 (11,21) 打 22）→ **Eli 21HP 在 T5 无可达安全格**（t202 实测 (1,23) 被 E7 (2,24) 16 + E9 (0,24) 16 杀）。",
+    "【Ch25 ★T5 飞龙夹击 Kent】E5 (7,15)/E6 (8,16)（wyvern mov 7）→ (8,21)/(6,21) 夹击 (7,21) 的 Kent：24+23 伤；Kent 26（或 27）死（t202）。→ Kent 无解（E7 (1,22) 距 7、E9 (2,21) 距 5+ 打不到，但 E5/E6 两飞龙够到）。",
+    "【Ch25 ★r4 线现状】T2c（Kent→(6,22) 时）→ T3c → T4e → T5 起点（005_t5）是 0 阵亡最远状态；T5 两版皆 GAME OVER（t200/t201: 2 阵亡；t202: Eli+Kent 死）。→ **要过 T5 必须在 T4 引开/杀掉 E7/E9（或 E5/E6）**，或让 Eli 在 T4 别停在 (2,23)（但 E19 半径内…）。"
   ],
   "chapter": 25
 }
