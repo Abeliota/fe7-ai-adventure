@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-ch20-redo-t18armed",
-  "updated_at": "2026-12-31T11:26:48+08:00",
-  "observed_at": "2026-12-31T11:26:48+08:00",
+  "id": "state-ch21-restart-02-prep",
+  "updated_at": "2026-12-31T13:48:41+08:00",
+  "observed_at": "2026-12-31T13:48:41+08:00",
   "mode": "playing",
-  "status_label": "第20章重打中（新规：每场最多战损1人）：T18 起点（回退点）——0 阵亡、9 人存活；敌 5：Boss 42@(24,13)（未触发）、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)；Lyn 13 持剑@(20,7)、Oswin 17(毒)@(20,9)、Hector 26@(20,8) 背 Wil",
+  "status_label": "第21章重打（ch21-restart-02）准备画面：第20章重打已通关（0 阵亡、9/9 存活）；Ch.21 8/8 人待部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils）",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch20_r2_026_t18armed.sav",
-  "chapter_id": "ch20",
-  "chapter_title_zh": "新的决心（暂译）",
+  "source": "mGBA live observation + saves/states/ch21_r2_014_prep.sav",
+  "chapter_id": "ch21",
+  "chapter_title_zh": "亲情的羁绊（暂译）",
   "story": "艾利乌德篇",
-  "turn": 18,
-  "phase": "player_phase_start",
-  "objective_zh": "Defeat Oleg（击败 Oleg）",
-  "progress_zh": "第20章重打（restart-02）：T13→T18 推进；此后 T18+ Boss 战多次尝试均失败——026→027→029→030（T21 死局）、026→T19-v3（Hector 被 E14+Boss 连击死，031）、026→T18-P1（Hector 再被连击死，032=GAME OVER 线）。**官方 current 回退到 T18 起点（026_t18armed）重新规划**。",
-  "recovery_point": "saves/states/ch20_r2_026_t18armed.sav",
-  "recovery_point_description": "第20章重打（restart-02）T18 起点（回退点）：0 阵亡、9 人存活。Eli 7/20@(5,13) 被 Sain(2/24) 背；Hector 26/26@(20,8) 背 Wil(4/28)；Lyn 13/29@(20,7)（Iron sword 39）；Oswin 17/39 中毒@(20,9)（Javelin）；Kent 8/25@(8,9)；Merlinus 21/21@(2,7)；Nils 6/14@(0,7)；金币 9140G。敌 5：Boss E0 42@(24,13)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)。",
-  "previous_stable_checkpoint": "saves/states/ch20_r2_026_t18armed.sav",
+  "turn": 0,
+  "phase": "preparations",
+  "objective_zh": "Defend Nils（保护 Nils）",
+  "progress_zh": "第20章重打（ch20-restart-02）T21→T31 通关，0 永久阵亡（9/9 存活）：Nils 送 Elixir×3 给 Oswin（39HP）→ Oswin 扛 Boss/E6 反击把 Oleg 42→1HP → T31 Lyn 100% 命中击杀 Oleg。章末 Isadora 加入 → Ch.21 开场 → Ch.21 Preparations（Defend Nils），8/8 部署。",
+  "recovery_point": "saves/states/ch21_r2_014_prep.sav",
+  "recovery_point_description": "第21章重打准备画面（ch21_r2_014_prep.sav）：Chapter21 / Preparations / Defend Nils / Pick 0 more units 8/8。部署：Eliwood Lv3 20/20@(11,2)、Hector Lv8 26/26@(9,1)（Iron axe 18）、Lyn Lv20 30/30@(11,1)（Iron sword 31）、Oswin Lv20 39/39@(12,1)（Javelin 9/Elixir 1）、Sain Lv9 24/24@(9,2)、Kent Lv9 25/25@(10,2)、Wil Lv10 28/28@(13,2)、Nils Lv1 14/14@(10,3)。名单：Isadora Lv15 34/34、Merlinus 22/22 等。敌 13：Boss Eubans 38@(10,21) 等（见 enemy_positions）。",
+  "previous_stable_checkpoint": "saves/states/ch20_r2_061_t31win2.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,12 +24,12 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 3,
-      "hp": 7,
+      "hp": 20,
       "max_hp": 20,
-      "exp": 94,
-      "pos": "(5,13)",
+      "exp": 0,
+      "pos": "(11,2)",
       "acted": false,
-      "status": "被 Sain 背着（Rapier29/Mine1）"
+      "status": "Rapier 29/Mine 1；Lv3"
     },
     {
       "character_id": "hector",
@@ -37,147 +37,177 @@
       "level": 8,
       "hp": 26,
       "max_hp": 26,
-      "exp": 49,
-      "pos": "(20,8)",
+      "exp": 57,
+      "pos": "(9,1)",
       "acted": false,
-      "status": "Iron axe/Longsword18；背着 Wil；背人移动 3 格"
+      "status": "Iron axe 18；有武器了"
     },
     {
       "character_id": "lyn",
       "name_zh": "琳",
-      "level": 18,
-      "hp": 13,
-      "max_hp": 29,
-      "exp": 10,
-      "pos": "(20,7)",
+      "level": 20,
+      "hp": 30,
+      "max_hp": 30,
+      "exp": 0,
+      "pos": "(11,1)",
       "acted": false,
-      "status": "Iron sword 39（★商店购得）；Red gem1/Horseslayer16/Longbow20/Orion Bolt1；13HP"
+      "status": "Iron sword 31、Horseslayer16、Longbow20、Orion's Bolt1、Red gem1；Lv20（Ch20 升级 maxHP+1）"
     },
     {
       "character_id": "oswin",
       "name_zh": "奥斯温",
       "level": 20,
-      "hp": 17,
+      "hp": 39,
       "max_hp": 39,
       "exp": 255,
-      "pos": "(20,9)",
+      "pos": "(12,1)",
       "acted": false,
-      "status": "Javelin 18；中毒；17HP"
+      "status": "Javelin 9、Thunder35、Elixir 1；Lv20"
     },
     {
       "character_id": "sain",
       "name_zh": "赛因",
       "level": 9,
-      "hp": 2,
+      "hp": 24,
       "max_hp": 24,
       "exp": 93,
-      "pos": "(5,13)",
+      "pos": "(9,2)",
       "acted": false,
-      "status": "空手；背着 Eliwood；2HP"
+      "status": "空手；Lv9 满血"
     },
     {
       "character_id": "kent",
       "name_zh": "肯特",
       "level": 9,
-      "hp": 8,
+      "hp": 25,
       "max_hp": 25,
       "exp": 43,
-      "pos": "(8,9)",
+      "pos": "(10,2)",
       "acted": false,
-      "status": "Steel sword21/Armorslayer14/Silver bow20/Red gem1/Antitoxin2"
+      "status": "Steel sword19、Armorslayer14、Silver bow20、Red gem1、Antitoxin2"
     },
     {
       "character_id": "wil",
       "name_zh": "威尔",
       "level": 10,
-      "hp": 4,
+      "hp": 28,
       "max_hp": 28,
       "exp": 0,
-      "pos": "(20,8)",
+      "pos": "(13,2)",
       "acted": false,
-      "status": "被 Hector 背着（Steel bow28/Iron bow25/Torch5/0x69×1）"
-    },
-    {
-      "character_id": "merlinus",
-      "name_zh": "梅里纳斯",
-      "level": 8,
-      "hp": 21,
-      "max_hp": 21,
-      "exp": 255,
-      "pos": "(2,7)",
-      "acted": false,
-      "status": "Transporter"
+      "status": "Steel bow28、Iron bow25、Torch5、0x69×1"
     },
     {
       "character_id": "nils",
       "name_zh": "尼尔斯",
       "level": 1,
-      "hp": 6,
+      "hp": 14,
       "max_hp": 14,
       "exp": 25,
-      "pos": "(0,7)",
+      "pos": "(10,3)",
       "acted": false,
-      "status": "Ninis's Grace14/Elixir3；有 Dance"
+      "status": "Ninis's Grace 15、Pure water 2；我方部署单位"
     }
   ],
-  "enemies_remaining": 5,
+  "enemies_remaining": 13,
   "enemy_boss": {
-    "name": "Oleg",
-    "hp": 42,
-    "max_hp": 42,
-    "pos": "(24,13)",
-    "note": "42HP def12 银斧(0x21)+Steel bow(0x2d)"
+    "name": "Eubans",
+    "hp": 38,
+    "max_hp": 38,
+    "pos": "(10,21)",
+    "note": "Paladin 38HP；武器待实测（旧线 Spear）"
   },
   "enemy_positions": [
     [
-      24,
-      13,
-      42
-    ],
-    [
-      24,
-      11,
-      25
-    ],
-    [
-      24,
-      1,
-      22
+      10,
+      21,
+      38
     ],
     [
       10,
-      3,
-      21
+      19,
+      24
+    ],
+    [
+      4,
+      11,
+      26
+    ],
+    [
+      18,
+      14,
+      26
+    ],
+    [
+      17,
+      11,
+      26
+    ],
+    [
+      1,
+      17,
+      19
     ],
     [
       3,
-      0,
-      21
+      12,
+      26
+    ],
+    [
+      11,
+      15,
+      19
+    ],
+    [
+      16,
+      14,
+      19
+    ],
+    [
+      5,
+      14,
+      20
+    ],
+    [
+      11,
+      19,
+      20
+    ],
+    [
+      10,
+      15,
+      24
+    ],
+    [
+      21,
+      15,
+      25
     ]
   ],
   "next_actions_zh": [
-    "官方 current = ch20_r2_026_t18armed.sav（T18 起点，0 阵亡）。**T18+ 的 Boss 战已 3 条线全失败**（详见 docs R1349/R1350/R1351）：Hector 在任何 Boss+E14 同时可及的位置都会被连击死；Oswin 17HP 只吃一弓/一斧就残；Lyn 13 一碰即死。",
-    "下轮先测：**Nils 能否移动**（(0,7) 出发到 (1,7)/(0,8)/(1,8)/(0,6)...）；若能动，Nils 带 **Elixir×3**（回满血）给 Oswin（→39HP）/Hector 回血，Boss 战将大幅变易；若不能动，确认是否被 Merlinus/地形卡死。",
-    "或回更早（T7/T8，金币 9600+）用商店：给 **Hector 买 Hand axe（300G；射程 1-2，可在 Boss 2 格外打，只吃钢弓 13 伤而非银斧 19）**；给 **Sain 买 Javelin/Iron lance**（空手 → 可远程输出）；给 Eli 买武器等。",
-    "或接受 1 阵亡（Oswin/Kent 等非 Lord）：牺牲换伤害，但要保证 Lord 三人存活且之后还能通关 Ch21/Ch22。",
-    "⚠ 存档操作教训：**End Turn 前先 fe7ctl save（EP 前存点）**；monitor 返回 map 时要确认真的到下一玩家回合（敌人已动完、HP/位置符合预期），不要急着另外 save——否则会把「战斗动画前的旧内存」或「GAME OVER 死亡线」存成新回合（028/031/032 都是这样作废的）。",
-    "有效存档：026_t18armed（current）、027_t19armed（旧 T19，Boss 42@(24,8)）、029_t20boss2、030_t21boss；作废：028/031/032（Hector 死亡线）。"
+    "当前恢复点 = saves/states/ch21_r2_014_prep.sav（Ch.21 准备画面，8/8 部署；目标 Defend Nils）。按 START（Fight!）进入 T1 并保存 ch21_r2_001_t1.sav。",
+    "Ch.21 核心：2 格宽走廊 (10,3)/(11,3)/(10,4)/(11,4) 必须堵死（旧线教训：T3 Oswin 离开 (10,3) 一步 → Nils 被杀 GAME OVER）；Oswin（39HP+Elixir1）站前，Hector（26HP，Iron axe）站 (11,3)；Eliwood 退 (11,1)/(11,2) 保命；Lyn 经 Merlinus（L 键 Give/Take，仓库 Mani Katti ×8）拿武器；Nils 是我方单位 14HP@(10,3)。",
+    "守满 11 回合即通关（HUD Turn x/11，Last Turn）；新规：每场最多 1 永久阵亡。旧线通关存档是 ch21_009_cleared.sav & ch22_001_prep.sav（已作废，需按新规重打 Ch21 → Ch22）。",
+    "Ch.21 敌 13（准备画面扫描）：Eubans 38@(10,21) 等；旧线兵种：E11/E18=E Archer(Steel Bow)、E20=Wyvern Rider(Steel Lance, mov7 飞行)、E10=Knight(Steel Lance)、E6/E9/E12/E13/E15=Mage(Fire)、E4=E20? 等——待 T1 实测。",
+    "后续：Ch22 The Nabata / Living Legend（Defeat enemy）；旧 ch22_001_prep/ch22_002_t1 请忽略。"
   ],
   "uncertainties": [
-    "Ch.22 准备画面尚未进入 T1：敌数/兵种/位置未侦察；后续 ch22_002_t1.sav 的 HUD 显示 Left 20（敌 20），但未扫描位置。",
-    "Ch.22 目标为 Defeat enemy（击败所有敌人）；沙漠章可能有隐藏道具/沙地地形与增援。",
-    "Ch.21 阵亡核对：Isadora、Heath 已阵亡；Nils 为绿色 NPC 守住未阵亡；Merlinus 实际存活（Ch20 HP0 后撤退，非永久损失），Ch22 准备画面仍在队。"
+    "Ch.21 T1 地图/敌人具体兵种与增援待进图确认；旧线经验（R1333-R1335）基于旧阵容（旧线 Isadora 自动加入、Nils 为绿色 NPC）。",
+    "本次 Nils 为我方部署单位（14HP@(10,3)）——Ch.21 \"Defend Nils\" 的具体判定（是否必须保住我方 Nils）待 T1 验证。"
   ],
   "evidence": {
-    "ch22_prep": "saves/states/ch22_001_prep.sav",
-    "ch22_t1": "saves/states/ch22_002_t1.sav",
-    "ch21_cleared": "saves/states/ch21_009_cleared.sav",
-    "ch21_t11": "saves/states/ch21_008_t11.sav",
-    "ch20_cleared": "saves/states/ch20_054_cleared.sav",
-    "ch21_t11_shot": "screenshots/highlights/ch21/ch21_t11_lastturn.png",
-    "ch21_cleared_shot": "screenshots/highlights/ch21/ch21_cleared_savemenu.png",
-    "ch22_prep_shot": "screenshots/highlights/ch22/ch22_prep.png",
-    "ch22_t1_shot": "screenshots/highlights/ch22/ch22_t1_map.png"
+    "ch20_redo_cleared": "saves/states/ch20_r2_061_t31win2.sav",
+    "ch20_redo_clear_story": "saves/states/ch20_r2_062_postwin.sav",
+    "ch20_redo_t31_before": "saves/states/ch20_r2_059_t30after.sav",
+    "ch20_redo_t30": "saves/states/ch20_r2_057_t30.sav",
+    "ch20_redo_t29": "saves/states/ch20_r2_053_t29.sav",
+    "ch20_redo_t28_preEP": "saves/states/ch20_r2_052_t28preEP.sav",
+    "ch20_redo_t26_elixir": "saves/states/ch20_r2_048_t26elixir.sav",
+    "ch20_redo_t26_nils": "saves/states/ch20_r2_047_t26nils.sav",
+    "ch21_restart_02_prep": "saves/states/ch21_r2_014_prep.sav",
+    "ch21_restart_02_prep_shot": "screenshots/highlights/ch21/ch21_redo_prep.png",
+    "ch20_redo_win_forecast_shot": "screenshots/highlights/ch20/ch20_redo_t31_lyn_forecast_vs_oleg.png",
+    "ch20_redo_victory_shot": "screenshots/highlights/ch20/ch20_redo_t31_victory.png"
   },
   "notes": [
     "第20章已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37）；存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Nils、Kent（Merlinus HP0 后撤退/存活，非永久损失）。",
@@ -195,17 +225,19 @@
     "Round 79：T20 走位 Oswin 背 Lyn→(18,7)、Hector 诱饵 → T21（030_t21boss.sav）：0 阵亡、9 人存活、敌 4（Boss 32@(20,8)、E14 22@(20,7)、E3 21@(10,3)、E16 21@(3,0)）；Hector 5HP@(19,8) 贴 Boss、Oswin 8 背 Lyn@(18,7) → 局面极危；回退点 027_t19armed / 026_t18armed。",
     "Round 80：T19-v3 因 E14+Boss 连击致 Hector 阵亡（031 作废）；确认 T21(030) 死局；官方 current 回退到 026_t18armed（T18 起点，0 阵亡、敌 5：Boss 42@(24,13)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)）。",
     "Round 81：回退 T18 后走 T18-P1（Oswin→(22,7)、Hector→(22,8)、Lyn 留 (20,7)、Kent→(12,8)）→ Boss 单独南下 (22,10)，E6/E14 未动 → 新 T19（032_t19probe.sav）：0 阵亡、9 人存活、敌 5（Boss 42@(22,10)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)）；Hector 26@(22,8) 背 Wil、Oswin 17@(22,7)、Lyn 13@(20,7)（在 Boss 7 格内需撤）、Kent 8@(12,8)。",
-    "Round 82：确认 032 实为 Hector 死亡线（GAME OVER）→ 作废；T18-P1 失败（Hector 被 Boss+E14 连击）。官方 current 回退到 026_t18armed（T18 起点，0 阵亡、敌 5：Boss 42@(24,13)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)）。作废存档：028、031、032。下一步：测 Nils 移动/Elixir 或回更早用商店（Hand axe 给 Hector、Javelin 给 Sain）或接受 1 阵亡。"
+    "Round 82：确认 032 实为 Hector 死亡线（GAME OVER）→ 作废；T18-P1 失败（Hector 被 Boss+E14 连击）。官方 current 回退到 026_t18armed（T18 起点，0 阵亡、敌 5：Boss 42@(24,13)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)）。作废存档：028、031、032。下一步：测 Nils 移动/Elixir 或回更早用商店（Hand axe 给 Hector、Javelin 给 Sain）或接受 1 阵亡。",
+    "Round 83（重要）：第20章重打（ch20-restart-02）通关！T21→T31，0 永久阵亡、9/9 存活；Boss Oleg 42→1HP（Oswin 反击 11×N），T31 Lyn 100% 命中收尾。详见 docs/ch20_lessons_zh.md R1352。当前停在 Ch.21 准备画面（ch21_r2_014_prep.sav）；Ch21/Ch22 按新规重打。",
+    "Round 83 关键存档：ch20_r2_047_t26nils（Nils (19,9) 邻 Oswin）、048_t26elixir（Oswin 39/39）、053_t29、057_t30（Boss 1HP）、059_t30after、061_t31win2（击杀 Oleg）、062_postwin、ch21_r2_014_prep（Ch.21 准备）。"
   ],
-  "recovery_point_sha256": "b3b1232791366e7df6241e778544dc81194d82be114edc0bea3e2688496df358",
-  "enemy_scanned_count": 5,
-  "enemy_inferred_remaining": 5,
+  "recovery_point_sha256": "5bedee7da5d15d2e05045856f284fbbb6fd54e27bd729850026c774b66659ba9",
+  "enemy_scanned_count": 13,
+  "enemy_inferred_remaining": 13,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "第20章重打 T18 起点：内存敌 5——Boss E0 42@(24,13)、E6 25@(24,11)、E14 22@(24,1)、E3 21@(10,3)、E16 21@(3,0)。",
-  "recovery_timeline_id": "ch20-restart-02",
-  "timeline_id": "ch20-restart-02",
+  "enemy_count_note_zh": "第21章准备画面扫描（0x0202CEC0）：敌 13——Boss E0 38@(10,21)、E1 24@(10,19)、E2 26@(4,11)、E3 26@(18,14)、E4 26@(17,11)、E5 19@(1,17)、E6 26@(3,12)、E7 19@(11,15)、E8 19@(16,14)、E9 20@(5,14)、E10 20@(11,19)、E11 24@(10,15)、E12 25@(21,15)。",
+  "recovery_timeline_id": "ch21-restart-02",
+  "timeline_id": "ch21-restart-02",
   "green_allies": [],
-  "green_ally_note_zh": "无（重打线 Nils 为我方可控舞者，存活 6/14@(3,7)）",
+  "green_ally_note_zh": "Ch.21 重打：Nils 作为我方第 8 人部署（Lv1 14/14@(10,3)）；旧线的绿色 Nils/友军情况待 T1 确认。",
   "permanent_losses": [
     "dorcas",
     "matthew",
@@ -216,13 +248,8 @@
     "dart",
     "rebecca"
   ],
-  "failed_attempt_permanent_losses": [
-    "sain",
-    "wil",
-    "nils",
-    "kent"
-  ],
-  "restart_of": "ch20-restart-01",
+  "failed_attempt_permanent_losses": [],
+  "restart_of": "ch21-restart-01",
   "green_losses": [],
   "failures_zh": [
     "（第20章旧线 ch20-restart-01，已作废）Wil T4/T5；Nils T9 EP；Sain T10 EP；Kent T33 EP 毒发 → 4 永久损失（用户不接受，重打）。",
@@ -242,17 +269,20 @@
     "（T11K 线）ch20_r2_007_t11k.sav = T10 结束/EP 前存点（monitor 在 EP 开始误判）；load 后 EP 跑出真 T11：Sain 3HP，E9 23@(6,14)、E10 5@(6,12) 贴身 → E9 会杀 Sain → 未继续。"
   ],
   "formal_time_magic_current_attempt": 0,
-  "recon_zh": "第20章重打 T18 起点（026_t18armed.sav，回退点）：0 阵亡、9 人存活。Eli 7 被 Sain(2) 背@(5,13)；Hector 26@(20,8) 背 Wil；Lyn 13@(20,7)（Iron sword）；Oswin 17 毒@(20,9)；Kent 8@(8,9)；Merlinus 21@(2,7)；Nils 6@(0,7)。敌 5（见 enemy_positions）。金币 9140G。",
+  "recon_zh": "Ch.21 准备画面：8/8 部署（见 party）；敌 13（见 enemy_positions）；目标 Defend Nils。旧 ch21 经验：顶部房间 x8-13,y0-2、2 格宽走廊 (10,3)(11,3)(10,4)(11,4)、楼梯 (10,5)(11,5)。",
   "remaining_time_magic_note": "本会话以项目内存档/内存为权威；不依赖时间魔法计数。",
   "status": "in_progress",
   "reserve_units": [],
-  "fallback_checkpoint": "saves/states/ch20_r2_026_t18armed.sav",
+  "fallback_checkpoint": "saves/states/ch21_r2_014_prep.sav",
   "run_rules": [
     "【新规·用户指示】每场最多只能战损 1 人；第20章重新打（restart-02），旧 ch20-restart-01 线与后续 Ch21/Ch22 进度作废，需重打并通过。",
     "【第20章重打】当前恢复点 saves/states/ch20_r2_006_t10g.sav（T10-G 起点，全员9人存活，0阵亡）；起点 ch20_013_t5.sav；分回合档 ch20_r2_001_t6 / 002_t7 / 003_t8 / 004_t9 / 005_t10（T9-E线）/ 006_t10g（T9-G线）。",
     "【新机制发现】Nils 有 Dance（再动）；重载存档 RNG 固定（需先用别的战斗调序）；背人降低移动力；E4 mov≥7；E8/E17=Lightning、E9/E10=Poison lance。",
     "本关机制：迷雾（视野约3~5格，可见性按回合开始站位判定，移动后不刷新）；增援 T3/4/5/6/9/11；Boss Oleg 42HP@(24,13)。",
-    "关键操作：使用道具/Rescue 后残留 Wait 菜单必须按 A 确认（按 B 会进入 HUD 消失/按键无反应状态）；地图菜单空档 A 打开，Up 环绕到 End+A 可结束回合；战斗菜单 B 取消移动，Up 从顶项绕到 Wait。"
+    "关键操作：使用道具/Rescue 后残留 Wait 菜单必须按 A 确认（按 B 会进入 HUD 消失/按键无反应状态）；地图菜单空档 A 打开，Up 环绕到 End+A 可结束回合；战斗菜单 B 取消移动，Up 从顶项绕到 Wait。",
+    "【新规·用户指示】每场最多只能战损 1 人。",
+    "【第20章重打 CLEARED】ch20-restart-02：T21→T31 通关，0 永久阵亡（9/9 存活）；存档 ch20_r2_061_t31win2.sav。旧 ch20-restart-01（4 阵亡）作废。",
+    "【Ch.21 重打】ch21-restart-02：自 ch21_r2_014_prep.sav 起；第20章重打通关后进入；8/8 部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils）；目标 Defend Nils（11 回合）；须 ≤1 阵亡。旧 ch21-restart-01（Isadora/Heath 阵亡）与旧 Ch22 作废。"
   ],
   "formal_time_magic_used": 0,
   "saved_by_16x_restart": [
@@ -335,7 +365,10 @@
     "【重打】Boss 战血账：Oswin 17 吃一弓→8、一斧→2；Hector 26 吃一弓→13、一斧→7；Lyn 13 一碰即死。Boss 42HP def12：Oswin Javelin 12、Hector Iron axe 5、Lyn Iron sword 5×2=10（仅 Boss≤5HP 时安全先手杀）、Kent 3、Wil Steel bow 6（4HP，射 Boss 会被反死）。",
     "【重打 ★存档时机大教训】monitor 返回 map & flags 正常时仍可能是 EP 战斗动画前的旧内存：028/031/032 都是把「Hector 死亡线」错存成 T20/T21/T19 的（载入后推进对话 → Hector 遗言 → GAME OVER）。**End Turn 前先存档（EP 前存点）**；确认到下一回合要看到敌人已移动完/HP 与预期一致。",
     "【重打 T18-P1 失败】Oswin→(22,7)、Hector→(22,8)、Lyn 留 (20,7)、Kent→(12,8) → EP：Boss 南下 (22,10)，Hector 26 被 Boss 斧/弓 + E14 7 连击 → 阵亡（032=GAME OVER）。教训：Hector 26HP 在 Boss+E14 同时可及时会被连击秒；必须确保只有一个攻击者可打 Hector（或他不在其射程组合内）。",
-    "【重打 Boss 战攻坚思路】Nils 的 Elixir×3（回满血）若能送到前线（先测 Nils 能否移动）→ Oswin 39HP / Hector 26 可多挨几下；或回 T7/T8 在 Armory 给 Hector 买 Hand axe（射程 1-2，Boss 2 格外只吃钢弓 13 而非银斧 19）、给 Sain 买 Javelin/Iron lance；或接受 1 阵亡。"
+    "【重打 Boss 战攻坚思路】Nils 的 Elixir×3（回满血）若能送到前线（先测 Nils 能否移动）→ Oswin 39HP / Hector 26 可多挨几下；或回 T7/T8 在 Armory 给 Hector 买 Hand axe（射程 1-2，Boss 2 格外只吃钢弓 13 而非银斧 19）、给 Sain 买 Javelin/Iron lance；或接受 1 阵亡。",
+    "【Ch20 重打通关 ★】Nils 步行 5 回合把 Elixir×3 送到 Oswin 手上（T21→T25，mov5；T26 Trade），Oswin 喝 Elixir 回满 39HP → 顶在 Boss/E6 面前：Boss 每次攻击都被 Javelin 反击 11（42→31→1HP），E6 被反击 25→7 然后 T29 被 Oswin 18×2 杀掉；E14 也被反击（22→4→死）。T31 Lyn 100% 命中击杀 Oleg：**0 永久阵亡、9/9 存活**通关。",
+    "【Ninis's Grace 本作不可用】Nils 道具栏里 Ninis's Grace 的子菜单只有 Trade/Discard（无 Use）→ 只能靠 Elixir。",
+    "【Ch21 重打准备】第20章重打后 Isadora 加入；Ch21 准备 8/8 部署（Eli/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils），Hector 有 Iron axe 18、Lyn 有 Iron sword 31、Oswin 有 Elixir 1 剩；Nils 这次是我方单位 14HP@(10,3)。旧线走廊堵口经验（Oswin (10,4)、Hector (11,3)、(10,3) 不能松）仍适用；目标守 11 回合。"
   ],
-  "chapter": 20
+  "chapter": 21
 }

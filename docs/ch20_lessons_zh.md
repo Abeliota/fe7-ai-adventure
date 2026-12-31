@@ -711,3 +711,38 @@
   2. **回更早（T7/T8）利用商店**：给 Hector 买 **Hand axe（300G，射程 1-2，可在 Boss 2 格外打，避免被斧反 19 伤 → 只吃钢弓 13）**；给 Sain 买 **Iron lance/Javelin**（Sain 目前空手，2HP 但可做远程 Javelin 输出/诱饵）；给其他人买备用武器/Elixir 类（商店有卖？）。
   3. 或 **接受 1 阵亡**：让 Oswin 或 Kent 牺牲换伤害/时间，但要保证 Lord 三人 + 之后战线够用。
   4. 每次 End Turn 前先 `fe7ctl save`（EP 前存点），并只按固定次数 A 过场，避免把死亡线误存为下一回合。
+
+
+## R1352 第20章重打（Round 83/256）：★★ 第20章 CLEARED！T21→T31，**0 永久阵亡（9/9 存活）**！Boss Oleg 磨至 1HP，Lyn 100% 命中收尾
+- **★关键突破：把 Nils 的 Elixir×3 送到前线**。Nils 可移动（mov 5）；从 (0,7) 起沿第 7 列东进：T21→(5,7)、T22→(10,7)、T23→(14,7)、T24→(18,8)、T25→(19,9)（每回合只动 Nils，其余人不动；EP 里敌人都不动，无风险）。T26：**Nils Trade Oswin** 给出 Elixir×3（Nils 换得 Pure water×2）→ 同回合 **Oswin Item→Elixir→Use → 39/39 满血**。
+- **Ninis's Grace 用不了**：Nils 选 Ninis's Grace 时子菜单里只有 ['Trade','Discard']（**没有 Use**）。描述是「Increases allies' Def and Res for a turn.」但本作里 Nils 无法使用——所以只能靠 Elixir 硬奶。
+- **移动/地形**：Oswin 从 (20,9) 的可达区只有 (22,7)、(20,10)、(19,9) 等——(21,9)/(22,9)/(22,11)/(21,10) 都被栅栏/墙挡住；到 (22,7) 必须**穿过队友** (20,8) Hector、(20,7) Lyn（可穿过不可停留）。T27 试 (22,11) 失败 → 空过一回合（051_t28 同 050）。
+- **T28**：Oswin→(22,7)（距 Boss (24,13) 8 格、范围外）→ Wait；End。
+  - T28 EP：**Boss (24,13)→(23,8)，钢弓射 Oswin（9 伤：39→30），被 Javelin 反击 11 → Boss 42→31**；**E6 (24,11)→(23,7) 攻击 Oswin 被反击（E6 25→7）**；**E14 (24,1)→(22,3)**（全部敌人都向 Oswin 聚拢）。
+  - → **T29 起点（053_t29）：Oswin 30/39@(22,7)；Boss 31@(23,8)；E6 7@(23,7)；E14 22@(22,3)；Lyn 13@(20,7)；Hector 26@(20,8) 背 Wil；Nils 6@(19,9)。**
+- **T29（先保人、再杀 E6）**：**Lyn→(16,7)**（距 Boss 8 格、E14 射程外）；**Hector→(15,8)**（背 Wil，距 Boss 8、E14 射程外）；**Nils→(17,10)**（距 Boss (23,8)=8）；**Oswin 原地 Attack E6**（Javelin 预测 18×2、命中 76%）→ **E6 阵亡**。End。
+  - T29 EP：**E14 (22,3)→(23,6) 射 Oswin，被反击 18 → E14 只剩 4HP**；**Boss 贴身到 (22,6) 用银斧砍 Oswin，被反击 → Boss 31→1HP**；Oswin 30→**14/39**（E14 约 3-4 伤 + Boss 约 11-15 伤，合计 -16）。
+  - → **T30 起点（057_t30）：Oswin 14/39@(22,7)；Boss 1HP@(22,6)（贴脸）；E14 4@(23,6)；E3 21@(10,3)；E16 21@(3,0)。**
+- **T30**：Oswin 用 Elixir（14→39/39，剩 1）→ End。EP：**E14 攻击 Oswin 被反击死（E14 阵亡）**；**Boss 1HP 从 (22,6) 退到 (18,7)，没打 Oswin**（其银斧似乎已经用尽/失效）。
+  - → **T31 起点（059_t30after）：Oswin 39/39@(22,7)；Boss 1HP@(18,7)；E3、E16 仍在后方；E6/E14 已死。**
+- **T31 收尾**：**Oswin→(19,7) Attack Boss**：Javelin 预测 11 伤、命中 80%、暴击 4%；**Oleg 武器只剩「Steel bow」，Mt/Hit/Crit 全为「--」→ 贴身不能反击**；结果 **MISS（20%）**（Javelin 10→9，Boss 仍 1HP，Oswin 无伤）。随后 **Lyn→(17,7) Attack Boss**：Iron sword，预测**命中 100%** → **命中 → Oleg 阵亡！enemies=[] → 第20章 CLEARED！**
+- **结果（ch20-restart-02 通关）**：**0 永久阵亡、9/9 存活**——Eliwood 7/20、Hector 26/26、Lyn 13/30（击杀 Boss 后升级，maxHP 29→30）、Oswin 39/39、Sain 2/24、Kent 8/25、Wil 4/28、Merlinus 21/22（升级）、Nils 6/14；金币 9140G。章末剧情：**Isadora 带剑来援并加入**；Ch.21 开场（Black Fang 四齿/Sonia/Jaffar/Linus/Lloyd/Ursula、Eubans 与 Heath 的对白）→ **Ch.21 Preparations**（Defend Nils）。
+- **Ch.21 重打准备（ch21-restart-02；存档 ch21_r2_014_prep.sav，8/8 人部署）**：
+  - Eliwood Lv3 20/20@(11,2)（Rapier29/Mine1）
+  - Hector Lv8 26/26@(9,1)（**Iron axe 18** —— 现在 Hector 有武器了！）
+  - Lyn Lv20 30/30@(11,1)（**Iron sword 31**、Horseslayer16、Longbow20、Orion's Bolt1、Red gem1）
+  - Oswin Lv20 39/39@(12,1)（Javelin 9、Thunder35、**Elixir 1**）
+  - Sain Lv9 24/24@(9,2)（空手）
+  - Kent Lv9 25/25@(10,2)（Steel sword19、Armorslayer14、Silver bow20、Red gem1、Antitoxin2）
+  - Wil Lv10 28/28@(13,2)（Steel bow28、Iron bow25、Torch5、0x69×1）
+  - **Nils Lv1 14/14@(10,3)**（Ninis's Grace15、Pure water2）——这次 Nils 是我方第 8 人（旧线是绿色 NPC）
+  - 名单里还有 Isadora Lv15 34/34（Iron sword27 等）、Merlinus 22/22 等
+  - 敌 13：**E0 Boss 38@(10,21)**、E1 24@(10,19)、E2 26@(4,11)、E3 26@(18,14)、E4 26@(17,11)、E5 19@(1,17)、E6 26@(3,12)、E7 19@(11,15)、E8 19@(16,14)、E9 20@(5,14)、E10 20@(11,19)、E11 24@(10,15)、E12 25@(21,15)。
+- **本次重打关键经验**：
+  1. **Elixir 比 Ninis's Grace 实用**（后者 Nils 用不了）；39HP 的 Oswin 能硬吃 Boss 2-3 下，每回合反击 11。
+  2. **别让 Lord 落单在 E14+Boss 的联合射程内**：Hector 26 会被 7+19 秒、Lyn 13 一碰就死；T29 先把 Lyn→(16,7)、Hector→(15,8) 撤出，只留满血 Oswin 顶前。
+  3. **先杀 E6**（Hammer 对重甲特效，命中 53% 仍危险）；E6 7HP 时 Oswin 一击 18 秒杀。
+  4. **Javelin 射程 2 能反击 Boss 的弓（贴脸反 11）**——Boss 主动贴上来反而每回合送 11 反伤。
+  5. 命中波动：80% 也会 miss（T31 Oswin 就 miss 了）→ 留后手（Lyn 100% 命中收尾）。
+  6. Boss 的银斧似乎在 T29 EP 后耗尽（T31 预测只剩 Steel bow 且 Mt/Hit/Crit 全「--」→ 贴身无反击）。
+  7. 重打线的存档：052_t28preEP、053_t29、054_t29moved、055_t29nils、056_t29afterE6、057_t30、058_t30preEP、059_t30after、060_t31win（Oswin miss）、**061_t31win2（击杀 Oleg！）**、062_postwin（胜利剧情后）、ch21_r2_010/011/012/013_prep（Ch21 剧情推进）、**ch21_r2_014_prep（Ch21 准备画面）**。

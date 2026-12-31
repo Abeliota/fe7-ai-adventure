@@ -752,20 +752,20 @@
     "number": "20",
     "title_zh": "新的决心（暂译）",
     "title_en": "New Resolve",
-    "status": "in_progress",
+    "status": "cleared",
     "objective_zh": "Defeat Oleg（击败Oleg）",
-    "turns": null,
+    "turns": 31,
     "turns_source": "observed",
     "play_time": null,
-    "survivors": null,
-    "party_total": null,
+    "survivors": 9,
+    "party_total": 9,
     "permanent_losses": [],
     "report_html": null,
     "report_md": null,
     "highlights": null,
     "next_chapter": "ch21",
-    "notes_zh": "第20章 New Resolve（Defeat Oleg）进行中：R1289 从第19章通关进入第20章 T1 开局，经多次重打（Sain、Wil、Nils 于本章永久阵亡）后，于 T33 回载 saves/states/ch20_047_t33.sav 进入 Boss 战。T33 起点：Eliwood Lv3 4/20@(1,9) EXP99（Rapier28/Mine1/Light Rune1）；Hector Lv8 11/26@(16,7) EXP53（Longsword18/Thunder35，均不可用）；Lyn Lv18 6/29@(1,7) EXP17（无可用武器：Torch5/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）；Oswin Lv20 17/39@(21,7)（Javelin6+Javelin20、Pure water2、Restore10、Shine30）；Kent Lv9 2/25@(18,7)（中毒；Steelsword21/Armorslayer13/Red gem/Silverbow20/Antitoxin3）。敌剩 4：Boss Oleg 42HP@(23,8)（Warrior，Silver Axe/Steel Bow）、E6 25@(23,7)（Hammer）、E14 22@(22,3)、E16 21@(3,0)；金币 8380G。章节机制：迷雾（Fog of War）+ 增援（T3/4/5/6/9/11）+ 两家 Armory 两家 Vendor + 4 村庄。Oswin 已击杀 E7/E17/E5/E8/E4/E2/E3/E15 等，并在 T33 尝试中反击击杀 E6/E14、将 Boss 从 42 打到 32；随后 Oswin 于 T36 EP 阵亡，已回载 T33（ch20_052_t37_deadend.sav 留档）。完整经验见 docs/ch20_lessons_zh.md。 【CLEARED】T33 从 ch20_047_t33.sav 回载后：Oswin 在 (23,6) 森林 2 格外 Javelin 打 Boss（42→32），EP 里 E6/E14 反击死；T34 Boss 在迷雾外打不到，Oswin 等 EP 被 Boss 打（17→2）+ 反击（32→22）；T35 原地打（22→12）、Boss 反击落空，EP 反击致死 → 章节通关（Defeat Oleg）。章末存档菜单 Ch.20: New Resolve 70:57.37 → Ch.21 Kinship's Bond 开场（“Jaffar.”）。最终存活 4/9：Eliwood、Hector、Lyn、Oswin；本章阵亡 Sain、Wil、Nils、Kent（Merlinus 实际存活）。本关机制：迷雾（Fog of War，视野约 3 格且按回合开始时站位计算）+ 增援（T3/4/5/6/9/11）+ 两家 Armory/两家 Vendor + 4 村庄。 【修正】Merlinus 第20章 HP0 后按运输队规则撤退，实际存活（非永久损失）；Ch21 随队、Ch22 准备画面仍在队。第20章永久损失应为 Sain、Wil、Nils、Kent（4 人）。 【重打 restart-02】用户2026-12-31新规「每场最多只能战损1人」：旧线 ch20-restart-01（4阵亡 Sain/Wil/Nils/Kent）作废。自 ch20_013_t5.sav（T5 起点，全员9人存活）重打；T5→T9 全员存活（0阵亡），当前停在 T9 起点 ch20_r2_004_t9.sav；T9 尝试1（Sain 背 Eli 后被 E9/E10 击杀）已回载。后续继续打到通关，并重打 Ch21/Ch22。",
-    "summary_zh": "（重打中，待通关后更新）",
+    "notes_zh": "第20章 New Resolve（Defeat Oleg）进行中：R1289 从第19章通关进入第20章 T1 开局，经多次重打（Sain、Wil、Nils 于本章永久阵亡）后，于 T33 回载 saves/states/ch20_047_t33.sav 进入 Boss 战。T33 起点：Eliwood Lv3 4/20@(1,9) EXP99（Rapier28/Mine1/Light Rune1）；Hector Lv8 11/26@(16,7) EXP53（Longsword18/Thunder35，均不可用）；Lyn Lv18 6/29@(1,7) EXP17（无可用武器：Torch5/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）；Oswin Lv20 17/39@(21,7)（Javelin6+Javelin20、Pure water2、Restore10、Shine30）；Kent Lv9 2/25@(18,7)（中毒；Steelsword21/Armorslayer13/Red gem/Silverbow20/Antitoxin3）。敌剩 4：Boss Oleg 42HP@(23,8)（Warrior，Silver Axe/Steel Bow）、E6 25@(23,7)（Hammer）、E14 22@(22,3)、E16 21@(3,0)；金币 8380G。章节机制：迷雾（Fog of War）+ 增援（T3/4/5/6/9/11）+ 两家 Armory 两家 Vendor + 4 村庄。Oswin 已击杀 E7/E17/E5/E8/E4/E2/E3/E15 等，并在 T33 尝试中反击击杀 E6/E14、将 Boss 从 42 打到 32；随后 Oswin 于 T36 EP 阵亡，已回载 T33（ch20_052_t37_deadend.sav 留档）。完整经验见 docs/ch20_lessons_zh.md。 【CLEARED】T33 从 ch20_047_t33.sav 回载后：Oswin 在 (23,6) 森林 2 格外 Javelin 打 Boss（42→32），EP 里 E6/E14 反击死；T34 Boss 在迷雾外打不到，Oswin 等 EP 被 Boss 打（17→2）+ 反击（32→22）；T35 原地打（22→12）、Boss 反击落空，EP 反击致死 → 章节通关（Defeat Oleg）。章末存档菜单 Ch.20: New Resolve 70:57.37 → Ch.21 Kinship's Bond 开场（“Jaffar.”）。最终存活 4/9：Eliwood、Hector、Lyn、Oswin；本章阵亡 Sain、Wil、Nils、Kent（Merlinus 实际存活）。本关机制：迷雾（Fog of War，视野约 3 格且按回合开始时站位计算）+ 增援（T3/4/5/6/9/11）+ 两家 Armory/两家 Vendor + 4 村庄。 【修正】Merlinus 第20章 HP0 后按运输队规则撤退，实际存活（非永久损失）；Ch21 随队、Ch22 准备画面仍在队。第20章永久损失应为 Sain、Wil、Nils、Kent（4 人）。 【重打 restart-02】用户2026-12-31新规「每场最多只能战损1人」：旧线 ch20-restart-01（4阵亡 Sain/Wil/Nils/Kent）作废。自 ch20_013_t5.sav（T5 起点，全员9人存活）重打；T5→T9 全员存活（0阵亡），当前停在 T9 起点 ch20_r2_004_t9.sav；T9 尝试1（Sain 背 Eli 后被 E9/E10 击杀）已回载。后续继续打到通关，并重打 Ch21/Ch22。 【Round 83 NEW】重打（restart-02）通关！0 永久阵亡（9/9 存活）：Nils 送 Elixir×3 给 Oswin（39HP）→ 磨 Boss 至 1HP（Oswin 反击 11×N）→ T31 Lyn 100% 命中击杀 Oleg；旧 ch20-restart-01（4 阵亡）作废/被取代。",
+    "summary_zh": "第20章重打（ch20-restart-02）CLEARED：T21→T31，0 永久阵亡（9/9 存活）。Nils 步行送 Elixir×3 到前线（T21→T25，每回合 mov5）→ T26 Trade 给 Oswin、Oswin 喝 Elixir 回满 39HP；T28 Oswin→(22,7) 引 Boss (24,13)→(23,8)（钢弓9伤、被 Javelin 反 11 → Boss 42→31；E6 25→7），T29 先撤 Lyn→(16,7)/Hector→(15,8)/Nils→(17,10)，Oswin 杀 E6（Javelin 18×2/76%）；EP E14→(23,6) 被反击剩 4HP、Boss 贴身被反击到 **1HP**（Oswin 14/39）；T30 Oswin Elixir→39/39，EP E14 被反击死、Boss 1HP 退到 (18,7)；T31 Oswin→(19,7) 打 Boss（80% miss、无反击），Lyn→(17,7) **100% 命中**击杀 Oleg → 通关。存活 9/9：Eliwood 7/20、Hector 26/26、Lyn 13/30（升级 maxHP 29→30）、Oswin 39/39、Sain 2/24、Kent 8/25、Wil 4/28、Merlinus 21/22、Nils 6/14；金币 9140G。章末 Isadora 加入 → Ch.21 Kinsship's Bond 准备（8/8 部署：Eli/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils）。",
     "notes": "【CLEARED】第20章通关，章末存档 ch20_054_cleared.sav（Ch.20 章末/Ch.21 开场）；T35 通关，章末菜单时间 70:57.37。最终存活 4/9：Eliwood Lv3 20/20、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39。永久损失：Sain、Wil、Nils、Kent（Merlinus 实际存活）。",
     "story_summary_zh": [
       "R1289：从第19章通关（Seize）进入第20章 New Resolve（Defeat Oleg）；T1 敌 18、Boss Oleg 42@(24,13)，我方 9 人全满血。",
@@ -778,20 +778,21 @@
     ],
     "prebattle_plan_zh": null,
     "deployment_zh": [
-      "最终存活 4/9：Eliwood Lv3 20/20、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39。",
-      "本章永久阵亡：Sain、Wil、Merlinus、Nils、Kent。"
+      "重打通关存活 9/9：Eliwood Lv3 7/20、Hector Lv8 26/26、Lyn Lv20 13/30（升级）、Oswin Lv20 39/39、Sain Lv9 2/24、Kent Lv9 8/25、Wil Lv10 4/28、Merlinus Lv8 21/22（升级）、Nils Lv1 6/14。",
+      "本章重打线永久阵亡：无。旧线（ch20-restart-01）阵亡 Sain/Wil/Nils/Kent 作废。"
     ],
     "key_decisions": null,
     "plan_vs_result_zh": null,
     "next_chapter_plan_zh": [
-      "进入 Ch.21 Kinship's Bond 后先确认部署名单与目标；Sain/Wil/Kent/Nils 已阵亡，Merlinus 实际存活（Ch21/Ch22 仍在队）。",
-      "Ch21 敌 6（内存坐标）：E0 34@(6,5)、E1 36@(5,3)、E2 41@(3,3)、E3 45@(4,4)、E4 38@(5,1)、E5 44@(4,2)；先侦察武器/兵种。"
+      "Ch.21 Kinship's Bond（Defend Nils）重打开始：准备画面 8/8 部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils）→ START Fight 进 T1；旧 ch21 经验（docs R1333-R1335）：2 格宽走廊（(10,3)/(11,3)/(10,4)/(11,4)）必须堵死；Oswin 站 (10,4)/(10,3) 当肉盾；Hector (11,3)；Lyn 可经 Merlinus（L 键 Give/Take）拿 Mani Katti ×8；Nils 这次是我方单位（14HP@(10,3)）。",
+      "Ch.21 敌 13（准备画面扫描）：Boss Eubans 38@(10,21)、E1 24@(10,19)、E2 26@(4,11)、E3 26@(18,14)、E4 26@(17,11)、E5 19@(1,17)、E6 26@(3,12)、E7 19@(11,15)、E8 19@(16,14)、E9 20@(5,14)、E10 20@(11,19)、E11 24@(10,15)、E12 25@(21,15)。",
+      "新规「每场最多 1 阵亡」下重打 Ch21、Ch22。"
     ],
-    "mvp": null,
-    "mvp_basis": null,
-    "best_decision": null,
-    "biggest_mistake": null,
-    "luckiest": null
+    "mvp": "oswin",
+    "mvp_basis": "Oswin 独自扛 Boss 与 E6/E14（39HP + Elixir×1 续航），反击把 Oleg 42→1HP，是通关核心。",
+    "best_decision": "让 Nils 走 5 回合把 Elixir×3 送到 Oswin 手上；T29 先撤走 Lyn/Hector 再杀 E6，只留满血 Oswin 顶 Boss。",
+    "biggest_mistake": "T18-T20 三条线让 Hector 暴露在 E14+Boss 联合射程内（7+19 连击秒 26HP）导致多次 GAME OVER 线；以及 80% 命中 miss 后应有后备收尾人。",
+    "luckiest": "T29 EP Boss 贴身反击把它打到 1HP 后，T31 Oswin 的 80% 打空，Lyn 的 100% 收尾。"
   },
   {
     "id": "ch21",
@@ -801,7 +802,7 @@
     "number": "21",
     "title_zh": "亲情的羁绊（暂译）",
     "title_en": "Kinship's Bond",
-    "status": "planned",
+    "status": "in_progress",
     "objective_zh": "Defend Nils（保护Nils）",
     "turns": null,
     "turns_source": "observed",
@@ -813,8 +814,8 @@
     "report_md": null,
     "highlights": null,
     "next_chapter": "ch22",
-    "notes_zh": "第21章 Kinship's Bond（Defend Nils）已通关（T11，11 回合；章末存档菜单 Ch.21: Kinship's Bond 77:58.16）→ 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 准备画面。通关线从 ch21_006_t9.sav 起：T9 Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)、Hector 原地；EP Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T10 Eliwood→(11,1)（避开弓箭手/飞龙）、Hector→(11,3)、Oswin 在 (10,4) Javelin 杀 (11,5) 的 E10（13×2、97%）；T11（HUD Last Turn）全员待命，EP 后守住 Nils 通关。结果：存活 5/9：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23；本章阵亡 Isadora、Heath；Nils 为绿色 NPC（守住未阵亡）。机制：走廊 2 格宽 (10,4)/(11,4)、楼梯 (10,5)/(11,5)，两侧 Brace 是柱子不可通行；敌方有 Archer（Steel Bow 射程 2）、Nomad（Iron Bow，move 7）、Wyvern Rider（move 7 飞行）、Mage（Fire）、Knight、Merc、Thief、Boss Eubans（Paladin 38HP Spear）。失败尝试：T3 Oswin 离开 (10,3) → Nils 被杀 GAME OVER；T9 两次 Eliwood 在 (11,2) 被弓箭手/飞龙杀 GAME OVER。完整经验见 docs/ch20_lessons_zh.md。 【已被第20章重打取代】旧线 ch21-restart-01（Isadora+Heath 阵亡）随第20章按新规重打而作废；待 Ch20 重打通关后重打第21章（目标：每场最多战损1人）。",
-    "summary_zh": "第21章 Kinship's Bond（Defend Nils）已通关：T11 守住 Nils 11 回合，章末存档菜单 Ch.21: Kinship's Bond 77:58.16 → 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 准备画面。通关线：T9 走廊堵口（Oswin (10,4)、Heath (11,4)、Eliwood (11,2)、Lyn (10,0)），Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T10 Eliwood 退 (11,1)、Hector 到 (11,3)、Oswin Javelin 杀 E10；T11（Last Turn）全员待命，EP 后通关。结果：存活 5/9（Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23）；本章阵亡 Isadora、Heath；Nils 为绿色 NPC，守住未阵亡。",
+    "notes_zh": "第21章 Kinship's Bond（Defend Nils）已通关（T11，11 回合；章末存档菜单 Ch.21: Kinship's Bond 77:58.16）→ 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 准备画面。通关线从 ch21_006_t9.sav 起：T9 Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)、Hector 原地；EP Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T10 Eliwood→(11,1)（避开弓箭手/飞龙）、Hector→(11,3)、Oswin 在 (10,4) Javelin 杀 (11,5) 的 E10（13×2、97%）；T11（HUD Last Turn）全员待命，EP 后守住 Nils 通关。结果：存活 5/9：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23；本章阵亡 Isadora、Heath；Nils 为绿色 NPC（守住未阵亡）。机制：走廊 2 格宽 (10,4)/(11,4)、楼梯 (10,5)/(11,5)，两侧 Brace 是柱子不可通行；敌方有 Archer（Steel Bow 射程 2）、Nomad（Iron Bow，move 7）、Wyvern Rider（move 7 飞行）、Mage（Fire）、Knight、Merc、Thief、Boss Eubans（Paladin 38HP Spear）。失败尝试：T3 Oswin 离开 (10,3) → Nils 被杀 GAME OVER；T9 两次 Eliwood 在 (11,2) 被弓箭手/飞龙杀 GAME OVER。完整经验见 docs/ch20_lessons_zh.md。 【已被第20章重打取代】旧线 ch21-restart-01（Isadora+Heath 阵亡）随第20章按新规重打而作废；待 Ch20 重打通关后重打第21章（目标：每场最多战损1人）。 【Round 83】新规重打（ch21-restart-02）开始：Ch.20 重打通关（0 阵亡）后进入 Ch.21 准备画面（ch21_r2_014_prep.sav）；8/8 部署：Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils；敌 13（Boss Eubans 38@(10,21)）。旧 ch21-restart-01（利益 Isadora/Heath 阵亡）作废/待重打。",
+    "summary_zh": "重打中（ch21-restart-02，准备画面）：第20章重打通关后进入 Ch.21 Kinship's Bond（Defend Nils）；准备画面 8/8 部署（Eliwood Lv3 20/20@(11,2)、Hector Lv8 26/26@(9,1)、Lyn Lv20 30/30@(11,1)、Oswin Lv20 39/39@(12,1)、Sain Lv9 24/24@(9,2)、Kent Lv9 25/25@(10,2)、Wil Lv10 28/28@(13,2)、Nils Lv1 14/14@(10,3)）；敌 13（Boss Eubans 38@(10,21)）。",
     "notes": "【CLEARED】第21章通关（Defend Nils，11 回合）；章末存档 ch21_009_cleared.sav（章末存档菜单 Ch.21: Kinship's Bond 77:58.16）；Ch.22 准备存档 ch22_001_prep.sav。存活 5/9：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23。永久损失：Isadora、Heath；Nils 为绿色 NPC，守住未阵亡。",
     "story_summary_zh": [
       "第20章通关（Defeat Oleg）后，章末存档菜单 Ch.20: New Resolve（70:57.37）→ Ch.21 Kinship's Bond 开场对话（“Jaffar.”）→ Ch.21 准备画面。",
@@ -825,8 +826,8 @@
     ],
     "prebattle_plan_zh": null,
     "deployment_zh": [
-      "最终存活 5/9：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23。",
-      "本章永久阵亡：Isadora（T9 EP，(11,5) 被围杀）、Heath（T9 EP 前线阵亡）；Nils 为绿色 NPC，守住未阵亡。"
+      "待部署 8/8：Eliwood Lv3 20/20@(11,2)（Rapier29/Mine1）、Hector Lv8 26/26@(9,1)（Iron axe18）、Lyn Lv20 30/30@(11,1)（Iron sword31/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）、Oswin Lv20 39/39@(12,1)（Javelin9/Thunder35/Elixir1）、Sain Lv9 24/24@(9,2)（空手）、Kent Lv9 25/25@(10,2)（Steel sword19/Armorslayer14/Silver bow20/Red gem1/Antitoxin2）、Wil Lv10 28/28@(13,2)（Steel bow28/Iron bow25/Torch5/0x69×1）、Nils Lv1 14/14@(10,3)（Ninis's Grace15/Pure water2）。",
+      "名单：Isadora Lv15 34/34、Merlinus 22/22 等。"
     ],
     "key_decisions": null,
     "plan_vs_result_zh": null,
