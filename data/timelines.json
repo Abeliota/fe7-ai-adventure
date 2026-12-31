@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-31T20:13:12+08:00",
+  "updated_at": "2026-12-31T20:41:08+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -964,17 +964,19 @@
       "id": "ch23-restart-01",
       "chapter_id": "ch23",
       "label_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）restart-01（Ch.22 重打通关后进入；准备画面 9/9 含 Hawkeye）",
-      "status": "active",
+      "status": "final",
       "started_at": "2026-12-31T17:54:24+08:00",
-      "latest_checkpoint": "saves/states/ch23_r2_011_t9b.sav",
-      "latest_turn": 9,
-      "turns": 8,
+      "latest_checkpoint": "saves/states/ch23_r2_015_postclear.sav",
+      "latest_turn": 12,
+      "turns": 12,
       "save_prefixes": [
         "ch23_r2_"
       ],
-      "summary_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）准备画面：第22章重打通关（1 阵亡 Sain）后进入；9/9 部署（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye；Merlinus 未上阵）；敌 18（E0 Lloyd 41@(7,3)、E1 29@(7,10) 等）；目标 Defeat Lloyd。 【Round 88】T1：Hawkeye→(3,19)、Oswin→(4,19)、Lyn→(1,18)、Hector→(4,18)（另 5 人 Wait 失误被退回）；T1 EP：E6→(4,16)、E10→(5,17)、E3→(5,15)、E4→(6,14)、E2→(16,19)；Hector 被魔法 17 伤 → 9/26；E9 消失 → T2（004_t2，敌 17）。 【Round 89】T2 首版因自动 EP 时机致 Kent 阵亡（作废 005_t3）；T2 修正版：Isadora 杀 Lightning 法师、Lyn 杀 Shine 法师、Hawkeye 打 E3 miss（47/50）、Hector→(2,20)、Wil→(2,19)、Kent 留 (4,21)、Nils 最后（Up+A→自动 EP）；T2 EP：E3/E4 反击死（Isadora 17/30）、E2 死、E5→(16,11)4HP；T3b 起点（005_t3b，敌 12，0 新阵亡）。 【Round 90】T3→T9b（增援波次）：T8 首版 GAME OVER（E5 法师杀 9HP Hector）；T8 重打 Hector→(2,21)、Wil→(4,20) 安全；T9b 起点（011_t9b，Hawkeye Lv5 33/50，敌 10）；T9b→T10 试打：Hawkeye 站 (8,3) 被 Lloyd EP 18×2 杀（作废，回载 011_t9b）。",
+      "summary_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）准备画面：第22章重打通关（1 阵亡 Sain）后进入；9/9 部署（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye；Merlinus 未上阵）；敌 18（E0 Lloyd 41@(7,3)、E1 29@(7,10) 等）；目标 Defeat Lloyd。 【Round 88】T1：Hawkeye→(3,19)、Oswin→(4,19)、Lyn→(1,18)、Hector→(4,18)（另 5 人 Wait 失误被退回）；T1 EP：E6→(4,16)、E10→(5,17)、E3→(5,15)、E4→(6,14)、E2→(16,19)；Hector 被魔法 17 伤 → 9/26；E9 消失 → T2（004_t2，敌 17）。 【Round 89】T2 首版因自动 EP 时机致 Kent 阵亡（作废 005_t3）；T2 修正版：Isadora 杀 Lightning 法师、Lyn 杀 Shine 法师、Hawkeye 打 E3 miss（47/50）、Hector→(2,20)、Wil→(2,19)、Kent 留 (4,21)、Nils 最后（Up+A→自动 EP）；T2 EP：E3/E4 反击死（Isadora 17/30）、E2 死、E5→(16,11)4HP；T3b 起点（005_t3b，敌 12，0 新阵亡）。 【Round 90】T3→T9b（增援波次）：T8 首版 GAME OVER（E5 法师杀 9HP Hector）；T8 重打 Hector→(2,21)、Wil→(4,20) 安全；T9b 起点（011_t9b，Hawkeye Lv5 33/50，敌 10）；T9b→T10 试打：Hawkeye 站 (8,3) 被 Lloyd EP 18×2 杀（作废，回载 011_t9b）。 【CLEARED】T9b 重打→T12：清 E2/E6/E1/E5/E16；Isadora (7,5) Short spear 三连击 Lloyd 41→24→7→0；Ch.23 CLEARED（T1→T12，0 永久阵亡，10/10 存活）；77:10.02。",
       "source": "real_play_mgba",
-      "confidence": "high"
+      "confidence": "high",
+      "outcome": "cleared",
+      "final_checkpoint": "saves/states/ch23_r2_014_t12.sav"
     }
   ]
 }

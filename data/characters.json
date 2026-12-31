@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-31T20:13:12+08:00",
+  "updated_at": "2026-12-31T20:41:08+08:00",
   "characters": [
     {
       "id": "eliwood",
@@ -2193,7 +2193,7 @@
       ],
       "biography_zh": "凯林的骑士，严谨守礼；赛因的搭档。",
       "current_status": "active",
-      "status_note_zh": "第20章重打 restart-02（用户新规每场最多战损1人）中存活（T9 起点 ch20_r2_004_t9.sav）；旧线阵亡已作废。",
+      "status_note_zh": "第23章 CLEARED：Lv10 7/26（T10 杀 E5 法师；曾与 E6 换血），存活。",
       "ai_evaluation_zh": "最终线活着；旧线阵亡仅作为废弃时间线历史保留。",
       "development_zh": "曾因 Turn2 阵亡成为 Ch8 第1次正式时间魔法；重排后存活至终章。",
       "snapshots": [
@@ -2347,7 +2347,7 @@
       ],
       "biography_zh": "旅途中加入的弓手；谨慎的远程输出。",
       "current_status": "active",
-      "status_note_zh": "第20章重打 restart-02（用户新规每场最多战损1人）中存活（T9 起点 ch20_r2_004_t9.sav）；旧线阵亡已作废。",
+      "status_note_zh": "第23章 CLEARED：Lv11 28/29（T9b 击杀 E6），存活。",
       "ai_evaluation_zh": "Ch3 在遗迹上四箭击破 Migal。",
       "development_zh": "未在艾利乌德篇当前队。",
       "snapshots": [],
@@ -3248,10 +3248,10 @@
       "stories": [
         "艾利乌德篇"
       ],
-      "biography_zh": "第21章自动加入的圣骑士（Silversword 等）；T9 EP 在 (11,5) 被围杀。",
-      "current_status": "standby",
-      "status_note_zh": "第21章尚未在新规下重打（旧线 ch21-restart-01 阵亡已作废）；待第20章重打通关后重打。",
-      "ai_evaluation_zh": "",
+      "biography_zh": "第21章自动加入的圣骑士（Silver sword、Short spear）。第23章重打（ch23-restart-01）为通关 MVP：用 Short spear（射程 1-2；Lloyd 的 Silver sword 射程 1 无法反击）在 (7,5) 原地三连击 Lloyd（41→24→7→0；命中 3/3），并升 Lv4→Lv5（T10）→Lv6（T12）；T9b EP 被围攻至 7/31 仍存活。",
+      "current_status": "active",
+      "status_note_zh": "第23章 CLEARED 后：Lv6 32/32、Short spear 10 发，仍存活。",
+      "ai_evaluation_zh": "第23章 MVP：安全 2 格输出击破 BOSS Lloyd。",
       "development_zh": "",
       "snapshots": [],
       "evaluations": [],
@@ -3297,9 +3297,9 @@
       "stories": [
         "艾利乌德篇"
       ],
-      "biography_zh": "第22章章末随 Athos 剧情加入（“I am Hawkeye, defender of this desert.”）；第23章 Four-Fanged Offense 起作为我方上阵：Lv4 50/50HP，0x24×20（铁斧/战斧类）。 第23章重打（ch23-restart-01）：T3→T9b 表现为 50HP 主坦（Lv4→Lv5，33/50）；T9b 试打站 (8,3) 被 Lloyd EP 18×2 反杀（1/1 试打阵亡）→ 已回载 011_t9b.sav 重打，不计永久阵亡。",
+      "biography_zh": "第22章章末随 Athos 剧情加入（“I am Hawkeye, defender of this desert.”）；第23章 Four-Fanged Offense 起作为我方上阵：Lv4 50/50HP、Killer axe。第23章重打（ch23-restart-01）：T1→T12 全程存活（Lv4→Lv5，T12 时 31/50）；T10 试打曾站 (8,3) 被 Lloyd EP 18×2 反杀，已回载 011_t9b 重打，不计永久阵亡。",
       "current_status": "active",
-      "status_note_zh": "第23章 T9b 起点 Lv5 33/50@(8,4)；复盘点：saves/states/ch23_r2_011_t9b.sav。",
+      "status_note_zh": "第23章 CLEARED：Lv5 31/50，存活；随队进入 Ch.24。",
       "ai_evaluation_zh": "",
       "development_zh": "",
       "snapshots": [],

@@ -910,3 +910,20 @@
   - **T9b EP：Lloyd 主动攻击相邻的 Hawkeye (8,3)**：18×2 → **Hawkeye 33→0 阵亡（flag 0x5）**；Hawkeye 的 31% 反击命中一次 → **Lloyd 41→20**。同 EP：Nils 14→4（E6 10HP@(3,21) 打 Nils 10 伤）、Lyn 23→14、Kent 17→12；E5→(4,16)；E1/E14 消失；E15 1@(12,2)；E16 未动。
   - **T10 试打（`ch23_r2_012_t10.sav`，作废）**：Hawkeye 阵亡（本关第 1 名，但属违规试打，**已决定回载 011_t9b.sav 重打 T9b，不计入永久阵亡**）。
   - **★教训**：**绝不要在 EP 结束时让任何单位（含 Hawkeye）留在 Lloyd 相邻格**——Lloyd 的反击/主动攻击是 18×2=36 伤害、近 100% 命中，可秒杀 33HP 的 Hawkeye；要打 Lloyd 必须用 **2 格射程（Isadora Short spear / Wil Steel bow）**，Lloyd（Silver sword 射程 1）不能反击；或先让单位满血（≥37HP，如 Hawkeye 吃 Oswin 的 Elixir 到 50）再贴身。
+
+
+## R1360 第23章重打（Round 89/256）：T9b 重打→T12 **★第23章 Four-Fanged Offense CLEARED（0 阵亡、10/10 存活）**——Isadora Short spear 三连击 41→24→7→0 击破 Lloyd
+- **T9b 重打（`011_t9b.sav`→`012_t10.sav`）**：Lyn 原地 Iron sword 击杀 1HP E2（15×2/100%）✓；Kent→(5,17) Steel sword 打 E6（22HP）：12 伤 → **E6 10HP**，Kent 被反 8 → 17/26 升 Lv10；**Wil→(4,19) Steel bow 射 E6（15 伤/71%）→ 命中击杀**（Wil 升 Lv11 28/29）；E6 死 → Nils/Hector 安全。Isadora→(7,9)；**Eli→(1,22)、Hector→(2,22)**（距 E5/E6 威胁 ≥7 格）；Oswin/Hawkeye 待命；Nils 最后（自动 EP）。
+  - **T9b EP**：Isadora 14→**7/31**（被 E3/E4/E1 围攻）；E3(22@9,8)/E4(23@10,5)/E14 消失；**E1 剩 1HP@(8,9)**；E5→(4,16)；E15 1@(12,2)；E16 未动@(11,1)。→ **T10 敌仅 5**（Lloyd 41、E1 1、E5 23、E15 1、E16 23）。
+- **T10（`012_t10.sav`→`012_t10mid.sav`→`013_t11.sav`）**：**Isadora (7,9) 7HP→(7,5)**（2 格射程位），用 **Short spear 打 Lloyd**：预测 **Lloyd 41HP、反击栏 “--”（射程外不能反击）**；Isadora 7HP、17 伤、命中 55%、暴击 0 → **命中 → Lloyd 41→24**；Isadora 升 **Lv5**（exp 1）。Lyn→(8,8) 杀 E1（1HP@(8,9)，Iron sword 15 伤/100%）；**Kent→(4,17) Steel sword 打 E5 法师：击杀**（Kent 吃 5 → 7/26）；Wil 待命；其余待命；Nils 最后（自动 EP）。
+  - **T10 EP**：E16 弓 (11,1)→(9,3)，射 Hawkeye (8,4) 2 伤 → **33→31**；其余不动。
+- **T11（`013_t11.sav`→`014_t12.sav`）**：**Lyn (8,8)→(9,4) Iron sword 杀 E16 弓（23HP@(9,3)，15×2、命中 100%）** ✓；**Isadora (7,5) 原地 Short spear 打 Lloyd（24HP）：55% → 命中 → Lloyd 24→7**（exp 13）；其余待命；Nils 最后（自动 EP）。EP 无事。→ T12 敌仅 Lloyd 7@(7,3) + E15 1@(12,2)。
+- **T12（`014_t12.sav`）**：Isadora 原地 Short spear 打 7HP Lloyd：命中 → **Lloyd 0/41 → 击败 Lloyd** → **第23章 CLEARED！**（Isadora 升 Lv6 exp 6）。三发 Short spear **全中**（55%×3）。
+- **章末剧情**：Lloyd 被打倒后 → Pent/Louise 回来：`Lord Pent! Lady Louise!` `Sorry to have kept you waiting.` → 「Queen Hellene is looking for something...」「We have until the morning of the tenth day from today.」「The decision is yours.」「We'll do it.」→ 存档菜单：**Ch.23: Four-Fanged Offense | PLAYTIME 77:10.02**（Ch.22 通关时 76:23.14）→ Save/Quit → **Ch.24: Unfulfilled Heart（暂译「未竟之心」）开场**（Bern 王家、Fire Emblem 失窃、潜入王宫；Zephiel/Guinivere/Murdock 等长剧情进行中；`ch24_r2_000_story.sav`）。
+- **第23章总结**：T1→T12，**0 永久阵亡**（Sain 的阵亡属 Ch.22）；10/10 存活（Eliwood 21/21、Hector 9/26、Lyn 23/30、Oswin 37/39、Kent 7/26、Wil 28/29、Nils 14/14、Isadora Lv6、Hawkeye Lv5 31/50、Merlinus 24/24）。**MVP：Isadora**（2 格 Short spear 三连击 41→24→7→0 击破 Lloyd；Lv4→Lv6）。
+- **★FT 教训汇总**：
+  1. **Lloyd 是“守卫型”：只有当我方单位停在 Lloyd 相邻格时，它才会在 EP 主动攻击**（18×2、命中 100、暴击 8）→ 绝不让 EP 结束时有单位与 Lloyd 相邻；**用 2 格射程（Isadora Short spear 射程1-2 / Wil Steel bow）**，Lloyd（Silver sword 射程1）无法反击（FC 反击栏 “--”）。
+  2. Isadora Short spear 对 Lloyd：17 伤、命中 55%、暴击 0；T10 起每回合原地输出；命中 3 连 → 3 回合击破。若 miss 就等下一回合（无风险）。
+  3. **Hector 阵亡=GAME OVER**（T8 首版教训）；E5 法师 (0,15)/(4,14)/(4,16) 威胁半径 7；Hector 必须躲在安全格（(2,22)/(2,21)）。
+  4. 波次增援不断：E1/E2/E3/E4/E5/E6/E7/E8/E11-E16 槽位会被复用；T7-T9b 每回合都有新敌从 Lloyd 旁（(7,5)/(8,5)/(10,5)/(10,6)）和左侧后排（(0,15)/(0,16)）出现。清完后 T10 只剩 5 敌，才能专心打 Lloyd。
+  5. **击杀顺序**：先清靠近后排的 E2(1HP)/E6(10HP)（保 Hector/Nils），再处理 E16 弓（它会射 Hawkeye/威胁 7HP Isadora），最后只留 Lloyd。
