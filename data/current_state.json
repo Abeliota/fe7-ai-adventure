@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
   "id": "state-ch25-restart-01-t2",
-  "updated_at": "2027-01-01T00:42:51+08:00",
-  "observed_at": "2027-01-01T00:42:51+08:00",
+  "updated_at": "2027-01-01T01:52:14+08:00",
+  "observed_at": "2027-01-01T01:52:14+08:00",
   "mode": "playing",
-  "status_label": "第25章 T2 起点（Seize throne）——T2 首版 2 阵亡（Kent 被 E7/E9 夹击、Nils 被 E19 Bolting）违规，已回载 002_t2；★雪地 2/格；Kent 13/26⚠；敌 25（E7 28@(3,19)、E9 28@(3,14)、E19 22@(14,19) Bolting、新敌 E25/E26 待出现）",
+  "status_label": "第25章 T2 起点（Seize throne）——T2 重打 4 版均未过：Nils 纯水生效但 Eli 被 E19 Bolting 秒杀（T3e GAME OVER）；T3c/T3d（1 阵亡 Nils、Hector 7）为规则内备选；下轮 T2 v3：Eli→(6,23)、Hector→(4,19)/(4,20) 脱射程、Nils 纯水",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch25_r2_002_t2.sav",
   "chapter_id": "ch25",
@@ -13,7 +13,7 @@
   "turn": 2,
   "phase": "player_phase_start",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "Ch.25 T1：Nils→(8,23)；Isadora/Lyn 打 E7 不可达（雪地 2/格）；EP E7→(3,19) 打 Kent 26→13；E19→(14,19) → T2。T2 首版：Kent 撤不开、Lyn 打 E7 仅 2 伤；EP 2 阵亡（Kent 13HP 被 E7/E9 夹击；Nils 14HP 被 E19 Bolting）→ 违规回载 002_t2。",
+  "progress_zh": "Ch.25 T1→T2（Kent 13/26，雪地 2/格）；T2 重打 v1b/v1c/v1d：Physic 治 Kent 13→26 ✓、Kent→(5,21) ✓、Nils Pure water 生效 ✓（14→存活）；但：Nils 在 (7,23) 仍被 E19 (13,19) 10 格击杀（→T3c/T3d，1 阵亡 Nils，Hector 7，规则内备选未采用）；Nils 纯水后 E19 改打 21HP Eli → 一击 ≥21 → GAME OVER（T3e 作废）。",
   "recovery_point": "saves/states/ch25_r2_002_t2.sav",
   "recovery_point_description": "第25章 T2 起点（ch25_r2_002_t2.sav，HUD「Eliwood | Seize throne | HP21/21」）。我方：Eliwood Lv4 21/21@(6,21)、Hector Lv8 26/26@(6,19)、Lyn Lv20 30/30@(5,20)、Oswin Lv20 39/39@(7,20)、**Kent Lv10 13/26@(3,21)⚠**、Wil Lv11 29/29@(4,21)、Nils Lv1 14/14@(8,23)、Isadora Lv7 33/33@(5,22)、Hawkeye Lv6 51/51@(7,22)、Louise Lv4 28/28@(8,22)、Pent Lv7 33/33@(5,23)（Elfire 22、Physic 10）、Merlinus Lv13 26/26@(1,19)。敌 25：E0 41@(21,4) Kenneth（Throne，boss）、E1 22@(21,6)、E2 22@(20,10)、E3 23@(22,10)、E4 22@(21,10)、E5 29@(7,6)、E6 28@(8,7)、E7 28@(3,19) cls68 lv3、E8 29@(6,7)、E9 28@(3,14) cls52 lv8、E10 23@(10,8)、E11 22@(19,16)、E12 22@(20,16)、E13 23@(13,9)、E14 27@(10,15)、E15 25@(2,2)、E16 21@(1,2)、E17 21@(3,2)、E18 23@(12,13)、E19 22@(14,19)、E20 23@(16,20)、E21 28@(20,22)、E22 30@(21,22)、E23 21@(4,14)、E24 22@(2,14)。",
   "previous_stable_checkpoint": "saves/states/ch25_r2_001_t1.sav",
@@ -289,9 +289,10 @@
     ]
   ],
   "next_actions_zh": [
-    "当前恢复点 = saves/states/ch25_r2_002_t2.sav（Ch.25 T2 起点，Kent 13/26，敌 25；T3 首版 2 阵亡已作废）。",
-    "T2 重打方案：① Nils：Item→Pure water→Use（+7 魔防）防 E19 Bolting；② Pent Physic 治 Kent 13→26；③ Kent 移至 (5,21)?（被 Eli/Lyn 挡住 E7 近战位；需实测）或留 (3,21) 但需杀/挡 E7/E9；④ 打 E7 (3,19) 用 Louise/Wil 远程或 Pent Elfire（2 格），别用 Lyn（2 伤）；⑤ 用 do_end/待命推进；先解决近处 E7/E9/E23/E24 再向王座 (21,4) 推进（Eliwood 需杀 Kenneth 41HP 后 Seize）。",
-    "注意：雪地 2/格；E19 Bolting 射程 3-10；新敌 E25/E26 从 (0,8)/(0,10) 来；每场 ≤1 阵亡（Ch.25 目前 0 永久阵亡）。"
+    "当前恢复点 = saves/states/ch25_r2_002_t2.sav（Ch.25 T2 起点，Kent 13/26，敌 25）。",
+    "T2 v3：① Pent (5,23) Staff→Physic→Kent 13→26；② Kent→(5,21)；③ Eli→(6,23)（脱 E19 射程；先实测可达）；④ Hector→(4,19) 或 (4,20)（脱 E14 射程 9）；⑤ Nils：原地 (8,23) Item→Pure water→Use（已验证：14/14 存活）或 →(7,23)+纯水；⑥ 其余待命 → do_end → 观察 EP：目标 E19 打 Nils（→3 左右）、E14 打 Oswin（→20），Eli/Hector 安全。",
+    "若 T2 v3 仍失败：改用备选 ch25_r2_003_t3d.sav（1 阵亡 Nils、Hector 7）继续；T3 先 Pent Physic 治 Hector 7→21 并避开 E14/E19/E7/E9。",
+    "注意：Eli 绝不可在 E19 Bolting 射程（≤10）内；Hector 不可被 E14 打（19 伤）后再挨 E19/E7/E9；每场 ≤1 阵亡（Ch.25 目前 0 永久阵亡）。"
   ],
   "uncertainties": [
     "Ch.25 标题 Battle Before Dawn 待确认；Bolting 确切伤害（Nils 14 一发死 → 伤害≥14）；Pure water/Ninis's Grace 效果；敌方 AI（哪些主动）。"
@@ -301,7 +302,10 @@
     "ch25_prep": "saves/states/ch24_r2_016_prep.sav",
     "ch25_prep_shot": "screenshots/highlights/ch25/ch25_r2_prep.png",
     "ch25_t1_shot": "screenshots/highlights/ch25/ch25_r2_t1.png",
-    "ch25_t2": "saves/states/ch25_r2_002_t2.sav"
+    "ch25_t2": "saves/states/ch25_r2_002_t2.sav",
+    "ch25_t3c_alt": "saves/states/ch25_r2_003_t3c.sav",
+    "ch25_t3d_alt": "saves/states/ch25_r2_003_t3d.sav",
+    "ch25_t2_preEP_pw": "saves/states/ch25_r2_002_t2r4_preEP.sav"
   },
   "notes": [
     "第20章已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37）；存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Nils、Kent（Merlinus HP0 后撤退/存活，非永久损失）。",
@@ -344,7 +348,8 @@
     "Round 95：T8b 重打成功（Hector 退 (12,12)、Louise (13,12) → EP Hector 只 -7）→ T9c（Louise 原地杀 E7 保 Nils）→ T10e（012_t10e，Turn 10/11，敌 10；Wil 4、Louise 22）。T10e 两版 GAME OVER：E11/E13 双打 Eli 21 → 阵亡（Eli 无法撤 (7,14) 等格）；已回载 012_t10e。下轮：先处理 E11/E13 至少其一即可通关。详见 R1366。",
     "Round 96：**Ch.24 Unfulfilled Heart CLEARED**（T1→T11，Survive 11 回合，0 永久阵亡、12/12 存活）。T10e4：先 Wil→(9,16)、Pent 杀 E11、Isadora 杀 E5 → T11b：Hawkeye 杀 E13 → 通关。章末剧情进行中（ch24_r2_015_poststory.sav：Jaffar/Nino 暗杀 Zephiel 等）。详见 R1367。",
     "Round 97：Ch.24 章末剧情 → Ch.25「Seize throne」准备画面（11/11 + Merlinus Lv13）→ T1 侦察（敌 25：E0 41@(21,4)、E19 Bolting、多 Thunder 法师）。存档 ch25_r2_001_t1.sav。详见 R1368。",
-    "Round 98：Ch.25 T1→T2（Kent 26→13、E7→(3,19)、E19→(14,19)）。T2 首版 2 阵亡（Kent 被 E7/E9 夹击、Nils 被 E19 Bolting）→ 违规回载 002_t2。发现：★雪地 2/格；王座 (21,4) 上是 Kenneth 41HP（boss）；E19 Bolting 射程 3-10；E7 Short spear 高防（Lyn 2 伤）；新敌 E25/E26。详见 R1369。"
+    "Round 98：Ch.25 T1→T2（Kent 26→13、E7→(3,19)、E19→(14,19)）。T2 首版 2 阵亡（Kent 被 E7/E9 夹击、Nils 被 E19 Bolting）→ 违规回载 002_t2。发现：★雪地 2/格；王座 (21,4) 上是 Kenneth 41HP（boss）；E19 Bolting 射程 3-10；E7 Short spear 高防（Lyn 2 伤）；新敌 E25/E26。详见 R1369。",
+    "Round 98 续：T2 重打 v1b/v1c/v1d。发现：E19 0x3a Bolting 21HP Eli 秒杀（≥21）；Nils 纯水 +7 魔防可存活（14/14）；Nils (7,23) 仍在 E19 射程；E14 射程 9 打 Hector 19；T3c/T3d = 1 阵亡 Nils 备选；T3e GAME OVER 作废。详见 R1370。"
   ],
   "recovery_point_sha256": "a24e9010f12349d3377bc62b3c8c2b7c890175d3d65e399993f2d3ae561f6407",
   "enemy_scanned_count": 25,
@@ -416,7 +421,8 @@
     "【Ch.24 CLEARED】ch24-restart-01：T1→T11（Survive 11 回合），0 永久阵亡、12/12 存活；MVP Pent（Physic + Elfire）。",
     "【下一章】Ch.25（待确认）：章末剧情进行中；到达准备画面后新增 ch25 条目/时间线；每场 ≤1 阵亡。",
     "【Ch.25 重打】ch25-restart-01：T1 起点（ch25_r2_001_t1.sav，Seize throne，敌 25；11/11 + Merlinus）；每场 ≤1 阵亡（目前 0）。",
-    "【Ch.25 T2 重打】回载 ch25_r2_002_t2.sav（Kent 13/26；雪地 2/格；E19 Bolting 射程 3-10；王座 (21,4) = Kenneth 41HP boss）；每场 ≤1 阵亡（T2 首版 2 阵亡已作废）。"
+    "【Ch.25 T2 重打】回载 ch25_r2_002_t2.sav（Kent 13/26；雪地 2/格；E19 Bolting 射程 3-10；王座 (21,4) = Kenneth 41HP boss）；每场 ≤1 阵亡（T2 首版 2 阵亡已作废）。",
+    "【Ch.25 T2 v3】回载 ch25_r2_002_t2.sav；Eli→(6,23) 脱 Bolting；Hector→(4,19)/(4,20) 脱 E14；Nils Pure water（存活验证）；Kent Physic→26→(5,21)。备选 003_t3d（1 阵亡 Nils）。"
   ],
   "formal_time_magic_used": 0,
   "saved_by_16x_restart": [
@@ -561,7 +567,13 @@
     "【Ch25 ★王座与 boss】王座在 (21,4)，上面是 **Kenneth 41/41**（cls228 lv13，0x42×20；Throne DEF+2/AVO+20）→ 击杀 Kenneth 后让 Eliwood 到 (21,4) Seize。",
     "【Ch25 ★E19 Bolting（0x3a×5，射程 3-10）】E19 22@(14,19) T2 首选击杀 14HP Nils（一发 14→0）→ Nils 必须先自保：Pure water（+7 魔防）使 Bolting 伤害降 7（14-16 → 7-9：存活）；Nils 雪地 2 步逃不出 10 格射程（需距 (14,19) ≥11）。",
     "【Ch25 E7】cls68 lv3 28HP Short spear（重甲高防、1-2 格）：Lyn Iron sword 仅 2 伤；T2 反击 Kent 13。用魔攻/银弓/银武；它 T2 位置 (3,19)（T1 EP 从 (3,16) 前进）。",
-    "【Ch25 T2 首版教训】Kent 13HP 不治必死（E7 13 + E9 ~16 夹击）；Pent Physic 治 Kent 13→26 可抗 1 下；同时需让 E7/E9 至少一个打不到或被杀。New: E25 28@(0,8)、E26 28@(0,10) 将出现。"
+    "【Ch25 T2 首版教训】Kent 13HP 不治必死（E7 13 + E9 ~16 夹击）；Pent Physic 治 Kent 13→26 可抗 1 下；同时需让 E7/E9 至少一个打不到或被杀。New: E25 28@(0,8)、E26 28@(0,10) 将出现。",
+    "【Ch25 ★E19 Bolting 秒杀 Eli】0x3a×4（射程 3-10）：对 21HP Eliwood 一击 ≥21 伤害（GAME OVER）；对 14HP Nils ≥14。→ Eli 必须在 E19 射程外（距 (14,19)/(15,20)/(13,19) ≥11），或让 Nils（带 Pure water）当目标。",
+    "【Ch25 ★Nils 续航】Nils 在 (7,23) 仍处 E19 射程（E19 移到 (13,19) 后 dist 10）；Nils 在 (8,23)+Pure water 存活（T3e：14/14）；Pure water 用法：Nils 原地 → 菜单 Item → Down 到 Pure water → A → 菜单 Use → A（直接使用，无确认；flag 0x2、数量 2→1、+7 魔防；Ninis's Grace 只有 Trade/Discard 不能用）。注意 sel_pos 选中后须再按一次 A 才弹菜单。",
+    "【Ch25 E14（0x41×4，射程约 3-9）】cls228 lv5 27HP：从 (10,15)/(11,15) 打 (6,19) 9 格 → 19 伤（Hector 26→7）；从 (10,15) 打 (6,21) 10 格未打 → 推断射程 9。→ Hector 需在 E14 射程外（(4,19)/(4,20) 距离 11/12）。",
+    "【Ch25 T2 雪地困局与 v3 方案】E19 优先击杀（Eli 21 被秒）/最低 HP；E14 打 Hector 19。T2 v3：① Physic 治 Kent 13→26；② Kent→(5,21)；③ Eli→(6,23)（2 步雪地，需实测）；④ Hector→(4,19)/(4,20)（脱 E14 射程）；⑤ Nils 纯水（(8,23) 已验证存活 或 (7,23)+纯水）；→ 期望 E19 打 Nils（14→3）、E14 打 Oswin (39→20)，T3 才可打。",
+    "【Ch25 T2 可达实测】Nils→(7,23)/(6,23)/(9,23) ✓；Kent→(5,21)/(4,20)/(3,22)/(2,21)/(1,21) ✓；Eli (6,21)→(4,22) ✗（3 步=6>mov 5）；Hector (6,19)→(4,19)/(4,20) 理论 2 步 ✓（待实测）。",
+    "【Ch25 备选】ch25_r2_003_t3c.sav / 003_t3d.sav：1 阵亡 Nils（规则允许）、Hector 7/26、27 敌、E19 在 (13,19)/(15,20)。若 T2 v3 失败可从此继续（但 T3 Hector 7 需先治/避 E14/E19/E7/E9 集火）。"
   ],
   "chapter": 25
 }
