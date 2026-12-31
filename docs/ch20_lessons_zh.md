@@ -30,7 +30,7 @@
   - 已存 T3 局面 ch20_005_t3.sav（Wil 4HP，不乐观），并回载 **ch20_004_t2.sav**。
 
 - **R1294 T2→T4（第3次 T2）**：T2 Eli→(5,9)；Oswin Rescue Nils；Wil 杀 E9 → T2 EP Wil 23→4；T3：Oswin Javelin 打 E12（24→8）、Kent→(6,8) 杀 E12（Kent 24→13，升 Lv9）、Eli→(6,10) 打 E7（21→1，Eli 19→11）→ T3 EP：**Wil 阵亡**（4HP 被 E1/E8 围），**Eli 11→5**。
-- **T4 起点**：Eli 5@(6,10)（**危险**：E1 13HP@(6,9) 贴身、E7 1HP@(7,10)、E8 21HP@(8,10)）；Oswin 39@(7,6) 背 Nils；Kent 13@(6,8)；Sain 19@(8,7)；Hector 26@(6,7)；Lyn 28@(4,7)；**Wil 阵亡**；敌 17（E2 22@14,7；E4 25@13,7；E10 24@9,7；E11 19@7,8；新 E9 27@23,0；Boss 42@24,13）。
+- **T4 起点**：Eli 5@(6,10)（**危险**：E1 13HP@(6,9) 贴身、E7 1HP@(7,10)、E8 21HP@(8,10)）；Oswin 39@(7,6) 背 Nils；Kent 13@(6,8)；Sain 19@(8,7)；Hector 26@(6,7)；Lyn 28@(4,7)；**Wil 阵亡**；敌 18（E2 22@14,7；E4 25@13,7；E10 24@9,7；E11 19@7,8；新 E9 27@23,0；Boss 42@24,13）。
 - ★教训：Wil 在 T2 杀 E9 后必被 E12/E7 打残 → T3 必死；**第20章必须尽早让 Hector/Sain 拿武器（斧/枪）分担输出**，不能只靠 Oswin/Kent/Eli。
 - 存档：ch20_006_t4.sav。
 
@@ -60,7 +60,7 @@
 - **Trade 选目标要用方向键**：Nils 的 Trade → 伙伴界面（默认 Oswin）→ 按 **Down×2 选到 Eliwood**（OCR 显示 "Eiwood | Rapier 33 | Mine 1"）→ A → 交易界面（Ninian | Eliwood）。
 - T3：Nils → Trade → 给 Eli **Elixir**（Eli 物品：Rapier33 / Mine1 / **Elixir 3**）；**Eli 用 Elixir：13→19HP 回满**（Elixir 3→2）。Nils 剩：Ninis's Grace 15 / Iron axe 45。
 - T3 其余等待 → EP：**Eli 19→3HP**（E1 Steel sword + E7 Shine）、**Sain 24→13**、**Wil 23→13**；Nils 6/14 未受伤。
-- **T4 起点**：Eli 3@(7,8)；Sain 13@(8,7)；Wil 13@(7,9)；Oswin 39@(7,6)；Hector 26@(6,7)；Lyn 28@(4,7)；Kent 24@(5,8)；Nils 6@(7,7)；Merlinus 21@(2,7)；金币 9330G；敌 17。
+- **T4 起点**：Eli 3@(7,8)；Sain 13@(8,7)；Wil 13@(7,9)；Oswin 39@(7,6)；Hector 26@(6,7)；Lyn 28@(4,7)；Kent 24@(5,8)；Nils 6@(7,7)；Merlinus 21@(2,7)；金币 9330G；敌 18。
 - 存档：ch20_010_t4.sav。
 - **推送问题已解决**：git 直连 github.com 会 reset/超时（ping 也不通），但本机有代理 **127.0.0.1:7890**（IE 代理设置）→ `git config http.proxy http://127.0.0.1:7890` + `git config https.proxy ...` 后 push 成功（95f1911d..75dd9be0）。以后直接 `git push origin main` 即可。
 
@@ -99,7 +99,7 @@
 - **重大发现：Lyn 的 Mani Katti 已不在物品栏**（T5 查内存：Lyn 物品=Red gem / Horseslayer 16 / Longbow 20 / Orion's Bolt / Torch 5）→ T4 杀 E1 后 Mani Katti 用尽（之前只看到 "16" 可能是耐久）。**现在 Lyn 只能用 Horseslayer（对骑兵特效）/ Longbow / Torch**。教训：武器耐久要盯紧，Lyn 的核心武器已没了。
 - T5：**Wil →(3,7) Steel bow 打 E10**（7×2=14 ≥ 11 ✓ 击杀，Wil 升 Lv10 4/28）；**Kent →(9,8) Armorslayer 打 E4**（25→13，E4 反击 Poison axe：Kent 21→16，**Kent 中毒**，EXP6）；Lyn →(7,8)（**该位置对 E2 距离 4，对 E4 距离 3 但菜单无 Attack**——Longbow 射程 2-3 也没给 Attack，原因待查；也许 Longbow 只能打 2-3 但 E4 在 (9,7) 距离=3 应该可以，可疑）；Eli/Hector/Oswin/Sain 等待。
 - T5 EP：**敌方恢复了攻击！** **E11(3,6) 杀 Wil（4HP）**；E4/E2 打 Kent（16→8）；其余 0 伤害。→ **T3 EP/T4 EP 的"0 伤害"只是巧合/目标问题，不能依赖**。
-- T6 起点（ch20_014_t6.sav）：Eli 19/20@(5,8)；Hector 26@(7,7)；Lyn 28/29@(7,8)；Oswin 39@(7,6)（背 Nils 6）；Sain 19/24@(8,7)；Kent 8/25@(9,8)（中毒）；**Wil 阵亡**；敌 17：E11 24@(3,6)、E4 1@(10,8)、E2 22@(11,8)、E3 21@(10,3)、E1 20@(21,7)、E5 24@(19,5)、E7 26@(19,6)、E8 20@(20,5)、E9 23@(25,1)、E10 23@(25,14)、Boss 42@(24,13)。
+- T6 起点（ch20_014_t6.sav）：Eli 19/20@(5,8)；Hector 26@(7,7)；Lyn 28/29@(7,8)；Oswin 39@(7,6)（背 Nils 6）；Sain 19/24@(8,7)；Kent 8/25@(9,8)（中毒）；**Wil 阵亡**；敌 18：E11 24@(3,6)、E4 1@(10,8)、E2 22@(11,8)、E3 21@(10,3)、E1 20@(21,7)、E5 24@(19,5)、E7 26@(19,6)、E8 20@(20,5)、E9 23@(25,1)、E10 23@(25,14)、Boss 42@(24,13)。
 - ★教训：**4HP 的 Wil 站在 (3,7) 会被 E11(4,8) 直接杀掉**——Wil 攻击后无法再移动；应该在 T5 让 Wil 攻击 E11（从 (3,9)? hmm）或先杀 E11 再让 Wil 动；或干脆让 Wil 远离。
 - T6 计划：杀 E11(24@3,6)（Lyn Horseslayer 对骑兵 16×2=32 或 Eli+others）、收 E4(1HP@10,8)、E2(22@11,8)；Kent 中毒 8HP 需后撤/治疗。
 
@@ -117,7 +117,7 @@
   - **Sain →(7,6) 进武器店**：买到 **Iron lance（0x14，耐久 45）**，花了 360G（**金币 9600→9240G**）。Sain 装备 Iron lance 可正常作战。
   - **Hector →(10,7) Rescue Kent**：Hector Aid12 ≥ Kent Con9 → **Hector 成功背起 Kent（Kent 0x21 在 (10,7)，8HP 脱离前线）**。
 - T6 EP：仅 **Merlinus 21→11HP**（E11 残血在 (2,8) 贴身打了 Merlinus），其余我方无人掉血（Kent 在背上也没掉血、毒伤本回合未致死）。
-- **T7 起点（ch20_015_t7.sav）**：我方 Eli 19/20@(9,8)、Hector 26@(10,7)（背 Kent 8/25）、Lyn 28/29@(4,7)、Oswin 39@(5,6)（背 Nils 6/14，Nils 带 Elixir×3）、Sain 19/24@(7,6)（Iron lance）、Merlinus **11/21@(2,7)**；敌 17：**E11 10HP@(2,8)**（贴 Merlinus，**T7 第一优先集火秒掉保护 Merlinus**）、E1 20@(16,7)、E8 20@(17,7)、E5 24@(19,10)、E7 26@(19,11)、Boss 42@(24,13)。
+- **T7 起点（ch20_015_t7.sav）**：我方 Eli 19/20@(9,8)、Hector 26@(10,7)（背 Kent 8/25）、Lyn 28/29@(4,7)、Oswin 39@(5,6)（背 Nils 6/14，Nils 带 Elixir×3）、Sain 19/24@(7,6)（Iron lance）、Merlinus **11/21@(2,7)**；敌 18：**E11 10HP@(2,8)**（贴 Merlinus，**T7 第一优先集火秒掉保护 Merlinus**）、E1 20@(16,7)、E8 20@(17,7)、E5 24@(19,10)、E7 26@(19,11)、Boss 42@(24,13)。
 - T7 思路：用 Eli（Rapier 对骑兵特效）/Lyn/Oswin 迅速杀掉 (2,8) 的 10HP E11 保 Merlinus；Oswin 可 Drop 下 Nils 或把 Nils 的 Elixir 交给 Eli/Sain；Sain 拿 Iron lance 上前与 Eli 一起挡东边从 x=16-19 过来的敌军（E1/E8/E5/E7）。
 
 
@@ -431,7 +431,7 @@
 
 ## R1334 第21章 T2→T6（Round 66/256）：★堵口一松 Nils 就被杀；T5 用 Isadora 击杀 E2；Heath 可说服
 - **T3 大失误**：Oswin 从 (10,3) 下到 (10,5) 杀 1HP 的 E1 → 堵口空出 (10,3) → 敌方回合敌人涌进房间杀 Nils（10HP）→ **GAME OVER**。回载 ch21_003_t2.sav。**教训：Defend Nils 的堵口一格都不能松；Oswin/Hector 在 (10,3)/(11,3) 时必须原地。**
-- **T3 重打（原地不动，End）**：敌人推进/增援 → T4 敌 17。T4 End → T5：Hector 26→24（被打 2）；**E2 25HP（Merc，Poison axe）冲到 (11,4)**。
+- **T3 重打（原地不动，End）**：敌人推进/增援 → T4 敌 18。T4 End → T5：Hector 26→24（被打 2）；**E2 25HP（Merc，Poison axe）冲到 (11,4)**。
   - **T5：Oswin（10,3）Javelin 打 (11,4) 的 E2**（19 伤/70%命中，距离2敌人不反击）→ E2 25→**6**；再让 **Isadora（11,5）攻击 E2**（Silversword 22×2，命中100%，敌 6HP）→ **击杀 E2**。
 - **T6**：Eliwood 升 **Lv4**（HP 7/21）、Hector 22/26、Lyn 29、Oswin 39、Isadora 28、Merlinus 21；敌 19。**在 (11,4) 的敌人是 Heath（Wyvern Rider，28HP，Javelin）——攻略说 Eliwood 可 Talk 说服加入**（不要杀他！）。Heath 堵在走廊，导致 Hector 无法移动、Eliwood 也暂时够不到（(11,3) 被 Hector 占着）。
 - 存档 ch21_005_t6.sav（T6 起点）。
@@ -512,7 +512,7 @@
   3. **背人（Rescue）会降低移动力**：Hector 背 Wil 时只移动 3 格（原本 5）；Sain 背 Eli 同样受限（可达格仅 (5,12)/(5,11)/(6,13)/(7,13)/(7,12)/(5,13)）。
   4. **E4（cls44，Mercenary/Hero 类）移动力 ≥7**：T9→T10 从 (17,7) 到 (10,7) 走了 7 格、T10→T11 从 (10,7) 到 (6,8) 走 5 格、另一线到 (3,7) 走了 7 格 → 其 reach 覆盖 7~8 格，会追到 (5,13) 一带威胁 Eli/Sain。
   5. 敌人武器实测：**E8/E15/E16/E17 为 Lightning(0x3e)（E8 对 Hector(res0) 7伤；对 Eli(res2) 5伤；对 Nils(res4) 3~4伤）**；**E9/E10 为 Poison lance(0x18)（会下毒；5HP 时仍可攻击）**；E1/E11 为 Iron lance(0x18×40?) 重甲；E2/E14 为 Steel bow；E4 Steel sword(0x3)；E5/E6/E7 Hand axe(0x28)/Steel axe(0x26)/Poison axe(0x22)；E0 Boss 银斧(0x21)+钢弓(0x2d)。
-- **T9-G 走法**（→ T10-G）：Oswin (11,8)→(9,8) Steel lance 杀 E1(Shine 法师, 26×2 100%)；Eli (7,9)→(5,12) Wait；Sain (6,10)→(5,13) **Rescue Eli**（残留 Wait 按 A 确认）；**Kent (5,9)→(1,12) Wait**（不救援 Eli 直接贴 E17(0,12) 结束回合）。EP：**E17(0,12)攻击 Kent，Kent 5→2HP**（3 伤 79% 命中）；E17 留原地附近 → **T10-G 起点时 E17 20HP@(0,13)**、Kent 2HP@(1,12)；Eli 7/20 被 Sain 背@(5,13)；Hector 26/26 背 Wil@(5,6)；Lyn 28/29@(6,9)；Oswin 33/39(中毒)@(9,8)；Merlinus 21/21@(2,7)；Nils 6/14@(3,7)。敌 17：E8 20@(4,7)、E9 23@(7,9)、E10 5@(6,10)、E4 24@(10,7)、E5 24@(11,8)、E2 20@(9,7)、E17 20@(0,13)、E3 21@(10,3)、E7 26@(15,8)、E6 25@(24,11)、E1 21@(25,7)、E11 21@(25,6)、E13 21@(20,3)、E14 22@(24,1)、E15 21@(21,6)、E16 21@(3,0)、Boss E0 42@(24,13)。
+- **T9-G 走法**（→ T10-G）：Oswin (11,8)→(9,8) Steel lance 杀 E1(Shine 法师, 26×2 100%)；Eli (7,9)→(5,12) Wait；Sain (6,10)→(5,13) **Rescue Eli**（残留 Wait 按 A 确认）；**Kent (5,9)→(1,12) Wait**（不救援 Eli 直接贴 E17(0,12) 结束回合）。EP：**E17(0,12)攻击 Kent，Kent 5→2HP**（3 伤 79% 命中）；E17 留原地附近 → **T10-G 起点时 E17 20HP@(0,13)**、Kent 2HP@(1,12)；Eli 7/20 被 Sain 背@(5,13)；Hector 26/26 背 Wil@(5,6)；Lyn 28/29@(6,9)；Oswin 33/39(中毒)@(9,8)；Merlinus 21/21@(2,7)；Nils 6/14@(3,7)。敌 18：E8 20@(4,7)、E9 23@(7,9)、E10 5@(6,10)、E4 24@(10,7)、E5 24@(11,8)、E2 20@(9,7)、E17 20@(0,13)、E3 21@(10,3)、E7 26@(15,8)、E6 25@(24,11)、E1 21@(25,7)、E11 21@(25,6)、E13 21@(20,3)、E14 22@(24,1)、E15 21@(21,6)、E16 21@(3,0)、Boss E0 42@(24,13)。
 - **T10-G 关键战斗预测**：Kent 2HP 从 (0,12) 打 E17(0,13)：Kent Steel sword **14×2、命中 79%、暴击 1**；E17 反击 **Lightning 4 伤、命中 87%** → 要 Kent 双中且 E17 反击落空 = ~8%/次（且 reload 不改变结果）。
   （注：T9 起点 E17 在 (0,12) **处于迷雾中**——Kent 即使走到 (1,12) 也不可见、菜单无 Attack：迷雾可见性按回合开始站位判定。）
 - **T10-G 成功序列（V4/RNG 调序）**：
@@ -837,3 +837,36 @@
   - **不要在同一回合对已残血（10HP）的弓手做会被反击的攻击**：Wil 射 Jasmine（Hand axe range2 会反击 10 伤）→ 直接阵亡；让坦克/医生位先手（Isadora 16HP 有 Silver sword 反击杀）。
   - 沙地移动 2/格 → 灵活反应空间小；提前 1-2 回合布阵很重要（T4 重排仍是关键）。
 - **存档链**：006_t5b（T5b）→ 006_t5bB_preEP（T5 出手后 EP 前）→ 007_t6B（T5 EP 清关后/剧情）→ ch22_r2_030/031/032_story → ch23_r2_001_prep（story/后续）。
+
+
+## R1357 第23章重打（Round 88/256）：Ch.23 Four-Fanged Offense（Defeat Lloyd）开始——准备画面 9/9（+Hawkeye 50HP）
+- **剧情衔接**：Ch.22 通关（1 阵亡 Sain）→ Hawkeye 引见 Athos（Scouring/八神将/Nergal/Shrine of Seals；Athos 给 Mark「Afa's Drops」= Eliwood 物品 0x88×1）→ Hawkeye/Pent/Louise 随行 → Pent&Louise 去 Bern 打探 Shrine of Seals（Heaven Seal 交 Hawkeye）→ Pherae 母亲场景 → Ch.23 开场（Biran；Nino/Lloyd/Linus「Four Fangs」；Linus 被派去报信，Lloyd 迎战）→ **Chapter23 / Preparations / Defeat Lloyd / Pick 0 more units 9/9**。
+- **Ch.23 我方（全部满血；存档 `ch23_r2_002_prep.sav`）**：
+  - P0 **Eliwood Lv4 21/21**@(2,22)（Rapier 28、Mine 1、**Afa's Drops 1（0x88）**）
+  - P1 Hector Lv8 26/26@(2,20)（Iron axe 18）
+  - P2 Lyn Lv20 30/30@(1,21)（Iron sword 26、Red gem1、Horseslayer16、Longbow20、Orion's Bolt1）
+  - P3 Oswin Lv20 39/39@(3,21)（Thunder 35、Elixir 1 —— **仍无可用枪**）
+  - P4 **Kent** Lv9 25/25@(4,21)（Steel sword18、Armorslayer14、Silver bow20、Red gem1、Antitoxin2）
+  - P5 **Wil** Lv10 28/28@(0,22)（Steel bow26、Iron bow25、Torch5、0x69×1）
+  - P6 **Nils** Lv1 14/14@(3,22)（Ninis's Grace15、Pure water2）
+  - P7 **Isadora** Lv2 29/29@(5,22)（Iron sword11、Silver sword18、0x5a×1）
+  - P8 **Hawkeye** Lv4 **50/50**@(1,23)（0x24×20 —— 新加入；Berserker 类 cls104）
+  - 未上阵：Merlinus Lv11 24/24（flag 0x9）；Sain 在名单中 flag 0xd（已阵亡）；Pent（P21 cls68 Lv3 36HP flag 0x9）等在名单。
+  - **★槽位变化**：Sain 死亡后槽位前移：4=Kent、5=Wil、6=Nils、7=Isadora、8=Hawkeye（t85lib 按名字匹配无碍，SLOTS 0-9 覆盖）。
+- **敌 18（准备画面扫描）**：
+  - **E0 41@(7,3) cls76 lv12（0x4×20）＝ Lloyd（Boss，「Defeat Lloyd」目标）**
+  - E1 29@(7,10) cls84 lv15（0x3×30=Steel sword）、E3 26@(6,12) cls84 lv10、E4 25@(8,12) cls84 lv10（0x1×46）
+  - E2 30@(16,20) cls148 lv7（0x2e×20、0x65×1）
+  - E5 25@(15,7) cls60 lv15（0x3f×30）、E6 23@(3,16) cls60 lv10、E10 23@(5,16) cls60 lv10（0x3e×35）
+  - E7 22@(6,4) cls164 lv10（0xe×18、0x75×1）、E8 22@(8,4) cls164 lv10（0x6×25）、E17 22@(13,9) cls164 lv9、E14 22@(18,3) cls164 lv10（0x12×15）、E15 22@(16,3) cls164 lv10（0x12×15）
+  - E9 23@(15,12) cls156 lv10（0x16×30）
+  - E11 27@(2,4) cls28 lv9、E12 26@(1,5) cls28 lv9（0x14×45）、E13 27@(2,6) cls28 lv9
+  - E16 23@(10,1) cls236 lv9（0x2d×30 弓）
+  - 我方初始位置在左下角 (0-5,20-23)；敌分布于 (1-18, 1-20)。
+- **下轮**：按 START（Fight!）进 T1 并保存 `ch23_r2_003_t1.sav`；目标 **击杀 Lloyd（41HP@(7,3)）**；注意 E1（Lv15 Swordmaster 29HP）威胁大；Hawkeye 50HP 是主坦；Oswin 无枪只能当肉盾；留意商店/宝箱（Oswin 补枪）。
+
+- **T1→T2（`ch23_r2_004_t2.sav`）**：START 后「Merlinus became level 11!」→ T1 地图（HUD「Eliwood | Defeat Lloyd | HP21/21 | Plain」；我方起始左下 (0-5,20-23)；敌 18 与准备画面一致）。
+  - **★操作教训**：本关移动后用「按 OCR token index 按 Down 数」找 Wait 的旧方法失灵（OCR 夹杂垃圾 token → 按错项，误开 Item/Trade/Rescue/Dance；失败重试后又把已移动单位 revert 回原位）：结果只有 Hawkeye(3,19)、Oswin(4,19)、Lyn(1,18)、Hector(4,18) 成功 Wait；Kent、Eli、Wil、Isadora、Nils 均被退回原位未动。→ 改用 **Up 键（FE7 菜单循环：Up 从首项绕到末项 Wait）→ A** 并校验 flag 0x40（已写入 t85lib.choose_wait_verify）。
+  - **T1 EP**：敌方主动推进：**E6（cls60 mage 类）(3,16)→(4,16)**、**E10（cls60）(5,16)→(5,17)**、**E3 →(5,15)**、**E4 →(6,14)**、**E2 30@(16,20)→(16,19)**；其余 E0/E1/E5/E7/E8/E11-E17 未动（守备）；**E9 23@(15,12) 消失**（原因不明，疑被 NPC/事件清除——待查）。**Hector 被魔法打 17 伤：26→9**（⚠ 危险）。
+  - **T2 起点（`ch23_r2_004_t2.sav`）**：Eli 21/21@(2,22)；**Hector 9/26@(4,18)**；Lyn 30@(1,18)；Oswin 39@(4,19)；Kent 25@(4,21)；Wil 28@(0,22)；Nils 14@(3,22)；Isadora 29@(5,22)；**Hawkeye 50/50@(3,19)**；Merlinus 24@(7,24)。敌 17：E0 41@(7,3)、E1 29@(7,10)、**E2 30@(16,19)、E3 26@(5,15)、E4 25@(6,14)、E6 23@(4,16)、E10 23@(5,17)**、E5 25@(15,7)、E7 22@(6,4)、E8 22@(8,4)、E11 27@(2,4)、E12 26@(1,5)、E13 27@(2,6)、E14 22@(18,3)、E15 22@(16,3)、E16 23@(10,1)、E17 22@(13,9)。
+  - **下轮 T2**：Hector 9HP 须退后/保护；E6/E10 像法师（0x3f 30 发/0x3e 35 发，射程 2，打 Hector 17 伤），E3/E4 剑士、E2 独立一队；用 Hawkeye(50)/Oswin(39)/Isadora(29)/Kent(25)/Lyn(30)/Wil 迎击；目标仍是击杀 Lloyd 41@(7,3)（是否需全灭待实测）。

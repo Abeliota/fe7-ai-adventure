@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-31T17:46:01+08:00",
+  "updated_at": "2026-12-31T18:05:30+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -959,6 +959,22 @@
       "confidence": "high",
       "ended_at": "2026-12-31T17:46:01+08:00",
       "outcome_zh": "CLEARED：T5 EP 全灭敌 5（Left 20→0）；1 永久阵亡（Sain，1/1 规则内）；9/10 存活；NPC Pent 存活。"
+    },
+    {
+      "id": "ch23-restart-01",
+      "chapter_id": "ch23",
+      "label_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）restart-01（Ch.22 重打通关后进入；准备画面 9/9 含 Hawkeye）",
+      "status": "active",
+      "started_at": "2026-12-31T17:54:24+08:00",
+      "latest_checkpoint": "saves/states/ch23_r2_004_t2.sav",
+      "latest_turn": 2,
+      "turns": 1,
+      "save_prefixes": [
+        "ch23_r2_"
+      ],
+      "summary_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）准备画面：第22章重打通关（1 阵亡 Sain）后进入；9/9 部署（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye；Merlinus 未上阵）；敌 18（E0 Lloyd 41@(7,3)、E1 29@(7,10) 等）；目标 Defeat Lloyd。 【Round 88】T1：Hawkeye→(3,19)、Oswin→(4,19)、Lyn→(1,18)、Hector→(4,18)（另 5 人 Wait 失误被退回）；T1 EP：E6→(4,16)、E10→(5,17)、E3→(5,15)、E4→(6,14)、E2→(16,19)；Hector 被魔法 17 伤 → 9/26；E9 消失 → T2（004_t2，敌 17）。",
+      "source": "real_play_mgba",
+      "confidence": "high"
     }
   ]
 }

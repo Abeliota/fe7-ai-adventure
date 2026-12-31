@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-30T16:47:25+08:00",
+  "updated_at": "2026-12-31T17:55:00+08:00",
   "characters": [
     {
       "id": "eliwood",
@@ -3275,6 +3275,31 @@
       "biography_zh": "第21章可被 Eliwood 说服加入的飞龙骑士（28HP，Javelin）；T9 EP 前线阵亡。",
       "current_status": "standby",
       "status_note_zh": "第21章尚未在新规下重打（旧线 ch21-restart-01 阵亡已作废）；待第20章重打通关后重打。",
+      "ai_evaluation_zh": "",
+      "development_zh": "",
+      "snapshots": [],
+      "evaluations": [],
+      "development_plans": []
+    },
+    {
+      "id": "hawkeye",
+      "name_zh": "霍克艾",
+      "name_en": "Hawkeye",
+      "aliases": [
+        "Hawkeye",
+        "Hawkeye"
+      ],
+      "role": "playable",
+      "class_zh": "狂战士",
+      "class_en": "Berserker",
+      "first_met_chapter": "ch22",
+      "join_chapter": "ch23",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "第22章章末随 Athos 剧情加入（“I am Hawkeye, defender of this desert.”）；第23章 Four-Fanged Offense 起作为我方上阵：Lv4 50/50HP，0x24×20（铁斧/战斧类）。",
+      "current_status": "active",
+      "status_note_zh": "第23章准备画面 9/9 部署之一（slot 8）；50HP 主坦。",
       "ai_evaluation_zh": "",
       "development_zh": "",
       "snapshots": [],

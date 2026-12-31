@@ -890,5 +890,49 @@
     "best_decision": "T5 只让 Isadora 出手、Wil 待命：既保住了 10HP 的 Wil，又通过改变 RNG 让 Pent 免伤杀 Paul → Pent 存活、全敌全灭。",
     "biggest_mistake": "T5 首版（推进后 End）让 Pent 被 Paul 的 Brave axe 反杀 → GAME OVER；Variant A 让 Wil 攻击 Jasmine 被反击 10 伤杀死 → 2 阵亡不合规。",
     "luckiest": "Variant B 的 RNG：Paul 的 Brave axe 完全没伤到 Pent（Pent 26 满血杀 Paul），Pent 之后也只掉到 12 左右就撑住；Jasmine 的反击打 Isadora 只 12 伤。"
+  },
+  {
+    "id": "ch23",
+    "order": 23,
+    "story": "艾利乌德篇",
+    "kind": "main",
+    "number": "23",
+    "title_zh": "四牙来袭（暂译）",
+    "title_en": "Four-Fanged Offense",
+    "status": "in_progress",
+    "objective_zh": "Defeat Lloyd（击败 Lloyd）",
+    "turns": 2,
+    "turns_source": "observed",
+    "play_time": null,
+    "survivors": null,
+    "party_total": null,
+    "permanent_losses": [],
+    "report_html": null,
+    "report_md": null,
+    "highlights": null,
+    "next_chapter": null,
+    "notes_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）重打开始：Ch.22 重打通关（1 阵亡 Sain；9/10 存活）后进入；准备画面 9/9 部署（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/**Hawkeye**；Merlinus 未上阵）；敌 18（E0 41@(7,3) cls76 lv12 = Lloyd；E1 29@(7,10) cls84 lv15 等）。存档 ch23_r2_002_prep.sav。 【Round 88 T1→T2】T1 推进：Hawkeye→(3,19)、Oswin→(4,19)、Lyn→(1,18)、Hector→(4,18)（另 5 人因 Wait 菜单失误被退回原位）；T1 EP：E6→(4,16)、E10→(5,17)、E3→(5,15)、E4→(6,14)、E2→(16,19)；Hector 被魔法打 17 伤 → 9/26；E9 消失。T2 起点 ch23_r2_004_t2.sav。",
+    "summary_zh": "第23章 Four-Fanged Offense（Defeat Lloyd）准备画面：第22章重打通关（1 阵亡 Sain）→ Athos 剧情 → Ch.23 开场（Biran；Four Fangs Lloyd/Linus；Nino）→ Preparations（Defeat Lloyd，Pick 0 more units 9/9）。部署：Eliwood Lv4 21/21@(2,22)（Rapier28/Mine1/Afa's Drops1）、Hector Lv8 26/26@(2,20)（Iron axe18）、Lyn Lv20 30/30@(1,21)（Iron sword26/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）、Oswin Lv20 39/39@(3,21)（Thunder35/Elixir1；无枪）、Kent Lv9 25/25@(4,21)（Steel sword18/Armorslayer14/Silver bow20/Red gem1/Antitoxin2）、Wil Lv10 28/28@(0,22)（Steel bow26/Iron bow25/Torch5/0x69×1）、Nils Lv1 14/14@(3,22)（Ninis's Grace15/Pure water2）、Isadora Lv2 29/29@(5,22)（Iron sword11/Silver sword18/0x5a×1）、Hawkeye Lv4 50/50@(1,23)（0x24×20）；Merlinus Lv11 24/24 未上阵。敌 18：Lloyd 41@(7,3)、E1 29@(7,10)、E2 30@(16,20)、E3 26@(6,12)、E4 25@(8,12)、E5 25@(15,7)、E6 23@(3,16)、E7 22@(6,4)、E8 22@(8,4)、E9 23@(15,12)、E10 23@(5,16)、E11 27@(2,4)、E12 26@(1,5)、E13 27@(2,6)、E14 22@(18,3)、E15 22@(16,3)、E16 23@(10,1)、E17 22@(13,9)。 【Round 88】T1→T2：我方 4 人前移（Hawkeye (3,19)、Oswin (4,19)、Lyn (1,18)、Hector (4,18)）；敌 E6/E10/E3/E4/E2 推进；Hector 9/26；E9 消失。T2 起点 ch23_r2_004_t2.sav。",
+    "notes": "",
+    "story_summary_zh": [
+      "Ch.22 CLEARED（1 阵亡 Sain；9/10 存活；章末 76:23.14）→ 章末 Athos 长剧情（Hawkeye 加入；Pent & Louise 同行去 Bern；Heaven Seal 交 Hawkeye；Pherae 母亲场景）→ Ch.23 Four-Fanged Offense 开场（Biran；Nino/Lloyd/Linus；Linus 去报信，Lloyd 迎战）→ Ch.23 Preparations。"
+    ],
+    "prebattle_plan_zh": null,
+    "deployment_zh": [
+      "T2 起点：Eliwood Lv4 21/21@(2,22)、Hector Lv8 9/26@(4,18)（⚠）、Lyn Lv20 30/30@(1,18)、Oswin Lv20 39/39@(4,19)、Kent Lv9 25/25@(4,21)、Wil Lv10 28/28@(0,22)、Nils Lv1 14/14@(3,22)、Isadora Lv2 29/29@(5,22)、Hawkeye Lv4 50/50@(3,19)、Merlinus Lv11 24/24@(7,24)。",
+      "永久阵亡：无（Ch.22 的 Sain 已计入）。"
+    ],
+    "key_decisions": null,
+    "plan_vs_result_zh": null,
+    "next_chapter_plan_zh": [
+      "T2（ch23_r2_004_t2.sav）：保护 9HP Hector（退后）；迎击推进来的 E6 23@(4,16)、E10 23@(5,17)（法师类，射程2）、E3 26@(5,15)、E4 25@(6,14)（剑士）、E2 30@(16,19)；用 Hawkeye(50)/Oswin(39)/Isadora(29)/Kent(25)/Lyn(30)/Wil(28)。",
+      "目标 Defeat Lloyd（E0 41@(7,3)）；是否需全灭待实测。E1 29@(7,10) Lv15 是强敌。",
+      "每场 ≤1 阵亡（Ch.22 已用 1：Sain）。"
+    ],
+    "mvp": null,
+    "mvp_basis": null,
+    "best_decision": null,
+    "biggest_mistake": null,
+    "luckiest": null
   }
 ]
