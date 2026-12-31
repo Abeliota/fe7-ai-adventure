@@ -1,13 +1,13 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2027-01-01T06:00:40+08:00",
+  "generated_at": "2027-01-01T06:17:20+08:00",
   "current_recovery": "saves/states/ch25_r4_003_t3.sav",
   "summary": {
-    "total_files": 2862,
-    "total_bytes": 404488821,
-    "tracked_files": 2855,
-    "tracked_bytes": 403489805,
-    "unique_sha256": 2846,
+    "total_files": 2864,
+    "total_bytes": 404770089,
+    "tracked_files": 2862,
+    "tracked_bytes": 404488821,
+    "unique_sha256": 2848,
     "duplicate_groups": 14,
     "duplicate_wasted_bytes": 1719368,
     "by_chapter": {
@@ -28,7 +28,7 @@
       "ch22": 25,
       "ch23": 33,
       "ch24": 46,
-      "ch25": 47,
+      "ch25": 49,
       "ch02": 15,
       "ch03": 18,
       "ch04": 40,
@@ -33213,7 +33213,7 @@
       "timeline_id": "ch25-restart-03",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2027-01-01T05:28:27.381779+08:00"
     },
     {
@@ -33227,7 +33227,7 @@
       "timeline_id": "ch25-restart-03",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2027-01-01T05:37:25.773490+08:00"
     },
     {
@@ -33241,8 +33241,22 @@
       "timeline_id": "ch25-restart-03",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2027-01-01T05:39:03.193357+08:00"
+    },
+    {
+      "id": "save-7339eb9ce373",
+      "path": "saves/states/ch25_r4_002_t2bpreEP.sav",
+      "kind": "state",
+      "sha256": "733cc0b61c22ba3ef44a3622d639dc7867e56f0463db853ec25983d8fed0f0d0",
+      "bytes": 139867,
+      "chapter_id": "ch25",
+      "turn": 2,
+      "timeline_id": "ch25-restart-03",
+      "purpose": "checkpoint",
+      "status": "historical",
+      "tracked": false,
+      "observed_mtime": "2027-01-01T06:14:47.224672+08:00"
     },
     {
       "id": "save-2e9bfdc57621",
@@ -33255,7 +33269,7 @@
       "timeline_id": "ch25-restart-03",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2027-01-01T05:46:20.158426+08:00"
     },
     {
@@ -33269,8 +33283,22 @@
       "timeline_id": "ch25-restart-03",
       "purpose": "current_recovery",
       "status": "current",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2027-01-01T05:50:00.150020+08:00"
+    },
+    {
+      "id": "save-202472eb5b1a",
+      "path": "saves/states/ch25_r4_003_t3b.sav",
+      "kind": "state",
+      "sha256": "703b1336362e6a54058bb033a00f7741e3959af7aaaadb27f22fab3c24beb1b1",
+      "bytes": 141401,
+      "chapter_id": "ch25",
+      "turn": 3,
+      "timeline_id": "ch25-restart-03",
+      "purpose": "checkpoint",
+      "status": "historical",
+      "tracked": false,
+      "observed_mtime": "2027-01-01T06:16:21.164482+08:00"
     },
     {
       "id": "save-5c59f8639bf0",
@@ -33283,7 +33311,7 @@
       "timeline_id": "ch25-restart-03",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2027-01-01T05:54:04.312595+08:00"
     },
     {
@@ -33297,7 +33325,7 @@
       "timeline_id": "ch25-restart-03",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2027-01-01T05:57:47.039726+08:00"
     },
     {
@@ -39968,7 +39996,7 @@
       "id": "save-26819ae4d0c8",
       "path": "saves/gba/FE7.sav",
       "kind": "gba_save",
-      "sha256": "f5b7433814be14ae32dd7937349b634e6bcd7c732c4bf3384b515c375a810e6a",
+      "sha256": "abd4dbb232419ccb210f8d9f12fbe50054513e75c69e1e5491cb825813e702a9",
       "bytes": 32768,
       "chapter_id": null,
       "turn": null,
@@ -39976,7 +40004,7 @@
       "purpose": "checkpoint",
       "status": "historical",
       "tracked": true,
-      "observed_mtime": "2027-01-01T05:55:11.927000+08:00"
+      "observed_mtime": "2027-01-01T06:15:51.218000+08:00"
     },
     {
       "id": "save-1af20c5bafc7",

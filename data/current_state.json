@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
   "id": "state-ch25-restart-01-t2",
-  "updated_at": "2027-01-01T06:00:38+08:00",
-  "observed_at": "2027-01-01T06:00:38+08:00",
+  "updated_at": "2027-01-01T06:17:18+08:00",
+  "observed_at": "2027-01-01T06:17:18+08:00",
   "mode": "playing",
-  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4 线）T3 起点（ch25_r4_003_t3.sav，1 阵亡 Kent）：Hector 26 满@(6,23)（安全位！）、Eli 21@(4,23)、Nils 6（纯水）、E19 22@(13,19)、E14 27@(10,15)；r4 T3 首试 GAME OVER（E19→(10,19) 杀 Eli 22≥21）",
+  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T3 起点（ch25_r4_003_t3.sav，1 阵亡 Kent）：Hector 26@(6,23) 安全位 ✓、Eli 21@(4,23)、Nils 6（纯水）、E19 22@(13,19)、E14 27@(10,15)；T3 困局：E19 对 killable{Nils6,Eli21} 选最低 HP → 需 T2 保 Kent 让 Nils 当靶（1 死）→ T4 需 E19 miss",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch25_r2_002_t2.sav",
   "chapter_id": "ch25",
@@ -299,10 +299,11 @@
     ]
   ],
   "next_actions_zh": [
-    "restart-03（r4）T3 起点（ch25_r4_003_t3.sav，1 阵亡 Kent）：Hector 26@(6,23) 安全位 ✓、Eli 21@(4,23)、Nils 6（纯水，余 1）、E19 22@(13,19)、E14 27@(10,15)、E7 28@(3,21)、E9 28@(3,19)。",
-    "方案 1（推荐先试）：T3 不治 Nils（留 6）… 但 Kent 已死 → E19 杀 Nils 会是第 2 阵亡违规 → 不行。→ 必须先回 r4 T2 让 Kent 活：ch25_r4_002_t2.sav：① 试 Kent 移 (1,21)/(2,21)（避开 E7 (3,19) & E9 (3,14) 的双打范围？(2,21): E7 (2,20) 邻 13 + E9 (3,19) dist 3 打不到？hmm: E9: (3,19)→(2,21): 1+2=3 ✗ → 只 E7 13 → 13 活 ✓）；② Nils 纯水；Eli→(4,23)；Hector→(6,23)；do_end → 看 EP：期望 Kent 活、Nils→6、Hector 无伤、Eli 活（(4,23) 距 E19 (14,19) 13 ✗ out；E19 (13,19) 11? hmm: (13,19)→(4,23): 9+4=13 ✗ out ✓）→ r4 T3 0 阵亡；然后 T3：**不治 Nils（留 6）** → E19 的 killable：Nils(6) 优先于 Eli(21) → E19 杀 Nils（1 阵亡，允许）→ Eli 活 ✓；T3: Hector (6,23) 安全 ✓。→ T4：E19 剩 2 发：需再让 E19 miss/打别人（Hector 26 可挨 22→4；或 Nils 已死…）→ 试 RNG 变体；撑过 T4 → T5 雪停总攻！",
-    "方案 2：回 r4 T2：让 Nils 在 T2 死（不纯水：E19 杀 Nils 14? killable ✓ 17 dmg）→ 1 阵亡（Kent 须活）→ T3：E19 的 killable 只剩 Eli(21)…Eli 会被杀（除非 miss）→ 不妙。",
-    "方案 3：T4 让 E19 打 Hector（26→4 活）：若 T3 把 Nils 治到 14 / 或 Nils 未用纯水… hmm: E19 T4: killable: Eli 21 → 还是会杀 Eli。→ 撑到 T5 的关键是 **E19 在 T3/T4 至少一发没杀 Eli**（让 Nils 挡 T3 + T4 期望 miss/或 E19 打别人）。"
+    "r4 线 T3（ch25_r4_003_t3.sav，1 阵亡 Kent）：Hector 26@(6,23) 安全位 ✓；Eli 21@(4,23)；Nils 6；E19 22@(13,19)、E14 27@(10,15)、E7 (3,21)、E9 (3,19)。",
+    "方案 A（T2 保 Kent + T3 让 Nils 当靶）：回 ch25_r4_002_t2.sav：Pent 不用动；Kent：试 (2,21)/(1,21) 或留 (5,21)（sel_pos 用 anchor=5 Wil 29/29 或 positions 校验）；Eli→(4,23)；Hector→(6,23)；Nils 纯水；do_end → 目标：Kent 活（若 E19 仍打 Kent 22 + E7 13 → 换变体/换 RNG）。Kent 活 → T3：**不治 Nils（留 6）** → E19 杀 Nils（1 阵亡）→ Eli 活 → T4：E19 → Eli：需 miss（~20%）→ T5 雪停。",
+    "方案 B：从 r4_003_t3.sav 直接试 T3 RNG 变体（治 Nils 14；加/改行动如 Wil→(3,22) 等换 RNG）：E19 miss Eli（~20%）→ 再 T4 miss（~20%）→ 4%/次。",
+    "方案 C：转 r2 的 ch25_r2_004_t4b.sav（1 阵亡 Kent、Hector 26、Lyn 14/30、Nils 14、Eli (4,23)）打 T4（也需 E14 miss / 让 E19 打别人）。",
+    "若撑到 T5 雪停：正常移动 5-7 格 → 杀 E19（22HP，Bolting 剩 2-3 发）/E14（27HP，Purge 剩 2-3 发）/E9/E23 → 物理打 Kenneth（(21,4) 41HP Aura）→ Seize；T9 前定 Karel/Harken。每场 ≤1 阵亡。"
   ],
   "uncertainties": [
     "Ch.25 标题 Battle Before Dawn 待确认；Bolting 确切伤害（Nils 14 一发死 → 伤害≥14）；Pure water/Ninis's Grace 效果；敌方 AI（哪些主动）。"
@@ -328,7 +329,8 @@
     "ch25_r3_t3v5_preEP": "saves/states/ch25_r3_003_t3v5preEP.sav",
     "ch25_r4_t1": "saves/states/ch25_r4_001_t1.sav",
     "ch25_r4_t2": "saves/states/ch25_r4_002_t2.sav",
-    "ch25_r4_t3": "saves/states/ch25_r4_003_t3.sav"
+    "ch25_r4_t3": "saves/states/ch25_r4_003_t3.sav",
+    "ch25_r4_t3b": "saves/states/ch25_r4_003_t3b.sav"
   },
   "notes": [
     "第20章已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37）；存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Nils、Kent（Merlinus HP0 后撤退/存活，非永久损失）。",
@@ -380,7 +382,8 @@
     "Round 103：r3 T2（t185）→ r3 T3（0 阵亡！Hector 7、Kent 26 活、Nils 14 纯水活、Eli 21@(6,23)；27 敌 E7 (2,20)、E9 (3,19)、E14 (11,15)、E19 (15,20)…）。r3 T3 两版（t186/t187）GAME OVER：E14 (11,15)→(10,13) 19 → Hector 7；E19 (15,20)→(11,19) 22 补刀；Kent 0。教训：OCR Wait. 漏判（Lyn 没移成）、同 HP 误配（L.select）。下轮 T3 v4：Lyn→(5,21)、Hector→(5,20)（仅 E19 打→4 活）。详见 R1375。",
     "Round 104：r3 T3 v4（t188）：Wait 修好 → Lyn→(5,21) ✓；Physic 治 Hector 26；Hector→(5,20) ✓ → EP：E14 (11,15)→(10,15) 打 (5,20) 10 格 19 + E19 (15,20)→(11,19) 22 → 杀 Hector；Kent 26 被 E7 (1,21) 13 + E9 (3,20) 16 双打杀 → GAME OVER（r3_004_t4b 作废）。★T3 无安全格（E14/E19 覆盖 Hector 全部可达格；安全区左下角雪中到不了）。详见 R1376。",
     "Round 105：r3 T3 v5（t189）：Physic 治 Hector 26；Eli→(4,23)；Kent→(2,21) → EP：E14 (11,15)→(10,13) 19 + E19 (15,20)→(14,19) 22 杀 Hector；Kent (2,21) 被 E7 (1,20) 13 + E9 (3,20) 16 双打杀 → GAME OVER（r3_004_t4c 作废）。r3 T3 四版全灭；E14 对 Hector 5/5 命中（~85%+）。详见 R1377。",
-    "Round 106：新开 restart-03（r4 线，save_prefix ch25_r4_）。T1 零伤害（Eli→(6,23)、Hector→(6,21)、Kent→(5,21)、Nils→(8,23)）；T2：Eli→(4,23)、Hector→(6,23)（安全位：脱 E14/E19）、Nils 纯水 → EP：Kent 死（1；E19 22 + E7 13）、Nils→6（E14 8）、Hector 无伤 → r4 T3。T3 首试：治 Nils 14；待命 → E19 (13,19)→(10,19) 22 杀 Eli (4,23) → GAME OVER（r4_004_t4 作废）。★Hector (6,23) 安全位成立；瓶颈 = Eli 21 被 E19 22 追杀（有效半径 15）。详见 R1378。"
+    "Round 106：新开 restart-03（r4 线，save_prefix ch25_r4_）。T1 零伤害（Eli→(6,23)、Hector→(6,21)、Kent→(5,21)、Nils→(8,23)）；T2：Eli→(4,23)、Hector→(6,23)（安全位：脱 E14/E19）、Nils 纯水 → EP：Kent 死（1；E19 22 + E7 13）、Nils→6（E14 8）、Hector 无伤 → r4 T3。T3 首试：治 Nils 14；待命 → E19 (13,19)→(10,19) 22 杀 Eli (4,23) → GAME OVER（r4_004_t4 作废）。★Hector (6,23) 安全位成立；瓶颈 = Eli 21 被 E19 22 追杀（有效半径 15）。详见 R1378。",
+    "Round 107：r4 T2 复打（t194）：Kent 已 26@(5,21)（T1 移好）；Pent 选人失败（anchor 误选，无影响）、Kent→(2,21) 失败 → EP：Kent 又死（E19 22 + E7 13）；Nils 6；Hector 无伤 → r4 T3b 同 r4 T3。T3 分析：E19 对 killable {Nils 6, Eli 21} 取最低 HP → 留 Nils 6 需 Kent 活（1 阵亡）；治 Nils 14 → E19 杀 Eli（需 miss ~20%）。⇒ 需 T2 保 Kent + T3 留 Nils 6 当靶 → T4 需 miss → T5 雪停。详见 R1379。"
   ],
   "recovery_point_sha256": "969145b84517d850bf896abd1cebb74b22a53031c19d02cfd6e2e15bf9ec69de",
   "enemy_scanned_count": 27,
@@ -643,7 +646,11 @@
     "【Ch25 ★★Hector 安全位 = (6,23)（Forest）】r4 线核心发现：Hector→(6,23)（T1: (6,19)→(6,21)→T2: →(6,23)，雪中 2 步/回合）→ 距 E14 (10,15)/(11,15)/(10,13) = 12/13/14、距 E19 (14,19)/(15,20)/(13,19) = 12/12/11 → 完全脱双狙击手！即便 E19 前进到 (10,19)（dist 10）：22 伤 → 26→4 ✓ 活（不可击杀）。→ Hector 26 可在 (6,23) 站稳（r4 T2/T3 实测无伤 ✓✓）。",
     "【Ch25 ★★Eli 被 E19 追杀（r4 瓶颈）】Eli 21 HP 被 E19 22 伤一击杀（killable→优先）。E19 有效半径 = 射程 10 + 移动 5 = 15：T3 E19 在 (13,19) 时点，(4,23) 的 Eli（dist 13）被 E19 移到 (10,19)（dist 10）追到击杀（r4 T4 作废）。T3 时 Eli 必须在 E19 的 15 半径外（(1,23) dist 16 但雪中 3 步不可达）→ 不可行；只能让 E19 打更低 HP 的可击杀目标（Nils 6：killable 11≥6 且 6<21 → E19 优先 Nils）或 E19 未命中。",
     "【Ch25 ★r4 线进度】restart-03（ch25_r4_）：r4 T1 零伤害（Eli→(6,23)、Hector→(6,21)、Kent→(5,21)、Nils→(8,23)）；r4 T2：Eli→(4,23)、Hector→(6,23)、Nils 纯水 → EP：Kent 死（1；E19 (13,19) 22→4 + E7 (3,21) 13）、Nils 14→6（E14 8）、Hector 无伤 → r4 T3（003_t3，1 阵亡 Kent；E7 (3,21)、E9 (3,19)、E14 (10,15)、E19 (13,19)、E21 (16,22)、E22 (18,22)、E25 (0,8)、E26 (0,10)）。r4 T3 首试：治 Nils 14 后待命 → E19 (13,19)→(10,19) 22 杀 Eli (4,23) → GAME OVER（作废）。",
-    "【Ch25 ★下一步：保 Eli 的招】① 若 Nils 留 6 HP（不治）：E19 的 killable：Nils(6)、Eli(21) → 最低 HP Nils 优先 → E19 杀 Nils（1 阵亡）。但 r4 已死 Kent（1）→ 再死 Nils = 2 违规 → 需先让 Kent 不死（回 r4 T2 改：Kent 移 (1,21)/(2,21) 或 (5,21) 但争取 E7 miss / E19 打别人）。② 让 E19 的 T3 射击被 Nils 扛掉（Nils 6 死， Kent 活=0 起算 1 阵亡 ✓）→ Eli 活；T4：E19 剩 2 发：hmm 同样需靶子或 miss（T4：Eli 又会被追；T4 可以让 Nils?? 已死 hmm: 只能希望 E19 miss 或 T4: E19 转打 Hector（(6,23) 26→4 活 ✓）——若 E19 的最大伤害目标…（hmm: 若 T3 后 Hector 26 满：E19 的 killable：Eli 21（22 kill）→ 仍杀 Eli…）hmm: T4 需要让 Eli 不在 E19 半径（不可行）或 E19 miss… hmm。③ 结论：要撑过 T3/T4 需要 E19 至少一发 miss / 或 E19 两发都打别人（Nils 只能挡一发）；T4 之后 T5 雪停 → 冲杀 E19。"
+    "【Ch25 ★下一步：保 Eli 的招】① 若 Nils 留 6 HP（不治）：E19 的 killable：Nils(6)、Eli(21) → 最低 HP Nils 优先 → E19 杀 Nils（1 阵亡）。但 r4 已死 Kent（1）→ 再死 Nils = 2 违规 → 需先让 Kent 不死（回 r4 T2 改：Kent 移 (1,21)/(2,21) 或 (5,21) 但争取 E7 miss / E19 打别人）。② 让 E19 的 T3 射击被 Nils 扛掉（Nils 6 死， Kent 活=0 起算 1 阵亡 ✓）→ Eli 活；T4：E19 剩 2 发：hmm 同样需靶子或 miss（T4：Eli 又会被追；T4 可以让 Nils?? 已死 hmm: 只能希望 E19 miss 或 T4: E19 转打 Hector（(6,23) 26→4 活 ✓）——若 E19 的最大伤害目标…（hmm: 若 T3 后 Hector 26 满：E19 的 killable：Eli 21（22 kill）→ 仍杀 Eli…）hmm: T4 需要让 Eli 不在 E19 半径（不可行）或 E19 miss… hmm。③ 结论：要撑过 T3/T4 需要 E19 至少一发 miss / 或 E19 两发都打别人（Nils 只能挡一发）；T4 之后 T5 雪停 → 冲杀 E19。",
+    "【Ch25 ★r4 T2 复打教训】r4 T2 时 Kent 已 26/26@(5,21)（T1 已移好且 T1 EP 无伤）→ T2 的 Pent Physic 并不需要（Kent 满血）；t194 中 Pent 的 sel_pos(10,5,23,anchor=2) 误选到别单位（菜单 Rescue/Item/Trade/Wait、无 Staff）——hmm: 选人/定位再出问题：anchor 选中的单位不在预期位 → 用菜单内容/pos 校验。Kent→(2,21) 的 sel_pos 也失败（anchor 2/位置问题）。",
+    "【Ch25 ★T3 目标规则实证】E19 (13,19) T3：可击杀目标 = Nils 6（纯水，11 伤 ≥6）与 Eli 21（22 伤）→ 取最低 HP。留 Nils 6 → E19 杀 Nils（若 Kent 已死 → 第 2 阵亡违规）；把 Nils 治到 14 → 可击杀只剩 Eli → E19 → Eli（22≥21，需 miss ~20%）。E19 的「最大伤害/最低剩余」在无可击杀时：T2 打 Kent（22；Kent 剩 4）…",
+    "【Ch25 ★保 Eli 路线】T2 让 Kent 活（0 阵亡）→ T3 **不治 Nils（留 6）** → E19 杀 Nils（1 阵亡，允许）→ Eli 活 ✓；Hector 在 (6,23) 安全 ✓；T4：E19 剩 2 发：唯一 killable 剩 Eli → 需 E19 miss（~20%）→ 撑过 → T5 雪停总攻。或 T3/T4 连吃两次 E19 miss（~4%）。",
+    "【Ch25 ★r4 T2 保 Kent 的难点】Kent 26 在 (5,21)：E19 (14,19)→(13,19) 22（→4）+ E7 (3,19)→(3,21) 13 → 死。E19 (14,19) 的 15 半径覆盖左下一带（(2,21) dist 14、(1,21) 15 都 in）→ 移位置躲不掉；只能靠 E19 T2 目标换成别人（无 killable 时按最大伤害 22：tie 多人）→ 需换走位/行动顺序（RNG）。"
   ],
   "chapter": 25
 }
