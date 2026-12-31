@@ -973,5 +973,45 @@
     "best_decision": "T8b 重打把 Hector 退到 (12,12)、Louise 退到 (13,12)，T8 EP 只吃 1 下（26→19）；T9c 用 Louise 原地射杀 E7 保 Nils；T10e 先让 Wil 离开 (11,17) 再让 Isadora 站上去杀 E5。",
     "biggest_mistake": "多次让低 HP 领主暴露：T3 首版 Eli 7HP 被 E22 杀、T9 首版 Lyn 15HP 被 E5 反杀、T10e 两版 Eli 21HP 被 E11/E13 双杀；以及 T10e 顺序错误（Isadora 先动 → 目标格被 Wil 占据）导致 Wil 被杀、T11 首版 Nils 被杀（2 阵亡违规，回载重打）。",
     "luckiest": "T8b EP 只有 1 个骑兵摸到 Hector（-7 而非 -20）；T10e 重打 Isadora 18×2/88% 两击全中杀 E5；T11b Hawkeye 对 E13 击杀成功。"
+  },
+  {
+    "id": "ch25",
+    "order": 25,
+    "story": "艾利乌德篇",
+    "kind": "main",
+    "number": "25",
+    "title_zh": "黎明前的战斗（暂译）",
+    "title_en": "Battle Before Dawn",
+    "status": "in_progress",
+    "objective_zh": "Seize throne（占领王座）",
+    "turns": 1,
+    "turns_source": "observed",
+    "play_time": null,
+    "survivors": null,
+    "party_total": 12,
+    "permanent_losses": [],
+    "report_html": null,
+    "report_md": null,
+    "highlights": null,
+    "next_chapter": null,
+    "notes_zh": "第25章（Seize throne）重打开始（ch25-restart-01）：第24章 CLEARED（0 阵亡、12/12 存活）后，章末剧情（Jaffar/Nino 暗杀 Zephiel；Eliwood 一行被围等）→ Ch.25 准备画面「Chapter25 / Preparations / Seize throne / Pick 0 more units 11/11」（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye/Louise/Pent + Merlinus 自动 Lv13 26/26）；T1：HUD「Seize throne」；敌 25（E0 41@(21,4) cls228 lv13；E19 22@(15,20) Bolting 类 0x3a×5；多 Thunder 法师 cls140；左中 E7 28@(3,16) Short spear、E9 28@(3,14)；上方 E5/E6/E8 Steel lance (6-8,3-4)；右下 E21/E22；左上 E15 法杖+E16/E17）。存档 ch25_r2_001_t1.sav。",
+    "summary_zh": "【进行中】Ch.25（Seize throne）：敌 25、多法师 + Bolting 远程；我方 11/11 + Merlinus 全员满血；目标 Seize throne（占领王座）；待侦察王座位置与打法。",
+    "story_summary_zh": "Ch.24 章末：Jaffar/Nino 受命暗杀 Prince Zephiel（Nino 是 Sonia 之女）；Sonia 命 Kenneth 看守 “item”；Eliwood 一行潜入黑之牙据点被围，需击败“他”并破坏结界；随后 Ch.25 开场（Seize throne）。",
+    "prebattle_plan_zh": "目标 Seize throne：保护低魔防单位（Hector/Oswin/Kent/Wil/Merlinus/Eli），用 Pent(Elfire/Physic)、Hawkeye、Isadora、Louise、Lyn 推进；先侦察王座位置、Bolting 射程、E0 身份与敌军 AI。每场 ≤1 阵亡。",
+    "deployment_zh": [
+      "T1 部署（ch25_r2_001_t1.sav，满血）：Eliwood Lv4 21/21@(6,21)、Hector Lv8 26/26@(6,19)、Lyn Lv20 30/30@(5,20)、Oswin Lv20 39/39@(7,20)、Kent Lv10 26/26@(3,21)、Wil Lv11 29/29@(4,21)、Nils Lv1 14/14@(8,21)、Isadora Lv7 33/33@(5,22)、Hawkeye Lv6 51/51@(7,22)、Louise Lv4 28/28@(8,22)、Pent Lv7 33/33@(5,23)（Elfire 22、Physic 10）、Merlinus Lv13 26/26@(1,19)。",
+      "Ch.25 永久阵亡：0（待继续）。"
+    ],
+    "key_decisions": [],
+    "plan_vs_result_zh": "（待进行）",
+    "next_chapter_plan_zh": [
+      "T1 侦察：王座位置（Seize 目标格）；E19 Bolting（0x3a×5）射程 3-10 对谁威胁最大；E0 41@(21,4) 身份；清出通路/保护后排，Eliwood 向王座推进。",
+      "每场 ≤1 阵亡；注意 Thunder/Lightning 法师群与 Steel lance 骑兵。"
+    ],
+    "mvp": null,
+    "mvp_basis": null,
+    "best_decision": null,
+    "biggest_mistake": null,
+    "luckiest": null
   }
 ]

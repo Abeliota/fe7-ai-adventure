@@ -1055,3 +1055,14 @@
   - T11b「Last Turn」：Hawkeye 原地 Killer axe 杀 E13（20 伤/97%/crit52）。
   - 我方成长：Isadora Lv4→Lv7（33/33）、Hawkeye Lv4→Lv6（51/51）、Merlinus Lv12→Lv13（26/26）。
   - 教训：① Eli/Hector/Lyn 任一阵亡=GAME OVER（三次 GAME OVER 分别是 Eli 被 E22、Lyn 被 E5、Eli 被 E11/E13）；② 骑兵（cls28 28HP，mov 7）会集火低 HP 领主；③ Rapier 对这类骑兵仅 2 伤（无特效）；④ 操作顺序：先让占位者离开目标格（Wil→(9,16) 再 Isadora→(11,17)）；⑤ Pent 的 Physic（10 格远程治疗）+ Elfire（对骑兵 28×2）是本节关键；Louise Silver bow 14×2=28 杀骑兵；Hawkeye Killer axe ~20/97%/crit52。
+
+
+## R1368 第25章（Round 97/256）：Ch.24 章末剧情 → **Ch.25「Seize throne」准备画面 → T1 开始**
+- **Ch.24 章末剧情**（`ch24_r2_015_poststory.sav`→`ch24_r2_016_prep.sav`）：Jaffar/Nino 受命暗杀 Prince Zephiel；Sonia 命 Kenneth 守 “item”；Eliwood 一行潜入黑之牙据点被围（“He's still close… in this building… somewhere.”“We've got to defeat him and destroy his barrier! Otherwise, we'll never get out!”“Mark! We have to find that man and escape this place!”）→ **Chapter25 / Preparations / Seize throne**。
+- **Ch.25 准备画面（`ch24_r2_016_prep.sav`）**：`Pick 0 more units 11/11`——部署 **Eliwood、Hector、Lyn、Oswin、Kent、Wil、Nils、Isadora、Hawkeye、Louise、Pent**（11/11）；**Merlinus 自动部署 Lv13 26/26@(1,19)**（START 后“Merlinus became level 13!”）。全员满血。
+  - 我方 prep 位置：Eli(6,21)、Hector(6,19)、Lyn(5,20)、Oswin(7,20)、Kent(3,21)、Wil(4,21)、Nils(8,21)、Isadora(5,22)、Hawkeye(7,22)、Louise(8,22)、Pent(5,23)。
+- **Ch.25 T1 地图（`ch25_r2_001_t1.sav`）**：HUD「Eliwood | **Seize throne** | HP21/21 | Plain」→ **目标 Seize throne（占领王座）**。
+  - 我方 T1（满血）：Eli Lv4 21@(6,21)、Hector Lv8 26@(6,19)、Lyn Lv20 30@(5,20)、Oswin Lv20 39@(7,20)、Kent Lv10 26@(3,21)、Wil Lv11 29@(4,21)、Nils Lv1 14@(8,21)、Isadora Lv7 33@(5,22)、Hawkeye Lv6 51@(7,22)、Louise Lv4 28@(8,22)、Pent Lv7 33@(5,23)（Elfire 22、Physic 10）、Merlinus Lv13 26@(1,19)。
+  - **敌 25**：E0 41@(21,4) cls228 lv13（0x42×20）；E1 22@(21,6) cls140（0x38×35=Thunder）；E2 22@(20,10) cls140；E3 23@(22,10) cls140；E4 22@(21,10) cls220；E5 29@(7,3) cls28（0x16×30 Steel lance）；E6 28@(8,4) cls28；E7 28@(3,16) cls68 lv3（0x95×18 Short spear）；E8 29@(6,4) cls28；E9 28@(3,14) cls52 lv8（0x39×30 + 0x68×1）；E10 23@(10,8) cls140；E11 22@(19,16) cls140；E12 22@(20,16) cls140；E13 23@(13,9) cls60（0x3f×30 Lightning）；E14 27@(13,13) cls228 lv5（0x3f×30 + 0x41×5）；E15 25@(2,2) cls132 lv5（0x46×20、0x47×5）；E16 21@(1,2) cls220；E17 21@(3,2) cls220；E18 23@(12,13) cls60（0x3f×30）；**E19 22@(15,20) cls140（0x3a×5 = Bolting 类长射程书！）**；E20 23@(16,20) cls140；E21 28@(21,24) cls28；E22 30@(23,22) cls28；E23 21@(4,14) cls140；E24 22@(2,14) cls140。
+  - 格局：我方在左下 (1-8,19-23)；敌分布：左中 (2-4,14-16)（E7 Short spear、E9、E23/E24 mage）；上方 (6-8,3-4)（E5/E6/E8 Steel lance）；中上 (10,8)/(13,9)/(12-13,13)（E10/E13/E14/E18 mages）；右侧 (19-22,4-16)（E0 boss?、E1-E4、E11/E12 mages）；右下 (15-16,20)（E19 Bolting+E20）、(21-23,22-24)（E21/E22）；左上 (1-3,2)（E15 法杖 + E16/E17）。
+  - **下轮计划**：先侦察（王座位置；E19 Bolting 射程/伤害；E0 身份；敌军 AI）；目标：Eliwood 抵达王座 Seize（或先清路）；注意敌方大量 Thunder/Lightning 法师（低魔防单位危险，Hector/Oswin/Kent/Wil/Merlinus/Eli 需保护；用 Pent 的 Physic 治疗、Hawkeye/Isadora/Louise/Pent 等高机动/远程单位推进）；每场 ≤1 阵亡（Ch.25 目前 0）。
