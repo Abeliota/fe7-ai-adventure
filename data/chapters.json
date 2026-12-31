@@ -944,7 +944,7 @@
     "title_en": "Unfulfilled Heart",
     "status": "in_progress",
     "objective_zh": "Survive（存活 11 回合；HUD Turn1/11）",
-    "turns": 2,
+    "turns": 3,
     "turns_source": "observed",
     "play_time": null,
     "survivors": null,
@@ -954,19 +954,19 @@
     "report_md": null,
     "highlights": null,
     "next_chapter": null,
-    "notes_zh": "第24章 Unfulfilled Heart（未竟之心，暂译）重打开始（ch24-restart-01）：第23章 CLEARED（0 阵亡、10/10 存活；77:10.02）后进入章末剧情 → Ch.24 开场（Bern 王宫、Fire Emblem 失窃、Zephiel/Guinivere/Murdock、Vaida 来袭）。准备画面：Pick 0 more units 9/9（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye；Merlinus 自动；全员满血）。T1：HUD「Survive | Turn1/11」；敌 23（E0 60/43@(2,2) cls24 boss 级、E16 29@(8,14)、E5 29@(5 侧)、E7 29@(10,22) 等）；新我方弓手 slot22（Lv4 28/28@(10,11)、Silver bow 20、White gem 1，疑 Louise）。存档 ch24_r2_003_t1.sav。 【T1→T2 侦察】T1 全员原地待命 End：EP 无人被攻击、全员满血；敌推进（E16→(8,16)、E19→(7,17)、E20→(7,19)、E21→(6,10)、E22→(4,10)、E4→(15,9)、E10→(17,9)、E11→(16,8)、E7→(10,20)、E5→(8,22)、E8→(20,11)、E18→(19,19)）；E1/E6/E9/E13/E14 消失。T2 起点 ch24_r2_004_t2.sav（敌 18，我方全员满血）。",
-    "summary_zh": "【进行中】Ch.24 Unfulfilled Heart：Survive（Turn1/11）；敌 23 四周包围；我方 9/9 + Merlinus + 新弓手；目标稳守 11 回合、0-1 阵亡。",
+    "notes_zh": "第24章 Unfulfilled Heart（未竟之心，暂译）重打开始（ch24-restart-01）：第23章 CLEARED（0 阵亡、10/10 存活；77:10.02）后进入章末剧情 → Ch.24 开场（Bern 王宫、Fire Emblem 失窃、Zephiel/Guinivere/Murdock、Vaida 来袭）。准备画面：Pick 0 more units 9/9（Eliwood/Hector/Lyn/Oswin/Kent/Wil/Nils/Isadora/Hawkeye；Merlinus 自动；全员满血）。T1：HUD「Survive | Turn1/11」；敌 23（E0 60/43@(2,2) cls24 boss 级、E16 29@(8,14)、E5 29@(5 侧)、E7 29@(10,22) 等）；新我方弓手 slot22（Lv4 28/28@(10,11)、Silver bow 20、White gem 1，疑 Louise）。存档 ch24_r2_003_t1.sav。 【T1→T2 侦察】T1 全员原地待命 End：EP 无人被攻击、全员满血；敌推进（E16→(8,16)、E19→(7,17)、E20→(7,19)、E21→(6,10)、E22→(4,10)、E4→(15,9)、E10→(17,9)、E11→(16,8)、E7→(10,20)、E5→(8,22)、E8→(20,11)、E18→(19,19)）；E1/E6/E9/E13/E14 消失。T2 起点 ch24_r2_004_t2.sav（敌 18，我方全员满血）。 【T2→T3】T2：Hawkeye→(8,19) 杀 E20（20×2/100%）；Isadora→(8,18) Short spear 杀 E16（20×2/72%）；Kent/P22 选人失败未行动。EP：Eliwood 21→7、Hector 26→12、Wil 29→16（各吃 13-14 伤）；E4→(13,10)、E10→(15,9)、E11→(15,10)、E21→(8,10)、E22→(7,9)、E19→(11,16)、E7→(12,18)、E18→(14,17)、E5→(8,21)、E8→(20,13)；E6/E13/E14 重现。T3 起点 005_t3（敌 19）。",
+    "summary_zh": "【进行中】Ch.24 Unfulfilled Heart：Survive（Turn1/11）；敌 23 四周包围；我方 9/9 + Merlinus + 新弓手；目标稳守 11 回合、0-1 阵亡。 【T2→T3】T2 击杀 E20/E16；EP Eli 7/21、Hector 12/26、Wil 16/29 重伤；敌 19 合围（E19@(11,16)、E7@(12,18)、E21@(8,10)、E22@(7,9) 等）。",
     "story_summary_zh": "第23章后：Pent/Louise 带回 Queen Hellene 的任务（“We have until the morning of the tenth day from today.”）；Ch.24 开场：Bern 王宫、Fire Emblem 失窃（Sonia：“It is secreted within the Black Fang fortress…”）、Zephiel 与父王/Guinivere/Murdock 剧情；Nils 被 Vaida（“Light green hair, crimson eyes… lost toys”）盯上，Vaida 宣战：“It's playtime! … The palace has promised to stay out of this!”。",
     "prebattle_plan_zh": "目标 Survive 11 回合：以 Hawkeye(50)/Oswin(39)/Isadora(32)/Lyn(30)/Kent(26)/Wil(29) 组成防线；Hector(26)/Nils(14)/Merlinus(25)/新弓手(28) 在后保护；先侦察 E16/E5/E7 等近敌是否主动进攻，再决定打/守；每场 ≤1 阵亡。",
     "deployment_zh": [
-      "T2 起点（ch24_r2_004_t2.sav，全员满血）：Eliwood 21@(10,10)、Hector 26@(11,10)、Lyn 30@(9,10)、Oswin 39@(10,16)、Kent 26@(9,17)、Wil 29@(11,17)、Nils 14@(12,17)、Isadora 32@(10,18)、Hawkeye 50@(9,19)、Merlinus 25@(12,16)、新弓手 P22 28@(10,11)。",
+      "T3 起点（ch24_r2_005_t3.sav）：Eli 7/21@(10,10)⚠、Hector 12/26@(11,10)⚠、Lyn 30@(9,10)、Oswin 39@(10,16)、Kent 26@(9,17)、Wil 16/29@(11,17)⚠、Nils 14@(12,17)、Isadora 32/32@(8,18)、Hawkeye 50/50@(8,19)、Merlinus 25@(12,16)、P22 28@(10,11)。",
       "Ch.24 永久阵亡：0。"
     ],
     "key_decisions": [],
     "plan_vs_result_zh": "（待进行）",
     "next_chapter_plan_zh": [
-      "T2：敌 18 逼近：E16 29@(8,16)（距 Oswin/Kent 2 格）、E19 28@(7,17)、E20 28@(7,19)、E7 29@(10,20)、E5 29@(8,22)、E21 22@(6,10)、E22 25@(4,10)；右上 E4/E10/E11 接近我方上队（Eli/Hector/Lyn/P22）。",
-      "策略：稳守反击——Hawkeye(50)/Oswin(39)/Isadora(32)/Kent(26)/Lyn(30)/Wil(29) 顶住南/西侧；Hector/Nils/Merlinus/P22 留后；可先集火 E16（Kent/Isadora/Lyn）；每场 ≤1 阵亡；存活到 Turn 11 通关。"
+      "T3：先撤 Eli→(10,12)/(11,12) 等安全格、Hector→(12,12)/(11,12)、Wil 后撤；Isadora→(10,17) Short spear 打 E19（2 格）；Hawkeye→(12,19) 打 E7（20×2/100%）；Lyn 原地打 E21(8,10) 或与 P22 集火；Kent 待命/补位；Nils 待命。",
+      "继续 Survive 到 Turn 11；Hector 12HP 绝不能死（GAME OVER）；每场 ≤1 阵亡（目前 0）。"
     ],
     "mvp": null,
     "mvp_basis": null,
