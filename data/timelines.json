@@ -878,13 +878,13 @@
       "label_zh": "第20章 New Resolve restart-02（用户新规每场最多战损1人；自 ch20_013_t5 起 T5→T9 全员存活，进行中）",
       "status": "active",
       "started_at": "2026-12-31T03:23:13+08:00",
-      "latest_checkpoint": "saves/states/ch20_r2_006_t10g.sav",
-      "latest_turn": 10,
+      "latest_checkpoint": "saves/states/ch20_r2_021_t13armed.sav",
+      "latest_turn": 13,
       "turns": 9,
       "save_prefixes": [
         "ch20_r2_"
       ],
-      "summary_zh": "第20章重打（ch20-restart-02）：用户指示「每场最多只能战损一人」，作废旧 ch20-restart-01（4阵亡）及之后 Ch21/Ch22 进度。自 ch20_013_t5.sav（T5 起点，全员9人存活）重打：T5 击杀 E10/E11/E2 并救下 Wil（Hector 背起）；T6 杀 E2/E4（得 Antitoxin）；T7 放下 Nils、Hector 买 Iron axe、Kent 解毒；T8 迷雾无法攻击→全员避 E1/E8、Nils→(3,7)、Oswin 前压(11,8)；T9 起点（ch20_r2_004_t9.sav）全员 9 人存活（Eli 7/20、Hector 26/26、Lyn 28/29、Oswin 36/39中毒、Sain 8/24中毒、Kent 5/25已解毒、Wil 4/28被背、Merlinus 21/21、Nils 6/14）。T9 尝试1导致 Sain 阵亡 → 已回载 T9 起点（当前 0 阵亡）。完整经验见 docs/ch20_lessons_zh.md R1336。 T9 方案 T9-E（Oswin 杀 E1；Eli→(5,12)、Sain→(5,13) Rescue 背起 Eli；Kent→(4,13)）→ T9 EP 全员存活 → T10 起点 ch20_r2_005_t10.sav（0 阵亡）。 T9-G→T10-G：Oswin 杀 E1；Eli→(5,12)、Sain→(5,13) Rescue Eli；Kent→(1,12) 贴 E17 结束回合（EP 被 E17 打 5→2）；T10-G 起点 E17 20@(0,13)，全员 9 人存活 0 阵亡（ch20_r2_006_t10g.sav）。T10 尝试 V4（Oswin 打E9→5HP、Hector 打E8→5HP、RNG 调序后 Kent 杀 E17、Nils→(0,7)）→ EP Sain 被 E9/E10 夹杀（1 阵亡）、T11 不可持续 → 回载 T10-G。发现：Nils 有 Dance；重载后 RNG 固定需先打别的战斗调序；背人降移动；E4 mov≥7。",
+      "summary_zh": "第20章重打（ch20-restart-02）：用户指示「每场最多只能战损一人」，作废旧 ch20-restart-01（4阵亡）及之后 Ch21/Ch22 进度。自 ch20_013_t5.sav（T5 起点，全员9人存活）重打：T5 击杀 E10/E11/E2 并救下 Wil（Hector 背起）；T6 杀 E2/E4（得 Antitoxin）；T7 放下 Nils、Hector 买 Iron axe、Kent 解毒；T8 迷雾无法攻击→全员避 E1/E8、Nils→(3,7)、Oswin 前压(11,8)；T9 起点（ch20_r2_004_t9.sav）全员 9 人存活（Eli 7/20、Hector 26/26、Lyn 28/29、Oswin 36/39中毒、Sain 8/24中毒、Kent 5/25已解毒、Wil 4/28被背、Merlinus 21/21、Nils 6/14）。T9 尝试1导致 Sain 阵亡 → 已回载 T9 起点（当前 0 阵亡）。完整经验见 docs/ch20_lessons_zh.md R1336。 T9 方案 T9-E（Oswin 杀 E1；Eli→(5,12)、Sain→(5,13) Rescue 背起 Eli；Kent→(4,13)）→ T9 EP 全员存活 → T10 起点 ch20_r2_005_t10.sav（0 阵亡）。 T9-G→T10-G：Oswin 杀 E1；Eli→(5,12)、Sain→(5,13) Rescue Eli；Kent→(1,12) 贴 E17 结束回合（EP 被 E17 打 5→2）；T10-G 起点 E17 20@(0,13)，全员 9 人存活 0 阵亡（ch20_r2_006_t10g.sav）。T10 尝试 V4（Oswin 打E9→5HP、Hector 打E8→5HP、RNG 调序后 Kent 杀 E17、Nils→(0,7)）→ EP Sain 被 E9/E10 夹杀（1 阵亡）、T11 不可持续 → 回载 T10-G。发现：Nils 有 Dance；重载后 RNG 固定需先打别的战斗调序；背人降移动；E4 mov≥7。 【Round 75】提前备剑：T7 丢 Torch（015_t8prep）→ T8 Lyn 买 Iron sword（9140G；016_t8）→ T9 Lyn 杀 E8+Oswin 杀 E1（017_t9armed）→ T10 Oswin 打残 E4+Lyn 杀 E2+Kent 杀 E17（018_t10armed2）→ T11 Lyn 杀 E7（019_t11armed）→ T12 Lyn 杀 E5（020_t12armed）→ T13 起点（021_t13armed）：0 阵亡、9 人存活、敌 11（E1 23@(14,7)、E8 22@(15,7)、E3 21@(10,3)、E4 24@(20,5)、E2 19@(22,8)、E16 21@(3,0)、E6 25@(24,11)、E13/E14/E15、Boss 42@(24,13)）。",
       "source": "real_play_mgba",
       "confidence": "high"
     },
