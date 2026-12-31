@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
-  "id": "state-ch20-redo-t13armed",
-  "updated_at": "2026-12-31T08:52:54+08:00",
-  "observed_at": "2026-12-31T08:52:54+08:00",
+  "id": "state-ch20-redo-t16armed",
+  "updated_at": "2026-12-31T09:37:30+08:00",
+  "observed_at": "2026-12-31T09:37:30+08:00",
   "mode": "playing",
-  "status_label": "第20章重打中（新规：每场最多战损1人）：T13 起点（提前给 Lyn 备剑路线）——0 阵亡、全员存活；Lyn 28@(11,7) 持 Iron sword、Oswin 27(毒)@(12,8)、Hector 26@(9,8) 背 Wil、Kent 8@(3,13)、Sain 2@(5,13) 背 Eli；敌只剩 11",
+  "status_label": "第20章重打中（新规：每场最多战损1人）：T16 起点——0 阵亡、全员存活；Lyn 13@(16,7) 持剑、Oswin 19(毒)@(18,8)、Hector 26@(15,8) 背 Wil、Kent 8@(8,10)、Sain 2@(5,13) 背 Eli；敌只剩 5（E3 21@(10,3)、E16 21@(3,0)、E6 25@(24,11)、E14 22@(24,1)、Boss E0 42@(24,13)）",
   "is_live": false,
-  "source": "mGBA live observation + saves/states/ch20_r2_021_t13armed.sav",
+  "source": "mGBA live observation + saves/states/ch20_r2_024_t16armed.sav",
   "chapter_id": "ch20",
   "chapter_title_zh": "新的决心（暂译）",
   "story": "艾利乌德篇",
-  "turn": 13,
+  "turn": 16,
   "phase": "player_phase_start",
   "objective_zh": "Defeat Oleg（击败 Oleg）",
-  "progress_zh": "第20章重打（restart-02）：T7 丢 Torch、T8 Lyn 买 Iron sword（9140G）、T9 Lyn 杀 E8+Oswin 杀 E1、T10 Oswin 打残 E4(2HP)+Lyn 杀 E2+Kent 杀 E17、T11 Lyn 杀 E7（Oswin Javelin 打 E5 MISS）、T12 Lyn 杀 E5 → T13 起点（021_t13armed.sav）：0 阵亡、9 人存活、敌 11。",
-  "recovery_point": "saves/states/ch20_r2_021_t13armed.sav",
-  "recovery_point_description": "第20章重打（restart-02）T13 起点：0 阵亡。Eli 7/20@(5,13) 被 Sain(2/24) 背；Lyn 28/29@(11,7) 持 Iron sword（39）；Oswin 27/39 中毒@(12,8)（Javelin 20）；Hector 26/26@(9,8) 背 Wil(4/28)；Kent 8/25@(3,13)；Merlinus 21/21@(2,7)；Nils 6/14@(0,7)；金币 9140G。敌 11：E1 23@(14,7)、E8 22@(15,7)、E3 21@(10,3)、E4 24@(20,5)、E2 19@(22,8)、E16 21@(3,0)、E6 25@(24,11)、E13 21@(20,3)、E14 22@(24,1)、E15 21@(21,6)、Boss E0 42@(24,13)。",
-  "previous_stable_checkpoint": "saves/states/ch20_r2_006_t10g.sav",
+  "progress_zh": "第20章重打（restart-02）：T13 杀 E1；T14 Lyn 打残 E4(2HP) + Oswin 杀 E2；E4/E15 于 EP 死；T15 前压、EP E13 死 → T16 起点（024_t16armed.sav）：0 阵亡、9 人存活、敌 5。",
+  "recovery_point": "saves/states/ch20_r2_024_t16armed.sav",
+  "recovery_point_description": "第20章重打（restart-02）T16 起点：0 阵亡、9 人存活。Eli 7/20@(5,13) 被 Sain(2/24) 背；Lyn 13/29@(16,7)（Iron sword 35）；Oswin 19/39 中毒@(18,8)（Javelin 18）；Hector 26/26@(15,8) 背 Wil(4/28)；Kent 8/25@(8,10)；Merlinus 21/21@(2,7)；Nils 6/14@(0,7)；金币 9140G。敌 5：E3 21@(10,3)、E16 21@(3,0)、E6 25@(24,11)、E14 22@(24,1)、Boss E0 42@(24,13)。",
+  "previous_stable_checkpoint": "saves/states/ch20_r2_021_t13armed.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -38,7 +38,7 @@
       "hp": 26,
       "max_hp": 26,
       "exp": 49,
-      "pos": "(9,8)",
+      "pos": "(15,8)",
       "acted": false,
       "status": "Iron axe/Longsword18；背着 Wil；背人移动 3 格"
     },
@@ -46,23 +46,23 @@
       "character_id": "lyn",
       "name_zh": "琳",
       "level": 18,
-      "hp": 28,
+      "hp": 13,
       "max_hp": 29,
       "exp": 10,
-      "pos": "(11,7)",
+      "pos": "(16,7)",
       "acted": false,
-      "status": "Iron sword 39（★商店购得）；Red gem1/Horseslayer16/Longbow20/Orion Bolt1"
+      "status": "Iron sword 35（★商店购得）；Red gem1/Horseslayer16/Longbow20/Orion Bolt1；13HP"
     },
     {
       "character_id": "oswin",
       "name_zh": "奥斯温",
       "level": 20,
-      "hp": 27,
+      "hp": 19,
       "max_hp": 39,
       "exp": 255,
-      "pos": "(12,8)",
+      "pos": "(18,8)",
       "acted": false,
-      "status": "Javelin20（Steel lance 已用光）；中毒（-2~-3/回合）"
+      "status": "Javelin 18（Steel lance 已用光）；中毒（-2~-3/回合）；19HP"
     },
     {
       "character_id": "sain",
@@ -82,9 +82,9 @@
       "hp": 8,
       "max_hp": 25,
       "exp": 43,
-      "pos": "(3,13)",
+      "pos": "(8,10)",
       "acted": false,
-      "status": "Steel sword21/Armorslayer14/Silver bow20/Red gem1/Antitoxin2；已解毒"
+      "status": "Steel sword21/Armorslayer14/Silver bow20/Red gem1/Antitoxin2"
     },
     {
       "character_id": "wil",
@@ -93,7 +93,7 @@
       "hp": 4,
       "max_hp": 28,
       "exp": 0,
-      "pos": "(9,8)",
+      "pos": "(15,8)",
       "acted": false,
       "status": "被 Hector 背着（Steel bow28/Iron bow25/Torch5/0x69×1）"
     },
@@ -120,7 +120,7 @@
       "status": "Ninis's Grace14/Elixir3；有 Dance"
     }
   ],
-  "enemies_remaining": 11,
+  "enemies_remaining": 5,
   "enemy_boss": {
     "name": "Oleg",
     "hp": 42,
@@ -135,24 +135,9 @@
       42
     ],
     [
-      14,
-      7,
-      23
-    ],
-    [
-      22,
-      8,
-      19
-    ],
-    [
       10,
       3,
       21
-    ],
-    [
-      20,
-      5,
-      24
     ],
     [
       24,
@@ -160,24 +145,9 @@
       25
     ],
     [
-      15,
-      7,
-      22
-    ],
-    [
-      20,
-      3,
-      21
-    ],
-    [
       24,
       1,
       22
-    ],
-    [
-      21,
-      6,
-      21
     ],
     [
       3,
@@ -186,11 +156,11 @@
     ]
   ],
   "next_actions_zh": [
-    "从 ch20_r2_021_t13armed.sav（T13 起点，0 阵亡）继续：清掉剩余 10 个敌人后击杀 Boss Oleg 42@(24,13)。",
-    "近处威胁：E1 23@(14,7)、E8 22@(15,7)（重甲 def10-11）、E3 21@(10,3)（法师，对 Lyn 约 4 伤）、E16 21@(3,0)（法师，远离）。Lyn Iron sword 对重甲 7×2=14；Oswin Javelin 约 14（命中 56-97%）；Hector Iron axe 约 7。E1 23 可用 Lyn(14)+Oswin(14) 两击杀；E3 可用 Lyn 12×2=24 杀。",
-    "后方：E4 24@(20,5)、E2 19@(22,8)、E13 21@(20,3)、E14 22@(24,1)、E15 21@(21,6)、E6 25@(24,11)、Boss E0 42@(24,13)。",
-    "Sain 2HP 在 (5,13) 仍安全（敌人都在远处/东侧）；Kent 8@(3,13) 可向上/东汇合。注意 Oswin 只剩 Javelin（Steel lance 已用光）。",
-    "存档链：ch20_r2_017_t9armed → 018_t10armed2 → 019_t11armed → 020_t12armed → 021_t13armed；更早 015_t8prep（T7 done）、016_t8、012_t10lyn、010_t11k4 等可回退。"
+    "从 ch20_r2_024_t16armed.sav（T16 起点，0 阵亡）继续：清掉 E3 21@(10,3)、E16 21@(3,0) 两法师 → 东侧 E6 25@(24,11)、E14 22@(24,1) → Boss Oleg 42@(24,13)。",
+    "注意：Boss 银斧对 Oswin(def16) 约 15 伤（Oswin 19HP 只挨一下 → 4HP）；旧经验：Oswin 站森林、距 2 用 Javelin/钢弓射程外打（Boss 钢弓射程 2），等 EP Boss 贴身靠反击 + 下一回合收尾。",
+    "Lyn 13HP：远离 Boss 斧头（15 伤即死）；对 Boss def12：Iron sword 5×2=10；Oswin Javelin 约 12；Hector Iron axe 5；Boss 42HP 需磨多回合。",
+    "Kent 8@(8,10) 上前支援（或诱饵）；Sain 2HP+Eli 留 (5,13) 安全；Nils 6@(0,7) 带 Elixir×3。",
+    "存档：022_t14armed、023_t15armed、024_t16armed；回退点 021_t13armed（敌 11）。"
   ],
   "uncertainties": [
     "Ch.22 准备画面尚未进入 T1：敌数/兵种/位置未侦察；后续 ch22_002_t1.sav 的 HUD 显示 Left 20（敌 20），但未扫描位置。",
@@ -217,13 +187,14 @@
     "Round 72：K4 线（T10-G→T11-K4→T12-K4）到达 T12：仅 Kent 阵亡（1/1，规则内），Sain 1HP@(7,12) 背 Eli，E2/E17 已死，E4 已死；T12 起点 15→16 敌（T11 增援 E2 19@(23,14)、E4 23@(22,0)、E1 21@(18,7)、E11 21@(18,6)）。存档 ch20_r2_010_t11k4.sav（T11-K4 起点）与 ch20_r2_011_t12k4.sav（T12-K4 起点）。官方 current 仍为 T10-G（0 阵亡）。",
     "Round 73：★发现商店可买武器并给 Lyn 买到 Iron sword（Iron sword 460G；金币 8870G）。新存档 ch20_r2_012_t10lyn.sav（T10-G + Lyn 带剑@(7,6)）与 ch20_r2_013_t11lyn.sav（T11-LYN：0 阵亡、Kent 存活；Sain 2HP@(7,12)、Hector 8、Oswin 32、Lyn 28@(7,6)；E4 14@(5,8)、E5 24@(7,7)、E7 4@(10,8)、E8 20@(3,7)、E9 23@(7,11)、E10 5@(6,12)；E2/E17 死；注意 013 因监控误买金币只剩 70G，建议从 012 重做）。官方 current 仍 T10-G。",
     "Round 74：为让 Lyn 在 T9 前拿剑，从 T7 重走：T7 完成 Drop Nils(7,8)、Kent 解毒、Lyn 丢 Torch（金币 9600），存 ch20_r2_015_t8prep.sav（T7 动作完、未 End；文件名带 t8prep 但内容是 T7 末尾）。下轮 End Turn → T8 Lyn→(7,6) 买 Iron sword → T9 Lyn 杀 E8 + Oswin 杀 E1 → T10 Lyn 可参战。官方 current 仍 T10-G。",
-    "Round 75 ★：官方 current 推进到 T13（ch20_r2_021_t13armed.sav）：0 阵亡、9 人存活、敌 11；Lyn 带 Iron sword 后成主力（T9 杀 E8、T10 杀 E2、T11 杀 E7、T12 杀 E5），Kent 也活着（8HP）。金币 9140G。存档链 017_t9armed→018_t10armed2→019_t11armed→020_t12armed→021_t13armed。"
+    "Round 75 ★：官方 current 推进到 T13（ch20_r2_021_t13armed.sav）：0 阵亡、9 人存活、敌 11；Lyn 带 Iron sword 后成主力（T9 杀 E8、T10 杀 E2、T11 杀 E7、T12 杀 E5），Kent 也活着（8HP）。金币 9140G。存档链 017_t9armed→018_t10armed2→019_t11armed→020_t12armed→021_t13armed。",
+    "Round 76 ★：官方 current 推进到 T16（ch20_r2_024_t16armed.sav）：0 阵亡、9 人存活、敌只剩 5（E3 21@(10,3)、E16 21@(3,0)、E6 25@(24,11)、E14 22@(24,1)、Boss E0 42@(24,13)）。存档 022_t14armed、023_t15armed、024_t16armed；回退点 021_t13armed。"
   ],
-  "recovery_point_sha256": "d5b01a0390e5d1a4d57296883b1f88eb41b3440ce8b1f8bcc03cd9f67da6d781",
-  "enemy_scanned_count": 11,
-  "enemy_inferred_remaining": 11,
+  "recovery_point_sha256": "4b8bf3f5a3e30c2fb1e28a1d3ca058ec7a3ea71a3da80772cd2533f9bd2bc163",
+  "enemy_scanned_count": 5,
+  "enemy_inferred_remaining": 5,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "第20章重打 T13 起点：内存敌 11——E1 23@(14,7)、E8 22@(15,7)、E3 21@(10,3)、E4 24@(20,5)、E2 19@(22,8)、E16 21@(3,0)、E6 25@(24,11)、E13 21@(20,3)、E14 22@(24,1)、E15 21@(21,6)、Boss E0 42@(24,13)。",
+  "enemy_count_note_zh": "第20章重打 T16 起点：内存敌 5——E3 21@(10,3)、E16 21@(3,0)、E6 25@(24,11)、E14 22@(24,1)、Boss E0 42@(24,13)。",
   "recovery_timeline_id": "ch20-restart-02",
   "timeline_id": "ch20-restart-02",
   "green_allies": [],
@@ -264,11 +235,11 @@
     "（T11K 线）ch20_r2_007_t11k.sav = T10 结束/EP 前存点（monitor 在 EP 开始误判）；load 后 EP 跑出真 T11：Sain 3HP，E9 23@(6,14)、E10 5@(6,12) 贴身 → E9 会杀 Sain → 未继续。"
   ],
   "formal_time_magic_current_attempt": 0,
-  "recon_zh": "第20章重打 T13 起点（021_t13armed.sav）：0 阵亡、9 人存活。Eli 7 被 Sain(2) 背；Lyn 28@(11,7) 持剑；Oswin 27 毒@(12,8)（Javelin 20）；Hector 26@(9,8) 背 Wil；Kent 8@(3,13)；Merlinus 21@(2,7)；Nils 6@(0,7)。敌 11（见 enemy_positions）。金币 9140G。",
+  "recon_zh": "第20章重打 T16 起点（024_t16armed.sav）：0 阵亡、9 人存活。Lyn 13@(16,7) 持 Iron sword；Oswin 19 毒@(18,8)（Javelin 18）；Hector 26@(15,8) 背 Wil；Kent 8@(8,10)；Sain 2 背 Eli@(5,13)；Merlinus 21@(2,7)；Nils 6@(0,7)。敌 5（见 enemy_positions）。金币 9140G。",
   "remaining_time_magic_note": "本会话以项目内存档/内存为权威；不依赖时间魔法计数。",
   "status": "in_progress",
   "reserve_units": [],
-  "fallback_checkpoint": "saves/states/ch20_r2_006_t10g.sav",
+  "fallback_checkpoint": "saves/states/ch20_r2_021_t13armed.sav",
   "run_rules": [
     "【新规·用户指示】每场最多只能战损 1 人；第20章重新打（restart-02），旧 ch20-restart-01 线与后续 Ch21/Ch22 进度作废，需重打并通过。",
     "【第20章重打】当前恢复点 saves/states/ch20_r2_006_t10g.sav（T10-G 起点，全员9人存活，0阵亡）；起点 ch20_013_t5.sav；分回合档 ch20_r2_001_t6 / 002_t7 / 003_t8 / 004_t9 / 005_t10（T9-E线）/ 006_t10g（T9-G线）。",
@@ -334,7 +305,10 @@
     "【重打·T7/T8】T7 已做：Oswin Drop Nils→(7,8)；Kent 用 Antitoxin；Lyn 丢 Torch（确认框 Up→Yes；物品变 4 件）。存 ch20_r2_015_t8prep.sav（T7 动作完成未 End，下轮只需 End Turn 进 T8）。T8：Hector 在 (5,6) → Lyn (6,9)→(7,6) 买 Iron sword 460G（9330→8870）；T9：Lyn 杀 E8(7,7)、Oswin 杀 E1(8,8)。",
     "【重打 T7-T13 备剑路线 ★】T7 丢 Torch；T8 Hector 不在 (7,6) 时 Lyn→(7,6) 买 Iron sword（460G；金币 9600→9140G）；T9 Lyn(7,6) 杀相邻 E8(7,7)（12×2）+Oswin 杀 E1；T10 Oswin→(10,8) 打 E4 至 2HP（Steel lance 用光）+Lyn→(8,7) 杀 E2+Kent→(3,13) 杀 E17；T11 Lyn 杀 E7（Oswin Javelin 打 E5 MISS）；T12 Lyn 杀 E5 → T13（0 阵亡，敌 11）。",
     "【重打】Oswin 的 Steel lance 用光后只剩 Javelin 20 次（dmg 约 19-21；命中率对高回避目标会低如 56%）。对重甲（E1/E8 def10-11）：Lyn Iron sword 7×2=14、Oswin Javelin 约 14、Hector Iron axe 约 7。",
-    "【重打】End Turn 可靠做法：走到空地图格再 A 打开地图菜单（含 End 才是地图菜单；含 Status 无 End 的是单位菜单→B），Up→A。菜单被 OCR 抖动时多试几次（本 round 用「每步读 menu_options，见 End 才按」循环成功）。"
+    "【重打】End Turn 可靠做法：走到空地图格再 A 打开地图菜单（含 End 才是地图菜单；含 Status 无 End 的是单位菜单→B），Up→A。菜单被 OCR 抖动时多试几次（本 round 用「每步读 menu_options，见 End 才按」循环成功）。",
+    "【重打 T13-T15】E1 23@(14,7) 是 Poison lance 兵（不是重甲）：Oswin Javelin 12×2=24 直接杀。E4 24@(15,7) 是 Hero 级（def 高）：Lyn Iron sword 只有 1×2=2 伤；需 Oswin Javelin(8) 或磨。E2 19@(16,7) 弓：Oswin Javelin 19 伤 85% 命中 → 正好杀 19HP。",
+    "【重打 T14】Hector 在 (15,8) 时 try_move 未给 Attack（原因不明）；但 E4 2HP 之后被 Lyn/反击处理掉。T14 的 End 反复只出单位菜单，用 B + Right + A 循环找到含 End 的地图菜单再 Up+A。",
+    "【重打 T15】Kent (8,10) 与 Nils (0,7) 的移动 try_move 都失败（走不到/被堵）→ 留在原地；Nils 在 (0,7) 似乎动不了（角落）。"
   ],
   "chapter": 20
 }
