@@ -14,7 +14,7 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2027-01-01T00:02:35+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `第25章 T1 起点（Seize throne）：我方 11/11 + Merlinus 全员满血；敌 25（E0 41@(21,4) cls228 lv13；E19 22@(15,20) Bolting 0x3a×5；多 Thunder/Lightning 法师；Steel lance 骑兵 E5/E6/E8/E21/E22 等）`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2027-01-01T00:02:54+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `第25章 T1 起点（Seize throne）：我方 11/11 + Merlinus 全员满血；敌 25（E0 41@(21,4) cls228 lv13；E19 22@(15,20) Bolting 0x3a×5；多 Thunder/Lightning 法师；Steel lance 骑兵 E5/E6/E8/E21/E22 等）`。
 
 - **当前**：黎明前的战斗（暂译） · 第 1 回合 · `player_phase_start`；恢复点 `saves/states/ch25_r2_001_t1.sav`。
 - **已通关**：25 章（含序章）；进行中 1 章；最终线永久损失 **11**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、多尔克斯（行踪不明（暂译） · 第12回合）、马修（行踪不明（暂译） · 第12回合）、巴特尔（行踪不明（暂译） · 第13回合）、马库斯（行踪不明（暂译） · 第13回合）、疾（行踪不明（暂译） · 第14回合）、塞拉（行踪不明（暂译） · 第14回合）、达茨（恐怖之岛（暂译） · 第9回合）、蕾贝卡（恐怖之岛（暂译） · 第12回合）、赛因（活着的传说（暂译） · 第3回合））；正式时间魔法累计 **23** 次（每章上限 5）。

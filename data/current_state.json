@@ -350,8 +350,8 @@
   "enemy_inferred_remaining": 25,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "Ch.25 T1（敌 25）：E0 41@(21,4)、E1 22@(21,6)、E2 22@(20,10)、E3 23@(22,10)、E4 22@(21,10)、E5 29@(7,3)、E6 28@(8,4)、E7 28@(3,16)、E8 29@(6,4)、E9 28@(3,14)、E10 23@(10,8)、E11 22@(19,16)、E12 22@(20,16)、E13 23@(13,9)、E14 27@(13,13)、E15 25@(2,2)、E16 21@(1,2)、E17 21@(3,2)、E18 23@(12,13)、E19 22@(15,20)、E20 23@(16,20)、E21 28@(21,24)、E22 30@(23,22)、E23 21@(4,14)、E24 22@(2,14)。",
-  "recovery_timeline_id": "ch24-restart-01",
-  "timeline_id": "ch24-restart-01",
+  "recovery_timeline_id": "ch25-restart-01",
+  "timeline_id": "ch25-restart-01",
   "green_allies": [],
   "green_ally_note_zh": "Ch.25：暂无绿色 NPC 记录（待 T1 侦察）。",
   "permanent_losses": [

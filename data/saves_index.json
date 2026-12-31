@@ -1,12 +1,12 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2027-01-01T00:02:35+08:00",
+  "generated_at": "2027-01-01T00:02:54+08:00",
   "current_recovery": "saves/states/ch25_r2_001_t1.sav",
   "summary": {
     "total_files": 2816,
     "total_bytes": 397948761,
-    "tracked_files": 2814,
-    "tracked_bytes": 397670097,
+    "tracked_files": 2816,
+    "tracked_bytes": 397948761,
     "unique_sha256": 2802,
     "duplicate_groups": 13,
     "duplicate_wasted_bytes": 1435290,
@@ -32629,7 +32629,7 @@
       "timeline_id": "ch24-restart-01",
       "purpose": "preparation",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2027-01-01T00:00:18.121207+08:00"
     },
     {
@@ -32640,10 +32640,10 @@
       "bytes": 142039,
       "chapter_id": "ch25",
       "turn": 1,
-      "timeline_id": "ch24-restart-01",
+      "timeline_id": "ch25-restart-01",
       "purpose": "current_recovery",
       "status": "current",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2027-01-01T00:01:23.900931+08:00"
     },
     {
