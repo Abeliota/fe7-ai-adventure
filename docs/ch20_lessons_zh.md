@@ -1033,3 +1033,25 @@
   - 下轮方案（T10e，仅剩 1 个 EP → Turn 11）：
     ① **Pent 原地 Attack E11（Elfire，2 格，仅 E11 在射程内）**：需先 FC 确认伤害（若 Elfire ≥14×2 可杀 28HP；若单发 20 左右则 E11 剩 8）；② **Hector→(12,11) 打 E11**（Iron axe 约 20 伤，E11 8HP 可收）；③ **Louise→(15,11) 射**（E11 与 E13 都在 2 格内，默认目标未知；14×2=28：中 E11 可杀、中 E13 仅剩 1HP）；④ 或回载 `011_t9c3_preEP.sav` / 更早重打 T9c 让 Pent 在 T9c 就先打残/击杀 E11/E13、或让 Eli 换位。
     - 另：Isadora→(11,17) 杀 E5 已验证 ✓（18×2/88%）；Wil→(9,16) 安全 ✓；Pent Physic 治 Louise 22→28 ✓。T10e EP 其余：E11/E13 若只死 1 个，另一个打 Eli 1 下（21-14=7 ✓ 活）。
+
+
+## R1367 第24章重打（Round 96/256）：**★ 第24章 Unfulfilled Heart CLEARED（Survive 11 回合，0 永久阵亡，12/12 存活）**
+- **T10e 修正重打（`012_t10e.sav`→`013_t11b.sav`，采用）**：
+  - 关键顺序修正：**先 Wil→(9,16) 让出 (11,17)，再让 Isadora→(11,17) 杀 E5**（上一版先让 Isadora 走 (11,17)，但 Wil 还站在那 → 移动失败 → E5 存活并杀了 4HP Wil）。
+  - **Pent (12,10) 原地 Attack E11（28HP@(13,11)）用 Elfire**：FC 面板实测 **伤害 28×2、命中 100、暴击 17；E11（Iron lance 射程 1）反击栏 “--”** → 第一击即击杀 E11 ✓（Pent 29/33，无伤）。
+  - **Wil (11,17)→(9,16)**（躲开 E5）；**Isadora (12,18)→(11,17) Silver sword 打 E5**：FC 18×2/88% → 击杀 E5 ✓（Isadora 33→22，被 E5 反击 11）。
+  - 其余待命；Nils 待命 → 自动 EP：**E13 (14,12)→(13,17)** 打 Nils（14→**1**，13 伤）与 Isadora（33→22? hmm 实测 22/33）；E6 消失；→ **T11b「Last Turn」**（HUD「Survive | Last Turn」）。
+  - **T11b 起点（`013_t11b.sav`）**：Eli 21/21@(9,11)、Hector 26/26@(12,12)、Lyn 30@(7,10)、Oswin 39@(10,16)、Kent 14/26@(9,17)、**Wil 4/29@(9,16)**、**Nils 1/14@(12,17)**、**Isadora 22/33@(11,17)**、Hawkeye 51/51@(13,18)、Merlinus 25@(12,16)、Louise 22/28@(13,12)、Pent 29/33@(12,10)。
+  - 敌 7：E0 60@(2,2)、E2 28@(3,1)、E3 28@(1,1)、E12 22@(1,6)、**E13 29@(13,17)**、E15 25@(17,22)、E17 22@(18,23)。
+- **T11b「Last Turn」（`013_t11b.sav`→`014_postclear.sav`）**：
+  - **Hawkeye (13,18) 原地 Attack E13（29HP@(13,17)）用 Killer axe**：FC 20 伤/命中 97/暴击 52（敌 2 伤/10% 命中）→ **击杀 E13** ✓（30 伤暴击或 20+? 实测 E13 hp 0；Hawkeye 51 无伤）。
+  - 其余全员待命/弃权（do_end）；**EP：无敌人能攻击 → 「Survive」达成 → 第24章 CLEARED！**
+  - **章末状态**：全员存活（12/12）：Eli 21/21、Hector 26/26、Lyn 30/30、Oswin 39/39、Kent 26/26（回满）、Wil 29/29（回满）、Nils 14/14（回满）、Isadora Lv7 33/33、Hawkeye Lv6 51/51、Merlinus **Lv13 26/26**（升级）、Louise 28/28、Pent 33/33。**0 永久阵亡**（T3/T9/T10e 的 GAME OVER 试打与 T11 首版 [Wil+Nils 阵亡] 均已回载，不计）。
+  - **章末剧情**：`ch24_r2_014_postclear.sav`（dialogue “Jaffar!”）→ **Jaffar/Nino 受命暗杀 Prince Zephiel**、Sonia 命 Kenneth 守 “item”、Eliwood 一行潜入被围（“I will watch you for a long, long time…”）→ 剧情进行中（`ch24_r2_015_poststory.sav`，未到下一章准备画面）。
+- **第24章总结（T1→T11，Survive 11 回合，0 阵亡）**：
+  - T8b 重打（关键）：Hector 治满 26 后从 (11,10) 退到 **(12,12)**、Louise 从 (12,12) 退到 **(13,12)** → T8 EP 只有 1 个骑兵摸到 Hector（26→19，-7）；E4/E10 消失。
+  - T9c 重打 2（关键）：**Louise 原地 (13,12) 用 Silver bow 射 E7（12,11，距离 2）**：14×2=28、100% → 击杀 E7（否则 E7 会追 7 格杀 14HP Nils：逃 (9,16) 也被 E7→(9,15) 杀）。
+  - T10e：Pent Elfire 杀 E11（28×2/100%）；**先 Wil→(9,16)** 再 **Isadora→(11,17) 杀 E5**（18×2/88%）。
+  - T11b「Last Turn」：Hawkeye 原地 Killer axe 杀 E13（20 伤/97%/crit52）。
+  - 我方成长：Isadora Lv4→Lv7（33/33）、Hawkeye Lv4→Lv6（51/51）、Merlinus Lv12→Lv13（26/26）。
+  - 教训：① Eli/Hector/Lyn 任一阵亡=GAME OVER（三次 GAME OVER 分别是 Eli 被 E22、Lyn 被 E5、Eli 被 E11/E13）；② 骑兵（cls28 28HP，mov 7）会集火低 HP 领主；③ Rapier 对这类骑兵仅 2 伤（无特效）；④ 操作顺序：先让占位者离开目标格（Wil→(9,16) 再 Isadora→(11,17)）；⑤ Pent 的 Physic（10 格远程治疗）+ Elfire（对骑兵 28×2）是本节关键；Louise Silver bow 14×2=28 杀骑兵；Hawkeye Killer axe ~20/97%/crit52。
