@@ -802,44 +802,46 @@
     "number": "21",
     "title_zh": "亲情的羁绊（暂译）",
     "title_en": "Kinship's Bond",
-    "status": "in_progress",
+    "status": "cleared",
     "objective_zh": "Defend Nils（保护Nils）",
-    "turns": null,
+    "turns": 11,
     "turns_source": "observed",
     "play_time": null,
-    "survivors": null,
-    "party_total": null,
+    "survivors": 10,
+    "party_total": 10,
     "permanent_losses": [],
     "report_html": null,
     "report_md": null,
     "highlights": null,
     "next_chapter": "ch22",
-    "notes_zh": "第21章 Kinship's Bond（Defend Nils）已通关（T11，11 回合；章末存档菜单 Ch.21: Kinship's Bond 77:58.16）→ 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 准备画面。通关线从 ch21_006_t9.sav 起：T9 Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)、Hector 原地；EP Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T10 Eliwood→(11,1)（避开弓箭手/飞龙）、Hector→(11,3)、Oswin 在 (10,4) Javelin 杀 (11,5) 的 E10（13×2、97%）；T11（HUD Last Turn）全员待命，EP 后守住 Nils 通关。结果：存活 5/9：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23；本章阵亡 Isadora、Heath；Nils 为绿色 NPC（守住未阵亡）。机制：走廊 2 格宽 (10,4)/(11,4)、楼梯 (10,5)/(11,5)，两侧 Brace 是柱子不可通行；敌方有 Archer（Steel Bow 射程 2）、Nomad（Iron Bow，move 7）、Wyvern Rider（move 7 飞行）、Mage（Fire）、Knight、Merc、Thief、Boss Eubans（Paladin 38HP Spear）。失败尝试：T3 Oswin 离开 (10,3) → Nils 被杀 GAME OVER；T9 两次 Eliwood 在 (11,2) 被弓箭手/飞龙杀 GAME OVER。完整经验见 docs/ch20_lessons_zh.md。 【已被第20章重打取代】旧线 ch21-restart-01（Isadora+Heath 阵亡）随第20章按新规重打而作废；待 Ch20 重打通关后重打第21章（目标：每场最多战损1人）。 【Round 83】新规重打（ch21-restart-02）开始：Ch.20 重打通关（0 阵亡）后进入 Ch.21 准备画面（ch21_r2_014_prep.sav）；8/8 部署：Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils；敌 13（Boss Eubans 38@(10,21)）。旧 ch21-restart-01（利益 Isadora/Heath 阵亡）作废/待重打。",
-    "summary_zh": "重打中（ch21-restart-02，准备画面）：第20章重打通关后进入 Ch.21 Kinship's Bond（Defend Nils）；准备画面 8/8 部署（Eliwood Lv3 20/20@(11,2)、Hector Lv8 26/26@(9,1)、Lyn Lv20 30/30@(11,1)、Oswin Lv20 39/39@(12,1)、Sain Lv9 24/24@(9,2)、Kent Lv9 25/25@(10,2)、Wil Lv10 28/28@(13,2)、Nils Lv1 14/14@(10,3)）；敌 13（Boss Eubans 38@(10,21)）。",
+    "notes_zh": "第21章 Kinship's Bond（Defend Nils）已通关（T11，11 回合；章末存档菜单 Ch.21: Kinship's Bond 77:58.16）→ 地图卡 The Nabata Desert → Ch.22 The Nabata / Living Legend 准备画面。通关线从 ch21_006_t9.sav 起：T9 Heath→(11,4)、Oswin→(10,4)、Eliwood→(11,2)、Lyn→(10,0)、Hector 原地；EP Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T10 Eliwood→(11,1)（避开弓箭手/飞龙）、Hector→(11,3)、Oswin 在 (10,4) Javelin 杀 (11,5) 的 E10（13×2、97%）；T11（HUD Last Turn）全员待命，EP 后守住 Nils 通关。结果：存活 5/9：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23；本章阵亡 Isadora、Heath；Nils 为绿色 NPC（守住未阵亡）。机制：走廊 2 格宽 (10,4)/(11,4)、楼梯 (10,5)/(11,5)，两侧 Brace 是柱子不可通行；敌方有 Archer（Steel Bow 射程 2）、Nomad（Iron Bow，move 7）、Wyvern Rider（move 7 飞行）、Mage（Fire）、Knight、Merc、Thief、Boss Eubans（Paladin 38HP Spear）。失败尝试：T3 Oswin 离开 (10,3) → Nils 被杀 GAME OVER；T9 两次 Eliwood 在 (11,2) 被弓箭手/飞龙杀 GAME OVER。完整经验见 docs/ch20_lessons_zh.md。 【已被第20章重打取代】旧线 ch21-restart-01（Isadora+Heath 阵亡）随第20章按新规重打而作废；待 Ch20 重打通关后重打第21章（目标：每场最多战损1人）。 【Round 83】新规重打（ch21-restart-02）开始：Ch.20 重打通关（0 阵亡）后进入 Ch.21 准备画面（ch21_r2_014_prep.sav）；8/8 部署：Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils；敌 13（Boss Eubans 38@(10,21)）。旧 ch21-restart-01（利益 Isadora/Heath 阵亡）作废/待重打。 【Round 84 NEW】重打（ch21-restart-02）通关：0 永久阵亡（9 上阵 + Merlinus 全存活，Isadora 存活）；T11 Last Turn 守满 11 回合，章末 75:40.18。旧线（Isadora、Heath 阵亡）作废。",
+    "summary_zh": "第21章重打（ch21-restart-02）CLEARED：T1→T11（守满 11 回合，HUD Last Turn），0 永久阵亡（9 人上阵：Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils/Isadora 全存活 + Merlinus 未上阵存活）。T1 布阵（Nils→(11,0)、Oswin→(10,3)、Hector→(11,3)、Kent→(12,2)、Wil→(10,2)）；T5 Oswin Javelin 杀 E2；T6 Isadora 自动加入（蓝军 28/28）→ 上去 (11,5) 堵口；T8 撤回房间；T9 Oswin 杀 E14（12×2/97%）、Isadora 杀 E15（15×2/92%）；T10 Oswin 打残 E11（→5HP）、Isadora 杀 E16；T11（Last Turn）Isadora 7/28 撤到 (12,1)，全员待命 → EP 全存活 → CLEARED。章末存档菜单 Ch.21: Kinship's Bond 75:40.18（旧线 77:58.16）。旧线 ch21-restart-01（Isadora/Heath 阵亡）作废。",
     "notes": "【CLEARED】第21章通关（Defend Nils，11 回合）；章末存档 ch21_009_cleared.sav（章末存档菜单 Ch.21: Kinship's Bond 77:58.16）；Ch.22 准备存档 ch22_001_prep.sav。存活 5/9：Eliwood Lv4 21/21、Hector Lv8 26/26、Lyn Lv18 29/29、Oswin Lv20 39/39、Merlinus Lv9 23/23。永久损失：Isadora、Heath；Nils 为绿色 NPC，守住未阵亡。",
     "story_summary_zh": [
       "第20章通关（Defeat Oleg）后，章末存档菜单 Ch.20: New Resolve（70:57.37）→ Ch.21 Kinship's Bond 开场对话（“Jaffar.”）→ Ch.21 准备画面。",
       "准备画面：Pick 0 more units 4/4（Eliwood/Hector/Lyn/Oswin）；目标 Defend Nils（保护Nils）；敌 6 已在内存中扫描；存档 ch21_001_prep.sav。",
       "T1：4 人（Eliwood/Hector/Lyn/Oswin）+ Merlinus 部署；Isadora 自动加入；Nils 为绿色 NPC 10/10@(10,1)；敌 14，Boss Eubans 38@(10,21)；目标 Defend Nils（11 回合）。",
       "T9–T10：走廊 2 格宽，Oswin/Hector 堵口；T9 EP Isadora 在 (11,5) 被围杀、Heath 前线阵亡；T10 Eliwood 退 (11,1)、Hector 到 (11,3)、Oswin Javelin 杀 E10。",
-      "T11（Last Turn）：全员待命 → EP 守住 Nils → 章节通关；章末存档菜单 Ch.21 77:58.16 → Ch.22 准备画面。"
+      "T11（Last Turn）：全员待命 → EP 守住 Nils → 章节通关；章末存档菜单 Ch.21 77:58.16 → Ch.22 准备画面。",
+      "【ch21-restart-02】重打通关：T1→T11（0 永久阵亡、10/10 存活，含 Isadora）；章末存档 Ch.21 75:40.18 → Ch.22 The Nabata 开场（Nils 中暑、Pent/Louise/Athos/Hawkeye、Paul & Jasmine）→ Ch.22 Preparations。"
     ],
     "prebattle_plan_zh": null,
     "deployment_zh": [
-      "待部署 8/8：Eliwood Lv3 20/20@(11,2)（Rapier29/Mine1）、Hector Lv8 26/26@(9,1)（Iron axe18）、Lyn Lv20 30/30@(11,1)（Iron sword31/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）、Oswin Lv20 39/39@(12,1)（Javelin9/Thunder35/Elixir1）、Sain Lv9 24/24@(9,2)（空手）、Kent Lv9 25/25@(10,2)（Steel sword19/Armorslayer14/Silver bow20/Red gem1/Antitoxin2）、Wil Lv10 28/28@(13,2)（Steel bow28/Iron bow25/Torch5/0x69×1）、Nils Lv1 14/14@(10,3)（Ninis's Grace15/Pure water2）。",
-      "名单：Isadora Lv15 34/34、Merlinus 22/22 等。"
+      "重打通关存活 10/10：Eliwood Lv3 20/20、Hector Lv8 26/26、Lyn Lv20 30/30、Oswin Lv20 39/39、Sain Lv9 24/24、Kent Lv9 25/25、Wil Lv10 28/28、Nils Lv1 14/14、Isadora Lv1 28/28（自动加入蓝军，存活）；Merlinus Lv10 23/23（未上阵）。",
+      "本章重打线永久阵亡：无。旧线 ch21-restart-01 阵亡 Isadora、Heath 作废。"
     ],
     "key_decisions": null,
     "plan_vs_result_zh": null,
     "next_chapter_plan_zh": [
-      "Ch.22 The Nabata / Living Legend 准备画面：目标 Defeat enemy（击败所有敌人）；阵容 Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。",
-      "后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20）；先侦察沙漠章敌兵种、武器与增援。"
+      "Ch.22 The Nabata / Living Legend（Defeat enemy）重打：ch22_r2_001_prep.sav，9/9 部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils/Isadora；Merlinus 未上阵）；敌 20（E0 47@(6,2)、E1 46@(11,6) 等）。",
+      "注意：Oswin 的 Javelin 已耗尽（只剩 Thunder 35 + Elixir 1；Thunder 是书、Oswin 用不了 → 目前 Oswin 无可用武器！需在 Ch22 商店/宝箱/运输队找枪，或让 Oswin 暂当肉盾）。",
+      "沙漠章：注意沙地地形、增援与 Pent/Hawkeye 剧情；旧 ch22 存档作废（ch22_001_prep/ch22_002_t1）。新规：每场 ≤1 阵亡。"
     ],
-    "mvp": null,
-    "mvp_basis": null,
-    "best_decision": null,
-    "biggest_mistake": null,
-    "luckiest": null
+    "mvp": "oswin",
+    "mvp_basis": "Oswin 在 (10,3) 堵口并击杀 E14（12×2）与打残 E11/E2；39HP 只掉 7。Isadora 则是主要输出（Silver sword 15×2/18×2）与第二肉盾。",
+    "best_decision": "T8 让 Isadora 撤回房间、T9-T10 用 Oswin+Isadora 在楼梯口点杀 E14/E15/E16/E11，T11 再把 7HP Isadora 撤进房间——0 阵亡守住。",
+    "biggest_mistake": "工具方面：选中单位时 HUD 隐藏导致 clean() 按 A 打开菜单、OCR 名字模糊（Nils/Isadora）造成大量重试；战斗上 T10 对 (11,4) 的 E11（5HP）未能让 Hector 补刀（菜单无 Attack）。",
+    "luckiest": "T11 EP 里 7HP 的 Isadora 被集火但活了下来（只掉 21 → 7HP），随后撤入房间。"
   },
   {
     "id": "ch22",
@@ -849,7 +851,7 @@
     "number": "22",
     "title_zh": "活着的传说（暂译）",
     "title_en": "Living Legend",
-    "status": "planned",
+    "status": "in_progress",
     "objective_zh": "Defeat enemy（击败所有敌人）",
     "turns": null,
     "turns_source": "observed",
@@ -861,8 +863,8 @@
     "report_md": null,
     "highlights": null,
     "next_chapter": null,
-    "notes_zh": "第22章 The Nabata / Living Legend 进行中：Ch.21 通关（77:58.16）→ 地图卡 The Nabata Desert → Ch.22 开场对白 → 准备画面（Chapter22 / Preparations；目标 Defeat enemy；Pick Units / Trade / Fortune / Check Map / Save）。当前档案快照停在准备画面。阵容（待部署，满血）：Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。准备存档 ch22_001_prep.sav；后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20，Eliwood HP21/21）。 【已被第20章重打取代】旧线进度随第20章重打作废；待重打通关后继续。",
-    "summary_zh": "第22章 The Nabata / Living Legend 准备画面（Defeat enemy）：第21章通关后进入；准备画面 5 人待部署（满血）：Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。准备存档 ch22_001_prep.sav；后续 T1 起点 ch22_002_t1.sav（HUD Left 20）。",
+    "notes_zh": "第22章 The Nabata / Living Legend 进行中：Ch.21 通关（77:58.16）→ 地图卡 The Nabata Desert → Ch.22 开场对白 → 准备画面（Chapter22 / Preparations；目标 Defeat enemy；Pick Units / Trade / Fortune / Check Map / Save）。当前档案快照停在准备画面。阵容（待部署，满血）：Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。准备存档 ch22_001_prep.sav；后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20，Eliwood HP21/21）。 【已被第20章重打取代】旧线进度随第20章重打作废；待重打通关后继续。 【Round 84 新线】Ch.22 重打（ch22-restart-02）准备画面已到：ch22_r2_001_prep.sav；Pick 0 more units 9/9（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils/Isadora；Merlinus 未上阵）；敌 20（E0 47@(6,2)、E1 46@(11,6)…）。注意 Oswin Javelin 耗尽仅剩 Thunder（用不了）。旧 ch22 存档（ch22_001_prep/ch22_002_t1）作废。",
+    "summary_zh": "第22章 The Nabata / Living Legend 重打（ch22-restart-02）准备画面：第21章重打（0 阵亡）通关后进入；9/9 部署（Eliwood Lv3 20/20@(19,4)、Hector Lv8 26/26@(19,1)、Lyn Lv20 30/30@(18,2)、Oswin Lv20 39/39@(17,3)（Thunder 35/Elixir 1；Javelin 耗尽）、Sain Lv9 24/24@(19,3)、Kent Lv9 25/25@(20,3)、Wil Lv10 28/28@(18,4)、Nils Lv1 14/14@(18,5)、Isadora Lv1 28/28@(20,5)）；Merlinus Lv10 23/23 未上阵；敌 20（E0 47@(6,2)、E1 46@(11,6) 等）；目标 Defeat enemy。",
     "notes": "【Ch.22 准备画面】恢复点 ch22_001_prep.sav；目标 Defeat enemy；5 人待部署（Eliwood/Hector/Lyn/Oswin/Merlinus，满血）。后续 T1 已开始：ch22_002_t1.sav（HUD Left 20）；本档案 current_state 仍按准备画面记录。",
     "story_summary_zh": [
       "第21章通关（Defend Nils，11 回合；章末 77:58.16）→ 地图卡 The Nabata Desert → Ch.22 开场 → 准备画面（Chapter22 / Defeat enemy）。",
@@ -871,13 +873,15 @@
     ],
     "prebattle_plan_zh": null,
     "deployment_zh": [
-      "准备画面 5 人（待部署，满血）：Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。"
+      "9/9 部署：Eliwood Lv3 20/20@(19,4)（Rapier29/Mine1）、Hector Lv8 26/26@(19,1)（Iron axe18）、Lyn Lv20 30/30@(18,2)（Iron sword31/Horseslayer16/Longbow20/Orion's Bolt1/Red gem1）、Oswin Lv20 39/39@(17,3)（Thunder35/Elixir1；Javelin 耗尽）、Sain Lv9 24/24@(19,3)（空手）、Kent Lv9 25/25@(20,3)（Steel sword19/Armorslayer14/Silver bow20/Red gem1/Antitoxin2）、Wil Lv10 28/28@(18,4)（Steel bow28/Iron bow25/Torch5/0x69×1）、Nils Lv1 14/14@(18,5)（Ninis's Grace15/Pure water2）、Isadora Lv1 28/28@(20,5)（Iron sword16/Silver sword18/0x5a×1）。",
+      "未上阵：Merlinus Lv10 23/23。"
     ],
     "key_decisions": null,
     "plan_vs_result_zh": null,
     "next_chapter_plan_zh": [
-      "按 START Fight 进入 Ch.22 T1（已存 ch22_002_t1.sav，HUD Left 20）；目标 Defeat enemy（击败所有敌人）。",
-      "先侦察沙漠章敌兵种/武器/增援与 Boss；确认 Lyn 的 Mani Katti 补给与 Hector 中毒状态。"
+      "Ch.22 T1：按 START「Fight!」进图并保存；目标 Defeat enemy（敌 20：E0 47@(6,2)、E1 46@(11,6) 等，待实测兵种/武器）。",
+      "先解决 Oswin 无枪问题（Javelin 耗尽，只剩 Thunder 35 + Elixir 1）——查商店/宝箱/ Merlinus 运输队；或让 Oswin 先当肉盾。",
+      "沙漠地形：沙地移动力消耗高；注意 Pent/Hawkeye 剧情与增援；新规每场 ≤1 阵亡。"
     ],
     "mvp": null,
     "mvp_basis": null,

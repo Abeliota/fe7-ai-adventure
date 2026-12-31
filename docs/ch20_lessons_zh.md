@@ -746,3 +746,31 @@
   5. 命中波动：80% 也会 miss（T31 Oswin 就 miss 了）→ 留后手（Lyn 100% 命中收尾）。
   6. Boss 的银斧似乎在 T29 EP 后耗尽（T31 预测只剩 Steel bow 且 Mt/Hit/Crit 全「--」→ 贴身无反击）。
   7. 重打线的存档：052_t28preEP、053_t29、054_t29moved、055_t29nils、056_t29afterE6、057_t30、058_t30preEP、059_t30after、060_t31win（Oswin miss）、**061_t31win2（击杀 Oleg！）**、062_postwin（胜利剧情后）、ch21_r2_010/011/012/013_prep（Ch21 剧情推进）、**ch21_r2_014_prep（Ch21 准备画面）**。
+
+
+## R1353 第21章重打（Round 84/256）：★第21章 Kinship's Bond（Defend Nils）**CLEARED**！T1→T11，0 永久阵亡（9 人上阵 + Merlinus 全存活、Isadora 也活下来了）
+- **准备**：`ch21_r2_014_prep.sav`（8/8 部署：Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils）→ START「Fight!」→ T1 `ch21_r2_015_t1.sav`。
+  - T1 我方：Eli 20/20@(11,2)、Hector 26/26@(9,1)、Lyn 30/30@(11,1)、Oswin 39/39@(12,1)（Javelin 9/Elixir 1）、Sain 24@(9,2)、Kent 25@(10,2)、Wil 28@(13,2)、**Nils 14/14@(10,3)（我方单位！）**、Merlinus 22@(8,2)；敌 14：Boss Eubans 38@(10,21) 等。
+- **★工具/操作教训（本轮踩坑）**：
+  1. Ch.21 的 L 键循环槽位：0 Eli、1 Hector、2 Lyn、3 Oswin、4 Sain、5 Kent、6 Wil、7 Nils、8 Merlinus、**22 Isadora**（自动加入的蓝军，可控）。旧 tctl 名字表不适用。
+  2. OCR 名字会糊：Nils→「Ninian/Ninio.n」、Isadora→「lso.dora.」、Lyn 名字有时整个缺失（只剩 HP30/30）。select 需模糊匹配 + HP 回退 + 黑名单 token（**HUD 的「Defend Nils」含 'nils'** 会误配 Nils！）。
+  3. **选中单位时 HUD 会隐藏（map_hud=False）**：clean() 必须先看选中 flag（bit0 且非 0x66）→ 按 B 取消；不能因 hud False 就按 A（否则打开动作菜单把状态搞乱）。本轮前半段大量失败都源于此。
+  4. 攻击菜单 index 按 OCR token 找（menu_options 有时漏项，如 Take/Attack）。
+- **T1**：Nils→(11,0)（(10,1) 走不到）；Oswin→(10,3)；Hector→(11,3)；Kent→(12,2)；Wil→(10,2)；Eli/Lyn/Sain 待命；End → T2：敌推进（E1 24@(10,12)、E10 20@(11,12)、E2→(6,14)…）。
+- **T2**：全员待命 End → T3：敌推进（E10→(11,8)、E12→(14,8) 等；E1 26@(1,22)/E4 26@(14,22) 似在绕路）。
+- **T3**：全员待命 End → EP 出现**增援**（E8/E10/E14/E15/E16/E17 等，T4 敌 18：E8 21@(9,22)、E10 22@(12,22)、E14/E15 22@(10,22)/(11,22)、E16 20@(18,21)、E17 23@(0,16)…）。
+- **T4**：全员待命 End → T5：E2（Merc Poison axe）冲到 (11,4) 剩 11HP；我方全满（Hector 26/26）。
+- **T5**：**Oswin 原地 Javelin 打 (11,4) 的 E2 → 20 伤/72% → E2 阵亡**（Oswin 39/39 无伤；E2 无法反击）。End → T6：
+  - EP：E3/E4/E6（Merc 等）在攻击后被反击死（敌剩 17）；**Isadora 自动加入**（蓝军 Lv1 28/28@(12,6)，Silver sword 18、Iron sword 16、Short spear 18、0x5a×1）。
+  - **发现 E13 = Heath**（Wyvern Rider 18/28HP，Axereaver；Eliwood 可 Talk 说服——Isadora 打他预测 18×2/100 会直接杀死，**不要杀**）。
+- **T6**：**Isadora→(11,5)**（旧线同款站位）；其余待命；End → T7：敌群逼近（E14 22@(11,11)、E15 22@(12,11)、E8 21@(12,12)、E10 22@(11,12)、E16 20@(12,10)…），Isadora 28/28 无伤。
+- **T7**：全员待命 End → T8：敌群到楼梯口：E14 22@(11,7)、E15 22@(11,8)、E1 26@(10,8)、E8 21@(12,8)、E10 22@(11,9)、E11 24@(6,8)；Isadora 28/28 无伤。
+- **T8**：**Isadora 撤回房间 →(12,1)**（穿过 (11,4)/(11,3)Hector/(11,2)Eli/(11,1)Lyn；成功）；End → T9：**Hector 21/26（-5）、Oswin 32/39（-7）**；敌 E14 22@(11,4) 贴 Hector、E15 22@(11,5)、E16 12@(11,6)、E11 24@(9,6)。
+- **T9**：**Oswin 原地 Javelin 杀 (11,4) E14（12×2/97%，敌不能反击）→ 敌 22→0**；**Isadora→(10,5) 用 Silver sword 杀 (11,5) E15（15×2/92%）→ 敌阵亡**（Isadora 28 无伤，E15 反击 55% miss）；其余待命；End → T10：**Hector 20/26**、Isadora 28/28；E11 5@(11,4)（被 Oswin 打剩 5）、E16 12@(11,5)、Heath 18@(12,6)。
+- **T10**：**Oswin 原地 Javelin 打 (11,4) E11（19 伤/91%）→ E11 24→5HP**；**Isadora 原地 Silver sword 杀 (11,5) E16（12×2/93%）→ 敌阵亡**；Hector 对 E11 菜单里未出现 Attack（OCR 漏/或未判定相邻）→ 未攻击；其余待命 End → T11：**Isadora 被集火 28→7HP（重伤存活）**；E2 20@(12,6)、Heath 18@(11,6)、E11 5@(9,6)。
+- **T11（HUD「Last Turn」）**：**Isadora 撤回房间 →(12,1)**（7/28）；全员待命 → End → EP 全员存活 → **第21章 CLEARED**！（enemies=[]；章末存档菜单「Ch.21: Kinship's Bond 75:40.18」）
+- **结果（ch21-restart-02 通关）**：**0 永久阵亡**——Eliwood Lv3 20/20、Hector Lv8 26/26、Lyn Lv20 30/30、Oswin Lv20 39/39、Sain Lv9 24/24、Kent Lv9 25/25、Wil Lv10 28/28、Nils Lv1 14/14、**Isadora Lv1 28/28（这次活下来了！）**、Merlinus Lv10 23/23（未上阵）。旧线 ch21-restart-01 阵亡 Isadora+Heath → 作废。
+- **章末剧情**：Leila 报告/Nergal 与龙/Hector 与 Uther/Mark 与 Ninian → Ch.22「The Nabata Desert」开场（酷热、Nils 中暑、Pent/Louise/Athos/Hawkeye、Paul & Jasmine 强盗）→ **Ch.22 Preparations**。
+- **Ch.22 重打准备（ch22-restart-02；存档 ch22_r2_001_prep.sav）**：
+  - 「Chapter22 / Preparations / Defeat enemy / Pick 0 more units **9/9**」：Eliwood Lv3 20/20@(19,4)（Rapier29/Mine1）、Hector Lv8 26/26@(19,1)（Iron axe 18）、Lyn Lv20 30/30@(18,2)（Iron sword 31 等）、**Oswin Lv20 39/39@(17,3)（Thunder 35、Elixir 1；Javelin 已耗尽！）**、Sain Lv9 24/24@(19,3)（空手）、Kent Lv9 25/25@(20,3)、Wil Lv10 28/28@(18,4)、Nils Lv1 14/14@(18,5)、**Isadora Lv1 28/28@(20,5)**（Iron sword 16、Silver sword 18、0x5a×1）；**Merlinus Lv10 23/23 未上阵**（flag 0x9）。
+  - 敌 20（E0–E19）：E0 47@(6,2) cls72 lv8（0x24×20）、E1 46@(11,6) cls72 lv9（0x20×30/0x28×20/0x67×1）、E2 21@(0,13)、E3 26@(6,6)、E4 24@(4,10)、E5 20@(1,1)、E6 22@(13,1)、E7 26@(14,1)、E8 24@(15,8)、E9 24@(13,2)、E10 24@(7,12)、E11 24@(9,6)、E12 22@(8,5)、E13 20@(9,14)、E14 21@(11,8)、E15 24@(10,12)、E16 20@(9,1)、E17 21@(14,14)、E18 21@(13,10)、E19 20@(0,9)。

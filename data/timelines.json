@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-31T13:48:41+08:00",
+  "updated_at": "2026-12-31T15:37:48+08:00",
   "description_zh": "时间线分支登记：唯一ID、父线、触发事件、回溯检查点/回合、状态与历史高亮/存档前缀。今后每次读档必须先新建分支并登记。",
   "timelines": [
     {
@@ -928,15 +928,33 @@
       "id": "ch21-restart-02",
       "chapter_id": "ch21",
       "label_zh": "第21章 Kinship's Bond restart-02（新规每场最多战损1人；Ch.20 重打通关后进入；准备画面 8/8 部署）",
-      "status": "active",
+      "status": "final",
       "started_at": "2026-12-31T13:48:41+08:00",
-      "latest_checkpoint": "saves/states/ch21_r2_014_prep.sav",
-      "latest_turn": 0,
-      "turns": 0,
+      "latest_checkpoint": "saves/states/ch21_r2_027_postEP.sav",
+      "latest_turn": 11,
+      "turns": 11,
       "save_prefixes": [
         "ch21_r2_"
       ],
-      "summary_zh": "第21章重打（ch21-restart-02）准备画面：Ch.20 重打（0 阵亡）通关后进入；8/8 部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils）；敌 13，Boss Eubans 38@(10,21)；目标 Defend Nils（守 11 回合）。旧 ch21-restart-01（Isadora/Heath 阵亡）作废。",
+      "summary_zh": "第21章重打（ch21-restart-02）准备画面：Ch.20 重打（0 阵亡）通关后进入；8/8 部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils）；敌 13，Boss Eubans 38@(10,21)；目标 Defend Nils（守 11 回合）。旧 ch21-restart-01（Isadora/Heath 阵亡）作废。 【Round 84】T1 布阵（Nils→(11,0)、Oswin→(10,3)、Hector→(11,3)、Kent→(12,2)、Wil→(10,2)）；T5 Oswin Javelin 杀 E2；T6 Isadora 自动加入（28/28 蓝军）→(11,5)；T8 Isadora 撤回 (12,1)；T9 Oswin 杀 E14 + Isadora 杀 E15；T10 Oswin 打残 E11 + Isadora 杀 E16；T11 (Last Turn) Isadora 7/28 撤到 (12,1)，全员待命 → EP 全存活 → **CLEARED**（章末 Ch.21: Kinship's Bond 75:40.18）。结果 0 永久阵亡、10/10 存活。→ Ch.22 The Nabata 开场 → Ch.22 准备（ch22_r2_001_prep.sav，9/9）。",
+      "source": "real_play_mgba",
+      "confidence": "high",
+      "ended_at": "2026-12-31T15:37:48+08:00",
+      "outcome_zh": "CLEARED：T11（Last Turn）守满 11 回合；0 永久阵亡（10/10 存活，含 Isadora）。"
+    },
+    {
+      "id": "ch22-restart-02",
+      "chapter_id": "ch22",
+      "label_zh": "第22章 The Nabata / Living Legend restart-02（新规每场最多战损1人；Ch.21 重打通关后进入；准备画面 9/9 部署）",
+      "status": "active",
+      "started_at": "2026-12-31T15:37:48+08:00",
+      "latest_checkpoint": "saves/states/ch22_r2_001_prep.sav",
+      "latest_turn": 0,
+      "turns": 0,
+      "save_prefixes": [
+        "ch22_r2_"
+      ],
+      "summary_zh": "第22章重打（ch22-restart-02）准备画面：Ch.21 重打（0 阵亡）通关后进入；9/9 部署（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils/Isadora；Merlinus 未上阵）；敌 20（E0 47@(6,2)、E1 46@(11,6) 等）；目标 Defeat enemy。旧 ch22 存档作废。",
       "source": "real_play_mgba",
       "confidence": "high"
     }
