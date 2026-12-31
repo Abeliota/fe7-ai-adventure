@@ -734,6 +734,24 @@
       ],
       "confidence": "high",
       "timeline_id": "ch18-restart-01"
+    },
+    {
+      "id": "loss-ch22-restart02-sain",
+      "chapter_id": "ch22",
+      "turn": 3,
+      "phase": "enemy_phase",
+      "character_id": "sain",
+      "cause_zh": "第22章重打（ch22-restart-02）T3 EP：5HP 的 Sain（背着 Nils）留在 (18,6)，撤退失败（沙地移动 2/格）→ 被 E8（钢弓 Bandit@(19,7)）射杀（hp 0，flag 0x5）；Nils 落地存活。按新规「每场最多 1 阵亡」，接受该 1 名损失继续。",
+      "reloaded": false,
+      "counted_formal": false,
+      "later_note_zh": "Ch.22 重打第 1 名永久阵亡（1/1 名额用完）；此后本章不可再损失任何蓝方角色（含 NPC Pent —— Pent 阵亡会 GAME OVER）。",
+      "evidence": [
+        "saves/states/ch22_r2_005_t4.sav",
+        "saves/states/ch22_r2_004_t3.sav",
+        "saves/states/ch22_r2_004_t3preEP.sav"
+      ],
+      "confidence": "high",
+      "timeline_id": "ch22-restart-02"
     }
   ],
   "ordinary_undo": {
@@ -3230,5 +3248,5 @@
       "recorded_at": "2026-12-23T00:34:49+08:00"
     }
   ],
-  "updated_at": "2026-12-31T03:23:13+08:00"
+  "updated_at": "2026-12-31T17:05:38+08:00"
 }

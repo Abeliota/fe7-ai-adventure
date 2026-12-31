@@ -793,3 +793,27 @@
 - **T3 起点（`ch22_r2_004_t3.sav`，clean）**：Eli 9/21 被 Oswin 背（0x21/0x10）；Hector 13/26@(19,1)；Lyn 30@(16,4)；Oswin 39/39@(17,3)（背 Eli）；Sain 5/24@(18,6)（背 Nils）；Nils 14/14@(18,6)（0x21）；Kent 25@(20,3)；Wil 28@(18,4)；Isadora 28@(17,6)；Merlinus 23@(21,2)。敌 10：E0 47@(6,2)、E1 46@(11,6)、E2 26@(2,15)、E3 26@(6,6)、E4 26@(0,4)、E5 20@(5,5)、**E8 24@(19,7)、E9 14@(20,2)、E16 20@(17,1)、E17 21@(17,7)**。
 - **T3 威胁分析（下轮用）**：**E8（19,7 钢弓）、E9（20,2 Steel lance）、E16（17,1 Thunder）、E17（17,7 Thunder）四者都能在本 EP 杀死 5HP 的 Sain**（E8 6 伤≥5、E9 11、E16 10、E17 10）。可选：① 杀掉 E8/E9/E17/E16（Isadora 可杀 E8(22×2/96%)或 E9(13×2/92%)；Lyn 可杀 E17(16×2)或 E16(16×2，从 (17,2))；Kent 15/E16 76%、Wil 16/E16、Hector 13/E16 但会吃 10 反伤）；② **Nils 已自由？否——Nils 被 Sain 背着**：得先 Drop/Dance 才可再动（Drop 光标坑待解）；③ 或让 Sain 带 Nils 逃到远处（如 (13,6)/(14,5)，需离 E9/E5/E1 足够远）；④ 挨打可接受 1 阵亡但尽量 0。
 - **新工具坑**：Ch.22 槽位 Isadora=**slot 8**、Merlinus=**slot 9**（不是 Ch.21 的 22/8）；St. 见 t85lib NAMES 已更新。
+
+
+## R1355 第22章重打（Round 86/256）：★发现「NPC Pent 阵亡 = GAME OVER」；Sain 阵亡（1/1 名额用满）；T4 重排 → T5b（Left 5）
+- **T3（004_t3 → 005_t4）**：
+  - **Isadora→(19,2) 杀 E9**（13×2/92%，被反 12 → 16/28）；**Lyn→(16,7) 杀 E17**（16×2；被反 10 → 20/30）；**Kent→(17,2) 打 E16**（15 伤/76% → 8HP，被反 9 → 16/25）；**Wil→(16,2) 射 E16 → 死**。**Left 10→7**。
+  - **Sain 撤退失败**（(13,5)/(13,6)/(12,5)/(14,5) 全走不到——**沙地移动消耗 2/格**，Sain 背着 Nils mov 很短）→ 留在 (18,6) 5HP。**T3 EP：E8（19,7 钢弓）射杀 Sain → Sain 阵亡（flag 0x5；本关 1 阵亡名额用完）；Nils 落在 (18,6) 14/14 存活**。
+  - T3 EP：NPC 友军再杀 **E8、E2、E4、E5** → **T4 起点（005_t4）：HUD Left 3**（仅 E0 47@(6,2)、E1 46@(11,6)、E3 26@(6,6)）。
+- **T4 首版（待命）→ T5（006_t5）**：Left 5。T4 EP：NPC 把 **Paul（E0）47→13**、杀 E3(6,6)；**增援：E2 26@(4,15)、E3 27@(0,2)、E4 20@(4,2)**。
+  - T5 首版（推进：Oswin→(14,4)背Eli、Lyn→(14,7)、Wil→(14,3)、Hector→(15,2)、Nils→(15,5)）→ EP：**GAME OVER**（007_t6 成标题画面，作废）。
+- **★★GAME OVER 诊断（重放 T5 EP 逐帧）**：`Pent | Paul | 26 | 13` → 对白「Urrg… Let my guard down…」→ **GAME OVER**。⇒ **NPC 援军 Pent 阵亡 = 直接 GAME OVER**（本关必须保 Pent 存活！）。首次是 Pent 被 Paul 的 0x24（Brave axe 类：二连 10-13×2）反杀 26→0。
+- **T4 重排（005_t4preEP → 006_t5b）**：提前把队伍压上：**Isadora→(13,2)、Wil→(12,3)、Oswin（背 Eli）→(13,3)、Lyn→(14,7)、Hector→(15,2)**（Kent→(11,2)/(12,2)/(11,3) 与 Nils→(14,6)/(15,6)/(14,5) 失败：沙地走不到）。
+  - T4 EP：**E1=Jasmine 移到 (12,5) 攻击 Wil**（Steel axe 22 伤：**Wil 28→10**；Wil 反击 Steel bow 10 → **Jasmine 46→36**）；Paul 47→13；E3(6,6) 死；增援 E2/E3/E4 同上。
+  - → **T5b（`ch22_r2_006_t5b.sav`，HUD Left 5）**：Eli 9/21 被 Oswin 背@(13,3)；Hector 13@(15,2)；Lyn 20@(14,7)；Oswin 39@(13,3)；Kent 16@(17,2)；**Wil 10/28@(12,3)**；Nils 14@(18,6)；**Isadora 16/28@(13,2)**；Merlinus 23@(21,2)。
+  - 敌 5：**E0 Paul 13@(6,2)**（0x24×20=Brave axe 类）、**E1 Jasmine 36@(12,5)**（Hand axe）、E2 26@(4,15) cls28、E3 27@(0,2) cls28、**E4 20@(4,2) cls140（Thunder 法师）**。
+  - 实测伤害：Jasmine 对 Wil 22（HIT 67）、对 Isadora 15（HIT 33，Isadora 不双击）；Isadora Silver sword 对 Jasmine 19 单伤/85%（HIT）；Lyn/Iron sword 对 E1 约?（T5 时从 (14,7) 走不动）。
+- **T5 试验（006_t5bpreEP：Isadora 试 →(7,2) 杀 Paul 失败[沙地走不到，留 (13,2)]；其余待命；End）**：EP 顺序：
+  1. **Pent 杀 Paul**（Paul 遗言「I can't believe we lost, Brother… Aaah… It's a tragedy, Jasmine.」；**Pent 被反 20 → 26→6**）；
+  2. **Jasmine 杀 Wil**（Steel axe 22 伤 HIT67：10HP Wil 阵亡，遗言「That's it. I'm finished..」）；
+  3. **Bandit（27HP，疑 E3@(0,2)）杀 6HP Pent** → 「Urrg.. Let my guard down..」→ **GAME OVER**。
+  ⇒ 教训：① **Pent 就算赢了 Paul 也只剩 6HP，随后会被 27HP Bandit 补刀**；② Jasmine 必须处理（否则 Wil 必死：22≥10；本关 1 阵亡名额已被 Sain 用掉，不能再死人！）；③ **沙地移动 2/格**——我方推进/撤退都要提前算。
+- **下轮思路（从 `ch22_r2_006_t5b.sav` 或更早回载）**：
+  a) **救 Wil**：让 Wil 远离 Jasmine（沙地走 2 格）或 **让 Isadora/Oswin Rescue Wil**（Isadora 在 (13,2)；Wil (12,3) 不相邻；可先让 Isadora→(12,4) 再下回合 Rescue？）；或直接干掉 Jasmine（36HP：Isadora 19 + Lyn? + Hector? 沙地难凑）。
+  b) **保 Pent**：要么我们（或 RNG）让 Pent 不挨 Paul 的 Brave axe；要么在 T5 干掉 Paul 周边 Bandit（E3 27@(0,2)、E4 20@(4,2)、E2 26@(4,15)）——太远；或者回载 T3/T4 调 RNG/位置，使 T4 EP 后 Paul 直接死/不反击（Paul 若死，NPC 继续打 Bandit，Pent 仍需 6HP+不被 Bandit 摸到）；也试试 **Talk（Eliwood 对 Pent？）** 或让 Pent 被 NPC 同伴（Hawkeye/Louise）挡住。
+  c) 若无法保 Pent：需从更早（T3 或 T4）重排大量 RNG；注意 Pent 是「蓝发紫袍」那位。

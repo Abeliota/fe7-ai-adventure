@@ -853,18 +853,20 @@
     "title_en": "Living Legend",
     "status": "in_progress",
     "objective_zh": "Defeat enemy（击败所有敌人）",
-    "turns": null,
+    "turns": 5,
     "turns_source": "observed",
     "play_time": null,
-    "survivors": null,
-    "party_total": null,
-    "permanent_losses": [],
+    "survivors": 9,
+    "party_total": 10,
+    "permanent_losses": [
+      "sain"
+    ],
     "report_html": null,
     "report_md": null,
     "highlights": null,
     "next_chapter": null,
-    "notes_zh": "第22章 The Nabata / Living Legend 进行中：Ch.21 通关（77:58.16）→ 地图卡 The Nabata Desert → Ch.22 开场对白 → 准备画面（Chapter22 / Preparations；目标 Defeat enemy；Pick Units / Trade / Fortune / Check Map / Save）。当前档案快照停在准备画面。阵容（待部署，满血）：Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。准备存档 ch22_001_prep.sav；后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20，Eliwood HP21/21）。 【已被第20章重打取代】旧线进度随第20章重打作废；待重打通关后继续。 【Round 84 新线】Ch.22 重打（ch22-restart-02）准备画面已到：ch22_r2_001_prep.sav；Pick 0 more units 9/9（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils/Isadora；Merlinus 未上阵）；敌 20（E0 47@(6,2)、E1 46@(11,6)…）。注意 Oswin Javelin 耗尽仅剩 Thunder（用不了）。旧 ch22 存档（ch22_001_prep/ch22_002_t1）作废。 【Round 85】ch22-restart-02 T1→T3：Left 20→10（T1 EP NPC 友军杀 7；T2 我方杀 E6/E7）；T2 Sain Rescue Nils、Oswin Rescue Eli（Eli 9/21）、Sain 5/24、Hector 13/26。T3 起点 ch22_r2_004_t3.sav：敌 10（E8 24@(19,7)、E9 14@(20,2)、E16 20@(17,1)、E17 21@(17,7) 贴脸 + 远处 E0/E1/E2/E3/E4/E5）。",
-    "summary_zh": "第22章重打（ch22-restart-02）进行中：T3 起点（ch22_r2_004_t3.sav，HUD Defeat enemy / Left 10）。T1 待命（EP 后 NPC 友军杀 7 敌 → Left 13）；T2 杀 E6（Lyn 12×2/100%）、E7（Wil 11 + Eli 13 + Isadora 19×2）；Sain 用 Rescue 背 Nils、Oswin 用 Rescue 背 9HP 的 Eli；T2 EP Sain 24→5、Hector 26→13。T3 敌 10：E8 24@(19,7)、E9 14@(20,2)、E16 20@(17,1)、E17 21@(17,7)（四者都能杀 Sain）、E0 47@(6,2)、E1 46@(11,6)、E2 26@(2,15)、E3 26@(6,6)、E4 26@(0,4)、E5 20@(5,5)。",
+    "notes_zh": "第22章 The Nabata / Living Legend 进行中：Ch.21 通关（77:58.16）→ 地图卡 The Nabata Desert → Ch.22 开场对白 → 准备画面（Chapter22 / Preparations；目标 Defeat enemy；Pick Units / Trade / Fortune / Check Map / Save）。当前档案快照停在准备画面。阵容（待部署，满血）：Eliwood Lv4 21/21 EXP0、Hector Lv8 26/26 EXP57、Lyn Lv18 29/29 EXP17、Oswin Lv20 39/39 EXP255、Merlinus Lv9 23/23 EXP255。准备存档 ch22_001_prep.sav；后续 T1 起点已存 ch22_002_t1.sav（HUD Left 20，Eliwood HP21/21）。 【已被第20章重打取代】旧线进度随第20章重打作废；待重打通关后继续。 【Round 84 新线】Ch.22 重打（ch22-restart-02）准备画面已到：ch22_r2_001_prep.sav；Pick 0 more units 9/9（Eliwood/Hector/Lyn/Oswin/Sain/Kent/Wil/Nils/Isadora；Merlinus 未上阵）；敌 20（E0 47@(6,2)、E1 46@(11,6)…）。注意 Oswin Javelin 耗尽仅剩 Thunder（用不了）。旧 ch22 存档（ch22_001_prep/ch22_002_t1）作废。 【Round 85】ch22-restart-02 T1→T3：Left 20→10（T1 EP NPC 友军杀 7；T2 我方杀 E6/E7）；T2 Sain Rescue Nils、Oswin Rescue Eli（Eli 9/21）、Sain 5/24、Hector 13/26。T3 起点 ch22_r2_004_t3.sav：敌 10（E8 24@(19,7)、E9 14@(20,2)、E16 20@(17,1)、E17 21@(17,7) 贴脸 + 远处 E0/E1/E2/E3/E4/E5）。 【Round 86】T3：杀 E9/E17/E16（Left 7）；T3 EP **Sain 阵亡**（1/1 名额用满，Nils 落地存活）；NPC 又杀 E8/E2/E4/E5 → T4 Left 3。T4（待命）→T5 Left 5（Paul 13@(6,2)、Jasmine 46@(11,6)、增援 E2 26@(4,15)/E3 27@(0,2)/E4 20@(4,2)）；T5 推进线 EP → **GAME OVER（NPC Pent 阵亡！）**。重排 T4 → T5b（ch22_r2_006_t5b.sav）：Isadora(13,2)、Wil(12,3) 10HP、Oswin(13,3)背Eli、Lyn(14,7)、Hector(15,2)；Jasmine 36@(12,5)、Paul 13@(6,2)。T5 试验：Pent 杀 Paul 后 6HP 被 Bandit 杀 + Jasmine 杀 Wil → GAME OVER。",
+    "summary_zh": "第22章重打（ch22-restart-02）进行中：T5b（ch22_r2_006_t5b.sav，Left 5）。T3 杀 E9/E17/E16（Left 7），但 T3 EP Sain 阵亡（1 死亡，规则上限已满），Nils 落地存活；NPC 友军再杀 E8/E2/E4/E5 → T4 Left 3。T4 待命→T5：Paul 47→13，增援 E2 26@(4,15)/E3 27@(0,2)/E4 20@(4,2)，Left 5；T5 推进后 EP 因 **NPC Pent 阵亡** GAME OVER（已诊断）。T4 重排：Isadora→(13,2)、Wil→(12,3)、Oswin背Eli→(13,3)、Lyn→(14,7)、Hector→(15,2) → T5b：Jasmine 46→36@(12,5)（打 Wil 28→10）、Paul 13@(6,2)。T5 试验（不动）：Pent 杀 Paul（Pent→6HP）、Jasmine 杀 Wil、Bandit 杀 Pent → GAME OVER。",
     "notes": "【Ch.22 准备画面】恢复点 ch22_001_prep.sav；目标 Defeat enemy；5 人待部署（Eliwood/Hector/Lyn/Oswin/Merlinus，满血）。后续 T1 已开始：ch22_002_t1.sav（HUD Left 20）；本档案 current_state 仍按准备画面记录。",
     "story_summary_zh": [
       "第21章通关（Defend Nils，11 回合；章末 77:58.16）→ 地图卡 The Nabata Desert → Ch.22 开场 → 准备画面（Chapter22 / Defeat enemy）。",
@@ -873,15 +875,16 @@
     ],
     "prebattle_plan_zh": null,
     "deployment_zh": [
-      "T3 起点：Eliwood Lv4 9/21（被 Oswin 背）、Hector Lv8 13/26@(19,1)、Lyn Lv20 30/30@(16,4)、Oswin Lv20 39/39@(17,3)（背 Eli；无可用枪）、Sain Lv9 5/24@(18,6)（背 Nils）、Nils Lv1 14/14（0x21）、Kent Lv9 25/25@(20,3)、Wil Lv10 28/28@(18,4)、Isadora Lv1 28/28@(17,6)、Merlinus Lv10 23/23@(21,2)。",
-      "永久阵亡：无（T2 后仍在 0 阵亡）。"
+      "T5b：Eliwood Lv4 9/21 被 Oswin 背@(13,3)；Hector Lv8 13/26@(15,2)；Lyn Lv20 20/30@(14,7)；Oswin Lv20 39/39@(13,3)（背 Eli；无枪）；Kent Lv9 16/25@(17,2)；Wil Lv10 10/28@(12,3)；Nils Lv1 14/14@(18,6)；Isadora Lv1 16/28@(13,2)；Merlinus Lv10 23/23@(21,2)。",
+      "本章永久阵亡：Sain（T3 EP 被 E8 钢弓射杀）——1/1 名额已满；之后不可再死人。"
     ],
     "key_decisions": null,
     "plan_vs_result_zh": null,
     "next_chapter_plan_zh": [
-      "T3（ch22_r2_004_t3.sav）：优先处理贴脸四敌 E8/E9/E16/E17（都能杀 5HP Sain）；建议 Isadora 杀 E8 或 E9（22×2/96% 或 13×2/92%）、Lyn 杀 E17（(16,7)，16×2）或 E16（(17,2)，16×2）、Kent/Wil/Hector 补 E16（Kent 15/76%、Wil 16、Hector 13 但吃 10 反伤）；或用 Nils（若已放下）Dance Isadora 多杀一个。",
-      "若无法全清：让 Sain 带 Nils 移到 E9/E5/E1 够不到之处（如 (13,6)/(14,5)），保 0 阵亡。",
-      "敌 E0/E1/E3 至今原地不动（守备）；E5 Thunder 法师（(5,5)）在游走；E2 (2,15)、E4 (0,4) 在远处。Ch.22 全歼 20 敌即通关（HUD Left）。"
+      "T5b（ch22_r2_006_t5b.sav，Left 5：Paul 13@(6,2)、Jasmine 36@(12,5)、E2 26@(4,15)、E3 27@(0,2)、E4 20@(4,2)）。",
+      "★不可让 NPC Pent 阵亡（Pent 死 = GAME OVER——已两次验证）；也不可再死任何我方（Sain 已用掉 1/1 名额）。",
+      "T5 关键：Jasmine 36@(12,5) 会杀 10HP Wil（Steel axe 22）；可 Isadora→(12,4) 打 19/85%（Jasmine→17，反击 15/33% → Isadora 16→1 风险）；或用 Rescue 把 Wil 藏起来；同时别让 Pent（26HP@~5,2）被 Paul 的 Brave axe（10-13×2）+ Bandit 补刀杀死——需尽快杀 Paul 或 Bandit，或回载 T3/T4 改 RNG/站位。",
+      "沙地移动 2/格；Terrain: (13,3 等) 是 Sand。"
     ],
     "mvp": null,
     "mvp_basis": null,
