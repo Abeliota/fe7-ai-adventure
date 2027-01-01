@@ -1386,3 +1386,26 @@
 - **`t223_t8check.py`**：T8j 确认 Pent 33/34@(8,22) flag 0x0、Nils 4/14@(5,22)；**Lyn 物品：Red gem、Horseslayer 16、Longbow 20、Orion's bolt → 无 Iron sword（耗尽）；菜单无 Attack → 不能攻击**（Lyn 未转职 Lord 仅剑；Hector 有 Longsword 18=剑，或可经 Trade 给 Lyn，需相邻）。
 - **T8 分析**：贴脸：**E6 27@(1,23)**（贴 Eli (1,24)/Isadora (0,23)）、**E7 11@(0,22)**（贴 Isadora）、**E25 6@(6,22)、E26 28@(6,21)、E27 29@(6,20)、E28 28@(5,19)**；E29 (10,19)/E30 (10,18)/E23/E24 似被动（多回合未攻击）。为保 Isadora 3HP 与 Eli 21：需杀 E6、E7、E25、E26（E27/E28 距 Eli/Isadora ≥9 够不到）；Nils 4HP 还需 E27/E28 死或被 Carry。
 - **T8 候选**：① Isadora 原地→E7（18≥11 首击即死、无反击）；② Pent→(3,23) Elfire→E6（dist 2、34 伤、无反击）；③ Wil 原地→E25（自动目标 17≥6 杀）；④ Nils 原地 Dance Wil → Wil 再射 E26（17→11）；⑤ Hawkeye→(6,22) 杀 E26（18≥11）；⑥ Louise→(4,20) 射 E28（28 杀）；E27 (29) 缺 29 伤（**Lyn 无 20 伤**）→ 需另配（Hawkeye 18 + Wil 17 对 E27，或先给 Lyn 剑）。备选：修 Rescue 菜单（choose 校验真实项/过滤垃圾 token）让 Pent 背 Nils（则只需杀 E6/E7/E25/E26）；或 Hector→Lyn 的 Longsword Trade（需相邻，Trade UI 待试）。
+
+
+## R1389 第25章 restart-03（Round 117/256）：**T8 通过（0 新阵亡，仍 1 阵亡 Kent）→ r4 T9l（`ch25_r4_009_t9l.sav`，30 敌、T9 晴）**；Nils 由 Pent Rescue 背起（flag 0x21 / Pent 0x12）；E6 死；Wil 13/29⚠；Isadora/Lyn 均无可用武器
+- **T8 尝试（`t224_r4t8.py` + `t227_endt8.py`）**：
+  - ① Isadora (0,23) 原地想打 E7 (0,22)：菜单 `['Item','Wait']` **无 Attack** → 未动（**Silver sword 耗尽，Isadora 无可用武器**）→ E7 11 仍存活。
+  - ② **Pent (8,22)→(5,23)：用 `st().menu_options`（['Attack','Staff','Rescue','Item','Trade','Wait']）选 Rescue**（不再用 OCR parts）→ 目标列表 OCR「Pent Aid Ninian Con 4」→ A → **Rescue 成功：Nils flag 0x21（被背，pos=(5,23)）、Pent flag 0x12** ✓（被背者不被选为目标）。★教训：菜单选择用 `s.get('menu_options')`，可避开 OCR 垃圾 token（上次 t222 用 parts 误选 Item）。
+  - ③ Wil (5,21) 原地 Steel bow：**自动目标 = E28**（FC 目标 HP 28、18 伤、85 命中；未打 6HP 的 E25）→ **E28 28→10**。
+  - ④ **Louise (7,23)→(3,23)：Silver bow→E6 (1,23)：击杀 E6（27→0）✓**（Louise 28/28）。
+  - ⑤ Hawkeye (4,21)→(7,21) **移动失败**（(6,21) E26 挡路；绕行需 7 步>6）→ 未动。
+  - **End 方法**：`do_end` 失败（OCR 未把 'End' 识别进 menu_options，写成 'PU3' 等；`t225`/`t226` 发现地图菜单实为 ['Unit','Status','Options','Suspend','End']，光标在 (3,21) 时 opts 含 'End'）→ `t227`：读 cursor→`T.go(3,21)`→A→`Up`→A → **成功 End**。
+  - → EP：**0 新阵亡**！Wil 29→**13**（被 wyvern 16 伤）；Isadora 3 存活（E7 再次未攻击她）；Nils 被背安全；其余不变。
+  - 敌移动：**E25→6@(1,23)、E26→25@(2,24)、E27→29@(6,21)、E28→10@(5,22)**、E7 11@(0,22)；**新敌 E6 27@(0,9) cls188（盗贼，T8 末增援）、E21 22@(11,3)（新 mage）**；E5→22@(8,10)、E8→22@(12,17)、E9→21@(12,19)、E29 (10,19)、E30 (10,18)。
+  - **r4 T9l（`ch25_r4_009_t9l.sav`，30 敌、T9 晴、1 阵亡 Kent）**：Eli 21@(1,24)、Hector 26@(6,23)、Lyn 30@(5,20)（无武器）、Oswin 39@(7,20)（无武器）、**Wil 13/29@(5,21)⚠**、Nils 4（**被 Pent 背**，flag 0x21）、**Isadora 3/33@(0,23)（无武器）**、Hawkeye 51@(4,21)、Louise 28@(3,23)、**Pent 33/34@(5,23) 背 Nils（flag 0x12）**、Merlinus 26@(1,19)；Kent 阵亡。
+  - 敌 30：E0 41@(21,4)、E1 22@(21,6)、E2 (20,10)、E3 (22,10)、E4 (21,10)、E5 22@(8,10)、**E6 27@(0,9) 盗贼**、E7 11@(0,22)、E8 22@(12,17)、E9 21@(12,19)、E10 (10,8)、E11 (19,16)、E12 (20,16)、E13 (13,9)、E14 27@(10,15)、E15 (2,2)、E16 (1,2)、E17 (3,2)、E18 (12,13)、E19 22@(14,19)、E20 (16,20)、**E21 22@(11,3)**、E23 (4,14)、E24 (2,14)、**E25 6@(1,23)、E26 25@(2,24)、E27 29@(6,21)、E28 10@(5,22)**、E29 21@(10,19)、E30 23@(10,18)。
+- **本轮关键机制/教训**：
+  - ★**Isadora 无可用武器**：Silver sword 在 T7 用掉最后 1 次后耗尽；菜单 ['Item','Wait'] 无 Attack（Short spear 也已不可用）。→ 能攻击的只剩 Hawkeye/Pent/Louise/Wil/Eli。
+  - ★**Lyn 无可用武器**（Iron sword 耗尽）；Hector/Oswin 无可用武器。
+  - ★**Rescue 可用**：Pent 用 `menu_options` 选 Rescue → 目标列表选 Ninian → A；成功（Nils 0x21、Pent 0x12）。被背者不被选为目标、可随 Pent 移动。
+  - ★**do_end 坑**：menu_options 未含 'End'（OCR 写成 'PU3'）时失败；把光标移到 (3,21) 后 'End' 出现，`Up`+`A` 可结束回合。
+  - ★Wil 在 (5,21) 原地射箭的**自动目标不固定**：T7 打 E25（23→6）；本轮打 E28（28→10），跳过 6HP E25 与 28HP E26。
+- **下一步（T9l，T9 晴，1 阵亡已用→之后 0 阵亡）**：贴脸：**E25 6@(1,23)（贴 Eli/Isadora）、E26 25@(2,24)（贴 Eli (1,24)）、E27 29@(6,21)、E28 10@(5,22)、E7 11@(0,22)**；Wil 13 与 Isadora 3 极易死；Eli 21 被 E25/E26/E7/E27/E28 够到 → 需清这 5 只 wyvern（共 81 HP）：Hawkeye 18/暴击 52、Pent 34（Elfire，背 Nils 时能否攻击待测）、Louise 28、Wil 17、Eli 3。
+  - 候选：Hawkeye→(1,22) 杀 E7（18≥11 首击）；Louise 原地 (3,23) 射 E25/E26 之一（自动目标影响）；Wil→(2,22) 射 E7/E25 等；Pent→(8,21) Elfire 杀 E27（仅 E27 在射程内）；Eli 补刀。E28 10 HP 可用 Wil 17 或 Hawkeye 18 杀（需无相邻困扰：Wil 到 (4,21)/(4,24) 之类；Hawkeye 到 (4,22) 相邻 E28）。
+  - T9 结束 Harken/Karel 出现（T9 结束前击破 ≥2 魔法高位：已杀 E9 Sage ✓；还需 E14 Bishop 27@(10,15) 或 Druid → 目前未杀；若杀了 E14 → Karel，否则 Harken（T10 Eli/Hector/Oswin/Isadora 说得））。
