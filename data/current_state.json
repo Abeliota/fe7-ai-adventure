@@ -1,22 +1,22 @@
 {
   "schema_version": "2.0.0",
   "id": "state-ch25-restart-01-t2",
-  "updated_at": "2027-01-01T13:46:08+08:00",
-  "observed_at": "2027-01-01T13:46:08+08:00",
+  "updated_at": "2027-01-01T14:13:16+08:00",
+  "observed_at": "2027-01-01T14:13:16+08:00",
   "mode": "playing",
-  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T13p 起点（ch25_r4_013_t13p.sav，1 阵亡 Kent、26 敌、T13 雪）：T11/T12 连过（0 新阵亡）；E7 已杀；Physic 范围有限（Eli 距 10 治不到）；Harken 38@(7,13) 逼近；E5 22@(7,19) 近身",
+  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T14q 起点（ch25_r4_014_t14q.sav，1 阵亡 Kent、26 敌、T14 雪）：★Eli 21/21 已治好（T13 Pent→(6,22) Physic）；T14 两版失败（Oswin 死 / Isadora 死，疑 E24 Bolting）→ 回载 T14q；需防 E24 Bolting（Isadora 3/Wil 13）与 Harken 38@(7,16)",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch25_r2_002_t2.sav",
   "chapter_id": "ch25",
   "chapter_title_zh": "黎明前的战斗（暂译）",
   "story": "艾利乌德篇",
-  "turn": 13,
+  "turn": 14,
   "phase": "player",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "r4 T11→T12 连过（0 新阵亡）→ r4 T13p（013_t13p，26 敌，T13 雪）：T11：Louise→(2,23) Silver bow 杀 E7（11→0）；Hawkeye→(4,20)；Pent Physic 目标列表仅 Wil(13/29)/Oswin(31/39) → Eli(3/21)/Isadora(3/33) 不在范围（距 10/11）→ 未治；EP 0 新阵亡（Oswin 39→31）。T12：Physic 再试仍仅 2 项 → 未治；EP 0 新阵亡 → T13p。雪：T11 实测（3-4 格移动皆 ✗）。Harken→(7,13)、E21→(7,12)、E5→(7,19)、盗贼→(13,10)。",
-  "recovery_point": "saves/states/ch25_r4_013_t13p.sav",
-  "recovery_point_description": "第25章 restart-03（r4）T13p 起点（ch25_r4_013_t13p.sav，HUD「Eliwood | Seize throne | HP 3/21 | Plain」）。1 阵亡 Kent（已用；之后必须 0 阵亡）。T13 雪（T11-15 雪；T16-20 晴）。我方：Eliwood 3/21@(1,24)⚠、Hector 26/26@(6,23)（无可用武器）、Lyn 30/30@(5,20)（无可用武器）、Oswin 31/39@(7,20)（无可用武器）、Wil 13/29@(4,21)⚠、Nils 4/14（被 Pent 背@(8,21)，flag 0x21）、Isadora 3/33@(0,24)⚠（无可用武器）、Hawkeye Lv7 51/51@(4,20)（Killer axe 约 2 次）、Louise 28/28@(2,23)（Silver bow 约 11 次）、Pent 33/34@(8,21)（背 Nils，flag 0x12；Elfire 约 20、Physic 约 6、Rescue）、Merlinus 26/26@(1,19)；Kent 阵亡。敌 26：E0 41@(21,4)、E1 22@(21,6)、E2 (20,10)、E3 (22,10)、E4 (21,10)、E5 22@(7,19)、E6 22@(13,10)（盗贼 cls188）、E8 22@(11,19)、E9 21@(10,17)、E10 23@(10,8)、E11 (19,16)、E12 (20,16)、E13 23@(13,9)、E14 27@(10,15)、E15 (2,2)、E16 (1,2)、E17 (3,2)、E18 23@(12,13)、E19 22@(14,19)、E20 (16,20)、E21 22@(7,12)、E22 38@(7,13)（Harken 敌方 Hero，cls252）、E23 21@(4,14)、E24 22@(2,14)、E29 21@(10,19)、E30 23@(10,18)。",
-  "previous_stable_checkpoint": "saves/states/ch25_r4_012_t12o.sav",
+  "progress_zh": "r4 T13（t233）：Pent→(6,22)（雪 3 格）→ Physic target0=Eliwood 3/21 → **Eli 3→21 ✓**；EP 0 新阵亡 → T14q（014_t14q，26 敌，T14 雪）。T14 两次失败（均 2 阵亡违规、作废）：A（t234，015_t15r）：Pent Elfire E5（Flux 暗魔，仅 20 伤→2）→ EP Oswin 0/39 阵亡（Harken Brave sword + E24 等）；B（t235，015_t15s）：Pent+Hawkeye 杀 E5、Oswin→(7,22) → EP Isadora 0/33@(0,24) 阵亡（疑 E24 (2,14) Bolting 22 伤，距 12）。回载 T14q（Eli 21、Oswin 31、Wil 13、Isadora 3）。",
+  "recovery_point": "saves/states/ch25_r4_014_t14q.sav",
+  "recovery_point_description": "第25章 restart-03（r4）T14q 起点（ch25_r4_014_t14q.sav，HUD「Eliwood | Seize throne | HP 21/21 | Plain」）。1 阵亡 Kent（已用；之后必须 0 阵亡）。T14 雪（T11-15 雪；T16-20 晴）。我方：**Eliwood 21/21@(1,24) ✓**、Hector 26/26@(6,23)（无可用武器）、Lyn 30/30@(5,20)（无可用武器）、Oswin 31/39@(7,20)（无可用武器）、Wil 13/29@(4,21)⚠、Nils 4/14（被 Pent 背@(6,22)，flag 0x21）、Isadora 3/33@(0,24)⚠（无可用武器）、Hawkeye Lv7 51/51@(4,20)（Killer axe 2 次）、Louise 28/28@(2,23)（Silver bow 约 11 次）、Pent 33/34@(6,22)（背 Nils，flag 0x12；Elfire 约 20、Physic 约 5、Rescue）、Merlinus 26/26@(1,19)；Kent 阵亡。敌 26：E0 41@(21,4)、E1 22@(21,6)、E2 (20,10)、E3 (22,10)、E4 (21,10)、E5 22@(6,19)（Flux 暗魔）、E6 22@(15,7)（盗贼 cls188）、E8 22@(11,19)、E9 21@(10,17)、E10 23@(10,8)、E11 (19,16)、E12 (20,16)、E13 23@(13,9)、E14 27@(10,15)、E15 (2,2)、E16 (1,2)、E17 (3,2)、E18 23@(12,13)、E19 22@(14,19)、E20 (16,20)、E21 22@(7,14)、E22 38@(7,16)（Harken 敌方 Hero，cls252）、E23 21@(4,14)、E24 22@(2,14)（疑 Bolting）、E29 21@(10,19)、E30 23@(10,18)。",
+  "previous_stable_checkpoint": "saves/states/ch25_r4_013_t13p.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
@@ -24,12 +24,12 @@
       "character_id": "eliwood",
       "name_zh": "艾利乌德",
       "level": 4,
-      "hp": 3,
+      "hp": 21,
       "max_hp": 21,
       "exp": 10,
       "pos": "(1,24)",
       "acted": false,
-      "status": "3/21@(1,24)⚠ 极脆；T13 需 Pent 走近后用 Physic 治（3→21）才能推进王座"
+      "status": "21/21@(1,24) ✓ 已治好（T13 Physic）；Rapier；T14 安全；之后需推进王座 (21,4)"
     },
     {
       "character_id": "hector",
@@ -40,7 +40,7 @@
       "exp": 57,
       "pos": "(6,23)",
       "acted": false,
-      "status": "26/26；无可用武器；可 Talk 说得 Harken（26HP 较安全）"
+      "status": "26/26@(6,23)；无可用武器；可 Talk 说得 Harken（邻接）"
     },
     {
       "character_id": "lyn",
@@ -62,7 +62,7 @@
       "exp": 255,
       "pos": "(7,20)",
       "acted": false,
-      "status": "31/39@(7,20)；无可用武器；可 Talk 说得 Harken"
+      "status": "31/39@(7,20)；无可用武器；⚠ Harken 雪中可达 (7,19) 邻接→Brave sword 会杀（31→9→0 若再被 E24 打 22）；可 Talk 说得 Harken"
     },
     {
       "character_id": "kent",
@@ -84,7 +84,7 @@
       "exp": 0,
       "pos": "(4,21)",
       "acted": false,
-      "status": "13/29@(4,21)⚠；Steel bow 23（17 伤）；可与 Pent 配合/被 Physic 治（距 Pent 4 ✓）"
+      "status": "13/29@(4,21)⚠；Steel bow 23；⚠ 疑在 E24 Bolting 射程内（距 9）→ 22 伤会死；可被 Physic 治（Pent (6,22) 距 3 ✓）"
     },
     {
       "character_id": "nils",
@@ -93,9 +93,9 @@
       "hp": 4,
       "max_hp": 14,
       "exp": 30,
-      "pos": "(8,21)",
+      "pos": "(6,22)",
       "acted": false,
-      "status": "4/14；被 Pent 背（flag 0x21）；不在 Physic 目标列表"
+      "status": "4/14；被 Pent 背（flag 0x21）"
     },
     {
       "character_id": "isadora",
@@ -106,7 +106,7 @@
       "exp": 0,
       "pos": "(0,24)",
       "acted": false,
-      "status": "3/33@(0,24)⚠；无可用武器；需 Physic（Pent 走近）或保持隐蔽；可 Talk 说得 Harken"
+      "status": "3/33@(0,24)⚠；无可用武器；⚠ 疑被 E24 (2,14) Bolting 杀（距 12）→ 需 Physic 治（3→23，挨 22 不死；Pent (6,22) 距 8 待确认在列表）或移 (0,25)（距 13）"
     },
     {
       "character_id": "hawkeye",
@@ -117,7 +117,7 @@
       "exp": 0,
       "pos": "(4,20)",
       "acted": false,
-      "status": "51/51@(4,20)；Killer axe 约 2 次（省用；用完后无武器）；T13 主力"
+      "status": "51/51@(4,20)；Killer axe 2 次（18/暴击52）→ 用一次少一次；T14 可→(5,19) 杀 E5（2 HP 后）"
     },
     {
       "character_id": "louise",
@@ -128,7 +128,7 @@
       "exp": 0,
       "pos": "(2,23)",
       "acted": false,
-      "status": "28/28@(2,23)；Silver bow 约 11 次（14×2=28）；T13 主力"
+      "status": "28/28@(2,23)；Silver bow 约 11 次（14×2=28）"
     },
     {
       "character_id": "pent",
@@ -137,9 +137,9 @@
       "hp": 33,
       "max_hp": 34,
       "exp": 0,
-      "pos": "(8,21)",
+      "pos": "(6,22)",
       "acted": false,
-      "status": "33/34@(8,21)；背 Nils（flag 0x12；可攻击/移动）；Elfire 约 20、Physic 约 6、Rescue；T13：走近 (6,22)/(5,23) 后 Physic 治 Eli"
+      "status": "33/34@(6,22)；背 Nils（0x12）；Elfire 约 20（对 Flux 暗魔 E5 仅 20 伤）、Physic 约 5（可治 Isadora/Wil/Oswin；Eli 已满）、Rescue"
     },
     {
       "character_id": "merlinus",
@@ -188,13 +188,13 @@
       22
     ],
     [
-      7,
+      6,
       19,
       22
     ],
     [
-      13,
-      10,
+      15,
+      7,
       22
     ],
     [
@@ -264,12 +264,12 @@
     ],
     [
       7,
-      12,
+      14,
       22
     ],
     [
       7,
-      13,
+      16,
       38
     ],
     [
@@ -294,10 +294,10 @@
     ]
   ],
   "next_actions_zh": [
-    "T13p 起点（ch25_r4_013_t13p.sav，1 阵亡 Kent→之后 0 阵亡、26 敌、T13 雪）：Eli 3/21@(1,24)⚠、Hector 26@(6,23)、Lyn 30@(5,20)、Oswin 31/39@(7,20)、Wil 13/29@(4,21)⚠、Nils 4（被 Pent 背@(8,21)）、Isadora 3/33@(0,24)⚠、Hawkeye 51@(4,20)、Louise 28@(2,23)、Pent 33@(8,21)（背 Nils）。",
-    "T13：① Pent 走近（试 (6,22) 距 Eli 7：雪 2 格待测；或 (5,23) 距 5/6）→ Staff→Physic 看 Eli (3/21) 是否进列表 → 治 Eli 3→21（最重要）；否则治 Wil/Oswin；② 杀 E5 22@(7,19)（Pent→(7,21) Elfire 距 2；或 Hawkeye 至 (6,19) 18 伤/暴击）或扛（8 伤）；③ Harken 38@(7,13) 逼近：让 Hector/Oswin 靠近邻接 Talk 说得（或 Eli/Isadora 但 3HP 危险）。",
-    "T13 敌近：E5 22@(7,19)、E21 22@(7,12)、E22 Harken 38@(7,13)、E23 21@(4,14)、E24 22@(2,14)、E29 (10,19)、E30 (10,18)、E8 (11,19)、E9 (10,17)、盗贼 E6 22@(13,10)。",
-    "T16-20 晴后推进王座 Kenneth (21,4)（物理打，Aura 不移动）→ Eliwood 占 (21,4) Seize；清残余法师/盗贼；每场 ≤1 阵亡（Kent 已用，之后 0 阵亡）。"
+    "T14q 起点（ch25_r4_014_t14q.sav，1 阵亡 Kent→之后 0 阵亡、26 敌、T14 雪）：Eli 21/21@(1,24) ✓、Hector 26@(6,23)、Lyn 30@(5,20)、Oswin 31/39@(7,20)、Wil 13/29@(4,21)⚠、Nils 4（被 Pent 背@(6,22)）、Isadora 3/33@(0,24)⚠、Hawkeye 51@(4,20)（Killer axe 2 次）、Louise 28@(2,23)、Pent 33@(6,22)（背 Nils；Elfire 20、Physic 5）。",
+    "T14 危险：E24 22@(2,14) 疑 Bolting（22 伤；3HP Isadora@(0,24) 距 12、13HP Wil@(4,21) 距 9 都在射程）；E22 Harken 38@(7,16)（雪 3 格；Brave sword 会杀 9HP Oswin）；E5 22@(6,19) 暗魔（Elfire 20 伤→2；Flux 打 Oswin 8）。",
+    "T14 思路：① 先 Physic 治 Isadora（3→23，挨 Bolting 22 存活）或 Wil（13→29）——Pent (6,22)：Isadora 距 8（待确认在列表）、Wil 距 3 ✓；② 杀 E5（Pent Elfire 20→2 + Hawkeye→(5,19) 杀，或 Pent 两次）；③ Oswin→(7,22) 避 Harken（E24 距 13 出射程）；④ 别让 Oswin 9HP 被 Harken 杀 & 别让 Isadora 3HP 吃 Bolting。",
+    "之后：T15 Oswin→(7,20)? 邻 Harken (7,19)? Talk 说得（需邻接）；T16-20 晴推进王座 Kenneth (21,4)（物理打，Aura 不移动）→ Eliwood 占 (21,4) Seize；清残余法师/盗贼；每场 ≤1 阵亡（Kent 已用）。"
   ],
   "uncertainties": [
     "Ch.25 标题 Battle Before Dawn 待确认；Bolting 确切伤害（Nils 14 一发死 → 伤害≥14）；Pure water/Ninis's Grace 效果；敌方 AI（哪些主动）。"
@@ -352,7 +352,13 @@
     "ch25_r4_t11_preEP": "saves/states/ch25_r4_011_t11preEP.sav",
     "ch25_r4_t12o": "saves/states/ch25_r4_012_t12o.sav",
     "ch25_r4_t12_preEP": "saves/states/ch25_r4_012_t12preEP.sav",
-    "ch25_r4_t13p": "saves/states/ch25_r4_013_t13p.sav"
+    "ch25_r4_t13p": "saves/states/ch25_r4_013_t13p.sav",
+    "ch25_r4_t13_preEP": "saves/states/ch25_r4_013_t13preEP.sav",
+    "ch25_r4_t14q": "saves/states/ch25_r4_014_t14q.sav",
+    "ch25_r4_t14_preEP": "saves/states/ch25_r4_014_t14preEP.sav",
+    "ch25_r4_t14b_preEP": "saves/states/ch25_r4_014_t14bpreEP.sav",
+    "ch25_r4_t15r_discarded": "saves/states/ch25_r4_015_t15r.sav",
+    "ch25_r4_t15s_discarded": "saves/states/ch25_r4_015_t15s.sav"
   },
   "notes": [
     "第20章已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37）；存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Nils、Kent（Merlinus HP0 后撤退/存活，非永久损失）。",
@@ -417,13 +423,14 @@
     "Round 116：r4 T7 尝试 A（t222）→ 0 新阵亡（仍 1 阵亡 Kent）→ r4 T8j（ch25_r4_008_t8j.sav，29 敌，T8 晴）。行动：Isadora 原地 Silver sword→E7：18 伤（E7 29→11 未死）、反 15 → Isadora 3/33；Louise→(1,22) 不可达；Pent→(6,22) Rescue 菜单误选 Item（未救成、回退）；Hawkeye→(4,21) Killer axe 杀 E22（30→0，无伤，升 Lv7）；Wil 原地 Steel bow→E25（23→6）；Lyn 无 Attack（Iron sword 耗尽→无可用武器）。EP 0 新阵亡（Isadora 3、Nils 4 存活）：E6→27@(1,23)、E7 11@(0,22)、E25 6@(6,22)、E26 28@(6,21)、E27 29@(6,20)、E28 28@(5,19)、E29→(10,19)、E30→(10,18)。t223 确认 Pent 33/34@(8,22)、Nils 4@(5,22)、Lyn 物品（无 Iron sword）。T8 计划：保 Isadora/Eli 杀 E6/E7/E25/E26；Nils 需 E27/E28 死或 Carry/给 Lyn 剑。",
     "Round 117：T8 通过（0 新阵亡）→ r4 T9l（ch25_r4_009_t9l.sav，30 敌，T9 晴）。T8：Isadora 原地打 E7 无 Attack（Silver sword 耗尽→无武器）；Pent→(5,23) 用 menu_options 选 Rescue 背起 Nils（0x21/Pent 0x12）✓；Wil 原地射箭自动打 E28（28→10）；Louise→(3,23) 杀 E6（27→0）；Hawkeye→(7,21) 移动失败（E26 挡路）；do_end OCR 无 End 失败 → t227 光标 (3,21)+Up+A 成功；EP 0 新阵亡（Wil 29→13、Isadora 3 存活）。T9l：E25 6@(1,23)、E26 25@(2,24)、E27 29@(6,21)、E28 10@(5,22)、E7 11@(0,22)；新 E6 27@(0,9) 盗贼、E21 22@(11,3)。",
     "Round 118：T9→T10 连过（0 新阵亡）→ r4 T11n（ch25_r4_011_t11n.sav，27 敌，T11 起）。T9（t228）：Hawkeye→(4,22) 杀 E28；Pent→(8,21) Elfire E27（26→3；背 Nils 可攻击）；Louise 原地自动射 E26（25→0）；Eli 打 E25（2 伤→4；被反 18→Eli 3）；Isadora→(0,24)；EP 0 新阵亡（E25 死、E27→(4,21) 3、E7→(0,23) 被动）→ T10m（新 E22 Harken 38@(3,8)；仅杀 E9 一个魔法高位 → Harken）。T10（t229）：Hawkeye 杀 E27（3→0）；Louise→(2,22) 无 Attack（E7 距 3）；Lyn→(3,22)/Pent→(6,24) 不可达；Wil→(4,21)；EP 0 新阵亡 → T11n：Eli 3@(1,24)、Hector 26、Lyn 30、Oswin 39、Wil 13@(4,21)、Nils 被 Pent 背@(8,21)、Isadora 3@(0,24)、Hawkeye 51@(4,22)、Louise 28@(3,23)、Pent 33@(8,21)；敌 27（E7 被动、E22 Harken 38@(6,8)）。",
-    "Round 119：T11→T12 连过（0 新阵亡）→ r4 T13p（ch25_r4_013_t13p.sav，26 敌，T13 雪）。T11（t231）：实测雪；Louise→(2,23) Silver bow 杀 E7（11→0）；Pent（8,21）Physic 目标列表仅 Wil(13/29)/Oswin(31/39) → Eli(3/21)/Isadora(3/33) 不在范围（距 10/11）→ 未治；Hawkeye→(4,20)；EP 0 新阵亡（Oswin 39→31）。T12（t232）：Physic 再试仍仅 2 项 → 未治；EP 0 新阵亡（无人受伤）→ T13p：E5→(7,19)、E21→(7,12)、Harken→(7,13)、盗贼→(13,10)。"
+    "Round 119：T11→T12 连过（0 新阵亡）→ r4 T13p（ch25_r4_013_t13p.sav，26 敌，T13 雪）。T11（t231）：实测雪；Louise→(2,23) Silver bow 杀 E7（11→0）；Pent（8,21）Physic 目标列表仅 Wil(13/29)/Oswin(31/39) → Eli(3/21)/Isadora(3/33) 不在范围（距 10/11）→ 未治；Hawkeye→(4,20)；EP 0 新阵亡（Oswin 39→31）。T12（t232）：Physic 再试仍仅 2 项 → 未治；EP 0 新阵亡（无人受伤）→ T13p：E5→(7,19)、E21→(7,12)、Harken→(7,13)、盗贼→(13,10)。",
+    "Round 120：T13（t233）★Pent→(6,22)（雪 3 格）→ Physic target0=Eliwood 3/21 → Eli 3→21 ✓；EP 0 新阵亡 → T14q（ch25_r4_014_t14q.sav，26 敌，T14 雪）。T14 两试失败（均 2 阵亡违规）：A（t234，015_t15r 作废）：Pent Elfire E5（Flux 暗魔，20 伤→2）→ EP Oswin 0/39（Harken Brave sword + E24 等）；B（t235，015_t15s 作废）：Pent+Hawkeye 杀 E5、Oswin→(7,22) → EP Isadora 0/33@(0,24)（疑 E24 (2,14) Bolting 22 伤，距 12）。回载 T14q（Eli 21、Oswin 31、Wil 13、Isadora 3）。教训：E5 暗魔 Elfire 仅 20 伤；E24 疑 Bolting（Isadora/Wil 在射程）；Harken Brave sword 危险；Physic 需 Pent 在 (6,22) 治 Eli。"
   ],
-  "recovery_point_sha256": "5ba60546287dc9f0a10553151f78dadd1b04ff240b28b0de44a5d282a81820e5",
+  "recovery_point_sha256": "b06af09458142d6ab19594551a3a625d2f8445daa0d558ca212cf3cbd63c0511",
   "enemy_scanned_count": 26,
   "enemy_inferred_remaining": 26,
   "enemy_hud_left_ocr": null,
-  "enemy_count_note_zh": "T13p 起点 26 敌；E7/E25/E26/E27/E28 已死；E22 槽=Harken 38@(7,13)；E6 槽=盗贼 22@(13,10)。",
+  "enemy_count_note_zh": "T14q 起点 26 敌；E7/E25/E26/E27/E28 已死；E22 槽=Harken 38@(7,16)；E6 槽=盗贼 22@(15,7)；E5 暗魔 22@(6,19)。",
   "recovery_timeline_id": "ch25-restart-03",
   "timeline_id": "ch25-restart-03",
   "green_allies": [],
@@ -442,7 +449,9 @@
   "failed_attempt_permanent_losses": [
     "ch25 r4 T6f v3（ch25_r4_007_t7h.sav）：Lyn 阵亡（GAME OVER）→ 作废",
     "ch25 r4 T6f v1（ch25_r4_007_t7f.sav）：Wil+Nils 双亡（2 阵亡违规）→ 作废",
-    "ch25 r4 T6f v2（t215）：中止（E6 8、Lyn 11）"
+    "ch25 r4 T6f v2（t215）：中止（E6 8、Lyn 11）",
+    "ch25 r4 T14-A（ch25_r4_015_t15r.sav）：Oswin 阵亡（+Kent=2 违规）→ 作废",
+    "ch25 r4 T14-B（ch25_r4_015_t15s.sav）：Isadora 阵亡（+Kent=2 违规）→ 作废"
   ],
   "restart_of": null,
   "green_losses": [],
@@ -474,14 +483,16 @@
     "（Ch.25 r4 T8 中）do_end 失败（OCR 无 End）→ 手动光标 (3,21)+Up+A 成功；Hawkeye→(7,21) 移动失败。",
     "（Ch.25 r4 T9/T10 小失误）Eli 打 E25 仅 2 伤被反 18（Eli 3⚠）；Louise→(2,22) 无 Attack（E7 在 (0,23) 距 3）；Lyn→(3,22)/Pent→(6,24) 不可达。EP 均 0 新阵亡。",
     "（Ch.25 r4 T7/T8/T9/T10 小失误，均 0 新阵亡通过）",
-    "（Ch.25 r4 T11/T12）Physic 治不到 Eli/Isadora（超出范围；Pent 需走近 (6,22)/(5,23)）；雪天移动 2 格。"
+    "（Ch.25 r4 T11/T12）Physic 治不到 Eli/Isadora（超出范围；Pent 需走近 (6,22)/(5,23)）；雪天移动 2 格。",
+    "（Ch.25 r4 T14-A，t234）Pent 只把 E5 打到 2 HP（Elfire 20 伤）→ EP Oswin 0/39（Harken Brave sword + E24 等）→ 2 阵亡违规，作废。",
+    "（Ch.25 r4 T14-B，t235）杀 E5、Oswin→(7,22) → EP Isadora 0/33@(0,24)（疑 E24 Bolting 22 伤，距 12）→ 2 阵亡违规，作废。"
   ],
   "formal_time_magic_current_attempt": 0,
-  "recon_zh": "Ch.25 T2 侦察：**王座 (21,4) 上有 boss Kenneth 41HP（cls228 lv13，0x42×20；Throne DEF+2/AVO+20）** → 目标：击杀 Kenneth 后让 Eliwood 到 (21,4) Seize。地图：我方在左下室外雪地（移动 2/格）；宫殿内 floor 1/格。E7 28@(3,19) Short spear 高防；E9 28@(3,14) Elfire mage；E23/E24 Thunder mage @(4,14)/(2,14)；E19 22@(14,19) Bolting（0x3a×5，射程 3-10：覆盖我方大部，优先打 14HP Nils）；E10/E13/E14/E18 mages @(8-13,8-15)；右侧 E1-E4/E11/E12；右下 E20/E21/E22；左上 E15-E17。新敌 E25 28@(0,8)、E26 28@(0,10) 将出现。 【T6f 观测】AI 飞龙优先打不能反击目标（Wil/Louise/Nils）；Hector/Oswin 无可用武器；Nils Dance 用 Down+A；T6 晴。 【T6→T7i】T6 末增援：左下 wyvern×2 落 (0,21)/(0,22)；E22 (4,22)、E25 (6,20)、E26 (7,21)、E27 (7,18)、E28 (7,19)；T7 晴。 【T8j】E6 27@(1,23)、E7 11@(0,22)、E25 6@(6,22)、E26 28@(6,21)、E27 29@(6,20)、E28 28@(5,19)、E29 21@(10,19)、E30 23@(10,18)；E5 22@(10,7)、E8 22@(17,17)、E9 21@(17,19)；E23/E24/E19/E14 被动。 【T9l】E25 6@(1,23)、E26 25@(2,24)、E27 29@(6,21)、E28 10@(5,22)、E7 11@(0,22)；E6 27@(0,9) 盗贼；E5 22@(8,10)、E8 22@(12,17)、E9 21@(12,19)、E21 22@(11,3)、E29 (10,19)、E30 (10,18)。 【T11n】E7 11@(0,23) 被动；E23 (4,14)、E24 (2,14)、E5 22@(7,16)、E6 22@(7,9) 盗贼、E9 21@(10,17)、E8 22@(11,19)、E29 (10,19)、E30 (10,18)、E18 (12,13)、E14 27@(10,15)、E19 22@(14,19)、E21 22@(8,9)、E22 Harken 38@(6,8)；E11/E12/E20、E0/E1-4、E10/E13/E15-17。 【T13p】E5 22@(7,19)、E21 22@(7,12)、E22 Harken 38@(7,13)、E23 (4,14)、E24 (2,14)、E29 (10,19)、E30 (10,18)、E8 (11,19)、E9 (10,17)、E18 (12,13)、E14 27@(10,15)、E19 22@(14,19)、E20 (16,20)、E6 盗贼 22@(13,10)、E0 41@(21,4)、E1-4、E10/E11/E12/E13/E15-17。",
+  "recon_zh": "Ch.25 T2 侦察：**王座 (21,4) 上有 boss Kenneth 41HP（cls228 lv13，0x42×20；Throne DEF+2/AVO+20）** → 目标：击杀 Kenneth 后让 Eliwood 到 (21,4) Seize。地图：我方在左下室外雪地（移动 2/格）；宫殿内 floor 1/格。E7 28@(3,19) Short spear 高防；E9 28@(3,14) Elfire mage；E23/E24 Thunder mage @(4,14)/(2,14)；E19 22@(14,19) Bolting（0x3a×5，射程 3-10：覆盖我方大部，优先打 14HP Nils）；E10/E13/E14/E18 mages @(8-13,8-15)；右侧 E1-E4/E11/E12；右下 E20/E21/E22；左上 E15-E17。新敌 E25 28@(0,8)、E26 28@(0,10) 将出现。 【T6f 观测】AI 飞龙优先打不能反击目标（Wil/Louise/Nils）；Hector/Oswin 无可用武器；Nils Dance 用 Down+A；T6 晴。 【T6→T7i】T6 末增援：左下 wyvern×2 落 (0,21)/(0,22)；E22 (4,22)、E25 (6,20)、E26 (7,21)、E27 (7,18)、E28 (7,19)；T7 晴。 【T8j】E6 27@(1,23)、E7 11@(0,22)、E25 6@(6,22)、E26 28@(6,21)、E27 29@(6,20)、E28 28@(5,19)、E29 21@(10,19)、E30 23@(10,18)；E5 22@(10,7)、E8 22@(17,17)、E9 21@(17,19)；E23/E24/E19/E14 被动。 【T9l】E25 6@(1,23)、E26 25@(2,24)、E27 29@(6,21)、E28 10@(5,22)、E7 11@(0,22)；E6 27@(0,9) 盗贼；E5 22@(8,10)、E8 22@(12,17)、E9 21@(12,19)、E21 22@(11,3)、E29 (10,19)、E30 (10,18)。 【T11n】E7 11@(0,23) 被动；E23 (4,14)、E24 (2,14)、E5 22@(7,16)、E6 22@(7,9) 盗贼、E9 21@(10,17)、E8 22@(11,19)、E29 (10,19)、E30 (10,18)、E18 (12,13)、E14 27@(10,15)、E19 22@(14,19)、E21 22@(8,9)、E22 Harken 38@(6,8)；E11/E12/E20、E0/E1-4、E10/E13/E15-17。 【T13p】E5 22@(7,19)、E21 22@(7,12)、E22 Harken 38@(7,13)、E23 (4,14)、E24 (2,14)、E29 (10,19)、E30 (10,18)、E8 (11,19)、E9 (10,17)、E18 (12,13)、E14 27@(10,15)、E19 22@(14,19)、E20 (16,20)、E6 盗贼 22@(13,10)、E0 41@(21,4)、E1-4、E10/E11/E12/E13/E15-17。 【T14q】E5 22@(6,19) Flux 暗魔；E21 22@(7,14)；E22 Harken 38@(7,16)；E23 (4,14)；E24 22@(2,14) 疑 Bolting；E8 (11,19)；E9 (10,17)；E29 (10,19)；E30 (10,18)；E18 (12,13)；E14 27@(10,15)；E19 22@(14,19)；E20 (16,20)；E6 盗贼 22@(15,7)；E15/E16/E17 (2,2)/(1,2)/(3,2)。",
   "remaining_time_magic_note": "本会话以项目内存档/内存为权威；不依赖时间魔法计数。",
   "status": "in_progress",
   "reserve_units": [],
-  "fallback_checkpoint": "saves/states/ch25_r4_012_t12o.sav",
+  "fallback_checkpoint": "saves/states/ch25_r4_013_t13p.sav",
   "run_rules": [
     "【新规·用户指示】每场最多只能战损 1 人；第20章重新打（restart-02），旧 ch20-restart-01 线与后续 Ch21/Ch22 进度作废，需重打并通过。",
     "【第20章重打】当前恢复点 saves/states/ch20_r2_006_t10g.sav（T10-G 起点，全员9人存活，0阵亡）；起点 ch20_013_t5.sav；分回合档 ch20_r2_001_t6 / 002_t7 / 003_t8 / 004_t9 / 005_t10（T9-E线）/ 006_t10g（T9-G线）。",
@@ -520,7 +531,8 @@
     "【Ch.25 r4 T8j 起点】1 阵亡 Kent 已用（之后 0 阵亡）；T8 晴；29 敌；Isadora 3/33⚠ 须保；Lyn 无可用武器（不能攻击）；贴脸 E6 27@(1,23)/E7 11@(0,22)/E25 6@(6,22)/E26 28@(6,21)/E27 29@(6,20)/E28 28@(5,19)。",
     "【Ch.25 r4 T9l 起点】1 阵亡 Kent 已用（之后 0 阵亡）；T9 晴；30 敌；Nils 被 Pent 背（0x21/Pent 0x12）；Isadora 3/33 与 Lyn 无可用武器（不能攻击）；Wil 13/29⚠；贴脸 E25 6@(1,23)、E26 25@(2,24)、E27 29@(6,21)、E28 10@(5,22)、E7 11@(0,22)。",
     "【Ch.25 r4 T11n 起点】1 阵亡 Kent 已用（之后 0 阵亡）；27 敌；Eli 3/21⚠、Isadora 3/33⚠、Wil 13⚠；Nils 被 Pent 背；Harken 38@(6,8) 敌方 Hero（可 Talk 说得：Eli/Hector/Oswin/Isadora）；E7 11@(0,23) 被动；T11 起可能雪（T11-15）。",
-    "【Ch.25 r4 T13p 起点】1 阵亡 Kent 已用（之后 0 阵亡）；26 敌；T13 雪（T11-15 雪）；Eli 3/21⚠、Isadora 3/33⚠、Wil 13⚠；Nils 被 Pent 背；Harken 38@(7,13) 敌方 Hero（Talk 说得：Eli/Hector/Oswin/Isadora）；E5 22@(7,19) 近身；Physic 需 Pent 走近 (6,22)/(5,23) 才能治 Eli。"
+    "【Ch.25 r4 T13p 起点】1 阵亡 Kent 已用（之后 0 阵亡）；26 敌；T13 雪（T11-15 雪）；Eli 3/21⚠、Isadora 3/33⚠、Wil 13⚠；Nils 被 Pent 背；Harken 38@(7,13) 敌方 Hero（Talk 说得：Eli/Hector/Oswin/Isadora）；E5 22@(7,19) 近身；Physic 需 Pent 走近 (6,22)/(5,23) 才能治 Eli。",
+    "【Ch.25 r4 T14q 起点】1 阵亡 Kent 已用（之后 0 阵亡）；26 敌；T14 雪；Eli 21/21 ✓；Isadora 3/33@(0,24)⚠ 与 Wil 13@(4,21)⚠ 疑在 E24 (2,14) Bolting 射程内；Harken 38@(7,16)（雪 3 格、Brave sword）；E5 22@(6,19) 暗魔（Elfire 20 伤）；Nils 被 Pent 背@(6,22)。"
   ],
   "formal_time_magic_used": 0,
   "saved_by_16x_restart": [
@@ -753,7 +765,12 @@
     "【Ch.25 T11n 我方】Eli 3/21⚠、Isadora 3/33⚠、Wil 13/29⚠；能攻击：Hawkeye（Killer axe 约 2 次）、Louise（Silver bow 约 12 次）、Pent（Elfire 约 20；背 Nils）、Wil（Steel bow 23 次）、Eli（Rapier 2-4 伤）。Hector/Lyn/Oswin 无武器。",
     "【Ch.25 ★Physic 范围有限】Pent 在 (8,21) 时 Physic 目标列表只有 Wil（距 4）与 Oswin（距 1）；Eli（距 10）、Isadora（距 11）不在 → Physic 范围约 ≤9 格（Eli 10 不可达）；Nils（被背）不在列表。→ 治 Eli/Isadora 需 Pent 走到 (6,22)/(5,23) 等近位。",
     "【Ch.25 雪天移动（T11-15）】Eli/Wil 2 格；Isadora 3 格不行（(0,24)→(1,22) ✗）；Hawkeye 4 格不行（(4,22)→(4,18) ✗）；Pent 2 格（(8,21)→(4,20) ✗；(6,21)/(7,22)/(6,22) 待测）。T6-10 晴已过；T16-20 预计晴。",
-    "【Ch.25 T11/T12】Louise (2,23) Silver bow 杀 E7（11→0）；Pent Physic 两次均只可选 Wil/Oswin → 未治；End 用光标 (3,21) Up+A；EP 无人死亡（Oswin 仅 39→31，8 伤）。Harken→(7,13)、E21→(7,12)、E5→(7,18)/(7,19)、盗贼→(13,10)。"
+    "【Ch.25 T11/T12】Louise (2,23) Silver bow 杀 E7（11→0）；Pent Physic 两次均只可选 Wil/Oswin → 未治；End 用光标 (3,21) Up+A；EP 无人死亡（Oswin 仅 39→31，8 伤）。Harken→(7,13)、E21→(7,12)、E5→(7,18)/(7,19)、盗贼→(13,10)。",
+    "【Ch.25 ★Physic 范围实证】Pent 在 (8,21) 时目标列表仅 Wil(距4)/Oswin(距1)；Pent 到 (6,22) 后 target0=Eliwood（距 7）→ Physic 范围约 ≥7-9（Eli 距 10 不可达）。→ 治 Eli/Isadora 需 Pent 走近 (6,22) 等。",
+    "【Ch.25 ★E5 暗魔（Flux）】Elfire 对 E5 仅 20 伤（22→2，非 34）；E5 的 Flux 打 Oswin 8 伤。E5 需两击（20+18 或 Elfire×2）。",
+    "【Ch.25 ★E24 (2,14) 疑 Bolting】T14-B EP 中 3HP Isadora@(0,24)（距 12）阵亡；T14-A EP 中 E24 似打 Oswin（距 11，22 伤）；Wil 13@(4,21) 距 9 也在射程。→ Isadora 3/Wil 13 在 (0,24)/(4,21) 会被 E24 杀；T14 必须治（Isadora→23 可挨 22 不死；Wil→29）或移出射程（Isadora→(0,25) 距 13 待测；Wil 雪中到不了）。",
+    "【Ch.25 ★Harken 威胁】雪中 3 格/回合：(7,16)→(7,19)；Brave sword（2 击）可杀 9HP Oswin（31-22=9 后再挨 Brave sword 死）。T14/15 需 Oswin 避开（如 (7,22)）并择机邻接 Talk 说得。",
+    "【Ch.25 T14 失败记录】A（t234，015_t15r 作废）：Pent→(6,21) Elfire E5（20→2）→ EP Oswin 0/39（Harken+E24）；B（t235，015_t15s 作废）：Pent+Hawkeye 杀 E5、Oswin→(7,22) → EP Isadora 0/33（E24 Bolting？）。两版均 2 阵亡违规 → 回载 T14q（Eli 21 治好）。"
   ],
   "chapter": 25
 }

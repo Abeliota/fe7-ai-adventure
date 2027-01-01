@@ -1450,3 +1450,21 @@
   - ★**Harken 逼近**：E22 38（Hero）(3,8)→(6,8)→(7,10)→(7,13)，每回合 1-3 格（雪）；E21→(7,12)；E5→(7,19)。
   - ★**法师被动**：E29/E30/E8/E9/E23/E24/E14/E19 多回合不动不攻；E5 仅偶尔打 Oswin（8 伤）；E6 盗贼往右/上走（(7,9)→(12,9)→(13,10)）。
 - **下一步（T13p，T13 雪，1 阵亡已用→之后 0 阵亡）**：① 试 Pent→(6,22) 或 (5,23)（雪 2 格；若可达）→ Staff→Physic 看 Eli (3/21) 是否进列表 → **治 Eli 3→21**（最重要；Eli 必须最终走到 (21,4) Seize）；② 也可先治 Isadora/Wil/Oswin；③ 杀 E5 22@(7,19)（距 Oswin 1、Lyn 3、Pent 3、Hawkeye 4；Pent→(7,21) 可 Elfire 距 2 杀之）或让 Oswin/Lyn 扛（8 伤）；④ 应对 Harken：让 **Hector**（26HP 无武器）或 Oswin 靠近 → 邻接 Talk 说得（或 Eli/Isadora，但两人 3HP 危险）；⑤ 之后 T16-20 晴 → 推进王座 Kenneth (21,4)（物理打）→ Eliwood 占 (21,4) Seize；清残余法师/盗贼；T9 已过故 Harken 线已定（已出现）。
+
+
+## R1392 第25章 restart-03（Round 120/256）：**★T13 突破：Pent→(6,22) 后用 Physic 成功治疗 Eli 3→21 → r4 T14q（`ch25_r4_014_t14q.sav`）**；T14 两版均失败（A：Oswin 阵亡；B：Isadora 阵亡）→ 回载 T14q，仍 1 阵亡 Kent
+- **T13（`t233_r4t13.py`，`013_t13p`→`014_t14q.sav`）**：
+  - **Pent (8,21)→(6,22) 可达（3 格；Pent 为骑马/法师将军 → 雪中 3 格）**（雪中：步兵 2 格、骑马 3 格；Pent 成功 3 格 ✓）。
+  - **Physic：目标列表 target0 = 「Eliwood HP 3/21」✓（从 (6,22) 距 Eli 7 在范围内）→ 治疗 → Eli 3→21/21 ✓✓**（Pent 33/34、背 Nils 同移 (6,22)）。
+  - End（光标 (6,6)→(3,21) 菜单含 End → Up+A）→ EP：**0 新阵亡**（无人受伤）：E5→(6,19)；E21→(7,14)；Harken→(7,16)；E8 (11,19)；盗贼→(15,7)。
+  - → **r4 T14q（`014_t14q.sav`，26 敌，T14 雪，1 阵亡 Kent）**：**Eli 21/21@(1,24) ✓**、Hector 26@(6,23)、Lyn 30@(5,20)、Oswin 31/39@(7,20)、Wil 13/29@(4,21)、Nils 4（被 Pent 背@(6,22)）、Isadora 3/33@(0,24)⚠、Hawkeye 51@(4,20)（Killer axe 2 次）、Louise 28@(2,23)（Silver bow 11 次）、Pent 33@(6,22)（背 Nils；Elfire 20、Physic 5、Rescue）。
+  - 敌 26：E5 22@(6,19)（**Flux 暗魔，Elfire 只打 20 伤 → 22→2 未死**）、E21 22@(7,14)、**E22 Harken 38@(7,16)**、E23 21@(4,14)、E24 22@(2,14)、E8 22@(11,19)、E9 21@(10,17)、E29 (10,19)、E30 (10,18)、E18 (12,13)、E14 27@(10,15)、E19 (14,19)、E20 (16,20)、E10 (10,8)、E13 (13,9)、E6 22@(15,7) 盗贼、E15/E16/E17 (2,2)/(1,2)/(3,2)、E11/E12、E1-4、E0 41@(21,4)。
+- **T14 尝试 A（`t234_r4t14.py`，作废 `015_t15r.sav`：Oswin 阵亡 → 2 阵亡违规）**：Pent (6,22)→(6,21) Elfire E5（20 伤 → E5 2 HP 未死；Pent 33 无反击；Flux 暗魔魔防高）；其余待命 → EP：**Oswin 0/39 阵亡**（31 HP；E24 的 Bolting 22？ + Harken (7,16)→(7,19) Brave sword 等）；Isadora 3 存活；E5 死（EP 中）→ 10 阵亡违规作废。
+- **T14 尝试 B（`t235_r4t14b.py`，作废 `015_t15s.sav`：Isadora 阵亡 → 2 阵亡违规）**：Pent (6,22)→(6,21) Elfire E5（20→2）；**Hawkeye (4,20)→(5,19) Killer axe 杀 E5 ✓（2→0）**；**Oswin (7,20)→(7,22)（避开 Harken）✓** → EP：Harken (7,16)→(7,19)（未攻击）；E21→(7,16)；E8→(11,18)；盗贼→(16,5)；**Isadora 0/33@(0,24) 阵亡**（3 HP；疑 E24 (2,14) 的 Bolting/长射程 22 伤：距 12）→ 2 阵亡违规作废。
+- **关键认知**：
+  - ★**Physic 范围**：Pent 在 (6,22) 可治 Eli（距 7）；在 (8,21)（距 10）不可 → 范围约 7-9 格。
+  - ★**E5 = 暗魔（Flux）**：Elfire 仅 20 伤（非 34）；22 HP 需两击（或 20+18 两击）；E5 的 Flux 打 Oswin 8 伤。
+  - ★**E24 (2,14) 22HP 疑似 Bolting 长射程**：T14 尝试 B 的 EP 中 3HP 的 Isadora@(0,24)（距 12）阵亡；尝试 A 中 E24 似打 Oswin（距 11）。→ **Isadora 3HP 在 (0,24) 会被 E24 打**；且 Wil 13HP@(4,21)（距 9）也在 E24 射程内。→ T14 需：或移动 Isadora 出射程（如 (0,25) 距 13，待测），或用 Oswin 等吸引，或尽快杀 E24（雪天难达）。
+  - ★**Harken 危险**：雪中 3 格/回合，(7,16)→(7,19) 后 Brave sword 可杀低血 Oswin（9-31HP）；**T15 可由 Oswin 走近邻接 Talk 说得**（Oswin 在 (7,22) 时 → (7,20) 与 Harken (7,19) 邻接 → Talk）。
+  - ★T14 雪（T11-15）；T16-20 晴。
+- **下一步（T14q，1 阵亡已用→之后 0 阵亡）**：防 E24 Bolting（Isadora 3 / Wil 13 在射程）与 Harken：① 先杀 E5（Pent→(6,21) Elfire 20→2 + Hawkeye→(5,19) 杀，或 Pent Elfire 两次）；② Oswin→(7,22) 避 Harken（T15 →(7,20) 邻 Harken (7,19) Talk 说得）；③ **Isadora→(0,25)? 测试是否出 E24 射程（距 13）**；或让 Oswin 留在 E24 射程内当靶（但会被 Harken 杀）→ 需错开：如 Oswin→(7,22)（E24 距 13 出）→ E24 目标或为 Isadora(12)/Wil(9)… hmm。备选：Isadora→(0,25)+Wil 留 (4,21)… E24 可能打 Wil（13，22 伤死）→ 需同时让 Wil 出射程（雪中到不了）或让 Isadora 当诱饵（会死）→ 或 **先给 Wil/Isadora 加血**（Physic 治 Isadora 3→23? 需 Pent 在 (6,22) → Isadora 距 8? 待测；治了之后 23 可挨 Bolting 22 一下不死 ✓！）→ T14 可先 Physic 治 Isadora（若在列表）→ 再慢慢；或治 Wil 13→29（挨 22 后 7 存活）。
