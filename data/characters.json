@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-31T23:58:41+08:00",
+  "updated_at": "2027-01-01T17:02:22+08:00",
   "characters": [
     {
       "id": "eliwood",
@@ -3349,6 +3349,30 @@
       "current_status": "active",
       "status_note_zh": "Ch.24 CLEARED：Lv6 33/33，存活；MVP（Physic 治疗 + Elfire 杀 E11）。",
       "ai_evaluation_zh": "",
+      "development_zh": "",
+      "snapshots": [],
+      "evaluations": [],
+      "development_plans": []
+    },
+    {
+      "id": "harken",
+      "name_zh": "哈肯",
+      "name_en": "Harken",
+      "aliases": [
+        "Harken"
+      ],
+      "role": "playable",
+      "class_zh": "勇者（Hero）",
+      "class_en": "Hero",
+      "first_met_chapter": "ch25",
+      "join_chapter": "ch25",
+      "stories": [
+        "艾利乌德篇"
+      ],
+      "biography_zh": "第25章 T9 结束时以敌方 Hero 出现（本线仅击破 E9 一个魔法高位 → Harken 而非 Karel）：Lv8 38/38@(7,19)，Brave sword 30 发（0x0b）。T15 由 Oswin 邻接 Talk 说得加入（slot 24）。",
+      "current_status": "active",
+      "status_note_zh": "Ch.25 r4 T17w：Lv8 38/38@(7,19)，Brave sword 30；T15 说得加入。",
+      "ai_evaluation_zh": "高战力（Brave sword 26×2/100%）；可当主力清场与击杀 Kenneth。",
       "development_zh": "",
       "snapshots": [],
       "evaluations": [],

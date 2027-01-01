@@ -1468,3 +1468,28 @@
   - ★**Harken 危险**：雪中 3 格/回合，(7,16)→(7,19) 后 Brave sword 可杀低血 Oswin（9-31HP）；**T15 可由 Oswin 走近邻接 Talk 说得**（Oswin 在 (7,22) 时 → (7,20) 与 Harken (7,19) 邻接 → Talk）。
   - ★T14 雪（T11-15）；T16-20 晴。
 - **下一步（T14q，1 阵亡已用→之后 0 阵亡）**：防 E24 Bolting（Isadora 3 / Wil 13 在射程）与 Harken：① 先杀 E5（Pent→(6,21) Elfire 20→2 + Hawkeye→(5,19) 杀，或 Pent Elfire 两次）；② Oswin→(7,22) 避 Harken（T15 →(7,20) 邻 Harken (7,19) Talk 说得）；③ **Isadora→(0,25)? 测试是否出 E24 射程（距 13）**；或让 Oswin 留在 E24 射程内当靶（但会被 Harken 杀）→ 需错开：如 Oswin→(7,22)（E24 距 13 出）→ E24 目标或为 Isadora(12)/Wil(9)… hmm。备选：Isadora→(0,25)+Wil 留 (4,21)… E24 可能打 Wil（13，22 伤死）→ 需同时让 Wil 出射程（雪中到不了）或让 Isadora 当诱饵（会死）→ 或 **先给 Wil/Isadora 加血**（Physic 治 Isadora 3→23? 需 Pent 在 (6,22) → Isadora 距 8? 待测；治了之后 23 可挨 Bolting 22 一下不死 ✓！）→ T14 可先 Physic 治 Isadora（若在列表）→ 再慢慢；或治 Wil 13→29（挨 22 后 7 存活）。
+
+
+## R1393 第25章 restart-03（Round 121/256）：**★★T15 说得 Harken 成功（Harken 加入，slot 24，Lv8 Hero 38HP，Brave sword 30）→ r4 T16v；T16 通过（0 新阵亡，仍 1 阵亡 Kent）→ r4 T17w（`ch25_r4_017_t17w.sav`，24 敌）**；★发现 E25（4HP wyvern）一直藏在 (0,25)（此前报告 y<25 过滤漏掉，T10 起敌数少算 1）
+- **T15（`t239_r4t15.py`，`014_t14q`→`016_t16v.sav`）**：
+  - **★Oswin (7,22)→(7,20)：菜单 ['Talk','Item','Wait'] → Talk → 目标列表「Harken HP 38/38」→ A → 对话 → Harken 加入！**（slot 24：Lv8 Hero 38/38@(7,19)，flag 0x0，item 0x0b×30 = Brave sword；敌方 E22 消失）。Oswin flag 0x2（已行动）。
+  - Louise (2,23)→(2,24)：菜单无 Attack（E25 在 (0,25) 距 3 > 弓射程 2）→ 回退。
+  - Pent (6,22) Physic → Wil 13→**29/29** ✓（Physic 6→5；目标列表：Isadora 3/33 → Oswin 31/39 → Wil 13/29）。
+  - End：光标 (6,6)→T.go(3,21) → 菜单 ['Status','Options','Suspend','End'] → Up+A ✓。
+  - EP：**0 新阵亡**：Oswin 31→22（9 伤）；Isadora 3 存活（E25 又未杀成）；E21→(8,19)；E8→(11,19)；E6 盗贼→(15,4)。
+  - → **T16v（`ch25_r4_016_t16v.sav`）**：Eli 21@(1,24)、Hector 26@(6,23)、Lyn 30@(5,20)、Oswin 22/39@(7,20)、Wil 29@(4,21)、Nils 4（被 Pent 背@(6,22)）、Isadora 3@(0,24)、Hawkeye 51@(5,19)、Louise 28@(2,23)、Pent 33@(6,22)（Physic 5、Elfire 20）、Harken 38@(7,19)。
+  - **★E25 发现**：T15u 时扫全部 40 敌槽发现 **E25 4/28@(0,25) wyvern（Steel lance 28 发）仍存活**——因报告过滤 `y<25` 被漏掉；自 T10 起它就在 (0,25)（贴 Isadora (0,24)），T14-B/C 中 Isadora 阵亡即其（或 Harken）所为。→ 此前档案 T10–T14q 敌数均少 1；T16v 实际 **25 敌**（24 列表 + E25）。
+  - 敌槽字节对比：offset 68 值：E21/E25=0x00（主动：会移动+攻击）；E8/E9/E29/E30=0x1c（守备：不移动，仅射程内攻击——T15 EP 未攻）；E6=0x05（盗贼）；其余=0x03（多被动）。
+- **T16（`t245_r4t16c.py` 部分成功但被 t246 重载覆盖 → `t247_r4t16d.py` 在 T16v 上重做）**：
+  - t245 曾做：Harken (7,19) 原地 Brave sword→E21：FC「26×2/100%/暴击10」→ **E21 22→0 杀 ✓**；Louise (2,23)→(0,23) Silver bow→E25 (0,25)：**14×2 → E25 4→0 杀 ✓**（Louise 升 Lv6 28/29）；Pent Physic→Oswin 22→**39** ✓。但随后 t246（探测移动）重载了 T16v，以上作废。
+  - **t247（T16v→T17w）**：Hawkeye (5,19)→**(8,20)** ✓；Wil (4,21)→**(8,21)** ✓；Oswin (7,20)→**(7,22)** ✓；Eli (1,24)→**(4,24)** ✓（均 Wait，flag 0x42）；Harken/Louise/Pent 未行动；End（菜单 Up+A）→ EP：
+    - **E21 (8,19) 攻击 Wil (8,21)（Thunder 13 伤 → Wil 29→16）→ Wil 以 Steel bow 反击（射程 2）杀 E21 ✓**（E21 消失；Hawkeye 51 未受伤）。
+    - **E25 (0,25)→(0,23) 4 HP**（仍未杀 Isadora；Isadora 3 存活）。
+    - E6 盗贼→(14,3)；其余法师不动不攻（E8/E9/E29/E30 等保持原位）。
+    - **0 新阵亡**（仍仅 Kent）。
+  - → **T17w（`ch25_r4_017_t17w.sav`，24 敌）**：Eli 21@(4,24)、Hector 26@(6,23)、Lyn 30@(5,20)、Oswin 22/39@(7,22)、**Wil 16/29@(8,21)⚠**、Nils 4（被 Pent 背@(6,22)）、Isadora 3@(0,24)、Hawkeye 51@(8,20)、Louise 28@(2,23)、Pent 33@(6,22)（Physic 5、Elfire 20）、**Harken 38@(7,19)（Brave sword 30）**。
+  - 敌 24：E0 41@(21,4)、E1 22@(21,6)、E2 (20,10)、E3 (22,10)、E4 (21,10)、E6 22@(14,3) 盗贼、E8 22@(11,19)、E9 21@(10,17)、E10 23@(10,8)、E11 (19,16)、E12 (20,16)、E13 23@(13,9)、E14 27@(10,15)、E15 (2,2)、E16 (1,2)、E17 (3,2)、E18 23@(12,13)、E19 22@(14,19)、E20 (16,20)、E23 21@(4,14)、E24 22@(2,14)、**E25 4@(0,23)**、E29 21@(10,19)、E30 23@(10,18)。
+- **★地图（校正）**：`T.curpos()`（0x02029C90）返回的是**屏幕坐标**（y = 地图 y − 镜头顶 16），不是地图坐标；T.go/T.CX 用地图坐标（由 L.select(anchor) 设置）。→ 用 anchor（Oswin=3、Lyn=2 等；**不要用 anchor=0**：HUD 常显 "Eliwood" 会立刻误配）设置 CX，再用 T.go 地图坐标；不要用 curpos 做 go_verified。
+  - 城堡：x=9 列是墙（y0-5）；大厅 rows 1-3、x10-24 为 Floor（(22,3)/(24,3)/(22,1)/(24,1) 是 Stairs）；row 4-5：x10-13 墙、x14/17 为 Brace（柱）、x15-16 为 Floor（row4）/ **Door（(15,5)/(16,5)）**、x18-24 墙；**row 6 的 (15,6)/(16,6) 是 Stairs**（城堡入口）；row 0 的 x19-20 是 Floor。王座 Kenneth 在 (21,4)（该格 OCR 读作 Floor/Wall 不定；从 (21,3) 可进入）。
+  - 室外为 Plain/Forest（Forest 步兵 cost 2 → 移动格数减少）；**T16-20 晴**（T16 实测：Eli 3 格、Wil 3 格 ✓）。
+- **下一步（T17w，1 阵亡已用→之后 0 阵亡）**：① **Louise (2,23) 原地 Silver bow → E25 (0,23)（距 2）→ 杀**（14×2=28 ≥ 4）；② Harken (7,19)→(9,18)/(10,20) 用 Brave sword 杀 E30 (10,18) 或 E29 (10,19) 或 E8 (11,19)；③ Hawkeye (8,20) Killer axe（最后 1 发）杀 E29/E30；④ Wil (8,21) → (9,20) 射 E29/E30（17 伤）；⑤ Pent (6,22) Physic 治 Wil 16→29 或 Elfire；⑥ 逐步清掉 (10,17)-(11,19) 法师群（E8/E9/E29/E30，守备型，靠近射程 2 内才反击）→ 北上穿过 (15,6)/(16,6) 阶梯 → 大厅 → 王座 (21,4) 杀 Kenneth（41HP，Brave sword 约 15×2/回合）→ Eliwood 占 (21,4) Seize。每场 ≤1 阵亡（Kent 已用）。
