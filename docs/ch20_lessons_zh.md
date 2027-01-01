@@ -1513,3 +1513,37 @@
   - **不可达**：Hawkeye (5,19)→(9,19) ✗；(8,20)→(8,18) ✗ 但 (8,17) ✓；Harken (7,19)→(9,18) ✗；Hawkeye (8,20)→(9,19) ✗；Wil (8,21)→(9,20) ✗；Oswin (7,20)→(5,22) ✗（(6,21) 疑 Forest cost 2）；Eli (1,24)→(6,24) ✗（(5,24) 疑 Forest）。
   - → **(9,18)/(9,19)/(9,20) 一带不可达（疑墙/地形）**；但 (8,17) 可达（说明可沿 x=8 向北绕）。→ 下轮先用**地形扫描**（cursor T.go 用地图坐标，CX 由 L.select(anchor) 设置；`t250`）确定路线：可能需沿 x≤8 向北到某行再东进，或走城堡入口 (15,6)/(16,6)。
   - ★**取消移动**：选好落点按 A 后（菜单出现）按 B 可取消移动（单位回原位；`t249` 首次 B 成功，第二次未成功——时机问题，建议 B 后 sleep .8 并校验 pos）。
+
+
+## R1395 第25章 攻略研究（Round 123/256，用户指示：「你上完搜一下这一章应该怎么打，然后重来吧」→ 随后「更新github和主页，暂停游戏」）：**攻略要点 + 重开计划（ch25-restart-04，从 T1）**
+- **用户指令**：先联网查该章打法，然后重开本章；本轮完成研究、整理重开方案，**游戏按用户要求暂停**（未实际开新线；恢复点仍为 `saves/states/ch25_r4_018_t18x.sav`）。
+- **参考来源**：
+  - Fire Emblem Wiki「Pale Flower of Darkness (Kenneth)」https://fireemblemwiki.org/wiki/Pale_Flower_of_Darkness_(Kenneth) （章节数据/敌兵表/增援/说得条件/宝箱/Boss）
+  - IGN「Chapter 25: Pale Flower of Darkness」https://www.ign.com/wikis/fire-emblem/Chapter_25:_Pale_Flower_of_Darkness
+  - RPGClassics Ch25 https://shrines.rpgclassics.com/gba/fe7/ch25_e.shtml
+  - 中国军械库「艾篇第25章 黑暗的白花 流程攻略」https://chinesearmormen.com/fire-emblem/fire-emblem-blazing-blade/fe7-fe8-gonglue-a25/
+  - 游戏基因「全收集攻略 艾利乌德篇·第25章」https://gamegene.cn/wiki/1229
+  - B站「困难S评价全流程解说 艾利乌德篇25章」https://www.bilibili.com/opus/988836123064139812
+  - 火花天龙剑「艾利乌德篇H难度最速过关攻略」http://bbs.fireemblem.net/read.php?tid=183976
+- **章节机制（攻略与本线实测互相印证）**：
+  - **雪暴**：开场下雪；每 5 回合开关一次直到 T30（wiki）。本线实测：T1-5 雪、T6-10 晴、T11-15 雪、T16-20 晴（T18 晴）。雪中：步兵 2 格/回合、骑马 3 格；**飞行单位（飞龙）不受影响（mov 7）**；无雾。
+  - **目标**：Seize 王座 (21,4)。**Boss Kenneth**：Bishop Lv13，41HP，Mag19/Skl16/Spd13/Lck6/Def9/**Res21**，站王座（DEF+2、AVO+20），**不移动**，武器 Aura（射程 1-2）+（本 Normal 版为 Aura 0x42×20，无 Purge；r4 实测 E14 才是 Purge 携带者——wiki 的「Kenneth 带 Purge」是 Hard 版）。**魔防极高 → 必须用物理单位打**（Harken Brave sword / Hawkeye Killer axe / Wil·Louise 银弓等）；魔法（Pent Elfire、Lyn 等）伤害低。
+  - **Harken / Karel**：T9 结束前击破 **≥2 名指定魔法高位（Sage E9、Bishop E14、Druid E15）→ Karel**（NPC，Eliwood/Lyn 说得）；**≤1 名 → Harken**（敌方 Hero，Eliwood/Hector/Marcus/Lowen/Oswin/Isadora 邻接 Talk 说得）。**本线 T9 结束前只杀了 E9（Sage）1 名 → Harken** ✓（r4 T15 已由 Oswin Talk 说得，slot 24：Lv8 Hero 38HP、Str21/Skl20/Spd17/Lck12/Def15/Res10、**Brave sword 30 发**）。
+  - **Harken 的 Brave sword**：每击 2 连 → 一回合 4 击；对 Kenneth：伤害约 19/击（21+9−(9+2 王座)=19），3 击即 57≥41 → **一回合可杀 Kenneth**（命中约 69%/击，4 击至少中 3 的概率约 63%）；也可先用 Hawkeye/Wil/Louise 削血再让 Harken 收。r4 线已拥有 Harken，重开时要注意**T9 前别杀 E14/E15**，确保还是 Harken。
+  - **敌 25 初始配置（Eliwood Normal）**：Kenneth（Bishop 41HP Aura）；9 Mage（Thunder，其中 **E19 带 Bolting 0x3a×5，射程 3-10**）；3 Shaman（Flux）；5 Wyvern Rider（Steel lance，mov7）；1 General（Short spear，E7）；1 Sage（Elfire+**Chest key**，E9）；2 Monk（Shine）；1 Bishop Lv5（Shine+**Purge**，E14）；1 Druid Lv5（Nosferatu+Eclipse，E15）；1 Bolting Mage（E19）。
+  - **超远射程威胁**：**E19 Bolting（射程 3-10，5 发，有效半径 mov5+10=15）** 与 **E14 Purge（射程 3-10，4 发，mov6+10=16）**。两者只打射程内目标，弹药有限；r4 实测 T6 后 E19 弹尽（变无武器被动），E14 Purge 也耗尽后改 Shine。攻略：「多注意一下右下门前的魔道士（E19），他的攻击范围可不小」；IGN：「先处理远程法师，或带魔防高的单位/长弓/沉默，并算另一名远程法师能否补刀」。
+  - **增援（Eliwood Normal）**：T2、T3 结束各 2 Wyvern（左上，E25/E26、E27/E28）；T4 结束（本线为 T4 末/进 T5 时）右下阶梯 Mage+Monk（E21/E22 等）；T6 结束：右下阶梯 Shaman+Mage、左下 2 Wyvern、上方阶梯 Shaman（本线 T6 末起出现 E29/E30 等）；T8 结束：上方阶梯 Mage、左边盗贼；T9 结束：Harken（或 Karel）。** Kenneth 被击破后除 Harken 外全部增援停止**（wiki）。
+  - **盗贼**：T8 末从左上出现，会开箱/开门，开完往北逃；身上 Lockpick 可偷。**宝箱**：左上 Guiding Ring、中 Blue Gem、右下 Talisman（r4 已见 (16,5) 是 Chest）。**若想留宝箱，必须在盗贼开完前到达/堵住**（攻略：一队快速进建筑到宝箱房，T8-9 前到）。
+  - **开门**：城堡南门 —— 阶梯 **(15,22)/(16,22)** → 门 **(15,21)/(16,21)** → 地板 **(15,20)/(16,20)** → 庭院 rows 17-19（x10-24 地板）→ 北出口约 **(19,16)/(20,16)** → 东侧/上层走廊 → 王座 **(21,4)**。门需 **Door Key** 或盗贼开锁（本线 Wil 物品栏长期带 0x69×1，疑为 Door Key，恢复后先在游戏内 R 键核对；若无钥匙，可考虑让盗贼/等增援盗贼开门或改走别的入口——重开前先确认）。
+  - **推荐打法（综合攻略 + r4 教训）**：
+    1. **T1-T5（雪）不要硬拼左下角**：用 r4 已验证的安全位（Eli→(4,23)→(2,23)；Hector 藏 (6,23) Forest；Nils 纯水；Kent (6,22)/(6,24)；T1-T5 可 0 阵亡到 `ch25_r4_006_t6f.sav` 状态：Eli 7@(1,23)、Hector 26@(6,23)、Lyn 30@(5,20)、Oswin 39@(7,20)、Kent 26@(6,24)、Wil 29@(3,22)、Nils 4@(8,23)、Isadora 33@(5,22)、Hawkeye 51@(7,22)、Louise 28@(8,22)、Pent 33@(5,23)、Merlinus 26@(1,19)；31 敌、T6 晴）。
+    2. **T6 雪停后（T6-10 晴 5 回合）立刻转向东进**：r4 失误是在左下角和飞龙群缠斗 10 多回合。新线 T6 起应把 Hawkeye/Pent/Louise/Lyn/Wil/Isadora/Kent 主力沿 row 22-24 向东推进到 **(15,22)/(16,22)**，打开 (15,21)/(16,21) 门进庭院；留 1-2 人（Hector 肉盾 + 弓手/治疗）在后方保 Merlinus/Eli，或把 Eli 背着走。
+    3. **优先杀 E19、E14**（远程书携带者）与各 Thunder 法师（低 HP、高威胁）；物理单位上前，注意雷书对低魔防（Hector Res0、Oswin 等）的伤害。
+    4. **T9 结束前只杀 ≤1 名指定魔法高位**（E9/E14/E15），确保 Harken；**T10 出现后让 Oswin/Hector/Eli/Isadora 邻接 Talk 说得**（r4：Oswin (7,22)→(7,20) Talk 成功）。
+    5. **Harken 入队后**：用 Brave sword 直接冲王座 (21,4) 杀 Kenneth（或 Hawkeye/Wil/Louise 先削），再由 **Eliwood 站上 (21,4) Seize** 通关。
+    6. 若有余力：一队进宝箱房拿 Guiding Ring/Blue Gem/Talisman（或先杀/堵盗贼）。
+- **重开方案（恢复后执行，未开始）**：
+  - 新 timeline **`ch25-restart-04`**，save_prefix **`ch25_r5_`**；把 `ch25-restart-03` 标 `abandoned`（r4 的 Kent 阵亡 + 左下角停滞仅作失败参考；仍保留其全部存档/证据）。
+  - 起点：拷贝 **`saves/states/ch25_r2_001_t1.sav`** → `saves/states/ch25_r5_001_t1.sav`（= r4 T1 同态，25 敌、全员满血、11 人 + Merlinus）。可选更早从 `ch24_r2_016_prep.sav` 重部署（同阵容）。
+  - T1-T5 可直接复用 r4 的 **t190→t191/t196→t197→t198→t209** 成功序列（0 阵亡到 T6f）；T6 起按新路线走东面。
+  - 当前游戏状态：**已暂停**（用户指示），恢复点仍为 `ch25_r4_018_t18x.sav`（restart-03 T18x）；恢复后第一步即执行上述重开。

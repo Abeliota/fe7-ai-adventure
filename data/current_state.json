@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
   "id": "state-ch25-restart-01-t2",
-  "updated_at": "2027-01-01T17:33:29+08:00",
-  "observed_at": "2027-01-01T17:33:29+08:00",
+  "updated_at": "2027-01-01T19:40:48+08:00",
+  "observed_at": "2027-01-01T19:40:48+08:00",
   "mode": "playing",
-  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T18x 起点（ch25_r4_018_t18x.sav，1 阵亡 Kent、23 敌、T18 晴）：E25 已杀；★(9,18)/(9,19)/(9,20) 不可达（疑墙）→ 需找路去城堡/法师群；Harken 38（Brave sword 30）、Hawkeye 51、Louise 28、Wil 29",
+  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T18x 起点；用户指示：攻略研究完成，计划从 T1 重开 restart-04（ch25_r5_）；游戏已暂停",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch25_r2_002_t2.sav",
   "chapter_id": "ch25",
@@ -13,11 +13,11 @@
   "turn": 18,
   "phase": "player",
   "objective_zh": "Seize throne（占领王座）",
-  "progress_zh": "r4 T17（t248）：Louise 原地 Silver bow 杀 E25（4→0）✓；Harken→(9,18)/Hawkeye→(9,19)/Wil→(9,20) 均不可达 → 未动；Pent Physic 治 Wil 16→29 ✓；Eli (4,24)→(5,22) ✓；EP 0 新阵亡、无人受伤；E6 盗贼→(14,7) → T18x（23 敌）。★(9,18)/(9,19)/(9,20) 不可达；(8,17) 可达 → 需找路。",
+  "progress_zh": "Round 122：T17 通过（Louise 杀 E25；Pent 治 Wil 16→29；Eli→(5,22)；EP 0 新阵亡）→ T18x（23 敌）。Round 123：完成 Kenneth 版攻略研究（雪周期、南门路线、Harken/Karel 条件、Boss 物理打法、E19/E14 远程书、宝箱/盗贼、分队与雪停总攻），制定 restart-04 重开方案（从 ch25_r2_001_t1.sav 的 T1 起，T1-T5 复用 r4 0 阵亡序列，T6 晴后立即东进入城）；按用户指示暂停游戏，未改动游戏进度。",
   "recovery_point": "saves/states/ch25_r4_018_t18x.sav",
   "recovery_point_description": "第25章 restart-03（r4）T18x 起点（ch25_r4_018_t18x.sav，HUD「Eliwood | Seize throne | HP 21/21 | Forest」）。1 阵亡 Kent（已用；之后必须 0 阵亡）。T18 晴（T16-20 晴）。我方：Eliwood 21/21@(5,22)、Hector 26/26@(6,23)（无可用武器）、Lyn 30/30@(5,20)（无可用武器）、Oswin 22/39@(7,22)（无可用武器）、Wil 29/29@(8,21)、Nils 4/14（被 Pent 背@(6,22)）、Isadora 3/33@(0,24)（无可用武器）⚠、Hawkeye Lv7 51/51@(8,20)（Killer axe 1 次）、Louise Lv6 28/29@(2,23)（Silver bow 11 次）、Pent Lv8 33/34@(6,22)（背 Nils；Physic 4、Elfire 20）、Harken Lv8 38/38@(7,19)（Brave sword 30）、Merlinus；Kent 阵亡。敌 23：E0 41@(21,4)、E1 22@(21,6)、E2 (20,10)、E3 (22,10)、E4 (21,10)、E6 22@(14,7) 盗贼、E8 22@(11,19)、E9 21@(10,17)、E10 23@(10,8)、E11 (19,16)、E12 (20,16)、E13 23@(13,9)、E14 27@(10,15)、E15 (2,2)、E16 (1,2)、E17 (3,2)、E18 23@(12,13)、E19 22@(14,19)、E20 (16,20)、E23 21@(4,14)、E24 22@(2,14)、E29 21@(10,19)、E30 23@(10,18)。",
   "previous_stable_checkpoint": "saves/states/ch25_r4_017_t17w.sav",
-  "paused_by_user": false,
+  "paused_by_user": true,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
   "party": [
     {
@@ -290,10 +290,11 @@
     ]
   ],
   "next_actions_zh": [
-    "T18x 起点（ch25_r4_018_t18x.sav，1 阵亡 Kent→之后 0 阵亡、23 敌、T18 晴）：Eli 21@(5,22)、Hector 26@(6,23)、Lyn 30@(5,20)、Oswin 22/39@(7,22)、Wil 29@(8,21)、Nils 4（被 Pent 背@(6,22)）、Isadora 3@(0,24)、Hawkeye 51@(8,20)、Louise 28@(2,23)、Pent 33@(6,22)（Physic 4、Elfire 20）、Harken 38@(7,19)。",
-    "★路线：(9,18)/(9,19)/(9,20) 不可达（疑墙）；(8,17) 可达 → 沿 x≤8 向北再东进？或走城堡入口 (15,6)/(16,6) → 门 (15,5)/(16,5) → 大厅（rows1-3, x10-24）→ 王座 (21,4)。先地形扫描确认。",
-    "敌 23：E8 22@(11,19)、E9 21@(10,17)、E29 21@(10,19)、E30 23@(10,18)（守备型，不移动）；E14 27@(10,15)、E18 23@(12,13)、E19 22@(14,19)、E20 23@(16,20)、E11/E12 (19,16)/(20,16)、E23 (4,14)、E24 (2,14)、E15 (2,2)、E16 (1,2)、E17 (3,2)、E10 (10,8)、E13 (13,9)、E2 (20,10)、E3 (22,10)、E4 (21,10)、E1 (21,6)、E0 41@(21,4)、E6 盗贼 22@(14,7)。",
-    "之后：清路 → 王座 (21,4) 杀 Kenneth（41HP，Harken Brave sword 约 15×2/回合；Aura 不移动）→ Eliwood 占 (21,4) Seize；每场 ≤1 阵亡（Kent 已用）。"
+    "【暂停中——恢复后第一步】按用户指示开新线 ch25-restart-04（save_prefix ch25_r5_），起点 = saves/states/ch25_r2_001_t1.sav 拷贝为 ch25_r5_001_t1.sav（25 敌、全员满血、11 人 + Merlinus）；ch25-restart-03 标 abandoned。",
+    "T1-T5（雪）复用 r4 已成功序列：T1（t190）Eli→(6,23)、Hector→(6,21)、Kent→(5,21)、Nils→(8,23)；T2c（t196）Eli→(4,23)、Hector→(6,23)、Kent→(6,22)、Nils 纯水；T3c（t197）Eli→(2,23)；T4e（t198）Pent Physic 治 Nils 到 14；T5 v6（t209）Pent Physic 治 Eli 1→21、Eli→(1,23)、Kent→(6,24)、Wil→(3,22) → 0 阵亡到 T6f 起点。",
+    "★T6 晴后立即改走东线（不要缠斗左下角）：主力沿 row22-24 东进到 (15,22)/(16,22) 阶梯 → 开 (15,21)/(16,21) 门（先核对 Wil 的 0x69×1 是否 Door Key；或盗贼/其他钥匙）→ (15,20)/(16,20) → 庭院 rows17-19 → 北出口约 (19,16)/(20,16) → 王座 (21,4)。留 Hector（肉盾）+1 人守 Merlinus/后方。",
+    "优先击杀 E19（Bolting 5 发）与 E14（Purge 4 发）及 Thunder 法师；T9 结束前只杀 ≤1 名指定魔法高位（E9/E14/E15）→ 确保 Harken；T10 出现后 Oswin/Hector/Eli/Isadora 邻接 Talk 说得 Harken（r4：Oswin (7,22)→(7,20) Talk 成功）。",
+    "Harken（Brave sword 30、38HP）冲王座杀 Kenneth（41HP、DEF9+2、AVO+20、魔防21；Brave sword 约 19×4、需 ≥3 击/或用 Hawkeye、Wil、Louise 先削血）→ Eliwood 站 (21,4) Seize 通关；有余力分一队拿宝箱（Guiding Ring/Blue Gem/Talisman，T8-9 盗贼来偷）。"
   ],
   "uncertainties": [
     "Ch.25 标题 Battle Before Dawn 待确认；Bolting 确切伤害（Nils 14 一发死 → 伤害≥14）；Pure water/Ninis's Grace 效果；敌方 AI（哪些主动）。"
@@ -428,7 +429,8 @@
     "Round 119：T11→T12 连过（0 新阵亡）→ r4 T13p（ch25_r4_013_t13p.sav，26 敌，T13 雪）。T11（t231）：实测雪；Louise→(2,23) Silver bow 杀 E7（11→0）；Pent（8,21）Physic 目标列表仅 Wil(13/29)/Oswin(31/39) → Eli(3/21)/Isadora(3/33) 不在范围（距 10/11）→ 未治；Hawkeye→(4,20)；EP 0 新阵亡（Oswin 39→31）。T12（t232）：Physic 再试仍仅 2 项 → 未治；EP 0 新阵亡（无人受伤）→ T13p：E5→(7,19)、E21→(7,12)、Harken→(7,13)、盗贼→(13,10)。",
     "Round 120：T13（t233）★Pent→(6,22)（雪 3 格）→ Physic target0=Eliwood 3/21 → Eli 3→21 ✓；EP 0 新阵亡 → T14q（ch25_r4_014_t14q.sav，26 敌，T14 雪）。T14 两试失败（均 2 阵亡违规）：A（t234，015_t15r 作废）：Pent Elfire E5（Flux 暗魔，20 伤→2）→ EP Oswin 0/39（Harken Brave sword + E24 等）；B（t235，015_t15s 作废）：Pent+Hawkeye 杀 E5、Oswin→(7,22) → EP Isadora 0/33@(0,24)（疑 E24 (2,14) Bolting 22 伤，距 12）。回载 T14q（Eli 21、Oswin 31、Wil 13、Isadora 3）。教训：E5 暗魔 Elfire 仅 20 伤；E24 疑 Bolting（Isadora/Wil 在射程）；Harken Brave sword 危险；Physic 需 Pent 在 (6,22) 治 Eli。",
     "Round 121：★T15 说得 Harken 成功（Oswin (7,22)→(7,20) Talk → Harken 加入 slot24 Lv8 Hero 38HP Brave sword 30）→ T16v（ch25_r4_016_t16v.sav）；★发现 E25 4@(0,25) 一直存活（报告 y<25 漏掉；T10 起敌数少 1）。T16（t247）：Hawkeye→(8,20)、Wil→(8,21)、Oswin→(7,22)、Eli→(4,24)；Harken/Louise/Pent 未动；EP：E21 攻 Wil（13 伤→16/29）被 Wil 钢弓反击杀 ✓；E25→(0,23) 4HP；E6 盗贼→(14,3)；0 新阵亡 → T17w（ch25_r4_017_t17w.sav，24 敌）。地图/坐标/AI 字节见 lessons。",
-    "Round 122：T17（t248）→ T18x（ch25_r4_018_t18x.sav，23 敌）。Louise 原地 Silver bow 杀 E25（4→0）✓；Harken→(9,18)、Hawkeye→(9,19)、Wil→(9,20) 均不可达（疑墙/地形）→ 未动；Pent Physic 治 Wil 16→29 ✓；Eli (4,24)→(5,22) ✓；EP 0 新阵亡、无人受伤；E6 盗贼→(14,7)。★(9,18)/(9,19)/(9,20) 不可达；(8,17) 可达 → 需地形扫描找路。"
+    "Round 122：T17（t248）→ T18x（ch25_r4_018_t18x.sav，23 敌）。Louise 原地 Silver bow 杀 E25（4→0）✓；Harken→(9,18)、Hawkeye→(9,19)、Wil→(9,20) 均不可达（疑墙/地形）→ 未动；Pent Physic 治 Wil 16→29 ✓；Eli (4,24)→(5,22) ✓；EP 0 新阵亡、无人受伤；E6 盗贼→(14,7)。★(9,18)/(9,19)/(9,20) 不可达；(8,17) 可达 → 需地形扫描找路。",
+    "Round 123（用户指示）：先联网查第25章 Kenneth 版攻略再重开；研究完成，重开方案 = 新线 ch25-restart-04 从 T1 起（T1-T5 复用 r4 0 阵亡序列，T6 晴后东进南门入城）。随后用户要求「更新github和主页，暂停游戏」→ 本轮只更新档案/主页/提交，不改动游戏进度；恢复点仍为 ch25_r4_018_t18x.sav。"
   ],
   "recovery_point_sha256": "dbe744e95fde832983e1fd2b229847ea66b9bf2f107c77919ab8b65285ab98ed",
   "enemy_scanned_count": 23,
