@@ -14,7 +14,7 @@
 <!-- ARCHIVE_STATUS_START -->
 ## 冒险档案馆 2.1 · 自动状态
 
-> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2027-01-01T08:00:07+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T6 起点（ch25_r4_006_t6d.sav，1 阵亡 Kent，★雪停 CLEAR）：Eli 1/21@(1,23)⚠、Hector 26@(6,23)、Lyn 30、Oswin 39、Wil 29@(3,22)、Nils 4@(8,23)、Isadora 33、Hawkeye 51、Louise 28、Pent 33@(5,23)（Physic 7）；敌 30（E7 28@(5,21)、E6 23@(6,21)、E5 24@(8,21)、E8 17@(5,19)、E21 28@(9,23)、E22 30@(8,24)、E9 28@(2,24)、E19 22@(14,19)、E14 27@(10,15)…）；T6-10 晴 → 反攻！`。
+> 此块由 `tools/build_archive.py` 从 `data/` 自动生成；生成时间 **2027-01-01T08:00:28+08:00**。数据源：[data/current_state.json](data/current_state.json) · [data/chapters.json](data/chapters.json) · [data/manifest.json](data/manifest.json)。**这不是实时直播**；游戏状态为快照 `第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T6 起点（ch25_r4_006_t6d.sav，1 阵亡 Kent，★雪停 CLEAR）：Eli 1/21@(1,23)⚠、Hector 26@(6,23)、Lyn 30、Oswin 39、Wil 29@(3,22)、Nils 4@(8,23)、Isadora 33、Hawkeye 51、Louise 28、Pent 33@(5,23)（Physic 7）；敌 31（E7 28@(5,21)、E6 23@(6,21)、E5 24@(8,21)、E8 17@(5,19)、E21 28@(9,23)、E22 30@(8,24)、E9 28@(2,24)、E19 22@(14,19)、E14 27@(10,15)…）；T6-10 晴 → 反攻！`。
 
 - **当前**：黑暗的白花 · 第 6 回合 · `player_phase_start`；恢复点 `saves/states/ch25_r4_006_t6d.sav`。
 - **已通关**：25 章（含序章）；进行中 1 章；最终线永久损失 **11**（塞拉（遥远的平原 · 第79回合）、弗罗莉娜（卡琳的贵妇人（暂译） · 第12回合）、多尔克斯（行踪不明（暂译） · 第12回合）、马修（行踪不明（暂译） · 第12回合）、巴特尔（行踪不明（暂译） · 第13回合）、马库斯（行踪不明（暂译） · 第13回合）、疾（行踪不明（暂译） · 第14回合）、塞拉（行踪不明（暂译） · 第14回合）、达茨（恐怖之岛（暂译） · 第9回合）、蕾贝卡（恐怖之岛（暂译） · 第12回合）、赛因（活着的传说（暂译） · 第3回合））；正式时间魔法累计 **23** 次（每章上限 5）。

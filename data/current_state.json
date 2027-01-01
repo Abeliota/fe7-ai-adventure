@@ -4,7 +4,7 @@
   "updated_at": "2027-01-01T08:00:04+08:00",
   "observed_at": "2027-01-01T08:00:04+08:00",
   "mode": "playing",
-  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T6 起点（ch25_r4_006_t6d.sav，1 阵亡 Kent，★雪停 CLEAR）：Eli 1/21@(1,23)⚠、Hector 26@(6,23)、Lyn 30、Oswin 39、Wil 29@(3,22)、Nils 4@(8,23)、Isadora 33、Hawkeye 51、Louise 28、Pent 33@(5,23)（Physic 7）；敌 30（E7 28@(5,21)、E6 23@(6,21)、E5 24@(8,21)、E8 17@(5,19)、E21 28@(9,23)、E22 30@(8,24)、E9 28@(2,24)、E19 22@(14,19)、E14 27@(10,15)…）；T6-10 晴 → 反攻！",
+  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T6 起点（ch25_r4_006_t6d.sav，1 阵亡 Kent，★雪停 CLEAR）：Eli 1/21@(1,23)⚠、Hector 26@(6,23)、Lyn 30、Oswin 39、Wil 29@(3,22)、Nils 4@(8,23)、Isadora 33、Hawkeye 51、Louise 28、Pent 33@(5,23)（Physic 7）；敌 31（E7 28@(5,21)、E6 23@(6,21)、E5 24@(8,21)、E8 17@(5,19)、E21 28@(9,23)、E22 30@(8,24)、E9 28@(2,24)、E19 22@(14,19)、E14 27@(10,15)…）；T6-10 晴 → 反攻！",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch25_r2_002_t2.sav",
   "chapter_id": "ch25",
@@ -15,7 +15,7 @@
   "objective_zh": "Seize throne（占领王座）",
   "progress_zh": "r4 撑过 T5 → T6d（1 阵亡 Kent）：T4e v2（t203：Wil 攻击 E9 未成）；T5 v4（t204）：Physic→Eli 21；Eli→(1,23)；Kent→(7,21)；Wil→(3,22) → EP：Eli 21→1 存活；Kent 死（1 阵亡 ✓）；Nils 4、Hector 26 → T6d。★T6 雪停 CLEAR（Wil→(4,19)、Isadora→(4,19)、Eli→(2,20) ✓）→ T6-10 晴（5 回合反攻窗口）。",
   "recovery_point": "saves/states/ch25_r4_006_t6d.sav",
-  "recovery_point_description": "第25章 restart-03（r4）T6 起点（ch25_r4_006_t6d.sav，HUD「Eliwood | Seize throne | HP 1/21 | Forest」）。1 阵亡 Kent（T5，规则允许）。★雪停 CLEAR（T6-10 晴）。我方：Eliwood 1/21@(1,23)⚠（Forest）、Hector 26/26@(6,23)、Lyn 30/30@(5,20)、Oswin 39/39@(7,20)、Wil 29/29@(3,22)、Nils 4/14@(8,23)（Pure water 1 剩）、Isadora 33/33@(5,22)、Hawkeye 51/51@(7,22)、Louise 28/28@(8,22)、Pent 33/33@(5,23)（Elfire 22、Physic 7）、Merlinus 26/26@(1,19)。敌 30：E0 41@(21,4)、E1 22@(21,6)、E2 22@(20,10)、E3 23@(22,10)、E4 22@(21,10)、E5 24/29@(8,21)、E6 23/28@(6,21)、E7 28@(5,21)、E8 17/29@(5,19)、E9 28@(2,24)、E10 23@(10,8)、E11 22@(19,16)、E12 22@(20,16)、E13 23@(13,9)、E14 27@(10,15)、E15 25@(2,2)、E16 21@(1,2)、E17 21@(3,2)、E18 23@(12,13)、E19 22@(14,19)、E20 23@(16,20)、E21 28@(9,23)、E22 30@(8,24)、E23 21@(4,14)、E24 22@(2,14)、E25 28@(7,14)、E26 28@(7,16)、E27 29@(7,11)、E28 28@(7,13)、E29 21@(17,17)、E30 23@(17,19)。",
+  "recovery_point_description": "第25章 restart-03（r4）T6 起点（ch25_r4_006_t6d.sav，HUD「Eliwood | Seize throne | HP 1/21 | Forest」）。1 阵亡 Kent（T5，规则允许）。★雪停 CLEAR（T6-10 晴）。我方：Eliwood 1/21@(1,23)⚠（Forest）、Hector 26/26@(6,23)、Lyn 30/30@(5,20)、Oswin 39/39@(7,20)、Wil 29/29@(3,22)、Nils 4/14@(8,23)（Pure water 1 剩）、Isadora 33/33@(5,22)、Hawkeye 51/51@(7,22)、Louise 28/28@(8,22)、Pent 33/33@(5,23)（Elfire 22、Physic 7）、Merlinus 26/26@(1,19)。敌 31：E0 41@(21,4)、E1 22@(21,6)、E2 22@(20,10)、E3 23@(22,10)、E4 22@(21,10)、E5 24/29@(8,21)、E6 23/28@(6,21)、E7 28@(5,21)、E8 17/29@(5,19)、E9 28@(2,24)、E10 23@(10,8)、E11 22@(19,16)、E12 22@(20,16)、E13 23@(13,9)、E14 27@(10,15)、E15 25@(2,2)、E16 21@(1,2)、E17 21@(3,2)、E18 23@(12,13)、E19 22@(14,19)、E20 23@(16,20)、E21 28@(9,23)、E22 30@(8,24)、E23 21@(4,14)、E24 22@(2,14)、E25 28@(7,14)、E26 28@(7,16)、E27 29@(7,11)、E28 28@(7,13)、E29 21@(17,17)、E30 23@(17,19)。",
   "previous_stable_checkpoint": "saves/states/ch25_r4_005_t5.sav",
   "paused_by_user": false,
   "live_note": "这是生成网站时读取并保存的人工确认状态，不是实时直播；网页只展示 data/current_state.json 的 updated_at。",
@@ -153,7 +153,7 @@
       "status": "运输队 26/26"
     }
   ],
-  "enemies_remaining": 30,
+  "enemies_remaining": 31,
   "enemy_boss": {
     "name": "Kenneth（E0，cls228 lv13）",
     "hp": 41,
@@ -414,8 +414,8 @@
     "Round 111 ★T6 到达：r4 T4e v2（t203）：Physic→Nils 14；Wil 攻击 E9 未成（菜单空）。r4 T5 v4（t204）：Physic→Eli 21；Eli→(1,23)；Kent→(7,21)；Wil→(3,22) → EP：Eli 21→1 存活 ✓；Kent 0/27 死（1 阵亡，允许）；Nils 4、Hector 26 → r4 T6d（30 敌）。★T6 雪停 CLEAR（Wil→(4,19)、Isadora→(4,19)、Eli→(2,20) ✓）→ T6-10 晴 5 回合反攻窗口。T6 计划：Physic→Eli 21；移 Eli 安全格；清场 E7/E6/E5/E8/E21/E22/E9；推进王座。详见 R1383。"
   ],
   "recovery_point_sha256": "21b172ded9a5d6bcd19646a1fca96cf2ce7c3c9f430f70a7ce5588c783a20518",
-  "enemy_scanned_count": 30,
-  "enemy_inferred_remaining": 30,
+  "enemy_scanned_count": 31,
+  "enemy_inferred_remaining": 31,
   "enemy_hud_left_ocr": null,
   "enemy_count_note_zh": "Ch.25 T2（敌 25）：E0 41@(21,4) Kenneth、E1 22@(21,6)、E2 22@(20,10)、E3 23@(22,10)、E4 22@(21,10)、E5 29@(7,6)、E6 28@(8,7)、E7 28@(3,19)、E8 29@(6,7)、E9 28@(3,14)、E10 23@(10,8)、E11 22@(19,16)、E12 22@(20,16)、E13 23@(13,9)、E14 27@(10,15)、E15 25@(2,2)、E16 21@(1,2)、E17 21@(3,2)、E18 23@(12,13)、E19 22@(14,19)、E20 23@(16,20)、E21 28@(20,22)、E22 30@(21,22)、E23 21@(4,14)、E24 22@(2,14)。",
   "recovery_timeline_id": "ch25-restart-03",
@@ -691,7 +691,7 @@
     "【Ch25 ★T5 飞龙夹击 Kent】E5 (7,15)/E6 (8,16)（wyvern mov 7）→ (8,21)/(6,21) 夹击 (7,21) 的 Kent：24+23 伤；Kent 26（或 27）死（t202）。→ Kent 无解（E7 (1,22) 距 7、E9 (2,21) 距 5+ 打不到，但 E5/E6 两飞龙够到）。",
     "【Ch25 ★r4 线现状】T2c（Kent→(6,22) 时）→ T3c → T4e → T5 起点（005_t5）是 0 阵亡最远状态；T5 两版皆 GAME OVER（t200/t201: 2 阵亡；t202: Eli+Kent 死）。→ **要过 T5 必须在 T4 引开/杀掉 E7/E9（或 E5/E6）**，或让 Eli 在 T4 别停在 (2,23)（但 E19 半径内…）。",
     "【Ch25 ★★T6 雪停（实测）】T6：Wil (3,22)→(4,19) ✓（dist 4：晴 4≤6、雪 8>6）、Isadora (5,22)→(4,19) ✓（骑兵晴 4≤7、雪 12>7）、Eli (1,23)→(2,20) ✓ → **雪已停（CLEAR）** → 与「每 5 回合交替」吻合：T1-5 雪、T6-10 晴（5 回合反攻窗口）、T11 起再雪。",
-    "【Ch25 ★r4 T5 v4 成功撑过】T5：Physic→Eli 1→21；Eli (2,23)→(1,23)；Kent (6,22)→(7,21)；Wil (4,21)→(3,22)（换 RNG 走位）→ EP：Eli 21→1（E9 (2,24) 16 + 4）**存活**；Kent 0/27 阵亡（E5 (8,21) 24 + E6 (6,21) 23 + E7 (5,21) 13 围殴；1 阵亡，允许）；Nils 4、Hector 26、Wil 29 ✓ → T6d（30 敌，雪停）。→ 靠 E7/E9 对 Eli 的 miss（或伤害分摊到 Wil/其他）撑过 T5。",
+    "【Ch25 ★r4 T5 v4 成功撑过】T5：Physic→Eli 1→21；Eli (2,23)→(1,23)；Kent (6,22)→(7,21)；Wil (4,21)→(3,22)（换 RNG 走位）→ EP：Eli 21→1（E9 (2,24) 16 + 4）**存活**；Kent 0/27 阵亡（E5 (8,21) 24 + E6 (6,21) 23 + E7 (5,21) 13 围殴；1 阵亡，允许）；Nils 4、Hector 26、Wil 29 ✓ → T6d（31 敌，雪停）。→ 靠 E7/E9 对 Eli 的 miss（或伤害分摊到 Wil/其他）撑过 T5。",
     "【Ch25 ★T6d 局面：被敌群贴脸】E7 28@(5,21)（紧邻 Lyn (5,20) 与 Wil (3,22) 之间）、E6 23@(6,21)、E5 24@(8,21)、E8 17@(5,19)、E21 28@(9,23)、E22 30@(8,24)、E9 28@(2,24)；E19 22@(14,19)、E14 27@(10,15)、E29 21@(17,17)、E30 23@(17,19)。→ T6（晴、正常移动）必须：① 治 Eli 21；② 移 Eli 到安全格；③ 近战清场（E7/E6/E5/E8/E21/E22/E9 —— Hawkeye/Isadora/Lyn/Oswin/Pent/Wil/Louise/Hector 正常移动后可打）；④ 注意已用 1 阵亡（Kent）→ 之后 0 阵亡才可过关！",
     "【Ch25 ★攻击流程 bug 记录】t203：选中 Wil (L.select(5) ✓) → T.go(2,21)（E9 所在格）→ pressA → OCR 得 `menu map []`（无 Attack）→ 回退。→ 用弓/远程攻击敌方所在格时菜单识别失败 hmm: 下次可试：pressA 后多等 0.3s / 或先检查 target 光标（FC 前需先进入武器选择）hmm: 或改用 sel_pos 再 T.go(tgt)+A。"
   ],
