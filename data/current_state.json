@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
   "id": "state-ch25-restart-01-t2",
-  "updated_at": "2027-01-01T08:17:16+08:00",
-  "observed_at": "2027-01-01T08:17:16+08:00",
+  "updated_at": "2027-01-01T08:19:33+08:00",
+  "observed_at": "2027-01-01T08:19:33+08:00",
   "mode": "playing",
-  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T6 起点（ch25_r4_006_t6d.sav，1 阵亡 Kent，雪停 CLEAR）；T6 首试（t206）杀 E9/E7 但 Nils 死 → 2 阵亡违规（r4_007_t7 作废）→ 回载 T6 v2：Nils 移开 + Lyn 修 sel_pos",
+  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T6 起点（ch25_r4_006_t6d.sav，1 阵亡 Kent，雪停）：Nils 4HP@(8,23) 无法逃出 wyvern 8 格包围（必死 T6）→ 2 违规 ⇒ 需回 T5（005_t5）重打：让 Nils 死（1）保 Kent 或两人都活",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch25_r2_002_t2.sav",
   "chapter_id": "ch25",
@@ -319,8 +319,10 @@
     ]
   ],
   "next_actions_zh": [
-    "T6 v2（回载 saves/states/ch25_r4_006_t6d.sav，1 阵亡 Kent，雪停）：① Pent Physic 治 Eli 1→21；② **Nils (8,23) 4HP 先移开**（E21 (9,23)/E22 (8,24) 贴身 → 不动必死；晴 5 步：需离 (9,23)/(8,24)/(8,21)/(6,21)/(5,19) 等 wyvern 8 格够不到：实测候选）；③ Isadora→(2,23) Silver sword 杀 E9（15×2）；④ Hawkeye→(4,21) Killer axe 杀 E7；⑤ Lyn 用 sel_pos（anchor=8 Hawkeye 51/51）→ 移/打 E6 (6,21)（e.g. Lyn→(5,21) 邻 E6 或 →(6,22)）；⑥ 残血/脆皮（Isadora 4、Wil、Lyn）避开；→ 目标 T6 EP 0 阵亡。",
-    "之后 T7-10 晴：清 E5 (8,21)/E6 (6,21)/E8 (5,19)/E25-E28 (7,14-19)/E21 (9,23)/E22 (8,24)/E19 (14,19)/E14 (10,15)；推进王座 (21,4) Kenneth（物理打；Aura 不移动）；T9 前定 Karel（杀 ≥2 魔法高位：E9 已死 ✓、E14、Druid）/Harken（否则 T10 说得）；分一队进建筑拿宝箱（T8-9 盗贼）。T11 起再雪。每场 ≤1 阵亡（已用 1：Kent → 之后 0 阵亡）。"
+    "r4 线卡点：T6 需 0 阵亡但 Nils 必死 → 回 T5 重打（ch25_r4_005_t5.sav，0 阵亡）。",
+    "T5 目标：① 若让 Nils 死（1 阵亡）→ Kent 必须活；试 Kent 位置/走位变体：Kent (6,22) 已试死；试 Kent→(7,21)（v4 也死）；试 (5,21) / (4,22) / (7,23)?? / (6,21)??；或 T5 让 Kent 留在原地并 hmm: 杀 E7/E9（雪中打不到）hmm: hmm: hmm。② 或 T5 让 Kent 与 Nils 都活：hmm: Nils 4 被 E21/E22 贴邻必死 hmm: → 无解？hmm: （除非 hmm: 杀 E21/E22——雪中打不到）。⇒ **T5 必须「Nils 死 + Kent 活」**：试 Kent 走位（(5,21)/(4,22)/(6,21)/(7,23)…）逐个测；或 T4 时让 hmm: hmm: hmm。",
+    "备选：回 T4e（004_t4e.sav，0 阵亡）：T4 时 E21 (12,22)/E22 (14,22) 尚远 → T4 可让 Nils 移离 (8,23)（如 (4,24)/(5,24)/(3,23)…）→ T5 时 Nils 不在 E21/E22 贴邻；但 T5 wyvern 8 格覆盖…需实测 Nils 安全格；以及 T5 Kent 仍要保。",
+    "若 T5 死局：考虑换线：r2 的 ch25_r2_004_t4b.sav（1 阵亡 Kent，Hector 26@(6,19)、Lyn 14/30、Nils 14@(8,23)、Eli (4,23)、E19 (14,19)、E14 (10,15)、E7 (3,20)、E9 (4,19)）→ T4（雪）；但那里 E14+E19 可打 Hector…"
   ],
   "uncertainties": [
     "Ch.25 标题 Battle Before Dawn 待确认；Bolting 确切伤害（Nils 14 一发死 → 伤害≥14）；Pure water/Ninis's Grace 效果；敌方 AI（哪些主动）。"
@@ -412,7 +414,8 @@
     "Round 109：r4 大突破——T2c（Kent→(6,22)）EP 零伤害 → T3c（0 阵亡全员满）→ T3：Eli→(2,23) 脱 E19 射程 → T4：Physic→Nils 14；EP Eli→1、Nils→4（0 阵亡）→ T5：Physic→Eli 21；Eli→(1,23)；Nils→(7,23) → EP：Eli 活；Kent & Nils 双亡（2 阵亡违规 → 回载 T5）。T5 实测仍雪 → T6 可能雪停。下轮 T5 v3：Kent→(7,21)、放弃 Nils（1 阵亡）→ T6 测天气总攻。详见 R1381。",
     "Round 110：r4 T5 v3（t202）：Physic→Eli 21；Eli→(1,23)；Kent→(7,21)；Nils 留 (8,23) → EP：Eli 0/21（E7 (2,24) 16 + E9 (0,24) 16 = 32 > 21）；Kent 0/27（E5 (8,21) 24 + E6 (6,21) 23）→ GAME OVER（r4_006_t6c 作废）。★T5 时 E7 (1,22)/E9 (2,21) 贴左下角：Eli 无可达安全格；Kent 被 E5/E6 飞龙夹击。→ T5 要过需 T4 引开/杀掉 E7/E9。详见 R1382。",
     "Round 111 ★T6 到达：r4 T4e v2（t203）：Physic→Nils 14；Wil 攻击 E9 未成（菜单空）。r4 T5 v4（t204）：Physic→Eli 21；Eli→(1,23)；Kent→(7,21)；Wil→(3,22) → EP：Eli 21→1 存活 ✓；Kent 0/27 死（1 阵亡，允许）；Nils 4、Hector 26 → r4 T6d（30 敌）。★T6 雪停 CLEAR（Wil→(4,19)、Isadora→(4,19)、Eli→(2,20) ✓）→ T6-10 晴 5 回合反攻窗口。T6 计划：Physic→Eli 21；移 Eli 安全格；清场 E7/E6/E5/E8/E21/E22/E9；推进王座。详见 R1383。",
-    "Round 112：r4 T6 首试（t206，雪停）：Isadora→(2,23) 15×2 杀 E9 ✓（反 31 → 33→4）；Hawkeye→(4,21) Killer axe 杀 E7 ✓；Wil 到 (4,24) 时 E9 已死（回退）；Lyn L.select 失败（OCR 湘）。EP：Nils 0/14 死（E21/E22 贴身）→ 2 阵亡（Kent+Nils）违规；Lyn→12、Wil→13、Isadora→4 → r4 T7（007_t7 作废）。回载 T6 v2：Nils 移开、Lyn 用 sel_pos、0 阵亡目标。详见 R1384。"
+    "Round 112：r4 T6 首试（t206，雪停）：Isadora→(2,23) 15×2 杀 E9 ✓（反 31 → 33→4）；Hawkeye→(4,21) Killer axe 杀 E7 ✓；Wil 到 (4,24) 时 E9 已死（回退）；Lyn L.select 失败（OCR 湘）。EP：Nils 0/14 死（E21/E22 贴身）→ 2 阵亡（Kent+Nils）违规；Lyn→12、Wil→13、Isadora→4 → r4 T7（007_t7 作废）。回载 T6 v2：Nils 移开、Lyn 用 sel_pos、0 阵亡目标。详见 R1384。",
+    "Round 113：T6 局面分析——Nils 4HP@(8,23) 晴 5 步可达格全部在 wyvern (E5/E6/E21/E22/E25-E28) 8 格内（E21 (9,23)/E22 (8,24) 贴邻）→ T6 必死；Kent 已死 → 2 违规。⇒ 回 T5 重打：目标让 Nils 死（1）且 Kent 活，或两人都活。详见 R1385。"
   ],
   "recovery_point_sha256": "21b172ded9a5d6bcd19646a1fca96cf2ce7c3c9f430f70a7ce5588c783a20518",
   "enemy_scanned_count": 31,
@@ -697,7 +700,10 @@
     "【Ch25 ★攻击流程 bug 记录】t203：选中 Wil (L.select(5) ✓) → T.go(2,21)（E9 所在格）→ pressA → OCR 得 `menu map []`（无 Attack）→ 回退。→ 用弓/远程攻击敌方所在格时菜单识别失败 hmm: 下次可试：pressA 后多等 0.3s / 或先检查 target 光标（FC 前需先进入武器选择）hmm: 或改用 sel_pos 再 T.go(tgt)+A。",
     "【Ch25 ★T6 首试成果与教训】雪停后：**Isadora (5,22)→(2,23)（4 步）Silver sword 15×2/85% 击杀 E9 (2,24)** ✓（但 E9 反击 31 → Isadora 33→4：别让低 HP 单位打 E9）；**Hawkeye (7,22)→(4,21)（3 步）Killer axe 18伤/100%/crit52% 击杀 E7 (5,21)** ✓（反击 4 → Hawkeye 51）；**Nils (8,23) 4HP 被 E21 (9,23)/E22 (8,24) 贴身杀 → 2 阵亡违规**（Kent 已 1）→ T6 v2 必须先移 Nils；**Lyn 的 L.select(2) 会 OCR 失败（\"湘\"）→ 用 sel_pos 带唯一 HP anchor（Hawkeye 51/51 或 Louise 28/28? 注意 28 与 hmm: 用 Hawkeye 51）**。",
     "【Ch25 ★Physic 菜单顺序】Pent 在 T6（有敌人 Attack 时）菜单：Attack, Staff, Rescue, Item, Trade, Wait（Staff 在 Attack 后；t152 时是 Staff,Rescue,Item,Trade,Wait）→ 用 parts.index(\"Staff\") 找。",
-    "【Ch25 ★T6 EP 后残血】T6 首试后：Lyn 12/30、Wil 13/29、Isadora 4/33（E9 反 31）；T7 起这些残血单位是 E5/E6/E21/E22/E25-E28 的猎物 → 要提前治疗/移开/先杀敌。"
+    "【Ch25 ★T6 EP 后残血】T6 首试后：Lyn 12/30、Wil 13/29、Isadora 4/33（E9 反 31）；T7 起这些残血单位是 E5/E6/E21/E22/E25-E28 的猎物 → 要提前治疗/移开/先杀敌。",
+    "【Ch25 ★Nils 4HP 在 T6 必死】T6（雪停）：Nils 4@(8,23)，mov 5：可达 40 格全部距 wyvern（E5 (8,21)/E6 (6,21)/E21 (9,23)/E22 (8,24)/E25-E28 (7,11-16)；mov 7+1=8）≤8；E21/E22 就贴邻 → Nils 无论怎么走都会被 wyvern 杀（4HP 任一 15-18 伤即死）。⇒ T6 起 Nils 不能作为战力；r4 线 T6 想 0 阵亡已无解（Kent 已 1 阵亡）。",
+    "【Ch25 ★r4 线当前位置】T6d = 1 阵亡（Kent）+ 雪停；T6 首试（t206）杀 E9/E7 成功（Isadora 15×2；Hawkeye Killer axe 18/crit52）→ 说明晴天后火力充足；问题只是「Kent 或 Nils 谁死」：Nils 已于 T5 致残（4HP），T6 必死 → **必须在 T5 让 Nils 死（1 阵亡）且 Kent 活**，或两人都活。",
+    "【Ch25 ★T5 保 Kent 难点】T5（雪）Kent 26@(6,22)：E5 29@(7,15)/E6 28@(8,16)/E8 29@(7,14)（wyvern mov 7 不受雪影响）→ T5 可到 (6,21) 邻 Kent；E7 28@(1,22) 也可到 (4,22)/(5,21) 打 Kent（13）；E9 28@(2,21) 在附近；T5 v4 Kent→(7,21) 被 E5 (8,21)+E6 (6,21)+E7 (5,21) 围殴死；T5 v3 Kent 留 (6,22) 被 E5 (6,21)+E7 (4,22) 等杀。→ 候选：Kent 移到别处（(5,21)/(4,22)/(7,22)?? Hawkeye/(7,23)??）或先让 hmm: 方案。或者回 T4e：T4 把 Nils 移离 (8,23)（如 (4,24)/(5,24)/(3,23)… T4 时 E21 (12,22)/E22 (14,22) 尚远 → 安全），T5 时 Nils 就不在 E21/E22 贴邻（但 wyvern 8 格仍可到 hmm: T5 E21 (9,22)/E22 (11,22): (4,23): 6 in ✗... hmm: hmm: (2,23): 7+1=8 in ✗; (1,23): 9 out ✓ hmm: T4 需把 Nils 移到 (1,23)?? 7 步 ✗）。"
   ],
   "chapter": 25
 }

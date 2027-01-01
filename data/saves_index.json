@@ -1,12 +1,12 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2027-01-01T08:17:18+08:00",
+  "generated_at": "2027-01-01T08:19:35+08:00",
   "current_recovery": "saves/states/ch25_r4_006_t6d.sav",
   "summary": {
     "total_files": 2884,
     "total_bytes": 407613066,
-    "tracked_files": 2882,
-    "tracked_bytes": 407325354,
+    "tracked_files": 2884,
+    "tracked_bytes": 407613066,
     "unique_sha256": 2868,
     "duplicate_groups": 14,
     "duplicate_wasted_bytes": 1719368,
@@ -33591,7 +33591,7 @@
       "timeline_id": "ch25-restart-03",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2027-01-01T08:13:15.964710+08:00"
     },
     {
@@ -33605,7 +33605,7 @@
       "timeline_id": "ch25-restart-03",
       "purpose": "checkpoint",
       "status": "historical",
-      "tracked": false,
+      "tracked": true,
       "observed_mtime": "2027-01-01T08:16:18.767049+08:00"
     },
     {
