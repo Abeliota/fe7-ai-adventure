@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
   "id": "state-ch25-restart-01-t2",
-  "updated_at": "2027-01-01T08:00:04+08:00",
-  "observed_at": "2027-01-01T08:00:04+08:00",
+  "updated_at": "2027-01-01T08:17:16+08:00",
+  "observed_at": "2027-01-01T08:17:16+08:00",
   "mode": "playing",
-  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T6 起点（ch25_r4_006_t6d.sav，1 阵亡 Kent，★雪停 CLEAR）：Eli 1/21@(1,23)⚠、Hector 26@(6,23)、Lyn 30、Oswin 39、Wil 29@(3,22)、Nils 4@(8,23)、Isadora 33、Hawkeye 51、Louise 28、Pent 33@(5,23)（Physic 7）；敌 31（E7 28@(5,21)、E6 23@(6,21)、E5 24@(8,21)、E8 17@(5,19)、E21 28@(9,23)、E22 30@(8,24)、E9 28@(2,24)、E19 22@(14,19)、E14 27@(10,15)…）；T6-10 晴 → 反攻！",
+  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T6 起点（ch25_r4_006_t6d.sav，1 阵亡 Kent，雪停 CLEAR）；T6 首试（t206）杀 E9/E7 但 Nils 死 → 2 阵亡违规（r4_007_t7 作废）→ 回载 T6 v2：Nils 移开 + Lyn 修 sel_pos",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch25_r2_002_t2.sav",
   "chapter_id": "ch25",
@@ -319,9 +319,8 @@
     ]
   ],
   "next_actions_zh": [
-    "T6 起点（ch25_r4_006_t6d.sav，1 阵亡 Kent，★雪停 CLEAR，T6-10 晴）：Eli 1/21@(1,23)⚠、Hector 26@(6,23)、Lyn 30@(5,20)、Oswin 39@(7,20)、Wil 29@(3,22)、Nils 4@(8,23)、Isadora 33@(5,22)、Hawkeye 51@(7,22)、Louise 28@(8,22)、Pent 33@(5,23)（Elfire 22、Physic 7）；敌 30：E7 28@(5,21)、E6 23@(6,21)、E5 24@(8,21)、E8 17@(5,19)、E21 28@(9,23)、E22 30@(8,24)、E9 28@(2,24)、E19 22@(14,19)、E14 27@(10,15)、E23 21@(4,14)、E24 22@(2,14)、E29 21@(17,17)、E30 23@(17,19)…。",
-    "T6 做法：① Pent Physic → Eli 1→21（必做）；② Eli (1,23) 移到安全格（正常移动 5 步）：候选：Eli→(1,22)/(2,22)/(1,21)?? 需避开 E9 (2,24) Elfire（移 5+2=7：覆盖 (1,19)-(5,24) 左下一带 hmm）与 E7 (5,21)（移 5+2=7）与 E19 (14,19)（15：覆盖到 (1,19)?? dist 13+? hmm: (1,21): 13+2=15 in ✗；(1,22): 16 ✓ out；(1,23): 17 ✓ out；但 E7/E9 打 hmm）→ 优先：Eli→(2,22)?? hmm: dist E7 (5,21)=3+1=4: E7 移 5: 可到 (2,21)/(2,22)?? hmm 需实测；或 Eli→(4,23)?? hmm: 距 E19 (14,19)=10+4=14 in ✗ hmm：hmm: 需选「距 E19 ≥16」且「E7/E9/E5/E6 够不到」：hmm: (1,22) 距 E19 16 ✓；但 E9 (2,24): 移 5+2: (1,22): dist 1+2=3 ✓ 可打 hmm: hmm: E7 (5,21): 移 5: (2,21)? hmm: 打 (1,22) 距 2 ✓ hmm: 两打 32>21（若治 21）hmm: → 需实测/或让 Eli 步步为营。",
-    "③ 清场：T6 正常移动：Hawkeye (Killer axe, 51HP) 冲 E7 (5,21)/E5/E6；Isadora (Silver sword) 冲 E6/E5；Lyn 打 E7；Pent Elfire 打 E7/E6/E8；Louise/Wil 射 E6/E7；Oswin 冲 E8 (5,19)/E5；Hector 打 E5/E8；Nils Dance 助战（adjacent）；④ 之后 E19/E14/E29/E30 也在可达范围（Lyn 6 步 / Isadora 7 步 / Hawkeye 6 步）：击杀 E19（Bolting 剩 2 发）与 E14（Purge）；⑤ 推进 Kenneth (21,4)（物理打）；T9 前定 Karel/Harken；分一队进建筑拿宝箱（T8-9 盗贼）。每场 ≤1 阵亡（已用 1：Kent → 之后不能再死）。"
+    "T6 v2（回载 saves/states/ch25_r4_006_t6d.sav，1 阵亡 Kent，雪停）：① Pent Physic 治 Eli 1→21；② **Nils (8,23) 4HP 先移开**（E21 (9,23)/E22 (8,24) 贴身 → 不动必死；晴 5 步：需离 (9,23)/(8,24)/(8,21)/(6,21)/(5,19) 等 wyvern 8 格够不到：实测候选）；③ Isadora→(2,23) Silver sword 杀 E9（15×2）；④ Hawkeye→(4,21) Killer axe 杀 E7；⑤ Lyn 用 sel_pos（anchor=8 Hawkeye 51/51）→ 移/打 E6 (6,21)（e.g. Lyn→(5,21) 邻 E6 或 →(6,22)）；⑥ 残血/脆皮（Isadora 4、Wil、Lyn）避开；→ 目标 T6 EP 0 阵亡。",
+    "之后 T7-10 晴：清 E5 (8,21)/E6 (6,21)/E8 (5,19)/E25-E28 (7,14-19)/E21 (9,23)/E22 (8,24)/E19 (14,19)/E14 (10,15)；推进王座 (21,4) Kenneth（物理打；Aura 不移动）；T9 前定 Karel（杀 ≥2 魔法高位：E9 已死 ✓、E14、Druid）/Harken（否则 T10 说得）；分一队进建筑拿宝箱（T8-9 盗贼）。T11 起再雪。每场 ≤1 阵亡（已用 1：Kent → 之后 0 阵亡）。"
   ],
   "uncertainties": [
     "Ch.25 标题 Battle Before Dawn 待确认；Bolting 确切伤害（Nils 14 一发死 → 伤害≥14）；Pure water/Ninis's Grace 效果；敌方 AI（哪些主动）。"
@@ -354,7 +353,8 @@
     "ch25_r4_t4e": "saves/states/ch25_r4_004_t4e.sav",
     "ch25_r4_t5": "saves/states/ch25_r4_005_t5.sav",
     "ch25_r4_t6c": "saves/states/ch25_r4_006_t6c.sav",
-    "ch25_r4_t6d": "saves/states/ch25_r4_006_t6d.sav"
+    "ch25_r4_t6d": "saves/states/ch25_r4_006_t6d.sav",
+    "ch25_r4_t7": "saves/states/ch25_r4_007_t7.sav"
   },
   "notes": [
     "第20章已通关（T35，Defeat Oleg；章末存档菜单 Ch.20: New Resolve 70:57.37）；存活 4/9（Eliwood、Hector、Lyn、Oswin）；永久损失 Sain、Wil、Nils、Kent（Merlinus HP0 后撤退/存活，非永久损失）。",
@@ -411,7 +411,8 @@
     "Round 108：r4 T3 v2（t195）：Physic 治 Nils 14；Wil→(3,22)（换 RNG）→ EP：E19 (13,19)→(10,19) 22 杀 Eli (4,23) 再次 → GAME OVER（r4_004_t4d 作废；30 敌）。E19 对 Eli 2/2 命中 → 靠 miss 不现实；唯一可行：Nils 6 当 E19 靶（E19 杀 Nils=1 阵亡）→ 需 T2 保 Kent 活（0 阵亡）。详见 R1380。",
     "Round 109：r4 大突破——T2c（Kent→(6,22)）EP 零伤害 → T3c（0 阵亡全员满）→ T3：Eli→(2,23) 脱 E19 射程 → T4：Physic→Nils 14；EP Eli→1、Nils→4（0 阵亡）→ T5：Physic→Eli 21；Eli→(1,23)；Nils→(7,23) → EP：Eli 活；Kent & Nils 双亡（2 阵亡违规 → 回载 T5）。T5 实测仍雪 → T6 可能雪停。下轮 T5 v3：Kent→(7,21)、放弃 Nils（1 阵亡）→ T6 测天气总攻。详见 R1381。",
     "Round 110：r4 T5 v3（t202）：Physic→Eli 21；Eli→(1,23)；Kent→(7,21)；Nils 留 (8,23) → EP：Eli 0/21（E7 (2,24) 16 + E9 (0,24) 16 = 32 > 21）；Kent 0/27（E5 (8,21) 24 + E6 (6,21) 23）→ GAME OVER（r4_006_t6c 作废）。★T5 时 E7 (1,22)/E9 (2,21) 贴左下角：Eli 无可达安全格；Kent 被 E5/E6 飞龙夹击。→ T5 要过需 T4 引开/杀掉 E7/E9。详见 R1382。",
-    "Round 111 ★T6 到达：r4 T4e v2（t203）：Physic→Nils 14；Wil 攻击 E9 未成（菜单空）。r4 T5 v4（t204）：Physic→Eli 21；Eli→(1,23)；Kent→(7,21)；Wil→(3,22) → EP：Eli 21→1 存活 ✓；Kent 0/27 死（1 阵亡，允许）；Nils 4、Hector 26 → r4 T6d（30 敌）。★T6 雪停 CLEAR（Wil→(4,19)、Isadora→(4,19)、Eli→(2,20) ✓）→ T6-10 晴 5 回合反攻窗口。T6 计划：Physic→Eli 21；移 Eli 安全格；清场 E7/E6/E5/E8/E21/E22/E9；推进王座。详见 R1383。"
+    "Round 111 ★T6 到达：r4 T4e v2（t203）：Physic→Nils 14；Wil 攻击 E9 未成（菜单空）。r4 T5 v4（t204）：Physic→Eli 21；Eli→(1,23)；Kent→(7,21)；Wil→(3,22) → EP：Eli 21→1 存活 ✓；Kent 0/27 死（1 阵亡，允许）；Nils 4、Hector 26 → r4 T6d（30 敌）。★T6 雪停 CLEAR（Wil→(4,19)、Isadora→(4,19)、Eli→(2,20) ✓）→ T6-10 晴 5 回合反攻窗口。T6 计划：Physic→Eli 21；移 Eli 安全格；清场 E7/E6/E5/E8/E21/E22/E9；推进王座。详见 R1383。",
+    "Round 112：r4 T6 首试（t206，雪停）：Isadora→(2,23) 15×2 杀 E9 ✓（反 31 → 33→4）；Hawkeye→(4,21) Killer axe 杀 E7 ✓；Wil 到 (4,24) 时 E9 已死（回退）；Lyn L.select 失败（OCR 湘）。EP：Nils 0/14 死（E21/E22 贴身）→ 2 阵亡（Kent+Nils）违规；Lyn→12、Wil→13、Isadora→4 → r4 T7（007_t7 作废）。回载 T6 v2：Nils 移开、Lyn 用 sel_pos、0 阵亡目标。详见 R1384。"
   ],
   "recovery_point_sha256": "21b172ded9a5d6bcd19646a1fca96cf2ce7c3c9f430f70a7ce5588c783a20518",
   "enemy_scanned_count": 31,
@@ -693,7 +694,10 @@
     "【Ch25 ★★T6 雪停（实测）】T6：Wil (3,22)→(4,19) ✓（dist 4：晴 4≤6、雪 8>6）、Isadora (5,22)→(4,19) ✓（骑兵晴 4≤7、雪 12>7）、Eli (1,23)→(2,20) ✓ → **雪已停（CLEAR）** → 与「每 5 回合交替」吻合：T1-5 雪、T6-10 晴（5 回合反攻窗口）、T11 起再雪。",
     "【Ch25 ★r4 T5 v4 成功撑过】T5：Physic→Eli 1→21；Eli (2,23)→(1,23)；Kent (6,22)→(7,21)；Wil (4,21)→(3,22)（换 RNG 走位）→ EP：Eli 21→1（E9 (2,24) 16 + 4）**存活**；Kent 0/27 阵亡（E5 (8,21) 24 + E6 (6,21) 23 + E7 (5,21) 13 围殴；1 阵亡，允许）；Nils 4、Hector 26、Wil 29 ✓ → T6d（31 敌，雪停）。→ 靠 E7/E9 对 Eli 的 miss（或伤害分摊到 Wil/其他）撑过 T5。",
     "【Ch25 ★T6d 局面：被敌群贴脸】E7 28@(5,21)（紧邻 Lyn (5,20) 与 Wil (3,22) 之间）、E6 23@(6,21)、E5 24@(8,21)、E8 17@(5,19)、E21 28@(9,23)、E22 30@(8,24)、E9 28@(2,24)；E19 22@(14,19)、E14 27@(10,15)、E29 21@(17,17)、E30 23@(17,19)。→ T6（晴、正常移动）必须：① 治 Eli 21；② 移 Eli 到安全格；③ 近战清场（E7/E6/E5/E8/E21/E22/E9 —— Hawkeye/Isadora/Lyn/Oswin/Pent/Wil/Louise/Hector 正常移动后可打）；④ 注意已用 1 阵亡（Kent）→ 之后 0 阵亡才可过关！",
-    "【Ch25 ★攻击流程 bug 记录】t203：选中 Wil (L.select(5) ✓) → T.go(2,21)（E9 所在格）→ pressA → OCR 得 `menu map []`（无 Attack）→ 回退。→ 用弓/远程攻击敌方所在格时菜单识别失败 hmm: 下次可试：pressA 后多等 0.3s / 或先检查 target 光标（FC 前需先进入武器选择）hmm: 或改用 sel_pos 再 T.go(tgt)+A。"
+    "【Ch25 ★攻击流程 bug 记录】t203：选中 Wil (L.select(5) ✓) → T.go(2,21)（E9 所在格）→ pressA → OCR 得 `menu map []`（无 Attack）→ 回退。→ 用弓/远程攻击敌方所在格时菜单识别失败 hmm: 下次可试：pressA 后多等 0.3s / 或先检查 target 光标（FC 前需先进入武器选择）hmm: 或改用 sel_pos 再 T.go(tgt)+A。",
+    "【Ch25 ★T6 首试成果与教训】雪停后：**Isadora (5,22)→(2,23)（4 步）Silver sword 15×2/85% 击杀 E9 (2,24)** ✓（但 E9 反击 31 → Isadora 33→4：别让低 HP 单位打 E9）；**Hawkeye (7,22)→(4,21)（3 步）Killer axe 18伤/100%/crit52% 击杀 E7 (5,21)** ✓（反击 4 → Hawkeye 51）；**Nils (8,23) 4HP 被 E21 (9,23)/E22 (8,24) 贴身杀 → 2 阵亡违规**（Kent 已 1）→ T6 v2 必须先移 Nils；**Lyn 的 L.select(2) 会 OCR 失败（\"湘\"）→ 用 sel_pos 带唯一 HP anchor（Hawkeye 51/51 或 Louise 28/28? 注意 28 与 hmm: 用 Hawkeye 51）**。",
+    "【Ch25 ★Physic 菜单顺序】Pent 在 T6（有敌人 Attack 时）菜单：Attack, Staff, Rescue, Item, Trade, Wait（Staff 在 Attack 后；t152 时是 Staff,Rescue,Item,Trade,Wait）→ 用 parts.index(\"Staff\") 找。",
+    "【Ch25 ★T6 EP 后残血】T6 首试后：Lyn 12/30、Wil 13/29、Isadora 4/33（E9 反 31）；T7 起这些残血单位是 E5/E6/E21/E22/E25-E28 的猎物 → 要提前治疗/移开/先杀敌。"
   ],
   "chapter": 25
 }

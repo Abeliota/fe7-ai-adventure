@@ -1304,3 +1304,22 @@
   2. **清近敌**：E7 28@(5,21)、E6 23@(6,21)、E5 24@(8,21)、E8 17@(5,19)、E9 28@(2,24)、E21 28@(9,23)、E22 30@(8,24)…：Hawkeye Killer axe、Isadora Silver sword、Lyn、Oswin、Wil Steel bow、Louise Silver bow、Pent Elfire、Hector axe——现在可以正常移动 + 攻击了！
   3. E19 22@(14,19)（Bolting 剩 2 发 hmm）/E14 27@(10,15)（Purge 剩 ?）：也可主动击杀（E14 距我方：Lyn (5,20)→(9,18)/(8,17)?? 雪停后 6 步：Lyn→(9,18) 距 E14=1+3=4: hmm: 需近战位）。
   4. 之后：向王座 (21,4) Kenneth（41HP Aura 不移动）推进：物理单位打（Hawkeye/Isadora/Oswin/Kent(死)/Lyn/Wil/Louise）；T9 结束前决定 Karel（杀 ≥2 魔法高位：Sage E9/Bishop E14/Druid）/Harken（否则，T10 说得）；分一队进建筑拿宝箱（T8-9 盗贼）。每场 ≤1 阵亡（已用 1：Kent → 后面不能再死人！）。
+
+
+## R1384 第25章 restart-03（Round 112/256）：**r4 T6 首试（雪停·正常移动）：Isadora 15×2 杀 E9 ✓、Hawkeye 18/crit52 杀 E7 ✓；但 EP：Nils 0/14 死 → 与 Kent 合计 2 阵亡（违规）；Lyn 30→12、Wil 29→13、Isadora 33→4** → r4 T7（`007_t7.sav`）作废，回载 T6（`006_t6d`）重打
+- **r4 T6 首试（`t206_r4t6.py`，`ch25_r4_006_t6d`→`r4_007_t7.sav`，作废：2 阵亡）**：
+  - Pent Physic 治 Eli 1→**21 满** ✓（Pent 菜单含 'Attack'（Staff 前）→ Staff→Physic→target Eli ✓）。
+  - **Isadora (5,22)→(2,23)** ✓（4 步，晴）：Silver sword 打 E9 (2,24)：FC「lsadora | 28 | 33 | 15 | 2×2 | 31 | 85」→ **15×2 双击杀 E9（28HP）✓**；E9 反击 31 → Isadora 33→**4/33**（活）。
+  - **Wil (3,22)→(4,24)**：想射 E9 但 **E9 已死 → menu ['Item','Wait'] 无 Attack → 回退**（Wil 回 (3,22) 未动）。
+  - **Hawkeye (7,22)→(4,21)** ✓（3 步）：Killer axe 打 E7 (5,21)：FC「Hawkeye | 28 | HP | 51 | 1×2 | 4 | 18 | 100 | Crit 52 | Short spear」→ **18 伤、100%、暴击 52%** → **杀 E7 ✓**（反击 4：Hawkeye 51 ✓）。
+  - Lyn：`L.select(2)` 命中异常（found:seize throne,湘,plain）→ menu [] 失败 → Lyn 留 (5,20) 未动。
+  - do_end → EP：**Nils 0/14 阵亡**（E21 28@(9,23)/E22 30@(8,24) 贴身杀；(8,23) 4HP 无路）；**Lyn 30→12**、**Wil 29→13**、**Isadora 33→4**；Eli 21 ✓、Hector 26 ✓、Hawkeye 51 ✓、Oswin 39 ✓、Louise 28 ✓、Pent 33 ✓。
+  - → **r4 T7（32 敌）**：E9/E7 已死；E5 24/29@(7,23)、E6 6/28@(2,24)、E8 17/29@(2,22)、E25 18/28@(5,19)、E26 16/28@(4,20)、E27 29@(7,18)、E28 28@(7,19)、E21 28@(4,22)、E22 30@(3,23)、E31 28@(0,23)（新）、E32 21@(22,17)、E33 21@(22,19)、E29 21@(12,17)、E30 23@(12,19)、E14 27@(10,15)、E19 22@(14,19)…
+  - **因 Kent（T5）+ Nils（T6）= 2 阵亡 → 违规 → 作废；回载 T6（`ch25_r4_006_t6d.sav`，1 阵亡 Kent）重打**。
+- **T6 v2 方案（回载 `006_t6d`，雪停，1 阵亡 Kent → 之后 0 阵亡）**：
+  1. Pent Physic → Eli 21 ✓（同）。
+  2. **Nils (8,23) 4HP 必须移动**（E21 (9,23) & E22 (8,24) 贴身 → 不动必死）：晴 5 步：候选 (7,21)?? / (8,20)?? / (7,20) Oswin / (6,22)?? / (7,23)…（避开 E21/E22/E5/E6 的 8 格（wyvern mov7+1）与 E19/E14 的 15 半径）：如 **Nils→(5,24)?/(6,24)?** hmm: E21 (9,23)→(5,23) 距 4: hmm: wyvern mov 7: 可到 (5,24)?? dist (9,23)→(5,24)=4+1=5 ✓ → 打 (5,24)?? hmm: 需 dist ≥9 from (9,23)/(8,24): e.g. (1,24)?: hmm: hmm: 或 (6,20)?? hmm: E6 (6,21) adj hmm: hmm: hmm: → 实测可达 & 安全。
+  3. Isadora→(2,23) 杀 E9（15×2）✓（同）；Hawkeye→(4,21) 杀 E7 ✓（同）；**Lyn 改用 sel_pos（anchor=8 Hawkeye?）/ 或直接移动再打** — 这次让 Lyn 动起来（e.g. Lyn→(6,21)?? E6 所在 hmm: 先让 E6 被打残/或 Lyn→(5,21) 打 E6 不行（E6 (6,21) 与 (5,21) 邻 ✓）: hmm: Lyn→(5,21)?? 从 (5,20): 1 步 ✓: adj E6 (6,21) ✓: 但 E6 已 6/28?? no: T6 start E6 23/28. hmm: hmm: 或 Lyn→(6,22)?? hmm: 邻 E6 (6,21) ✓: hmm: 从 (5,20)→(6,22): 1+2=3 ✓: hmm: Lyn→(6,22): adj E6 ✓ & E5 (8,21)?? dist 2 ✗: hmm: 打 E6: 铁剑: hmm: dmg ~12: E6 23→11: counter: E6 Steel lance: hmm: ~13: Lyn 30→17 ✓.
+  4. 也可让 Hawkeye 杀 E7 后 hmm: hmm: 或先让 Lyn 打 E6（把 E6 打残: E6 23→11: E6 6/28 T7 hmm: hmm: E6 got hit by someone hmm: hmm).
+  5. **目标 T6 EP：0 阵亡**（Nils 移开 + 残血者（Isadora/Lyn/Wil）避开或治疗）。
+- **学到**：① 雪停后我方正常移动：Isadora 4 步到 (2,23) 杀 E9（远距离把 E9 引出）；Hawkeye 3 步到 (4,21) 杀 E7（Killer axe 暴击 52%）；② **E9 反击 31** 极痛（Isadora 33→4）：不要用低 HP 单位打 E9；③ 恶心的：`L.select(2)`（Lyn）OCR 失败（"湘" 乱码）→ 用 sel_pos 带 anchor（e.g. anchor=8 Hawkeye 51/51 唯一 HP? hmm: hmm: hmm: hmm: hmm: hmm: hmm: hmm: hmm: hmm: hmm: hmm）或直接 L.select(9) Louise 28/28 等；④ 贴身的 Nils（4HP）在 T6 必移。
