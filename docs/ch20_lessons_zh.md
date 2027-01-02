@@ -1560,3 +1560,25 @@
   2. `load ch25_r5_001_t1.sav` → 运行 `t260_r5t1.py` → 得 `ch25_r5_002_t2.sav`（预期 EP 零伤害，与 r4 T1 一致）。
   3. T2-T5 依次复用 r4 脚本（`t196_r4t2c.py`→`t197_r4t3c.py`→`t198_r4t4e.py`→`t209_r4t5v6.py`），只改存档路径为 `ch25_r5_*`；到 T5 末预期 **0 阵亡**、T6 起点状态与 `ch25_r4_006_t6f.sav` 同态（Eli 7@(1,23)、Hector 26@(6,23)、Lyn 30@(5,20)、Oswin 39@(7,20)、Kent 26@(6,24)、Wil 29@(3,22)、Nils 4@(8,23)、Isadora 33@(5,22)、Hawkeye 51@(7,22)、Louise 28@(8,22)、Pent 33@(5,23)、Merlinus 26@(1,19)）。
   4. **T6 起改走东线**（r4 最大失误是 T7-T17 困在左下角）：雪停后主力东进 (15,22)/(16,22)，开门进庭院，再北上王座。
+
+
+## R1397 第25章 restart-04（Round 124/256）：**r5 新线开打——T1~T5 全程 0 阵亡（比 r4 少死 Kent），T6 用「抱起 Eliwood/Nils」方案通过（仅 Kent 阵亡 1 人，规则内）→ r5 T7**；★敌人 AI 会集火「最弱单位」；★E19 Bolting 已打空、E14 Purge 已耗尽
+- **用户放行**（对话确认「现在开打 restart-04」）后：启动 mGBA 0.10.5 → Ctrl+O 载 `roms/FE7.gba` → 工具→脚本→`dofile("F:/autoFE/tools/mgba-bridge/fe7_bridge.lua")` → 运行（日志 `listening on 127.0.0.1:8765`）→ `fe7ctl.py load saves/states/ch25_r5_001_t1.sav`。
+- **T1（`t260_r5t1.py`）**：Eli (6,21)→(6,23)、Hector (6,19)→(6,21)、Kent (3,21)→(5,21)、Nils (8,21)→(8,23) → End → **EP 零伤害** → `ch25_r5_002_t2.sav`。
+- **T2（`t261_r5t2.py`，复用 r4 t196 逻辑）**：Eli→(4,23)、Hector→(6,23)、Kent→(6,22)、Nils 用 Pure water → **EP 0 阵亡、全场满血**（★比 r4 好：r4 此处死 Kent）→ `ch25_r5_003_t3c.sav`。
+- **T3（`t262_r5t3.py`）**：Eli→(2,23) → EP 仅 Nils 14→5 → `ch25_r5_004_t4e.sav`。
+- **T4（`t263_r5t4.py`）**：Pent Physic 治 Nils 5→14 → EP：Eli 21→1、Nils→4，0 阵亡 → `ch25_r5_005_t5.sav`。
+- **T5（`t264_r5t5.py`）**：Physic 治 Eli 1→21、Eli→(1,23)、Kent→(6,24)、Wil→(3,22) → **EP 0 阵亡** → `ch25_r5_006_t6f.sav`（31 敌、T6 雪停，等价 r4 T6f 但没有 Kent 死亡）。
+- **★重要情报（T6f 内存实测 `t266_ai.py`）**：
+  - **E19（原 Bolting 魔道士）物品栏为空** → 5 发 Bolting **已全部打光**，不再有 3-10 格远程威胁；**E14 Bishop 只剩 Lightning（0x3f）**，Purge 也用完了。→ r4 的核心恐惧（双远程狙杀）在 r5 已自动消失。
+  - **Lyn 其实带满武器**（之前误判「无可用武器」）：Iron sword 2、Horseslayer 16、Longbow 20、Red gem、Orion's Bolt。**Wil 第 4 件 = Door key**（0x69×1）→ 开南门 (15,21) 有钥匙。
+  - 敌人 AI 字节 @+68：飞龙（cls28）多为 `0x00`（主动）；王座守卫 E29/E30 为 `0x1c`（守备不动）；E1-E4/E10-E20 多为 `0x03`。
+  - 我方 11 人：Eli Lv4 21/21@(6,21)、Hector Lv8 26/26@(6,19)（Longsword 0x13×18，剑，斧系用不了）、Lyn Lv20 30/30@(5,20)、Oswin Lv20 39/39@(7,20)（Thunder 不可用）、Kent Lv10 26/26@(3,21)（Steel sword 12、Armorslayer 14、Silver bow 20 不可用）、Wil Lv11 29/29@(4,21)、Nils Lv1 14/14@(8,21)、Isadora Lv7 33/33@(5,22)（Silver sword 3）、Hawkeye Lv6 51/51@(7,22)（Killer axe 6）、Louise Lv4 28/28@(8,22)（Silver bow 16）、Pent Lv7 33/33@(5,23)（Elfire 22、Physic）。
+- **★T6 四个版本（全部从 `ch25_r5_006_t6f.sav` 重载）**：
+  - **v2（全员东进 row22，`t269`）**：Eli 被 3 只飞龙围杀 → **GAME OVER**（Lord 死）。
+  - **v4（Pent Rescue Eli + 东进，`t270`）**：Rescue 成功，但 Dance 未刷新、Pent 停在 (4,23)；EP **Wil、Nils 双亡**（2 人，违规）。
+  - **v6（原地据守 + Louise 点杀 E21，`t271`）**：Louise Silver bow 14×2 杀 E21（升 Lv5）；但 EP **Eli 被 4 只飞龙集火死 + Nils 死** → GAME OVER。
+  - **★v7（`t272`，采用）**：**把 Eliwood 和 Nils 都用「Rescue」抱起来**（Hawkeye 背 Eli@(4,23)、Oswin 背 Nils@(6,22)），其余按兵；Louise 点杀 E21；Kent 移到 (7,24) → **EP 仅 Kent 阵亡（1 人，规则内）** → `ch25_r5_007_t7.sav`。
+- **★★结论：本章敌人 AI 会「集火场上最弱单位」**。低 HP 的 Eliwood（7/21）和 Nils（4/14）是全场的仇恨中心：只要他们站在地图上，飞龙群会无视高 HP 单位、集体扑向他们（v6 里我方 8 人满血未受一击，Eli/Nils 却被杀）。**解法：用 Rescue 把 Eli/Nils 抱起来（被背的单位不会被攻击），直到需要 Seize 时再放下。**
+- **T7 起点（`ch25_r5_007_t7.sav`，28 敌，T7 晴）**：Eli 21 被 Hawkeye 背@(4,23)、Nils 4 被 Oswin 背@(6,22)、Hector 17/26@(7,23)、Lyn 13/30@(5,20)、Wil 29@(2,22)、Isadora 33@(5,21)、Hawkeye 51@(4,23)、Louise 28@(8,22)、Pent 33@(5,23)；**Kent 阵亡（1/1 已用尽，之后必须 0 阵亡）**。近身敌人：E5 19@(4,20)、E6 18@(5,19)、E7 28@(4,21)、E8 19@(6,20)、E9 28@(5,24)、E25 28@(6,19)、E26 28@(7,22)、E27 29@(7,18)、E28 28@(7,20)；T6 末增援 E31@(11,3)/E32@(0,21)/E33@(0,23)/E34@(22,17)/E35@(22,19)。
+- **下一步**：Pent 治 Lyn；用 Louise/Wil 弓 + Pent Elfire 在飞龙靠近时逐个点杀（弓对飞行有效），Hawkeye/Oswin 抱着 Lord/Dancer 往东走 row 22 → (15,22)/(16,22) 阶梯 → Wil 用 Door key 开 (15,21)/(16,21) 门 → 庭院 rows17-19 → 北出口 (19,16)/(20,16) → 王座 (21,4)。
