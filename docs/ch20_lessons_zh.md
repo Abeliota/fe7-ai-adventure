@@ -1547,3 +1547,16 @@
   - 起点：拷贝 **`saves/states/ch25_r2_001_t1.sav`** → `saves/states/ch25_r5_001_t1.sav`（= r4 T1 同态，25 敌、全员满血、11 人 + Merlinus）。可选更早从 `ch24_r2_016_prep.sav` 重部署（同阵容）。
   - T1-T5 可直接复用 r4 的 **t190→t191/t196→t197→t198→t209** 成功序列（0 阵亡到 T6f）；T6 起按新路线走东面。
   - 当前游戏状态：**已暂停**（用户指示），恢复点仍为 `ch25_r4_018_t18x.sav`（restart-03 T18x）；恢复后第一步即执行上述重开。
+
+
+## R1396 第25章 restart-04 建线准备（Round 124/256）：**新线 `ch25-restart-04`（save_prefix `ch25_r5_`）登记 + T1 起点存档 `ch25_r5_001_t1.sav` 已备好 + 可执行脚本 `t260_r5t1.py`；本轮未按键（用户上轮要求暂停游戏）**
+- **用户指令状态**：上轮「更新github和主页，暂停游戏」→ 游戏保持暂停；本轮只做**不触碰模拟器**的准备工作，等用户明确说继续再开打（项目红线：用户叫停时不按键）。
+- **已完成的准备**：
+  - `saves/states/ch25_r5_001_t1.sav` = `ch25_r2_001_t1.sav` 的**逐字节拷贝**（sha 一致），即 Ch.25 T1 起点：25 敌、11 名上场单位 + Merlinus 全员满血、全部未行动。
+  - `data/timelines.json` 新增 **`ch25-restart-04`**（status active、parent `ch25-restart-03`、latest `ch25_r5_001_t1.sav`、turn 1）——`ch25-restart-03`（r4）暂保留 active，等 r5 真正开打后再标 abandoned。
+  - `tools/tmp/t260_r5t1.py`：restart-04 的 T1 脚本（照 `t190_r4t1.py` 的成功序列改写：Eli→(6,23)、Hector→(6,21)、Kent→(5,21)、Nils→(8,23)，然后 End → 存 `ch25_r5_002_t2.sav`）。
+- **开打顺序（恢复后照做）**：
+  1. 启动 mGBA + Lua 桥（`tools/mgba-bridge/fe7_bridge.lua`，端口 8765）→ `fe7ctl.py ping`。
+  2. `load ch25_r5_001_t1.sav` → 运行 `t260_r5t1.py` → 得 `ch25_r5_002_t2.sav`（预期 EP 零伤害，与 r4 T1 一致）。
+  3. T2-T5 依次复用 r4 脚本（`t196_r4t2c.py`→`t197_r4t3c.py`→`t198_r4t4e.py`→`t209_r4t5v6.py`），只改存档路径为 `ch25_r5_*`；到 T5 末预期 **0 阵亡**、T6 起点状态与 `ch25_r4_006_t6f.sav` 同态（Eli 7@(1,23)、Hector 26@(6,23)、Lyn 30@(5,20)、Oswin 39@(7,20)、Kent 26@(6,24)、Wil 29@(3,22)、Nils 4@(8,23)、Isadora 33@(5,22)、Hawkeye 51@(7,22)、Louise 28@(8,22)、Pent 33@(5,23)、Merlinus 26@(1,19)）。
+  4. **T6 起改走东线**（r4 最大失误是 T7-T17 困在左下角）：雪停后主力东进 (15,22)/(16,22)，开门进庭院，再北上王座。

@@ -1,15 +1,15 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2027-01-01T19:40:51+08:00",
+  "generated_at": "2027-01-02T22:12:44+08:00",
   "current_recovery": "saves/states/ch25_r4_018_t18x.sav",
   "summary": {
-    "total_files": 2923,
-    "total_bytes": 413177549,
+    "total_files": 2924,
+    "total_bytes": 413319588,
     "tracked_files": 2923,
     "tracked_bytes": 413177549,
     "unique_sha256": 2907,
     "duplicate_groups": 14,
-    "duplicate_wasted_bytes": 1719368,
+    "duplicate_wasted_bytes": 1861407,
     "by_chapter": {
       "unknown": 42,
       "ch10": 310,
@@ -28,7 +28,7 @@
       "ch22": 25,
       "ch23": 33,
       "ch24": 46,
-      "ch25": 108,
+      "ch25": 109,
       "ch02": 15,
       "ch03": 18,
       "ch04": 40,
@@ -47,22 +47,23 @@
   },
   "duplicate_groups": [
     {
+      "sha256": "79ea546c8c5059acc8843666b13336e8e06bd04c4d55ed5d263ff9f2cf8ffbc5",
+      "count": 4,
+      "ids": [
+        "save-3a0c7ea8f8ea",
+        "save-b6c0adb2303c",
+        "save-8d0585c05633",
+        "save-4e6b787554a1"
+      ],
+      "additional": 0
+    },
+    {
       "sha256": "fac7fe9424aff9ef1868337c70f1b3e56f76640b53b9a69f4c5037762f8f94ad",
       "count": 3,
       "ids": [
         "save-f4465c229b1b",
         "save-0fe97cc13e63",
         "save-6f72cfeeb963"
-      ],
-      "additional": 0
-    },
-    {
-      "sha256": "79ea546c8c5059acc8843666b13336e8e06bd04c4d55ed5d263ff9f2cf8ffbc5",
-      "count": 3,
-      "ids": [
-        "save-3a0c7ea8f8ea",
-        "save-b6c0adb2303c",
-        "save-8d0585c05633"
       ],
       "additional": 0
     },
@@ -34153,6 +34154,20 @@
       "status": "current",
       "tracked": true,
       "observed_mtime": "2027-01-01T17:19:56.833447+08:00"
+    },
+    {
+      "id": "save-4e6b787554a1",
+      "path": "saves/states/ch25_r5_001_t1.sav",
+      "kind": "state",
+      "sha256": "79ea546c8c5059acc8843666b13336e8e06bd04c4d55ed5d263ff9f2cf8ffbc5",
+      "bytes": 142039,
+      "chapter_id": "ch25",
+      "turn": 1,
+      "timeline_id": "ch25-restart-04",
+      "purpose": "checkpoint",
+      "status": "historical",
+      "tracked": false,
+      "observed_mtime": "2027-01-02T22:10:12.715043+08:00"
     },
     {
       "id": "save-625d777ffcd0",

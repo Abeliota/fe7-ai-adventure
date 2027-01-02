@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
   "id": "state-ch25-restart-01-t2",
-  "updated_at": "2027-01-01T19:40:48+08:00",
+  "updated_at": "2027-01-02T22:10:12+08:00",
   "observed_at": "2027-01-01T19:40:48+08:00",
-  "mode": "playing",
-  "status_label": "第25章 黑暗的白花（Kenneth 版）——restart-03（r4）T18x 起点；用户指示：攻略研究完成，计划从 T1 重开 restart-04（ch25_r5_）；游戏已暂停",
+  "mode": "paused",
+  "status_label": "第25章 黑暗的白花（Kenneth 版）——游戏暂停中；restart-04 新线已备好（T1 起点存档 + 脚本），等你放行即从 T1 重开",
   "is_live": false,
   "source": "mGBA live observation + saves/states/ch25_r2_002_t2.sav",
   "chapter_id": "ch25",
@@ -290,11 +290,7 @@
     ]
   ],
   "next_actions_zh": [
-    "【暂停中——恢复后第一步】按用户指示开新线 ch25-restart-04（save_prefix ch25_r5_），起点 = saves/states/ch25_r2_001_t1.sav 拷贝为 ch25_r5_001_t1.sav（25 敌、全员满血、11 人 + Merlinus）；ch25-restart-03 标 abandoned。",
-    "T1-T5（雪）复用 r4 已成功序列：T1（t190）Eli→(6,23)、Hector→(6,21)、Kent→(5,21)、Nils→(8,23)；T2c（t196）Eli→(4,23)、Hector→(6,23)、Kent→(6,22)、Nils 纯水；T3c（t197）Eli→(2,23)；T4e（t198）Pent Physic 治 Nils 到 14；T5 v6（t209）Pent Physic 治 Eli 1→21、Eli→(1,23)、Kent→(6,24)、Wil→(3,22) → 0 阵亡到 T6f 起点。",
-    "★T6 晴后立即改走东线（不要缠斗左下角）：主力沿 row22-24 东进到 (15,22)/(16,22) 阶梯 → 开 (15,21)/(16,21) 门（先核对 Wil 的 0x69×1 是否 Door Key；或盗贼/其他钥匙）→ (15,20)/(16,20) → 庭院 rows17-19 → 北出口约 (19,16)/(20,16) → 王座 (21,4)。留 Hector（肉盾）+1 人守 Merlinus/后方。",
-    "优先击杀 E19（Bolting 5 发）与 E14（Purge 4 发）及 Thunder 法师；T9 结束前只杀 ≤1 名指定魔法高位（E9/E14/E15）→ 确保 Harken；T10 出现后 Oswin/Hector/Eli/Isadora 邻接 Talk 说得 Harken（r4：Oswin (7,22)→(7,20) Talk 成功）。",
-    "Harken（Brave sword 30、38HP）冲王座杀 Kenneth（41HP、DEF9+2、AVO+20、魔防21；Brave sword 约 19×4、需 ≥3 击/或用 Hawkeye、Wil、Louise 先削血）→ Eliwood 站 (21,4) Seize 通关；有余力分一队拿宝箱（Guiding Ring/Blue Gem/Talisman，T8-9 盗贼来偷）。"
+    "【暂停中】游戏按用户指示暂停，本轮未按键。restart-04 准备就绪：起点 saves/states/ch25_r5_001_t1.sav（= ch25_r2_001_t1.sav 拷贝，25 敌、全员满血），脚本 tools/tmp/t260_r5t1.py；用户说继续后：启动 mGBA → 载入该 T1 → 跑 t260 → T2-T5 复用 r4 序列 → T6 雪停东进南门 → 保 Harken → 物理杀 Kenneth → Seize。"
   ],
   "uncertainties": [
     "Ch.25 标题 Battle Before Dawn 待确认；Bolting 确切伤害（Nils 14 一发死 → 伤害≥14）；Pure water/Ninis's Grace 效果；敌方 AI（哪些主动）。"
